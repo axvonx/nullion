@@ -92,3 +92,14 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - dcm:format (suggested: heisenbug) — Subcommand of DCM (Dart Code Metrics), not a standalone formatter
 - Lindent (suggested: heisenbug) — Lindent is a shell script wrapping indent with kernel options, not a separate formatter.
+
+## 2026-12-23
+
+- CodeRush (suggested: race) — Refactoring/productivity IDE plugin, not a formatter.
+- ReSharper (suggested: race) — Broad refactoring and analysis product; the formatter is only a feature
+- dbForge SQL Complete (suggested: leak) — Code-completion add-in; SQL formatting is only one feature
+- perfectionist (suggested: race) — PostCSS perfectionist is a CSS beautifier but obscure; ambiguous name.
+
+## 2026-12-24
+
+- Tidy.pl (suggested: heisenbug) — Garbled name: AutoIt's formatter is Tidy.exe, not Tidy.pl.

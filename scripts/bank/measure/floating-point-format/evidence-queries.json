@@ -768,5 +768,506 @@
    "dlfloat",
    "floating"
   ]
+ ],
+ "20e4 depth float": [
+  [
+   "20e4",
+   "depth"
+  ],
+  [
+   "d24",
+   "float"
+  ]
+ ],
+ "FP8 E4M3FNUZ": [
+  [
+   "e4m3fnuz",
+   null
+  ],
+  [
+   "fp8 e4m3fnuz",
+   null
+  ]
+ ],
+ "PMBus Linear-11": [
+  [
+   "linear11",
+   "pmbus"
+  ],
+  [
+   "linear-11",
+   "pmbus"
+  ]
+ ],
+ "Unsigned 11-bit float": [
+  [
+   "unsigned 11-bit float",
+   null
+  ],
+  [
+   "11-bit float",
+   "unsigned"
+  ]
+ ],
+ "HP Saturn BCD float": [
+  [
+   "saturn",
+   "bcd"
+  ],
+  [
+   "hp saturn",
+   "float"
+  ]
+ ],
+ "Itanium 82-bit register format": [
+  [
+   "itanium",
+   "82-bit"
+  ],
+  [
+   "ia-64",
+   "82-bit"
+  ]
+ ],
+ "HiFloat8": [
+  [
+   "hifloat8",
+   null
+  ],
+  [
+   "hif8",
+   null
+  ]
+ ],
+ "FP6": [
+  [
+   "fp6",
+   "float"
+  ],
+  [
+   "float6",
+   null
+  ],
+  [
+   "fp6",
+   "quantization"
+  ]
+ ],
+ "takum": [
+  [
+   "takum",
+   "floating"
+  ],
+  [
+   "takum",
+   "tapered"
+  ],
+  [
+   "takum arithmetic",
+   null
+  ]
+ ],
+ "Motorola 68881 packed decimal real": [],
+ "RGB9E5": [
+  [
+   "rgb9e5",
+   null
+  ],
+  [
+   "r9g9b9e5",
+   null
+  ],
+  [
+   "rgb9_e5",
+   null
+  ]
+ ],
+ "s10e5": [
+  [
+   "s10e5",
+   "half"
+  ],
+  [
+   "s10e5",
+   null
+  ]
+ ],
+ "decimal256": [
+  [
+   "decimal256",
+   null
+  ]
+ ],
+ "SHARC 40-bit extended float": [
+  [
+   "sharc",
+   "40-bit"
+  ],
+  [
+   "sharc",
+   "extended"
+  ]
+ ],
+ "TMS320C3x floating point": [
+  [
+   "tms320c3x",
+   "floating"
+  ],
+  [
+   "tms320c30",
+   "float"
+  ]
+ ],
+ "TI-83 BCD float": [
+  [
+   "ti-83",
+   "bcd"
+  ],
+  [
+   "ti-83",
+   "floating"
+  ]
+ ],
+ "Unsigned 10-bit float": [
+  [
+   "unsigned 10-bit float",
+   null
+  ],
+  [
+   "10-bit float",
+   "unsigned"
+  ]
+ ],
+ "MIL-STD-1750A 48-bit extended": [
+  [
+   "mil-std-1750a",
+   "floating"
+  ],
+  [
+   "1750a",
+   "48-bit"
+  ]
+ ],
+ "Wozniak 6502 floating point": [
+  [
+   "applesoft",
+   "float"
+  ],
+  [
+   "wozniak",
+   "floating"
+  ],
+  [
+   "apple ii",
+   "floating"
+  ]
+ ],
+ "FP6 E3M2": [
+  [
+   "fp6 e3m2",
+   null
+  ],
+  [
+   "e3m2",
+   null
+  ]
+ ],
+ "HFP8": [
+  [
+   "hfp8",
+   null
+  ],
+  [
+   "hybrid fp8",
+   null
+  ]
+ ],
+ "E8M0": [
+  [
+   "e8m0",
+   null
+  ],
+  [
+   "e8m0",
+   "scale"
+  ]
+ ],
+ "MSX BASIC BCD float": [
+  [
+   "msx basic",
+   "bcd"
+  ],
+  [
+   "msx",
+   "floating"
+  ]
+ ],
+ "Triple-double": [
+  [
+   "triple-double",
+   "precision"
+  ],
+  [
+   "triple-double",
+   "arithmetic"
+  ],
+  [
+   "triple double",
+   "float"
+  ]
+ ],
+ "Python decimal": [
+  [
+   "decimal",
+   "python"
+  ],
+  [
+   "python decimal module",
+   null
+  ]
+ ],
+ "TI-99/4A radix-100 float": [
+  [
+   "ti-99/4a",
+   "radix-100"
+  ],
+  [
+   "ti-99/4a",
+   "floating"
+  ]
+ ],
+ "AMD Am9511 floating point": [
+  [
+   "am9511",
+   null
+  ],
+  [
+   "am9511",
+   "floating"
+  ]
+ ],
+ "FP4": [
+  [
+   "fp4",
+   "float"
+  ],
+  [
+   "float4",
+   null
+  ],
+  [
+   "e2m1",
+   null
+  ]
+ ],
+ "TI-89 SMAP II BCD float": [
+  [
+   "ti-89",
+   "smap"
+  ],
+  [
+   "ti-89",
+   "bcd"
+  ],
+  [
+   "smap ii",
+   "bcd"
+  ]
+ ],
+ "Java BigDecimal": [
+  [
+   "bigdecimal",
+   "java"
+  ]
+ ],
+ "Largenum": [
+  [
+   "largenum",
+   "float"
+  ]
+ ],
+ "IBM 704 floating point": [
+  [
+   "ibm 704",
+   "floating"
+  ]
+ ],
+ "FP8 E3M4": [
+  [
+   "fp8 e3m4",
+   null
+  ],
+  [
+   "e3m4",
+   null
+  ]
+ ],
+ "Binary Integer Decimal": [
+  [
+   "binary integer decimal",
+   null
+  ],
+  [
+   "bid",
+   "decimal"
+  ]
+ ],
+ "Xbox 360 7e3 float": [
+  [
+   "7e3",
+   "float"
+  ],
+  [
+   "xbox 360",
+   "7e3"
+  ],
+  [
+   "7e3",
+   "xbox"
+  ]
+ ],
+ "IBM 1620 floating point": [
+  [
+   "ibm 1620",
+   "floating"
+  ]
+ ],
+ "IEEE 754-2008 binary256": [
+  [
+   "binary256",
+   null
+  ],
+  [
+   "octuple-precision",
+   null
+  ],
+  [
+   "octuple precision",
+   "float"
+  ]
+ ],
+ "Locomotive BASIC 40-bit float": [
+  [
+   "locomotive basic",
+   "float"
+  ],
+  [
+   "amstrad cpc",
+   "floating"
+  ]
+ ],
+ "Atari BCD floating point": [
+  [
+   "atari",
+   "bcd"
+  ],
+  [
+   "atari floating point",
+   null
+  ]
+ ],
+ ".NET decimal": [
+  [
+   "system.decimal",
+   null
+  ]
+ ],
+ "Minifloat": [
+  [
+   "minifloat",
+   null
+  ],
+  [
+   "float8",
+   null
+  ],
+  [
+   "8-bit floating point",
+   null
+  ],
+  [
+   "fp8",
+   "float"
+  ]
+ ],
+ "Sinclair ZX Spectrum 5-byte float": [
+  [
+   "zx spectrum",
+   "float"
+  ],
+  [
+   "zx spectrum",
+   "floating"
+  ],
+  [
+   "sinclair",
+   "5-byte"
+  ]
+ ],
+ "Flexpoint": [
+  [
+   "flexpoint",
+   null
+  ]
+ ],
+ "FP8 E5M2FNUZ": [
+  [
+   "e5m2fnuz",
+   null
+  ],
+  [
+   "fp8 e5m2fnuz",
+   null
+  ]
+ ],
+ "BBC BASIC floating point": [
+  [
+   "bbc basic",
+   "floating"
+  ]
+ ],
+ "Double-extended": [
+  [
+   "double-extended",
+   "floating"
+  ],
+  [
+   "extended precision",
+   "float"
+  ],
+  [
+   "x87 extended",
+   "precision"
+  ]
+ ],
+ "PDP-11 FP11 floating-point format": [
+  [
+   "fp11",
+   "pdp-11"
+  ],
+  [
+   "pdp-11",
+   "floating"
+  ]
+ ],
+ "FP6 E2M3": [
+  [
+   "fp6 e2m3",
+   null
+  ],
+  [
+   "e2m3",
+   null
+  ]
+ ],
+ "HP-41 BCD float": [
+  [
+   "hp-41",
+   "float"
+  ],
+  [
+   "hp-41",
+   "bcd"
+  ]
  ]
 }

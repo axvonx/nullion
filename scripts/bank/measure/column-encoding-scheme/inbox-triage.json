@@ -1,4 +1,13 @@
 {
+ "ALM": [
+  {
+   "outcome": "left: the precision guard flagged it (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.)",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "ALM order-preserving string dictionary scheme (Antoshenkov-Lomet-Murray)."
+  }
+ ],
  "Arrow dictionary array": [
   {
    "of": "dictionary encoding",
@@ -7,6 +16,27 @@
    "verdict": "alias",
    "when": "2026-12-22 05:14 UTC",
    "why": "Arrow's dictionary arrays are explicitly listed as dictionary sub-kind example."
+  }
+ ],
+ "BLOCKDICT_COMP": [
+  {
+   "first_why": "Vertica setting-style name; scope excludes config keys.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.)",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Vertica encoding type, named like Parquet's BYTE_STREAM_SPLIT."
+  }
+ ],
+ "BUFF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "BUFF bounded fast floats, a columnar float encoding from a VLDB paper."
   }
  ],
  "Bit-vector encoding": [
@@ -25,6 +55,36 @@
    "verdict": "accept",
    "when": "2026-12-22 05:14 UTC",
    "why": "Block dictionary is a Vertica-named encoding."
+  },
+  {
+   "outcome": "left: the precision guard flagged it (No source line; not a recognised distinct scheme name, likely a descriptive variant of dictionary encoding (alias). Not certain it exists as a named kind.)",
+   "run": "precision check 0/4; flagged (stayed in the Inbox): Compressed common delta (No source; I don't know this as a named column encoding. Looks like an invented or descriptive phrase.); Compressed delta range (No source; not a known named scheme, a generic description. Its alias 'delta range compression' is likewise unattested.); Block dictionary (No source line; not a recognised distinct scheme name, likely a descriptive variant of dictionary encoding (alias). Not certain it exists as a named kind.); Delta value encoding (No source; a generic description or variant of delta encoding, which is already an entry (alias, not a new entry).)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:04 UTC",
+   "why": "Vertica BLOCKDICT encoding, a named column encoding."
+  },
+  {
+   "first_why": "Vertica BLOCK_DICT-style name; generic phrasing, may duplicate dictionary encoding.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.)",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Vertica BLOCK_DICT, a per-block dictionary encoding."
+  }
+ ],
+ "BlockBitPackingEncoding": [
+  {
+   "first_why": "Nimble class name; may be bit packing under another name.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "bit packing",
+   "outcome": "aliased to bit packing",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "alias",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Nimble's class name for block bit packing."
   }
  ],
  "BtrBlocks": [
@@ -36,6 +96,36 @@
    "why": "BtrBlocks is listed as an example in scope."
   }
  ],
+ "Byte shuffle": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Byte shuffle is a named byte-transposition scheme, like bitshuffle."
+  }
+ ],
+ "ByteSlice": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "ByteSlice column storage layout from SIGMOD 2015 paper."
+  }
+ ],
+ "COMMONDELTA_COMP": [
+  {
+   "first_why": "Vertica encoding name in caps; may be a config key.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Vertica column encoding type: common-delta compression."
+  }
+ ],
  "Compressed common delta": [
   {
    "outcome": "left: the precision guard flagged it (No source line; from model memory only. Not a recognized named encoding scheme (looks like a made-up or garbled description of delta encoding). Tier 'Race condition' is also not a valid tier.)",
@@ -43,6 +133,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:14 UTC",
    "why": "Compressed common delta is a Vertica-named column encoding."
+  },
+  {
+   "outcome": "left: the precision guard flagged it (No source; I don't know this as a named column encoding. Looks like an invented or descriptive phrase.)",
+   "run": "precision check 0/4; flagged (stayed in the Inbox): Compressed common delta (No source; I don't know this as a named column encoding. Looks like an invented or descriptive phrase.); Compressed delta range (No source; not a known named scheme, a generic description. Its alias 'delta range compression' is likewise unattested.); Block dictionary (No source line; not a recognised distinct scheme name, likely a descriptive variant of dictionary encoding (alias). Not certain it exists as a named kind.); Delta value encoding (No source; a generic description or variant of delta encoding, which is already an entry (alias, not a new entry).)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:04 UTC",
+   "why": "Vertica COMMONDELTA_COMP encoding, a named column encoding."
+  },
+  {
+   "first_why": "Vertica COMMONDELTA_COMP in prose; unclear if counted separately.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "COMMONDELTA_COMP",
+   "outcome": "left: alias of 'COMMONDELTA_COMP', which is no tiered answer",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "alias",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Prose form of Vertica's COMMONDELTA_COMP."
   }
  ],
  "Compressed delta range": [
@@ -52,6 +160,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:14 UTC",
    "why": "Compressed delta range is a Vertica-named column encoding."
+  },
+  {
+   "outcome": "left: the precision guard flagged it (No source; not a known named scheme, a generic description. Its alias 'delta range compression' is likewise unattested.)",
+   "run": "precision check 0/4; flagged (stayed in the Inbox): Compressed common delta (No source; I don't know this as a named column encoding. Looks like an invented or descriptive phrase.); Compressed delta range (No source; not a known named scheme, a generic description. Its alias 'delta range compression' is likewise unattested.); Block dictionary (No source line; not a recognised distinct scheme name, likely a descriptive variant of dictionary encoding (alias). Not certain it exists as a named kind.); Delta value encoding (No source; a generic description or variant of delta encoding, which is already an entry (alias, not a new entry).)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:04 UTC",
+   "why": "Vertica DELTARANGE_COMP encoding, a named column encoding."
+  },
+  {
+   "first_why": "Vertica DELTARANGE_COMP in prose; unclear if counted separately.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "DELTARANGE_COMP",
+   "outcome": "left: alias of 'DELTARANGE_COMP', which is no tiered answer",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "alias",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Prose form of Vertica's DELTARANGE_COMP."
   }
  ],
  "Constant encoding": [
@@ -63,6 +189,42 @@
    "why": "Constant encoding is a named column scheme in columnar literature (e.g. DuckDB)."
   }
  ],
+ "DELTA32K": [
+  {
+   "first_why": "Obscure; origin and status as column encoding unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (No source; looks like a codec/config symbol, not a known named scheme.)",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Amazon Redshift column compression encoding (16-bit deltas)."
+  }
+ ],
+ "DELTARANGE_COMP": [
+  {
+   "first_why": "Vertica encoding name in caps; may be a config key.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Vertica column encoding type: delta range compression."
+  }
+ ],
+ "DELTAVAL": [
+  {
+   "first_why": "Vertica encoding name in caps; may be a config key.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.)",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Vertica column encoding type: delta from block minimum."
+  }
+ ],
  "DICT_FSST": [
   {
    "outcome": "accepted",
@@ -72,6 +234,15 @@
    "why": "DuckDB's DICT_FSST combines dictionary and FSST; a named column encoding."
   }
  ],
+ "DateTimeParts": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Vortex encoding splitting timestamps into day, second, subsecond parts."
+  }
+ ],
  "Delta value encoding": [
   {
    "outcome": "left: the precision guard flagged it (Variant or description of delta encoding, not a separate named scheme; an alias of delta encoding.)",
@@ -79,6 +250,46 @@
    "verdict": "accept",
    "when": "2026-12-22 05:14 UTC",
    "why": "Delta value encoding is a Vertica-named column encoding."
+  },
+  {
+   "outcome": "left: the precision guard flagged it (No source; a generic description or variant of delta encoding, which is already an entry (alias, not a new entry).)",
+   "run": "precision check 0/4; flagged (stayed in the Inbox): Compressed common delta (No source; I don't know this as a named column encoding. Looks like an invented or descriptive phrase.); Compressed delta range (No source; not a known named scheme, a generic description. Its alias 'delta range compression' is likewise unattested.); Block dictionary (No source line; not a recognised distinct scheme name, likely a descriptive variant of dictionary encoding (alias). Not certain it exists as a named kind.); Delta value encoding (No source; a generic description or variant of delta encoding, which is already an entry (alias, not a new entry).)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:04 UTC",
+   "why": "Vertica DELTAVAL encoding, a named column delta encoding."
+  },
+  {
+   "first_why": "Vertica DELTAVAL in prose; unclear if counted separately.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "DELTAVAL",
+   "outcome": "left: alias of 'DELTAVAL', which is no tiered answer",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "alias",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Prose form of Vertica's DELTAVAL."
+  }
+ ],
+ "DeltaBlockEncoding": [
+  {
+   "first_why": "Nimble class name; may be delta encoding under another name.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "delta encoding",
+   "outcome": "aliased to delta encoding",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "alias",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Nimble's class name for delta encoding."
+  }
+ ],
+ "Elias delta coding": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Elias delta is a named integer code, like Rice coding in examples."
   }
  ],
  "Elias gamma coding": [
@@ -88,6 +299,70 @@
    "verdict": "accept",
    "when": "2026-12-22 05:14 UTC",
    "why": "Elias gamma is a named integer code; sibling of Rice coding example."
+  }
+ ],
+ "EncodingSliceFactory": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "reject",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Factory class for encoding slices, not an encoding."
+  }
+ ],
+ "Exponential-Golomb coding": [
+  {
+   "outcome": "left: the precision guard flagged it (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.)",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Exp-Golomb is a named integer code used in encodings."
+  }
+ ],
+ "Fibonacci coding": [
+  {
+   "outcome": "left: the precision guard flagged it (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.)",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Fibonacci coding is a named integer code, same kind as Rice coding."
+  }
+ ],
+ "FixedBitWidthEncoding": [
+  {
+   "first_why": "Nimble class name; may be bit packing under another name.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "bit packing",
+   "outcome": "aliased to bit packing",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "alias",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Nimble's fixed-width bit packing."
+  }
+ ],
+ "FrequencyPartitionEncoding": [
+  {
+   "first_why": "Nimble class name; frequency-partition is a real scheme, naming unsure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Frequency partitioning is a named column compression scheme (Blink)."
+  }
+ ],
+ "GCDDELTA": [
+  {
+   "first_why": "Vertica GCDDELTA in caps; may be a config key.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (No source; unsure it exists as a named scheme, likely an enum symbol.)",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Vertica column encoding type: GCD-scaled delta."
   }
  ],
  "Global dictionary": [
@@ -103,6 +378,39 @@
    "why": "Dictionary encoding with a table-wide dictionary; a scope variant"
   }
  ],
+ "Golomb coding": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Golomb coding is the parent of Rice coding, a listed example."
+  }
+ ],
+ "HOPE": [
+  {
+   "first_why": "HOPE targets order-preserving index keys, not clearly columns.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "reject",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Key compressor for search-tree indexes; index structures are out."
+  }
+ ],
+ "Hu-Tucker coding": [
+  {
+   "first_why": "Order-preserving code; column-store use unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.)",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Order-preserving code used in database dictionary and string compression literature."
+  }
+ ],
  "Huffman coding": [
   {
    "first_why": "Entropy coding, not strictly a column encoding; used inside codecs. Owner should rule.",
@@ -115,6 +423,30 @@
    "why": "Entropy code used as a column encoding in column-store literature, like Rice coding"
   }
  ],
+ "Mainly constant encoding": [
+  {
+   "first_why": "Plausible mostly-constant encoding but source and naming unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Nimble MainlyConstant encoding: a common value plus exceptions."
+  }
+ ],
+ "Mostly n": [
+  {
+   "first_why": "Redshift MOSTLY8/16/32 family; name form and scope unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Redshift MOSTLY8/16/32 column encodings."
+  }
+ ],
  "Null suppression": [
   {
    "outcome": "accepted",
@@ -122,6 +454,27 @@
    "verdict": "accept",
    "when": "2026-12-22 05:14 UTC",
    "why": "Null suppression is a named column compression scheme from Abadi et al."
+  }
+ ],
+ "NullableEncoding": [
+  {
+   "first_why": "Nimble class for null handling; encoding status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "reject",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Null-handling wrapper, not a compression or scan encoding."
+  }
+ ],
+ "OnPair": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "OnPair string compression listed in Vortex encodings."
   }
  ],
  "Order-preserving dictionary": [
@@ -137,6 +490,27 @@
    "why": "Sorted-code variant of dictionary encoding (Binnig et al.)"
   }
  ],
+ "PDICT": [
+  {
+   "first_why": "Patched dictionary; naming and source uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Patched dictionary from Zukowski et al., alongside PFOR."
+  }
+ ],
+ "Parquet Variant": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "reject",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Semi-structured data type, not a column encoding scheme."
+  }
+ ],
  "Partitioned Elias-Fano": [
   {
    "outcome": "accepted",
@@ -144,6 +518,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:14 UTC",
    "why": "Partitioned Elias-Fano is a named scheme from Ottaviano and Venturini."
+  }
+ ],
+ "QMX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "QMX is a SIMD integer codec by Trotman, used for columns."
+  }
+ ],
+ "RLBE": [
+  {
+   "outcome": "left: the precision guard flagged it (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "RLBE is a run-length binary encoding in Apache IoTDB."
   }
  ],
  "RLE_DICTIONARY": [
@@ -154,6 +546,146 @@
    "verdict": "alias",
    "when": "2026-12-22 05:14 UTC",
    "why": "Parquet's RLE_DICTIONARY is an enum value selecting dictionary encoding."
+  }
+ ],
+ "SentinelEncoding": [
+  {
+   "first_why": "Nimble class for sentinel nulls; encoding status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Nimble encoding: nulls stored as an in-domain sentinel value."
+  }
+ ],
+ "SharedDictionaryBuilder": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "reject",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Builder class, not an encoding scheme."
+  }
+ ],
+ "SharedDictionaryEncoding": [
+  {
+   "of": "dictionary encoding",
+   "outcome": "aliased to dictionary encoding",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "alias",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Nimble's shared dictionary is a dictionary encoding variant."
+  }
+ ],
+ "SimdForBitpackEncoding": [
+  {
+   "of": "frame of reference",
+   "outcome": "aliased to frame of reference",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "alias",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "SIMD FOR bitpack is frame-of-reference with bit packing, a variant."
+  }
+ ],
+ "SimplePFOR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "SimplePFOR is a PFOR variant from the SIMD compression library."
+  }
+ ],
+ "SparseBoolEncoding": [
+  {
+   "first_why": "Sparse bool encoding is a real Nimble encoding; no standard name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Nimble encoding: sparse booleans stored as set-bit positions."
+  }
+ ],
+ "SubIntSplitConfig": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "reject",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Config struct, not an encoding."
+  }
+ ],
+ "SubIntSplitCostModels": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "reject",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Cost model code class, not an encoding."
+  }
+ ],
+ "SubIntSplitEncoding": [
+  {
+   "first_why": "Nimble encoding splitting integers into sub-integers; project-specific name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Nimble encoding: integers split into sub-integer streams."
+  }
+ ],
+ "SubIntSplitMetrics": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "reject",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Metrics helper class, not an encoding."
+  }
+ ],
+ "SubIntSplitSampler": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "reject",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Sampler helper class, not an encoding."
+  }
+ ],
+ "SubIntSplitSelector": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "reject",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Selector helper class, not an encoding."
+  }
+ ],
+ "TS_2DIFF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "TS_2DIFF is Apache IoTDB's second-order delta encoding."
+  }
+ ],
+ "TrivialEncoding": [
+  {
+   "first_why": "Nimble's plain/raw encoding; arguably just no encoding.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "reject",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Raw values with no encoding applied."
   }
  ],
  "TurboPFor": [
@@ -169,6 +701,15 @@
    "why": "TurboPFor is a library implementing PFOR variants, not a distinct scheme"
   }
  ],
+ "VSEncoding": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "VSEncoding is a named integer list encoding from the literature."
+  }
+ ],
  "Variant Shredding": [
   {
    "first_why": "Parquet's variant shredding stores semi-structured subfields as columns; a layout technique, not clearly an encoding.",
@@ -179,6 +720,54 @@
    "verdict": "reject",
    "when": "2026-12-18 01:24 UTC",
    "why": "Parquet layout splitting semi-structured fields into columns, not a value encoding"
+  }
+ ],
+ "Varint encoding": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Varint is a named variable-length integer column encoding."
+  }
+ ],
+ "Zigzag encoding": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Zigzag is a named signed-to-unsigned integer encoding used in columns."
+  }
+ ],
+ "decimal-byte-parts": [
+  {
+   "first_why": "Vortex encoding for decimals as byte parts; project-named, plausible.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Vortex encoding: decimals stored split into byte parts."
+  }
+ ],
+ "fpzip": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "fpzip is a named floating-point compression scheme."
+  }
+ ],
+ "ndzip": [
+  {
+   "outcome": "left: the precision guard flagged it (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.)",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "ndzip is a named floating-point compression scheme."
   }
  ]
 }

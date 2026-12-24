@@ -150,5 +150,6 @@
  "ENOTRECOVERABLE": "Linux errno ENOTRECOVERABLE state not recoverable mutex",
  "EOVERFLOW": "Linux errno EOVERFLOW value too large for defined data type",
  "ERECALLCONFLICT": "Linux errno ERECALLCONFLICT NFS delegation recall conflict",
+ "EIOCBRETRY": "EIOCBRETRY Linux kernel errno AIO retry",
  "EJUKEBOX": "Linux errno EJUKEBOX jukebox removable media delayed"
 }

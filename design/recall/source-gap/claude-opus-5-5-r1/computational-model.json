@@ -1,0 +1,515 @@
+{
+ "cid": "computational-model",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Parallel and distributed computing models",
+   "why": "Wiki automata and calculus categories hold sequential theory models; the cost models used in parallel algorithm and distributed computing papers sit in other categories.",
+   "answers": [
+    {
+     "name": "Parallel random-access machine",
+     "aliases": [
+      "PRAM",
+      "EREW PRAM",
+      "CRCW PRAM",
+      "CREW PRAM"
+     ]
+    },
+    {
+     "name": "LogP model",
+     "aliases": [
+      "LogP",
+      "LogGP"
+     ]
+    },
+    {
+     "name": "LOCAL model",
+     "aliases": [
+      "LOCAL"
+     ]
+    },
+    {
+     "name": "CONGEST model",
+     "aliases": [
+      "CONGEST"
+     ]
+    },
+    {
+     "name": "Congested clique",
+     "aliases": [
+      "congested clique model"
+     ]
+    },
+    {
+     "name": "Massively parallel computation model",
+     "aliases": [
+      "MPC model"
+     ]
+    },
+    {
+     "name": "Population protocol",
+     "aliases": [
+      "population protocols"
+     ]
+    },
+    {
+     "name": "Beeping model",
+     "aliases": []
+    },
+    {
+     "name": "Work-depth model",
+     "aliases": [
+      "work-span model"
+     ]
+    },
+    {
+     "name": "Pregel model",
+     "aliases": [
+      "vertex-centric model",
+      "think like a vertex"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/dads-terms.tsv",
+     "path": "",
+     "why": "NIST DADS lists PRAM variants and other parallel models"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Distributed computing",
+     "path": "",
+     "why": "distributed models such as population protocols"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "entries for PRAM and LogP"
+    }
+   ]
+  },
+  {
+   "kind": "Memory-hierarchy and data-structure cost models",
+   "why": "These are named in algorithms literature as analysis models, not in the automata or calculus categories.",
+   "answers": [
+    {
+     "name": "External memory model",
+     "aliases": [
+      "I/O model",
+      "disk access model",
+      "DAM model"
+     ]
+    },
+    {
+     "name": "Cache-oblivious model",
+     "aliases": [
+      "ideal cache model"
+     ]
+    },
+    {
+     "name": "Word RAM",
+     "aliases": [
+      "word RAM model",
+      "transdichotomous model"
+     ]
+    },
+    {
+     "name": "Cell-probe model",
+     "aliases": [
+      "cell probe model"
+     ]
+    },
+    {
+     "name": "Pointer machine",
+     "aliases": [
+      "Kolmogorov–Uspensky machine",
+      "KUM",
+      "storage modification machine",
+      "SMM"
+     ]
+    },
+    {
+     "name": "Real RAM",
+     "aliases": [
+      "real RAM model"
+     ]
+    },
+    {
+     "name": "Streaming model",
+     "aliases": [
+      "data stream model"
+     ]
+    },
+    {
+     "name": "Parallel external memory model",
+     "aliases": [
+      "PEM model"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/dads-terms.tsv",
+     "path": "",
+     "why": "DADS defines cell probe, pointer machine and external memory"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Analysis of algorithms",
+     "path": "",
+     "why": "cost-model articles"
+    }
+   ]
+  },
+  {
+   "kind": "Nonuniform, query and algebraic complexity models",
+   "why": "Complexity-theory models live in complexity literature and categories, not in automata or calculus lists.",
+   "answers": [
+    {
+     "name": "Decision tree model",
+     "aliases": [
+      "query model",
+      "decision tree complexity"
+     ]
+    },
+    {
+     "name": "Branching program",
+     "aliases": [
+      "binary decision diagram model",
+      "BP"
+     ]
+    },
+    {
+     "name": "Communication complexity model",
+     "aliases": [
+      "two-party communication model"
+     ]
+    },
+    {
+     "name": "Algebraic computation tree",
+     "aliases": [
+      "algebraic decision tree"
+     ]
+    },
+    {
+     "name": "Arithmetic circuit",
+     "aliases": [
+      "algebraic circuit"
+     ]
+    },
+    {
+     "name": "Blum–Shub–Smale machine",
+     "aliases": [
+      "BSS machine"
+     ]
+    },
+    {
+     "name": "Straight-line program",
+     "aliases": [
+      "SLP"
+     ]
+    },
+    {
+     "name": "Oracle machine",
+     "aliases": [
+      "oracle Turing machine"
+     ]
+    },
+    {
+     "name": "Probabilistic Turing machine",
+     "aliases": []
+    },
+    {
+     "name": "Interactive proof system",
+     "aliases": [
+      "interactive Turing machine"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/complexity-zoology",
+     "path": "",
+     "why": "Complexity Zoo names the model behind each class"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computational complexity theory",
+     "path": "",
+     "why": "model articles"
+    }
+   ]
+  },
+  {
+   "kind": "Natural and unconventional computing models",
+   "why": "Molecular and biological models are classed under bioinformatics or unconventional computing, not under the seed categories.",
+   "answers": [
+    {
+     "name": "Membrane computing",
+     "aliases": [
+      "P system",
+      "P systems"
+     ]
+    },
+    {
+     "name": "Abstract tile assembly model",
+     "aliases": [
+      "aTAM",
+      "tile assembly model"
+     ]
+    },
+    {
+     "name": "DNA computing",
+     "aliases": [
+      "Adleman model",
+      "sticker model"
+     ]
+    },
+    {
+     "name": "Amorphous computing",
+     "aliases": []
+    },
+    {
+     "name": "Reservoir computing",
+     "aliases": [
+      "echo state network",
+      "liquid state machine"
+     ]
+    },
+    {
+     "name": "Splicing system",
+     "aliases": [
+      "H system"
+     ]
+    },
+    {
+     "name": "Physarum machine",
+     "aliases": [
+      "slime mould computing"
+     ]
+    },
+    {
+     "name": "Billiard-ball computer",
+     "aliases": [
+      "billiard ball model"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Unconventional computing",
+     "path": "",
+     "why": "natural computing models"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:DNA computing",
+     "path": "",
+     "why": "molecular models"
+    }
+   ]
+  },
+  {
+   "kind": "Quantum computation models",
+   "why": "The seed categories cover classical models; quantum models are listed in quantum computing categories.",
+   "answers": [
+    {
+     "name": "Quantum Turing machine",
+     "aliases": [
+      "QTM"
+     ]
+    },
+    {
+     "name": "One-way quantum computer",
+     "aliases": [
+      "measurement-based quantum computation",
+      "MBQC",
+      "cluster state model"
+     ]
+    },
+    {
+     "name": "Adiabatic quantum computation",
+     "aliases": [
+      "AQC"
+     ]
+    },
+    {
+     "name": "Topological quantum computer",
+     "aliases": [
+      "topological quantum computation"
+     ]
+    },
+    {
+     "name": "Quantum finite automaton",
+     "aliases": [
+      "QFA"
+     ]
+    },
+    {
+     "name": "Quantum cellular automaton",
+     "aliases": [
+      "QCA"
+     ]
+    },
+    {
+     "name": "Quantum lambda calculus",
+     "aliases": []
+    },
+    {
+     "name": "Quantum random-access machine",
+     "aliases": [
+      "QRAM model"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Quantum computing",
+     "path": "",
+     "why": "quantum model articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Quantum information science",
+     "path": "",
+     "why": "MBQC and adiabatic models"
+    }
+   ]
+  },
+  {
+   "kind": "Hypercomputation and real-number models",
+   "why": "Super-Turing models are grouped under hypercomputation, separate from the seed categories.",
+   "answers": [
+    {
+     "name": "Zeno machine",
+     "aliases": [
+      "accelerated Turing machine"
+     ]
+    },
+    {
+     "name": "Infinite-time Turing machine",
+     "aliases": [
+      "ITTM"
+     ]
+    },
+    {
+     "name": "Malament–Hogarth spacetime computer",
+     "aliases": [
+      "Malament–Hogarth machine"
+     ]
+    },
+    {
+     "name": "Real computer",
+     "aliases": [
+      "real computation"
+     ]
+    },
+    {
+     "name": "Type-2 Turing machine",
+     "aliases": [
+      "type 2 machine"
+     ]
+    },
+    {
+     "name": "Analog computer model",
+     "aliases": [
+      "general purpose analog computer",
+      "GPAC"
+     ]
+    },
+    {
+     "name": "Ordinal Turing machine",
+     "aliases": [
+      "OTM"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Hypercomputation",
+     "path": "",
+     "why": "lists super-Turing models"
+    }
+   ]
+  },
+  {
+   "kind": "Rewriting and string-processing systems",
+   "why": "Rewriting formalisms are listed under formal language and rewriting categories, not under the seed categories.",
+   "answers": [
+    {
+     "name": "Semi-Thue system",
+     "aliases": [
+      "string rewriting system",
+      "Thue system"
+     ]
+    },
+    {
+     "name": "Markov algorithm",
+     "aliases": [
+      "normal algorithm"
+     ]
+    },
+    {
+     "name": "Tag system",
+     "aliases": [
+      "Post tag system",
+      "cyclic tag system"
+     ]
+    },
+    {
+     "name": "L-system",
+     "aliases": [
+      "Lindenmayer system"
+     ]
+    },
+    {
+     "name": "Term rewriting system",
+     "aliases": [
+      "TRS"
+     ]
+    },
+    {
+     "name": "Graph rewriting",
+     "aliases": [
+      "graph grammar"
+     ]
+    },
+    {
+     "name": "Post canonical system",
+     "aliases": [
+      "Post production system"
+     ]
+    },
+    {
+     "name": "Interaction nets",
+     "aliases": [
+      "interaction combinators"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Rewriting systems",
+     "path": "",
+     "why": "rewriting formalisms"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Formal languages",
+     "path": "",
+     "why": "L-systems, Thue systems"
+    }
+   ]
+  }
+ ]
+}

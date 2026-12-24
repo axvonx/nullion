@@ -1,4 +1,12 @@
 {
+ "4CP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Competitive and Considerate Congestion Control",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "A-Reno": [
   {
    "source": "model memory",
@@ -15,12 +23,60 @@
    "when": "2026-12-21"
   }
  ],
+ "ABC": [
+  {
+   "source": "wiki:ABC (programming language)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Accel-Brake Control",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Appropriate Byte Counting": [
   {
    "source": "https://www.rfc-editor.org/rfc/rfc5681",
    "text": "RFC 3465",
    "via": "authority-finds.py (tcp-congestion-control-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "local:refs/rfc-index.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ABC, RFC 3465",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Astraea": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Aurora": [
+  {
+   "source": "wiki:Aurora (protocol)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PCC-RL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "BALIA": [
@@ -39,12 +95,44 @@
    "when": "2026-12-07"
   }
  ],
+ "BBR Tsunami": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Tsunami, tcp_tsunami",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BBR nanqinlang": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called nanqinlang, tcp_nanqinlang",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BBRplus": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BBR Plus, bbrplus",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "C2TCP": [
   {
    "source": "https://en.wikipedia.org/wiki/TCP_congestion_control",
    "text": "C2TCP [ 12 ] [ 13 ]",
    "via": "authority-finds.py (tcp-congestion-control-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "CARD": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Congestion Avoidance using Round-trip Delay",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Congestion Window Validation (RFC 7661)": [
@@ -79,12 +167,52 @@
    "when": "2026-12-07"
   }
  ],
+ "DX": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DeepCC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "EWTCP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Equally Weighted TCP, Equally-Weighted TCP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ExLL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "FAST TCP": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "GEMINI": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Gemini congestion control",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Generalized FAST TCP": [
@@ -110,6 +238,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Indigo": [
+  {
+   "source": "github:StanfordSNR/pantheon src/wrappers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "JTCP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Jitter-based TCP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "L2DCT": [
   {
    "source": "model memory",
@@ -118,12 +268,58 @@
    "when": "2026-12-21"
   }
  ],
+ "LEDBAT++": [
+  {
+   "source": "url:https://www.rfc-editor.org/rfc/rfc6297.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called LEDBAT plus plus",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LIA": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Coupled, Linked Increases Algorithm, MPTCP coupled, RFC 6356, mptcp_coupled",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Layered TCP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called LTCP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Limited Slow-Start": [
   {
    "source": "https://www.rfc-editor.org/rfc/rfc9438",
    "text": "RFC3742",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "MOCC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MPCC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Multipath PCC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "MPTCP LIA": [
@@ -141,12 +337,82 @@
    "when": "2026-12-06"
   }
  ],
+ "NF-TCP": [
+  {
+   "source": "url:https://www.rfc-editor.org/rfc/rfc6297.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Network Friendly TCP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "New-CWV": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called RFC 7661",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Nimbus": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "OLIA": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Orca": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called TCP Orca",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PCC Proteus": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Proteus, Proteus-S",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PERT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Probabilistic Early Response TCP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PowerTCP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Power TCP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PropRate": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Proportional Rate Reduction (PRR)": [
@@ -157,6 +423,14 @@
    "when": "2026-12-06"
   }
  ],
+ "QTCP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Q-learning TCP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "RFC 3782 (NewReno)": [
   {
    "source": "https://www.rfc-editor.org/rfc/rfc5681",
@@ -165,12 +439,44 @@
    "when": "2026-12-07"
   }
  ],
+ "RemyCC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called RemyCC, TCP ex Machina",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SEARCH": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called SEARCH slow start",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sage": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Slow Start": [
   {
    "source": "https://www.rfc-editor.org/rfc/rfc5681",
    "text": "RFC2001",
    "via": "authority-finds.py (tcp-congestion-control-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Sync-TCP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Sync TCP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "TCP ABE": [
@@ -197,6 +503,30 @@
    "when": "2026-12-07"
   }
  ],
+ "TCP Brutal": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Brutal, tcp-brutal",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "TCP CERL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CERL, Congestion control Enhancement for Random Loss",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "TCP DUAL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DUAL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "TCP LoLa": [
   {
    "source": "model memory",
@@ -205,12 +535,28 @@
    "when": "2026-12-21"
   }
  ],
+ "TCP Noordwijk": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called TCP-Noordwijk",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "TCP Peach": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "TCP Peach+": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Peach+, TCP-Peach+",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "TCP Santa Cruz": [
@@ -229,6 +575,14 @@
    "when": "2026-12-07"
   }
  ],
+ "TCP-Bolt": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called TCP Bolt",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "TCP-FIT": [
   {
    "source": "https://en.wikipedia.org/wiki/TCP_congestion_control",
@@ -245,11 +599,33 @@
    "when": "2026-12-21"
   }
  ],
+ "Tri-S": [
+  {
+   "source": "url:https://www.rfc-editor.org/rfc/rfc6297.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Slow Start and Search, TCP Tri-S",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "VCP": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Vegas-A": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called TCP Vegas-A",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Vegas-A [ 39 ]": [
@@ -273,6 +649,22 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "XMP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Explicit Multipath congestion control",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ecMTCP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "tcp_roccet.c": [

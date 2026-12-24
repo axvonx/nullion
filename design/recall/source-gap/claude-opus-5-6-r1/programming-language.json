@@ -1,0 +1,534 @@
+{
+ "cid": "programming-language",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Esoteric languages documented only on the Esolang wiki",
+   "why": "Wikipedia's esoteric category lists only the few esolangs notable enough for an article, while thousands are documented only on the community wiki.",
+   "answers": [
+    {
+     "name": "Deadfish",
+     "aliases": []
+    },
+    {
+     "name": "Thue",
+     "aliases": []
+    },
+    {
+     "name": "ArnoldC",
+     "aliases": [
+      "Arnold C"
+     ]
+    },
+    {
+     "name": "Rockstar",
+     "aliases": []
+    },
+    {
+     "name": "Hexagony",
+     "aliases": []
+    },
+    {
+     "name": "Underload",
+     "aliases": []
+    },
+    {
+     "name": "Aheui",
+     "aliases": [
+      "아희"
+     ]
+    },
+    {
+     "name": "Taxi",
+     "aliases": []
+    },
+    {
+     "name": "Velato",
+     "aliases": []
+    },
+    {
+     "name": "Ook!",
+     "aliases": [
+      "Ook"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://esolangs.org/wiki/Language_list",
+     "path": "",
+     "why": "Esolang wiki's master list"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "language database including esolangs"
+    }
+   ]
+  },
+  {
+   "kind": "Obscure 1950s-1970s languages known from surveys and papers",
+   "why": "The sources need a Wikipedia article or link, and only the 1950s creation-decade category was harvested, so languages recorded only in historical surveys are missed.",
+   "answers": [
+    {
+     "name": "OMNITAB",
+     "aliases": [
+      "Omnitab II"
+     ]
+    },
+    {
+     "name": "BACAIC",
+     "aliases": []
+    },
+    {
+     "name": "AMBIT",
+     "aliases": [
+      "AMBIT/G",
+      "AMBIT/L"
+     ]
+    },
+    {
+     "name": "CORC",
+     "aliases": [
+      "Cornell Compiler"
+     ]
+    },
+    {
+     "name": "COGENT",
+     "aliases": []
+    },
+    {
+     "name": "MIRFAC",
+     "aliases": []
+    },
+    {
+     "name": "MADCAP",
+     "aliases": []
+    },
+    {
+     "name": "DYSTAL",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "defines many historical languages"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "includes historical languages"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Programming languages created in the 1960s",
+     "path": "",
+     "why": "next decade, not harvested"
+    }
+   ]
+  },
+  {
+   "kind": "Recent independent languages hosted on GitHub",
+   "why": "New languages usually have a repository and website years before they get a Wikipedia article or list entry.",
+   "answers": [
+    {
+     "name": "Vale",
+     "aliases": []
+    },
+    {
+     "name": "Inko",
+     "aliases": []
+    },
+    {
+     "name": "Grain",
+     "aliases": []
+    },
+    {
+     "name": "MoonBit",
+     "aliases": [
+      "Moon Bit"
+     ]
+    },
+    {
+     "name": "Borgo",
+     "aliases": []
+    },
+    {
+     "name": "Austral",
+     "aliases": []
+    },
+    {
+     "name": "Hylo",
+     "aliases": [
+      "Val"
+     ]
+    },
+    {
+     "name": "Koto",
+     "aliases": []
+    },
+    {
+     "name": "Ante",
+     "aliases": []
+    },
+    {
+     "name": "Lobster",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ChessMax/awesome-programming-languages",
+     "path": "README.md",
+     "why": "curated list rich in new languages"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/linguist-languages.yml",
+     "path": "",
+     "why": "languages in use on GitHub"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "broad language database"
+    }
+   ]
+  },
+  {
+   "kind": "Code-golf languages",
+   "why": "They live on code-golf sites and in small repositories, and almost none has a Wikipedia article.",
+   "answers": [
+    {
+     "name": "GolfScript",
+     "aliases": [
+      "Golf Script"
+     ]
+    },
+    {
+     "name": "CJam",
+     "aliases": []
+    },
+    {
+     "name": "Pyth",
+     "aliases": []
+    },
+    {
+     "name": "Jelly",
+     "aliases": []
+    },
+    {
+     "name": "05AB1E",
+     "aliases": [
+      "osabie"
+     ]
+    },
+    {
+     "name": "Vyxal",
+     "aliases": []
+    },
+    {
+     "name": "Husk",
+     "aliases": []
+    },
+    {
+     "name": "Stax",
+     "aliases": []
+    },
+    {
+     "name": "Japt",
+     "aliases": []
+    },
+    {
+     "name": "Brachylog",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://esolangs.org/wiki/Language_list",
+     "path": "",
+     "why": "lists many golfing languages"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "includes some golfing languages"
+    }
+   ]
+  },
+  {
+   "kind": "Smart-contract and zero-knowledge languages",
+   "why": "They are tied to individual blockchains and mostly postdate 2015, and none of the harvested paradigm categories covers that platform.",
+   "answers": [
+    {
+     "name": "Vyper",
+     "aliases": []
+    },
+    {
+     "name": "Cairo",
+     "aliases": []
+    },
+    {
+     "name": "Cadence",
+     "aliases": []
+    },
+    {
+     "name": "Clarity",
+     "aliases": []
+    },
+    {
+     "name": "Michelson",
+     "aliases": []
+    },
+    {
+     "name": "Sway",
+     "aliases": []
+    },
+    {
+     "name": "Yul",
+     "aliases": []
+    },
+    {
+     "name": "Scilla",
+     "aliases": []
+    },
+    {
+     "name": "Noir",
+     "aliases": []
+    },
+    {
+     "name": "LIGO",
+     "aliases": [
+      "CameLIGO",
+      "JsLIGO"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/linguist-languages.yml",
+     "path": "",
+     "why": "includes many contract languages"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "includes blockchain languages"
+    }
+   ]
+  },
+  {
+   "kind": "Game-engine, modding and vendor-platform languages",
+   "why": "They are embedded in one product and usually described inside that product's article, so language categories and lists skip them.",
+   "answers": [
+    {
+     "name": "SourcePawn",
+     "aliases": [
+      "Source Pawn"
+     ]
+    },
+    {
+     "name": "Papyrus",
+     "aliases": [
+      "Papyrus script"
+     ]
+    },
+    {
+     "name": "ZenScript",
+     "aliases": []
+    },
+    {
+     "name": "GDScript",
+     "aliases": [
+      "Godot script"
+     ]
+    },
+    {
+     "name": "NWScript",
+     "aliases": [
+      "Neverwinter Script"
+     ]
+    },
+    {
+     "name": "ZScript",
+     "aliases": []
+    },
+    {
+     "name": "Action Code Script",
+     "aliases": [
+      "ACS"
+     ]
+    },
+    {
+     "name": "AL",
+     "aliases": [
+      "Business Central AL"
+     ]
+    },
+    {
+     "name": "Pine Script",
+     "aliases": [
+      "PineScript"
+     ]
+    },
+    {
+     "name": "MQL5",
+     "aliases": [
+      "MetaQuotes Language 5"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/linguist-languages.yml",
+     "path": "",
+     "why": "includes many embedded languages"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "includes product-specific languages"
+    }
+   ]
+  },
+  {
+   "kind": "Shader and GPU languages",
+   "why": "Wikipedia files them under shading languages, a category that was not harvested, and general-purpose lists tend to omit them.",
+   "answers": [
+    {
+     "name": "GLSL",
+     "aliases": [
+      "OpenGL Shading Language"
+     ]
+    },
+    {
+     "name": "HLSL",
+     "aliases": [
+      "High-Level Shader Language"
+     ]
+    },
+    {
+     "name": "WGSL",
+     "aliases": [
+      "WebGPU Shading Language"
+     ]
+    },
+    {
+     "name": "Metal Shading Language",
+     "aliases": [
+      "MSL",
+      "Metal"
+     ]
+    },
+    {
+     "name": "Open Shading Language",
+     "aliases": [
+      "OSL"
+     ]
+    },
+    {
+     "name": "RenderMan Shading Language",
+     "aliases": [
+      "RSL"
+     ]
+    },
+    {
+     "name": "Slang",
+     "aliases": []
+    },
+    {
+     "name": "Futhark",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Shading languages",
+     "path": "",
+     "why": "direct enumeration"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/linguist-languages.yml",
+     "path": "",
+     "why": "includes shader languages"
+    }
+   ]
+  },
+  {
+   "kind": "Music, audio and live-coding languages",
+   "why": "They are categorised by application domain as audio software or audio languages, not under the harvested paradigm categories.",
+   "answers": [
+    {
+     "name": "TidalCycles",
+     "aliases": [
+      "Tidal"
+     ]
+    },
+    {
+     "name": "FAUST",
+     "aliases": [
+      "Functional Audio Stream"
+     ]
+    },
+    {
+     "name": "ChucK",
+     "aliases": []
+    },
+    {
+     "name": "Csound",
+     "aliases": []
+    },
+    {
+     "name": "Extempore",
+     "aliases": []
+    },
+    {
+     "name": "Orca",
+     "aliases": []
+    },
+    {
+     "name": "Nyquist",
+     "aliases": []
+    },
+    {
+     "name": "Pure Data",
+     "aliases": [
+      "Pd"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Audio programming languages",
+     "path": "",
+     "why": "direct enumeration"
+    },
+    {
+     "kind": "github",
+     "ref": "toplap/awesome-livecoding",
+     "path": "README.md",
+     "why": "lists live-coding languages and tools"
+    }
+   ]
+  }
+ ]
+}

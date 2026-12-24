@@ -1,0 +1,597 @@
+{
+ "cid": "computational-geometry-algorithm",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Surface reconstruction from point clouds",
+   "why": "The CGAL listings cover only the 2D hull and 2D triangulation packages, and the Wikipedia categories rarely give 3D scanning methods their own articles.",
+   "answers": [
+    {
+     "name": "Ball-pivoting algorithm",
+     "aliases": [
+      "ball pivoting",
+      "BPA"
+     ]
+    },
+    {
+     "name": "Poisson surface reconstruction",
+     "aliases": [
+      "Poisson reconstruction",
+      "Kazhdan's algorithm"
+     ]
+    },
+    {
+     "name": "Screened Poisson surface reconstruction",
+     "aliases": [
+      "screened Poisson"
+     ]
+    },
+    {
+     "name": "Power Crust",
+     "aliases": [
+      "power crust algorithm"
+     ]
+    },
+    {
+     "name": "Cocone",
+     "aliases": [
+      "cocone algorithm"
+     ]
+    },
+    {
+     "name": "Tight Cocone",
+     "aliases": [
+      "tight cocone algorithm"
+     ]
+    },
+    {
+     "name": "Crust algorithm",
+     "aliases": [
+      "Amenta–Bern crust",
+      "crust"
+     ]
+    },
+    {
+     "name": "Curless–Levoy",
+     "aliases": [
+      "VRIP",
+      "volumetric range image processing"
+     ]
+    },
+    {
+     "name": "Greedy projection triangulation",
+     "aliases": [
+      "GP3",
+      "greedy projection"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "PointCloudLibrary/pcl",
+     "path": "surface/include/pcl/surface",
+     "why": "one header per reconstruction method"
+    },
+    {
+     "kind": "url",
+     "ref": "https://doc.cgal.org/latest/Manual/packages.html",
+     "path": "",
+     "why": "lists all CGAL reconstruction packages"
+    },
+    {
+     "kind": "github",
+     "ref": "CGAL/cgal",
+     "path": "Documentation/doc/biblio/geom.bib",
+     "why": "bibliography of reconstruction papers"
+    }
+   ]
+  },
+  {
+   "kind": "Mesh processing: decimation, smoothing, subdivision, parameterization",
+   "why": "The sources centre on planar geometry and collision, while geometry-processing methods are named in 3D mesh libraries and SIGGRAPH papers.",
+   "answers": [
+    {
+     "name": "Garland–Heckbert simplification",
+     "aliases": [
+      "quadric error metrics",
+      "QEM",
+      "quadric edge collapse"
+     ]
+    },
+    {
+     "name": "Lindstrom–Turk simplification",
+     "aliases": [
+      "Lindstrom–Turk"
+     ]
+    },
+    {
+     "name": "Taubin smoothing",
+     "aliases": [
+      "lambda-mu smoothing"
+     ]
+    },
+    {
+     "name": "Least squares conformal maps",
+     "aliases": [
+      "LSCM"
+     ]
+    },
+    {
+     "name": "As-rigid-as-possible deformation",
+     "aliases": [
+      "ARAP",
+      "as-rigid-as-possible surface modeling"
+     ]
+    },
+    {
+     "name": "Loop subdivision",
+     "aliases": [
+      "Loop's algorithm"
+     ]
+    },
+    {
+     "name": "Doo–Sabin subdivision",
+     "aliases": [
+      "Doo–Sabin"
+     ]
+    },
+    {
+     "name": "Butterfly subdivision",
+     "aliases": [
+      "butterfly scheme"
+     ]
+    },
+    {
+     "name": "Laplacian smoothing",
+     "aliases": [
+      "Laplacian mesh smoothing"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "libigl/libigl",
+     "path": "include/igl",
+     "why": "one header per mesh method"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Geometry processing",
+     "path": "",
+     "why": "mesh processing articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://doc.cgal.org/latest/Manual/packages.html",
+     "path": "",
+     "why": "simplification, subdivision and parameterization packages"
+    }
+   ]
+  },
+  {
+   "kind": "Ray and primitive intersection tests",
+   "why": "Bullet's narrow phase lists convex-pair collision, not the ray-tracing and graphics-journal tests named after paper authors.",
+   "answers": [
+    {
+     "name": "Möller–Trumbore",
+     "aliases": [
+      "Möller–Trumbore ray-triangle intersection",
+      "Moller-Trumbore"
+     ]
+    },
+    {
+     "name": "Slab method",
+     "aliases": [
+      "slab test",
+      "ray-box slab test"
+     ]
+    },
+    {
+     "name": "Woop's watertight ray-triangle intersection",
+     "aliases": [
+      "watertight ray-triangle intersection",
+      "Woop–Benthin–Wald"
+     ]
+    },
+    {
+     "name": "Baldwin–Weber",
+     "aliases": [
+      "Baldwin–Weber ray-triangle intersection"
+     ]
+    },
+    {
+     "name": "Möller's triangle-triangle test",
+     "aliases": [
+      "Möller triangle-triangle intersection"
+     ]
+    },
+    {
+     "name": "Guigue–Devillers",
+     "aliases": [
+      "Devillers–Guigue",
+      "Guigue–Devillers triangle-triangle test"
+     ]
+    },
+    {
+     "name": "Akenine-Möller triangle-box test",
+     "aliases": [
+      "triangle-box overlap test",
+      "Akenine-Möller AABB-triangle test"
+     ]
+    },
+    {
+     "name": "Separating axis test",
+     "aliases": [
+      "SAT",
+      "separating axis theorem test"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.realtimerendering.com/intersections.html",
+     "path": "",
+     "why": "table of object-pair intersection methods with papers"
+    },
+    {
+     "kind": "github",
+     "ref": "embree/embree",
+     "path": "kernels/geometry",
+     "why": "intersectors named by method"
+    }
+   ]
+  },
+  {
+   "kind": "Isosurface extraction beyond marching cubes",
+   "why": "Wikipedia has articles for only the best-known marching methods, while the later variants live in visualization toolkits, voxel engines and papers.",
+   "answers": [
+    {
+     "name": "Dual contouring",
+     "aliases": [
+      "dual contouring of Hermite data"
+     ]
+    },
+    {
+     "name": "Surface nets",
+     "aliases": [
+      "naive surface nets",
+      "SurfaceNets"
+     ]
+    },
+    {
+     "name": "Flying edges",
+     "aliases": [
+      "flying edges algorithm"
+     ]
+    },
+    {
+     "name": "Transvoxel algorithm",
+     "aliases": [
+      "Transvoxel",
+      "Lengyel's Transvoxel"
+     ]
+    },
+    {
+     "name": "Marching Cubes 33",
+     "aliases": [
+      "MC33",
+      "Chernyaev's marching cubes"
+     ]
+    },
+    {
+     "name": "Extended marching cubes",
+     "aliases": [
+      "EMC"
+     ]
+    },
+    {
+     "name": "Dual marching cubes",
+     "aliases": [
+      "DMC"
+     ]
+    },
+    {
+     "name": "Cubical marching squares",
+     "aliases": [
+      "CMS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Kitware/VTK",
+     "path": "Filters/Core",
+     "why": "contouring filters named by algorithm"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Mesh generation",
+     "path": "",
+     "why": "meshing and isosurface articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Isosurface",
+     "path": "",
+     "why": "sections on each extraction method"
+    }
+   ]
+  },
+  {
+   "kind": "Point-set registration and shape fitting",
+   "why": "These methods are filed under computer vision and robotics, not under computational geometry categories or CGAL's 2D packages.",
+   "answers": [
+    {
+     "name": "Iterative closest point",
+     "aliases": [
+      "ICP"
+     ]
+    },
+    {
+     "name": "Generalized ICP",
+     "aliases": [
+      "GICP",
+      "generalized iterative closest point"
+     ]
+    },
+    {
+     "name": "Go-ICP",
+     "aliases": [
+      "globally optimal ICP"
+     ]
+    },
+    {
+     "name": "Coherent point drift",
+     "aliases": [
+      "CPD"
+     ]
+    },
+    {
+     "name": "Normal distributions transform",
+     "aliases": [
+      "NDT"
+     ]
+    },
+    {
+     "name": "4-points congruent sets",
+     "aliases": [
+      "4PCS",
+      "four-point congruent sets"
+     ]
+    },
+    {
+     "name": "Super4PCS",
+     "aliases": [
+      "Super 4PCS"
+     ]
+    },
+    {
+     "name": "Kabsch algorithm",
+     "aliases": [
+      "Kabsch–Umeyama algorithm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "PointCloudLibrary/pcl",
+     "path": "registration/include/pcl/registration",
+     "why": "one header per registration method"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Point-set_registration",
+     "path": "",
+     "why": "surveys the named methods"
+    }
+   ]
+  },
+  {
+   "kind": "Geometric shortest paths and geodesics",
+   "why": "The sources have no path or distance-field listing, and these methods are filed under motion planning, numerical analysis or mesh papers.",
+   "answers": [
+    {
+     "name": "Funnel algorithm",
+     "aliases": [
+      "simple stupid funnel algorithm",
+      "string pulling"
+     ]
+    },
+    {
+     "name": "MMP algorithm",
+     "aliases": [
+      "Mitchell–Mount–Papadimitriou",
+      "continuous Dijkstra"
+     ]
+    },
+    {
+     "name": "Chen–Han algorithm",
+     "aliases": [
+      "Chen–Han",
+      "Chen and Han's algorithm"
+     ]
+    },
+    {
+     "name": "Xin–Wang algorithm",
+     "aliases": [
+      "improved Chen–Han",
+      "ICH"
+     ]
+    },
+    {
+     "name": "Heat method",
+     "aliases": [
+      "geodesics in heat"
+     ]
+    },
+    {
+     "name": "Fast marching method",
+     "aliases": [
+      "FMM",
+      "fast marching"
+     ]
+    },
+    {
+     "name": "Vector heat method",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "nmwsharp/geometry-central",
+     "path": "include/geometrycentral/surface",
+     "why": "headers for the geodesic methods"
+    },
+    {
+     "kind": "url",
+     "ref": "https://doc.cgal.org/latest/Manual/packages.html",
+     "path": "",
+     "why": "shortest path and heat method packages"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Euclidean_shortest_path",
+     "path": "",
+     "why": "names and cites the path algorithms"
+    }
+   ]
+  },
+  {
+   "kind": "Curve and spline algorithms from CAD",
+   "why": "Splines are filed under numerical analysis and CAD, and the chosen libraries work on straight-edged geometry.",
+   "answers": [
+    {
+     "name": "De Boor's algorithm",
+     "aliases": [
+      "de Boor",
+      "de Boor–Cox algorithm"
+     ]
+    },
+    {
+     "name": "Chaikin's algorithm",
+     "aliases": [
+      "Chaikin corner cutting",
+      "Chaikin's curve"
+     ]
+    },
+    {
+     "name": "Boehm's algorithm",
+     "aliases": [
+      "Boehm knot insertion"
+     ]
+    },
+    {
+     "name": "Oslo algorithm",
+     "aliases": [
+      "Oslo knot insertion"
+     ]
+    },
+    {
+     "name": "Bézier clipping",
+     "aliases": [
+      "Bezier clipping",
+      "Sederberg–Nishita"
+     ]
+    },
+    {
+     "name": "Schneider's curve fitting algorithm",
+     "aliases": [
+      "Schneider's algorithm",
+      "Philip J. Schneider curve fitting"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Splines (mathematics)",
+     "path": "",
+     "why": "spline evaluation and refinement articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://pages.mtu.edu/~shene/COURSES/cs3621/NOTES/",
+     "path": "",
+     "why": "course notes covering curve algorithms by name"
+    },
+    {
+     "kind": "url",
+     "ref": "https://pomax.github.io/bezierinfo/",
+     "path": "",
+     "why": "long reference on Bézier methods"
+    }
+   ]
+  },
+  {
+   "kind": "Cartographic line simplification and generalization",
+   "why": "Wikipedia covers only the one or two famous simplifiers, while the rest are named in GIS literature and small polyline libraries.",
+   "answers": [
+    {
+     "name": "Reumann–Witkam",
+     "aliases": [
+      "Reumann–Witkam simplification"
+     ]
+    },
+    {
+     "name": "Lang simplification",
+     "aliases": [
+      "Lang algorithm"
+     ]
+    },
+    {
+     "name": "Opheim simplification",
+     "aliases": [
+      "Opheim algorithm"
+     ]
+    },
+    {
+     "name": "Zhao–Saalfeld",
+     "aliases": [
+      "sleeve-fitting algorithm",
+      "Zhao–Saalfeld simplification"
+     ]
+    },
+    {
+     "name": "Imai–Iri",
+     "aliases": [
+      "Imai–Iri algorithm"
+     ]
+    },
+    {
+     "name": "Li–Openshaw",
+     "aliases": [
+      "Li–Openshaw algorithm"
+     ]
+    },
+    {
+     "name": "Wang–Müller",
+     "aliases": [
+      "Wang–Müller algorithm",
+      "bend simplify"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://psimpl.sourceforge.net/",
+     "path": "",
+     "why": "documents each polyline simplifier by name"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Ramer%E2%80%93Douglas%E2%80%93Peucker_algorithm",
+     "path": "",
+     "why": "lists alternative simplification algorithms"
+    }
+   ]
+  }
+ ]
+}

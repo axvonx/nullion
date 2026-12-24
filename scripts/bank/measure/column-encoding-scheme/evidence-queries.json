@@ -552,5 +552,339 @@
    "pseudodecimal",
    "float"
   ]
+ ],
+ "BtrBlocks": [
+  [
+   "btrblocks",
+   null
+  ]
+ ],
+ "SparseBoolEncoding": [
+  [
+   "sparseboolencoding",
+   null
+  ],
+  [
+   "sparse bool encoding",
+   null
+  ]
+ ],
+ "DateTimeParts": [
+  [
+   "datetimeparts",
+   null
+  ],
+  [
+   "datetime parts",
+   "encoding"
+  ]
+ ],
+ "VSEncoding": [
+  [
+   "vsencoding",
+   null
+  ]
+ ],
+ "Mostly n": [
+  [
+   "mostly n",
+   "encoding"
+  ]
+ ],
+ "Zigzag encoding": [
+  [
+   "zigzag encoding",
+   null
+  ],
+  [
+   "zigzag",
+   "varint"
+  ]
+ ],
+ "MOSTLY32": [
+  [
+   "mostly32",
+   null
+  ]
+ ],
+ "Huffman coding": [
+  [
+   "huffman coding",
+   null
+  ],
+  [
+   "huffman encoding",
+   null
+  ]
+ ],
+ "Null suppression": [
+  [
+   "null suppression",
+   null
+  ]
+ ],
+ "Plain": [
+  [
+   "plain encoding",
+   "parquet"
+  ]
+ ],
+ "SubIntSplitEncoding": [
+  [
+   "subintsplitencoding",
+   null
+  ],
+  [
+   "sub-int split encoding",
+   null
+  ]
+ ],
+ "Byte shuffle": [
+  [
+   "byte shuffle",
+   "compression"
+  ],
+  [
+   "byte shuffle",
+   "blosc"
+  ]
+ ],
+ "AZ64": [
+  [
+   "az64",
+   null
+  ]
+ ],
+ "COMMONDELTA_COMP": [
+  [
+   "commondelta_comp",
+   null
+  ],
+  [
+   "commondelta comp",
+   null
+  ]
+ ],
+ "DICT_FSST": [
+  [
+   "dict_fsst",
+   null
+  ],
+  [
+   "dictionary fsst",
+   "parquet"
+  ]
+ ],
+ "Short Repeat": [
+  [
+   "short repeat",
+   "orc"
+  ]
+ ],
+ "decimal-byte-parts": [
+  [
+   "decimal-byte-parts",
+   null
+  ],
+  [
+   "decimal byte parts",
+   null
+  ]
+ ],
+ "Elias delta coding": [
+  [
+   "elias delta coding",
+   null
+  ],
+  [
+   "elias delta",
+   null
+  ]
+ ],
+ "ByteSlice": [
+  [
+   "byteslice",
+   null
+  ]
+ ],
+ "SentinelEncoding": [
+  [
+   "sentinelencoding",
+   null
+  ],
+  [
+   "sentinel encoding",
+   "column"
+  ]
+ ],
+ "BUFF": [
+  [
+   "buff",
+   "floating"
+  ],
+  [
+   "buff",
+   "compression"
+  ]
+ ],
+ "TS_2DIFF": [
+  [
+   "ts_2diff",
+   null
+  ],
+  [
+   "ts2diff",
+   "iotdb"
+  ]
+ ],
+ "Direct": [
+  [
+   "direct encoding",
+   "orc"
+  ]
+ ],
+ "OnPair": [
+  [
+   "onpair",
+   "compression"
+  ],
+  [
+   "onpair",
+   "string"
+  ]
+ ],
+ "DELTARANGE_COMP": [
+  [
+   "deltarange_comp",
+   null
+  ],
+  [
+   "deltarange comp",
+   null
+  ]
+ ],
+ "Bit-vector encoding": [
+  [
+   "bit-vector encoding",
+   null
+  ],
+  [
+   "bitvector encoding",
+   null
+  ]
+ ],
+ "Elias gamma coding": [
+  [
+   "elias gamma coding",
+   null
+  ],
+  [
+   "elias gamma",
+   null
+  ],
+  [
+   "gamma coding",
+   "elias"
+  ]
+ ],
+ "MOSTLY8": [
+  [
+   "mostly8",
+   null
+  ]
+ ],
+ "Golomb coding": [
+  [
+   "golomb coding",
+   null
+  ],
+  [
+   "golomb-rice",
+   "coding"
+  ]
+ ],
+ "Constant encoding": [
+  [
+   "constant encoding",
+   "column"
+  ]
+ ],
+ "FrequencyPartitionEncoding": [
+  [
+   "frequencypartitionencoding",
+   null
+  ],
+  [
+   "frequency partition encoding",
+   null
+  ]
+ ],
+ "Partitioned Elias-Fano": [
+  [
+   "partitioned elias-fano",
+   null
+  ],
+  [
+   "partitioned elias fano",
+   null
+  ],
+  [
+   "pef",
+   "elias-fano"
+  ]
+ ],
+ "MOSTLY16": [
+  [
+   "mostly16",
+   null
+  ]
+ ],
+ "Varint encoding": [
+  [
+   "varint encoding",
+   null
+  ],
+  [
+   "varint",
+   "encoding"
+  ]
+ ],
+ "fpzip": [
+  [
+   "fpzip",
+   null
+  ]
+ ],
+ "QMX": [
+  [
+   "qmx",
+   "compression"
+  ],
+  [
+   "qmx",
+   "simd"
+  ]
+ ],
+ "Mainly constant encoding": [
+  [
+   "mainly constant encoding",
+   null
+  ]
+ ],
+ "SimplePFOR": [
+  [
+   "simplepfor",
+   null
+  ]
+ ],
+ "PDICT": [
+  [
+   "pdict",
+   "encoding"
+  ],
+  [
+   "pdict",
+   "compression"
+  ]
  ]
 }

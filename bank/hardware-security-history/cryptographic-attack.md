@@ -44,6 +44,7 @@ id: cryptographic-attack · domain: hardware-security-history · status: approve
 - Logjam (auto)
 - Cache timing attack (auto)
 - replay attack | repeat attack | playback attack | capture-replay attack (auto)
+- Shor's algorithm (auto)
 
 ## Memory leak
 - Adaptive chosen-ciphertext attack | CCA2 | Adaptive chosen plaintext and chosen ciphertext attack (auto)
@@ -57,6 +58,7 @@ id: cryptographic-attack · domain: hardware-security-history · status: approve
 - Traffic analysis (auto)
 - Bernstein's cache-timing attack (auto)
 - Nonce reuse attack (auto)
+- Grover's algorithm (auto)
 
 ## Race condition
 - evil maid attack | evil maid (auto)
@@ -78,11 +80,12 @@ id: cryptographic-attack · domain: hardware-security-history · status: approve
 - chopchop attack (auto)
 - correlation power analysis (auto)
 - crib dragging (auto)
-- generalized birthday attack (auto)
+- generalized birthday attack | generalised birthday attack | Wagner's algorithm (auto)
 - Herding attack (auto)
 - Identical-prefix collision attack (auto)
 - Lattice attack (auto)
 - Template attack (auto)
+- General number field sieve | GNFS (auto)
 
 ## Heisenbug
 - 3-subset meet-in-the-middle attack (auto)
@@ -175,6 +178,40 @@ id: cryptographic-attack · domain: hardware-security-history · status: approve
 - expandable message attack (auto)
 - forbidden attack (auto)
 - Zero-correlation linear cryptanalysis | zero-correlation attack (auto)
+- Multicollision attack (auto)
+- BHT algorithm | Brassard-Høyer-Tapp algorithm (auto)
+- Beullens' attack (auto)
+- Herivel tip (auto)
+- KyberSlash (auto)
+- LadderLeak (auto)
+- PortSmash (auto)
+- TPM-Fail (auto)
+- clock method (auto)
+- dual attack (auto)
+- fault sensitivity analysis (auto)
+- Grill method (auto)
+- Invisible salamanders (auto)
+- Long message second preimage attack (auto)
+- Partitioning oracle attack (auto)
+- Rodding (auto)
+- Statistical ineffective fault attack | SIFA (auto)
+- Smart's attack | SSSA attack (auto)
+- ALPACA (auto)
+- BIAS (auto)
+- BLUFFS | Bluetooth Forward and Future Secrecy attack (auto)
+- Castryck-Decru attack (auto)
+- Evict+Reload (auto)
+- Friedman test (auto)
+- KNOB attack | Key Negotiation of Bluetooth attack (auto)
+- Minerva (auto)
+- fast correlation attack | FCA (auto)
+- glitch attack (auto)
+- Guess-and-determine attack (auto)
+- Ineffective fault attack | IFA (auto)
+- Information set decoding | ISD (auto)
+- Persistent fault analysis | PFA (auto)
+- Primal attack (auto)
+- Safe-error attack (auto)
 
 ## Bit Flip
 - Bar mitzvah attack
@@ -182,7 +219,5 @@ id: cryptographic-attack · domain: hardware-security-history · status: approve
 
 ## Inbox
 - Lucky Microseconds (suggested: heisenbug)
-- Smart's attack (suggested: race)
 - Wang's attack (suggested: leak)
 - compression oracle attack (suggested: leak)
-- Multicollision attack (suggested: heisenbug)

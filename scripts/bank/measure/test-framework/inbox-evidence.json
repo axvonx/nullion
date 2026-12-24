@@ -307,6 +307,14 @@
    "when": "2026-12-06"
   }
  ],
+ "COBOL Check": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called cobol-check",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "COBOLUnit": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_unit_testing_frameworks",
@@ -361,12 +369,34 @@
    "when": "2026-12-06"
   }
  ],
+ "Ceedling": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_unit_testing_frameworks",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Cgreen": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_unit_testing_frameworks",
    "text": "Cgreen",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Chef InSpec": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called InSpec",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Code Tester for Oracle": [
@@ -391,6 +421,14 @@
    "text": "Codeception",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Common Test": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called common_test, ct",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Concordion": [
@@ -583,6 +621,20 @@
    "when": "2026-12-06"
   }
  ],
+ "EarlGrey": [
+  {
+   "source": "github:vsouza/awesome-ios README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Eggplant Functional": [
   {
    "source": "https://en.wikipedia.org/wiki/Eggplant_Functional",
@@ -645,6 +697,20 @@
    "text": "Expectations",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Expecto": [
+  {
+   "source": "github:quozd/awesome-dotnet README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "FCTX": [
@@ -906,6 +972,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Goss": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "GrandTestAuto": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_unit_testing_frameworks",
@@ -1102,6 +1176,28 @@
    "when": "2026-12-06"
   }
  ],
+ "KIF": [
+  {
+   "source": "github:vsouza/awesome-ios README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Keep It Functional",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "KUTTL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Kubernetes Test TooL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Kahlan": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_unit_testing_frameworks",
@@ -1140,6 +1236,28 @@
    "text": "Katalon Studio",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Kiwi": [
+  {
+   "source": "github:vsouza/awesome-ios README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kotest": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called KotlinTest",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "LBRTW UT": [
@@ -1318,6 +1436,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Molecule": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Ansible Molecule",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "MyTAP": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_unit_testing_frameworks",
@@ -1404,12 +1530,34 @@
    "when": "2026-12-06"
   }
  ],
+ "OSVVM": [
+  {
+   "source": "github:ben-marshall/awesome-open-hardware-verification README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Open Source VHDL Verification Methodology",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "OUnit": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_unit_testing_frameworks",
    "text": "OUnit",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "OVM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Open Verification Methodology",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "ObjexxFTK UnitTest": [
@@ -1625,6 +1773,30 @@
    "when": "2026-12-07"
   }
  ],
+ "Rational Functional Tester": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called RFT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Rational Robot": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Reqnroll": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "RestQA": [
   {
    "source": "https://github.com/DanielBodnar/awesome-testing-tools",
@@ -1741,6 +1913,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Serverspec": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Shoulda": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_unit_testing_frameworks",
@@ -1821,6 +2001,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Spek": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Spock": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_unit_testing_frameworks",
@@ -1873,6 +2061,14 @@
    "text": "SureAssert",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Swift Testing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called swift-testing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Symbian OS Unit": [
@@ -1955,12 +2151,56 @@
    "when": "2026-12-06"
   }
  ],
+ "TcUnit": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Terratest": [
+  {
+   "source": "github:shuaibiyy/awesome-terraform README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Test Kitchen": [
+  {
+   "source": "github:shuaibiyy/awesome-terraform README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called kitchen-ci",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Test Studio": [
   {
    "source": "https://en.wikipedia.org/wiki/Test_Studio",
    "text": "Software test automation tool",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Test2": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Test2::Suite",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Test::Able": [
@@ -2142,6 +2382,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Testinfra": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called pytest-testinfra",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Testy.Ts": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_unit_testing_frameworks",
@@ -2188,6 +2436,42 @@
    "text": "Software testing automation tool",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "UI Automator": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called UiAutomator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "UVM": [
+  {
+   "source": "github:ben-marshall/awesome-open-hardware-verification README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Universal Verification Methodology",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "UVVM": [
+  {
+   "source": "github:ben-marshall/awesome-open-hardware-verification README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Universal VHDL Verification Methodology",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Unified Functional Testing": [
@@ -2438,6 +2722,20 @@
    "when": "2026-12-21"
   }
  ],
+ "cargo-nextest": [
+  {
+   "source": "github:rust-unofficial/awesome-rust README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called nextest",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "cfcUnit": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_unit_testing_frameworks",
@@ -2468,6 +2766,20 @@
    "text": "cobol-unit-test",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "cocotb": [
+  {
+   "source": "github:ben-marshall/awesome-open-hardware-verification README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "cpptest-lite": [
@@ -2548,6 +2860,28 @@
    "text": "go test",
    "via": "authority-finds.py (test-framework.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "gocheck": [
+  {
+   "source": "github:avelino/awesome-go README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called check.v1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "gopter": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "green": [
@@ -2660,6 +2994,28 @@
    "when": "2026-12-06"
   }
  ],
+ "node-tap": [
+  {
+   "source": "github:sindresorhus/awesome-nodejs readme.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called tapjs",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "nose2": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "pFUnit": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_unit_testing_frameworks",
@@ -2720,6 +3076,20 @@
    "text": "Rspec-puppet",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "rstest": [
+  {
+   "source": "github:rust-unofficial/awesome-rust README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "ruby-plsql-spec": [
@@ -2888,6 +3258,28 @@
    "text": "utTSQL",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "utest": [
+  {
+   "source": "github:lauris/awesome-scala README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called µTest",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "uvu": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "vbUnitFree": [

@@ -94,9 +94,9 @@ id: defunct-computer-company · domain: hardware-security-history · status: app
 - Hitachi Data Systems | HDS (auto)
 - SONICblue | SONICblue Incorporated (auto)
 - Siemens Nixdorf (auto)
-- Symbol Technologies (auto)
+- Symbol Technologies | Symbol (auto)
 - Tally (auto)
-- Victor Technology (auto)
+- Victor Technology | Victor Business Products (auto)
 - Auzentech (auto)
 - Viglen (auto)
 - Fairchild Camera and Instrument | Fairchild Camera & Instrument (auto)
@@ -255,7 +255,7 @@ id: defunct-computer-company · domain: hardware-security-history · status: app
 - Twinhead (auto)
 - Virtual Computing Environment | Virtual Computing Environment Company | VCE | Acadia (auto)
 - Daqri (auto)
-- Centaur Technology (auto)
+- Centaur Technology | CenTaur | VIA Centaur (auto)
 - VideoLogic (auto)
 
 ## Heisenbug
@@ -877,6 +877,19 @@ id: defunct-computer-company · domain: hardware-security-history · status: app
 - Morrow Designs (auto)
 - SiByte (auto)
 - Supercomputer Systems Inc. | Supercomputer Systems (auto)
+- Essential Products (auto)
+- LEO Computers (auto)
+- Zuse KG (auto)
+- AdvanSys (auto)
+- Beehive International (auto)
+- Dansk Data Elektronik | DDE (auto)
+- Data Technology Corporation (auto)
+- Didaktik (auto)
+- Elwro (auto)
+- Momenta (auto)
+- Nuvia (auto)
+- Soft Machines (auto)
+- UltraStor (auto)
 
 ## Bit Flip
 - Foonly
@@ -902,3 +915,4 @@ id: defunct-computer-company · domain: hardware-security-history · status: app
 - SOHOware Incorporated (suggested: heisenbug)
 - Sarvega (suggested: heisenbug)
 - Schneider Rundfunkwerke (suggested: race)
+- Data Domain (suggested: leak)

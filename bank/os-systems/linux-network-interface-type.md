@@ -23,6 +23,7 @@ id: linux-network-interface-type · domain: os-systems · status: approved
 ## Memory leak
 - IPoIB | infiniband | IP over InfiniBand (auto)
 - macvlan | MAC-based VLAN (auto)
+- IEEE 1394 | FireWire | i.LINK (auto)
 
 ## Race condition
 - ieee802154 | mac802154 | 802.15.4 (auto)
@@ -31,13 +32,14 @@ id: linux-network-interface-type · domain: os-systems · status: approved
 - Token Ring | IEEE 802.5 | Token ring network | 802.5 | 802.5 network (auto)
 - geneve | Generic Network Virtualization Encapsulation | Generic Networking Virtualization Encapsulation (auto)
 - AX.25 (auto)
+- IrDA | Infrared Data Association (auto)
 
 ## Heisenbug
 - nlmon | netlink monitor (auto)
 - bareudp (auto)
-- hsr | High-availability Seamless Redundancy (auto)
+- hsr | High-availability Seamless Redundancy | PRP (auto)
 - ifb | intermediate functional block (auto)
-- slip | serial line IP (auto)
+- slip | serial line IP | CSLIP (auto)
 - vcan | virtual CAN (auto)
 - vsockmon (auto)
 - pfcp | Packet Forwarding Control Protocol (auto)
@@ -78,7 +80,33 @@ id: linux-network-interface-type · domain: os-systems · status: approved
 - plip | Parallel Line Internet Protocol (auto)
 - xfrm | xfrm interface (auto)
 - L2TP Ethernet | l2tpeth (auto)
+- bpqether (auto)
+- HIPPI | High-Performance Parallel Interface (auto)
+- 6pack (auto)
+- AP/VLAN (auto)
+- Cisco HDLC | cHDLC (auto)
+- P2P-device (auto)
+- bnep | Bluetooth Network Encapsulation Protocol (auto)
 
 ## Bit Flip
 - eql
   note: Linux's 1995 serial IP EQualizer bonded several dial-up SLIP/PPP modem lines into one load-balanced link, if the ISP's terminal server, such as a Livingston PortMaster, played along.
+
+## Inbox
+- AP (suggested: npe)
+- AmneziaWG (suggested: race)
+- BPQ Ethernet (suggested: heisenbug)
+- CIPE (suggested: heisenbug)
+- Classical IP over ATM (suggested: heisenbug)
+- DLCI (suggested: race)
+- Fibre Channel (suggested: race)
+- IBSS (suggested: race)
+- IMQ (suggested: heisenbug)
+- KISS (suggested: race)
+- KLIPS (suggested: heisenbug)
+- KNI (suggested: heisenbug)
+- LANE (suggested: heisenbug)
+- LocalTalk (suggested: race)
+- NAN (suggested: race)
+- OCB (suggested: heisenbug)
+- WDS (suggested: race)

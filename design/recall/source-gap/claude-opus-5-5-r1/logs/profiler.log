@@ -1,0 +1,27 @@
+--- opus call, 39s, exit 0, prompt 9677 chars, stdout 6432 chars
+ses": []},
+{"name": "microprofile", "aliases": ["MicroProfile"]},
+{"name": "easy_profiler", "aliases": ["easy profiler"]},
+{"name": "Unreal Insights", "aliases": []},
+{"name": "Unity Profiler", "aliases": []},
+{"name": "Very Sleepy", "aliases": []},
+{"name": "Windows Performance Analyzer", "aliases": ["WPA", "xperf", "Windows Performance Toolkit"]},
+{"name": "AQtime", "aliases": []}],
+"sources": [
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/List_of_performance_analysis_tools", "path": "", "why": "C/C++ and Windows entries"},
+{"kind": "local", "ref": "src/windows-driver-docs", "path": "", "why": "WPA and xperf docs"}]},
+{"kind": "Recent continuous and mobile profiling systems", "why": "They appeared recently or ship as cloud and mobile SDK components, after or outside the harvested sources.", "answers": [
+{"name": "Pyroscope", "aliases": ["Grafana Pyroscope"]},
+{"name": "Parca", "aliases": []},
+{"name": "Google-Wide Profiling", "aliases": ["GWP"]},
+{"name": "Elastic Universal Profiling", "aliases": ["Prodfiler"]},
+{"name": "Perfetto", "aliases": []},
+{"name": "Simpleperf", "aliases": []},
+{"name": "Android Studio Profiler", "aliases": ["Android Profiler"]},
+{"name": "tracemalloc", "aliases": []},
+{"name": "Samply", "aliases": []}],
+"sources": [
+{"kind": "local", "ref": "refs/python-modindex.txt", "path": "", "why": "tracemalloc module"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/List_of_performance_analysis_tools", "path": "", "why": "newer entries"}]}
+]}
+stderr: usage: 6757 in, 4511 out

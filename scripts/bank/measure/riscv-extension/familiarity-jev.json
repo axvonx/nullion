@@ -346,5 +346,313 @@
  "Embedded Base Integer (RV32E)": {
   "score": 1.51,
   "confidence": 0.62
+ },
+ "Sdext": {
+  "score": 0.45,
+  "confidence": 0.77
+ },
+ "Shcounterenw": {
+  "score": 0.22,
+  "confidence": 0.89
+ },
+ "Smcntrpmf": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "Smcsrind": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "Smdbltrp": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Smnpm": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "Ssccptr": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "Sscsrind": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "Ssdbltrp": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "Ssnpm": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "Sspm": {
+  "score": 0.42,
+  "confidence": 0.78
+ },
+ "Sstvala": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "Sstvecd": {
+  "score": 0.23,
+  "confidence": 0.88
+ },
+ "Ssu64xl": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "Svadu": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "Svukte": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Svvptc": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "T": {
+  "score": 1.69,
+  "confidence": 0.15
+ },
+ "Zcmop": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "Zve64d": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "Shtvala": {
+  "score": 0.88,
+  "confidence": 0.57
+ },
+ "Shvstvala": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "Shvstvecd": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Sm1p11": {
+  "score": 0.38,
+  "confidence": 0.84
+ },
+ "Sm1p12": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "Sm1p13": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "Smcdeleg": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "Ss1p11": {
+  "score": 0.35,
+  "confidence": 0.85
+ },
+ "Ss1p12": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "Ss1p13": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Sscounterenw": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "Ssqosid": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "Ssstrict": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "Svrsw60t59b": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "Zama16b": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "Zibi": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "Zic64b": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Ziccamoa": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "Ziccamoc": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "Ziccif": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "Zicclsm": {
+  "score": 0.42,
+  "confidence": 0.78
+ },
+ "Ziccrse": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "Zvfbfa": {
+  "score": 0.14,
+  "confidence": 0.95
+ },
+ "Zvfbfwma": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "Zvfofp8min": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "Zvl16384b": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "Zvl2048b": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "Zvl32768b": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "Zvl4096b": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "Zvl65536b": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "Zvl8192b": {
+  "score": 0.22,
+  "confidence": 0.89
+ },
+ "Zvqdotq": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "Sv39": {
+  "score": 1.48,
+  "confidence": 0.56
+ },
+ "J": {
+  "score": 2.0,
+  "confidence": 0.34
+ },
+ "L": {
+  "score": 2.03,
+  "confidence": 0.29
+ },
+ "N": {
+  "score": 1.86,
+  "confidence": 0.34
+ },
+ "Sha": {
+  "score": 1.95,
+  "confidence": 0.44
+ },
+ "Smaia": {
+  "score": 0.74,
+  "confidence": 0.68
+ },
+ "Smctr": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "Smrnmi": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "Ssctr": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "Sv32": {
+  "score": 1.35,
+  "confidence": 0.6
+ },
+ "Svade": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "Zalrsc": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "Shgatpa": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ "Smmpm": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "Ssccfg": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "Supm": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "Svbare": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "Za128rs": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "Za64rs": {
+  "score": 0.16,
+  "confidence": 0.93
+ },
+ "Zalasr": {
+  "score": 0.57,
+  "confidence": 0.7
+ },
+ "Zam": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "Zclsd": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "Zfbfmin": {
+  "score": 0.23,
+  "confidence": 0.89
+ },
+ "Zilsd": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "Zvfbfmin": {
+  "score": 0.15,
+  "confidence": 0.94
  }
 }

@@ -1,0 +1,392 @@
+{
+ "cid": "acpi-table",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Tables added in ACPI 6.4 to 6.6 and recent industry specs",
+   "why": "The harvest is a snapshot of ACPICA headers and kernel trees, so tables reserved or defined in the newest spec revisions, often only for RISC-V, CXL or confidential computing, are thin or not yet picked up as table heads.",
+   "answers": [
+    {
+     "name": "RHCT",
+     "aliases": [
+      "RISC-V Hart Capabilities Table"
+     ]
+    },
+    {
+     "name": "RIMT",
+     "aliases": [
+      "RISC-V IO Mapping Table"
+     ]
+    },
+    {
+     "name": "CEDT",
+     "aliases": [
+      "CXL Early Discovery Table"
+     ]
+    },
+    {
+     "name": "PRMT",
+     "aliases": [
+      "Platform Runtime Mechanism Table"
+     ]
+    },
+    {
+     "name": "CCEL",
+     "aliases": [
+      "Confidential Computing Event Log"
+     ]
+    },
+    {
+     "name": "SVKL",
+     "aliases": [
+      "Storage Volume Key Location Table"
+     ]
+    },
+    {
+     "name": "MRRM",
+     "aliases": [
+      "Memory Range and Region Mapping Table"
+     ]
+    },
+    {
+     "name": "APMT",
+     "aliases": [
+      "Arm Performance Monitoring Unit Table"
+     ]
+    },
+    {
+     "name": "AGDI",
+     "aliases": [
+      "Arm Generic Diagnostic Dump and Reset Interface"
+     ]
+    },
+    {
+     "name": "KEYP",
+     "aliases": [
+      "Key Programming Interface Table"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://uefi.org/specs/ACPI/6.6/05_ACPI_Software_Programming_Model.html",
+     "path": "",
+     "why": "Spec tables 5.5/5.6 list every defined and reserved description header signature"
+    },
+    {
+     "kind": "url",
+     "ref": "https://uefi.org/acpi",
+     "path": "",
+     "why": "UEFI Forum index of reserved ACPI table signatures with links to their specs"
+    },
+    {
+     "kind": "github",
+     "ref": "tianocore/edk2",
+     "path": "MdePkg/Include/IndustryStandard",
+     "why": "Signature defines for new tables, often ahead of kernels"
+    }
+   ]
+  },
+  {
+   "kind": "Microsoft Windows-defined tables",
+   "why": "These are specified in Microsoft hardware docs rather than the ACPI spec, so open-source OS trees parse only some of them and may not name them as table heads.",
+   "answers": [
+    {
+     "name": "WPBT",
+     "aliases": [
+      "Windows Platform Binary Table"
+     ]
+    },
+    {
+     "name": "WSMT",
+     "aliases": [
+      "Windows SMM Security Mitigations Table"
+     ]
+    },
+    {
+     "name": "WDAT",
+     "aliases": [
+      "Watchdog Action Table"
+     ]
+    },
+    {
+     "name": "WDRT",
+     "aliases": [
+      "Watchdog Resource Table"
+     ]
+    },
+    {
+     "name": "SDEV",
+     "aliases": [
+      "Secure Devices Table"
+     ]
+    },
+    {
+     "name": "FPDT",
+     "aliases": [
+      "Firmware Performance Data Table"
+     ]
+    },
+    {
+     "name": "OEM0",
+     "aliases": [
+      "OEMx"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/windows-driver-docs",
+     "path": "windows-driver-docs-pr/bringup/acpi-system-description-tables.md",
+     "why": "Microsoft's list of ACPI tables Windows uses"
+    },
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/windows-hardware/drivers/bringup/acpi-system-description-tables",
+     "path": "",
+     "why": "Same list, published"
+    }
+   ]
+  },
+  {
+   "kind": "Silicon-vendor tables (AMD, Intel)",
+   "why": "These tables are defined in GPU, audio or memory-training driver code or in vendor documents, not in ACPICA's actbl headers, so a header-driven harvest misses them.",
+   "answers": [
+    {
+     "name": "CRAT",
+     "aliases": [
+      "Component Resource Affinity Table"
+     ]
+    },
+    {
+     "name": "CDIT",
+     "aliases": [
+      "Component Locality Distance Information Table"
+     ]
+    },
+    {
+     "name": "VFCT",
+     "aliases": [
+      "Video BIOS Fetch Table"
+     ]
+    },
+    {
+     "name": "BDAT",
+     "aliases": [
+      "BIOS Data ACPI Table"
+     ]
+    },
+    {
+     "name": "NHLT",
+     "aliases": [
+      "Non-HDAudio Link Table"
+     ]
+    },
+    {
+     "name": "LPIT",
+     "aliases": [
+      "Low Power Idle Table"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "drivers/gpu/drm/amd/amdkfd/kfd_crat.h",
+     "why": "Defines CRAT and CDIT"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "drivers/gpu/drm/amd/amdgpu/amdgpu_bios.c",
+     "why": "Reads VFCT"
+    },
+    {
+     "kind": "github",
+     "ref": "coreboot/coreboot",
+     "path": "src/include/acpi/acpi.h",
+     "why": "Firmware-side signature list including vendor tables"
+    }
+   ]
+  },
+  {
+   "kind": "Legacy and deprecated spec tables",
+   "why": "Current code drops or ignores tables from ACPI 1.0 to 3.0 that later revisions removed or left only as reserved signatures, so a harvest of current trees under-lists them.",
+   "answers": [
+    {
+     "name": "PSDT",
+     "aliases": [
+      "Persistent System Description Table"
+     ]
+    },
+    {
+     "name": "SBST",
+     "aliases": [
+      "Smart Battery Specification Table"
+     ]
+    },
+    {
+     "name": "ETDT",
+     "aliases": [
+      "Event Timer Description Table"
+     ]
+    },
+    {
+     "name": "DBGP",
+     "aliases": [
+      "Debug Port Table"
+     ]
+    },
+    {
+     "name": "TCPA",
+     "aliases": [
+      "Trusted Computing Platform Alliance Capabilities Table"
+     ]
+    },
+    {
+     "name": "SPMI",
+     "aliases": [
+      "Server Platform Management Interface Table"
+     ]
+    },
+    {
+     "name": "ASF!",
+     "aliases": [
+      "ASF",
+      "Alert Standard Format Table"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://uefi.org/specs/ACPI/6.6/05_ACPI_Software_Programming_Model.html",
+     "path": "",
+     "why": "Reserved signature table keeps the deprecated names"
+    },
+    {
+     "kind": "url",
+     "ref": "https://uefi.org/acpi",
+     "path": "",
+     "why": "Links to DBGP, SPMI, TCPA and ASF! specs"
+    }
+   ]
+  },
+  {
+   "kind": "Virtualization and hypervisor tables",
+   "why": "These come from Xen, virtio or Arm hypervisor specs and are used only by guest code paths that are scattered outside the main ACPI table headers.",
+   "answers": [
+    {
+     "name": "XENV",
+     "aliases": [
+      "Xen Environment Table"
+     ]
+    },
+    {
+     "name": "STAO",
+     "aliases": [
+      "Status Override Table"
+     ]
+    },
+    {
+     "name": "VIOT",
+     "aliases": [
+      "Virtual I/O Translation Table"
+     ]
+    },
+    {
+     "name": "SDEI",
+     "aliases": [
+      "Software Delegated Exception Interface Table"
+     ]
+    },
+    {
+     "name": "PDTT",
+     "aliases": [
+      "Platform Debug Trigger Table"
+     ]
+    },
+    {
+     "name": "NBFT",
+     "aliases": [
+      "NVMe-oF Boot Firmware Table"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://uefi.org/acpi",
+     "path": "",
+     "why": "Lists XENV, STAO, VIOT, SDEI, PDTT and NBFT with their spec owners"
+    },
+    {
+     "kind": "github",
+     "ref": "tianocore/edk2",
+     "path": "MdePkg/Include/IndustryStandard",
+     "why": "Headers for these third-party tables"
+    }
+   ]
+  },
+  {
+   "kind": "BIOS-vendor proprietary tables",
+   "why": "AMI and other BIOS vendors publish these signatures in shipped firmware, but no spec or kernel header defines them, so only firmware dumps or firmware-side code list them.",
+   "answers": [
+    {
+     "name": "FIDT",
+     "aliases": [
+      "Firmware ID Table"
+     ]
+    },
+    {
+     "name": "OEMB",
+     "aliases": [
+      "AMI OEM table"
+     ]
+    },
+    {
+     "name": "AAFT",
+     "aliases": [
+      "AMI ACPI Firmware Table"
+     ]
+    },
+    {
+     "name": "SLIC",
+     "aliases": [
+      "Software Licensing Description Table"
+     ]
+    },
+    {
+     "name": "MSDM",
+     "aliases": [
+      "Microsoft Data Management table"
+     ]
+    },
+    {
+     "name": "UEFI",
+     "aliases": [
+      "UEFI ACPI Data Table"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "coreboot/coreboot",
+     "path": "src/include/acpi/acpi.h",
+     "why": "Signature list includes vendor tables"
+    },
+    {
+     "kind": "url",
+     "ref": "https://uefi.org/acpi",
+     "path": "",
+     "why": "Reserved signatures incl. UEFI, MSDM, SLIC"
+    }
+   ]
+  }
+ ]
+}

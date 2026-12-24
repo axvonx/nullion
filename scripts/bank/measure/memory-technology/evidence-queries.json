@@ -576,5 +576,1269 @@
    "at45db",
    "flash"
   ]
+ ],
+ "DDR6 SDRAM": [
+  [
+   "ddr6",
+   null
+  ]
+ ],
+ "AGP Inline Memory Module": [
+  [
+   "agp inline memory module",
+   null
+  ],
+  [
+   "aimm",
+   "agp"
+  ]
+ ],
+ "UniDIMM": [
+  [
+   "unidimm",
+   null
+  ]
+ ],
+ "UltraRAM": [
+  [
+   "ultraram",
+   null
+  ]
+ ],
+ "Trace cache": [
+  [
+   "trace cache",
+   null
+  ],
+  [
+   "execution trace cache",
+   null
+  ]
+ ],
+ "DIMM": [
+  [
+   "dimm",
+   null
+  ],
+  [
+   "udimm",
+   null
+  ],
+  [
+   "unbuffered dimm",
+   null
+  ]
+ ],
+ "PSRAM": [
+  [
+   "psram",
+   null
+  ],
+  [
+   "pseudo-sram",
+   null
+  ],
+  [
+   "pseudo sram",
+   null
+  ]
+ ],
+ "Mask ROM": [
+  [
+   "mask rom",
+   null
+  ],
+  [
+   "masked rom",
+   null
+  ],
+  [
+   "mrom",
+   "rom"
+  ]
+ ],
+ "Serial Port Memory Technology": [
+  [
+   "serial port memory technology",
+   null
+  ],
+  [
+   "spmt",
+   "memory"
+  ]
+ ],
+ "Diode matrix ROM": [
+  [
+   "diode matrix rom",
+   null
+  ],
+  [
+   "diode matrix",
+   null
+  ]
+ ],
+ "Millipede memory": [
+  [
+   "millipede memory",
+   null
+  ],
+  [
+   "millipede",
+   "probe"
+  ]
+ ],
+ "HBM-PIM": [
+  [
+   "hbm-pim",
+   null
+  ],
+  [
+   "hbm pim",
+   null
+  ]
+ ],
+ "Rod memory": [
+  [
+   "rod memory",
+   "magnetic"
+  ]
+ ],
+ "Thin-film memory": [
+  [
+   "thin-film memory",
+   null
+  ],
+  [
+   "thin film memory",
+   null
+  ]
+ ],
+ "RLDRAM": [
+  [
+   "rldram",
+   null
+  ],
+  [
+   "reduced latency dram",
+   null
+  ]
+ ],
+ "NOMFET": [
+  [
+   "nomfet",
+   null
+  ]
+ ],
+ "Antifuse": [
+  [
+   "antifuse",
+   null
+  ],
+  [
+   "anti-fuse",
+   null
+  ]
+ ],
+ "MCDRAM": [
+  [
+   "mcdram",
+   null
+  ]
+ ],
+ "RIMM": [
+  [
+   "rimm",
+   null
+  ],
+  [
+   "rimms",
+   null
+  ]
+ ],
+ "TTRAM": [
+  [
+   "ttram",
+   null
+  ]
+ ],
+ "CAMM2": [
+  [
+   "camm2",
+   null
+  ]
+ ],
+ "Mellon optical memory": [
+  [
+   "mellon optical memory",
+   null
+  ],
+  [
+   "mellon",
+   "optical"
+  ]
+ ],
+ "MNOS": [
+  [
+   "mnos",
+   null
+  ],
+  [
+   "metal-nitride-oxide-semiconductor",
+   null
+  ],
+  [
+   "mnos",
+   "transistor"
+  ]
+ ],
+ "Flying-spot store": [
+  [
+   "flying-spot store",
+   null
+  ],
+  [
+   "flying spot store",
+   null
+  ]
+ ],
+ "Storage tube": [
+  [
+   "storage tube",
+   null
+  ],
+  [
+   "storage tubes",
+   null
+  ]
+ ],
+ "Programmable metallization cell": [
+  [
+   "programmable metallization cell",
+   null
+  ],
+  [
+   "programmable metallisation cell",
+   null
+  ],
+  [
+   "pmc",
+   "metallization"
+  ]
+ ],
+ "SONOS": [
+  [
+   "sonos",
+   "nitride"
+  ],
+  [
+   "sonos",
+   "flash"
+  ],
+  [
+   "silicon-oxide-nitride-oxide-silicon",
+   null
+  ]
+ ],
+ "Battery-backed RAM": [
+  [
+   "battery-backed ram",
+   null
+  ],
+  [
+   "battery backed ram",
+   null
+  ],
+  [
+   "battery-backed sram",
+   null
+  ]
+ ],
+ "Hybrid Memory Cube": [
+  [
+   "hybrid memory cube",
+   null
+  ],
+  [
+   "hmc",
+   "dram"
+  ]
+ ],
+ "LPDDR5X": [
+  [
+   "lpddr5x",
+   null
+  ]
+ ],
+ "EOS memory": [
+  [
+   "eos memory",
+   null
+  ]
+ ],
+ "FeFET memory": [
+  [
+   "fefet",
+   null
+  ],
+  [
+   "fefets",
+   null
+  ],
+  [
+   "ferroelectric fet",
+   null
+  ]
+ ],
+ "Read-mostly memory": [
+  [
+   "read-mostly memory",
+   null
+  ]
+ ],
+ "XDR2 DRAM": [
+  [
+   "xdr2",
+   null
+  ]
+ ],
+ "Delay-line memory": [
+  [
+   "delay-line memory",
+   null
+  ],
+  [
+   "delay line memory",
+   null
+  ],
+  [
+   "mercury delay line",
+   null
+  ]
+ ],
+ "HyperCloud Memory": [
+  [
+   "hypercloud memory",
+   null
+  ],
+  [
+   "hypercloud",
+   "netlist"
+  ]
+ ],
+ "WRAM": [
+  [
+   "window ram",
+   null
+  ],
+  [
+   "wram",
+   "vram"
+  ],
+  [
+   "wram",
+   "matrox"
+  ]
+ ],
+ "Z-RAM": [
+  [
+   "z-ram",
+   "dram"
+  ],
+  [
+   "zero-capacitor ram",
+   null
+  ]
+ ],
+ "CAMM": [
+  [
+   "camm",
+   "dram"
+  ],
+  [
+   "compression attached memory module",
+   null
+  ]
+ ],
+ "Multi-level cell": [
+  [
+   "multi-level cell",
+   null
+  ],
+  [
+   "mlc",
+   "nand"
+  ],
+  [
+   "multi level cell",
+   null
+  ]
+ ],
+ "Memistor": [
+  [
+   "memistor",
+   null
+  ]
+ ],
+ "GDDR7 SDRAM": [
+  [
+   "gddr7",
+   null
+  ]
+ ],
+ "LRDIMM": [
+  [
+   "lrdimm",
+   null
+  ],
+  [
+   "load-reduced dimm",
+   null
+  ],
+  [
+   "load reduced dimm",
+   null
+  ]
+ ],
+ "ECRAM": [
+  [
+   "ecram",
+   null
+  ],
+  [
+   "electrochemical ram",
+   null
+  ],
+  [
+   "electrochemical random-access memory",
+   null
+  ]
+ ],
+ "SIPP": [
+  [
+   "single in-line pin package",
+   null
+  ],
+  [
+   "sipp",
+   "memory"
+  ]
+ ],
+ "Ferroelectric flash memory": [
+  [
+   "ferroelectric flash memory",
+   null
+  ],
+  [
+   "ferroelectric flash",
+   null
+  ]
+ ],
+ "Fully Buffered DIMM": [
+  [
+   "fb-dimm",
+   null
+  ],
+  [
+   "fbdimm",
+   null
+  ],
+  [
+   "fully buffered dimm",
+   null
+  ]
+ ],
+ "FCRAM": [
+  [
+   "fcram",
+   null
+  ],
+  [
+   "fast cycle ram",
+   null
+  ]
+ ],
+ "BEDO DRAM": [
+  [
+   "bedo dram",
+   null
+  ],
+  [
+   "bedo ram",
+   null
+  ],
+  [
+   "burst edo",
+   null
+  ]
+ ],
+ "Memtransistor": [
+  [
+   "memtransistor",
+   null
+  ],
+  [
+   "memtransistors",
+   null
+  ]
+ ],
+ "GDDR3 SDRAM": [
+  [
+   "gddr3",
+   null
+  ]
+ ],
+ "MDRAM": [
+  [
+   "multibank dram",
+   null
+  ],
+  [
+   "mdram",
+   "dram"
+  ],
+  [
+   "mdram",
+   "multibank"
+  ]
+ ],
+ "CBRAM": [
+  [
+   "cbram",
+   null
+  ],
+  [
+   "conductive-bridging ram",
+   null
+  ],
+  [
+   "conductive bridge ram",
+   null
+  ]
+ ],
+ "T-RAM": [
+  [
+   "t-ram",
+   "thyristor"
+  ],
+  [
+   "thyristor ram",
+   null
+  ],
+  [
+   "thyristor-ram",
+   null
+  ]
+ ],
+ "Plated-wire memory": [
+  [
+   "plated-wire memory",
+   null
+  ],
+  [
+   "plated wire memory",
+   null
+  ]
+ ],
+ "Triple-level cell (TLC)": [
+  [
+   "triple-level cell",
+   null
+  ],
+  [
+   "tlc",
+   "nand"
+  ],
+  [
+   "triple level cell",
+   null
+  ]
+ ],
+ "Content-addressable memory": [
+  [
+   "content-addressable memory",
+   null
+  ],
+  [
+   "content addressable memory",
+   null
+  ],
+  [
+   "cam",
+   "lookup"
+  ]
+ ],
+ "Racetrack memory": [
+  [
+   "racetrack memory",
+   null
+  ],
+  [
+   "domain-wall memory",
+   null
+  ],
+  [
+   "domain wall memory",
+   null
+  ]
+ ],
+ "RDRAM": [
+  [
+   "rdram",
+   null
+  ],
+  [
+   "rambus dram",
+   null
+  ],
+  [
+   "rambus",
+   "memory"
+  ]
+ ],
+ "3D NAND": [
+  [
+   "3d nand",
+   null
+  ]
+ ],
+ "A-RAM": [
+  [
+   "a-ram",
+   "dram"
+  ],
+  [
+   "aram",
+   "dram"
+  ]
+ ],
+ "SIMM": [
+  [
+   "simm",
+   null
+  ],
+  [
+   "single in-line memory module",
+   null
+  ],
+  [
+   "30-pin simm",
+   null
+  ]
+ ],
+ "Ferroelectric tunnel junction": [
+  [
+   "ferroelectric tunnel junction",
+   null
+  ],
+  [
+   "ferroelectric tunnel junctions",
+   null
+  ],
+  [
+   "ftj",
+   "ferroelectric"
+  ]
+ ],
+ "HBM2E": [
+  [
+   "hbm2e",
+   null
+  ]
+ ],
+ "Dimond ring": [
+  [
+   "dimond ring",
+   null
+  ]
+ ],
+ "Magnetostrictive delay line": [
+  [
+   "magnetostrictive delay line",
+   null
+  ],
+  [
+   "magnetostrictive delay-line",
+   null
+  ]
+ ],
+ "eDRAM": [
+  [
+   "edram",
+   null
+  ],
+  [
+   "embedded dram",
+   null
+  ]
+ ],
+ "3D-RAM": [
+  [
+   "3d-ram",
+   "dram"
+  ],
+  [
+   "3d ram",
+   "mitsubishi"
+  ]
+ ],
+ "Diode matrix": [
+  [
+   "diode matrix",
+   null
+  ]
+ ],
+ "QDR SRAM": [
+  [
+   "qdr sram",
+   null
+  ],
+  [
+   "quad data rate sram",
+   null
+  ],
+  [
+   "qdr-ii",
+   null
+  ]
+ ],
+ "SGRAM": [
+  [
+   "sgram",
+   null
+  ],
+  [
+   "synchronous graphics ram",
+   null
+  ]
+ ],
+ "Charge trap flash": [
+  [
+   "charge trap flash",
+   null
+  ],
+  [
+   "charge-trap flash",
+   null
+  ],
+  [
+   "ctf",
+   "flash"
+  ]
+ ],
+ "HBM4": [
+  [
+   "hbm4",
+   null
+  ]
+ ],
+ "Cached DRAM": [
+  [
+   "cached dram",
+   null
+  ],
+  [
+   "cdram",
+   "dram"
+  ]
+ ],
+ "HBM3E": [
+  [
+   "hbm3e",
+   null
+  ]
+ ],
+ "Polyfuse": [
+  [
+   "polyfuse",
+   "otp"
+  ],
+  [
+   "polyfuse",
+   "rom"
+  ]
+ ],
+ "Floating-gate transistor": [
+  [
+   "floating gate",
+   null
+  ],
+  [
+   "floating-gate transistor",
+   null
+  ],
+  [
+   "fgmos",
+   null
+  ]
+ ],
+ "1T-SRAM": [
+  [
+   "1t-sram",
+   null
+  ],
+  [
+   "1t sram",
+   null
+  ]
+ ],
+ "EAROM": [
+  [
+   "earom",
+   null
+  ],
+  [
+   "electrically alterable rom",
+   null
+  ]
+ ],
+ "nvSRAM": [
+  [
+   "nvsram",
+   null
+  ]
+ ],
+ "Redundant array of independent memory": [
+  [
+   "redundant array of independent memory",
+   null
+  ],
+  [
+   "raim",
+   "memory"
+  ]
+ ],
+ "SO-DIMM": [
+  [
+   "so-dimm",
+   null
+  ],
+  [
+   "sodimm",
+   null
+  ],
+  [
+   "so-dimms",
+   null
+  ]
+ ],
+ "FJG RAM": [
+  [
+   "fjg ram",
+   null
+  ],
+  [
+   "floating junction gate ram",
+   null
+  ]
+ ],
+ "GDDR6X": [
+  [
+   "gddr6x",
+   null
+  ]
+ ],
+ "GDDR2": [
+  [
+   "gddr2",
+   null
+  ]
+ ],
+ "SLDRAM": [
+  [
+   "sldram",
+   null
+  ],
+  [
+   "synclink dram",
+   null
+  ],
+  [
+   "synclink",
+   null
+  ]
+ ],
+ "memristor": [
+  [
+   "memristor",
+   null
+  ],
+  [
+   "memristors",
+   null
+  ],
+  [
+   "memristive memory",
+   null
+  ]
+ ],
+ "MRDIMM": [
+  [
+   "mrdimm",
+   null
+  ],
+  [
+   "multiplexed rank dimm",
+   null
+  ],
+  [
+   "mcr dimm",
+   null
+  ]
+ ],
+ "Scratchpad memory": [
+  [
+   "scratchpad memory",
+   null
+  ],
+  [
+   "scratch-pad memory",
+   null
+  ],
+  [
+   "scratchpad ram",
+   null
+  ]
+ ],
+ "Regenerative capacitor memory": [
+  [
+   "regenerative capacitor memory",
+   null
+  ]
+ ],
+ "Computational RAM": [
+  [
+   "computational ram",
+   null
+  ],
+  [
+   "computational random access memory",
+   null
+  ]
+ ],
+ "Single-level cell (SLC)": [
+  [
+   "single-level cell",
+   null
+  ],
+  [
+   "slc",
+   "nand"
+  ],
+  [
+   "single level cell",
+   null
+  ]
+ ],
+ "Transfluxor": [
+  [
+   "transfluxor",
+   null
+  ],
+  [
+   "transfluxors",
+   null
+  ]
+ ],
+ "XDR DRAM": [
+  [
+   "xdr dram",
+   null
+  ],
+  [
+   "xdr",
+   "rambus"
+  ],
+  [
+   "xdr ram",
+   null
+  ]
+ ],
+ "Selectron tube": [
+  [
+   "selectron tube",
+   null
+  ],
+  [
+   "selectron",
+   null
+  ]
+ ],
+ "Penta-level cell (PLC)": [
+  [
+   "penta-level cell",
+   null
+  ],
+  [
+   "plc",
+   "nand"
+  ],
+  [
+   "penta level cell",
+   null
+  ]
+ ],
+ "Quad-level cell (QLC)": [
+  [
+   "quad-level cell",
+   null
+  ],
+  [
+   "qlc",
+   "nand"
+  ],
+  [
+   "quad level cell",
+   null
+  ]
+ ],
+ "FAMOS": [
+  [
+   "famos",
+   null
+  ],
+  [
+   "floating-gate avalanche mos",
+   null
+  ]
+ ],
+ "EDO DRAM": [
+  [
+   "edo dram",
+   null
+  ],
+  [
+   "edo ram",
+   null
+  ],
+  [
+   "extended data out",
+   null
+  ]
+ ],
+ "Transformer ROM": [
+  [
+   "transformer rom",
+   null
+  ],
+  [
+   "transformer read-only",
+   null
+  ]
+ ],
+ "Pipelined burst SRAM": [
+  [
+   "pipelined burst sram",
+   null
+  ],
+  [
+   "pipeline burst cache",
+   null
+  ],
+  [
+   "pipelined burst cache",
+   null
+  ]
+ ],
+ "Molecular memory": [
+  [
+   "molecular memory",
+   null
+  ],
+  [
+   "molecular memories",
+   null
+  ]
+ ],
+ "Transformer read-only storage": [
+  [
+   "transformer read-only storage",
+   null
+  ],
+  [
+   "tros",
+   "transformer"
+  ]
+ ],
+ "Registered memory": [
+  [
+   "rdimm",
+   null
+  ],
+  [
+   "registered dimm",
+   null
+  ],
+  [
+   "registered memory",
+   null
+  ]
+ ],
+ "FPM DRAM": [
+  [
+   "fpm dram",
+   null
+  ],
+  [
+   "fast page mode",
+   null
+  ],
+  [
+   "fpm ram",
+   null
+  ]
+ ],
+ "Multi-port Cache DRAM": [
+  [
+   "multi-port cache dram",
+   null
+  ],
+  [
+   "multiport cache dram",
+   null
+  ]
+ ],
+ "IBM Millipede": [
+  [
+   "ibm millipede",
+   null
+  ],
+  [
+   "millipede",
+   "probe"
+  ]
+ ],
+ "Dekatron": [
+  [
+   "dekatron",
+   null
+  ],
+  [
+   "dekatrons",
+   null
+  ]
+ ],
+ "GDDR4 SDRAM": [
+  [
+   "gddr4",
+   null
+  ]
+ ],
+ "SIPP memory": [
+  [
+   "sipp memory",
+   null
+  ],
+  [
+   "sipp",
+   "simm"
+  ]
+ ],
+ "NVDIMM": [
+  [
+   "nvdimm",
+   null
+  ],
+  [
+   "nvdimms",
+   null
+  ]
+ ],
+ "STT-RAM": [
+  [
+   "stt-mram",
+   null
+  ],
+  [
+   "stt-ram",
+   null
+  ],
+  [
+   "spin-transfer torque",
+   null
+  ],
+  [
+   "stt mram",
+   null
+  ]
+ ],
+ "NRAM": [
+  [
+   "nano-ram",
+   null
+  ],
+  [
+   "nram",
+   "nanotube"
+  ],
+  [
+   "nanotube ram",
+   null
+  ]
+ ],
+ "Twistor memory": [
+  [
+   "twistor memory",
+   null
+  ],
+  [
+   "twistor",
+   null
+  ]
+ ],
+ "Wide I/O": [
+  [
+   "wide i/o",
+   "dram"
+  ],
+  [
+   "wide io",
+   "dram"
+  ],
+  [
+   "wide-io",
+   null
+  ]
+ ],
+ "SOT-MRAM": [
+  [
+   "sot-mram",
+   null
+  ],
+  [
+   "spin-orbit torque mram",
+   null
+  ],
+  [
+   "sot mram",
+   null
+  ]
+ ],
+ "ZBT SRAM": [
+  [
+   "zbt sram",
+   null
+  ],
+  [
+   "zero bus turnaround",
+   null
+  ],
+  [
+   "zbt",
+   "sram"
+  ]
+ ],
+ "Dual-port RAM": [
+  [
+   "dual-port ram",
+   null
+  ],
+  [
+   "dual port ram",
+   null
+  ],
+  [
+   "dpram",
+   null
+  ]
  ]
 }

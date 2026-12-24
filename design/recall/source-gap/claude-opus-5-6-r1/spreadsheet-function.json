@@ -1,0 +1,509 @@
+{
+ "cid": "spreadsheet-function",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Google Sheets-only functions",
+   "why": "Apache POI implements the Excel file format's functions, so Google's own web, array and parsing functions never appear in its source tree.",
+   "answers": [
+    {
+     "name": "IMPORTXML",
+     "aliases": [
+      "IMPORT XML"
+     ]
+    },
+    {
+     "name": "IMPORTHTML",
+     "aliases": [
+      "IMPORT HTML"
+     ]
+    },
+    {
+     "name": "IMPORTFEED",
+     "aliases": [
+      "IMPORT FEED"
+     ]
+    },
+    {
+     "name": "IMPORTDATA",
+     "aliases": [
+      "IMPORT DATA"
+     ]
+    },
+    {
+     "name": "ARRAYFORMULA",
+     "aliases": [
+      "ARRAY FORMULA"
+     ]
+    },
+    {
+     "name": "SPARKLINE",
+     "aliases": []
+    },
+    {
+     "name": "GOOGLETRANSLATE",
+     "aliases": [
+      "GOOGLE TRANSLATE"
+     ]
+    },
+    {
+     "name": "DETECTLANGUAGE",
+     "aliases": [
+      "DETECT LANGUAGE"
+     ]
+    },
+    {
+     "name": "SORTN",
+     "aliases": []
+    },
+    {
+     "name": "ISEMAIL",
+     "aliases": [
+      "IS EMAIL"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://support.google.com/docs/table/25273?hl=en",
+     "path": "",
+     "why": "Google's full Sheets function list"
+    }
+   ]
+  },
+  {
+   "kind": "Excel dynamic array, lambda helper and text-splitting functions",
+   "why": "These arrived in Microsoft 365 from about 2020 on, and POI has one class per implemented function with little coverage of the new ones.",
+   "answers": [
+    {
+     "name": "BYROW",
+     "aliases": [
+      "BY ROW"
+     ]
+    },
+    {
+     "name": "MAKEARRAY",
+     "aliases": [
+      "MAKE ARRAY"
+     ]
+    },
+    {
+     "name": "SCAN",
+     "aliases": []
+    },
+    {
+     "name": "VSTACK",
+     "aliases": [
+      "V STACK"
+     ]
+    },
+    {
+     "name": "TOCOL",
+     "aliases": [
+      "TO COL"
+     ]
+    },
+    {
+     "name": "WRAPROWS",
+     "aliases": [
+      "WRAP ROWS"
+     ]
+    },
+    {
+     "name": "CHOOSECOLS",
+     "aliases": [
+      "CHOOSE COLS"
+     ]
+    },
+    {
+     "name": "TEXTSPLIT",
+     "aliases": [
+      "TEXT SPLIT"
+     ]
+    },
+    {
+     "name": "GROUPBY",
+     "aliases": [
+      "GROUP BY"
+     ]
+    },
+    {
+     "name": "PIVOTBY",
+     "aliases": [
+      "PIVOT BY"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://support.microsoft.com/en-us/office/excel-functions-alphabetical-b3944572-255d-4efb-bb96-c6d90033e188",
+     "path": "",
+     "why": "Microsoft's A-Z function list"
+    },
+    {
+     "kind": "github",
+     "ref": "jmcnamara/XlsxWriter",
+     "path": "xlsxwriter/worksheet.py",
+     "why": "Regex list of future and dynamic functions"
+    }
+   ]
+  },
+  {
+   "kind": "LibreOffice Calc-only functions",
+   "why": "POI targets Excel files, so functions that only Calc ships have no class there.",
+   "answers": [
+    {
+     "name": "EASTERSUNDAY",
+     "aliases": [
+      "EASTER SUNDAY"
+     ]
+    },
+    {
+     "name": "ROT13",
+     "aliases": [
+      "ROT 13"
+     ]
+    },
+    {
+     "name": "CURRENT",
+     "aliases": []
+    },
+    {
+     "name": "STYLE",
+     "aliases": []
+    },
+    {
+     "name": "WEEKSINYEAR",
+     "aliases": [
+      "WEEKS IN YEAR"
+     ]
+    },
+    {
+     "name": "DAYSINMONTH",
+     "aliases": [
+      "DAYS IN MONTH"
+     ]
+    },
+    {
+     "name": "ISLEAPYEAR",
+     "aliases": [
+      "IS LEAP YEAR"
+     ]
+    },
+    {
+     "name": "RAWSUBTRACT",
+     "aliases": [
+      "RAW SUBTRACT"
+     ]
+    },
+    {
+     "name": "COLOR",
+     "aliases": []
+    },
+    {
+     "name": "GAUSS",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "LibreOffice/core",
+     "path": "formula/inc/core_resource.hrc",
+     "why": "Calc's core function name table"
+    },
+    {
+     "kind": "github",
+     "ref": "LibreOffice/core",
+     "path": "scaddins/inc/strings.hrc",
+     "why": "Names of bundled date and analysis functions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://wiki.documentfoundation.org/Documentation/Calc_Functions",
+     "path": "",
+     "why": "Calc function index"
+    }
+   ]
+  },
+  {
+   "kind": "Excel 2010 and 2013 dotted statistical functions",
+   "why": "POI's function classes mostly cover older names, and dotted names cannot be Java class file names, so a file listing loses them.",
+   "answers": [
+    {
+     "name": "CHISQ.DIST.RT",
+     "aliases": [
+      "CHISQDISTRT"
+     ]
+    },
+    {
+     "name": "BETA.INV",
+     "aliases": [
+      "BETAINV"
+     ]
+    },
+    {
+     "name": "CONFIDENCE.T",
+     "aliases": [
+      "CONFIDENCET"
+     ]
+    },
+    {
+     "name": "BINOM.DIST.RANGE",
+     "aliases": [
+      "BINOMDISTRANGE"
+     ]
+    },
+    {
+     "name": "NEGBINOM.DIST",
+     "aliases": [
+      "NEGBINOMDIST"
+     ]
+    },
+    {
+     "name": "HYPGEOM.DIST",
+     "aliases": [
+      "HYPGEOMDIST"
+     ]
+    },
+    {
+     "name": "WEIBULL.DIST",
+     "aliases": [
+      "WEIBULLDIST"
+     ]
+    },
+    {
+     "name": "SKEW.P",
+     "aliases": [
+      "SKEWP"
+     ]
+    },
+    {
+     "name": "F.INV.RT",
+     "aliases": [
+      "FINVRT"
+     ]
+    },
+    {
+     "name": "GAMMALN.PRECISE",
+     "aliases": [
+      "GAMMALNPRECISE"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://support.microsoft.com/en-us/office/statistical-functions-reference-624dac86-a375-4435-bc25-76d659719ffd",
+     "path": "",
+     "why": "Microsoft's statistical function list"
+    },
+    {
+     "kind": "github",
+     "ref": "jmcnamara/XlsxWriter",
+     "path": "xlsxwriter/worksheet.py",
+     "why": "Lists post-2007 dotted functions"
+    }
+   ]
+  },
+  {
+   "kind": "Bond, security and depreciation functions",
+   "why": "POI's source tree implements only a small part of Excel's financial set, so the specialist securities functions have no file to list.",
+   "answers": [
+    {
+     "name": "ACCRINT",
+     "aliases": []
+    },
+    {
+     "name": "COUPDAYBS",
+     "aliases": []
+    },
+    {
+     "name": "COUPNUM",
+     "aliases": []
+    },
+    {
+     "name": "DURATION",
+     "aliases": []
+    },
+    {
+     "name": "MDURATION",
+     "aliases": []
+    },
+    {
+     "name": "ODDFPRICE",
+     "aliases": []
+    },
+    {
+     "name": "TBILLEQ",
+     "aliases": []
+    },
+    {
+     "name": "AMORDEGRC",
+     "aliases": []
+    },
+    {
+     "name": "PRICEMAT",
+     "aliases": []
+    },
+    {
+     "name": "YIELDDISC",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://support.microsoft.com/en-us/office/financial-functions-reference-5658d81e-6035-4f24-89c1-fbf124c2b1d8",
+     "path": "",
+     "why": "Microsoft's financial function list"
+    },
+    {
+     "kind": "github",
+     "ref": "LibreOffice/core",
+     "path": "scaddins/inc/strings.hrc",
+     "why": "Calc's bundled analysis functions"
+    }
+   ]
+  },
+  {
+   "kind": "Cube, web, external data and AI functions",
+   "why": "They need a live server, service or data model, so an offline file library like POI does not implement them.",
+   "answers": [
+    {
+     "name": "CUBEVALUE",
+     "aliases": [
+      "CUBE VALUE"
+     ]
+    },
+    {
+     "name": "CUBEMEMBER",
+     "aliases": [
+      "CUBE MEMBER"
+     ]
+    },
+    {
+     "name": "CUBESET",
+     "aliases": [
+      "CUBE SET"
+     ]
+    },
+    {
+     "name": "CUBERANKEDMEMBER",
+     "aliases": [
+      "CUBE RANKED MEMBER"
+     ]
+    },
+    {
+     "name": "WEBSERVICE",
+     "aliases": [
+      "WEB SERVICE"
+     ]
+    },
+    {
+     "name": "FILTERXML",
+     "aliases": [
+      "FILTER XML"
+     ]
+    },
+    {
+     "name": "ENCODEURL",
+     "aliases": [
+      "ENCODE URL"
+     ]
+    },
+    {
+     "name": "STOCKHISTORY",
+     "aliases": [
+      "STOCK HISTORY"
+     ]
+    },
+    {
+     "name": "RTD",
+     "aliases": []
+    },
+    {
+     "name": "COPILOT",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://support.microsoft.com/en-us/office/excel-functions-by-category-5f91f4e9-7b42-46d2-9bd1-63f26a86c0eb",
+     "path": "",
+     "why": "Has cube and web categories"
+    },
+    {
+     "kind": "url",
+     "ref": "https://support.microsoft.com/en-us/office/excel-functions-alphabetical-b3944572-255d-4efb-bb96-c6d90033e188",
+     "path": "",
+     "why": "Microsoft's A-Z function list"
+    }
+   ]
+  },
+  {
+   "kind": "Double-byte, Thai and other regional text functions",
+   "why": "They serve East Asian and Thai locales, which POI's mostly Western function set and an English wiki category pass over.",
+   "answers": [
+    {
+     "name": "BAHTTEXT",
+     "aliases": [
+      "BAHT TEXT"
+     ]
+    },
+    {
+     "name": "PHONETIC",
+     "aliases": []
+    },
+    {
+     "name": "LENB",
+     "aliases": []
+    },
+    {
+     "name": "MIDB",
+     "aliases": []
+    },
+    {
+     "name": "LEFTB",
+     "aliases": []
+    },
+    {
+     "name": "FINDB",
+     "aliases": []
+    },
+    {
+     "name": "REPLACEB",
+     "aliases": []
+    },
+    {
+     "name": "DBCS",
+     "aliases": [
+      "JIS"
+     ]
+    },
+    {
+     "name": "ASC",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://support.microsoft.com/en-us/office/text-functions-reference-cccd86ad-547d-4ea9-a065-7bb697c2a56e",
+     "path": "",
+     "why": "Microsoft's text function list"
+    },
+    {
+     "kind": "github",
+     "ref": "LibreOffice/core",
+     "path": "formula/inc/core_resource.hrc",
+     "why": "Calc's names for the byte variants"
+    }
+   ]
+  }
+ ]
+}

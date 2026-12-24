@@ -1,4 +1,12 @@
 {
+ "A* parsing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called A star parsing, A* chart parsing, A-star parsing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "ALL(*)": [
   {
    "source": "https://dev.to/stereobooster/an-overview-of-parsing-algorithms-3lo2",
@@ -31,6 +39,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Bounded right context parsing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BRC, BRC parsing, bounded-right-context",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Bounded-context parser": [
   {
    "source": "https://en.wikipedia.org/wiki/Bottom-up_parsing",
@@ -47,6 +63,14 @@
    "when": "2026-12-07"
   }
  ],
+ "CYK algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Viterbi parser",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Canonical LR(1) parser": [
   {
    "source": "https://dev.to/stereobooster/an-overview-of-parsing-algorithms-3lo2",
@@ -55,12 +79,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Covington's algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Covington algorithm, Covington parsing, Covington's dependency parsing algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Data-oriented parsing": [
   {
    "source": "https://en.wikipedia.org/wiki/Data-oriented_parsing",
    "text": "Data-oriented parsing",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Eisner's algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Eisner algorithm, Eisner parsing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "GLL": [
@@ -117,6 +157,14 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "LALR (look-ahead LR)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Parser_combinator",
+   "text": "Look-ahead",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "LALR parser": [
@@ -191,6 +239,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Lane tracing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called lane table algorithm, lane-tracing algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Lang's algorithm": [
   {
    "source": "model memory",
@@ -227,6 +283,28 @@
    "when": "2026-12-21"
   }
  ],
+ "Monadic parsing": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Parser_combinator",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called monadic parser combinators",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "NQLALR": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called NQLALR(1), not quite LALR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "PEG (parsing expression grammar)": [
   {
    "source": "https://en.wikipedia.org/wiki/Template:Parsers",
@@ -245,6 +323,28 @@
    "text": "PEG",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Parser_combinator",
+   "text": "PEG",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Parser combinator": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Parser_combinator",
+   "text": "Combinator",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Parsing with zippers": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PwZ, zipper parsing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Predictive parser": [
@@ -253,6 +353,14 @@
    "text": "Predictive parser",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "RIGLR": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called reduction incorporated GLR, reduction incorporated generalized LR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "RNGLR": [
@@ -277,6 +385,14 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "SRNGLR": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called scannerless right nulled GLR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Sakai's algorithm": [
@@ -323,6 +439,54 @@
    "when": "2026-12-06"
   }
  ],
+ "Stolcke's algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Earley-Stolcke, Stolcke parser, probabilistic Earley, probabilistic Earley parser",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "arc-eager parsing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Nivre arc-eager, Nivre's algorithm, arc-eager",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "arc-hybrid parsing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called arc-hybrid, arc-hybrid transition system",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "arc-standard parsing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called arc-standard, arc-standard transition system",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "chart parser": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called best-first parsing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "easy-first parsing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called easy-first, easy-first dependency parsing, easy-first non-directional parsing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "head-corner parsing": [
   {
    "source": "model memory",
@@ -361,6 +525,20 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "simple LR parser": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SLR k",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Parser_combinator",
+   "text": "LR Simple",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "weak precedence parsing": [

@@ -21,6 +21,54 @@
    "when": "2026-12-07"
   }
  ],
+ "AT UIKIT": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "AT UIKIT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "AWS Cloudscape Design System": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "AWS Cloudscape Design System",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Adjust Atlas": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Adjust Atlas",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Adobe Spectrum": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Adobe Spectrum",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Alpine AJAX": [
+  {
+   "source": "https://htmx.org/essays/alternatives/",
+   "text": "Alpine AJAX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Amplify UI": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Amplify UI",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Analog": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_JavaScript-based_web_frameworks",
@@ -35,6 +83,20 @@
    "when": "2026-12-06"
   }
  ],
+ "Ant Design Vue": [
+  {
+   "source": "github:vuejs/awesome-vue README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ant-design-vue",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Apache Royale": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_JavaScript-based_web_frameworks",
@@ -43,12 +105,122 @@
    "when": "2026-12-06"
   }
  ],
+ "Appear Here Styleguide": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Appear Here Styleguide",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Arco Design": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "ByteDance Arco Design",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Arena by Dravensoft": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Arena by Dravensoft",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Artsy Palette": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Artsy Palette",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Astro UXDS": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Astro UXDS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Atlassian Design System": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Atlassian Design System",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Aurelia": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Aurora (Government of Canada)": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Aurora (Government of Canada)",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "AutoGuru Overdrive": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "AutoGuru Overdrive",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BBC GEL (Global Experience Language)": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "BBC GEL (Global Experience Language)",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Backpack": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Backpack (Skyscanner)",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Base Web": [
+  {
+   "source": "github:alexpate/awesome-design-systems README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Base UI, baseui",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Basis Design System": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Basis Design System",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bento DS": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Bento DS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Blaze": [
@@ -81,6 +253,90 @@
    "when": "2026-12-21"
   }
  ],
+ "Bold": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Bold (Bridge Design System)",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bolt Design System": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Bolt Design System",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bootstrap Italia": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Italia Design System",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BootstrapVue": [
+  {
+   "source": "github:vuejs/awesome-vue README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Bootstrap-Vue",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Braid Design System": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Braid Design System",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Buefy": [
+  {
+   "source": "github:vuejs/awesome-vue README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Buildit Gravity": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Buildit Gravity",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BuzzFeed Solid": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "BuzzFeed Solid",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Buzzvil Design System": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Buzzvil Design System",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Cappuccino": [
   {
    "source": "model memory",
@@ -89,12 +345,94 @@
    "when": "2026-12-21"
   }
  ],
+ "Cedar": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Cedar",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Clarity": [
+  {
+   "source": "github:alexpate/awesome-design-systems README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Clarity Design System, VMware Clarity",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Closure Library": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_JavaScript-based_web_frameworks",
    "text": "Closure",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Co-op Experience Library": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Co-op Experience Library",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Coinbase Design System": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Coinbase Design System",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DHIS2 UI": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "DHIS2 UI",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Datastar": [
+  {
+   "source": "url:https://htmx.org/essays/alternatives/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Data-Star",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://htmx.org/essays/alternatives/",
+   "text": "Datastar",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Decentraland UI": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Decentraland UI",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Duet Design System": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Duet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Echo": [
@@ -111,6 +449,28 @@
    "text": "Eclipse Scout",
    "via": "authority-finds.py (frontend-ui-library.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Elastic UI Framework": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Elastic UI Framework",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Element UI": [
+  {
+   "source": "github:vuejs/awesome-vue README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ElementUI, element-ui",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Elm": [
@@ -141,12 +501,64 @@
    "when": "2026-12-06"
   }
  ],
+ "Evergreen": [
+  {
+   "source": "github:brillout/awesome-react-components README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Evergreen UI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Evergreen",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Expanz": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_rich_web_application_frameworks",
    "text": "expanz",
    "via": "authority-finds.py (frontend-ui-library.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Finland Toolbox": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Finland Toolbox",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Firefox Acorn Design System": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Firefox Acorn Design System",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Fleet": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "City of Boston Fleet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Flowbite": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Flowbite Design System",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Fluent UI": [
@@ -157,6 +569,30 @@
    "when": "2026-12-21"
   }
  ],
+ "Fluid Design System": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "ENGIE Fluid Design System",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Forma 36": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Contentful Forma 36",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Foyer Design System": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Foyer Design System",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Framework7": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_rich_web_application_frameworks",
@@ -165,12 +601,52 @@
    "when": "2026-12-06"
   }
  ],
+ "Fresh": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Deno Fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FutureLearn Pattern Library": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "FutureLearn Pattern Library",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GOV.UK Design System": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "GOV.UK Design System",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GOV.UK Frontend": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GOV.UK Design System, govuk-frontend",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Glow": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_JavaScript_libraries",
    "text": "Glow",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "GoodBarber Design System": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "GoodBarber Design System",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Google Closure Library": [
@@ -195,12 +671,126 @@
    "when": "2026-12-07"
   }
  ],
+ "Grafana UI": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Grafana UI",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Grommet": [
+  {
+   "source": "github:alexpate/awesome-design-systems README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:brillout/awesome-react-components README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gympass Yoga": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Gympass Yoga",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "HashiCorp Helios": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "HashiCorp Helios",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Haus": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "haus",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Headless UI": [
+  {
+   "source": "github:brillout/awesome-react-components README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called HeadlessUI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Heroku Purple3": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Heroku Purple3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hotwire": [
+  {
+   "source": "https://htmx.org/essays/alternatives/",
+   "text": "Hotwire",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hotwire Turbo": [
+  {
+   "source": "https://htmx.org/essays/alternatives/",
+   "text": "Hotwire Turbo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "IBM Northstar": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "IBM Northstar",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Intuit Harmony": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Intuit Harmony",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Ionic": [
   {
    "source": "https://en.wikipedia.org/wiki/Ionic_%28mobile_app_framework%29",
    "text": "Open-source framework to develop hybrid mobile apps",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "JB Design System": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "JB Design System",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "JavaScriptMVC": [
@@ -225,6 +815,62 @@
    "text": "JsRender/JsViews",
    "via": "authority-finds.py (frontend-ui-library.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Just Eat Takeaway.com PIE Design System": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Just Eat Takeaway.com PIE Design System",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kaizen": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Kaizen",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "KoliBri": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "KoliBri",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kontur": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Kontur",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Korea Design System": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Korea Design System",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kumo": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Cloudflare Kumo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LeafyGreen UI": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "MongoDB Design System",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Lightbox": [
@@ -255,6 +901,46 @@
    "when": "2026-12-06"
   }
  ],
+ "MUI Base UI": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "MUI: Base UI",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Marvel Styleguide": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Marvel Styleguide",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Material UI": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Google Material Design",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Mesh Design System": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Mesh Design System",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Meta Astryx": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Meta Astryx",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Meteor": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_JavaScript-based_web_frameworks",
@@ -273,6 +959,22 @@
    "text": "Meteor",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Mineral UI": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "CA Technologies Mineral UI",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Mixpanel Design System": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Mixpanel Design System",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "MochiKit": [
@@ -303,12 +1005,112 @@
    "when": "2026-12-06"
   }
  ],
+ "Morningstar Design System": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Morningstar Design System",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "NASA Web Design System": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "NASA Web Design System",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "NG-ZORRO": [
+  {
+   "source": "github:PatrickJS/awesome-angular README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called NG Zorro, ng-zorro-antd",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "NVIDIA Elements Design System": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "NVIDIA Elements Design System",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Naive UI": [
+  {
+   "source": "github:vuejs/awesome-vue README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called NaiveUI, naive-ui",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "NationBuilder Radius": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "NationBuilder Radius",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Nomini": [
+  {
+   "source": "https://htmx.org/essays/alternatives/",
+   "text": "Nomini",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Nordhealth": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Nordhealth",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Nucleus": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "British Gas Nucleus",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Okta Odyssey Design System": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Okta Odyssey Design System",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Onsen UI": [
   {
    "source": "https://en.wikipedia.org/wiki/Onsen_UI",
    "text": "Open-source UI framework",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Ontario Design System": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Ontario Design System",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "OpenLaszlo": [
@@ -339,12 +1141,188 @@
    "when": "2026-12-06"
   }
  ],
+ "Oracle Redwood": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Oracle Redwood",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Ozone Widget Framework": [
   {
    "source": "https://en.wikipedia.org/wiki/Ozone_Widget_Framework",
    "text": "Open-source web-based framework",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Pajamas (GitLab UI)": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "GitLab Design System - Pajamas",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Paradigm": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Mail.ru Group Paradigm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PatternFly": [
+  {
+   "source": "github:alexpate/awesome-design-systems README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:web-padawan/awesome-web-components README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Pattern Fly",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Persona Design System": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Persona Design System",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pharos": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Pharos: JSTOR's Design System",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pinterest Gestalt": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Pinterest Gestalt",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pluralsight Design System": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Pluralsight Design System",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Polaris": [
+  {
+   "source": "github:alexpate/awesome-design-systems README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:web-padawan/awesome-web-components README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Shopify Polaris",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Shopify Polaris",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Porsche Design System": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Porsche Design System",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Priceline Design System": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Priceline Design System",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PrimeNG": [
+  {
+   "source": "github:PatrickJS/awesome-angular README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Prime NG",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PrimeVue": [
+  {
+   "source": "github:vuejs/awesome-vue README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Prime Vue",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Primer": [
+  {
+   "source": "github:alexpate/awesome-design-systems README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GitHub Primer, Primer CSS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Primer React": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Primer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pusher Chameleon": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Pusher Chameleon",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Quasar": [
@@ -363,6 +1341,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Rambler": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Rambler",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Raphaël": [
   {
    "source": "https://en.wikipedia.org/wiki/Rapha%C3%ABl_%28JavaScript_library%29",
@@ -371,12 +1357,146 @@
    "when": "2026-12-07"
   }
  ],
+ "Ray by WeWork": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Ray by WeWork",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "React Spectrum": [
+  {
+   "source": "github:alexpate/awesome-design-systems README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Adobe Spectrum, Spectrum",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "React-Admin": [
   {
    "source": "https://github.com/jaywcjlove/awesome-uikit",
    "text": "react-admin",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Reshaped": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Reshaped",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Rico": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called OpenRico",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ring UI": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "JetBrains Ring UI",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SAP Fundamental": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "SAP Fundamental",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sage": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Sage by Kajabi",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Salesforce Lightning Design System": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Salesforce Lightning Design System",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Scania Digital Design System": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Scania Digital Design System",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Seeds": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Seeds",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Semi Design": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Semi Design",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Semrush Intergalactic Design System": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Semrush Intergalactic Design System",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Siemens iX": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Siemens iX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Singapore Government Design System": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Singapore Government Design System",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Skeleton": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Skeleton CSS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SolidStart": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Solid Start",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "SproutCore": [
@@ -427,12 +1547,176 @@
    "when": "2026-12-07"
   }
  ],
+ "Stacks": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Stacks – Stack Overflow",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Stitches": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Strapi Design System": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Strapi Design System",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Système de design de l'État (DSFR)": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "French Government Design System",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TDesign": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Tencent TDesign",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Teambition Clarity Design": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Teambition Clarity Design",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Telefónica Mística": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Telefónica Mística",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Turbo": [
+  {
+   "source": "url:https://htmx.org/essays/alternatives/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Turbo (software)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Hotwire, Hotwire Turbo",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://htmx.org/essays/alternatives/",
+   "text": "Turbo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Twilio Paste": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Twilio Paste",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TwinSpark": [
+  {
+   "source": "https://htmx.org/essays/alternatives/",
+   "text": "TwinSpark",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "U.S. CMS.gov Design System": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "U.S. CMS.gov Design System",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "UI5 Web Components": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "SAP UI5 Web Components",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "UIkit": [
   {
    "source": "https://github.com/jaywcjlove/awesome-uikit",
    "text": "uikit",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "USWDS": [
+  {
+   "source": "github:alexpate/awesome-design-systems README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called U.S. Web Design System, US Web Design System",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Unpoly": [
+  {
+   "source": "url:https://htmx.org/essays/alternatives/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Unpoly.js",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://htmx.org/essays/alternatives/",
+   "text": "Unpoly",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Untitled UI": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Untitled UI",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "VTEX Styleguide": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "VTEX Styleguide",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Vaadin": [
@@ -453,6 +1737,50 @@
    "text": "Vaadin",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "VanJS": [
+  {
+   "source": "github:krausest/js-framework-benchmark frameworks/keyed",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Van",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Vanilla Framework": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Ubuntu Vanilla framework",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Vant": [
+  {
+   "source": "github:vuejs/awesome-vue README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Vant UI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Vue Design System": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Vue Design System",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Wakanda": [
@@ -497,6 +1825,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Welcome UI": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Welcome UI",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "West Midlands Network Design System": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "West Midlands Network Design System",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "WinJS": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_JavaScript_libraries",
@@ -513,12 +1857,76 @@
    "when": "2026-12-07"
   }
  ],
+ "Wix Style React": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Wix Style React",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Workday Canvas Kit": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Workday Canvas",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Zendesk Garden": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Zendesk Garden",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "eBay Skin": [
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "eBay Skin",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "fixi.js": [
+  {
+   "source": "https://htmx.org/essays/alternatives/",
+   "text": "fixi.js",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "htmz": [
+  {
+   "source": "https://htmx.org/essays/alternatives/",
+   "text": "htmz",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "hyperscript": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called _hyperscript",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "iUI": [
   {
    "source": "https://en.wikipedia.org/wiki/IUI_%28software%29",
    "text": "Open-source web application framework",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "intercooler.js": [
+  {
+   "source": "https://htmx.org/essays/alternatives/",
+   "text": "intercooler.js",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "jQTouch": [
@@ -559,6 +1967,14 @@
    "when": "2026-12-06"
   }
  ],
+ "petite-vue": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Petite Vue",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "qooxdoo": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_JavaScript-based_web_frameworks",
@@ -579,6 +1995,14 @@
    "text": "uiw",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "µJS": [
+  {
+   "source": "https://htmx.org/essays/alternatives/",
+   "text": "µJS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ]
 }

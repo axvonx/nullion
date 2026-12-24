@@ -1,4 +1,12 @@
 {
+ "ACPMAPS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Fermilab ACPMAPS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "ASCI Blue Mountain": [
   {
    "source": "https://en.wikipedia.org/wiki/ASCI_Blue_Mountain",
@@ -21,6 +29,14 @@
    "text": "Atlas",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "BBN TC2000": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called TC-2000, TC2000",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Blitzen": [
@@ -55,6 +71,14 @@
    "when": "2026-12-07"
   }
  ],
+ "CDC Cyber 203": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CYBER 203, Cyber 203",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "CM-1": [
   {
    "source": "model memory",
@@ -69,6 +93,50 @@
    "text": "CP-PACS",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "CPlant": [
+  {
+   "source": "url:https://www.top500.org/lists/top500/list/1999/11/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Computational Plant, Sandia CPlant",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Caltech Mark III": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Caltech/JPL Mark III, Mark III Hypercube",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Chiba City": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Argonne Chiba City, Chiba City cluster",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cm*": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Distributed_shared_memory",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CMU Cm*, Cm star",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Connection Machine": [
@@ -105,6 +173,30 @@
    "text": "CM-5/1056,",
    "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Convex C3": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Convex C3 series, Convex C3800",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Convex C4": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Convex C4 series, Convex C4600",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Convex Exemplar": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Convex SPP-1000, Exemplar, SPP-1000, SPP1000",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Cray APP": [
@@ -248,6 +340,78 @@
    "when": "2026-12-07"
   }
  ],
+ "Dawning 1000": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Dawning-1000, Shuguang 1000",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Deep Blue": [
+  {
+   "source": "wiki:Category:One-of-a-kind computers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called IBM Deep Blue",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Digital Orrery": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Elektronika SS BIS": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/History_of_computing_in_the_Soviet_Union",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Электроника СС БИС",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FACOM 230-75 APU": [
+  {
+   "source": "url:https://museum.ipsj.or.jp/en/computer/super/index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called FACOM 230-75 Array Processor, Fujitsu FACOM 230-75 APU",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Flosolver": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Supercomputing_in_India",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Flosolver Mk1, NAL Flosolver",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Fujitsu VP2600/10": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_fastest_computers",
@@ -326,6 +490,42 @@
    "text": "GRAPE",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "GRAPE-1": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Gravity_Pipe",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "GRAPE-5": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Gravity_Pipe",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GRAPE 5, Gravity Pipe 5",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Goodyear STARAN": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called STARAN",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Hitachi S-3800": [
@@ -512,6 +712,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Intel iPSC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called iPSC 2, iPSC/2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "M-10": [
   {
    "source": "model memory",
@@ -536,6 +744,36 @@
    "when": "2026-12-21"
   }
  ],
+ "MVS-100": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called МВС-100",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MVS-1000": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called МВС-1000",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Manna": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called GMD MANNA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "NEC SX-3": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_fastest_computers",
@@ -544,20 +782,76 @@
    "when": "2026-12-06"
   }
  ],
- "NEC SX-5": [
-  {
-   "source": "model memory",
-   "under": "claude-sonnet-5-5",
-   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
-   "when": "2026-12-21"
-  }
- ],
  "Origin 2000": [
   {
    "source": "https://en.wikipedia.org/wiki/Cray",
    "text": "Origin 2000",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "PACE": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Supercomputing_in_India",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ANURAG PACE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PARAM 10000": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Supercomputing_in_India",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called C-DAC PARAM 10000",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PASM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PASM parallel processing system, Purdue PASM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PS-3000": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/History_of_computing_in_the_Soviet_Union",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ПС-3000",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "QCDSP": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/QCDOC",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Columbia QCDSP, QCD on DSPs",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "SGI Origin 2000": [
@@ -576,6 +870,20 @@
    "when": "2026-12-07"
   }
  ],
+ "Shenwei I": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Supercomputing_in_China",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Shenwei I, Sunway-I",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Stanford DASH": [
   {
    "source": "model memory",
@@ -590,6 +898,28 @@
    "text": "Supertek",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Yinhe-I": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Supercomputing_in_China",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Galaxy I, Galaxy-1, YH-1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Yinhe-II": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Galaxy II, Galaxy-2, YH-2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

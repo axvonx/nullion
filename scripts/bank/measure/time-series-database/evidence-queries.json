@@ -502,5 +502,417 @@
    "quasardb",
    null
   ]
+ ],
+ "Azure Time Series Insights": [
+  [
+   "azure time series insights",
+   null
+  ],
+  [
+   "azure tsi",
+   "time"
+  ]
+ ],
+ "RedisTimeSeries": [
+  [
+   "redistimeseries",
+   null
+  ],
+  [
+   "redis timeseries",
+   null
+  ]
+ ],
+ "Khronus": [
+  [
+   "khronus",
+   "metrics"
+  ],
+  [
+   "khronus",
+   "timeseries"
+  ]
+ ],
+ "Exaquantum": [
+  [
+   "exaquantum",
+   null
+  ]
+ ],
+ "OneTick": [
+  [
+   "onetick",
+   null
+  ]
+ ],
+ "Peregreen": [
+  [
+   "peregreen",
+   null
+  ]
+ ],
+ "Xephon-K": [
+  [
+   "xephon-k",
+   null
+  ],
+  [
+   "xephon k",
+   null
+  ]
+ ],
+ "Thanos": [
+  [
+   "thanos",
+   "prometheus"
+  ]
+ ],
+ "Vaultaire": [
+  [
+   "vaultaire",
+   "timeseries"
+  ],
+  [
+   "vaultaire",
+   "data"
+  ]
+ ],
+ "eDNA": [
+  [
+   "edna",
+   "historian"
+  ],
+  [
+   "edna",
+   "timeseries"
+  ]
+ ],
+ "Heroic": [
+  [
+   "spotify heroic",
+   null
+  ],
+  [
+   "heroic",
+   "metrics"
+  ]
+ ],
+ "Tencent CTSDB": [
+  [
+   "tencent ctsdb",
+   null
+  ],
+  [
+   "ctsdb",
+   "tencent"
+  ],
+  [
+   "tencent cloud tsdb",
+   null
+  ]
+ ],
+ "TempoIQ": [
+  [
+   "tempoiq",
+   null
+  ],
+  [
+   "tempodb",
+   null
+  ]
+ ],
+ "Google Cloud Managed Service for Prometheus": [
+  [
+   "google cloud managed service for prometheus",
+   null
+  ],
+  [
+   "google managed prometheus",
+   null
+  ]
+ ],
+ "LittleTable": [
+  [
+   "littletable",
+   "timeseries"
+  ],
+  [
+   "littletable",
+   "google"
+  ]
+ ],
+ "Metrictank": [
+  [
+   "metrictank",
+   null
+  ]
+ ],
+ "Sidewinder": [
+  [
+   "sidewinder",
+   "timeseries"
+  ],
+  [
+   "sidewinder",
+   "tsdb"
+  ]
+ ],
+ "Machbase": [
+  [
+   "machbase",
+   null
+  ]
+ ],
+ "MarketStore": [
+  [
+   "marketstore",
+   null
+  ]
+ ],
+ "Vhayu Velocity": [
+  [
+   "vhayu velocity",
+   null
+  ],
+  [
+   "vhayu",
+   null
+  ]
+ ],
+ "Vulcan": [
+  [
+   "vulcan",
+   "prometheus"
+  ],
+  [
+   "digitalocean vulcan",
+   null
+  ]
+ ],
+ "FactoryTalk Historian": [
+  [
+   "factorytalk historian",
+   null
+  ]
+ ],
+ "KWDB": [
+  [
+   "kwdb",
+   null
+  ]
+ ],
+ "tstorage": [
+  [
+   "tstorage",
+   null
+  ]
+ ],
+ "FlashDB": [
+  [
+   "flashdb",
+   "timeseries"
+  ],
+  [
+   "flashdb",
+   "tsdb"
+  ]
+ ],
+ "Alibaba Cloud TSDB": [
+  [
+   "alibaba cloud tsdb",
+   null
+  ],
+  [
+   "alibaba cloud time series database",
+   null
+  ]
+ ],
+ "LinDB": [
+  [
+   "lindb",
+   null
+  ]
+ ],
+ "Oracle TimeSeries": [
+  [
+   "oracle timeseries",
+   null
+  ],
+  [
+   "oracle time series",
+   "database"
+  ]
+ ],
+ "Tgres": [
+  [
+   "tgres",
+   null
+  ]
+ ],
+ "InfoPlus.21": [
+  [
+   "infoplus.21",
+   null
+  ],
+  [
+   "aspen infoplus.21",
+   null
+  ],
+  [
+   "ip.21",
+   "aspen"
+  ]
+ ],
+ "Shakti": [
+  [
+   "shakti",
+   "kdb"
+  ],
+  [
+   "shakti",
+   "database"
+  ]
+ ],
+ "Informix TimeSeries": [
+  [
+   "informix timeseries",
+   null
+  ],
+  [
+   "ibm informix timeseries",
+   null
+  ]
+ ],
+ "CnosDB": [
+  [
+   "cnosdb",
+   null
+  ]
+ ],
+ "Netdata dbengine": [
+  [
+   "netdata dbengine",
+   null
+  ],
+  [
+   "dbengine",
+   "netdata"
+  ]
+ ],
+ "Seriesly": [
+  [
+   "seriesly",
+   "couchbase"
+  ],
+  [
+   "seriesly",
+   "timeseries"
+  ]
+ ],
+ "μts": [
+  [
+   "μts",
+   "timeseries"
+  ],
+  [
+   "mu ts",
+   "timeseries"
+  ]
+ ],
+ "Argus": [
+  [
+   "argus",
+   "salesforce"
+  ],
+  [
+   "argus",
+   "timeseries"
+  ]
+ ],
+ "Catena": [
+  [
+   "catena",
+   "timeseries"
+  ],
+  [
+   "catena",
+   "tsdb"
+  ]
+ ],
+ "Lindorm": [
+  [
+   "lindorm",
+   null
+  ],
+  [
+   "alibaba lindorm",
+   null
+  ]
+ ],
+ "Amazon Managed Service for Prometheus": [
+  [
+   "amazon managed service for prometheus",
+   null
+  ],
+  [
+   "amazon managed prometheus",
+   null
+  ]
+ ],
+ "GaussDB(for Influx)": [
+  [
+   "gaussdb for influx",
+   null
+  ],
+  [
+   "gaussdb(for influx)",
+   null
+  ]
+ ],
+ "Newts": [
+  [
+   "opennms newts",
+   null
+  ],
+  [
+   "newts",
+   "cassandra"
+  ],
+  [
+   "newts",
+   "opennms"
+  ]
+ ],
+ "Axibase Time Series Database": [
+  [
+   "axibase time series database",
+   null
+  ],
+  [
+   "atsd",
+   "axibase"
+  ],
+  [
+   "atsd",
+   "timeseries"
+  ]
+ ],
+ "BigGraphite": [
+  [
+   "biggraphite",
+   null
+  ]
+ ],
+ "Promscale": [
+  [
+   "promscale",
+   null
+  ]
+ ],
+ "ByteSeries": [
+  [
+   "byteseries",
+   null
+  ]
  ]
 }

@@ -53,5 +53,40 @@
   "title": "Electronic_paper",
   "verdict": "parent",
   "about": "Electronic paper displays, of which electrophoretic is one type"
+ },
+ "LED": {
+  "title": "Light-emitting_diode",
+  "verdict": "parent",
+  "about": "Semiconductor light source used in displays and lamps"
+ },
+ "Neon lamp": {
+  "title": "Neon_lamp",
+  "verdict": "own",
+  "about": "Neon gas-discharge lamp"
+ },
+ "Autostereoscopic display": {
+  "title": "Autostereoscopy",
+  "verdict": "own",
+  "about": "3D displays viewable without glasses"
+ },
+ "Mechanical television": {
+  "title": "Mechanical_television",
+  "verdict": "own",
+  "about": "Early television using mechanical scanning"
+ },
+ "Electrofluidic display": {
+  "title": "Electronic_paper",
+  "verdict": "parent",
+  "about": "Electronic paper display technologies in general"
+ },
+ "Magic lantern": {
+  "title": "Magic_lantern",
+  "verdict": "own",
+  "about": "Early image projector using glass slides"
+ },
+ "RealD 3D": {
+  "title": "RealD_3D",
+  "verdict": "own",
+  "about": "RealD stereoscopic 3D cinema system"
  }
 }

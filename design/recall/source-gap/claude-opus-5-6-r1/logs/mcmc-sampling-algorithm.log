@@ -1,0 +1,21 @@
+--- opus call, 50s, exit 0, prompt 9568 chars, stdout 10343 chars
+ithm"]}
+], "sources": [
+{"kind": "github", "ref": "JeffersonLab/chroma", "path": "lib/update", "why": "gauge update code: heatbath and molecular dynamics"},
+{"kind": "github", "ref": "paboyle/Grid", "path": "Grid/qcd/hmc", "why": "HMC-family algorithms for lattice QCD"}
+]},
+{"kind": "Discrete-space gradient-informed and locally balanced samplers", "why": "The harvested libraries focus on continuous targets, and these mostly 2017-and-later methods come from machine-learning papers without Wikipedia articles.", "answers": [
+{"name": "Gibbs-with-Gradients", "aliases": ["GWG", "Gibbs with gradients"]},
+{"name": "Discrete Metropolis-adjusted Langevin algorithm", "aliases": ["DMALA", "discrete MALA"]},
+{"name": "Discrete unadjusted Langevin algorithm", "aliases": ["DULA"]},
+{"name": "Path Auxiliary Sampler", "aliases": ["PAS", "path auxiliary proposal"]},
+{"name": "Discrete Langevin Monte Carlo", "aliases": ["DLMC"]},
+{"name": "Hamming ball sampler", "aliases": ["Hamming ball sampling"]},
+{"name": "Locally balanced sampler", "aliases": ["locally-balanced proposals", "Zanella sampler", "locally informed proposals"]},
+{"name": "Tempered Gibbs sampler", "aliases": ["TGS", "tempered Gibbs sampling"]}
+], "sources": [
+{"kind": "github", "ref": "google-research/discs", "path": "discs/samplers", "why": "benchmark with one file per discrete sampler"},
+{"kind": "url", "ref": "https://arxiv.org/abs/2206.09914", "path": "", "why": "Langevin-like sampler paper for discrete distributions"}
+]}
+]}
+stderr: usage: 6974 in, 6844 out

@@ -286,5 +286,769 @@
  "GR2": {
   "score": 0.62,
   "confidence": 0.7
+ },
+ "SC4Model": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "PLOT3D": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "ASF/AMC": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "BGEO": {
+  "score": 0.73,
+  "confidence": 0.74
+ },
+ "HTR": {
+  "score": 0.3,
+  "confidence": 0.83
+ },
+ "M2": {
+  "score": 1.21,
+  "confidence": 0.59
+ },
+ "PCD": {
+  "score": 1.05,
+  "confidence": 0.78
+ },
+ "VTK": {
+  "score": 1.0,
+  "confidence": 0.77
+ },
+ "SCDOC": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "VUE": {
+  "score": 0.83,
+  "confidence": 0.57
+ },
+ "ASM": {
+  "score": 0.47,
+  "confidence": 0.77
+ },
+ "3D Tiles": {
+  "score": 1.03,
+  "confidence": 0.79
+ },
+ "ACIS SAT": {
+  "score": 0.75,
+  "confidence": 0.72
+ },
+ "Arnold ASS": {
+  "score": 0.58,
+  "confidence": 0.73
+ },
+ "CityJSON": {
+  "score": 0.68,
+  "confidence": 0.74
+ },
+ "LAS": {
+  "score": 1.16,
+  "confidence": 0.64
+ },
+ "Minecraft schematic": {
+  "score": 0.95,
+  "confidence": 0.78
+ },
+ "OpenVDB": {
+  "score": 0.74,
+  "confidence": 0.75
+ },
+ "Qubicle QB": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "RIB": {
+  "score": 0.77,
+  "confidence": 0.77
+ },
+ "Reality": {
+  "score": 1.18,
+  "confidence": 0.43
+ },
+ "Source MDL": {
+  "score": 1.41,
+  "confidence": 0.72
+ },
+ "VRscene": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "ZTL": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "3DV": {
+  "score": 0.34,
+  "confidence": 0.85
+ },
+ "ASF": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "DGK": {
+  "score": 0.42,
+  "confidence": 0.82
+ },
+ "DMT": {
+  "score": 0.98,
+  "confidence": 0.53
+ },
+ "MM3D": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "SOLID.GBX": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "Z3D": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "MED": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "DUF": {
+  "score": 0.72,
+  "confidence": 0.65
+ },
+ "LXO": {
+  "score": 1.53,
+  "confidence": 0.66
+ },
+ "NSBTA": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "PSKX": {
+  "score": 0.76,
+  "confidence": 0.61
+ },
+ "T3D": {
+  "score": 0.9,
+  "confidence": 0.71
+ },
+ "Nexus": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "BRRES": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "OpenCTM": {
+  "score": 0.8,
+  "confidence": 0.78
+ },
+ "Cal3D": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "XVL": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "Generative Modelling Language": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "Browser Extensible Display Format": {
+  "score": 1.67,
+  "confidence": 0.16
+ },
+ "VPD": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "VVD": {
+  "score": 0.7,
+  "confidence": 0.68
+ },
+ "RBXMX": {
+  "score": 0.82,
+  "confidence": 0.7
+ },
+ "SBFRES": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "WMB": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "IQBLOCKS": {
+  "score": 0.29,
+  "confidence": 0.84
+ },
+ "BIP": {
+  "score": 0.76,
+  "confidence": 0.62
+ },
+ "LDR": {
+  "score": 0.74,
+  "confidence": 0.63
+ },
+ "PC2": {
+  "score": 0.67,
+  "confidence": 0.67
+ },
+ "RBXM": {
+  "score": 1.2,
+  "confidence": 0.72
+ },
+ "TSCN": {
+  "score": 1.33,
+  "confidence": 0.74
+ },
+ "BAM": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "EGG": {
+  "score": 0.72,
+  "confidence": 0.74
+ },
+ "MD5CAMERA": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "Panda3D EGG": {
+  "score": 0.47,
+  "confidence": 0.77
+ },
+ "CityGML": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "DSF": {
+  "score": 0.78,
+  "confidence": 0.6
+ },
+ "RFA": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "RVT": {
+  "score": 0.97,
+  "confidence": 0.74
+ },
+ "SDF": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "SVF2": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "VTX": {
+  "score": 0.91,
+  "confidence": 0.72
+ },
+ "eDrawings Assembly (EASM)": {
+  "score": 0.68,
+  "confidence": 0.74
+ },
+ "eDrawings Part (EPRT)": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "Intergraph Standard File Formats": {
+  "score": 0.16,
+  "confidence": 0.92
+ },
+ "NUD": {
+  "score": 0.43,
+  "confidence": 0.82
+ },
+ "NWF": {
+  "score": 0.79,
+  "confidence": 0.61
+ },
+ "POV": {
+  "score": 1.46,
+  "confidence": 0.67
+ },
+ "PRT": {
+  "score": 1.12,
+  "confidence": 0.7
+ },
+ "RBXL": {
+  "score": 1.68,
+  "confidence": 0.62
+ },
+ "AREXPORT": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ "SKP": {
+  "score": 1.59,
+  "confidence": 0.65
+ },
+ "Blockbench BBMODEL": {
+  "score": 0.91,
+  "confidence": 0.79
+ },
+ "FCStd": {
+  "score": 0.71,
+  "confidence": 0.74
+ },
+ "Inventor Assembly (IAM)": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "NIF": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "SLDASM": {
+  "score": 0.82,
+  "confidence": 0.73
+ },
+ "VOX": {
+  "score": 1.48,
+  "confidence": 0.68
+ },
+ "VRM": {
+  "score": 1.24,
+  "confidence": 0.78
+ },
+ "Ogre Mesh": {
+  "score": 0.89,
+  "confidence": 0.8
+ },
+ "CATProduct": {
+  "score": 0.51,
+  "confidence": 0.75
+ },
+ "LDraw": {
+  "score": 0.78,
+  "confidence": 0.78
+ },
+ "Universal 3D": {
+  "score": 0.97,
+  "confidence": 0.78
+ },
+ "NWD": {
+  "score": 1.01,
+  "confidence": 0.62
+ },
+ "DGN": {
+  "score": 0.71,
+  "confidence": 0.77
+ },
+ "HIP": {
+  "score": 0.66,
+  "confidence": 0.64
+ },
+ "F3D": {
+  "score": 0.7,
+  "confidence": 0.67
+ },
+ "Inventor Presentation (IPN)": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "TILT": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "MAP": {
+  "score": 0.84,
+  "confidence": 0.6
+ },
+ "BREP": {
+  "score": 0.8,
+  "confidence": 0.75
+ },
+ "3DMF": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "3DXML": {
+  "score": 0.65,
+  "confidence": 0.72
+ },
+ "Bryce BR3": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "CATPart": {
+  "score": 0.68,
+  "confidence": 0.74
+ },
+ "CGR": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "DFF": {
+  "score": 1.33,
+  "confidence": 0.7
+ },
+ "OpenFlight": {
+  "score": 0.84,
+  "confidence": 0.8
+ },
+ "Open Inventor (IV)": {
+  "score": 0.79,
+  "confidence": 0.78
+ },
+ "J3O": {
+  "score": 0.72,
+  "confidence": 0.62
+ },
+ "M3G": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "MDD": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "MDX": {
+  "score": 1.29,
+  "confidence": 0.73
+ },
+ "Metasequoia MQO": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ "OGF": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "PSA": {
+  "score": 0.95,
+  "confidence": 0.54
+ },
+ "PSK": {
+  "score": 1.47,
+  "confidence": 0.57
+ },
+ "S3O": {
+  "score": 0.85,
+  "confidence": 0.59
+ },
+ "SH3D": {
+  "score": 0.5,
+  "confidence": 0.77
+ },
+ "SLDPRT": {
+  "score": 1.08,
+  "confidence": 0.79
+ },
+ "SVF": {
+  "score": 0.71,
+  "confidence": 0.7
+ },
+ "TMD": {
+  "score": 1.11,
+  "confidence": 0.44
+ },
+ "VMD": {
+  "score": 0.81,
+  "confidence": 0.74
+ },
+ "W3D": {
+  "score": 0.69,
+  "confidence": 0.72
+ },
+ "DirectX XOF": {
+  "score": 1.01,
+  "confidence": 0.78
+ },
+ "Parasolid X_T": {
+  "score": 1.11,
+  "confidence": 0.75
+ },
+ "LXF": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "Caligari Object": {
+  "score": 0.66,
+  "confidence": 0.67
+ },
+ "Parasolid": {
+  "score": 1.17,
+  "confidence": 0.73
+ },
+ "QuickDraw 3D Metafile": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "RWX": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "MIFRAMES": {
+  "score": 0.37,
+  "confidence": 0.81
+ },
+ "MIOBJECT": {
+  "score": 0.71,
+  "confidence": 0.65
+ },
+ "PRIMITIVES": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "3DML": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "XMT": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "XVRML": {
+  "score": 0.76,
+  "confidence": 0.64
+ },
+ "DMX": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "SMF": {
+  "score": 1.38,
+  "confidence": 0.61
+ },
+ "TRC": {
+  "score": 0.49,
+  "confidence": 0.75
+ },
+ "PTS": {
+  "score": 0.7,
+  "confidence": 0.67
+ },
+ "PTX": {
+  "score": 0.34,
+  "confidence": 0.82
+ },
+ "RBXLX": {
+  "score": 1.42,
+  "confidence": 0.66
+ },
+ "PEZ": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ "USX": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "LAWRENCE": {
+  "score": 0.48,
+  "confidence": 0.74
+ },
+ "MELWORLD": {
+  "score": 0.41,
+  "confidence": 0.79
+ },
+ "MIPARTICLE": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "3DMLW": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "Abaqus INP": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "BFRES": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "BMD": {
+  "score": 0.76,
+  "confidence": 0.71
+ },
+ "BVA": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "COPC": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "Gmsh MSH": {
+  "score": 0.63,
+  "confidence": 0.74
+ },
+ "I3S": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "JMESH": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "MIMODEL": {
+  "score": 0.43,
+  "confidence": 0.81
+ },
+ "P3D": {
+  "score": 1.08,
+  "confidence": 0.72
+ },
+ "PSMODEL": {
+  "score": 0.76,
+  "confidence": 0.62
+ },
+ "RLF": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "SCN": {
+  "score": 1.17,
+  "confidence": 0.72
+ },
+ "SHAPR": {
+  "score": 1.16,
+  "confidence": 0.39
+ },
+ "TCW": {
+  "score": 0.8,
+  "confidence": 0.6
+ },
+ "VWX": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "X_B": {
+  "score": 1.71,
+  "confidence": 0.41
+ },
+ "ZBMX": {
+  "score": 0.7,
+  "confidence": 0.64
+ },
+ "AVS UCD": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "Exodus": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "H5M": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "HMF": {
+  "score": 1.01,
+  "confidence": 0.52
+ },
+ "MDPA": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "KVX": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "mental ray MI": {
+  "score": 0.78,
+  "confidence": 0.76
+ },
+ "Medit": {
+  "score": 0.8,
+  "confidence": 0.6
+ },
+ "Mitsuba XML": {
+  "score": 0.3,
+  "confidence": 0.85
+ },
+ "Nastran BDF": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "SPZ": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "SU2 mesh": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "UGRID": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "VRMA": {
+  "score": 1.54,
+  "confidence": 0.45
+ },
+ "VTU": {
+  "score": 0.76,
+  "confidence": 0.76
+ },
+ "XDMF": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "binvox": {
+  "score": 0.61,
+  "confidence": 0.72
+ },
+ "AN8": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "ASC": {
+  "score": 1.47,
+  "confidence": 0.24
+ },
+ "BCRES": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "BLOCK.GBX": {
+  "score": 0.84,
+  "confidence": 0.57
+ },
+ "CKD": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "CORE3D": {
+  "score": 0.43,
+  "confidence": 0.82
+ },
+ "DPM": {
+  "score": 0.43,
+  "confidence": 0.81
+ },
+ "DWB": {
+  "score": 1.03,
+  "confidence": 0.68
+ },
+ "FMZ": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "GLM": {
+  "score": 1.21,
+  "confidence": 0.6
+ },
+ "IOB": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "ITEM.GBX": {
+  "score": 0.94,
+  "confidence": 0.56
+ },
+ "JAS": {
+  "score": 0.67,
+  "confidence": 0.66
  }
 }

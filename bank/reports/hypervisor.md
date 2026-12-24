@@ -328,3 +328,19 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/hypervisor.md: 0.
 - Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 19:09 UTC (Sonnet; its 1 unsure to Opus, which answered 1; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (1): VMware -> VMware Workstation.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/hypervisor.md: 0.
+- Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 02:09 UTC (Sonnet; its 20 unsure to Opus, which answered 17; precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.))
+
+- Accepted into their suggested tiers as (auto), no source names them (60): Alioth, Amdahl Multiple Domain Facility, Bao, COQOS Hypervisor, Cellular Disco, CertiKOS, CloudVisor, Diosix, Dragonball, H3C CAS, Hedron, Hitachi Virtage, Huawei FusionCompute, HyperPlatform, Hyperlight, Mac-on-Linux, Mentor Embedded Hypervisor, OpenVMM, PHYP, Propolis, Qualcomm Hypervisor Execution Environment, Uhyve, Salus, Samsung RKP, Sangfor aSV, SecVisor, StratoVirt, Terra, TrustVisor, VOSYSmonitor, Veertu Desktop, Vitriol, VxWorks Hypervisor, XMHF, hvisor, hvpp, kvmtool, libkrun, Solo5, Barbervisor, Boxy, GiantVM, HyperBone, Intel HAXM, MemoryRanger, MicroV, MiniVisorPkg, NoirVisor, SimpleSvm, VivienneVMM, applepie, gbhv, illusion-rs, kHypervisor, mythril, napoca, orange_slice, Ramooflax, rustyvisor, zpp_hypervisor.
+- Folded into an existing answer as an alias (1): Azure Hypervisor -> Hyper-V.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/hypervisor.md: 5.
+- Left for you in the Inbox: 6 (6 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

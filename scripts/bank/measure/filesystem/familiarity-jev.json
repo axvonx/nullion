@@ -658,5 +658,353 @@
  "Soup": {
   "score": 0.62,
   "confidence": 0.7
+ },
+ "SmartFS": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "SplitFS": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "UFFS": {
+  "score": 0.54,
+  "confidence": 0.75
+ },
+ "WineFS": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "cwfs": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "echfs": {
+  "score": 1.12,
+  "confidence": 0.43
+ },
+ "gefs": {
+  "score": 1.87,
+  "confidence": 0.3
+ },
+ "hjfs": {
+  "score": 0.82,
+  "confidence": 0.6
+ },
+ "linsysfs": {
+  "score": 1.62,
+  "confidence": 0.54
+ },
+ "mqueuefs": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "mnemofs": {
+  "score": 0.31,
+  "confidence": 0.88
+ },
+ "xipfs": {
+  "score": 0.6,
+  "confidence": 0.71
+ },
+ "LFS": {
+  "score": 1.43,
+  "confidence": 0.55
+ },
+ "Apple DOS": {
+  "score": 0.93,
+  "confidence": 0.74
+ },
+ "Atari DOS": {
+  "score": 0.7,
+  "confidence": 0.74
+ },
+ "ProDOS": {
+  "score": 0.84,
+  "confidence": 0.75
+ },
+ "RT-11": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "Reliance Edge": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "SPIFFS": {
+  "score": 1.3,
+  "confidence": 0.74
+ },
+ "Version 6 Unix file system": {
+  "score": 0.77,
+  "confidence": 0.62
+ },
+ "Version 7 Unix file system": {
+  "score": 1.21,
+  "confidence": 0.64
+ },
+ "DFS": {
+  "score": 2.41,
+  "confidence": 0.19
+ },
+ "Joliet": {
+  "score": 1.76,
+  "confidence": 0.57
+ },
+ "Extended file system": {
+  "score": 3.03,
+  "confidence": 0.63
+ },
+ "initramfs": {
+  "score": 1.76,
+  "confidence": 0.54
+ },
+ "cgroup2": {
+  "score": 0.86,
+  "confidence": 0.57
+ },
+ "linprocfs": {
+  "score": 1.04,
+  "confidence": 0.64
+ },
+ "GEMDOS": {
+  "score": 0.69,
+  "confidence": 0.74
+ },
+ "LittleFS": {
+  "score": 1.39,
+  "confidence": 0.7
+ },
+ "WBFS": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "DECtape": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "Novell Storage Services": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "Professional File System": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "ScoutFS": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "Linear Tape File System": {
+  "score": 0.96,
+  "confidence": 0.7
+ },
+ "SysV fs": {
+  "score": 1.37,
+  "confidence": 0.66
+ },
+ "Xenix fs": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "devtmpfs": {
+  "score": 1.54,
+  "confidence": 0.57
+ },
+ "BPFS": {
+  "score": 1.17,
+  "confidence": 0.44
+ },
+ "BlobFS": {
+  "score": 0.6,
+  "confidence": 0.71
+ },
+ "Commodore DOS": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "FileX": {
+  "score": 0.81,
+  "confidence": 0.57
+ },
+ "Fxfs": {
+  "score": 1.18,
+  "confidence": 0.42
+ },
+ "MinFS": {
+  "score": 0.54,
+  "confidence": 0.75
+ },
+ "PMFS": {
+  "score": 0.9,
+  "confidence": 0.68
+ },
+ "STFS": {
+  "score": 0.83,
+  "confidence": 0.58
+ },
+ "Strata": {
+  "score": 0.48,
+  "confidence": 0.79
+ },
+ "TR-DOS": {
+  "score": 0.51,
+  "confidence": 0.75
+ },
+ "UCSD p-System filesystem": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "XDVDFS": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "binderfs": {
+  "score": 0.87,
+  "confidence": 0.68
+ },
+ "dosFs": {
+  "score": 1.26,
+  "confidence": 0.34
+ },
+ "emFile": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "binfs": {
+  "score": 0.49,
+  "confidence": 0.75
+ },
+ "cromfs": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "zipfs": {
+  "score": 0.81,
+  "confidence": 0.6
+ },
+ "Apple SOS": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "Microsoft Standalone Disk BASIC-80": {
+  "score": 0.16,
+  "confidence": 0.94
+ },
+ "NWFS": {
+  "score": 1.11,
+  "confidence": 0.68
+ },
+ "MicroDOS file system": {
+  "score": 0.5,
+  "confidence": 0.77
+ },
+ "Reliance Assure": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "Reliance Velocity": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "SpadFS": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "IBM SFS": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "Microsoft Standalone Disk BASIC-86": {
+  "score": 0.15,
+  "confidence": 0.96
+ },
+ "specfs": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "JXFS": {
+  "score": 1.0,
+  "confidence": 0.5
+ },
+ "QDOS": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "VaultFS": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "CrossDOS": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "binfmt_misc": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "bpffs": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "mqueue": {
+  "score": 0.82,
+  "confidence": 0.6
+ },
+ "securityfs": {
+  "score": 1.0,
+  "confidence": 0.66
+ },
+ "selinuxfs": {
+  "score": 0.86,
+  "confidence": 0.7
+ },
+ "BetrFS": {
+  "score": 0.77,
+  "confidence": 0.64
+ },
+ "Coffee": {
+  "score": 0.95,
+  "confidence": 0.54
+ },
+ "HFS0": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "HP LIF": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "HRFS": {
+  "score": 1.81,
+  "confidence": 0.32
+ },
+ "NXFFS": {
+  "score": 1.36,
+  "confidence": 0.54
+ },
+ "NitroFS": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "PFS0": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "RS-DOS": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "RedoxFS": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "SSDFS": {
+  "score": 0.9,
+  "confidence": 0.58
+ },
+ "ScaleFS": {
+  "score": 0.58,
+  "confidence": 0.71
  }
 }

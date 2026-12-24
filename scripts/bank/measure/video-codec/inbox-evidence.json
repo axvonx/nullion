@@ -1,4 +1,44 @@
 {
+ "3D-HEVC": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/High_Efficiency_Video_Coding",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 3D HEVC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "3ivx": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Comparison_of_video_codecs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_codecs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called 3ivx MPEG-4",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_video_codecs",
+   "text": "3ivx",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "8088flex TMV": [
   {
    "source": "https://ffmpeg.org/doxygen/trunk/codec__desc_8c_source.html",
@@ -57,18 +97,24 @@
    "when": "2026-12-06"
   }
  ],
- "APNG": [
+ "ARRIRAW": [
   {
-   "source": "https://ffmpeg.org/doxygen/trunk/codec__desc_8c_source.html",
-   "text": "AV_CODEC_ID_APNG",
-   "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
-   "when": "2026-12-07"
+   "source": "url:https://en.wikipedia.org/wiki/List_of_codecs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   },
   {
-   "source": "https://ffmpeg.org/doxygen/8.0/codec__id_8h_source.html",
-   "text": "AV_CODEC_ID_APNG",
-   "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
-   "when": "2026-12-07"
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ARRI RAW",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "ArriRaw",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "ASUS V1/V2": [
@@ -129,6 +175,14 @@
    "when": "2026-12-07"
   }
  ],
+ "AV1 (libaom)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "AV1 libaom",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "AV2": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_codecs",
@@ -151,6 +205,14 @@
    "text": "AVC-Ultra",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "AVIzlib LCL": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "AVIzlib LCL",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "AVRn": [
@@ -519,6 +581,70 @@
    "when": "2026-12-07"
   }
  ],
+ "Blackbird": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "Blackbird",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_video_codecs",
+   "text": "Blackbird",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Blackbird FORscene": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "Blackbird FORscene video codec",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Blackmagic RAW": [
+  {
+   "source": "github:MediaArea/MediaInfoLib Source/Resource/Text/DataBase/CodecID_Video_Mpeg4.csv",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_codecs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called BRAW, Blackmagic Raw",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Blu-code": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_video_codecs",
+   "text": "Blu-code",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/AV1",
+   "text": "Blu-code",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CAI Format": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "CAI Format",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "CDToons": [
   {
    "source": "https://ffmpeg.org/doxygen/trunk/codec__desc_8c_source.html",
@@ -541,12 +667,56 @@
    "when": "2026-12-07"
   }
  ],
+ "CTW": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "CTW",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_video_codecs",
+   "text": "CTW",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CU-SeeMe": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "CU-SeeMe",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CU-SeeMe video codec": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "CU-SeeMe video codec",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "CamStudio": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_codecs",
    "text": "CamStudio GZIP/LZO FFmpeg",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Canon Cinema RAW Light": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_codecs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called CRM, Cinema RAW Light",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Canopus Lossless Codec": [
@@ -563,12 +733,28 @@
    "when": "2026-12-07"
   }
  ],
+ "Cell-B": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_video_codecs",
+   "text": "CellB Video Encoding",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "CineForm RAW": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_codecs",
    "text": "Cineform RAW",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Cinema Craft Encoder SP2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_video_codecs",
+   "text": "Cinema Craft Encoder SP2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Cirrus Logic AccuPak (CLJR)": [
@@ -601,6 +787,28 @@
    "when": "2026-12-06"
   }
  ],
+ "DCVC": [
+  {
+   "source": "github:microsoft/DCVC README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DCVC-DC, DCVC-FM, DCVC-RT, Deep Contextual Video Compression",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DNxHR": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Avid DNxHR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "DSICIN video": [
   {
    "source": "https://ffmpeg.org/doxygen/trunk/codec__desc_8c_source.html",
@@ -615,6 +823,22 @@
    "when": "2026-12-07"
   }
  ],
+ "DV": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Deep Video Compression",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DVCPRO HD": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DVCPRO, DVCPRO50, DVCPROHD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "DVI": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_codecs",
@@ -623,12 +847,48 @@
    "when": "2026-12-06"
   }
  ],
+ "Daniel2": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Cinegy Daniel2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Deep Render": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_codecs",
    "text": "Deep Render codec [ 70 ] [ 71 ]",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Digital Betacam": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_codecs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DigiBeta, Digibeta",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "Digital Betacam",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Digital Subband Video 2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "Digital Subband Video 2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Digital Video Interactive": [
@@ -689,6 +949,18 @@
    "text": "H.267 / Enhanced Compression Model",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/AV1",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ECM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "FFVHuff": [
@@ -703,6 +975,30 @@
    "text": "AV_CODEC_ID_FFVHUFF",
    "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "FFavs": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_video_codecs",
+   "text": "FFavs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FastCodec": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "FastCodec",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Firebird": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "Firebird [ 65 ] Original FORscene video codec",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Flash Screen Video 2": [
@@ -729,20 +1025,6 @@
   {
    "source": "https://ffmpeg.org/doxygen/8.0/codec__id_8h_source.html",
    "text": "AV_CODEC_ID_GDV",
-   "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "GIF": [
-  {
-   "source": "https://ffmpeg.org/doxygen/trunk/codec__desc_8c_source.html",
-   "text": "AV_CODEC_ID_GIF",
-   "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://ffmpeg.org/doxygen/8.0/codec__id_8h_source.html",
-   "text": "AV_CODEC_ID_GIF",
    "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -823,6 +1105,12 @@
    "text": "Video compression standard",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/AV1",
+   "text": "AVC1",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "H.264/AVC": [
@@ -849,12 +1137,102 @@
    "when": "2026-12-06"
   }
  ],
+ "HDCAM": [
+  {
+   "source": "wiki:HDCAM",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called HDCAM SR, Sony HDCAM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "HDCAM SR": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called SStP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "HDX4": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_codecs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Video codecs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:HDX4",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "HDX4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Video codecs",
+   "text": "HDX4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_video_codecs",
+   "text": "HDX4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/AV1",
+   "text": "HDX4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "HEVC": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_codecs",
    "text": "HEVC-SCC",
    "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "wiki:Category:Video codecs",
+   "text": "High Efficiency Video Coding",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/High_Efficiency_Video_Coding_implementations_and_products",
+   "text": "High Efficiency Video Coding",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/High_Efficiency_Video_Coding",
+   "text": "High Efficiency Video Coding",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "HQ/HQA": [
@@ -913,6 +1291,22 @@
    "when": "2026-12-07"
   }
  ],
+ "IgCodec": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "IgCodec",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Indeo": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "Indeo 3 [ 66 ] /4/5 [ 67 ] FFmpeg",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Indeo 3": [
   {
    "source": "https://multimedia.cx/video.html",
@@ -943,6 +1337,12 @@
    "text": "Internet Video Coding",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/AV1",
+   "text": "IVC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "JPEG 2000": [
@@ -957,6 +1357,12 @@
    "text": "AV_CODEC_ID_JPEG2000",
    "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called High Throughput JPEG 2000, JPEG 2000 Part 15",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "JPEG XL Animated": [
@@ -979,6 +1385,14 @@
    "text": "AV_CODEC_ID_JPEGXS",
    "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "LCEVC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "V-Nova LCEVC SDK",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "LCL MSZH": [
@@ -1039,6 +1453,14 @@
    "when": "2026-12-07"
   }
  ],
+ "MPEG Immersive Video": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MIV, MPEG-I Part 12",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "MPEG-1": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_codecs",
@@ -1053,6 +1475,30 @@
    "text": "MainConcept MPEG-2",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "Cinema Craft Encoder",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/High_Efficiency_Video_Coding",
+   "text": "H.262/MPEG-2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/High_Efficiency_Video_Coding",
+   "text": "H.262/MPEG-2 Video",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "MPEG-2 Part 2 (H.262)": [
@@ -1077,6 +1523,20 @@
    "when": "2026-12-07"
   }
  ],
+ "MPEG-4 Part 2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_video_codecs",
+   "text": "MPEG-4 ASP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/AV1",
+   "text": "MPEG-4 ASP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "MPEG-4 Part 2 (ASP)": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_codecs",
@@ -1085,12 +1545,52 @@
    "when": "2026-12-06"
   }
  ],
+ "MPEG-4 Part 2 (MPEG-4 Visual)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "Part 2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_video_codecs",
+   "text": "Part 2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/High_Efficiency_Video_Coding_implementations_and_products",
+   "text": "Part 2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/High_Efficiency_Video_Coding",
+   "text": "Part 2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/AV1",
+   "text": "Part 2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "MPEG-4 Part 33 IVC": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_codecs",
    "text": "Part 33 / IVC",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "MPEG-4 SStP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "MPEG-4 SStP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "MPEG-4 Web Video Coding": [
@@ -1137,6 +1637,20 @@
    "text": "MSZH",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "MV-HEVC": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/High_Efficiency_Video_Coding",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Multi-view HEVC, Multiview HEVC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Mandsoft Screen Capture Codec": [
@@ -1323,6 +1837,44 @@
    "text": "Motion JPEG 2000",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "T.802",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_video_codecs",
+   "text": "T.802",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/High_Efficiency_Video_Coding_implementations_and_products",
+   "text": "T.802",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/High_Efficiency_Video_Coding",
+   "text": "T.802",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/AV1",
+   "text": "T.802",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Motion JPEG XR": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "Motion JPEG XR",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "MotionPixels": [
@@ -1331,6 +1883,14 @@
    "text": "MotionPixels",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "MovieCD": [
+  {
+   "source": "wiki:Category:Video codecs",
+   "text": "MovieCD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Multiview Video Coding": [
@@ -1363,12 +1923,28 @@
    "when": "2026-12-06"
   }
  ],
+ "NeRV": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Neural Representations for Videos",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Nero Digital": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_codecs",
    "text": "Nero Digital",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "NewTek NT25": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "NewTek NT25",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "NewTek SpeedHQ": [
@@ -1383,6 +1959,14 @@
    "text": "AV_CODEC_ID_SPEEDHQ",
    "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Nikon N-RAW": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called N-RAW",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Nintendo Mobiclip": [
@@ -1437,6 +2021,14 @@
    "when": "2026-12-07"
   }
  ],
+ "ORBX": [
+  {
+   "source": "wiki:Category:Video codecs",
+   "text": "ORBX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Origin Xan": [
   {
    "source": "https://multimedia.cx/video.html",
@@ -1455,20 +2047,6 @@
   {
    "source": "https://ffmpeg.org/doxygen/8.0/codec__id_8h_source.html",
    "text": "AV_CODEC_ID_PDV",
-   "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "PNG": [
-  {
-   "source": "https://ffmpeg.org/doxygen/trunk/codec__desc_8c_source.html",
-   "text": "AV_CODEC_ID_PNG",
-   "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://ffmpeg.org/doxygen/8.0/codec__id_8h_source.html",
-   "text": "AV_CODEC_ID_PNG",
    "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -1507,6 +2085,18 @@
    "text": "AV_CODEC_ID_PRORES_RAW",
    "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_video_codecs",
+   "text": "ProRes 422 / ProRes 4444",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_video_codecs",
+   "text": "ProRes 4444",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Psygnosis YOP": [
@@ -1539,6 +2129,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Quick Sync Video": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_video_codecs",
+   "text": "Quick Sync Video",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "QuickDraw": [
   {
    "source": "https://ffmpeg.org/doxygen/trunk/codec__desc_8c_source.html",
@@ -1559,6 +2157,12 @@
    "text": "QuickTime Animation",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "Apple Animation",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "QuickTime Graphics": [
@@ -1609,6 +2213,40 @@
    "text": "AV_CODEC_ID_RASC",
    "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "REDCODE": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_codecs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called R3D, REDCODE RAW, Redcode",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "REDCODE RAW": [
+  {
+   "source": "local:refs/DROID_SignatureFile_V125.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_codecs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called R3D, REDCODE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "RL2": [
@@ -1853,6 +2491,20 @@
    "when": "2026-12-07"
   }
  ],
+ "SHVC": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/High_Efficiency_Video_Coding",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Scalable HEVC, Scalable High Efficiency Video Coding",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SMC": [
   {
    "source": "https://multimedia.cx/video.html",
@@ -1917,6 +2569,36 @@
    "text": "SVAC",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SVT": [
+  {
+   "source": "https://en.wikipedia.org/wiki/High_Efficiency_Video_Coding",
+   "text": "SVT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SVT-HEVC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Scalable Video Technology for HEVC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Schrödinger": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_video_codecs",
+   "text": "Schrödinger",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/AV1",
+   "text": "Schrödinger",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Screenpresso": [
@@ -2081,6 +2763,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Tarkin": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "TechSmith Screen Capture Codec": [
   {
    "source": "https://ffmpeg.org/doxygen/trunk/codec__desc_8c_source.html",
@@ -2129,6 +2819,14 @@
    "text": "AV_CODEC_ID_TIERTEXSEQVIDEO",
    "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Toponoky": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "Toponoky",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "TrueMotion": [
@@ -2187,6 +2885,28 @@
    "text": "TrueMotion S",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Turing codec": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/High_Efficiency_Video_Coding_implementations_and_products",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BBC Turing codec, Turing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "UHDcode": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "UHDcode",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Ultimotion": [
@@ -2285,6 +3005,20 @@
    "when": "2026-12-06"
   }
  ],
+ "VDOWave": [
+  {
+   "source": "github:MediaArea/MediaInfoLib Source/Resource/Text/DataBase/CodecID_Video_Riff.csv",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called VDOLive, VDOnet VDOWave",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "VESA Display Compression-M (VDC-M)": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_codecs",
@@ -2313,6 +3047,32 @@
    "text": "AV_CODEC_ID_VMNC",
    "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "VP10": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/AV1",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Google VP10",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "VP10",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/AV1",
+   "text": "VP10",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "VP3": [
@@ -2385,6 +3145,14 @@
    "when": "2026-12-06"
   }
  ],
+ "VP9": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Scalable Video Technology for VP9",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "VQC": [
   {
    "source": "https://ffmpeg.org/doxygen/trunk/codec__desc_8c_source.html",
@@ -2397,6 +3165,50 @@
    "text": "AV_CODEC_ID_VQC",
    "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "VVC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/High_Efficiency_Video_Coding",
+   "text": "H.266/MPEG-I VVC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "MPEG-I Part 3 / VVC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_video_codecs",
+   "text": "MPEG-I Part 3 / VVC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/High_Efficiency_Video_Coding_implementations_and_products",
+   "text": "MPEG-I Part 3 / VVC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/High_Efficiency_Video_Coding",
+   "text": "MPEG-I Part 3 / VVC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/AV1",
+   "text": "MPEG-I Part 3 / VVC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called uvg 266",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "WMV": [
@@ -2569,6 +3381,14 @@
    "when": "2026-12-07"
   }
  ],
+ "X-H264UC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called H.264 UC, H264UC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "XAVC": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_codecs",
@@ -2581,6 +3401,28 @@
    "text": "XAVC-I",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "XDCAM": [
+  {
+   "source": "wiki:XDCAM",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called MPEG HD422, XDCAM HD422",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "XDCAM HD422": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called XDCAM, XDCAM EX, XDCAM HD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Xan Wing Commander III": [
@@ -2661,6 +3503,14 @@
    "text": "Motion video technology",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "ZRAW": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Z CAM ZRAW",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "ZeroCodec": [

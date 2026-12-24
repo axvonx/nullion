@@ -1,0 +1,572 @@
+{
+ "cid": "woman-in-computing",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Academic computer scientists in theory and algorithms",
+   "why": "The sources cover software engineering and generic research topics, not the biography categories where theorists are filed.",
+   "answers": [
+    {
+     "name": "Éva Tardos",
+     "aliases": [
+      "Eva Tardos"
+     ]
+    },
+    {
+     "name": "Irit Dinur",
+     "aliases": []
+    },
+    {
+     "name": "Nancy Lynch",
+     "aliases": [
+      "Nancy A. Lynch"
+     ]
+    },
+    {
+     "name": "Dana Angluin",
+     "aliases": []
+    },
+    {
+     "name": "Monika Henzinger",
+     "aliases": [
+      "Monika Rauch Henzinger"
+     ]
+    },
+    {
+     "name": "Virginia Vassilevska Williams",
+     "aliases": [
+      "Virginia Williams"
+     ]
+    },
+    {
+     "name": "Maria Klawe",
+     "aliases": [
+      "Maria M. Klawe"
+     ]
+    },
+    {
+     "name": "Sheila Greibach",
+     "aliases": [
+      "Sheila A. Greibach"
+     ]
+    },
+    {
+     "name": "Rózsa Péter",
+     "aliases": [
+      "Rozsa Peter"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Women computer scientists",
+     "path": "",
+     "why": "main biography category for the prompt"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Theoretical computer scientists",
+     "path": "",
+     "why": "lists theorists by field"
+    }
+   ]
+  },
+  {
+   "kind": "AI, machine learning, language and robotics researchers",
+   "why": "These women are filed under AI, NLP or robotics researcher categories, none of which sit under software engineering.",
+   "answers": [
+    {
+     "name": "Fei-Fei Li",
+     "aliases": [
+      "Li Fei-Fei"
+     ]
+    },
+    {
+     "name": "Daphne Koller",
+     "aliases": []
+    },
+    {
+     "name": "Timnit Gebru",
+     "aliases": []
+    },
+    {
+     "name": "Joy Buolamwini",
+     "aliases": []
+    },
+    {
+     "name": "Cynthia Breazeal",
+     "aliases": []
+    },
+    {
+     "name": "Barbara J. Grosz",
+     "aliases": [
+      "Barbara Grosz"
+     ]
+    },
+    {
+     "name": "Regina Barzilay",
+     "aliases": []
+    },
+    {
+     "name": "Joelle Pineau",
+     "aliases": [
+      "Joëlle Pineau"
+     ]
+    },
+    {
+     "name": "Manuela M. Veloso",
+     "aliases": [
+      "Manuela Veloso"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Artificial intelligence researchers",
+     "path": "",
+     "why": "enumerates AI researchers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Machine learning researchers",
+     "path": "",
+     "why": "enumerates ML researchers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Women roboticists",
+     "path": "",
+     "why": "enumerates women in robotics"
+    }
+   ]
+  },
+  {
+   "kind": "Early computer pioneers and human computers (1940s to 1960s)",
+   "why": "Their careers predate software engineering as a job title, so they are filed under pioneer, ENIAC or human computer pages.",
+   "answers": [
+    {
+     "name": "Jean Bartik",
+     "aliases": [
+      "Betty Jean Jennings",
+      "Jean Jennings Bartik"
+     ]
+    },
+    {
+     "name": "Betty Holberton",
+     "aliases": [
+      "Frances Elizabeth Holberton",
+      "Betty Snyder"
+     ]
+    },
+    {
+     "name": "Kathleen Antonelli",
+     "aliases": [
+      "Kay McNulty",
+      "Kathleen McNulty Mauchly Antonelli"
+     ]
+    },
+    {
+     "name": "Ruth Teitelbaum",
+     "aliases": [
+      "Ruth Lichterman"
+     ]
+    },
+    {
+     "name": "Marlyn Meltzer",
+     "aliases": [
+      "Marlyn Wescoff"
+     ]
+    },
+    {
+     "name": "Frances Spence",
+     "aliases": [
+      "Frances Bilas"
+     ]
+    },
+    {
+     "name": "Kathleen Booth",
+     "aliases": [
+      "Kathleen Britten"
+     ]
+    },
+    {
+     "name": "Klara Dan von Neumann",
+     "aliases": [
+      "Klára Dán von Neumann",
+      "Klari von Neumann"
+     ]
+    },
+    {
+     "name": "Annie Easley",
+     "aliases": [
+      "Annie J. Easley"
+     ]
+    },
+    {
+     "name": "Ida Rhodes",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Timeline_of_women_in_computing",
+     "path": "",
+     "why": "chronological list with early pioneers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Human computers",
+     "path": "",
+     "why": "enumerates human computers, many later programmers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Women_in_computing",
+     "path": "",
+     "why": "history article naming pioneers"
+    }
+   ]
+  },
+  {
+   "kind": "Video game programmers and designers",
+   "why": "Game developers have their own Wikipedia category tree, separate from software engineers.",
+   "answers": [
+    {
+     "name": "Roberta Williams",
+     "aliases": []
+    },
+    {
+     "name": "Carol Shaw",
+     "aliases": []
+    },
+    {
+     "name": "Brenda Laurel",
+     "aliases": []
+    },
+    {
+     "name": "Dona Bailey",
+     "aliases": []
+    },
+    {
+     "name": "Brenda Romero",
+     "aliases": [
+      "Brenda Brathwaite"
+     ]
+    },
+    {
+     "name": "Rebecca Heineman",
+     "aliases": [
+      "Rebecca Ann Heineman",
+      "Burger Becky"
+     ]
+    },
+    {
+     "name": "Kim Swift",
+     "aliases": []
+    },
+    {
+     "name": "Danielle Bunten Berry",
+     "aliases": [
+      "Dani Bunten",
+      "Dani Bunten Berry"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Women video game designers",
+     "path": "",
+     "why": "enumerates women game designers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Women video game programmers",
+     "path": "",
+     "why": "enumerates women game programmers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Women_and_video_games",
+     "path": "",
+     "why": "names notable women developers"
+    }
+   ]
+  },
+  {
+   "kind": "Cryptographers and computer security specialists",
+   "why": "Security people are filed under cryptographer and computer security categories that the sources never open.",
+   "answers": [
+    {
+     "name": "Dorothy E. Denning",
+     "aliases": [
+      "Dorothy Denning"
+     ]
+    },
+    {
+     "name": "Joanna Rutkowska",
+     "aliases": []
+    },
+    {
+     "name": "Window Snyder",
+     "aliases": [
+      "Mwende Window Snyder"
+     ]
+    },
+    {
+     "name": "Katie Moussouris",
+     "aliases": []
+    },
+    {
+     "name": "Tal Rabin",
+     "aliases": []
+    },
+    {
+     "name": "Parisa Tabriz",
+     "aliases": []
+    },
+    {
+     "name": "Xiaoyun Wang",
+     "aliases": [
+      "Wang Xiaoyun"
+     ]
+    },
+    {
+     "name": "Tanja Lange",
+     "aliases": []
+    },
+    {
+     "name": "Susan Landau",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Women cryptographers",
+     "path": "",
+     "why": "enumerates women cryptographers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:People associated with computer security",
+     "path": "",
+     "why": "enumerates security practitioners"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Modern cryptographers",
+     "path": "",
+     "why": "enumerates current cryptographers"
+    }
+   ]
+  },
+  {
+   "kind": "Human-computer interaction, interface and graphics pioneers",
+   "why": "Interface and graphics work is classed as design, HCI or computer graphics rather than software engineering.",
+   "answers": [
+    {
+     "name": "Susan Kare",
+     "aliases": []
+    },
+    {
+     "name": "Lynn Conway",
+     "aliases": []
+    },
+    {
+     "name": "Anita Borg",
+     "aliases": []
+    },
+    {
+     "name": "Susan Dumais",
+     "aliases": [
+      "Susan T. Dumais"
+     ]
+    },
+    {
+     "name": "Irene Greif",
+     "aliases": []
+    },
+    {
+     "name": "Lucy Suchman",
+     "aliases": []
+    },
+    {
+     "name": "Pattie Maes",
+     "aliases": []
+    },
+    {
+     "name": "Rosalind Picard",
+     "aliases": [
+      "Rosalind W. Picard"
+     ]
+    },
+    {
+     "name": "Ingrid Daubechies",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Human–computer interaction researchers",
+     "path": "",
+     "why": "enumerates HCI researchers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer graphics researchers",
+     "path": "",
+     "why": "enumerates graphics researchers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:American women computer scientists",
+     "path": "",
+     "why": "covers US pioneers across these fields"
+    }
+   ]
+  },
+  {
+   "kind": "Open source, web and programming community figures",
+   "why": "They are filed as free software programmers, bloggers or web developers, often with recent articles outside the engineering categories.",
+   "answers": [
+    {
+     "name": "Limor Fried",
+     "aliases": [
+      "Ladyada"
+     ]
+    },
+    {
+     "name": "Mitchell Baker",
+     "aliases": [
+      "Winifred Mitchell Baker"
+     ]
+    },
+    {
+     "name": "Audrey Tang",
+     "aliases": [
+      "Tang Feng"
+     ]
+    },
+    {
+     "name": "Allison Randal",
+     "aliases": []
+    },
+    {
+     "name": "Valerie Aurora",
+     "aliases": [
+      "Val Henson"
+     ]
+    },
+    {
+     "name": "Sage Sharp",
+     "aliases": [
+      "Sarah Sharp"
+     ]
+    },
+    {
+     "name": "Lea Verou",
+     "aliases": []
+    },
+    {
+     "name": "Coraline Ada Ehmke",
+     "aliases": [
+      "Coraline Ehmke"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Free software programmers",
+     "path": "",
+     "why": "enumerates open source developers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Women computer scientists",
+     "path": "",
+     "why": "cross-check on gender and field"
+    }
+   ]
+  },
+  {
+   "kind": "Women in computing outside the United States",
+   "why": "National biography categories hold them, and the topic-based sources do not descend by country.",
+   "answers": [
+    {
+     "name": "Stephanie Shirley",
+     "aliases": [
+      "Steve Shirley",
+      "Dame Stephanie Shirley"
+     ]
+    },
+    {
+     "name": "Wendy Hall",
+     "aliases": [
+      "Dame Wendy Hall"
+     ]
+    },
+    {
+     "name": "Sue Black",
+     "aliases": []
+    },
+    {
+     "name": "Ursula Martin",
+     "aliases": []
+    },
+    {
+     "name": "Muffy Calder",
+     "aliases": []
+    },
+    {
+     "name": "Cicely Popplewell",
+     "aliases": []
+    },
+    {
+     "name": "Kateryna Yushchenko",
+     "aliases": [
+      "Ekaterina Yushchenko"
+     ]
+    },
+    {
+     "name": "Xia Peisu",
+     "aliases": [
+      "Peisu Xia"
+     ]
+    },
+    {
+     "name": "Rose Dieng-Kuntz",
+     "aliases": [
+      "Rose Dieng"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:British women computer scientists",
+     "path": "",
+     "why": "enumerates UK members"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Women computer scientists",
+     "path": "",
+     "why": "parent category for all nationalities"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Timeline_of_women_in_computing",
+     "path": "",
+     "why": "international coverage by year"
+    }
+   ]
+  }
+ ]
+}

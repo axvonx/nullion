@@ -5,6 +5,18 @@
    "text": "Socket 1207FX",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/CPU_socket",
+   "text": "Socket F / Socket L",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/CPU_socket",
+   "text": "Socket L",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "G1": [
@@ -13,6 +25,14 @@
    "text": "rPGA 988A",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "G3": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CPU_socket",
+   "text": "G3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Intel Socket G3": [
@@ -29,6 +49,12 @@
    "text": "Socket H3",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/CPU_socket",
+   "text": "LGA 1150 / Socket H3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "LGA 1151": [
@@ -37,6 +63,12 @@
    "text": "Socket H4",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/CPU_socket",
+   "text": "LGA 1151 / Socket H4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "LGA 1155": [
@@ -45,6 +77,12 @@
    "text": "Socket H2",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/CPU_socket",
+   "text": "LGA 1155 / Socket H2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "LGA 1156": [
@@ -59,6 +97,12 @@
    "text": "Socket H",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/CPU_socket",
+   "text": "LGA 1156 / Socket H",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "LGA 1356": [
@@ -67,6 +111,20 @@
    "text": "Socket B2",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/CPU_socket",
+   "text": "LGA 1356 / Socket B2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LGA 1366": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CPU_socket",
+   "text": "LGA 1366 / Socket B",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "LGA 1567": [
@@ -75,6 +133,14 @@
    "text": "Socket LS",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "LGA 1567 (Socket LS)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CPU_socket",
+   "text": "LGA 1567 / Socket LS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "LGA 2011": [
@@ -91,12 +157,130 @@
    "when": "2026-12-21"
   }
  ],
+ "LGA 2011 (Socket R)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CPU_socket",
+   "text": "LGA 2011 / Socket R",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "LGA 2066": [
   {
    "source": "https://en.wikipedia.org/wiki/CPU_socket",
    "text": "Socket R4",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "LGA 2066 (Socket R4)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CPU_socket",
+   "text": "LGA 2066 / Socket R4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LGA 4129": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called LGA-4129, LGA4129, Loongson LGA 4129",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "LGA 4926": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Ampere Altra socket, LGA4926",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LGA 5964": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called AmpereOne socket, LGA5964",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "LGA 771 (Socket J)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CPU_socket",
+   "text": "LGA 771 / Socket J",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LGA 775 (Socket T)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CPU_socket",
+   "text": "LGA 775 / Socket T",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LGA 9324": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called LGA9324, Socket LGA 9324",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "PGA132": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CPU_socket",
+   "text": "PGA132",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PGA168": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CPU_socket",
+   "text": "PGA168",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PGA68": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CPU_socket",
+   "text": "PGA68",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Socket 0": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/CPU_socket",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called 486 OverDrive socket",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Socket 288": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CPU_socket",
+   "text": "Socket 288",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Socket 431": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CPU_socket",
+   "text": "Socket 431",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Socket 463": [
@@ -107,12 +291,148 @@
    "when": "2026-12-07"
   }
  ],
+ "Socket 499": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CPU_socket",
+   "text": "Socket 499",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Socket 587": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CPU_socket",
+   "text": "Socket 587",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Socket FS1r2": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called FS1r2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Socket G1 (rPGA988A)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CPU_socket",
+   "text": "rPGA 988A / Socket G1",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Socket G2 (rPGA988B)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CPU_socket",
+   "text": "rPGA 988B / Socket G2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Socket G3 (rPGA946B/947)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CPU_socket",
+   "text": "rPGA 946B/947 / Socket G3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Socket N": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CPU_socket",
+   "text": "Socket N",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Socket S1": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Socket_S1",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called S1g1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called S1g3",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh, claude-opus-5-6-r1; also called S1g3",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Socket S1g2": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called S1g2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Socket S1g4": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called S1g4",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Socket SP4": [
   {
    "source": "https://en.wikipedia.org/wiki/CPU_socket",
    "text": "SP4",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Socket SP7": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Epyc",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called Socket SP7",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Socket SP8": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called AMD SP8, SP8",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "TR4": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CPU_socket",
+   "text": "Socket TR4 / Socket SP3r2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sTRX4": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CPU_socket",
+   "text": "Socket sTRX4 / Socket SP3r3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ]
 }

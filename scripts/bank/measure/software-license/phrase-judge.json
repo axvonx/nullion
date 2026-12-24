@@ -43,5 +43,30 @@
   "title": "commons clause",
   "verdict": "own",
   "about": "Commons Clause license restriction added to open source"
+ },
+ "GNU Affero General Public License v3.0": {
+  "title": "agpl",
+  "verdict": "parent",
+  "about": "AGPL license family, any version"
+ },
+ "Elastic License 2.0": {
+  "title": "elv2",
+  "verdict": "own",
+  "about": "Elastic License 2.0 (ELv2) software license"
+ },
+ "European Union Public License": {
+  "title": "eupl",
+  "verdict": "own",
+  "about": "European Union Public License, open-source license"
+ },
+ "Don't Be a Dick Public License": {
+  "title": "don't be a dick",
+  "verdict": "namesake",
+  "about": "the DBAD license, or the phrase 'don't be a dick'"
+ },
+ "GNU Affero General Public License v1.0": {
+  "title": "affero general public license",
+  "verdict": "parent",
+  "about": "AGPL license generally, not specifically version 1"
  }
 }

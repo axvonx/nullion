@@ -98,3 +98,44 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Nico Habermann (suggested: heisenbug) — OS and software-engineering researcher, Pascal critic; designed no language.
 - Nobuo Yoneda (suggested: heisenbug) — ALGOL working group member only; not a credited designer.
 - Ric Weiland (suggested: heisenbug) — Implemented Microsoft BASIC; implementer, not a designer.
+
+## 2026-12-23
+
+- ALGAE (suggested: heisenbug) — Language name, not a person.
+- Acorn Computers (suggested: race) — Company.
+- Ada (suggested: npe) — Language name, not a person.
+- Apple Computer (suggested: race) — Company.
+- Apple Inc (suggested: race) — Company.
+- Bell Laboratories (suggested: npe) — Company.
+- Bell Labs (suggested: npe) — Company.
+- Bloomberg L.P. (suggested: heisenbug) — Company.
+- Borland (suggested: leak) — Company.
+- Cadence Design Systems (suggested: heisenbug) — Company.
+- Carnegie Mellon University (suggested: heisenbug) — Institution.
+- Centrum Wiskunde & Informatica (suggested: heisenbug) — Institution.
+- Claire (suggested: race) — Language name, not a person.
+- CorVision (suggested: heisenbug) — Product/language name, not a person.
+- Cray (suggested: leak) — Cray is a company/machine, not a person.
+- Digital Equipment Corporation | DEC (suggested: npe) — Company, not a person or design group.
+- Editing Generator (suggested: heisenbug) — A language/system name, not a person.
+- Microsoft Research (suggested: race) — Organization, not a person or design group.
+- Norsk Regnesentral (suggested: heisenbug) — Institution, not a person.
+- Psion (suggested: heisenbug) — Company, not a person.
+- P′′ (suggested: heisenbug) — P′′ is a language name, not a person.
+- RAND (suggested: heisenbug) — Organization, not a person.
+- RAPID (suggested: heisenbug) — Language name, not a person.
+- RAPT (suggested: heisenbug) — Language name, not a person.
+- RETRIEVE (suggested: heisenbug) — Language/system name, not a person.
+- RemObjects Software (suggested: race) — Company, not a person.
+- SAP AG (suggested: leak) — Company, not a person.
+- SAS Institute (suggested: race) — Company, not a person.
+- SDC (suggested: race) — Company/organization, not a person.
+- SHARE (suggested: race) — User group organization, not a person.
+- Stanford University (suggested: leak) — University, not a person.
+- Stanislaus (suggested: heisenbug) — Not a recognizable person; fragment.
+- Sun Microsystems (suggested: npe) — Company; scope explicitly excludes.
+- TU Berlin (suggested: leak) — University, not a person.
+- W3C (suggested: race) — Standards organization, not a person or named design group; scope excludes companies.
+- WSO2 (suggested: race) — Company, excluded; not a person or design group.
+- Wolfram Research (suggested: race) — Company, excluded as a product or company.
+- Xerox PARC (suggested: race) — Research company, excluded; not a person or design group.

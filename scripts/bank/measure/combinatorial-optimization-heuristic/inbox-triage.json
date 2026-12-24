@@ -1,4 +1,13 @@
 {
+ "2-opt*": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "2-opt* is a distinct named VRP route-exchange move."
+  }
+ ],
  "2.5-opt": [
   {
    "of": "2-opt",
@@ -7,6 +16,33 @@
    "verdict": "alias",
    "when": "2026-12-22 05:14 UTC",
    "why": "2.5-opt is a 2-opt variant with node insertion; no separate name needed."
+  }
+ ],
+ "Adaptive Novelty+": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Adaptive Novelty+ is a known SAT local search heuristic."
+  }
+ ],
+ "Apparent tardiness cost": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "ATC is a named scheduling dispatching heuristic."
+  }
+ ],
+ "Apparent tardiness cost rule": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "ATC is a named scheduling dispatch heuristic."
   }
  ],
  "BRKGA": [
@@ -18,6 +54,24 @@
    "why": "Biased random-key genetic algorithm is a named GA variant for combinatorial optimization."
   }
  ],
+ "Bacterial foraging optimization": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Bacterial foraging optimization is a named swarm metaheuristic."
+  }
+ ],
+ "Bayesian optimization algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "BOA is a Pelikan estimation-of-distribution metaheuristic."
+  }
+ ],
  "Best-fit bin packing": [
   {
    "outcome": "accepted",
@@ -27,6 +81,51 @@
    "why": "Best-fit is a named bin packing heuristic, an online construction heuristic."
   }
  ],
+ "Best-fit decreasing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Best-fit decreasing is a classic bin packing heuristic."
+  }
+ ],
+ "Bottom-left heuristic": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Bottom-left is a named 2D packing heuristic."
+  }
+ ],
+ "Bottom-left-fill": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Bottom-left-fill is a named packing heuristic variant."
+  }
+ ],
+ "CMA-ES": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "CMA-ES is a named evolutionary metaheuristic, though continuous-focused."
+  }
+ ],
+ "Campbell-Dudek-Smith heuristic": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "CDS is a named flow shop scheduling heuristic."
+  }
+ ],
  "Chained Lin-Kernighan": [
   {
    "outcome": "accepted",
@@ -34,6 +133,104 @@
    "verdict": "accept",
    "when": "2026-12-22 05:14 UTC",
    "why": "Chained Lin-Kernighan is a named metaheuristic (Martin, Otto, Felten) with its own identity."
+  }
+ ],
+ "Coefficient diving": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Coefficient diving is a named MIP primal heuristic."
+  }
+ ],
+ "Compact Bacterial Foraging Optimization": [
+  {
+   "first_why": "Compact variant of BFO; obscure and continuous-focused.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "bacterial foraging optimization",
+   "outcome": "left: alias of 'bacterial foraging optimization', which is no tiered answer",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "alias",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Compact variant of bacterial foraging optimization"
+  }
+ ],
+ "Compact Particle Swarm Optimization": [
+  {
+   "first_why": "Compact PSO is an obscure variant, continuous-focused.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "particle swarm optimization",
+   "outcome": "aliased to particle swarm optimization",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "alias",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Compact variant of particle swarm optimization"
+  }
+ ],
+ "Compact genetic algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Compact GA is a named evolutionary metaheuristic."
+  }
+ ],
+ "Convex hull insertion": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Convex hull insertion is a named TSP construction heuristic."
+  }
+ ],
+ "Critical ratio": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Critical ratio is a named scheduling dispatching rule."
+  }
+ ],
+ "Critical ratio rule": [
+  {
+   "outcome": "left: the precision guard flagged it (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.)",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Critical ratio is a named scheduling dispatch rule."
+  }
+ ],
+ "Cross-exchange": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "CROSS exchange is a named VRP local search neighbourhood."
+  }
+ ],
+ "DSatur": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "DSatur is a well-known graph colouring heuristic."
+  }
+ ],
+ "Distance induced neighborhood search": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "DINS is a named MIP neighbourhood search heuristic."
   }
  ],
  "Dujiangyan Irrigation System": [
@@ -50,6 +247,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:14 UTC",
    "why": "Dujiangyan Irrigation System Algorithm is a listed nature-inspired metaheuristic, though the name is odd."
+  }
+ ],
+ "Earliest due date (EDD)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "EDD is a named scheduling dispatch heuristic."
   }
  ],
  "Espresso heuristic": [
@@ -72,6 +278,43 @@
    "verdict": "accept",
    "when": "2026-12-22 05:14 UTC",
    "why": "Espresso is a named heuristic for NP-hard two-level logic minimization; the method is in scope."
+  },
+  {
+   "first_why": "Heuristic logic minimizer, but it is also a program; fit to the scope is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Espresso is a named heuristic for NP-hard two-level logic minimization; the method is in scope."
+  }
+ ],
+ "Extended compact genetic algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "ECGA is a named evolutionary metaheuristic."
+  }
+ ],
+ "Feasibility jump": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Feasibility jump is a named primal heuristic for MIP."
+  }
+ ],
+ "Feasibility pump": [
+  {
+   "outcome": "left: the precision guard flagged it (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.)",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Feasibility pump is a well-known MIP primal heuristic."
   }
  ],
  "First Fit Decreasing": [
@@ -81,6 +324,70 @@
    "verdict": "accept",
    "when": "2026-12-22 05:14 UTC",
    "why": "First Fit Decreasing is a well-known bin packing construction heuristic."
+  }
+ ],
+ "Fisher-Jaikumar algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Fisher-Jaikumar is a named VRP cluster-first heuristic."
+  }
+ ],
+ "Fisher-Jaikumar heuristic": [
+  {
+   "of": "Fisher-Jaikumar algorithm",
+   "outcome": "left: alias of 'Fisher-Jaikumar algorithm', which is no tiered answer",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "alias",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Same method, different wording."
+  }
+ ],
+ "Gravitational search algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Gravitational search algorithm is a named metaheuristic."
+  }
+ ],
+ "Guided diving": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Guided diving is a named MIP primal heuristic."
+  }
+ ],
+ "Guillotine algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Guillotine algorithm is a named rectangle packing heuristic."
+  }
+ ],
+ "Hierarchical Bayesian optimization algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "hBOA is a named evolutionary metaheuristic."
+  }
+ ],
+ "Hill climbing with learning": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Hill climbing with learning is a named EDA-style metaheuristic."
   }
  ],
  "Iterated conditional modes": [
@@ -103,6 +410,106 @@
    "verdict": "accept",
    "when": "2026-12-22 05:14 UTC",
    "why": "Named greedy local search for discrete MRF labeling, an NP-hard combinatorial problem."
+  },
+  {
+   "first_why": "Greedy local optimization for MRF labeling; discrete, but not clearly combinatorial optimization.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Named greedy local search for discrete MRF labeling, an NP-hard combinatorial problem."
+  }
+ ],
+ "Label propagation algorithm": [
+  {
+   "first_why": "Community detection method, not clearly combinatorial optimization heuristic.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "reject",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Clustering and label-spreading algorithm, not framed as an optimization heuristic"
+  }
+ ],
+ "Leiden algorithm": [
+  {
+   "first_why": "Community detection heuristic; fit to combinatorial optimization unclear.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Named heuristic for NP-hard modularity maximization, a graph partitioning problem"
+  }
+ ],
+ "Linkage tree genetic algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "LTGA is a named evolutionary metaheuristic."
+  }
+ ],
+ "Local branching": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Local branching is a named MIP local search heuristic."
+  }
+ ],
+ "Longest processing time (LPT)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "LPT is a named scheduling heuristic with its own article."
+  }
+ ],
+ "Louvain method": [
+  {
+   "first_why": "Modularity heuristic; fit to combinatorial optimization unclear.",
+   "found_n": 5,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Greedy heuristic for NP-hard modularity maximization"
+  }
+ ],
+ "MIMIC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "MIMIC is a named estimation-of-distribution metaheuristic."
+  }
+ ],
+ "Maximal rectangles": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "MaxRects is a named 2D packing heuristic."
+  }
+ ],
+ "Most work remaining": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Most work remaining is a named job shop dispatching rule."
   }
  ],
  "Multi-start local search": [
@@ -114,6 +521,24 @@
    "why": "Multi-start local search is a named multistart metaheuristic scheme."
   }
  ],
+ "Multilevel graph partitioning": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Multilevel partitioning is a named graph partitioning heuristic."
+  }
+ ],
+ "NEH heuristic": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "NEH is a famous flow shop construction heuristic."
+  }
+ ],
  "Nearest insertion": [
   {
    "outcome": "accepted",
@@ -121,6 +546,60 @@
    "verdict": "accept",
    "when": "2026-12-22 05:14 UTC",
    "why": "Nearest insertion is a classic TSP construction heuristic, like cheapest insertion."
+  }
+ ],
+ "Next-fit decreasing height": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "NFDH is a named strip packing heuristic."
+  }
+ ],
+ "Novelty": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Novelty is a named SAT local search heuristic."
+  }
+ ],
+ "Novelty+": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Novelty+ is a named SAT local search heuristic."
+  }
+ ],
+ "PAWS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "PAWS is a named SAT local search heuristic."
+  }
+ ],
+ "POPMUSIC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "POPMUSIC is a named metaheuristic framework."
+  }
+ ],
+ "Palmer's heuristic": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Palmer's slope index is a named flow shop heuristic."
   }
  ],
  "Parallel tempering": [
@@ -132,6 +611,88 @@
    "why": "Parallel tempering is a replica-exchange method used as a metaheuristic for combinatorial optimization."
   }
  ],
+ "PartialCol": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "PartialCol is a named tabu search for graph colouring."
+  }
+ ],
+ "Path cheapest arc": [
+  {
+   "first_why": "OR-Tools first-solution strategy name; construction rule but solver setting.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "nearest neighbour",
+   "outcome": "left: alias of 'nearest neighbour', which is no tiered answer",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "alias",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "OR-Tools name for the nearest-neighbour construction rule"
+  }
+ ],
+ "Petal algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Petal algorithm is a named VRP route-first heuristic."
+  }
+ ],
+ "Probabilistic Incremental Program Evolution": [
+  {
+   "first_why": "PIPE evolves programs, not clearly combinatorial optimization.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Named estimation-of-distribution metaheuristic searching discrete program space"
+  }
+ ],
+ "Probability Collectives": [
+  {
+   "first_why": "Probability collectives is an obscure optimization framework.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Wolpert's named stochastic optimization framework, applied to combinatorial problems"
+  }
+ ],
+ "Proximity search": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Proximity search is a named MIP heuristic by Fischetti and Monaci."
+  }
+ ],
+ "Relaxation enforced neighborhood search": [
+  {
+   "outcome": "left: the precision guard flagged it (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.)",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "RENS is a named MIP neighbourhood search heuristic."
+  }
+ ],
+ "Relaxation induced neighborhood search": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "RINS is a named MIP neighbourhood search heuristic."
+  }
+ ],
  "Robust tabu search": [
   {
    "outcome": "accepted",
@@ -139,6 +700,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:14 UTC",
    "why": "Robust tabu search (Taillard) is a named tabu search variant for QAP."
+  }
+ ],
+ "Route-first cluster-second": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Route-first cluster-second is a named VRP construction heuristic."
+  }
+ ],
+ "Scaling and probabilistic smoothing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "SAPS is a known stochastic local search heuristic for SAT."
   }
  ],
  "Secretary bird optimization algorithm": [
@@ -150,6 +729,51 @@
    "why": "Secretary bird optimization is a named metaheuristic, though a recent one."
   }
  ],
+ "Selfish Gene Algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Selfish gene algorithm is a named evolutionary metaheuristic."
+  }
+ ],
+ "Shift-and-propagate": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Shift-and-propagate is a named heuristic for mixed-integer programming primal solutions."
+  }
+ ],
+ "Shortest processing time (SPT)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "SPT dispatching rule is a named scheduling heuristic."
+  }
+ ],
+ "Skyline algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Skyline heuristic is a named packing heuristic."
+  }
+ ],
+ "Smallest-last ordering": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Smallest-last ordering is a named graph colouring heuristic."
+  }
+ ],
  "Space-filling curve heuristic": [
   {
    "outcome": "accepted",
@@ -157,6 +781,33 @@
    "verdict": "accept",
    "when": "2026-12-22 05:14 UTC",
    "why": "Space-filling curve heuristic (Platzman-Bartholdi) is a named TSP construction heuristic."
+  }
+ ],
+ "Spectral bisection": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Spectral bisection is a named graph partitioning heuristic."
+  }
+ ],
+ "Steady-state genetic algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Steady-state GA is a named genetic algorithm variant."
+  }
+ ],
+ "Step counting hill climbing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Step counting hill climbing is a named local search variant."
   }
  ],
  "Stochastic tunneling": [
@@ -171,6 +822,18 @@
    "why": "Named Monte Carlo metaheuristic, annealing-like, applied to spin glasses and discrete problems."
   }
  ],
+ "Survey propagation": [
+  {
+   "first_why": "Survey propagation is a message-passing SAT heuristic; borderline fit.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Named message-passing decimation heuristic for random SAT"
+  }
+ ],
  "Sweep algorithm": [
   {
    "outcome": "accepted",
@@ -178,6 +841,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:14 UTC",
    "why": "Sweep algorithm (Gillett-Miller) is a named vehicle routing construction heuristic."
+  }
+ ],
+ "TabuCol": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "TabuCol is a tabu search for graph colouring."
+  }
+ ],
+ "Univariate marginal distribution algorithm (UMDA)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "UMDA is a named estimation of distribution algorithm."
   }
  ],
  "Variable neighbourhood descent": [
@@ -189,6 +870,24 @@
    "why": "Variable neighbourhood descent is a named VNS variant, a deterministic local search."
   }
  ],
+ "Welsh–Powell algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Welsh-Powell is a greedy graph colouring heuristic."
+  }
+ ],
+ "Worst-fit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Worst-fit is a named bin packing heuristic."
+  }
+ ],
  "k-opt": [
   {
    "outcome": "accepted",
@@ -196,6 +895,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:14 UTC",
    "why": "k-opt is a named local search family generalizing 2-opt and 3-opt."
+  }
+ ],
+ "probSAT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "probSAT is a named stochastic local search SAT heuristic."
   }
  ]
 }

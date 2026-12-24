@@ -3420,5 +3420,6 @@
  "ExInitializeResourceLite": "ExInitializeResourceLite Windows kernel function",
  "IoBuildDeviceIoControlRequest": "IoBuildDeviceIoControlRequest Windows driver function",
  "ProbeForRead": "ProbeForRead Windows kernel function",
+ "AddLocalAlternateComputerNameA": "AddLocalAlternateComputerNameA Windows API",
  "CryptProtectData": "CryptProtectData Windows API"
 }

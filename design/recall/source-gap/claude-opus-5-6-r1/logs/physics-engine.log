@@ -1,0 +1,25 @@
+--- opus call, 42s, exit 0, prompt 9173 chars, stdout 8132 chars
+name":"PhysBAM","aliases":[]},
+{"name":"ARCSim","aliases":[]},
+{"name":"mantaflow","aliases":["Manta flow"]},
+{"name":"DualSPHysics","aliases":[]},
+{"name":"Salva","aliases":["salva2d","salva3d"]}],
+"sources":[
+{"kind":"url","ref":"https://github.com/topics/fluid-simulation","path":"","why":"fluid solver repositories"},
+{"kind":"url","ref":"https://github.com/topics/cloth-simulation","path":"","why":"cloth solver repositories"},
+{"kind":"url","ref":"https://github.com/topics/soft-body","path":"","why":"deformable-body repositories"}]},
+{"kind":"npm-era JavaScript engines and framework built-ins","why":"No harvested source indexes npm or JavaScript repositories, so only the most famous web engines appear.","answers":[
+{"name":"Oimo.js","aliases":["oimojs"]},
+{"name":"PhysicsJS","aliases":["Physics.js"]},
+{"name":"cannon-es","aliases":["cannon es"]},
+{"name":"Arcade Physics","aliases":["Phaser Arcade Physics"]},
+{"name":"verlet-js","aliases":["verlet.js"]},
+{"name":"Box2DWeb","aliases":["box2dweb"]},
+{"name":"Goblin Physics","aliases":["GoblinPhysics","goblin.js"]},
+{"name":"JigLibJS","aliases":["JigLibJS2"]}],
+"sources":[
+{"kind":"url","ref":"https://github.com/topics/physics-engine?l=javascript","path":"","why":"JavaScript engine repositories"},
+{"kind":"url","ref":"https://www.npmjs.com/search?q=keywords:physics","path":"","why":"npm packages tagged physics"},
+{"kind":"local","ref":"src/awesome-javascript","path":"","why":"curated JavaScript libraries, already on disk"}]}
+]}
+stderr: usage: 6820 in, 5199 out

@@ -1,6 +1,6 @@
 # Recency: linux-system-call (Name a Linux system call)
 
-497 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
+664 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
 
 ## 1. Lifted one tier by a confirmed rise (0; 0 would move in the bank)
 
@@ -21,7 +21,7 @@
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 
 
-## 6. Answers no query can find (34)
+## 6. Answers no query can find (36)
 
-_exit, arm_sync_file_range, create_module, get_robust_list, get_thread_area, name_to_handle_at, open_by_handle_at, query_module, security, set_robust_list, set_thread_area, break, mpx, phys, prof, exit_group, timer_create, timer_delete, add_key, close_range, copy_file_range, delete_module, io_cancel, io_destroy, io_setup, io_submit, pivot_root, request_key, set_tid_address, landlock_add_rule, landlock_restrict_self, move_mount, open_tree, breakpoint
+_exit, arm_sync_file_range, create_module, get_robust_list, get_thread_area, name_to_handle_at, open_by_handle_at, query_module, security, set_robust_list, set_thread_area, break, mpx, phys, prof, exit_group, timer_create, timer_delete, add_key, close_range, copy_file_range, delete_module, io_cancel, io_destroy, io_setup, io_submit, pivot_root, request_key, set_tid_address, landlock_add_rule, landlock_restrict_self, move_mount, open_tree, breakpoint, map_shadow_stack, atomic_barrier
 

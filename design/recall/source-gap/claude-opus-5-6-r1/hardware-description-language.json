@@ -1,0 +1,602 @@
+{
+ "cid": "hardware-description-language",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Recent open-source HDLs and embedded hardware construction languages",
+   "why": "The Wikipedia categories need notable articles and linguist needs wide GitHub usage, so young project-level languages are absent from both.",
+   "answers": [
+    {
+     "name": "PyRTL",
+     "aliases": [
+      "Py RTL"
+     ]
+    },
+    {
+     "name": "PyMTL",
+     "aliases": [
+      "PyMTL3",
+      "Mamba"
+     ]
+    },
+    {
+     "name": "Veryl",
+     "aliases": [
+      "Veryl HDL"
+     ]
+    },
+    {
+     "name": "ROHD",
+     "aliases": [
+      "Rapid Open Hardware Development",
+      "Intel ROHD"
+     ]
+    },
+    {
+     "name": "Migen",
+     "aliases": [
+      "FHDL"
+     ]
+    },
+    {
+     "name": "Magma",
+     "aliases": [
+      "magma HDL"
+     ]
+    },
+    {
+     "name": "RustHDL",
+     "aliases": [
+      "Rust HDL",
+      "RHDL"
+     ]
+    },
+    {
+     "name": "PipelineC",
+     "aliases": [
+      "Pipeline C"
+     ]
+    },
+    {
+     "name": "TL-Verilog",
+     "aliases": [
+      "Transaction-Level Verilog",
+      "TLV"
+     ]
+    },
+    {
+     "name": "SpinalHDL",
+     "aliases": [
+      "Spinal"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "drom/awesome-hdl",
+     "path": "",
+     "why": "curated list of HDLs grouped by host language"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/hardware-description-language",
+     "path": "",
+     "why": "GitHub topic listing HDL projects"
+    }
+   ]
+  },
+  {
+   "kind": "Historical HDLs of the 1960s to 1980s",
+   "why": "These languages live in old papers and language catalogues, predate GitHub, and mostly lack their own Wikipedia article.",
+   "answers": [
+    {
+     "name": "CDL",
+     "aliases": [
+      "Computer Design Language",
+      "Chu's CDL"
+     ]
+    },
+    {
+     "name": "DDL",
+     "aliases": [
+      "Digital Design Language",
+      "Digital System Design Language"
+     ]
+    },
+    {
+     "name": "ISPS",
+     "aliases": [
+      "Instruction Set Processor Specifications"
+     ]
+    },
+    {
+     "name": "ISP",
+     "aliases": [
+      "Instruction Set Processor"
+     ]
+    },
+    {
+     "name": "AHPL",
+     "aliases": [
+      "A Hardware Programming Language"
+     ]
+    },
+    {
+     "name": "CONLAN",
+     "aliases": [
+      "Consensus Language"
+     ]
+    },
+    {
+     "name": "KARL",
+     "aliases": [
+      "KARL-III",
+      "Kaiserslautern Register Transfer Language"
+     ]
+    },
+    {
+     "name": "ELLA",
+     "aliases": [
+      "ELLA HDL"
+     ]
+    },
+    {
+     "name": "Zeus",
+     "aliases": [
+      "Zeus HDL"
+     ]
+    },
+    {
+     "name": "TI-HDL",
+     "aliases": [
+      "TIHDL",
+      "Texas Instruments HDL"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "language database with historical and obscure entries"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "dictionary with many old language entries"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Hardware_description_language",
+     "path": "",
+     "why": "history section and list of HDLs"
+    }
+   ]
+  },
+  {
+   "kind": "C-based and high-level synthesis hardware languages",
+   "why": "They are commercial or research C dialects usually filed under high-level synthesis or C to HDL rather than under HDLs.",
+   "answers": [
+    {
+     "name": "Handel-C",
+     "aliases": [
+      "Handel C"
+     ]
+    },
+    {
+     "name": "SpecC",
+     "aliases": [
+      "Spec C"
+     ]
+    },
+    {
+     "name": "HardwareC",
+     "aliases": [
+      "Hardware C"
+     ]
+    },
+    {
+     "name": "Impulse C",
+     "aliases": [
+      "ImpulseC"
+     ]
+    },
+    {
+     "name": "Mitrion-C",
+     "aliases": [
+      "Mitrion C"
+     ]
+    },
+    {
+     "name": "Streams-C",
+     "aliases": [
+      "Streams C"
+     ]
+    },
+    {
+     "name": "SA-C",
+     "aliases": [
+      "Single Assignment C",
+      "SAC"
+     ]
+    },
+    {
+     "name": "Transmogrifier C",
+     "aliases": [
+      "TMCC"
+     ]
+    },
+    {
+     "name": "Bach C",
+     "aliases": [
+      "BachC",
+      "Bach"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/C_to_HDL",
+     "path": "",
+     "why": "lists C-to-hardware languages and tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/High-level_synthesis",
+     "path": "",
+     "why": "tables of HLS tools with input languages"
+    }
+   ]
+  },
+  {
+   "kind": "Functional and Haskell-family HDLs",
+   "why": "They are research languages and Hackage libraries, which linguist counts as plain Haskell and Wikipedia rarely covers.",
+   "answers": [
+    {
+     "name": "Lava",
+     "aliases": [
+      "Chalmers Lava",
+      "Xilinx Lava"
+     ]
+    },
+    {
+     "name": "Kansas Lava",
+     "aliases": [
+      "KansasLava"
+     ]
+    },
+    {
+     "name": "muFP",
+     "aliases": [
+      "µFP",
+      "mu-FP"
+     ]
+    },
+    {
+     "name": "Ruby",
+     "aliases": [
+      "Ruby HDL",
+      "Sheeran's Ruby"
+     ]
+    },
+    {
+     "name": "Hydra",
+     "aliases": [
+      "Hydra HDL"
+     ]
+    },
+    {
+     "name": "Hawk",
+     "aliases": [
+      "Hawk HDL"
+     ]
+    },
+    {
+     "name": "ForSyDe",
+     "aliases": [
+      "Formal System Design"
+     ]
+    },
+    {
+     "name": "Blarney",
+     "aliases": [
+      "Blarney HDL"
+     ]
+    },
+    {
+     "name": "Wired",
+     "aliases": [
+      "Wired HDL"
+     ]
+    },
+    {
+     "name": "Hardcaml",
+     "aliases": [
+      "HardCaml"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://hackage.haskell.org/packages/",
+     "path": "",
+     "why": "package index by category, including Hardware"
+    },
+    {
+     "kind": "github",
+     "ref": "drom/awesome-hdl",
+     "path": "",
+     "why": "has Haskell and OCaml sections"
+    }
+   ]
+  },
+  {
+   "kind": "Academic typed, timing-safe and security-typed HDLs",
+   "why": "They appear in recent PL and architecture papers with small repositories, below the threshold of linguist and Wikipedia.",
+   "answers": [
+    {
+     "name": "Filament",
+     "aliases": [
+      "Filament HDL"
+     ]
+    },
+    {
+     "name": "Kôika",
+     "aliases": [
+      "Koika"
+     ]
+    },
+    {
+     "name": "Spade",
+     "aliases": [
+      "Spade HDL"
+     ]
+    },
+    {
+     "name": "Dahlia",
+     "aliases": [
+      "Dahlia HDL"
+     ]
+    },
+    {
+     "name": "Anvil",
+     "aliases": [
+      "Anvil HDL"
+     ]
+    },
+    {
+     "name": "PDL",
+     "aliases": [
+      "PipeDL",
+      "Pipeline Description Language"
+     ]
+    },
+    {
+     "name": "SecVerilog",
+     "aliases": [
+      "Sec Verilog"
+     ]
+    },
+    {
+     "name": "Sapper",
+     "aliases": [
+      "Sapper HDL"
+     ]
+    },
+    {
+     "name": "Caisson",
+     "aliases": [
+      "Caisson HDL"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://capra.cs.cornell.edu/latte24/",
+     "path": "",
+     "why": "workshop on languages and tools for accelerator design"
+    },
+    {
+     "kind": "github",
+     "ref": "drom/awesome-hdl",
+     "path": "",
+     "why": "includes newer research HDLs"
+    }
+   ]
+  },
+  {
+   "kind": "Vendor PLD and PAL-era languages",
+   "why": "They shipped inside proprietary 1980s and 1990s device tools, so they have no repositories and are usually mentioned only within device articles.",
+   "answers": [
+    {
+     "name": "PALASM",
+     "aliases": [
+      "PAL Assembler"
+     ]
+    },
+    {
+     "name": "CUPL",
+     "aliases": [
+      "WinCUPL",
+      "Compiler for Universal Programmable Logic"
+     ]
+    },
+    {
+     "name": "ABEL",
+     "aliases": [
+      "ABEL-HDL",
+      "Advanced Boolean Expression Language"
+     ]
+    },
+    {
+     "name": "AHDL",
+     "aliases": [
+      "Altera Hardware Description Language",
+      "Altera HDL"
+     ]
+    },
+    {
+     "name": "PLPL",
+     "aliases": [
+      "Programmable Logic Programming Language"
+     ]
+    },
+    {
+     "name": "AMAZE",
+     "aliases": [
+      "Signetics AMAZE"
+     ]
+    },
+    {
+     "name": "LOG/iC",
+     "aliases": [
+      "LOGiC",
+      "Isdata LOG/iC"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Programmable_Array_Logic",
+     "path": "",
+     "why": "section on PAL programming languages"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Programmable_logic_device",
+     "path": "",
+     "why": "names PLD programming languages"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "older vendor language entries"
+    }
+   ]
+  },
+  {
+   "kind": "Analog and mixed-signal HDLs",
+   "why": "The sources lean towards digital RTL, while analog languages belong to proprietary simulators or are covered as extensions of their parent language.",
+   "answers": [
+    {
+     "name": "Verilog-A",
+     "aliases": [
+      "VerilogA",
+      "Verilog A"
+     ]
+    },
+    {
+     "name": "Verilog-AMS",
+     "aliases": [
+      "Verilog AMS"
+     ]
+    },
+    {
+     "name": "VHDL-AMS",
+     "aliases": [
+      "VHDL AMS",
+      "IEEE 1076.1"
+     ]
+    },
+    {
+     "name": "SystemC AMS",
+     "aliases": [
+      "SystemC-AMS"
+     ]
+    },
+    {
+     "name": "MAST",
+     "aliases": [
+      "Saber MAST"
+     ]
+    },
+    {
+     "name": "SpectreHDL",
+     "aliases": [
+      "Spectre HDL"
+     ]
+    },
+    {
+     "name": "HDL-A",
+     "aliases": [
+      "HDLA"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Hardware_description_language",
+     "path": "",
+     "why": "has a list of analog circuit design HDLs"
+    }
+   ]
+  },
+  {
+   "kind": "Asynchronous circuit description languages",
+   "why": "Clockless design is a niche with its own CSP-derived languages, documented by research groups rather than in general HDL lists.",
+   "answers": [
+    {
+     "name": "Balsa",
+     "aliases": [
+      "Balsa HDL"
+     ]
+    },
+    {
+     "name": "Tangram",
+     "aliases": [
+      "Philips Tangram"
+     ]
+    },
+    {
+     "name": "Haste",
+     "aliases": [
+      "Handshake Solutions Haste"
+     ]
+    },
+    {
+     "name": "CHP",
+     "aliases": [
+      "Communicating Hardware Processes"
+     ]
+    },
+    {
+     "name": "ACT",
+     "aliases": [
+      "Asynchronous Circuit Toolkit",
+      "ACT language"
+     ]
+    },
+    {
+     "name": "LARD",
+     "aliases": [
+      "Language for Asynchronous Research and Development"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Asynchronous_circuit",
+     "path": "",
+     "why": "overview of clockless design and its languages"
+    },
+    {
+     "kind": "github",
+     "ref": "asyncvlsi/act",
+     "path": "",
+     "why": "ACT toolkit, covering ACT and its CHP sublanguage"
+    }
+   ]
+  }
+ ]
+}

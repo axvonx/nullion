@@ -11,6 +11,30 @@
    "why": "Psychologist; not computing."
   }
  ],
+ "Alanah Pearce": [
+  {
+   "first_why": "Games journalist and writer; computing notability unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:10 UTC",
+   "why": "Journalist and game writer, not computing work."
+  }
+ ],
+ "Alex Hanna": [
+  {
+   "first_why": "Sociologist and DAIR director; computing notability and identification need owner check.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:10 UTC",
+   "why": "Trans AI ethics researcher, DAIR research director, formerly Google Ethical AI; the article found is a namesake."
+  }
+ ],
  "Andrew Hodges": [
   {
    "first_why": "Gay Turing biographer and mathematician; computing notability borderline.",
@@ -56,6 +80,15 @@
    "why": "Dutch educator, writer and politician; not computing."
   }
  ],
+ "Arlan Hamilton": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:10 UTC",
+   "why": "Backstage Capital founder, openly lesbian tech investor."
+  }
+ ],
  "Arlene Halko": [
   {
    "first_why": "Unknown person; computing notability unverified.",
@@ -68,6 +101,30 @@
    "why": "Physicist; not notable in computing."
   }
  ],
+ "Aubrey Edwards": [
+  {
+   "first_why": "Wrestling referee; likely not computing, needs owner check.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:10 UTC",
+   "why": "Wikipedia lists her as a computer scientist and game producer; she is bisexual."
+  }
+ ],
+ "Chelsea Manning": [
+  {
+   "first_why": "Openly trans, but notability in computing is borderline (intelligence analyst, whistleblower).",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:10 UTC",
+   "why": "Whistleblower and intelligence analyst, not notable in computing."
+  }
+ ],
  "Chris Hughes": [
   {
    "outcome": "left: the precision guard flagged it (Facebook co-founder Chris Hughes is openly gay and is notable in computing, so he fits the scope. Memory leak tier is too deep for a fairly well-known tech founder; race or leak would suit better.)",
@@ -75,6 +132,13 @@
    "verdict": "accept",
    "when": "2026-12-22 05:35 UTC",
    "why": "Facebook co-founder Chris Hughes is openly gay, married to Sean Eldridge."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:10 UTC",
+   "why": "Facebook co-founder, openly gay."
   }
  ],
  "Christa Muth": [
@@ -87,6 +151,33 @@
    "verdict": "reject",
    "when": "2026-12-18 01:58 UTC",
    "why": "Swiss business and systems theorist; not computing."
+  }
+ ],
+ "Christine Lemmer-Webber": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:10 UTC",
+   "why": "ActivityPub co-author, openly trans free software developer."
+  }
+ ],
+ "Christine Love": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:10 UTC",
+   "why": "Queer game developer listed in Wikipedia LGBTQ video game developers."
+  }
+ ],
+ "Christopher Strachey": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:10 UTC",
+   "why": "Computing pioneer, classified LGBTQ by Wikipedia."
   }
  ],
  "Christopher Wylie": [
@@ -134,6 +225,18 @@
    "why": "Mexican bioengineer; not notable in computing."
   }
  ],
+ "Danielle Foré": [
+  {
+   "first_why": "Elementary OS founder, openly trans, but no own Wikipedia article.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:10 UTC",
+   "why": "Founder of elementary OS, publicly trans."
+  }
+ ],
  "David Bohnett": [
   {
    "outcome": "accepted",
@@ -141,6 +244,18 @@
    "verdict": "accept",
    "when": "2026-12-22 05:35 UTC",
    "why": "David Bohnett, GeoCities founder, is openly gay and a philanthropist."
+  }
+ ],
+ "David Gaider": [
+  {
+   "first_why": "Game writer; computing notability borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:10 UTC",
+   "why": "Game writer, not computing work."
   }
  ],
  "Elke Mackenzie": [
@@ -155,6 +270,54 @@
    "why": "Botanist; not computing."
   }
  ],
+ "Em Essex": [
+  {
+   "first_why": "Game developer; notability and identification need check.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:10 UTC",
+   "why": "Musician with a fictional persona, not notable in computing."
+  }
+ ],
+ "Emilia Schatz": [
+  {
+   "first_why": "Game developer; notability needs check.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:10 UTC",
+   "why": "Naughty Dog game designer, in LGBTQ developers category."
+  }
+ ],
+ "Emma Kinema": [
+  {
+   "first_why": "Game developer; notability needs check.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:10 UTC",
+   "why": "Trans video game programmer."
+  }
+ ],
+ "Eric Allman": [
+  {
+   "first_why": "Sendmail author; public LGBTQ identification not confirmed.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:10 UTC",
+   "why": "Sendmail author, openly gay, married to Kirk McKusick."
+  }
+ ],
  "Estelle Asmodelle": [
   {
    "first_why": "Trans scientist and model; computing notability unclear.",
@@ -167,6 +330,42 @@
    "why": "Astronomer, dancer and actress; not computing."
   }
  ],
+ "Gabby DaRienzo": [
+  {
+   "first_why": "Game developer; notability needs check.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:10 UTC",
+   "why": "Game designer, in LGBTQ developers category."
+  }
+ ],
+ "Gareth Damian Martin": [
+  {
+   "first_why": "Game developer, listed in category; computing notability borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:10 UTC",
+   "why": "Indie game developer, in LGBTQ developers category."
+  }
+ ],
+ "Gordon Bellamy": [
+  {
+   "first_why": "Games industry executive; notability needs check.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:10 UTC",
+   "why": "Video game programmer and executive, openly gay."
+  }
+ ],
  "J. C. C. McKinsey": [
   {
    "first_why": "Gay logician and game theorist; computing link unclear.",
@@ -177,6 +376,150 @@
    "verdict": "reject",
    "when": "2026-12-18 01:58 UTC",
    "why": "Logician and game theorist; not notable in computing."
+  }
+ ],
+ "Jacques Servin": [
+  {
+   "first_why": "Programmer and activist; LGBTQ identification needs check.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:10 UTC",
+   "why": "Gay Maxis programmer behind the SimCopter easter egg."
+  }
+ ],
+ "Jamie Faye Fenton": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:10 UTC",
+   "why": "Atari-era programmer, openly trans woman."
+  }
+ ],
+ "Jeb Havens": [
+  {
+   "first_why": "Game developer; notability needs check.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:10 UTC",
+   "why": "Gay game and puzzle designer."
+  }
+ ],
+ "Jennell Jaquays": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:10 UTC",
+   "why": "Trans game designer and developer, publicly identified."
+  }
+ ],
+ "Jessica Mak": [
+  {
+   "first_why": "Game developer; notability needs check.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:10 UTC",
+   "why": "Indie game developer, in LGBTQ developers category."
+  }
+ ],
+ "Joel Simkhai": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:10 UTC",
+   "why": "Grindr founder, openly gay."
+  }
+ ],
+ "Jon Hall": [
+  {
+   "first_why": "No known public LGBTQ+ identification found.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:10 UTC",
+   "why": "Linux advocate maddog Hall came out publicly as gay in 2012."
+  }
+ ],
+ "Juno Morrow": [
+  {
+   "first_why": "Game developer; notability needs check.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:10 UTC",
+   "why": "Trans video game designer."
+  }
+ ],
+ "Justine Tunney": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:10 UTC",
+   "why": "Programmer, publicly trans woman."
+  }
+ ],
+ "Kate Craig-Wood": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:10 UTC",
+   "why": "Memset founder, openly trans."
+  }
+ ],
+ "Keith Rabois": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:10 UTC",
+   "why": "PayPal, LinkedIn and Square executive, openly gay."
+  }
+ ],
+ "Kristin Paget": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:10 UTC",
+   "why": "Security researcher, openly trans woman."
+  }
+ ],
+ "Leah Rowe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:10 UTC",
+   "why": "Libreboot founder, openly trans woman."
+  }
+ ],
+ "Lena Raine": [
+  {
+   "first_why": "Game composer, not clearly computing.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:10 UTC",
+   "why": "Game composer, not computing work."
   }
  ],
  "Marina Logares": [
@@ -200,6 +543,39 @@
    "why": "Martine Rothblatt, trans founder of Sirius XM and satellite tech entrepreneur."
   }
  ],
+ "Matt Conn": [
+  {
+   "first_why": "Matt Conn is a game developer in an LGBTQ category; computing notability and identification unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:10 UTC",
+   "why": "Founder of Midboss and GaymerX, a games company executive."
+  }
+ ],
+ "Mattie Brice": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:10 UTC",
+   "why": "Mattie Brice, game designer and critic (Mainichi), is a trans woman listed in Wikipedia's LGBTQ developers category."
+  }
+ ],
+ "Merritt Kopas": [
+  {
+   "first_why": "Trans game developer; notability needs owner check.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:10 UTC",
+   "why": "Trans video game designer, now known as Merritt K."
+  }
+ ],
  "Michael Francis Fay": [
   {
    "first_why": "Unknown person; computing notability unverified.",
@@ -219,6 +595,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:35 UTC",
    "why": "Naomi Ceder, trans Python community leader and former PSF chair."
+  }
+ ],
+ "Nicky Case": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:10 UTC",
+   "why": "Nicky Case, game developer of Explorable Explanations, publicly identifies as nonbinary/queer; Wikipedia lists them as LGBTQ."
   }
  ],
  "Nua Fuentes": [
@@ -245,6 +630,36 @@
    "why": "Psychologist; not computing."
   }
  ],
+ "Os Keyes": [
+  {
+   "first_why": "Trans researcher in AI and gender; notability in computing uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:10 UTC",
+   "why": "Trans researcher in HCI and AI ethics."
+  }
+ ],
+ "Peter Landin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:10 UTC",
+   "why": "Computer scientist, listed in Wikipedia LGBTQ academics category."
+  }
+ ],
+ "Ric Weiland": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:10 UTC",
+   "why": "Early Microsoft programmer, openly gay."
+  }
+ ],
  "Robert M. Anderson": [
   {
    "first_why": "Gay mathematical economist; computing notability unclear, ambiguous name.",
@@ -255,6 +670,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:58 UTC",
    "why": "Mathematical economist; not notable in computing."
+  }
+ ],
+ "Robert Yang": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:10 UTC",
+   "why": "Openly gay game developer."
   }
  ],
  "Robyn Leigh Tanguay": [
@@ -293,6 +717,15 @@
    "why": "Biologist; not computing."
   }
  ],
+ "Sandy Stone": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:10 UTC",
+   "why": "Trans scholar of cyberspace and computing, publicly identified."
+  }
+ ],
  "Tom Boellstorff": [
   {
    "first_why": "Gay anthropologist of virtual worlds; computing notability is borderline.",
@@ -303,6 +736,36 @@
    "verdict": "reject",
    "when": "2026-12-18 01:58 UTC",
    "why": "Anthropologist of virtual worlds; not notable in computing itself."
+  }
+ ],
+ "Veda Hlubinka Cook": [
+  {
+   "first_why": "Veda Hlubinka Cook is in the LGBTQ developers category; notability in computing unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:10 UTC",
+   "why": "Wikipedia article in the LGBTQ video game developers category."
+  }
+ ],
+ "Vivienne Ming": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:10 UTC",
+   "why": "Openly trans AI scientist and entrepreneur."
+  }
+ ],
+ "danah boyd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:10 UTC",
+   "why": "Technology researcher, publicly queer."
   }
  ]
 }

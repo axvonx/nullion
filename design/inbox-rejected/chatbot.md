@@ -31,3 +31,13 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Alexaphone (suggested: race) — Not a known assistant; likely a wiki-page oddity
 - The Digital Village (suggested: heisenbug) — Website/community, not a chatbot
 - Rhasspy | https://github.com/rhasspy (suggested: race) — Rhasspy is a voice toolkit/framework, out of scope
+
+## 2026-12-22
+
+- Mohan Embar (suggested: heisenbug) — Person's name (author of Loebner winner), not a chatbot name.
+- Noah Duncan (suggested: heisenbug) — Person's name, a Loebner winner's author, not a chatbot.
+- Richard Churchill and Marie-Claire Jenkins (suggested: heisenbug) — Two people's names (authors of Jabberwacky-related entry), not a chatbot.
+- Robby Garner (suggested: heisenbug) — Person's name (Loebner winner author), not a chatbot.
+- Robert Medeksza (suggested: heisenbug) — Person's name (author of Loebner winner), not a chatbot.
+- Scott Hutchins (suggested: heisenbug) — Person's name, not a chatbot.
+- Tim Child (suggested: heisenbug) — Person's name, not a chatbot.

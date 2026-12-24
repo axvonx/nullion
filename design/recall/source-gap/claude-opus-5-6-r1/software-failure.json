@@ -1,0 +1,666 @@
+{
+ "cid": "software-failure",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Named CPU and chipset hardware bugs",
+   "why": "The failure categories cover general and structural engineering failure, while processor errata are filed under hardware bugs and CPU articles.",
+   "answers": [
+    {
+     "name": "Pentium F00F bug",
+     "aliases": [
+      "F00F bug",
+      "F00F",
+      "Intel F00F bug"
+     ]
+    },
+    {
+     "name": "Cyrix coma bug",
+     "aliases": [
+      "coma bug",
+      "Cyrix 6x86 coma bug"
+     ]
+    },
+    {
+     "name": "AMD Phenom TLB bug",
+     "aliases": [
+      "Phenom TLB bug",
+      "AMD TLB bug",
+      "Barcelona TLB bug"
+     ]
+    },
+    {
+     "name": "Meltdown",
+     "aliases": [
+      "Meltdown vulnerability",
+      "CVE-2017-5754"
+     ]
+    },
+    {
+     "name": "Spectre",
+     "aliases": [
+      "Spectre vulnerability",
+      "Spectre bug"
+     ]
+    },
+    {
+     "name": "Intel Raptor Lake instability",
+     "aliases": [
+      "Vmin shift instability",
+      "13th and 14th gen Intel crashing",
+      "Raptor Lake crashes"
+     ]
+    },
+    {
+     "name": "Intel Atom C2000 clock failure",
+     "aliases": [
+      "Atom C2000 bug",
+      "AVR54",
+      "C2000 LPC clock bug"
+     ]
+    },
+    {
+     "name": "Haswell TSX bug",
+     "aliases": [
+      "TSX bug",
+      "Intel TSX erratum"
+     ]
+    },
+    {
+     "name": "Cougar Point SATA bug",
+     "aliases": [
+      "Sandy Bridge chipset bug",
+      "Intel 6 Series SATA bug"
+     ]
+    },
+    {
+     "name": "Zenbleed",
+     "aliases": [
+      "CVE-2023-20593"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Hardware bugs",
+     "path": "",
+     "why": "lists named processor bugs"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Transient_execution_CPU_vulnerability.links.txt",
+     "path": "",
+     "why": "lists the Spectre and Meltdown family"
+    }
+   ]
+  },
+  {
+   "kind": "Branded software vulnerabilities",
+   "why": "Named security flaws are categorised under computer security, not under failure or engineering failures.",
+   "answers": [
+    {
+     "name": "Shellshock",
+     "aliases": [
+      "Bashdoor",
+      "Bash bug",
+      "CVE-2014-6271"
+     ]
+    },
+    {
+     "name": "Log4Shell",
+     "aliases": [
+      "Log4j vulnerability",
+      "Log4j bug",
+      "CVE-2021-44228"
+     ]
+    },
+    {
+     "name": "goto fail",
+     "aliases": [
+      "Apple goto fail bug",
+      "Apple SSL bug",
+      "CVE-2014-1266"
+     ]
+    },
+    {
+     "name": "Debian OpenSSL predictable RNG bug",
+     "aliases": [
+      "Debian OpenSSL bug",
+      "Debian weak keys",
+      "CVE-2008-0166"
+     ]
+    },
+    {
+     "name": "Dirty COW",
+     "aliases": [
+      "Dirty copy-on-write",
+      "CVE-2016-5195"
+     ]
+    },
+    {
+     "name": "Stagefright",
+     "aliases": [
+      "Stagefright bug",
+      "Android Stagefright"
+     ]
+    },
+    {
+     "name": "Cloudbleed",
+     "aliases": [
+      "Cloudflare memory leak bug"
+     ]
+    },
+    {
+     "name": "BlueKeep",
+     "aliases": [
+      "CVE-2019-0708"
+     ]
+    },
+    {
+     "name": "POODLE",
+     "aliases": [
+      "POODLE attack",
+      "CVE-2014-3566"
+     ]
+    },
+    {
+     "name": "Dirty Pipe",
+     "aliases": [
+      "CVE-2022-0847"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "hannob/vulns",
+     "path": "README.md",
+     "why": "list of named vulnerabilities"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer security exploits",
+     "path": "",
+     "why": "articles on named flaws and exploits"
+    }
+   ]
+  },
+  {
+   "kind": "Date, clock and counter rollover bugs",
+   "why": "Calendar and time-storage faults are filed under time or software bugs, and most are sections of a list article with no page of their own.",
+   "answers": [
+    {
+     "name": "Year 2038 problem",
+     "aliases": [
+      "Y2K38",
+      "Y2038",
+      "Epochalypse",
+      "Unix Y2K"
+     ]
+    },
+    {
+     "name": "Zune 30 leap year bug",
+     "aliases": [
+      "Zune bug",
+      "Zune freeze",
+      "Z2K"
+     ]
+    },
+    {
+     "name": "GPS week number rollover",
+     "aliases": [
+      "GPS rollover",
+      "GPS week rollover"
+     ]
+    },
+    {
+     "name": "PlayStation 3 leap year bug",
+     "aliases": [
+      "PS3 leap year bug",
+      "ApocalyPS3",
+      "8001050F"
+     ]
+    },
+    {
+     "name": "Microsoft Exchange Y2K22 bug",
+     "aliases": [
+      "Y2K22",
+      "Exchange year 2022 bug"
+     ]
+    },
+    {
+     "name": "iPhone 1 January 1970 bug",
+     "aliases": [
+      "iOS 1970 bug",
+      "1970 bug"
+     ]
+    },
+    {
+     "name": "Year 2010 problem",
+     "aliases": [
+      "Y2K10",
+      "German bank card 2010 bug"
+     ]
+    },
+    {
+     "name": "Boeing 787 248-day bug",
+     "aliases": [
+      "787 generator control unit overflow",
+      "Dreamliner 248 day bug"
+     ]
+    },
+    {
+     "name": "Windows 95 49.7-day bug",
+     "aliases": [
+      "49.7 day bug",
+      "Windows 49.7 days crash"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Time_formatting_and_storage_bugs",
+     "path": "",
+     "why": "enumerates date and rollover bugs by year"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Software bugs",
+     "path": "",
+     "why": "holds the standalone date bug articles"
+    }
+   ]
+  },
+  {
+   "kind": "Spacecraft and launch software losses",
+   "why": "Missions are categorised by programme, year or launch failure, so a software cause does not place them in the failure categories.",
+   "answers": [
+    {
+     "name": "Mariner 1",
+     "aliases": [
+      "Mariner 1 hyphen bug",
+      "most expensive hyphen in history"
+     ]
+    },
+    {
+     "name": "Mars Polar Lander",
+     "aliases": [
+      "MPL",
+      "Mars Polar Lander crash"
+     ]
+    },
+    {
+     "name": "Boeing Starliner Orbital Flight Test",
+     "aliases": [
+      "Starliner OFT-1",
+      "Boeing OFT",
+      "Starliner clock error"
+     ]
+    },
+    {
+     "name": "Schiaparelli EDM",
+     "aliases": [
+      "Schiaparelli lander",
+      "ExoMars Schiaparelli crash"
+     ]
+    },
+    {
+     "name": "Hitomi",
+     "aliases": [
+      "ASTRO-H",
+      "Hitomi satellite breakup"
+     ]
+    },
+    {
+     "name": "Spirit rover flash memory anomaly",
+     "aliases": [
+      "Spirit sol 18 anomaly",
+      "Spirit flash bug"
+     ]
+    },
+    {
+     "name": "Hakuto-R Mission 1",
+     "aliases": [
+      "Hakuto-R",
+      "ispace lunar lander crash"
+     ]
+    },
+    {
+     "name": "Clementine",
+     "aliases": [
+      "Clementine spacecraft",
+      "Clementine thruster malfunction"
+     ]
+    },
+    {
+     "name": "Titan IV B-32 Milstar failure",
+     "aliases": [
+      "Milstar 3 launch failure",
+      "Titan IVB Centaur Milstar"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_software_bugs",
+     "path": "",
+     "why": "has a space section"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Satellite launch failures",
+     "path": "",
+     "why": "lists failed launches, needs filtering for software causes"
+    }
+   ]
+  },
+  {
+   "kind": "Failed government and enterprise IT systems",
+   "why": "These are filed under public administration, scandals or national government IT, not under engineering failure.",
+   "answers": [
+    {
+     "name": "Horizon IT scandal",
+     "aliases": [
+      "British Post Office scandal",
+      "Post Office Horizon",
+      "Fujitsu Horizon"
+     ]
+    },
+    {
+     "name": "Phoenix pay system",
+     "aliases": [
+      "Phoenix payroll",
+      "Canada Phoenix pay system"
+     ]
+    },
+    {
+     "name": "London Ambulance Service dispatch failure",
+     "aliases": [
+      "LASCAD",
+      "London Ambulance 1992",
+      "London Ambulance Service CAD"
+     ]
+    },
+    {
+     "name": "HealthCare.gov launch failure",
+     "aliases": [
+      "HealthCare.gov",
+      "Obamacare website launch"
+     ]
+    },
+    {
+     "name": "Virtual Case File",
+     "aliases": [
+      "FBI Virtual Case File",
+      "VCF"
+     ]
+    },
+    {
+     "name": "Queensland Health payroll failure",
+     "aliases": [
+      "Queensland Health payroll system",
+      "Queensland payroll disaster"
+     ]
+    },
+    {
+     "name": "Denver Airport baggage system",
+     "aliases": [
+      "Denver International Airport baggage handling",
+      "DIA baggage system"
+     ]
+    },
+    {
+     "name": "Novopay",
+     "aliases": [
+      "New Zealand teacher payroll",
+      "Novopay debacle"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_failed_and_overbudget_custom_software_projects",
+     "path": "",
+     "why": "table of failed software projects"
+    }
+   ]
+  },
+  {
+   "kind": "Famous video game bugs",
+   "why": "Game glitches are filed under video game categories, which the engineering failure tree does not reach.",
+   "answers": [
+    {
+     "name": "MissingNo.",
+     "aliases": [
+      "MissingNo",
+      "Missing Number",
+      "Pokemon MissingNo glitch"
+     ]
+    },
+    {
+     "name": "Corrupted Blood incident",
+     "aliases": [
+      "Corrupted Blood",
+      "World of Warcraft plague"
+     ]
+    },
+    {
+     "name": "Pac-Man level 256 glitch",
+     "aliases": [
+      "Pac-Man kill screen",
+      "Pac-Man split screen",
+      "Map 256 glitch"
+     ]
+    },
+    {
+     "name": "Minus World",
+     "aliases": [
+      "World -1",
+      "Super Mario Bros. Minus World"
+     ]
+    },
+    {
+     "name": "Donkey Kong kill screen",
+     "aliases": [
+      "Donkey Kong level 22"
+     ]
+    },
+    {
+     "name": "Far Lands",
+     "aliases": [
+      "Minecraft Far Lands"
+     ]
+    },
+    {
+     "name": "EVE Online boot.ini bug",
+     "aliases": [
+      "EVE Online boot.ini deletion",
+      "EVE Trinity boot.ini"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game glitches",
+     "path": "",
+     "why": "lists glitches with their own articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_software_bugs",
+     "path": "",
+     "why": "has a video gaming section"
+    }
+   ]
+  },
+  {
+   "kind": "Safety-critical failures in transport, medicine, power and defence",
+   "why": "Such events are filed as aviation accidents, blackouts, recalls or military incidents, with the software cause only in the text.",
+   "answers": [
+    {
+     "name": "Boeing 737 MAX MCAS",
+     "aliases": [
+      "MCAS",
+      "737 MAX crashes",
+      "Maneuvering Characteristics Augmentation System"
+     ]
+    },
+    {
+     "name": "Northeast blackout of 2003",
+     "aliases": [
+      "2003 blackout",
+      "XA/21 bug",
+      "GE XA/21 race condition"
+     ]
+    },
+    {
+     "name": "1983 Soviet nuclear false alarm incident",
+     "aliases": [
+      "Petrov incident",
+      "Oko false alarm"
+     ]
+    },
+    {
+     "name": "Qantas Flight 72",
+     "aliases": [
+      "QF72"
+     ]
+    },
+    {
+     "name": "USS Yorktown Smart Ship failure",
+     "aliases": [
+      "USS Yorktown divide by zero",
+      "Yorktown Windows NT crash"
+     ]
+    },
+    {
+     "name": "Panama radiotherapy accident",
+     "aliases": [
+      "Multidata",
+      "Instituto Oncologico Nacional accident",
+      "Panama radiation overdoses"
+     ]
+    },
+    {
+     "name": "F-22 International Date Line bug",
+     "aliases": [
+      "F-22 date line bug",
+      "Raptor date line crash"
+     ]
+    },
+    {
+     "name": "2015 Seville Airbus A400M crash",
+     "aliases": [
+      "A400M crash",
+      "Airbus A400M Seville"
+     ]
+    },
+    {
+     "name": "Toyota unintended acceleration",
+     "aliases": [
+      "Toyota sudden acceleration",
+      "Toyota ETCS bug"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_software_bugs",
+     "path": "",
+     "why": "sections by domain, including medical, transport and military"
+    },
+    {
+     "kind": "url",
+     "ref": "https://catless.ncl.ac.uk/Risks/",
+     "path": "",
+     "why": "RISKS Digest archive of computer-related incidents"
+    }
+   ]
+  },
+  {
+   "kind": "Trading, banking and cryptocurrency software failures",
+   "why": "Market glitches and blockchain bugs are filed under finance and cryptocurrency, and many exist only in post-mortems.",
+   "answers": [
+    {
+     "name": "Vancouver Stock Exchange index error",
+     "aliases": [
+      "Vancouver Stock Exchange rounding error",
+      "VSE truncation bug"
+     ]
+    },
+    {
+     "name": "Bitcoin value overflow incident",
+     "aliases": [
+      "Bitcoin 184 billion bug",
+      "CVE-2010-5139",
+      "Bitcoin overflow bug"
+     ]
+    },
+    {
+     "name": "Parity multisig wallet freeze",
+     "aliases": [
+      "Parity wallet bug",
+      "Parity wallet freeze",
+      "devops199"
+     ]
+    },
+    {
+     "name": "Facebook IPO Nasdaq glitch",
+     "aliases": [
+      "Nasdaq Facebook IPO failure",
+      "Facebook IPO glitch"
+     ]
+    },
+    {
+     "name": "BATS IPO failure",
+     "aliases": [
+      "BATS Global Markets IPO glitch",
+      "BATS 2012 IPO"
+     ]
+    },
+    {
+     "name": "Bank of New York 1985 computer failure",
+     "aliases": [
+      "Bank of New York overdraft bug",
+      "BoNY 1985"
+     ]
+    },
+    {
+     "name": "Bitcoin March 2013 chain fork",
+     "aliases": [
+      "Bitcoin 0.8 fork",
+      "2013 Bitcoin fork",
+      "BIP 50"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/post-mortems/README.md",
+     "path": "",
+     "why": "post-mortem list including financial incidents"
+    },
+    {
+     "kind": "github",
+     "ref": "danluu/post-mortems",
+     "path": "README.md",
+     "why": "upstream copy of the same list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.bitcoin.it/wiki/Common_Vulnerabilities_and_Exposures",
+     "path": "",
+     "why": "enumerates Bitcoin bugs"
+    }
+   ]
+  }
+ ]
+}

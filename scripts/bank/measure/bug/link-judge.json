@@ -128,5 +128,10 @@
   "title": "File_inclusion_vulnerability",
   "verdict": "own",
   "about": "File inclusion vulnerabilities, including remote file inclusion attacks"
+ },
+ "Y10K problem": {
+  "title": "Time_formatting_and_storage_bugs",
+  "verdict": "parent",
+  "about": "Overview of software bugs in time formatting and storage"
  }
 }

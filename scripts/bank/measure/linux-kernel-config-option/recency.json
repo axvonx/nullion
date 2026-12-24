@@ -1,10 +1,10 @@
 {
  "measured": "2026-12-01",
  "since": "2024-12-01",
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "tide": {
-  "wiki": 0.587,
-  "hn": 0.84
+  "wiki": 0.582,
+  "hn": 0.831
  },
  "rises": {
   "zswap": {
@@ -14,6 +14,10 @@
   "zram": {
    "how": "solo",
    "signals": "hn \"zram\": 165 in the two years to 2024-12, 275 since (216 of them in the last 12 months), by 107 people before and 172 since in 104 threads"
+  },
+  "VXLAN": {
+   "how": "solo",
+   "signals": "hn \"vxlan\": 55 in the two years to 2024-12, 71 since (55 of them in the last 12 months), by 45 people before and 58 since in 36 threads"
   }
  }
 }

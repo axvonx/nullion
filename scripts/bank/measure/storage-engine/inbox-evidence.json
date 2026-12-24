@@ -1,10 +1,60 @@
 {
+ "AOCO": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AOCS, Greenplum AOCO, append-optimized column-oriented",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AgateDB": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Agate, agatedb",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "BlobDB": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Borland Database Engine": [
+  {
+   "source": "wiki:Category:Database engines",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Borland Database Engine",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called BDE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "C-ISAM": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/ISAM",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Informix C-ISAM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Couchstore": [
@@ -21,6 +71,14 @@
    "text": "dbm",
    "via": "authority-finds.py (storage-engine.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "DeltaTree": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Delta Tree, TiFlash DeltaTree",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "DuckDB": [
@@ -50,6 +108,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Enscribe": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ISAM",
+   "text": "Enscribe",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FAWN-DS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called FAWN, FAWN Data Store",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "FEDERATED": [
   {
    "source": "https://mariadb.com/kb/en/storage-engines/",
@@ -64,12 +138,28 @@
    "when": "2026-12-07"
   }
  ],
+ "FairCom DB": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ISAM",
+   "text": "FairCom DB [ 5 ]",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "FlashStore": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "HashKV": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Hekaton": [
@@ -86,6 +176,20 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Hydra",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hypercore": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called TimescaleDB Hypercore",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "ISAM": [
@@ -94,6 +198,26 @@
    "under": "probe.json",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "InfiniDB": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Comparison_of_MySQL_database_engines",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:InfiniDB",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Calpont InfiniDB",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "InfinityDB": [
@@ -120,12 +244,54 @@
    "when": "2026-12-21"
   }
  ],
+ "KVell": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LLAMA": [
+  {
+   "source": "url:https://dbdb.io/browse",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Deuteronomy LLAMA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "LevelDB": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called leveldbjni",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LotusDB": [
+  {
+   "source": "github:avelino/awesome-go README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called lotusdb",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "MERGE": [
@@ -142,6 +308,14 @@
    "when": "2026-12-06"
   }
  ],
+ "MVStore": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called H2 MVStore",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Magma": [
   {
    "source": "model memory",
@@ -156,6 +330,28 @@
    "text": "MapDB",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Masstree": [
+  {
+   "source": "url:https://dbdb.io/browse",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Microsoft Access Database Engine": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ISAM",
+   "text": "Access Database Engine",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "MongoRocks": [
@@ -190,12 +386,44 @@
    "when": "2026-12-06"
   }
  ],
+ "PebblesDB": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Pebbles DB",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Persistit": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Akiban Persistit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Perst": [
   {
    "source": "https://en.wikipedia.org/wiki/Perst",
    "text": "Perst",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Persy": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Plasma": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Couchbase Plasma",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Prometheus TSDB": [
@@ -206,12 +434,90 @@
    "when": "2026-12-21"
   }
  ],
+ "Q4M": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Queue for MySQL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "RRDtool": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Raima": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called RDM, db_Vista",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Record Management Services": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/ISAM",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Record Management Services",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called OpenVMS RMS, RMS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/ISAM",
+   "text": "Record Management Services",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/ISAM",
+   "text": "Digital Equipment Corporation Record Management Services",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Redwood": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called FoundationDB Redwood, ssd-redwood-1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "RocksDB": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called rocksdb cloud",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "RoseDB": [
+  {
+   "source": "github:avelino/awesome-go README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called rosedb",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "SDBM": [
@@ -234,6 +540,36 @@
    "text": "SEQUENCE Storage Engine",
    "via": "authority-finds.py (storage-engine.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "SILT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Small Index Large Table",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ScaleDB": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ScaleDB storage engine",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Shore Storage Manager": [
+  {
+   "source": "url:https://dbdb.io/browse",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Speedb": [
@@ -266,6 +602,42 @@
    "when": "2026-12-06"
   }
  ],
+ "TDB": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/DBM_(computing)",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Samba TDB, Samba tdb, Trivial Database",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/DBM_(computing)",
+   "text": "tdb",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TerarkDB": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Terark",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Tianmu": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called StoneDB Tianmu",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "TideSQL": [
   {
    "source": "https://mariadb.com/kb/en/storage-engines/",
@@ -280,12 +652,28 @@
    "when": "2026-12-06"
   }
  ],
+ "TinyCDB": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "TokuFT": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "ToplingDB": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Topling",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "VIDEX Storage Engine": [
@@ -302,12 +690,40 @@
    "when": "2026-12-07"
   }
  ],
+ "VSAM": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/ISAM",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Virtual Storage Access Method",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/ISAM",
+   "text": "VSAM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Verneuil": [
   {
    "source": "https://github.com/pditommaso/awesome-db",
    "text": "verneuil",
    "via": "authority-finds.py (storage-engine.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "VertiPaq": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called xVelocity",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Whisper": [
@@ -318,12 +734,58 @@
    "when": "2026-12-21"
   }
  ],
+ "WiscKey": [
+  {
+   "source": "github:pingcap/awesome-database-learning README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Wisconsin Storage System": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called WiSS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "X-Engine": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Alibaba X-Engine, XEngine",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Xodus": [
   {
    "source": "https://github.com/pditommaso/awesome-db",
    "text": "Xodus",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Zedstore": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called zedstore",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ZoneTree": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "blackhole_am": [
@@ -334,12 +796,112 @@
    "when": "2026-12-21"
   }
  ],
+ "c-tree": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called FairCom c-tree, c-treeACE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "cdb": [
   {
    "source": "https://en.wikipedia.org/wiki/Cdb_%28software%29",
    "text": "Library for creating and reading constant databases",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "cstore_fdw": [
+  {
+   "source": "github:dhamaniasad/awesome-postgres README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called cstore",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "freecdb": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DBM_(computing)",
+   "text": "freecdb",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "goleveldb": [
+  {
+   "source": "github:avelino/awesome-go README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called leveldb go, syndtr goleveldb, syndtr/goleveldb",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "moss": [
+  {
+   "source": "github:akullpp/awesome-java README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:avelino/awesome-go README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:rust-unofficial/awesome-rust README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called couchbase moss",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ndbm": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/DBM_(computing)",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called new dbm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "pblIsam GPL implementation written in C [ 11 ]": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ISAM",
+   "text": "pblIsam GPL implementation written in C [ 11 ]",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "solidDB for MySQL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called solidDB, solidDB storage engine",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "whippet-db": [

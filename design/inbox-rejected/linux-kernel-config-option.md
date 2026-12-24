@@ -1219,3 +1219,38 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - CONFIG_KUNPENG_HCCS (suggested: heisenbug) — Vendor-specific hardware driver.
 - CONFIG_KVM_MMU_AUDIT (suggested: heisenbug) — KVM MMU debug audit option.
 - CONFIG_KVM_PROVE_MMU (suggested: heisenbug) — KVM MMU debug validation option.
+
+## 2026-12-23
+
+- CONFIG_KALLSYMS (suggested: npe) — CONFIG_ symbol form is out of scope; the feature is kallsyms.
+- CONFIG_ACCESSIBILITY | accessibility (suggested: npe) — Accessibility features is a menuconfig gate that groups speakup and braille options.
+- CONFIG_ANDROID | android (suggested: npe) — Android drivers menu gate; the actual feature is binder.
+- bus (suggested: npe) — Just a drivers directory name, not a named feature.
+- cache (suggested: npe) — Generic directory and menu name for cache drivers, not a feature.
+- char (suggested: npe) — A drivers directory name, not a feature.
+- clocksource (suggested: npe) — The Clock Source drivers menu groups individual drivers.
+- dma (suggested: npe) — Bare directory name; the feature is named DMA Engine support.
+- firmware (suggested: npe) — The Firmware Drivers menu heading groups options.
+- gpu (suggested: npe) — Directory name; Graphics support is a menu heading.
+- CONFIG_MACINTOSH_DRIVERS | macintosh (suggested: leak) — Macintosh device drivers is a grouping menu heading.
+- memory (suggested: leak) — Generic directory name; Memory Controller drivers is a menu.
+- message (suggested: race) — Directory for Fusion MPT; not a feature name.
+- misc (suggested: npe) — Generic directory name, not a feature.
+- CONFIG_NET | net (suggested: npe) — Networking support is explicitly listed as an out-of-scope menu heading.
+- PARISC (suggested: leak) — An architecture, not a switchable feature.
+- PLATFORM (suggested: heisenbug) — Generic directory grouping platform-specific drivers.
+- PMDOMAIN (suggested: heisenbug) — Directory and menu heading for PM domain drivers.
+- POWER (suggested: heisenbug) — Generic directory name, too broad to be a feature.
+- PS3 (suggested: heisenbug) — A specific platform or board, which is out of scope.
+- S390 (suggested: leak) — An architecture, not a switchable feature.
+- soc (suggested: race) — Directory grouping SoC-specific drivers, not a named feature.
+- Staging (suggested: leak) — Staging drivers is a gate grouping unrelated drivers.
+- video (suggested: npe) — Generic directory name, not a named feature.
+- virt (suggested: race) — Directory name; VIRT_DRIVERS is a menu grouping of drivers, not a feature
+
+## 2026-12-24
+
+- CONFIG_VIRTIO_BLK | virtio-blk (suggested: leak) — Single virtio block device driver; scope excludes individual drivers.
+- CONFIG_VIRTIO_NET | virtio-net (suggested: leak) — Single virtio network device driver; scope excludes individual drivers.
+- CONFIG_OF | of (suggested: npe) — OF is the Open Firmware symbol; 'of' is not a typable feature name.
+- RESET (suggested: heisenbug) — Directory-name fragment; the option is the reset controller framework (RESET_CONTROLLER).

@@ -1,0 +1,54 @@
+{
+ "since": "dfcdb507",
+ "new": 43,
+ "flags": [
+  {
+   "name": "Datalog",
+   "v": "out",
+   "why": "A language by name; its paradigm is logic programming"
+  },
+  {
+   "name": "Grammar-oriented",
+   "v": "same",
+   "why": "Same paradigm without the word programming",
+   "of": "Grammar-oriented programming"
+  },
+  {
+   "name": "Nondeterministic",
+   "v": "same",
+   "why": "Same paradigm without the word programming",
+   "of": "nondeterministic programming"
+  },
+  {
+   "name": "P system",
+   "v": "same",
+   "why": "P systems are the membrane computing model",
+   "of": "membrane computing"
+  },
+  {
+   "name": "Quantum computing",
+   "v": "same",
+   "why": "Same quantum paradigm under another form",
+   "of": "quantum programming"
+  },
+  {
+   "name": "Reflective",
+   "v": "same",
+   "why": "Same paradigm without the word programming",
+   "of": "reflective programming"
+  },
+  {
+   "name": "Set-theoretic",
+   "v": "same",
+   "why": "Same paradigm without the word programming",
+   "of": "set theoretic programming"
+  },
+  {
+   "name": "Unstructured",
+   "v": "same",
+   "why": "Same paradigm without the word programming",
+   "of": "Unstructured programming"
+  }
+ ],
+ "applied": true
+}

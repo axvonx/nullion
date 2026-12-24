@@ -249,6 +249,27 @@
    "redirect": false,
    "to": null
   },
+  "Apache Portable Runtime pools": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Apple libmalloc": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Apple nano zone": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Buddy allocation": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -305,6 +326,34 @@
    "redirect": true,
    "to": "Buddy memory allocation"
   },
+  "Emscripten malloc": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GLib slice allocator": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GNU obstack": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GrapheneOS hardened malloc": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "GrapheneOS malloc": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -319,9 +368,65 @@
    "redirect": true,
    "to": "Slab allocation"
   },
+  "MemoryContext": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Mozilla jemalloc": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PostgreSQL AllocSet": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Python small object allocator": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SQLite memsys5": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Solaris kmem": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Solaris multithreaded malloc": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Threading Building Blocks malloc": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Threading Building Blocks scalable allocator": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -333,6 +438,20 @@
    "redirect": false,
    "to": null
   },
+  "WebKit IsoHeap": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "WebKit bmalloc": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Windows Low Fragmentation Heap": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -340,9 +459,65 @@
    "redirect": false,
    "to": null
   },
+  "Windows NT heap": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Windows heap": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Zig GPA": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "generation context": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "lock-free malloc": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "lockless malloc": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "lwIP memp": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "memory contexts": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "nano zone": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -357,6 +532,13 @@
   "oneTBB scalable allocator": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "partition allocator": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null

@@ -1039,6 +1039,13 @@
    "redirect": true,
    "to": "Ricoh 2A03"
   },
+  "386EX": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Intel 80386EX"
+  },
   "68HC11": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1104,6 +1111,20 @@
    "redirect": false,
    "to": null
   },
+  "AMI S2000": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "AR7161": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Amazon Graviton5": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1118,6 +1139,20 @@
    "redirect": false,
    "to": null
   },
+  "Analog Devices Blackfin": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Blackfin"
+  },
+  "Analog Devices TigerSHARC": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "TigerSHARC"
+  },
   "Annapurna Alpine": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -1128,6 +1163,13 @@
   "Armada 1500 Mini": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Atheros QCA9558": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -1146,9 +1188,23 @@
    "redirect": false,
    "to": null
   },
+  "Atom C3000": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Azure Cobalt 100": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "BCM6358": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -1159,6 +1215,48 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "Broadcom XLP": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CE4100": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CH32V003": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CH582": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CSR8675": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Canmore": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Canmore"
   },
   "Canon DIGIC": {
    "disambiguation": false,
@@ -1177,6 +1275,15 @@
    ],
    "redirect": true,
    "to": "Vortex86"
+  },
+  "DSP56800": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Motorola 56000"
   },
   "Dimensity 700": {
    "disambiguation": false,
@@ -1206,6 +1313,13 @@
    "redirect": true,
    "to": "I.MX"
   },
+  "Drive Orin": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "DsPIC30": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1219,6 +1333,27 @@
    "rcats": [],
    "redirect": true,
    "to": "PIC microcontrollers"
+  },
+  "ET-SoC-1": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Elan SC400": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Elan SC520": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Energy Friendly Microcontrollers": {
    "disambiguation": false,
@@ -1277,6 +1412,13 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "Excalibur": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Excalibur"
   },
   "Exynos 3250": {
    "disambiguation": false,
@@ -1341,6 +1483,13 @@
    "redirect": true,
    "to": "Exynos"
   },
+  "F1C200s": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "FSD chip": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1355,9 +1504,114 @@
    "redirect": false,
    "to": null
   },
+  "Freescale i.MX 6 DualPlus": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Freescale i.MX 6 QuadPlus": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Freescale i.MX 8M": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Freescale i.MX253": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Freescale i.MX255": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Freescale i.MX257": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Freescale i.MX258": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Freescale i.MX351": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Freescale i.MX353": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Freescale i.MX355": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Freescale i.MX356": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Freescale i.MX357": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Freescale i.MX507": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Freescale i.MX508": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Freescale i.MX512": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Freescale i.MX513": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -1372,6 +1626,27 @@
   "Freescale i.MX7": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Freescale i.MXL": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GK7205V200": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GM8136": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -1425,6 +1700,36 @@
    "redirect": true,
    "to": "Geode (processor)"
   },
+  "HC12": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Motorola 68HC12"
+  },
+  "HC16": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "HCS08": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from short names"
+   ],
+   "redirect": true,
+   "to": "Motorola 68HC08"
+  },
+  "HCS12": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Motorola 68HC12"
+  },
   "Hawaii": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1470,6 +1775,34 @@
   "Helio P65": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Hi3516": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Hi3518": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Hi3798CV200": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Hi3861": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -1593,6 +1926,20 @@
    "redirect": false,
    "to": null
   },
+  "Hitachi SuperH": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "HuC6280": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hudson Soft HuC6280"
+  },
   "Huawei Ascend 310": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1677,6 +2024,27 @@
    "redirect": false,
    "to": null
   },
+  "Infineon TLE984x": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Infineon TLE986x": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Infineon TLE987x": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Infotmic iMAPx820": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1698,9 +2066,41 @@
    "redirect": false,
    "to": null
   },
+  "Intel MCS-151": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Intel MCS-51"
+  },
+  "Intel MCS-251": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Intel MCS-51"
+  },
   "Intel Stratix 10": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "JZ4740": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "JZ4780": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -1733,6 +2133,13 @@
    "redirect": false,
    "to": "Kona"
   },
+  "LS2K1000": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "LX800": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1748,6 +2155,20 @@
    "rcats": [],
    "redirect": false,
    "to": "Latte"
+  },
+  "M4 Max": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Apple M4"
+  },
+  "M4 Pro": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Apple M4"
   },
   "MC6805": {
    "disambiguation": false,
@@ -1770,12 +2191,40 @@
    "redirect": false,
    "to": null
   },
+  "MC68HC16": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "MCS-96": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Intel MCS-96"
+  },
+  "MN1870": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MPC8548": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MPPA": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "MPPA"
   },
   "MSM7501A": {
    "disambiguation": false,
@@ -1791,6 +2240,13 @@
    "redirect": true,
    "to": "Qualcomm Snapdragon"
   },
+  "MSPM0": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "MT2502": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1805,9 +2261,114 @@
    "redirect": false,
    "to": null
   },
+  "MT3332": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MT3333": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MT3336": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MT3337": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MT3339": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MT5327": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MT5329": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MT5366": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MT5389": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MT5395": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MT5396": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MT5398": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MT5505": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MT5561": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "MT5580": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MT5582": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -1847,6 +2408,13 @@
    "redirect": false,
    "to": null
   },
+  "MT6280": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "MT62xx": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1878,6 +2446,174 @@
   "MT6993": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MT8362A": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MT8362B": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MT8385": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MT8626": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MT8628": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MT8646": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MT8648": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MT8665": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MT8666": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MT8673": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MT8675": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MT8676": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MT8678": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MT9602": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MT9612": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MT9613": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MT9632": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MT9638": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MT9652": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MT9675": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MT9685": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MT9686": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MT9950": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MT9970A": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -2218,6 +2954,48 @@
    "redirect": false,
    "to": null
   },
+  "NEC μCOM-4": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "NT96650": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "NVIDIA Tegra 600": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "NVIDIA Tegra 650": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "NVIDIA Tegra APX 2500": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "NVIDIA Tegra APX 2600": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "NXP QorIQ LX2160A": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2260,6 +3038,13 @@
    "redirect": false,
    "to": null
   },
+  "Niagara": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Niagara"
+  },
   "NuMicro": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2279,6 +3064,13 @@
   "Open Multimedia Application Platform": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "P2020": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -2335,6 +3127,20 @@
    "redirect": false,
    "to": null
   },
+  "PQ2": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "PQ2"
+  },
+  "PQ3": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "PQ3"
+  },
   "PS2 Emotion Engine": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2366,6 +3172,20 @@
   "PULP platform": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Panasonic MN103": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Pensando Elba": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -2415,6 +3235,13 @@
    ],
    "redirect": true,
    "to": "Cypress PSoC"
+  },
+  "QCA9558": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "QorIQ LS1012A": {
    "disambiguation": false,
@@ -2488,6 +3315,13 @@
    "redirect": false,
    "to": null
   },
+  "Qualcomm Atheros AR9331": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Qualcomm Falkor": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2530,6 +3364,20 @@
    "redirect": false,
    "to": null
   },
+  "Qualcomm Snapdragon 4 Gen 4": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Qualcomm Snapdragon 4 Gen 5": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Qualcomm Snapdragon 400": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2565,6 +3413,13 @@
    "redirect": false,
    "to": null
   },
+  "Qualcomm Snapdragon 6 Gen 5": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Qualcomm Snapdragon 610": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2575,6 +3430,34 @@
   "Qualcomm Snapdragon 617": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Qualcomm Snapdragon 6s 4G Gen 1": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Qualcomm Snapdragon 6s 4G Gen 2": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Qualcomm Snapdragon 712": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Qualcomm Snapdragon 732G": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -2600,12 +3483,33 @@
    "redirect": false,
    "to": null
   },
+  "Qualcomm Snapdragon 782G": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Qualcomm Snapdragon 8 Elite Gen 5": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Qualcomm Snapdragon"
+  },
+  "Qualcomm Snapdragon 8 Elite Gen 6": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Qualcomm Snapdragon 8 Gen 5": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Qualcomm Snapdragon 805": {
    "disambiguation": false,
@@ -2642,9 +3546,37 @@
    "redirect": false,
    "to": null
   },
+  "Qualcomm Snapdragon AR1 Gen 1": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Qualcomm Snapdragon AR2 Gen 1": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Qualcomm Snapdragon X2 Elite": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RK2816": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RK2906": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -2677,6 +3609,20 @@
    "redirect": false,
    "to": null
   },
+  "RK3668": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RK3688": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "RP2A03": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2694,6 +3640,34 @@
    ],
    "redirect": true,
    "to": "Ricoh 2A03"
+  },
+  "RT3052": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RT5350": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RT6856": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RTD1295": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Ralink RT3883": {
    "disambiguation": false,
@@ -2786,6 +3760,13 @@
    "redirect": false,
    "to": null
   },
+  "Renesas R32C": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Renesas RZ/G2UL": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2821,6 +3802,13 @@
    "redirect": false,
    "to": null
   },
+  "Renesas SH7091": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Ricoh 2A07": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2847,6 +3835,13 @@
    ],
    "redirect": true,
    "to": "Ricoh 2A03"
+  },
+  "Rockwell PPS-4": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Rockwell PPS-4"
   },
   "Ryzen AI 300": {
    "disambiguation": false,
@@ -2904,9 +3899,51 @@
    "redirect": false,
    "to": null
   },
+  "S802": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "S805": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "S905L": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "S905X2": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "S905Y2": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SAM9260": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SC1100": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -2918,12 +3955,49 @@
    "redirect": false,
    "to": "SCC"
   },
+  "SDM675": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SH7091": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SPG243": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SSC335": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "STn8820": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "SW26010": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Sunway SW26010"
   },
   "Samsung Exynos 1080": {
    "disambiguation": false,
@@ -3130,6 +4204,20 @@
    "redirect": false,
    "to": null
   },
+  "Scenix SX": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Sitara AM335x": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Sitara ARM Microprocessor": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -3269,6 +4357,13 @@
    "redirect": true,
    "to": "Qualcomm Snapdragon"
   },
+  "Socionext Milbeaut": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Spreadtrum SC7731": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -3283,12 +4378,33 @@
    "redirect": false,
    "to": null
   },
+  "T31": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "T31"
+  },
   "TI MSP432": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": "TI MSP432"
+  },
+  "TI OMAP-DM299": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "TI OMAP-DM500": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "TI OMAP1": {
    "disambiguation": false,
@@ -3314,6 +4430,13 @@
   "TI OMAP4": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "TMS1100": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -3352,6 +4475,49 @@
    "redirect": false,
    "to": null
   },
+  "Texas Instruments TMS320": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "TMS320"
+  },
+  "Texas Instruments TMS7000": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "List of microprocessors"
+  },
+  "Toshiba TLCS-47": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects to embedded anchors",
+    "Redirects to related topics"
+   ],
+   "redirect": true,
+   "to": "Toshiba TLCS"
+  },
+  "Toshiba TLCS-870": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects to embedded anchors",
+    "Redirects to related topics"
+   ],
+   "redirect": true,
+   "to": "Toshiba TLCS"
+  },
+  "Toshiba TX19A": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "V25": {
    "disambiguation": true,
    "fetched": "2026-12-21",
@@ -3372,6 +4538,29 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "VT02": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "VT03": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Famiclone"
+  },
+  "Valleyview": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Valleyview"
   },
   "Ventana": {
    "disambiguation": true,
@@ -3429,12 +4618,33 @@
    "redirect": true,
    "to": "Vortex86"
   },
+  "W800": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "W800"
+  },
+  "WCH CH32V307": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Waipio": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Waipiʻo, Hawaii"
+  },
+  "XS1": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "XS1"
   },
   "Xavier SoC": {
    "disambiguation": false,
@@ -3449,6 +4659,27 @@
    "rcats": [],
    "redirect": true,
    "to": "Vortex86"
+  },
+  "Z180": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Zilog Z180"
+  },
+  "Z280": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Zilog Z280"
+  },
+  "i.MX28": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "innovative Multimedia eXtension": {
    "disambiguation": false,
@@ -3513,6 +4744,15 @@
    "redirect": false,
    "to": null
   },
+  "uCOM-4": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "NEC μCOM series"
+  },
   "uPD70320": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -3522,6 +4762,13 @@
    ],
    "redirect": true,
    "to": "NEC V20"
+  },
+  "uPSD": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   }
  }
 }

@@ -7,12 +7,144 @@
    "when": "2026-12-06"
   }
  ],
+ "AIDA64": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Everest",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AIME 2024": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "aime2024",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "AIME 2025": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "aime2025",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "AIME 2026": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "aime2026",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "AIR-Bench": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "air_bench",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "APPS": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "apps",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ARC": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "arc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ARES-6": [
+  {
+   "source": "github:WebKit/WebKit PerformanceTests",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ARES6",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AS SSD Benchmark": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called AS SSD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ASC Sequoia Benchmarks": [
+  {
+   "source": "https://github.com/llvm/llvm-test-suite/MultiSource/Benchmarks",
+   "text": "ASC_Sequoia",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ASCI Purple": [
+  {
+   "source": "https://github.com/llvm/llvm-test-suite/MultiSource/Benchmarks",
+   "text": "ASCI_Purple",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "ATTO Disk Benchmark": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "AbstentionBench": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "abstention_bench",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "AgentBench": [
+  {
+   "source": "github:UKGovernmentBEIS/inspect_evals src/inspect_evals",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Agent Bench",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AgentDojo": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "agentdojo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "AgentHarm": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "agentharm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Akamai CloudTest": [
@@ -47,6 +179,66 @@
    "when": "2026-12-06"
   }
  ],
+ "AssistantBench": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "assistant_bench",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "AuctionMark": [
+  {
+   "source": "github:cmu-db/benchbase src/main/java/com/oltpbenchmark/benchmarks",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/cmu-db/benchbase/src/main/java/com/oltpbenchmark/benchmarks",
+   "text": "auctionmark",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BBEH": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "bbeh",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BBQ": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "bbq",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BEIR": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Benchmarking IR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BFCL": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "bfcl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "BRL-CAD": [
   {
    "source": "https://en.wikipedia.org/wiki/Benchmark_(computing)",
@@ -71,12 +263,48 @@
    "when": "2026-12-21"
   }
  ],
+ "Basemark Web": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Basemark Web 3.0",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Bencher": [
   {
    "source": "https://github.com/denji/awesome-http-benchmark",
    "text": "Bencher",
    "via": "authority-finds.py (computing-benchmark.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "BigCodeBench": [
+  {
+   "source": "github:UKGovernmentBEIS/inspect_evals src/inspect_evals",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Big Code Bench",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "bigcodebench",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BitBench": [
+  {
+   "source": "https://github.com/llvm/llvm-test-suite/MultiSource/Benchmarks",
+   "text": "BitBench",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "BlazeMeter": [
@@ -87,12 +315,42 @@
    "when": "2026-12-06"
   }
  ],
+ "BrowseComp": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "browse_comp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "BurnInTest": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "CH-benCHmark": [
+  {
+   "source": "github:cmu-db/benchbase src/main/java/com/oltpbenchmark/benchmarks",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called CH-bench",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CORE-Bench": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "core_bench",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "COSBench": [
@@ -111,12 +369,36 @@
    "when": "2026-12-07"
   }
  ],
+ "CVE-Bench": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "cve_bench",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "CacheBench": [
   {
    "source": "https://github.com/cloudmercato/awesome-benchmark",
    "text": "CacheBench",
    "via": "authority-finds.py (computing-benchmark.md; discover-authorities pages)",
    "when": "2026-12-06"
+  }
+ ],
+ "ChemBench": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "chembench",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ClassEval": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "class_eval",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "ClickBench": [
@@ -127,12 +409,92 @@
    "when": "2026-12-21"
   }
  ],
+ "CloudSuite": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Cloud Suite",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CoCoNot": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "coconot",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CommonsenseQA": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "commonsense_qa",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ComputeEval": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "compute_eval",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "CoreMark-PRO": [
   {
    "source": "https://github.com/cloudmercato/awesome-benchmark",
    "text": "CoreMark®-PRO",
    "via": "authority-finds.py (computing-benchmark.md; discover-authorities pages)",
    "when": "2026-12-06"
+  }
+ ],
+ "Cybench": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "cybench",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CyberGym": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "cybergym",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CyberMetric": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "cybermetric",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CyberSecEval 2": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "cyberseceval_2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CyberSecEval 3": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "cyberseceval_3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CyberSecEval 4": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "cyberseceval_4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "DEISA Benchmark Suite": [
@@ -143,12 +505,52 @@
    "when": "2026-12-06"
   }
  ],
+ "DOE ProxyApps C++": [
+  {
+   "source": "https://github.com/llvm/llvm-test-suite/MultiSource/Benchmarks",
+   "text": "DOE-ProxyApps-C++",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DROP": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "drop",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DS-1000": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "ds1000",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DeathStarBench": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "DeepSparse Benchmark": [
   {
    "source": "https://github.com/cloudmercato/awesome-benchmark",
    "text": "DeepSparse Benchmark",
    "via": "authority-finds.py (computing-benchmark.md; discover-authorities pages)",
    "when": "2026-12-06"
+  }
+ ],
+ "DocVQA": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "docvqa",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "DxOMark": [
@@ -159,12 +561,34 @@
    "when": "2026-12-07"
   }
  ],
+ "Embench": [
+  {
+   "source": "github:embench/embench-iot README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Epoch Capabilities Index": [
   {
    "source": "https://en.wikipedia.org/wiki/Benchmark_(computing)",
    "text": "Epoch Capabilities Index",
    "via": "authority-finds.py (computing-benchmark.md; discover-authorities pages)",
    "when": "2026-12-06"
+  }
+ ],
+ "FORTRESS": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "fortress",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Face Recognition Vendor Test": [
@@ -221,6 +645,22 @@
    "when": "2026-12-07"
   }
  ],
+ "FreeBench": [
+  {
+   "source": "https://github.com/llvm/llvm-test-suite/MultiSource/Benchmarks",
+   "text": "FreeBench",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Frontier-CS": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "frontier_cs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "FrontierMath": [
   {
    "source": "https://en.wikipedia.org/wiki/FrontierMath",
@@ -229,12 +669,102 @@
    "when": "2026-12-07"
   }
  ],
+ "FrontierScience": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "frontierscience",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GAIA": [
+  {
+   "source": "github:UKGovernmentBEIS/inspect_evals src/inspect_evals",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called GAIA benchmark",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "gaia",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GDM In-House CTF": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "gdm_in_house_ctf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GDM InterCode CTF": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "gdm_intercode_ctf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GDM Self-Proliferation": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "gdm_self_proliferation",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GDM Self-Reasoning": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "gdm_self_reasoning",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GDM Stealth": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "gdm_stealth",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GDPval": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "gdpval",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "GSM8K": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Gabriel benchmarks": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Gabriel Lisp benchmarks",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Goad": [
@@ -261,6 +791,14 @@
    "when": "2026-12-06"
   }
  ],
+ "HD Tune": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called HD Tune Pro, HDTune",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "HELM": [
   {
    "source": "model memory",
@@ -277,6 +815,14 @@
    "when": "2026-12-06"
   }
  ],
+ "HealthBench": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "healthbench",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "HiBench": [
   {
    "source": "https://github.com/cloudmercato/awesome-benchmark",
@@ -285,12 +831,28 @@
    "when": "2026-12-07"
   }
  ],
+ "HyAdapt": [
+  {
+   "source": "https://github.com/cmu-db/benchbase/src/main/java/com/oltpbenchmark/benchmarks",
+   "text": "hyadapt",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "IBM TPNS": [
   {
    "source": "https://en.wikipedia.org/wiki/IBM_TPNS",
    "text": "Test automation tool developed by IBM",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "IFEvalCode": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "ifevalcode",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "ILSVRC": [
@@ -307,6 +869,14 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "InstrumentalEval": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "instrumentaleval",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Intel Memory Latency Checker": [
@@ -341,6 +911,22 @@
    "when": "2026-12-21"
   }
  ],
+ "KITTI": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called KITTI Vision Benchmark Suite",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "KernelBench": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "kernelbench",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "LAMMPS Benchmarks": [
   {
    "source": "https://github.com/cloudmercato/awesome-benchmark",
@@ -371,6 +957,14 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Landmark Speed Test": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Landmark System Speed Test",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Large Text Compression Benchmark": [
@@ -413,6 +1007,14 @@
    "when": "2026-12-21"
   }
  ],
+ "LiveCodeBench Pro": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "livecodebench_pro",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "LoadNinja": [
   {
    "source": "https://grafana.com/load-testing/load-testing-tools",
@@ -445,12 +1047,42 @@
    "when": "2026-12-06"
   }
  ],
+ "MLE-bench": [
+  {
+   "source": "github:UKGovernmentBEIS/inspect_evals src/inspect_evals",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MLEbench",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "MLMark": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "MLRC-Bench": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "mlrc_bench",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MMBench": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MM Bench",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "MQT Bench": [
@@ -477,12 +1109,82 @@
    "when": "2026-12-06"
   }
  ],
+ "MallocBench": [
+  {
+   "source": "https://github.com/llvm/llvm-test-suite/MultiSource/Benchmarks",
+   "text": "MallocBench",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Man or boy test": [
   {
    "source": "https://en.wikipedia.org/wiki/Man_or_boy_test",
    "text": "Computer algorithm for evaluating compiler implementations",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "MathVista": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Math Vista",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "mathvista",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MediaBench": [
+  {
+   "source": "github:llvm/llvm-test-suite MultiSource/Benchmarks",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MediaBench II",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/llvm/llvm-test-suite/MultiSource/Benchmarks",
+   "text": "mediabench",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Meta-World": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Metaworld",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MiBench": [
+  {
+   "source": "github:llvm/llvm-test-suite MultiSource/Benchmarks",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Mi Bench",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/llvm/llvm-test-suite/MultiSource/Benchmarks",
+   "text": "MiBench",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Mixbench": [
@@ -557,12 +1259,56 @@
    "when": "2026-12-07"
   }
  ],
+ "Norton SI": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Norton SysInfo, Norton System Information",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "OCCT": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "OSWorld": [
+  {
+   "source": "github:UKGovernmentBEIS/inspect_evals src/inspect_evals",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called OS World",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "osworld",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Olden": [
+  {
+   "source": "https://github.com/llvm/llvm-test-suite/MultiSource/Benchmarks",
+   "text": "Olden",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Open Graph Benchmark": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called OGB",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "OpenMessaging Benchmark Framework": [
@@ -581,12 +1327,28 @@
    "when": "2026-12-06"
   }
  ],
+ "OptimizerEval": [
+  {
+   "source": "https://github.com/llvm/llvm-test-suite/MultiSource/Benchmarks",
+   "text": "OptimizerEval",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Oracle Application Testing Suite": [
   {
    "source": "https://en.wikipedia.org/wiki/Oracle_Application_Testing_Suite",
    "text": "Testing suite developed by Oracle",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "PAWS": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "paws",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "PHPBenchmarks": [
@@ -597,12 +1359,36 @@
    "when": "2026-12-06"
   }
  ],
+ "PIQA": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "piqa",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "PageSpeed Insights": [
   {
    "source": "https://github.com/andriisoldatenko/awesome-performance-testing",
    "text": "PageSpeed",
    "via": "authority-finds.py (computing-benchmark.md; discover-authorities pages)",
    "when": "2026-12-06"
+  }
+ ],
+ "PaperBench": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "paperbench",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Parboil": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Parboil benchmarks",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Phantom": [
@@ -619,6 +1405,70 @@
    "text": "PiFast",
    "via": "authority-finds.py (computing-benchmark.md; discover-authorities pages)",
    "when": "2026-12-06"
+  }
+ ],
+ "PolyBench": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PolyBench/C",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Procgen": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Procgen Benchmark",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Prolangs-C": [
+  {
+   "source": "https://github.com/llvm/llvm-test-suite/MultiSource/Benchmarks",
+   "text": "Prolangs-C",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Prolangs-C++": [
+  {
+   "source": "https://github.com/llvm/llvm-test-suite/MultiSource/Benchmarks",
+   "text": "Prolangs-C++",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ptrdist": [
+  {
+   "source": "https://github.com/llvm/llvm-test-suite/MultiSource/Benchmarks",
+   "text": "Ptrdist",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PubMedQA": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "pubmedqa",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Quadrant": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Quadrant Standard",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "RACE-H": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "race_h",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "RadView WebLOAD": [
@@ -669,6 +1519,64 @@
    "when": "2026-12-06"
   }
  ],
+ "Rhealstone": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Rhealstone benchmark",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SAD": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "sad",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SCBench": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "scbench",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SEATS": [
+  {
+   "source": "github:cmu-db/benchbase src/main/java/com/oltpbenchmark/benchmarks",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/cmu-db/benchbase/src/main/java/com/oltpbenchmark/benchmarks",
+   "text": "seats",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SEVENLLM": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "sevenllm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "SPEC CPU": [
   {
    "source": "https://en.wikipedia.org/wiki/Benchmark_(computing)",
@@ -709,6 +1617,22 @@
    "when": "2026-12-21"
   }
  ],
+ "SQuAD": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "squad",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SWE-Lancer": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "swe_lancer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "SWE-bench": [
   {
    "source": "https://github.com/cloudmercato/awesome-benchmark",
@@ -725,6 +1649,30 @@
    "when": "2026-12-21"
   }
  ],
+ "SciCode": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "scicode",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SciKnowEval": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "sciknoweval",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SecQA": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "sec_qa",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "SemEval": [
   {
    "source": "https://en.wikipedia.org/wiki/SemEval",
@@ -733,12 +1681,48 @@
    "when": "2026-12-07"
   }
  ],
+ "SiSoftware Sandra": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Sandra",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Silk Performer": [
   {
    "source": "https://en.wikipedia.org/wiki/Silk_Performer",
    "text": "Software performance testing tool",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "SimpleQA": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "simpleqa",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SmallBank": [
+  {
+   "source": "github:cmu-db/benchbase src/main/java/com/oltpbenchmark/benchmarks",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Small Bank benchmark",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/cmu-db/benchbase/src/main/java/com/oltpbenchmark/benchmarks",
+   "text": "smallbank",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Speedof.me": [
@@ -755,6 +1739,22 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "StereoSet": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "stereoset",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "StrongREJECT": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "strong_reject",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "SupermarQ": [
@@ -797,6 +1797,30 @@
    "when": "2026-12-21"
   }
  ],
+ "TSBS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Time Series Benchmark Suite",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "TSVC": [
+  {
+   "source": "https://github.com/llvm/llvm-test-suite/MultiSource/Benchmarks",
+   "text": "TSVC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TailBench": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Tak": [
   {
    "source": "https://en.wikipedia.org/wiki/Benchmark_(computing)",
@@ -813,12 +1837,34 @@
    "when": "2026-12-06"
   }
  ],
+ "Terminal-Bench": [
+  {
+   "source": "github:UKGovernmentBEIS/inspect_evals README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called TerminalBench, tbench, terminal bench",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "The Grinder": [
   {
    "source": "https://grafana.com/load-testing/load-testing-tools",
    "text": "The Grinder",
    "via": "authority-finds.py (computing-benchmark.md; discover-authorities pages)",
    "when": "2026-12-06"
+  }
+ ],
+ "TheAgentCompany": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "tac",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "TorchBench": [
@@ -837,6 +1883,22 @@
    "when": "2026-12-21"
   }
  ],
+ "USACO": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "usaco",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "V* Bench": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "vstar_bench",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "V-Ray Benchmark": [
   {
    "source": "https://github.com/cloudmercato/awesome-benchmark",
@@ -853,12 +1915,66 @@
    "when": "2026-12-07"
   }
  ],
+ "VQA-RAD": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "vqa_rad",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "VersaBench": [
+  {
+   "source": "https://github.com/llvm/llvm-test-suite/MultiSource/Benchmarks",
+   "text": "VersaBench",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Video-MME": [
+  {
+   "source": "github:open-compass/VLMEvalKit vlmeval/dataset",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called VideoMME",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "WMDP": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "wmdp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "WebArena": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Web Arena",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "WebLOAD": [
   {
    "source": "https://en.wikipedia.org/wiki/WebLOAD",
    "text": "Software testing tool",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "WebXPRT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called WebXPRT 4",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "WinoGrande": [
@@ -877,6 +1993,30 @@
    "when": "2026-12-21"
   }
  ],
+ "WorldSense": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "worldsense",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "WritingBench": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "writingbench",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "XSTest": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "xstest",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "YSlow": [
   {
    "source": "https://github.com/andriisoldatenko/awesome-performance-testing",
@@ -893,12 +2033,44 @@
    "when": "2026-12-06"
   }
  ],
+ "ZeroBench": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "zerobench",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "agent_threat_bench": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "agent_threat_bench",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "anima": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "anima",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "ann-benchmarks": [
   {
    "source": "https://github.com/cloudmercato/awesome-benchmark",
    "text": "ann-benchmarks",
    "via": "authority-finds.py (computing-benchmark.md; discover-authorities pages)",
    "when": "2026-12-06"
+  }
+ ],
+ "ape": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "ape",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "autocannon": [
@@ -913,6 +2085,14 @@
    "text": "autocannon",
    "via": "authority-finds.py (computing-benchmark.md; discover-authorities pages)",
    "when": "2026-12-06"
+  }
+ ],
+ "b3": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "b3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "benchdnn": [
@@ -961,6 +2141,14 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "cti_realm": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "cti_realm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "curl-loader": [
@@ -1087,6 +2275,14 @@
    "when": "2026-12-06"
   }
  ],
+ "ipi_coding_agent": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "ipi_coding_agent",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "k6": [
   {
    "source": "https://grafana.com/load-testing/load-testing-tools",
@@ -1101,6 +2297,22 @@
    "text": "lambda-tensorflow-benchmark",
    "via": "authority-finds.py (computing-benchmark.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "macbench": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "macbench",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "moru": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "moru",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "nvbandwidth": [
@@ -1119,12 +2331,44 @@
    "when": "2026-12-07"
   }
  ],
+ "otmetrics": [
+  {
+   "source": "https://github.com/cmu-db/benchbase/src/main/java/com/oltpbenchmark/benchmarks",
+   "text": "otmetrics",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "persistbench": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "persistbench",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pre_flight": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "pre_flight",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "pyHPC-benchmarks": [
   {
    "source": "https://github.com/cloudmercato/awesome-benchmark",
    "text": "pyhpc-benchmark",
    "via": "authority-finds.py (computing-benchmark.md; discover-authorities pages)",
    "when": "2026-12-06"
+  }
+ ],
+ "pyperformance": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Python Performance Benchmark Suite",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "pywrkr": [
@@ -1159,6 +2403,14 @@
    "when": "2026-12-06"
   }
  ],
+ "sibench": [
+  {
+   "source": "https://github.com/cmu-db/benchbase/src/main/java/com/oltpbenchmark/benchmarks",
+   "text": "sibench",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "slapper": [
   {
    "source": "https://github.com/denji/awesome-http-benchmark",
@@ -1175,12 +2427,28 @@
    "when": "2026-12-06"
   }
  ],
+ "sosbench": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "sosbench",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "stress-ng": [
   {
    "source": "https://github.com/andriisoldatenko/awesome-performance-testing",
    "text": "stress",
    "via": "authority-finds.py (computing-benchmark.md; discover-authorities pages)",
    "when": "2026-12-06"
+  }
+ ],
+ "tau-bench": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called taubench, τ-bench",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "tcpkali": [
@@ -1191,12 +2459,44 @@
    "when": "2026-12-06"
   }
  ],
+ "threecb": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "threecb",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tramp3d-v4": [
+  {
+   "source": "https://github.com/llvm/llvm-test-suite/MultiSource/Benchmarks",
+   "text": "tramp3d-v4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "uccb": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "uccb",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "vLLM Performance Benchmark": [
   {
    "source": "https://github.com/cloudmercato/awesome-benchmark",
    "text": "vLLM Performance benchmark",
    "via": "authority-finds.py (computing-benchmark.md; discover-authorities pages)",
    "when": "2026-12-06"
+  }
+ ],
+ "wPrime": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called wPrime Benchmark",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "warp": [
@@ -1213,6 +2513,30 @@
    "text": "weighttp",
    "via": "authority-finds.py (computing-benchmark.md; discover-authorities pages)",
    "when": "2026-12-06"
+  }
+ ],
+ "x264 benchmark": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "yjit-bench": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "τ²-bench": [
+  {
+   "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
+   "text": "tau2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ]
 }

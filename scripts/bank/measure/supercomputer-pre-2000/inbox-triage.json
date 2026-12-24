@@ -8,6 +8,15 @@
    "why": "1600SW is a fragment; not a recognized machine name."
   }
  ],
+ "ACPMAPS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Fermilab ACPMAPS, parallel supercomputer built 1987-1990s for lattice QCD"
+  }
+ ],
  "AN/FSQ-32": [
   {
    "outcome": "rejected",
@@ -24,6 +33,42 @@
    "verdict": "reject",
    "when": "2026-12-18 02:02 UTC",
    "why": "Air-defense SAGE computer, not called a supercomputer."
+  }
+ ],
+ "Alliant FX/2800": [
+  {
+   "first_why": "Alliant FX/2800 minisupercomputer; borderline supercomputer status",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Minisupercomputer class, not called a supercomputer by experts"
+  }
+ ],
+ "Alliant FX/8": [
+  {
+   "first_why": "Alliant FX/8 minisupercomputer; borderline supercomputer status",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Minisupercomputer, a scaled-down class outside supercomputer scope"
+  }
+ ],
+ "BBN TC2000": [
+  {
+   "first_why": "BBN TC2000 parallel machine; supercomputer label uncertain",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "BBN Butterfly successor, a massively parallel machine used at LLNL, about 1989"
   }
  ],
  "C.mmp": [
@@ -48,6 +93,16 @@
    "verdict": "accept",
    "when": "2026-12-22 06:02 UTC",
    "why": "Model of the CDC 6000 supercomputer series, delivered in 1960s"
+  },
+  {
+   "first_why": "Lower 6000-series model; the supercomputer is the 6600, so membership unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Model of the CDC 6000 supercomputer series, delivered in 1960s"
   }
  ],
  "CDC Cyber": [
@@ -69,6 +124,15 @@
    "why": "CDC supercomputer family including the Cyber 205; Wikipedia lists it under Supercomputers"
   }
  ],
+ "CDC Cyber 203": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "CDC Cyber 203 was a vector supercomputer, successor to STAR-100"
+  }
+ ],
  "CM-1": [
   {
    "outcome": "accepted",
@@ -88,6 +152,45 @@
    "why": "CM-200 is an upgraded CM-2 variant."
   }
  ],
+ "CPlant": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Sandia CPlant, Beowulf-style cluster built 1997-99"
+  }
+ ],
+ "Caltech Mark III": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Caltech Mark III Hypercube, research prototype parallel machine 1986"
+  }
+ ],
+ "Chiba City": [
+  {
+   "first_why": "Argonne Chiba City 1999 Linux cluster; installation vs machine unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Argonne's 1999 commodity Linux cluster, like Avalon; the Wikipedia city is a namesake"
+  }
+ ],
+ "Cm*": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "CMU Cm*, multiprocessor research prototype from 1970s"
+  }
+ ],
  "Colossus": [
   {
    "outcome": "rejected",
@@ -95,6 +198,63 @@
    "verdict": "reject",
    "when": "2026-12-18 02:02 UTC",
    "why": "Colossus was a codebreaking computer, ambiguous disambiguation page, not a supercomputer."
+  }
+ ],
+ "Convex C1": [
+  {
+   "first_why": "Convex C1 minisupercomputer; borderline supercomputer status",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Convex's original minisupercomputer, not a supercomputer"
+  }
+ ],
+ "Convex C2": [
+  {
+   "first_why": "Convex C2 minisupercomputer; borderline supercomputer status",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Minisupercomputer line, not called a supercomputer"
+  }
+ ],
+ "Convex C3": [
+  {
+   "first_why": "Convex C3 vector machine; borderline supercomputer status",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Convex vector machine listed in early TOP500, before 2000"
+  }
+ ],
+ "Convex C4": [
+  {
+   "first_why": "Convex C4 vector machine; borderline supercomputer status",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Convex vector supercomputer from 1994, listed in TOP500"
+  }
+ ],
+ "Convex Exemplar": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Convex Exemplar SPP1000 scalable parallel supercomputer, 1994"
   }
  ],
  "Cray CS6400": [
@@ -143,6 +303,33 @@
    "why": "Cray vector machine from 1990, categorised as a vector supercomputer."
   }
  ],
+ "Dawning 1000": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Dawning 1000 Chinese parallel supercomputer, 1995"
+  }
+ ],
+ "Deep Blue": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "IBM Deep Blue, SP-based chess supercomputer, 1997"
+  }
+ ],
+ "Digital Orrery": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Digital Orrery, special-purpose MIT supercomputer, 1985"
+  }
+ ],
  "ENIAC": [
   {
    "outcome": "rejected",
@@ -161,6 +348,36 @@
    "why": "ERA 1103 was a scientific mainframe, not called a supercomputer."
   }
  ],
+ "Elektronika SS BIS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Soviet Elektronika SS BIS vector supercomputer, 1980s"
+  }
+ ],
+ "FACOM 230-75 APU": [
+  {
+   "first_why": "FACOM 230-75 APU array processor; supercomputer status unclear",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Fujitsu 1977 array processor, often called Japan's first supercomputer"
+  }
+ ],
+ "Flosolver": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "NAL Flosolver, Indian parallel supercomputer from 1986"
+  }
+ ],
  "Fujitsu VPP5000": [
   {
    "first_why": "VPP5000 delivered around 1999-2000; date borderline and distinct from VPP500.",
@@ -171,6 +388,46 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:02 UTC",
    "why": "Announced 1999; unclear whether first delivery came before 2000"
+  },
+  {
+   "first_why": "VPP5000 delivered around 1999-2000; date borderline and distinct from VPP500.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Announced 1999; unclear whether first delivery came before 2000"
+  }
+ ],
+ "GRAPE-1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "GRAPE-1, special-purpose gravity supercomputer, 1989"
+  }
+ ],
+ "GRAPE-5": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "GRAPE-5, special-purpose supercomputer, 1999"
+  }
+ ],
+ "Goodyear STARAN": [
+  {
+   "first_why": "Goodyear STARAN associative array processor; supercomputer status debatable",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Goodyear associative array processor from 1972, an MPP precursor"
   }
  ],
  "Hyglac": [
@@ -231,6 +488,16 @@
    "why": "Touchstone Sigma was the development project that became the Paragon"
   }
  ],
+ "Intel iPSC/2": [
+  {
+   "of": "Intel iPSC",
+   "outcome": "aliased to Intel iPSC",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Variant of Intel iPSC hypercube family"
+  }
+ ],
  "M-10": [
   {
    "first_why": "Soviet M-10 from the 1970s; supercomputer status uncertain.",
@@ -267,6 +534,45 @@
    "why": "MIT scalable multiprocessor research prototype, like J-Machine and NYU Ultracomputer"
   }
  ],
+ "MVS-100": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Russian MVS-100 parallel supercomputer, 1990s"
+  }
+ ],
+ "MVS-1000": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Russian MVS-1000 cluster supercomputer, 1999-2000"
+  }
+ ],
+ "Manna": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "GMD MANNA, German research parallel machine, early 1990s"
+  }
+ ],
+ "Multiflow TRACE": [
+  {
+   "first_why": "Multiflow TRACE VLIW minisupercomputer; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "VLIW minisupercomputer, outside supercomputer scope"
+  }
+ ],
  "NEC SX-5": [
   {
    "outcome": "left: the precision guard flagged it (SX-5 was first delivered in 1998 (announced 1998), so it is before 2000 and counts as a vector supercomputer in the NEC SX family; it is a real model. Member true by scope.)",
@@ -274,6 +580,13 @@
    "verdict": "accept",
    "when": "2026-12-22 06:02 UTC",
    "why": "NEC SX-5 vector supercomputer delivered in 1998."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "NEC SX-5 first delivered 1998? Actually SX-5 shipped 1998; but unsure of listing; accept as vector supercomputer"
   }
  ],
  "Origin 2000": [
@@ -296,6 +609,76 @@
    "verdict": "accept",
    "when": "2026-12-22 06:02 UTC",
    "why": "Scalable ccNUMA system on TOP500, basis of ASCI Blue Mountain, 1996."
+  },
+  {
+   "first_why": "Origin 2000 was a ccNUMA server used in ASCI Blue Mountain; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Scalable ccNUMA system on TOP500, basis of ASCI Blue Mountain, 1996."
+  }
+ ],
+ "PACE": [
+  {
+   "first_why": "ANURAG PACE Indian parallel computer; status unclear",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "ANURAG's Indian parallel supercomputer series, from 1988"
+  }
+ ],
+ "PARAM 10000": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "C-DAC PARAM 10000, Indian supercomputer, 1998"
+  }
+ ],
+ "PASM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Purdue PASM, reconfigurable parallel research prototype"
+  }
+ ],
+ "PS-3000": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Soviet PS-3000 multiprocessor supercomputer, 1980s"
+  }
+ ],
+ "QCDSP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Columbia QCDSP, DSP-based QCD supercomputer, 1998"
+  }
+ ],
+ "SCS-40": [
+  {
+   "first_why": "SCS-40 Cray-compatible minisupercomputer; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Cray-compatible minisupercomputer, not a supercomputer"
   }
  ],
  "SGI Challenge": [
@@ -328,6 +711,16 @@
    "verdict": "accept",
    "when": "2026-12-22 06:02 UTC",
    "why": "1996 ccNUMA system on TOP500 lists; ASCI Blue Mountain was built from it"
+  },
+  {
+   "first_why": "Origin 2000 is a ccNUMA server line; often used in supercomputing, but borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "1996 ccNUMA system on TOP500 lists; ASCI Blue Mountain was built from it"
   }
  ],
  "STARAN": [
@@ -350,6 +743,28 @@
    "verdict": "accept",
    "when": "2026-12-22 06:02 UTC",
    "why": "Goodyear massively parallel associative processor (1972), precursor of the Goodyear MPP."
+  },
+  {
+   "first_why": "STARAN was an associative array processor; not clearly a supercomputer.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Goodyear massively parallel associative processor (1972), precursor of the Goodyear MPP."
+  }
+ ],
+ "Shenwei I": [
+  {
+   "first_why": "Shenwei I Chinese machine; first delivery date uncertain, ~2006",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Chinese Shenwei-I, unveiled in 1999"
   }
  ],
  "Stanford DASH": [
@@ -359,6 +774,24 @@
    "verdict": "accept",
    "when": "2026-12-22 06:02 UTC",
    "why": "Stanford DASH was a 1990s research prototype parallel machine."
+  }
+ ],
+ "Yinhe-I": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Yinhe-I, Chinese vector supercomputer, 1983"
+  }
+ ],
+ "Yinhe-II": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Yinhe-II, Chinese vector supercomputer, 1992"
   }
  ]
 }

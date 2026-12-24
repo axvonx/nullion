@@ -1,14 +1,182 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "A/B testing": [
    "a/b testing",
    914
   ],
+  "API testing": [
+   "api testing",
+   99
+  ],
+  "Agile testing": [
+   "agile testing",
+   1
+  ],
+  "Authorization testing": [
+   "authorization testing",
+   1
+  ],
+  "Benchmark testing": [
+   "benchmark testing",
+   26
+  ],
+  "Bug bash": [
+   "bug bash",
+   20
+  ],
+  "Capacity testing": [
+   "capacity testing",
+   4
+  ],
+  "Concurrency testing": [
+   "concurrency testing",
+   20
+  ],
+  "Condition/decision coverage": [
+   "modified condition/decision coverage",
+   6
+  ],
+  "Configuration testing": [
+   "configuration testing",
+   4
+  ],
+  "Context bounding": [
+   "context bounding",
+   2
+  ],
+  "Continuous testing": [
+   "continuous testing",
+   16
+  ],
+  "Destructive testing": [
+   "destructive testing",
+   37
+  ],
+  "Deterministic simulation testing": [
+   "deterministic simulation testing",
+   70
+  ],
+  "Directed fuzzing": [
+   "directed fuzzing",
+   1
+  ],
+  "Dynamic application security testing": [
+   "dast",
+   47
+  ],
+  "Each choice testing": [
+   "each-choice",
+   53
+  ],
   "Edge coverage": [
    "edge coverage",
    1
+  ],
+  "Grammar-based fuzzing": [
+   "grammar-based fuzzer",
+   1
+  ],
+  "Hallway testing": [
+   "hallway usability testing",
+   3
+  ],
+  "Happy path testing": [
+   "happy path testing",
+   7
+  ],
+  "Hardware-in-the-loop testing": [
+   "hardware-in-the-loop",
+   31
+  ],
+  "Incremental testing": [
+   "incremental testing",
+   5
+  ],
+  "Interactive application security testing": [
+   "iast",
+   15
+  ],
+  "Internationalization testing": [
+   "i18n testing",
+   2
+  ],
+  "Linearizability checking": [
+   "linearizability checker",
+   1
+  ],
+  "Localization testing": [
+   "localization testing",
+   3
+  ],
+  "Loop coverage": [
+   "loop testing",
+   10
+  ],
+  "Mutation-based fuzzing": [
+   "mutation-based fuzzing",
+   1
+  ],
+  "Object-oriented testing": [
+   "object-oriented testing",
+   2
+  ],
+  "Pivoted Query Synthesis": [
+   "pivoted query synthesis",
+   1
+  ],
+  "Prime path coverage": [
+   "prime path coverage",
+   1
+  ],
+  "Probabilistic concurrency testing": [
+   "probabilistic concurrency testing",
+   2
+  ],
+  "Query Partitioning": [
+   "query partitioning",
+   1
+  ],
+  "Retest-all": [
+   "retest-all",
+   2
+  ],
+  "Session-based test management": [
+   "sbtm",
+   2
+  ],
+  "Static application security testing": [
+   "sast",
+   194
+  ],
+  "Static testing": [
+   "static testing",
+   9
+  ],
+  "Swarm testing": [
+   "swarm testing",
+   6
+  ],
+  "Syntax testing": [
+   "syntax testing",
+   2
+  ],
+  "Synthetic monitoring": [
+   "synthetic monitoring",
+   21
+  ],
+  "Test suite minimization": [
+   "test case minimization",
+   6
+  ],
+  "Testing in production": [
+   "testing in production",
+   34
+  ],
+  "Visual regression testing": [
+   "visual regression testing",
+   16
   ],
   "acceptance test-driven development": [
    "acceptance test-driven development",

@@ -1,0 +1,462 @@
+{
+ "cid": "classic-ai-program",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Chess engines",
+   "why": "The game AI category covers techniques and a few landmark machines, not the large roster of individual chess programs.",
+   "answers": [
+    {
+     "name": "Crafty",
+     "aliases": []
+    },
+    {
+     "name": "GNU Chess",
+     "aliases": [
+      "gnuchess"
+     ]
+    },
+    {
+     "name": "Rybka",
+     "aliases": []
+    },
+    {
+     "name": "Shredder",
+     "aliases": [
+      "Deep Shredder"
+     ]
+    },
+    {
+     "name": "HIARCS",
+     "aliases": [
+      "Hiarcs"
+     ]
+    },
+    {
+     "name": "Fruit",
+     "aliases": []
+    },
+    {
+     "name": "Glaurung",
+     "aliases": []
+    },
+    {
+     "name": "Mac Hack VI",
+     "aliases": [
+      "Mac Hack",
+      "MacHack"
+     ]
+    },
+    {
+     "name": "Kaissa",
+     "aliases": [
+      "Kaissa chess"
+     ]
+    },
+    {
+     "name": "Cray Blitz",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Chess engines",
+     "path": "",
+     "why": "enumerates chess programs"
+    }
+   ]
+  },
+  {
+   "kind": "Natural language processing toolkits and early NL systems",
+   "why": "No NLP software category was harvested, only chatbots and speech recognition.",
+   "answers": [
+    {
+     "name": "NLTK",
+     "aliases": [
+      "Natural Language Toolkit"
+     ]
+    },
+    {
+     "name": "GATE",
+     "aliases": [
+      "General Architecture for Text Engineering"
+     ]
+    },
+    {
+     "name": "Apache OpenNLP",
+     "aliases": [
+      "OpenNLP"
+     ]
+    },
+    {
+     "name": "Stanford CoreNLP",
+     "aliases": [
+      "CoreNLP"
+     ]
+    },
+    {
+     "name": "MALLET",
+     "aliases": []
+    },
+    {
+     "name": "LingPipe",
+     "aliases": []
+    },
+    {
+     "name": "FreeLing",
+     "aliases": []
+    },
+    {
+     "name": "LUNAR",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Natural language processing toolkits",
+     "path": "",
+     "why": "enumerates NLP libraries"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Natural language processing software",
+     "path": "",
+     "why": "broader NL systems"
+    }
+   ]
+  },
+  {
+   "kind": "Machine translation systems",
+   "why": "Translation software sits in its own category tree, outside every harvested category.",
+   "answers": [
+    {
+     "name": "SYSTRAN",
+     "aliases": [
+      "Systran"
+     ]
+    },
+    {
+     "name": "METEO System",
+     "aliases": [
+      "TAUM-METEO",
+      "METEO"
+     ]
+    },
+    {
+     "name": "Moses",
+     "aliases": [
+      "Moses SMT"
+     ]
+    },
+    {
+     "name": "Apertium",
+     "aliases": []
+    },
+    {
+     "name": "PROMT",
+     "aliases": []
+    },
+    {
+     "name": "Babel Fish",
+     "aliases": [
+      "AltaVista Babel Fish"
+     ]
+    },
+    {
+     "name": "Google Translate",
+     "aliases": []
+    },
+    {
+     "name": "Eurotra",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Machine translation software",
+     "path": "",
+     "why": "enumerates MT systems"
+    }
+   ]
+  },
+  {
+   "kind": "Computer Go and other board-game programs",
+   "why": "Go and non-chess game engines have their own categories, separate from the general game AI category.",
+   "answers": [
+    {
+     "name": "GNU Go",
+     "aliases": []
+    },
+    {
+     "name": "MoGo",
+     "aliases": []
+    },
+    {
+     "name": "Crazy Stone",
+     "aliases": [
+      "CrazyStone"
+     ]
+    },
+    {
+     "name": "Fuego",
+     "aliases": []
+    },
+    {
+     "name": "The Many Faces of Go",
+     "aliases": [
+      "Many Faces of Go"
+     ]
+    },
+    {
+     "name": "Zen",
+     "aliases": [
+      "Zen Go"
+     ]
+    },
+    {
+     "name": "Handtalk",
+     "aliases": []
+    },
+    {
+     "name": "Quackle",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Go engines",
+     "path": "",
+     "why": "enumerates Go programs"
+    }
+   ]
+  },
+  {
+   "kind": "Automated planners",
+   "why": "No planning category was harvested, so planners other than famous history cases are missed.",
+   "answers": [
+    {
+     "name": "NOAH",
+     "aliases": []
+    },
+    {
+     "name": "NONLIN",
+     "aliases": []
+    },
+    {
+     "name": "SIPE",
+     "aliases": [
+      "SIPE-2"
+     ]
+    },
+    {
+     "name": "O-Plan",
+     "aliases": []
+    },
+    {
+     "name": "UCPOP",
+     "aliases": []
+    },
+    {
+     "name": "SATPLAN",
+     "aliases": [
+      "Blackbox"
+     ]
+    },
+    {
+     "name": "Fast Downward",
+     "aliases": []
+    },
+    {
+     "name": "LAMA",
+     "aliases": [
+      "LAMA planner"
+     ]
+    },
+    {
+     "name": "TLPlan",
+     "aliases": []
+    },
+    {
+     "name": "SHOP2",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Automated planning and scheduling",
+     "path": "",
+     "why": "planning systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.icaps-conference.org/competitions/",
+     "path": "",
+     "why": "lists planning competition entrants"
+    }
+   ]
+  },
+  {
+   "kind": "First-order provers and SAT/SMT solvers",
+   "why": "Only free provers and proof assistants were harvested, not automated first-order provers or solvers.",
+   "answers": [
+    {
+     "name": "E",
+     "aliases": [
+      "E prover",
+      "E theorem prover"
+     ]
+    },
+    {
+     "name": "SPASS",
+     "aliases": []
+    },
+    {
+     "name": "Waldmeister",
+     "aliases": []
+    },
+    {
+     "name": "Nqthm",
+     "aliases": [
+      "Boyer-Moore theorem prover"
+     ]
+    },
+    {
+     "name": "SETHEO",
+     "aliases": []
+    },
+    {
+     "name": "MiniSat",
+     "aliases": []
+    },
+    {
+     "name": "zChaff",
+     "aliases": [
+      "Chaff"
+     ]
+    },
+    {
+     "name": "Z3",
+     "aliases": [
+      "Z3 prover"
+     ]
+    },
+    {
+     "name": "Simplify",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Theorem proving software systems",
+     "path": "",
+     "why": "enumerates provers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:SAT solvers",
+     "path": "",
+     "why": "enumerates solvers"
+    }
+   ]
+  },
+  {
+   "kind": "Robotics and autonomy software",
+   "why": "No robotics or space autonomy category was harvested.",
+   "answers": [
+    {
+     "name": "Robot Operating System",
+     "aliases": [
+      "ROS"
+     ]
+    },
+    {
+     "name": "Player Project",
+     "aliases": [
+      "Player/Stage"
+     ]
+    },
+    {
+     "name": "Remote Agent",
+     "aliases": []
+    },
+    {
+     "name": "Stanley",
+     "aliases": []
+    },
+    {
+     "name": "Boss",
+     "aliases": []
+    },
+    {
+     "name": "CARMEN",
+     "aliases": []
+    },
+    {
+     "name": "Orocos",
+     "aliases": []
+    },
+    {
+     "name": "MOOS",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Robotics software",
+     "path": "",
+     "why": "enumerates robot software"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:DARPA Grand Challenge",
+     "path": "",
+     "why": "autonomous vehicle entrants"
+    }
+   ]
+  },
+  {
+   "kind": "Computer vision libraries",
+   "why": "Vision software has no category among the harvested sources.",
+   "answers": [
+    {
+     "name": "OpenCV",
+     "aliases": []
+    },
+    {
+     "name": "VXL",
+     "aliases": []
+    },
+    {
+     "name": "VLFeat",
+     "aliases": []
+    },
+    {
+     "name": "CImg",
+     "aliases": []
+    },
+    {
+     "name": "Viola-Jones face detector",
+     "aliases": [
+      "Viola–Jones"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer vision software",
+     "path": "",
+     "why": "enumerates vision software"
+    }
+   ]
+  }
+ ]
+}

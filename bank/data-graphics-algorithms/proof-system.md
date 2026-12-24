@@ -17,7 +17,7 @@ id: proof-system · domain: data-graphics-algorithms · status: approved
 - Calculus of Inductive Constructions | CIC | Coq | Coq's CIC | Coq calculus (auto)
 - Isabelle/HOL | Isabelle | HOL | Isabelle software (auto)
 - Cubical type theory (auto)
-- Principia Mathematica (auto)
+- Principia Mathematica | Mathematica Principia (auto)
 - Homotopy type theory | HoTT (auto)
 - ACL2 | A Computational Logic for Applicative Common Lisp (auto)
 - Prototype Verification System (PVS) | Prototype Verification System | PVS | PVS Specification and Verification System (auto)
@@ -89,7 +89,7 @@ id: proof-system · domain: data-graphics-algorithms · status: approved
 - Girard's LL (auto)
 - Display calculus (auto)
 - Hypersequent calculus (auto)
-- calculus of structures (auto)
+- calculus of structures | CoS (auto)
 - Prefixed tableaux (auto)
 - Polynomial calculus (auto)
 - Cutting planes | Cutting planes proof system (auto)
@@ -99,7 +99,10 @@ id: proof-system · domain: data-graphics-algorithms · status: approved
 - Automath | Automath theorem prover (auto)
 - Nullstellensatz certificates | Nullstellensatz proof system (auto)
 - Spartan (auto)
-- Cirquent calculus (auto)
+- Cirquent calculus | Cirquents (auto)
+- ST type theory (auto)
+- IR-calc (auto)
+- IRM-calc (auto)
 
 ## Bit Flip
 - Logic for Computable Functions | LCF

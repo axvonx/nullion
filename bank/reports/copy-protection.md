@@ -373,3 +373,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/copy-protection.md: 3.
 - Left for you in the Inbox: 3 (3 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 00:52 UTC (Sonnet; its 19 unsure to Opus, which answered 13; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (104): Adobe Primetime DRM, Alkatraz, Alpha-ROM, Betacrypt, ChinaDRM, Code Virtualizer, Cryptlex, DiscGuard, DivX DRM, EXECryptor, Enigma Protector, FD1089, FD1094, Games for Windows – Live, Guardant, IBM License Use Management, KEYLOK, Kabuki, LM-X License Manager, LibCrypt, Marx CrypToken, Nagra PRM, Nalpeiron, Obsidium, PELock, Pirate Slayer, ProtectCD, RapidLok, Reprise License Manager, Ring PROTECH, Safengine, SecureMedia, SenseLock, Sentinel RMS, SmartE, SmartKey, SoftGuard, Solidshield, WibuKey, WisePlay, eLicenser, ActiveMARK, AegiSoft, AlphaAudio, AlphaDVD, Arxan Anti-Tamper, Bitpool, ByteShield, CDGuard, CDLock, CDProtector, CDSHiELD SE, Cenega ProtectDVD, Channelware, ChosenBytesCodeLock, CopyLok, CopyX, CrypKey, Cucko, DVDCrypt, DVDMoviePROTECT, DigiGuard, DiscAudit, DocLoc, EA Games Authorization Management, FADE, FreeLock, Gefest, HexalockAutoLock, Intenium, InterLok, KeyLock, LicenseSpring, Macrovision.CDilla, RipGuard, Macrovision.SafeCast, Macrovision.SafeWrap, MediaCloQ, MusicGuard, NEAC Protect, PACE Anti-Piracy, PSXAntiModchip, PhenoProtect, PlayJ, ProtectDVDVideo, Roxxe, SafeAudio, SVKProtector, SafeLock, SoftLock, Steamworks, ThreePLock, Ubisoft Orbit, Uniloc SoftAnchor, WMDS, WTMCDProtect, ActControl, Battle.net, EA Cucko, EA app, Epic Games Launcher, GameShield IronWrap, Microsoft Store, PACE InterLok.
+- Folded into an existing answer as an alias (3): CDDVDCops -> CD-Cops, Rainbow Sentinel -> Sentinel HASP, StarForce ProActive -> StarForce.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/copy-protection.md: 3.
+- Left for you in the Inbox: 14 (13 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

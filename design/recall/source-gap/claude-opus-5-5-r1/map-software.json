@@ -1,0 +1,434 @@
+{
+ "cid": "map-software",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Regional and non-English consumer map apps",
+   "why": "The awesome lists are open-source and English-centric, and the English wiki categories under-list national map services from China, Korea, Russia, Czechia and Japan.",
+   "answers": [
+    {
+     "name": "Baidu Maps",
+     "aliases": [
+      "Baidu Map",
+      "百度地图"
+     ]
+    },
+    {
+     "name": "Amap",
+     "aliases": [
+      "Gaode Maps",
+      "AutoNavi",
+      "高德地图"
+     ]
+    },
+    {
+     "name": "Tencent Maps",
+     "aliases": [
+      "腾讯地图"
+     ]
+    },
+    {
+     "name": "Naver Map",
+     "aliases": [
+      "Naver Maps"
+     ]
+    },
+    {
+     "name": "KakaoMap",
+     "aliases": [
+      "Kakao Map",
+      "Daum Map"
+     ]
+    },
+    {
+     "name": "Yandex Maps",
+     "aliases": [
+      "Yandex.Maps",
+      "Yandex Navigator"
+     ]
+    },
+    {
+     "name": "2GIS",
+     "aliases": [
+      "DoubleGIS"
+     ]
+    },
+    {
+     "name": "Mapy.cz",
+     "aliases": [
+      "Mapy.com"
+     ]
+    },
+    {
+     "name": "Petal Maps",
+     "aliases": [
+      "Huawei Petal Maps"
+     ]
+    },
+    {
+     "name": "Navitel",
+     "aliases": [
+      "Navitel Navigator"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_web_map_services",
+     "path": "",
+     "why": "table of web map services including national ones"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Chinese websites",
+     "path": "",
+     "why": "Baidu Maps, Amap, Tencent Maps"
+    }
+   ]
+  },
+  {
+   "kind": "Historical mainframe and minicomputer GIS (1960s-1990s)",
+   "why": "The awesome lists track maintained projects and the GIS categories favour current products, so pioneer systems that only appear in history articles are missed.",
+   "answers": [
+    {
+     "name": "Canada Geographic Information System",
+     "aliases": [
+      "CGIS"
+     ]
+    },
+    {
+     "name": "SYMAP",
+     "aliases": []
+    },
+    {
+     "name": "Odyssey GIS",
+     "aliases": [
+      "Harvard Odyssey",
+      "ODYSSEY"
+     ]
+    },
+    {
+     "name": "Map Overlay and Statistical System",
+     "aliases": [
+      "MOSS"
+     ]
+    },
+    {
+     "name": "Arc/INFO",
+     "aliases": [
+      "ARC/INFO",
+      "ArcInfo"
+     ]
+    },
+    {
+     "name": "IDRISI",
+     "aliases": [
+      "TerrSet",
+      "IDRISI Selva"
+     ]
+    },
+    {
+     "name": "SPANS",
+     "aliases": [
+      "SPANS GIS"
+     ]
+    },
+    {
+     "name": "Intergraph MGE",
+     "aliases": [
+      "Modular GIS Environment",
+      "MGE"
+     ]
+    },
+    {
+     "name": "GIMMS",
+     "aliases": []
+    },
+    {
+     "name": "System 9",
+     "aliases": [
+      "Wild Heerbrugg System 9"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/History_of_geographic_information_systems",
+     "path": "",
+     "why": "names CGIS, SYMAP, Odyssey, MOSS, Arc/INFO"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Harvard_Laboratory_for_Computer_Graphics_and_Spatial_Analysis",
+     "path": "",
+     "why": "SYMAP, Odyssey, related lab software"
+    }
+   ]
+  },
+  {
+   "kind": "Outdoor, hiking and backcountry GPS apps",
+   "why": "These are mostly proprietary mobile apps, so they fall outside the open-source awesome lists and outside the car-centric satnav category.",
+   "answers": [
+    {
+     "name": "Gaia GPS",
+     "aliases": []
+    },
+    {
+     "name": "AllTrails",
+     "aliases": []
+    },
+    {
+     "name": "Komoot",
+     "aliases": []
+    },
+    {
+     "name": "CalTopo",
+     "aliases": []
+    },
+    {
+     "name": "onX Hunt",
+     "aliases": [
+      "onX Maps",
+      "onX Backcountry"
+     ]
+    },
+    {
+     "name": "OruxMaps",
+     "aliases": []
+    },
+    {
+     "name": "Locus Map",
+     "aliases": [
+      "Locus"
+     ]
+    },
+    {
+     "name": "ViewRanger",
+     "aliases": []
+    },
+    {
+     "name": "Outdooractive",
+     "aliases": []
+    },
+    {
+     "name": "FATMAP",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_satellite_navigation_software",
+     "path": "",
+     "why": "lists mobile GPS apps incl. outdoor ones"
+    },
+    {
+     "kind": "url",
+     "ref": "https://wiki.openstreetmap.org/wiki/Software/Mobile",
+     "path": "",
+     "why": "enumerates mobile map apps incl. OruxMaps, Locus"
+    }
+   ]
+  },
+  {
+   "kind": "Proprietary remote sensing and enterprise GIS suites",
+   "why": "Vendor-sold image-processing and utility GIS packages are absent from open-source awesome lists and only partly covered by the Esri and free-GIS categories.",
+   "answers": [
+    {
+     "name": "ERDAS IMAGINE",
+     "aliases": [
+      "ERDAS"
+     ]
+    },
+    {
+     "name": "PCI Geomatica",
+     "aliases": [
+      "Geomatica"
+     ]
+    },
+    {
+     "name": "GeoMedia",
+     "aliases": [
+      "Hexagon GeoMedia",
+      "Intergraph GeoMedia"
+     ]
+    },
+    {
+     "name": "Smallworld",
+     "aliases": [
+      "GE Smallworld"
+     ]
+    },
+    {
+     "name": "Bentley Map",
+     "aliases": []
+    },
+    {
+     "name": "AutoCAD Map 3D",
+     "aliases": [
+      "AutoCAD Map"
+     ]
+    },
+    {
+     "name": "Maptitude",
+     "aliases": [
+      "Caliper Maptitude"
+     ]
+    },
+    {
+     "name": "TransCAD",
+     "aliases": []
+    },
+    {
+     "name": "eCognition",
+     "aliases": []
+    },
+    {
+     "name": "TNTmips",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Remote sensing software",
+     "path": "",
+     "why": "ERDAS, ENVI, Geomatica, eCognition, TNTmips"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_geographic_information_systems_software",
+     "path": "",
+     "why": "proprietary GIS section"
+    }
+   ]
+  },
+  {
+   "kind": "Public transit journey-planner apps",
+   "why": "Transit planners are categorised as transport apps rather than GIS or satnav, so none of the chosen categories or awesome lists enumerate them.",
+   "answers": [
+    {
+     "name": "Citymapper",
+     "aliases": []
+    },
+    {
+     "name": "Moovit",
+     "aliases": []
+    },
+    {
+     "name": "Transit",
+     "aliases": [
+      "Transit App"
+     ]
+    },
+    {
+     "name": "OneBusAway",
+     "aliases": []
+    },
+    {
+     "name": "Öffi",
+     "aliases": [
+      "Oeffi"
+     ]
+    },
+    {
+     "name": "NAVITIME",
+     "aliases": [
+      "Navitime"
+     ]
+    },
+    {
+     "name": "HAFAS",
+     "aliases": []
+    },
+    {
+     "name": "Navitia",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Journey_planner",
+     "path": "",
+     "why": "names planners and engines incl. HAFAS, OpenTripPlanner"
+    },
+    {
+     "kind": "url",
+     "ref": "https://wiki.openstreetmap.org/wiki/Routing/online_routers",
+     "path": "",
+     "why": "enumerates routing and transit planners"
+    }
+   ]
+  },
+  {
+   "kind": "Recent cloud-native and big-data geospatial tools",
+   "why": "Projects from roughly 2020 onward postdate many entries in the snapshot awesome lists and often lack Wikipedia articles, so the categories miss them.",
+   "answers": [
+    {
+     "name": "Apache Sedona",
+     "aliases": [
+      "GeoSpark"
+     ]
+    },
+    {
+     "name": "kepler.gl",
+     "aliases": [
+      "Kepler"
+     ]
+    },
+    {
+     "name": "Felt",
+     "aliases": []
+    },
+    {
+     "name": "Protomaps",
+     "aliases": []
+    },
+    {
+     "name": "lonboard",
+     "aliases": []
+    },
+    {
+     "name": "Kart",
+     "aliases": [
+      "Sno"
+     ]
+    },
+    {
+     "name": "Wherobots",
+     "aliases": []
+    },
+    {
+     "name": "TiTiler",
+     "aliases": []
+    },
+    {
+     "name": "leafmap",
+     "aliases": []
+    },
+    {
+     "name": "geemap",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "sshuair/awesome-gis",
+     "path": "README.md",
+     "why": "broad GIS tool list incl. newer projects"
+    },
+    {
+     "kind": "github",
+     "ref": "opengeos/geospatial-tools",
+     "path": "README.md",
+     "why": "curated recent Python and cloud geo tools"
+    }
+   ]
+  }
+ ]
+}

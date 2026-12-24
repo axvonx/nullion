@@ -1,0 +1,415 @@
+{
+ "cid": "copy-protection",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "8-bit and 16-bit floppy and tape loaders",
+   "why": "The Wikipedia copy-protection categories focus on CD, DVD and DRM standards, so home-computer disk and tape protection schemes from the 1980s mostly lack category membership.",
+   "answers": [
+    {
+     "name": "RapidLok",
+     "aliases": [
+      "Rapidlok",
+      "Rapid Lok"
+     ]
+    },
+    {
+     "name": "Speedlock",
+     "aliases": [
+      "Speed Lock"
+     ]
+    },
+    {
+     "name": "Alkatraz",
+     "aliases": [
+      "Alkatraz Protection System"
+     ]
+    },
+    {
+     "name": "Pirate Slayer",
+     "aliases": [
+      "PirateSlayer"
+     ]
+    },
+    {
+     "name": "Rob Northen Copylock",
+     "aliases": [
+      "Copylock",
+      "Copy-lock",
+      "RNC Copylock"
+     ]
+    },
+    {
+     "name": "PROLOK",
+     "aliases": [
+      "Prolok",
+      "Vault PROLOK"
+     ]
+    },
+    {
+     "name": "SoftGuard",
+     "aliases": [
+      "SuperLok",
+      "SoftGuard SuperLok"
+     ]
+    },
+    {
+     "name": "V-Max!",
+     "aliases": [
+      "V-Max",
+      "VMax"
+     ]
+    },
+    {
+     "name": "Vorpal",
+     "aliases": [
+      "Vorpal loader"
+     ]
+    },
+    {
+     "name": "Spiradisc",
+     "aliases": [
+      "Spiradisk"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Copy_protection",
+     "path": "",
+     "why": "early disk and tape schemes section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.c64-wiki.com/wiki/Copy_Protection",
+     "path": "",
+     "why": "names Commodore 64 protection schemes"
+    }
+   ]
+  },
+  {
+   "kind": "Windows executable protectors and wrappers",
+   "why": "Commercial PE protectors are documented by reverse-engineering tools and vendors, not by the DRM categories, which hold only a few famous names.",
+   "answers": [
+    {
+     "name": "Enigma Protector",
+     "aliases": [
+      "Enigma"
+     ]
+    },
+    {
+     "name": "Armadillo",
+     "aliases": [
+      "SoftwarePassport",
+      "Software Passport"
+     ]
+    },
+    {
+     "name": "ASProtect",
+     "aliases": [
+      "ASProtect 32"
+     ]
+    },
+    {
+     "name": "Obsidium",
+     "aliases": []
+    },
+    {
+     "name": "EXECryptor",
+     "aliases": [
+      "ExeCryptor"
+     ]
+    },
+    {
+     "name": "WinLicense",
+     "aliases": [
+      "Oreans WinLicense"
+     ]
+    },
+    {
+     "name": "Code Virtualizer",
+     "aliases": [
+      "Oreans Code Virtualizer"
+     ]
+    },
+    {
+     "name": "Arxan",
+     "aliases": [
+      "Arxan Anti-Tamper",
+      "Digital.ai Application Protection"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "horsicq/Detect-It-Easy",
+     "path": "db",
+     "why": "signature database names protectors"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Executable_compression",
+     "path": "",
+     "why": "lists packers and protectors"
+    }
+   ]
+  },
+  {
+   "kind": "Pay-TV conditional access and scrambling",
+   "why": "Broadcast encryption sits under television-technology categories, not the DRM or copy-protection ones the harvest used.",
+   "answers": [
+    {
+     "name": "Viaccess",
+     "aliases": []
+    },
+    {
+     "name": "Conax",
+     "aliases": []
+    },
+    {
+     "name": "Mediaguard",
+     "aliases": [
+      "SECA",
+      "SECA Mediaguard"
+     ]
+    },
+    {
+     "name": "Cryptoworks",
+     "aliases": []
+    },
+    {
+     "name": "Betacrypt",
+     "aliases": []
+    },
+    {
+     "name": "Videocrypt",
+     "aliases": [
+      "VideoCrypt"
+     ]
+    },
+    {
+     "name": "Eurocrypt",
+     "aliases": []
+    },
+    {
+     "name": "VideoCipher",
+     "aliases": [
+      "VideoCipher II"
+     ]
+    },
+    {
+     "name": "DigiCipher 2",
+     "aliases": [
+      "DigiCipher",
+      "DCII"
+     ]
+    },
+    {
+     "name": "PowerVu",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Conditional-access television broadcasting",
+     "path": "",
+     "why": "CA systems category"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Conditional_access",
+     "path": "",
+     "why": "lists CA systems"
+    }
+   ]
+  },
+  {
+   "kind": "Hardware dongles, including audio-industry keys",
+   "why": "Dongle products are vendor hardware that is rarely placed in the DRM categories, and the pro-audio keys live in music-production coverage.",
+   "answers": [
+    {
+     "name": "iLok",
+     "aliases": [
+      "PACE iLok"
+     ]
+    },
+    {
+     "name": "eLicenser",
+     "aliases": [
+      "Steinberg Key",
+      "Syncrosoft"
+     ]
+    },
+    {
+     "name": "WibuKey",
+     "aliases": [
+      "Wibu-Key"
+     ]
+    },
+    {
+     "name": "Marx CrypToken",
+     "aliases": [
+      "CrypToken"
+     ]
+    },
+    {
+     "name": "Sentinel SuperPro",
+     "aliases": [
+      "SuperPro"
+     ]
+    },
+    {
+     "name": "SmartKey",
+     "aliases": [
+      "Eutron SmartKey"
+     ]
+    },
+    {
+     "name": "KEYLOK",
+     "aliases": [
+      "Keylok"
+     ]
+    },
+    {
+     "name": "Hardlock",
+     "aliases": [
+      "Aladdin Hardlock"
+     ]
+    },
+    {
+     "name": "Senselock",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Dongle",
+     "path": "",
+     "why": "copy-protection dongle products"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/ILok",
+     "path": "",
+     "why": "names iLok and eLicenser peers"
+    }
+   ]
+  },
+  {
+   "kind": "Enterprise floating-licence managers",
+   "why": "Commercial licence-server products are filed as business software, so only FlexLM-level names reach the DRM categories.",
+   "answers": [
+    {
+     "name": "Reprise License Manager",
+     "aliases": [
+      "RLM"
+     ]
+    },
+    {
+     "name": "LM-X License Manager",
+     "aliases": [
+      "LM-X"
+     ]
+    },
+    {
+     "name": "Sentinel RMS",
+     "aliases": [
+      "SafeNet Sentinel RMS"
+     ]
+    },
+    {
+     "name": "Sentinel LDK",
+     "aliases": []
+    },
+    {
+     "name": "IBM License Use Management",
+     "aliases": [
+      "IBM LUM",
+      "LUM"
+     ]
+    },
+    {
+     "name": "Nalpeiron",
+     "aliases": []
+    },
+    {
+     "name": "Cryptlex",
+     "aliases": [
+      "LexActivator"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Floating_licensing",
+     "path": "",
+     "why": "names licence managers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/FlexNet_Publisher",
+     "path": "",
+     "why": "competitors mentioned"
+    }
+   ]
+  },
+  {
+   "kind": "PC game launcher and storefront DRM",
+   "why": "Launcher DRM and newer game-disc schemes are listed by gaming wikis rather than encyclopedic DRM categories.",
+   "answers": [
+    {
+     "name": "Steamworks DRM",
+     "aliases": [
+      "Steam DRM",
+      "Steam CEG",
+      "Custom Executable Generation"
+     ]
+    },
+    {
+     "name": "Games for Windows – Live",
+     "aliases": [
+      "GFWL",
+      "Games for Windows Live"
+     ]
+    },
+    {
+     "name": "Ubisoft Connect",
+     "aliases": [
+      "Uplay"
+     ]
+    },
+    {
+     "name": "Origin",
+     "aliases": [
+      "EA Origin",
+      "EA app"
+     ]
+    },
+    {
+     "name": "Solidshield",
+     "aliases": []
+    },
+    {
+     "name": "Tagès",
+     "aliases": [
+      "Tages"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.pcgamingwiki.com/wiki/Digital_rights_management_(DRM)",
+     "path": "",
+     "why": "enumerates game DRM types"
+    }
+   ]
+  }
+ ]
+}

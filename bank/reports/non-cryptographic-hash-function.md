@@ -103,3 +103,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/non-cryptographic-hash-function.md: 0.
 - Left for you in the Inbox: 10 (0 unsure, 0 proposed aliases, 10 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 23:12 UTC (Sonnet; its 13 unsure to Opus, which answered 13; precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.))
+
+- Accepted into their suggested tiers as (auto), no source names them (32): AP hash, CRC-15/CAN, CRC-16/ARC, CRC-16/KERMIT, CRC-16/MODBUS, CRC-16/XMODEM, CRC-32/BZIP2, CRC-32/MPEG-2, CRC-64/ISO, CRC-64/XZ, CRC-8/MAXIM-DOW, CRC-T10DIF, ChibiHash, DEK hash, GNU hash, Gear hash, LowLevelHash, MuseAir, QuickXorHash, RS hash, Rollsum, Rupasov hash, TEA hash, aeshash, dx_hack_hash, Fletcher-2, foldhash, half-MD4, jhash, ntHash, r5 hash, rsync rolling checksum.
+- Folded into an existing answer as an alias (1): djb2a -> djb2.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/non-cryptographic-hash-function.md: 7.
+- Left for you in the Inbox: 13 (3 unsure, 0 proposed aliases, 10 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

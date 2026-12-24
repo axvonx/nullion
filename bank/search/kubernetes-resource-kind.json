@@ -25,9 +25,16 @@
  "SelfSubjectAccessReview": "Kubernetes SelfSubjectAccessReview API",
  "SubjectAccessReview": "Kubernetes SubjectAccessReview API",
  "TokenReview": "Kubernetes TokenReview API",
+ "AuditSink": "Kubernetes AuditSink API resource",
+ "PodSecurityPolicy": "Kubernetes PodSecurityPolicy",
  "CSIDriver": "Kubernetes CSIDriver storage",
  "CertificateSigningRequest": "Kubernetes CertificateSigningRequest",
  "SelfSubjectReview": "Kubernetes SelfSubjectReview API",
+ "ClusterCIDR": "Kubernetes ClusterCIDR networking API",
+ "PodSchedulingContext": "Kubernetes PodSchedulingContext dynamic resource allocation",
+ "ResourceClaimParameters": "Kubernetes ResourceClaimParameters dynamic resource allocation",
+ "ResourceClassParameters": "Kubernetes ResourceClassParameters dynamic resource allocation",
+ "ThirdPartyResource": "Kubernetes ThirdPartyResource TPR",
  "MutatingAdmissionPolicyBinding": "Kubernetes MutatingAdmissionPolicyBinding",
  "MutatingAdmissionPolicy": "Kubernetes MutatingAdmissionPolicy",
  "ClusterTrustBundle": "Kubernetes ClusterTrustBundle",
@@ -75,5 +82,6 @@
  "LocalSubjectAccessReview": "Kubernetes LocalSubjectAccessReview API",
  "SelfSubjectRulesReview": "Kubernetes SelfSubjectRulesReview API",
  "EvictionRequest": "Kubernetes EvictionRequest API resource",
+ "InitializerConfiguration": "Kubernetes InitializerConfiguration admission initializers",
  "ComponentStatus": "Kubernetes ComponentStatus"
 }

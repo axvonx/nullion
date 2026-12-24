@@ -1,4 +1,44 @@
 {
+ "2-inch floppy disk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "2-inch floppy (Zenith LT-1 minifloppy) is a real floppy format."
+  }
+ ],
+ "3-inch floppy disk": [
+  {
+   "of": "Compact Floppy",
+   "outcome": "left: alias of 'Compact Floppy', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "3-inch floppy is the Compact Floppy (CF2) format."
+  }
+ ],
+ "3D optical data storage": [
+  {
+   "first_why": "3D optical data storage is a technology concept, not a specific medium.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "General research technology class, not a named disc or cartridge format"
+  }
+ ],
+ "3D optical data storage Optical disc": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Scraped list fragment, not a format name."
+  }
+ ],
  "5.25-inch magneto-optical disk": [
   {
    "of": "MO disc",
@@ -9,6 +49,55 @@
    "why": "Size variant of the magneto-optical disc."
   }
  ],
+ "5D optical data storage": [
+  {
+   "first_why": "5D optical data storage is a research technology, not a product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Research storage technology, not a named removable media format"
+  }
+ ],
+ "80MB disk pack": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Image caption, not a format name."
+  }
+ ],
+ "APIW": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "APIW is not a disk format; scraped fragment."
+  }
+ ],
+ "Amdisk": [
+  {
+   "of": "Compact Floppy",
+   "outcome": "left: alias of 'Compact Floppy', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Amdisk is the 3-inch Compact Floppy variant by Amstrad."
+  }
+ ],
+ "Amiga Disk File": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Amiga Disk File is an image file format."
+  }
+ ],
  "Amstrad 3-inch disk": [
   {
    "outcome": "accepted",
@@ -16,6 +105,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:50 UTC",
    "why": "Real removable floppy format (Compact Floppy Disk, 3-inch) used by Amstrad."
+  }
+ ],
+ "Anchor Electricals": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Anchor Electricals is a company, not a format."
+  }
+ ],
+ "Apple ISO 9660 Extensions": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Filesystem extension, out of scope."
   }
  ],
  "Astron Card": [
@@ -37,6 +144,185 @@
    "why": "Solid-state MSX ROM software card; memory chip media are out of scope."
   }
  ],
+ "BD-R / BD-RE": [
+  {
+   "first_why": "Combined BD-R and BD-RE; two formats in one line.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Blu-ray",
+   "outcome": "aliased to Blu-ray",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Recordable and rewritable Blu-ray variants combined in one line"
+  }
+ ],
+ "Blu-ray 3D": [
+  {
+   "of": "Blu-ray",
+   "outcome": "aliased to Blu-ray",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Blu-ray 3D is a variant of Blu-ray."
+  }
+ ],
+ "CD-Text": [
+  {
+   "first_why": "CD-Text is an extension of CD audio, not a separate medium.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Metadata extension to audio CD, not a separate medium"
+  }
+ ],
+ "CDV": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "CD Video, a real optical disc format combining CD and LaserDisc."
+  }
+ ],
+ "CE-140F": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Sharp floppy drive unit, not a medium."
+  }
+ ],
+ "CIC": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Ambiguous acronym, not a storage medium."
+  }
+ ],
+ "Cassette tape": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Magnetic tape, out of scope."
+  }
+ ],
+ "China Video Disc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "China Video Disc (CVD) is a real optical disc format."
+  }
+ ],
+ "Compact Floppy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Compact Floppy is a real 3-inch floppy format."
+  }
+ ],
+ "CompactFlash": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Flash memory card, out of scope."
+  }
+ ],
+ "D5 HD": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Panasonic D-5 HD is a tape video format."
+  }
+ ],
+ "DD": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Double density is a recording density, not a medium."
+  }
+ ],
+ "DDS (Digital Data Storage)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 01:01 UTC",
+   "why": ""
+  }
+ ],
+ "DS": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Ambiguous fragment; not a medium name."
+  }
+ ],
+ "DV": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "DV is a tape video format."
+  }
+ ],
+ "DVD card": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "DVD card is a real card-shaped optical disc format."
+  }
+ ],
+ "Demae Channel": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Nintendo online service, not a medium."
+  }
+ ],
+ "Digital Multilayer Disk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Digital Multilayer Disk is a real optical disc format (D-Data)."
+  }
+ ],
+ "DiskMasher": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Floppy software tool, not a medium."
+  }
+ ],
  "DynaMO": [
   {
    "outcome": "accepted",
@@ -44,6 +330,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:50 UTC",
    "why": "Real 3.5-inch magneto-optical disc format from Fujitsu."
+  }
+ ],
+ "Electronic quantum holography": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Experimental storage concept, not a removable medium format."
   }
  ],
  "Famicom Disk System disk": [
@@ -55,6 +350,45 @@
    "why": "Famicom Disk System used proprietary 'Disk Card' removable floppy-like disks; real removable medium."
   }
  ],
+ "Famicom Disk System disk card": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Famicom Disk System disk card is a real removable disk medium."
+  }
+ ],
+ "Flash Core Module": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "IBM flash module, memory chip technology."
+  }
+ ],
+ "Floppy tape": [
+  {
+   "first_why": "Floppy tape is a tape format on floppy interface; tape is out.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "QIC tape driven from a floppy controller; magnetic tape is out of scope"
+  }
+ ],
+ "Fluorescent Multilayer Disc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Fluorescent Multilayer Disc is a real optical disc format."
+  }
+ ],
  "GIGAMO": [
   {
    "outcome": "accepted",
@@ -62,6 +396,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:50 UTC",
    "why": "Real 1.3 GB magneto-optical disc format (GIGAMO) from Fujitsu."
+  }
+ ],
+ "GameCube game disc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "GameCube mini-DVD game disc is a real optical disc format."
   }
  ],
  "Gray Audograph": [
@@ -74,6 +417,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:45 UTC",
    "why": "Mechanical groove dictation disc; not optical, magnetic or cartridge disk per scope"
+  }
+ ],
+ "High-Definition Versatile Multilayer Disc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "HD VMD is a real optical disc format."
   }
  ],
  "Holographic Versatile Card": [
@@ -95,6 +447,108 @@
    "why": "Named removable holographic optical storage medium format, proposed but real."
   }
  ],
+ "IBM 1311": [
+  {
+   "first_why": "1311 is a drive; its pack was the 1316.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "IBM 1311 is a drive; its removable pack was the 1316"
+  }
+ ],
+ "IBM 1316 disk pack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "IBM 1316 is a removable disk pack."
+  }
+ ],
+ "IBM 2310 disk cartridge": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "IBM 2310 removable single-disk cartridge."
+  }
+ ],
+ "IBM 2311 disk pack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "IBM 2311 removable disk pack."
+  }
+ ],
+ "IBM 2314 disk pack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "IBM 2314 removable disk pack."
+  }
+ ],
+ "IBM 2315 cartridge": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "IBM 2315 is a removable disk cartridge."
+  }
+ ],
+ "IBM 2316 disk pack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "IBM 2316 is a removable disk pack."
+  }
+ ],
+ "IBM 3336 disk pack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "IBM 3336 is a removable disk pack."
+  }
+ ],
+ "IBM 3348 data module": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "IBM 3348 data module is a removable disk cartridge."
+  }
+ ],
+ "IBM 5440": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "IBM 5440 is a removable disk cartridge."
+  }
+ ],
+ "IBM DemiDiskette": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "IBM DemiDiskette is a real 4-inch floppy format."
+  }
+ ],
  "IVDR": [
   {
    "outcome": "left: the precision guard flagged it (Information Versatile Disk for Removable usage: a portable HDD cartridge standard. Removable cartridge disk per scope, so it fits.)",
@@ -109,6 +563,55 @@
    "verdict": "accept",
    "when": "2026-12-22 05:50 UTC",
    "why": "Removable HDD cartridge standard (Information Versatile Disk for Removable usage); fits removable cartridge disks."
+  }
+ ],
+ "Iomega Peerless": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Iomega Peerless is a removable cartridge disk product."
+  }
+ ],
+ "Iomega Zip 100": [
+  {
+   "of": "Zip",
+   "outcome": "aliased to Zip",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Zip 100 is the 100 MB Zip disk variant."
+  }
+ ],
+ "Joliet": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Joliet is a filesystem extension, out of scope."
+  }
+ ],
+ "KDK": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Not a storage medium."
+  }
+ ],
+ "LD-ROM": [
+  {
+   "first_why": "LD-ROM is a LaserDisc-based format; also Nintendo list oddity.",
+   "found_n": 5,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Pioneer LaserActive LaserDisc-based ROM format; a real optical disc format"
   }
  ],
  "LS-R": [
@@ -133,6 +636,15 @@
    "why": "Laser-read film medium, not a disc or cartridge disk"
   }
  ],
+ "M-3DI Standard": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "3D glasses standard, not storage."
+  }
+ ],
  "MGT (SAM Coupé)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
@@ -147,6 +659,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:50 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 01:01 UTC",
+   "why": ""
   }
  ],
  "MSD Super Disk": [
@@ -159,6 +678,126 @@
    "verdict": "reject",
    "when": "2026-12-18 01:45 UTC",
    "why": "Commodore 64 floppy disk drive, not a medium format"
+  }
+ ],
+ "Magnetic tape": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Tape, out of scope."
+  }
+ ],
+ "Magnetic-tape data storage": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Tape, out of scope."
+  }
+ ],
+ "Mavica": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Camera line, not a medium."
+  }
+ ],
+ "Mellon optical memory": [
+  {
+   "first_why": "Obscure experimental optical memory; unclear whether a removable medium.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Early experimental computer memory, not a removable disc or cartridge format"
+  }
+ ],
+ "Memory Stick": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Flash media, explicitly out."
+  }
+ ],
+ "Micro": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Ambiguous fragment."
+  }
+ ],
+ "MicroMV": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "MicroMV is a tape format."
+  }
+ ],
+ "MicroP2": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "MicroP2 is a flash card."
+  }
+ ],
+ "Mini Blu-ray Disc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Mini Blu-ray Disc is a real optical disc format."
+  }
+ ],
+ "Mini Classics": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Nintendo product line, not a medium."
+  }
+ ],
+ "MiniDV": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "MiniDV is a tape format."
+  }
+ ],
+ "Mount Rainier": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Packet-writing specification, not a medium."
+  }
+ ],
+ "MultiMediaCard": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Flash memory card, out of scope."
   }
  ],
  "Music Screeners": [
@@ -192,6 +831,141 @@
    "why": "Magnetic card deck storage, not a disc; scope limited to discs"
   }
  ],
+ "Nintendo 64 Game Pak": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "ROM cartridge, not a disc or removable disk."
+  }
+ ],
+ "Nintendo Gateway System": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Hotel/airline system, not a medium."
+  }
+ ],
+ "Nyko Kama": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Controller accessory."
+  }
+ ],
+ "Nyko Wand": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Controller accessory."
+  }
+ ],
+ "Osaka Bluteon": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Video game character."
+  }
+ ],
+ "P2": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "P2 is a flash-based format."
+  }
+ ],
+ "Panapet": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Not a disc or removable storage format."
+  }
+ ],
+ "Panasonic Q": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Game console, not a medium."
+  }
+ ],
+ "Paper data storage": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Paper medium, not a disc or cartridge disk."
+  }
+ ],
+ "Personal Video Disc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Optical disc format used by Hasbro's VideoNow."
+  }
+ ],
+ "PlayStation CD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "PlayStation CD is a real optical disc format, CD-ROM based."
+  }
+ ],
+ "Punched card": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Punched card is not a disc or cartridge disk."
+  }
+ ],
+ "Punched tape": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Punched tape is not a disc."
+  }
+ ],
+ "Quadruplex videotape": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Videotape, not a disc."
+  }
+ ],
+ "Quasar": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Not a storage format."
+  }
+ ],
  "RK05": [
   {
    "outcome": "rejected",
@@ -213,6 +987,69 @@
    "why": "DEC removable cartridge hard disk format, like Bernoulli Box"
   }
  ],
+ "RL02K": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "RL02K is a real DEC removable disk cartridge."
+  }
+ ],
+ "ROM cartridge": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Memory chip cartridge, excluded."
+  }
+ ],
+ "Rainbow Books": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Standards document series, not a medium."
+  }
+ ],
+ "Removable disk pack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Removable cartridge disk medium, historical and professional."
+  }
+ ],
+ "SD card": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Flash card, excluded."
+  }
+ ],
+ "Sanyo NXT": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Not a recognizable removable medium."
+  }
+ ],
+ "Secure Digital": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Flash card, excluded."
+  }
+ ],
  "Shaped compact disc": [
   {
    "outcome": "accepted",
@@ -222,6 +1059,69 @@
    "why": "Shaped compact discs are real CD variants; optical disc."
   }
  ],
+ "Sharp CE-1600F": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Drive unit for a pocket computer, not a medium."
+  }
+ ],
+ "SmartMedia": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Flash memory card, excluded."
+  }
+ ],
+ "SxS": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Flash memory card, excluded."
+  }
+ ],
+ "SyQuest": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "SyQuest cartridge is a real removable disk format family."
+  }
+ ],
+ "SyQuest EZFlyer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "SyQuest EZFlyer is a real removable cartridge disk."
+  }
+ ],
+ "SyQuest SQ400": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "SyQuest SQ400 is a real 44 MB removable cartridge."
+  }
+ ],
+ "Tape": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Tape, not a disc."
+  }
+ ],
  "Thor-CD": [
   {
    "outcome": "accepted",
@@ -229,6 +1129,96 @@
    "verdict": "accept",
    "when": "2026-12-18 01:45 UTC",
    "why": "Thor-CD was a proposed optical disc format, listed in optical discs category."
+  }
+ ],
+ "U-matic": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Videotape cassette, not a disc."
+  }
+ ],
+ "Universal Disk Format": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Filesystem, excluded."
+  }
+ ],
+ "VERA": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Early videotape recorder, not a disc."
+  }
+ ],
+ "VHD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "VHD (Video High Density) is a real optical video disc format."
+  }
+ ],
+ "VHS": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Videotape, not a disc."
+  }
+ ],
+ "VHS-C": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Videotape, not a disc."
+  }
+ ],
+ "VRM": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Ambiguous term, not a disc format."
+  }
+ ],
+ "VX": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Not a disc format."
+  }
+ ],
+ "Wii U optical disc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Wii U optical disc is a real proprietary disc format."
+  }
+ ],
+ "Wii optical disc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Wii optical disc is a real proprietary disc format."
   }
  ],
  "XDCAM": [
@@ -245,6 +1235,36 @@
    "verdict": "reject",
    "when": "2026-12-22 05:50 UTC",
    "why": "Product family of camcorders and recording systems, not a medium itself."
+  }
+ ],
+ "XGD3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "XGD3 is a real Xbox 360 optical disc format."
+  }
+ ],
+ "XQD card": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Flash memory card, excluded."
+  }
+ ],
+ "demi": [
+  {
+   "first_why": "Possibly a demi-sized floppy variant; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Fragment from a variants list, not a standalone format name"
   }
  ]
 }

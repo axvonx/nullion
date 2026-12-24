@@ -1,0 +1,611 @@
+{
+ "cid": "version-control-system",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "mainframe and midrange source managers",
+   "why": "The Linux package repo and Unix source trees never touch z/OS, VM or IBM i, and Wikipedia rarely categorises these products as version control systems.",
+   "answers": [
+    {
+     "name": "Panvalet",
+     "aliases": [
+      "CA-Panvalet",
+      "CA Panvalet"
+     ]
+    },
+    {
+     "name": "Librarian",
+     "aliases": [
+      "CA-Librarian",
+      "CA Librarian",
+      "The Librarian"
+     ]
+    },
+    {
+     "name": "Endevor",
+     "aliases": [
+      "CA Endevor",
+      "CA-Endevor",
+      "Endevor SCM"
+     ]
+    },
+    {
+     "name": "ChangeMan ZMF",
+     "aliases": [
+      "ChangeMan",
+      "Serena ChangeMan"
+     ]
+    },
+    {
+     "name": "ISPW",
+     "aliases": [
+      "Compuware ISPW",
+      "BMC AMI DevX Code Pipeline"
+     ]
+    },
+    {
+     "name": "SCLM",
+     "aliases": [
+      "Software Configuration and Library Manager",
+      "IBM SCLM",
+      "ISPF SCLM"
+     ]
+    },
+    {
+     "name": "Aldon LMi",
+     "aliases": [
+      "Aldon",
+      "Aldon Lifecycle Manager"
+     ]
+    },
+    {
+     "name": "CA Harvest",
+     "aliases": [
+      "Harvest",
+      "CCC/Harvest",
+      "CA Harvest Software Change Manager"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_version-control_software",
+     "path": "",
+     "why": "list including proprietary systems"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Configuration management",
+     "path": "",
+     "why": "change managers are often filed here"
+    }
+   ]
+  },
+  {
+   "kind": "PC-era and enterprise commercial systems",
+   "why": "Discontinued closed-source products were never packaged for Linux, and many lack their own Wikipedia article.",
+   "answers": [
+    {
+     "name": "MKS Source Integrity",
+     "aliases": [
+      "MKS Integrity",
+      "PTC Integrity",
+      "Source Integrity"
+     ]
+    },
+    {
+     "name": "TLIB",
+     "aliases": [
+      "TLIB Version Control",
+      "Burton TLIB"
+     ]
+    },
+    {
+     "name": "SourceGear Vault",
+     "aliases": [
+      "Vault"
+     ]
+    },
+    {
+     "name": "Surround SCM",
+     "aliases": [
+      "Seapine Surround SCM",
+      "Helix Surround SCM"
+     ]
+    },
+    {
+     "name": "QVCS",
+     "aliases": [
+      "QVCS-Enterprise",
+      "Quma Version Control System"
+     ]
+    },
+    {
+     "name": "AccuRev",
+     "aliases": [
+      "AccuRev SCM"
+     ]
+    },
+    {
+     "name": "IBM Rational Synergy",
+     "aliases": [
+      "CM Synergy",
+      "Continuus",
+      "Continuus/CM",
+      "Telelogic Synergy"
+     ]
+    },
+    {
+     "name": "Microsoft Delta",
+     "aliases": [
+      "Delta"
+     ]
+    },
+    {
+     "name": "CS-RCS",
+     "aliases": [
+      "ComponentSoftware RCS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_version-control_software",
+     "path": "",
+     "why": "tables include commercial systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_version-control_software",
+     "path": "",
+     "why": "has proprietary sections"
+    }
+   ]
+  },
+  {
+   "kind": "in-house corporate systems",
+   "why": "They were never released or packaged as products, so they appear in papers and company blogs rather than in categories or repos.",
+   "answers": [
+    {
+     "name": "Piper",
+     "aliases": [
+      "Google Piper"
+     ]
+    },
+    {
+     "name": "Source Depot",
+     "aliases": [
+      "Microsoft Source Depot",
+      "SD"
+     ]
+    },
+    {
+     "name": "SLM",
+     "aliases": [
+      "Source Library Manager",
+      "Slime",
+      "Microsoft SLM"
+     ]
+    },
+    {
+     "name": "Arc",
+     "aliases": [
+      "Yandex Arc",
+      "Arc VCS"
+     ]
+    },
+    {
+     "name": "Mononoke",
+     "aliases": [
+      "Facebook Mononoke"
+     ]
+    },
+    {
+     "name": "CMVC",
+     "aliases": [
+      "IBM CMVC",
+      "Configuration Management Version Control"
+     ]
+    },
+    {
+     "name": "Sun WorkShop TeamWare",
+     "aliases": [
+      "TeamWare",
+      "Sun TeamWare",
+      "Forte TeamWare"
+     ]
+    },
+    {
+     "name": "NSE",
+     "aliases": [
+      "Network Software Environment",
+      "Sun NSE"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Monorepo",
+     "path": "",
+     "why": "discusses big-company monorepo systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_version-control_software",
+     "path": "",
+     "why": "covers some vendor-internal systems"
+    }
+   ]
+  },
+  {
+   "kind": "data, dataset and machine-learning version control",
+   "why": "These recent tools ship through pip, Go or cloud channels and are usually classed as data or MLOps tools, not developer version control.",
+   "answers": [
+    {
+     "name": "DVC",
+     "aliases": [
+      "Data Version Control"
+     ]
+    },
+    {
+     "name": "lakeFS",
+     "aliases": [
+      "lake fs"
+     ]
+    },
+    {
+     "name": "Dolt",
+     "aliases": [
+      "DoltDB"
+     ]
+    },
+    {
+     "name": "Oxen",
+     "aliases": [
+      "Oxen.ai",
+      "oxen vcs"
+     ]
+    },
+    {
+     "name": "Kart",
+     "aliases": [
+      "Sno",
+      "Kart geospatial"
+     ]
+    },
+    {
+     "name": "DataLad",
+     "aliases": []
+    },
+    {
+     "name": "GeoGig",
+     "aliases": [
+      "GeoGit"
+     ]
+    },
+    {
+     "name": "Pachyderm",
+     "aliases": [
+      "Pachyderm File System"
+     ]
+    },
+    {
+     "name": "Quilt",
+     "aliases": [
+      "Quilt Data"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "EthicalML/awesome-production-machine-learning",
+     "path": "README.md",
+     "why": "lists data and model versioning tools"
+    },
+    {
+     "kind": "github",
+     "ref": "sacridini/Awesome-Geospatial",
+     "path": "README.md",
+     "why": "may list geospatial data versioning"
+    }
+   ]
+  },
+  {
+   "kind": "new and small independent systems",
+   "why": "Leap 15.6 is a conservative package snapshot, and young or one-author projects rarely pass Wikipedia notability.",
+   "answers": [
+    {
+     "name": "Game of Trees",
+     "aliases": [
+      "got",
+      "gameoftrees"
+     ]
+    },
+    {
+     "name": "Grace",
+     "aliases": [
+      "Grace VCS",
+      "Grace Version Control System"
+     ]
+    },
+    {
+     "name": "Diversion",
+     "aliases": [
+      "Diversion VCS",
+      "Diversion version control"
+     ]
+    },
+    {
+     "name": "Ark",
+     "aliases": [
+      "Ark VCS"
+     ]
+    },
+    {
+     "name": "Breezy",
+     "aliases": [
+      "brz"
+     ]
+    },
+    {
+     "name": "SRC",
+     "aliases": [
+      "Simple Revision Control"
+     ]
+    },
+    {
+     "name": "Lix",
+     "aliases": [
+      "lix version control"
+     ]
+    },
+    {
+     "name": "SnowFS",
+     "aliases": [
+      "snow-fs"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "NixOS/nixpkgs",
+     "path": "pkgs/applications/version-management",
+     "why": "directory of current VCS packages"
+    },
+    {
+     "kind": "url",
+     "ref": "https://packages.debian.org/sid/vcs/",
+     "path": "",
+     "why": "Debian's version control section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/version-control-system",
+     "path": "",
+     "why": "recent self-labelled projects"
+    }
+   ]
+  },
+  {
+   "kind": "early-2000s free systems, forks and reimplementations",
+   "why": "Most were abandoned before Leap 15.6 and are covered on Wikipedia only as mentions or redirects.",
+   "answers": [
+    {
+     "name": "GNU arch",
+     "aliases": [
+      "tla",
+      "arch",
+      "Tom Lord's Arch"
+     ]
+    },
+    {
+     "name": "ArX",
+     "aliases": []
+    },
+    {
+     "name": "SVK",
+     "aliases": []
+    },
+    {
+     "name": "PRCS",
+     "aliases": [
+      "Project Revision Control System"
+     ]
+    },
+    {
+     "name": "OpenCM",
+     "aliases": []
+    },
+    {
+     "name": "Meta-CVS",
+     "aliases": [
+      "mcvs",
+      "MetaCVS"
+     ]
+    },
+    {
+     "name": "CVSNT",
+     "aliases": [
+      "CVS NT"
+     ]
+    },
+    {
+     "name": "OpenCVS",
+     "aliases": []
+    },
+    {
+     "name": "CSSC",
+     "aliases": [
+      "Compatibly Stupid Source Control",
+      "GNU CSSC"
+     ]
+    },
+    {
+     "name": "Veracity",
+     "aliases": [
+      "SourceGear Veracity"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "http://www.catb.org/esr/writings/version-control/version-control.html",
+     "path": "",
+     "why": "survey of systems from this era"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_version-control_software",
+     "path": "",
+     "why": "includes discontinued free systems"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Free version control software",
+     "path": "",
+     "why": "free systems, including dead ones"
+    }
+   ]
+  },
+  {
+   "kind": "language-environment, workstation and research systems",
+   "why": "Smalltalk image tools, Apollo and classic Mac software and academic prototypes sit outside Unix file-based packaging and are named mainly in papers.",
+   "answers": [
+    {
+     "name": "Monticello",
+     "aliases": [
+      "Monticello Smalltalk"
+     ]
+    },
+    {
+     "name": "ENVY/Developer",
+     "aliases": [
+      "ENVY",
+      "OTI ENVY"
+     ]
+    },
+    {
+     "name": "StORE",
+     "aliases": [
+      "VisualWorks Store",
+      "Cincom Store"
+     ]
+    },
+    {
+     "name": "DSEE",
+     "aliases": [
+      "Domain Software Engineering Environment",
+      "Apollo DSEE"
+     ]
+    },
+    {
+     "name": "Projector",
+     "aliases": [
+      "MPW Projector"
+     ]
+    },
+    {
+     "name": "Adele",
+     "aliases": [
+      "Adele configuration manager"
+     ]
+    },
+    {
+     "name": "ShapeTools",
+     "aliases": [
+      "shape toolkit",
+      "shape"
+     ]
+    },
+    {
+     "name": "Stellation",
+     "aliases": [
+      "Eclipse Stellation"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_version-control_software",
+     "path": "",
+     "why": "may cover historical and niche systems"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "entries for 1980s and 1990s tools"
+    }
+   ]
+  },
+  {
+   "kind": "game-art, design and chip-design version control",
+   "why": "These are sold to artists and hardware engineers, so they are filed under asset or design data management instead of version control.",
+   "answers": [
+    {
+     "name": "Alienbrain",
+     "aliases": [
+      "NXN Alienbrain",
+      "Avid Alienbrain"
+     ]
+    },
+    {
+     "name": "Unity Asset Server",
+     "aliases": [
+      "Asset Server"
+     ]
+    },
+    {
+     "name": "Abstract",
+     "aliases": [
+      "Abstract for Sketch"
+     ]
+    },
+    {
+     "name": "DesignSync",
+     "aliases": [
+      "Synchronicity DesignSync",
+      "ENOVIA DesignSync"
+     ]
+    },
+    {
+     "name": "Cliosoft SOS",
+     "aliases": [
+      "SOS",
+      "ClioSoft",
+      "Keysight SOS"
+     ]
+    },
+    {
+     "name": "IC Manage",
+     "aliases": [
+      "IC Manage GDP",
+      "Global Design Platform"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_version-control_software",
+     "path": "",
+     "why": "may include asset-oriented systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.unity3d.com/Manual/VersionControl.html",
+     "path": "",
+     "why": "systems integrated with a game engine"
+    }
+   ]
+  }
+ ]
+}

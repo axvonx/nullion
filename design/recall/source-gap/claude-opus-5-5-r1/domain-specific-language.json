@@ -1,0 +1,505 @@
+{
+ "cid": "domain-specific-language",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Observability and log query languages",
+   "why": "These are vendor product notations from monitoring and SIEM tools. They are neither in the syntax/lexer listings nor in the Wikipedia DSL or query-language categories, and several are recent.",
+   "answers": [
+    {
+     "name": "PromQL",
+     "aliases": [
+      "Prometheus Query Language"
+     ]
+    },
+    {
+     "name": "Kusto Query Language",
+     "aliases": [
+      "KQL",
+      "Kusto"
+     ]
+    },
+    {
+     "name": "Splunk Search Processing Language",
+     "aliases": [
+      "SPL",
+      "Splunk SPL"
+     ]
+    },
+    {
+     "name": "LogQL",
+     "aliases": [
+      "Loki query language"
+     ]
+    },
+    {
+     "name": "TraceQL",
+     "aliases": []
+    },
+    {
+     "name": "Flux",
+     "aliases": [
+      "InfluxData Flux"
+     ]
+    },
+    {
+     "name": "InfluxQL",
+     "aliases": []
+    },
+    {
+     "name": "Event Query Language",
+     "aliases": [
+      "EQL",
+      "Elastic EQL"
+     ]
+    },
+    {
+     "name": "ES|QL",
+     "aliases": [
+      "ESQL",
+      "Elasticsearch Query Language"
+     ]
+    },
+    {
+     "name": "LogsQL",
+     "aliases": [
+      "VictoriaLogs LogsQL"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "PLDB lists vendor query languages like PromQL, Kusto, Flux"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/linguist-languages.yml",
+     "path": "",
+     "why": "Linguist has entries for Kusto and PromQL-style languages"
+    }
+   ]
+  },
+  {
+   "kind": "Security detection and policy rule languages",
+   "why": "Rule and policy notations from security tools rarely get lexers or Wikipedia category membership, and many (Cedar, Rego) are recent.",
+   "answers": [
+    {
+     "name": "YARA",
+     "aliases": [
+      "YARA rules"
+     ]
+    },
+    {
+     "name": "Sigma",
+     "aliases": [
+      "Sigma rules"
+     ]
+    },
+    {
+     "name": "Snort rules language",
+     "aliases": [
+      "Snort rules"
+     ]
+    },
+    {
+     "name": "Suricata rules",
+     "aliases": [
+      "Suricata rule language"
+     ]
+    },
+    {
+     "name": "Zeek scripting language",
+     "aliases": [
+      "Zeek script",
+      "Bro script"
+     ]
+    },
+    {
+     "name": "Rego",
+     "aliases": [
+      "OPA Rego"
+     ]
+    },
+    {
+     "name": "Cedar",
+     "aliases": [
+      "Cedar policy language"
+     ]
+    },
+    {
+     "name": "Sentinel",
+     "aliases": [
+      "HashiCorp Sentinel"
+     ]
+    },
+    {
+     "name": "Common Expression Language",
+     "aliases": [
+      "CEL"
+     ]
+    },
+    {
+     "name": "Polar",
+     "aliases": [
+      "Oso Polar"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/linguist-languages.yml",
+     "path": "",
+     "why": "Linguist lists YARA, Zeek, Rego, Cedar, Sentinel"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "PLDB enumerates rule and policy languages"
+    }
+   ]
+  },
+  {
+   "kind": "Robot, CNC and machining languages",
+   "why": "Industrial vendor languages live in manufacturer manuals, not in editor syntax trees or general DSL categories.",
+   "answers": [
+    {
+     "name": "G-code",
+     "aliases": [
+      "RS-274",
+      "G code"
+     ]
+    },
+    {
+     "name": "KUKA Robot Language",
+     "aliases": [
+      "KRL"
+     ]
+    },
+    {
+     "name": "RAPID",
+     "aliases": [
+      "ABB RAPID"
+     ]
+    },
+    {
+     "name": "KAREL",
+     "aliases": [
+      "FANUC KAREL"
+     ]
+    },
+    {
+     "name": "URScript",
+     "aliases": []
+    },
+    {
+     "name": "VAL",
+     "aliases": [
+      "Variable Assembly Language",
+      "V+"
+     ]
+    },
+    {
+     "name": "APT",
+     "aliases": [
+      "Automatically Programmed Tool"
+     ]
+    },
+    {
+     "name": "AML",
+     "aliases": [
+      "A Manufacturing Language"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Robot programming languages",
+     "path": "",
+     "why": "enumerates robot languages"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "PLDB has G-code, KRL, RAPID, URScript"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/linguist-languages.yml",
+     "path": "",
+     "why": "Linguist lists G-code"
+    }
+   ]
+  },
+  {
+   "kind": "Smart contract languages",
+   "why": "These are recent blockchain-platform languages, mostly absent from older lexer trees and the sourced Wikipedia categories.",
+   "answers": [
+    {
+     "name": "Move",
+     "aliases": [
+      "Move language"
+     ]
+    },
+    {
+     "name": "Cairo",
+     "aliases": [
+      "StarkNet Cairo"
+     ]
+    },
+    {
+     "name": "Clarity",
+     "aliases": []
+    },
+    {
+     "name": "Michelson",
+     "aliases": []
+    },
+    {
+     "name": "Scilla",
+     "aliases": []
+    },
+    {
+     "name": "LIGO",
+     "aliases": []
+    },
+    {
+     "name": "Yul",
+     "aliases": []
+    },
+    {
+     "name": "Sway",
+     "aliases": []
+    },
+    {
+     "name": "Marlowe",
+     "aliases": []
+    },
+    {
+     "name": "Fe",
+     "aliases": [
+      "Fe language"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/linguist-languages.yml",
+     "path": "",
+     "why": "Linguist lists Move, Cairo, Clarity, Yul"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "PLDB enumerates smart-contract languages"
+    }
+   ]
+  },
+  {
+   "kind": "Game and interactive-fiction scripting languages",
+   "why": "Engine-specific and hobbyist IF languages fall outside the sourced Wikipedia categories and the HDL, query and spec heads.",
+   "answers": [
+    {
+     "name": "Inform 7",
+     "aliases": [
+      "Inform"
+     ]
+    },
+    {
+     "name": "TADS",
+     "aliases": [
+      "Text Adventure Development System"
+     ]
+    },
+    {
+     "name": "ZIL",
+     "aliases": [
+      "Zork Implementation Language"
+     ]
+    },
+    {
+     "name": "Ink",
+     "aliases": [
+      "inkle ink"
+     ]
+    },
+    {
+     "name": "QuakeC",
+     "aliases": []
+    },
+    {
+     "name": "UnrealScript",
+     "aliases": []
+    },
+    {
+     "name": "GameMaker Language",
+     "aliases": [
+      "GML"
+     ]
+    },
+    {
+     "name": "Papyrus",
+     "aliases": [
+      "Bethesda Papyrus"
+     ]
+    },
+    {
+     "name": "Ren'Py",
+     "aliases": [
+      "Ren'Py script",
+      "RenPy"
+     ]
+    },
+    {
+     "name": "Harlowe",
+     "aliases": [
+      "Twine Harlowe"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/linguist-languages.yml",
+     "path": "",
+     "why": "Linguist lists Inform 7, TADS, ZIL, QuakeC, UnrealScript, GML, Papyrus, Ren'Py"
+    },
+    {
+     "kind": "local",
+     "ref": "src/quake",
+     "path": "",
+     "why": "QuakeC sources in the Quake tree"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "PLDB covers IF and game scripting languages"
+    }
+   ]
+  },
+  {
+   "kind": "Modern configuration and IaC languages",
+   "why": "These are recent (2019+) languages, newer than many lexer snapshots and not yet categorized on Wikipedia.",
+   "answers": [
+    {
+     "name": "Bicep",
+     "aliases": [
+      "Azure Bicep"
+     ]
+    },
+    {
+     "name": "Pkl",
+     "aliases": [
+      "Apple Pkl"
+     ]
+    },
+    {
+     "name": "KCL",
+     "aliases": [
+      "KCL language"
+     ]
+    },
+    {
+     "name": "Nickel",
+     "aliases": []
+    },
+    {
+     "name": "Caddyfile",
+     "aliases": []
+    },
+    {
+     "name": "Justfile",
+     "aliases": [
+      "just"
+     ]
+    },
+    {
+     "name": "Earthfile",
+     "aliases": [
+      "Earthly"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/linguist-languages.yml",
+     "path": "",
+     "why": "Linguist lists Bicep, Pkl, Nickel, Just, Caddyfile, Earthfile"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "PLDB tracks recent config languages"
+    }
+   ]
+  },
+  {
+   "kind": "Scientific workflow and systems-biology languages",
+   "why": "Bioinformatics languages come from research communities that the sourced kernel/compiler trees and CS-centric categories do not cover.",
+   "answers": [
+    {
+     "name": "Nextflow",
+     "aliases": []
+    },
+    {
+     "name": "Snakemake",
+     "aliases": []
+    },
+    {
+     "name": "Workflow Description Language",
+     "aliases": [
+      "WDL"
+     ]
+    },
+    {
+     "name": "Common Workflow Language",
+     "aliases": [
+      "CWL"
+     ]
+    },
+    {
+     "name": "BioNetGen Language",
+     "aliases": [
+      "BNGL"
+     ]
+    },
+    {
+     "name": "Kappa",
+     "aliases": [
+      "Kappa language"
+     ]
+    },
+    {
+     "name": "Antimony",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/linguist-languages.yml",
+     "path": "",
+     "why": "Linguist lists Nextflow, WDL, CWL"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "PLDB enumerates workflow and modeling languages"
+    }
+   ]
+  }
+ ]
+}

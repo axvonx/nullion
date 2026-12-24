@@ -1,10 +1,38 @@
 {
+ ".NET Micro Framework": [
+  {
+   "source": "wiki:.NET Micro Framework",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called NETMF, TinyCLR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  ".NET nanoFramework": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "AGI": [
+  {
+   "source": "github:scummvm/scummvm engines",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Adventure Game Interpreter",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Adobe Flash Player": [
@@ -21,12 +49,54 @@
    "when": "2026-12-06"
   }
  ],
+ "Adventure Game Interpreter": [
+  {
+   "source": "wiki:Adventure Game Interpreter",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AGI, Sierra AGI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Algorand AVM": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "AngelScript": [
+  {
+   "source": "github:dbohdan/embedded-scripting-languages README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:AngelScript",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Angel Script, AngelScript VM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Another World VM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Out of This World VM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Apple SWEET16": [
@@ -37,12 +107,42 @@
    "when": "2026-12-06"
   }
  ],
+ "AtomVM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Atom VM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Azul Platform Prime": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Java_virtual_machines",
    "text": "Azul Platform Prime",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Berry": [
+  {
+   "source": "github:dbohdan/embedded-scripting-languages README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Berry VM, Berry script",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bitcoin Script interpreter": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Bitcoin Script, Bitcoin Script VM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Blackdown Java": [
@@ -65,6 +165,28 @@
    "under": "Wikipedia Category:Discontinued Java virtual machines (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Boa": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_ECMAScript_engines",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called boa_engine",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bosque": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_ECMAScript_engines",
+   "text": "Bosque",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "CACAO": [
@@ -107,12 +229,76 @@
    "when": "2026-12-06"
   }
  ],
+ "CMM of Wasm": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-runtimes/README.md",
+   "text": "CMM of Wasm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Cairo VM": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Carakan": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_ECMAScript_engines",
+   "text": "Carakan",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Categorical Abstract Machine": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Implementation of functional programming languages",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called CAM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Chicory": [
+  {
+   "source": "github:appcypher/awesome-wasm-runtimes README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Chicory Wasm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-runtimes/README.md",
+   "text": "Chicory",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cintcode": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BCPL Cintcode, Cintcode interpreter",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Cog": [
@@ -131,12 +317,52 @@
    "when": "2026-12-06"
   }
  ],
+ "DTrace DIF virtual machine": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DIF, DTrace Intermediate Format, DTrace VM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Duktape": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "EFI Byte Code": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called EBC, EBC VM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "EFI Byte Code virtual machine": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called EBC, EBC VM, EBC interpreter, EFI Byte Code",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "EOSVM": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-runtimes/README.md",
+   "text": "EOSVM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Echo": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_ECMAScript_engines",
+   "text": "Echo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Emacs Lisp bytecode": [
@@ -147,6 +373,92 @@
    "when": "2026-12-06"
   }
  ],
+ "EraVM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called zkSync EraVM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Escargot": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_ECMAScript_engines",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FDVM": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-runtimes/README.md",
+   "text": "FDVM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FuelVM": [
+  {
+   "source": "github:rust-in-blockchain/awesome-blockchain-rust README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Fuel VM, Fuel virtual machine",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "G-machine": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Abstract_machine",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called G machine, Graph reduction machine",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "GDScript VM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GDScript, Godot script VM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "GameMonkey Script": [
+  {
+   "source": "github:dbohdan/embedded-scripting-languages README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GameMonkey, GameMonkey VM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Genetix": [
   {
    "source": "https://en.wikipedia.org/wiki/Genetix",
@@ -155,12 +467,80 @@
    "when": "2026-12-07"
   }
  ],
+ "GraalWasm": [
+  {
+   "source": "github:appcypher/awesome-wasm-runtimes README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Graal Wasm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-runtimes/README.md",
+   "text": "GraalWASM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gravity": [
+  {
+   "source": "github:dbohdan/embedded-scripting-languages README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Gravity (software)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Gravity VM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Guile VM": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Harbour": [
+  {
+   "source": "wiki:Harbour (programming language)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called HVM, Harbour VM, Harbour virtual machine",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "HashLink": [
+  {
+   "source": "github:dbohdan/embedded-scripting-languages README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called HL, HashLink VM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Hermes": [
@@ -209,6 +589,34 @@
    "when": "2026-12-06"
   }
  ],
+ "Intcode": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called BCPL INTCODE, INTCODE interpreter",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Janet": [
+  {
+   "source": "github:dbohdan/embedded-scripting-languages README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Janet VM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Java Card VM": [
   {
    "source": "model memory",
@@ -225,6 +633,20 @@
    "when": "2026-12-07"
   }
  ],
+ "Kiesel": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_ECMAScript_engines",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "LLInt": [
   {
    "source": "model memory",
@@ -239,6 +661,26 @@
    "text": "LibJS",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Luau": [
+  {
+   "source": "github:dbohdan/embedded-scripting-languages README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Luau (programming language)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Luau VM, Roblox Lua",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "MSJVM": [
@@ -271,6 +713,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Mozart": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Mozart Programming System, Mozart/Oz, Oz VM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Nashorn": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_JavaScript_engines",
@@ -286,6 +736,22 @@
    "when": "2026-12-06"
   }
  ],
+ "NeoVM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Neo VM, Neo Virtual Machine, Neo virtual machine",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Nova": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Nova JavaScript engine",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "O-code machine": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_application_virtualization_software",
@@ -294,12 +760,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Open Firmware FCode": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called FCode",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "P-Code": [
   {
    "source": "https://en.wikipedia.org/wiki/P-code",
    "text": "P-Code",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Papyrus VM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Papyrus, Skyrim Papyrus",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Pawn AMX": [
@@ -326,6 +808,30 @@
    "when": "2026-12-06"
   }
  ],
+ "QtScript": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_ECMAScript_engines",
+   "text": "QtScript",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Quake III VM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Q3VM, QVM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "QuakeC VM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called QCVM, QuakeC, progs.dat VM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "QuickJS": [
   {
    "source": "model memory",
@@ -334,12 +840,60 @@
    "when": "2026-12-06"
   }
  ],
+ "QuickJS-NG": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called quickjs-ng",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Racket BC": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "RarVM": [
+  {
+   "source": "url:https://dubroy.com/blog/bytecode-vms-in-surprising-places/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called RAR VM, RAR virtual machine, WinRAR VM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SCI": [
+  {
+   "source": "github:scummvm/scummvm engines",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Sierra Creative Interpreter",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Sierra Creative Interpreter",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SCI, Sierra SCI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "SQLite": [
@@ -354,6 +908,22 @@
    "text": "SQLite",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SQLite VDBE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SQLite, SQLite virtual machine, VDBE, Virtual Database Engine",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SUPER-CHIP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called S-CHIP, SCHIP, Super Chip-48",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "SWI-Prolog": [
@@ -380,12 +950,26 @@
    "when": "2026-12-06"
   }
  ],
+ "Shareup": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-runtimes/README.md",
+   "text": "Shareup",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Smalltalk-80": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "a simulated player's guess, called a bank gap: The scope lists Smalltalk-80 and Squeak/Pharo (Cog) as in-scope, but the bank lacks them or an alias.",
+   "via": "gap-finds.py vet",
+   "when": "2026-12-22"
   }
  ],
  "Solana sBPF": [
@@ -394,6 +978,14 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Spacemesh Virtual Machine": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-runtimes/README.md",
+   "text": "Spacemesh Virtual Machine",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Spin interpreter": [
@@ -451,6 +1043,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Swam": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-runtimes/README.md",
+   "text": "Swam",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "TADS VM": [
   {
    "source": "model memory",
@@ -475,12 +1075,64 @@
    "when": "2026-12-06"
   }
  ],
+ "TWVM": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-runtimes/README.md",
+   "text": "TWVM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TrueType bytecode interpreter": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called TrueType VM, TrueType hinting VM, TrueType instruction interpreter, TrueType interpreter",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "UCSD Pascal P-machine": [
   {
    "source": "https://en.wikipedia.org/wiki/P-code",
    "text": "p-code of UCSD Pascal implementation of the Pascal language",
    "via": "authority-finds.py (process-vm.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Umka": [
+  {
+   "source": "github:dbohdan/embedded-scripting-languages README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Umka VM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "UnrealScript VM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Blueprint VM, Unreal VM, UnrealScript",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Uxn": [
+  {
+   "source": "github:paladin-t/fantasy README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Varvara, uxn VM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "V8's Ignition": [
@@ -491,12 +1143,28 @@
    "when": "2026-12-06"
   }
  ],
+ "VMIR": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-runtimes/README.md",
+   "text": "VMIR",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "VMKit": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Java_virtual_machines",
    "text": "VMKit",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "WAKit": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-runtimes/README.md",
+   "text": "WAKit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "WAMR": [
@@ -507,12 +1175,36 @@
    "when": "2026-12-06"
   }
  ],
+ "WAVM": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-runtimes/README.md",
+   "text": "WAVM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Waba": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_application_virtualization_software",
    "text": "Waba",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Wagon": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-runtimes/README.md",
+   "text": "Wagon",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Warpy": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-runtimes/README.md",
+   "text": "Warpy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "WasmEdge": [
@@ -523,6 +1215,14 @@
    "when": "2026-12-06"
   }
  ],
+ "WasmRT": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-runtimes/README.md",
+   "text": "WasmRT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Wasmer": [
   {
    "source": "model memory",
@@ -531,12 +1231,42 @@
    "when": "2026-12-06"
   }
  ],
+ "Wasmo": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-runtimes/README.md",
+   "text": "Wasmo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Wizard Research Engine": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-runtimes/README.md",
+   "text": "Wizard Research Engine",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "XS": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_JavaScript_engines",
    "text": "XS",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "YAP": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Comparison_of_Prolog_implementations",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called YAAM, YAP Prolog, Yet Another Prolog",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "YARV": [
@@ -563,12 +1293,50 @@
    "when": "2026-12-06"
   }
  ],
+ "evmone": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called evm one",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "mruby": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "mruby/c": [
+  {
+   "source": "github:dbohdan/embedded-scripting-languages README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called mruby c, mrubyc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "nftables VM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called nftables",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ocamlrun": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ZAM, ZINC, ZINC machine",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "phoneME": [
@@ -579,11 +1347,35 @@
    "when": "2026-12-07"
   }
  ],
+ "py-evm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called pyevm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "py-wasm": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-runtimes/README.md",
+   "text": "py-wasm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "rbpf": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "revm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Rust EVM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "uBPF": [

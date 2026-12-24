@@ -88,5 +88,45 @@
   "title": "Intel_Core",
   "verdict": "parent",
   "about": "Intel Core brand of processors, including Yonah"
+ },
+ "i486": {
+  "title": "I486",
+  "verdict": "own",
+  "about": "Intel 486 microprocessor"
+ },
+ "Arrow Lake": {
+  "title": "Arrow_Lake_(microprocessor)",
+  "verdict": "own",
+  "about": "Intel Arrow Lake processor microarchitecture"
+ },
+ "Sapphire Rapids": {
+  "title": "Sapphire_Rapids",
+  "verdict": "own",
+  "about": "Intel Sapphire Rapids server processors"
+ },
+ "Nova Lake": {
+  "title": "Nova_Lake_(microprocessor)",
+  "verdict": "own",
+  "about": "Intel Nova Lake processor microarchitecture"
+ },
+ "Meteor Lake": {
+  "title": "Meteor_Lake",
+  "verdict": "own",
+  "about": "Intel Meteor Lake processor microarchitecture"
+ },
+ "Lunar Lake": {
+  "title": "Lunar_Lake",
+  "verdict": "own",
+  "about": "Intel Lunar Lake processor microarchitecture"
+ },
+ "Emerald Rapids": {
+  "title": "Emerald_Rapids",
+  "verdict": "own",
+  "about": "Intel Emerald Rapids server processors"
+ },
+ "Wildcat Lake": {
+  "title": "Panther_Lake_(microprocessor)",
+  "verdict": "parent",
+  "about": "Intel Panther Lake processors, related to Wildcat Lake"
  }
 }

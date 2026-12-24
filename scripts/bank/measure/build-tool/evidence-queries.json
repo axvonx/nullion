@@ -762,5 +762,619 @@
    "icmake",
    null
   ]
+ ],
+ "build2": [
+  [
+   "build2",
+   null
+  ]
+ ],
+ "Genie": [
+  [
+   "genie",
+   "premake"
+  ],
+  [
+   "genie",
+   "build"
+  ]
+ ],
+ "moon": [
+  [
+   "moonrepo",
+   null
+  ],
+  [
+   "moon",
+   "monorepo"
+  ]
+ ],
+ "Altair FlowTracer": [
+  [
+   "altair flowtracer",
+   null
+  ],
+  [
+   "flowtracer",
+   null
+  ]
+ ],
+ "Invoke": [
+  [
+   "pyinvoke",
+   null
+  ],
+  [
+   "invoke",
+   "python"
+  ]
+ ],
+ "Maak": [
+  [
+   "maak",
+   "build"
+  ]
+ ],
+ "colcon": [
+  [
+   "colcon",
+   null
+  ]
+ ],
+ "netsurf-buildsystem": [
+  [
+   "netsurf-buildsystem",
+   null
+  ]
+ ],
+ "MMK": [
+  [
+   "mmk",
+   "vms"
+  ]
+ ],
+ "psake": [
+  [
+   "psake",
+   null
+  ]
+ ],
+ "ElectricAccelerator": [
+  [
+   "electricaccelerator",
+   null
+  ]
+ ],
+ "Lage": [
+  [
+   "lage",
+   "monorepo"
+  ]
+ ],
+ "LTIB": [
+  [
+   "ltib",
+   null
+  ],
+  [
+   "linux target image builder",
+   null
+  ]
+ ],
+ "ocamlbuild": [
+  [
+   "ocamlbuild",
+   null
+  ]
+ ],
+ "B2": [
+  [
+   "boost.build",
+   null
+  ],
+  [
+   "bjam",
+   null
+  ],
+  [
+   "boost b2",
+   null
+  ],
+  [
+   "b2 build",
+   null
+  ]
+ ],
+ "Cook": [
+  [
+   "cook",
+   "build"
+  ]
+ ],
+ "Swift Package Manager": [
+  [
+   "swiftpm",
+   null
+  ],
+  [
+   "swift package manager",
+   null
+  ]
+ ],
+ "Buildroot": [
+  [
+   "buildroot",
+   null
+  ]
+ ],
+ "Bach": [
+  [
+   "bach",
+   "java"
+  ]
+ ],
+ "ASDF": [
+  [
+   "asdf",
+   "lisp"
+  ],
+  [
+   "another system definition facility",
+   null
+  ]
+ ],
+ "erlang.mk": [
+  [
+   "erlang.mk",
+   null
+  ]
+ ],
+ "Blade": [
+  [
+   "blade-build",
+   null
+  ],
+  [
+   "blade",
+   "build"
+  ]
+ ],
+ "Browserify": [
+  [
+   "browserify",
+   null
+  ]
+ ],
+ "Kobalt": [
+  [
+   "kobalt",
+   "kotlin"
+  ]
+ ],
+ "Sharpmake": [
+  [
+   "sharpmake",
+   null
+  ]
+ ],
+ "Tuist": [
+  [
+   "tuist",
+   null
+  ]
+ ],
+ "Vesta": [
+  [
+   "vesta",
+   "build"
+  ]
+ ],
+ "Opus Make": [
+  [
+   "opus make",
+   null
+  ],
+  [
+   "opusmake",
+   null
+  ]
+ ],
+ "Amper": [
+  [
+   "amper",
+   "kotlin"
+  ],
+  [
+   "amper",
+   "jetbrains"
+  ]
+ ],
+ "FTJam": [
+  [
+   "ftjam",
+   null
+  ]
+ ],
+ "xmkmf": [
+  [
+   "xmkmf",
+   null
+  ]
+ ],
+ "doit": [
+  [
+   "pydoit",
+   null
+  ],
+  [
+   "doit",
+   "python"
+  ]
+ ],
+ "Paver": [
+  [
+   "paver",
+   "python"
+  ],
+  [
+   "pavement.py",
+   null
+  ]
+ ],
+ "Tundra": [
+  [
+   "tundra",
+   "build"
+  ]
+ ],
+ "Autotools": [
+  [
+   "autotools",
+   null
+  ],
+  [
+   "gnu build system",
+   null
+  ]
+ ],
+ "DUB": [
+  [
+   "dub",
+   "dlang"
+  ],
+  [
+   "dub.json",
+   null
+  ]
+ ],
+ "xbuild": [
+  [
+   "xbuild",
+   "mono"
+  ]
+ ],
+ "FinalBuilder": [
+  [
+   "finalbuilder",
+   null
+  ]
+ ],
+ "Unreal Build Tool": [
+  [
+   "unreal build tool",
+   null
+  ],
+  [
+   "unrealbuildtool",
+   null
+  ],
+  [
+   "ubt",
+   "unreal"
+  ]
+ ],
+ "BuildXL": [
+  [
+   "buildxl",
+   null
+  ]
+ ],
+ "catkin": [
+  [
+   "catkin",
+   "ros"
+  ]
+ ],
+ "Rush": [
+  [
+   "rush",
+   "monorepo"
+  ],
+  [
+   "rush.js",
+   null
+  ]
+ ],
+ "Brunch": [
+  [
+   "brunch",
+   "javascript"
+  ],
+  [
+   "brunch",
+   "npm"
+  ]
+ ],
+ "Siso": [
+  [
+   "siso",
+   "chromium"
+  ],
+  [
+   "siso",
+   "ninja"
+  ]
+ ],
+ "FASTBuild": [
+  [
+   "fastbuild",
+   null
+  ]
+ ],
+ "OpenMake Meister": [
+  [
+   "openmake meister",
+   null
+  ],
+  [
+   "openmake",
+   "build"
+  ]
+ ],
+ "Visual Build": [
+  [
+   "visual build",
+   "kinook"
+  ],
+  [
+   "visual build professional",
+   null
+  ]
+ ],
+ "Kati": [
+  [
+   "kati",
+   "android"
+  ],
+  [
+   "kati",
+   "ninja"
+  ]
+ ],
+ "clearmake": [
+  [
+   "clearmake",
+   null
+  ]
+ ],
+ "OpenEmbedded": [
+  [
+   "openembedded",
+   null
+  ]
+ ],
+ "Task": [
+  [
+   "go-task",
+   null
+  ],
+  [
+   "taskfile",
+   null
+  ],
+  [
+   "taskfile.yml",
+   null
+  ]
+ ],
+ "zc.buildout": [
+  [
+   "zc.buildout",
+   null
+  ],
+  [
+   "buildout",
+   "python"
+  ]
+ ],
+ "makepp": [
+  [
+   "makepp",
+   null
+  ]
+ ],
+ "Phing": [
+  [
+   "phing",
+   null
+  ]
+ ],
+ "Cake": [
+  [
+   "cake.build",
+   null
+  ],
+  [
+   "cake",
+   "build"
+  ]
+ ],
+ "MMS": [
+  [
+   "mms",
+   "vms"
+  ],
+  [
+   "mms",
+   "make"
+  ]
+ ],
+ "Snowpack": [
+  [
+   "snowpack",
+   null
+  ]
+ ],
+ "Bloop": [
+  [
+   "bloop",
+   "scala"
+  ]
+ ],
+ "Pynt": [
+  [
+   "pynt",
+   "python"
+  ]
+ ],
+ "GPRbuild": [
+  [
+   "gprbuild",
+   null
+  ]
+ ],
+ "Broccoli": [
+  [
+   "broccoli",
+   "ember"
+  ],
+  [
+   "broccoli",
+   "build"
+  ]
+ ],
+ "Jake": [
+  [
+   "jakefile",
+   null
+  ],
+  [
+   "jake",
+   "javascript"
+  ]
+ ],
+ "FAKE": [
+  [
+   "fake",
+   "fsharp"
+  ],
+  [
+   "fake",
+   "build"
+  ]
+ ],
+ "Soong": [
+  [
+   "soong",
+   "android"
+  ],
+  [
+   "soong build",
+   null
+  ]
+ ],
+ "Earthly": [
+  [
+   "earthfile",
+   null
+  ],
+  [
+   "earthly",
+   "build"
+  ]
+ ],
+ "ndk-build": [
+  [
+   "ndk-build",
+   null
+  ]
+ ],
+ "jom": [
+  [
+   "jom",
+   "nmake"
+  ],
+  [
+   "jom",
+   "qt"
+  ]
+ ],
+ "BitBake": [
+  [
+   "bitbake",
+   null
+  ]
+ ],
+ "melange": [
+  [
+   "melange",
+   "apko"
+  ],
+  [
+   "melange",
+   "apk"
+  ]
+ ],
+ "Turbopack": [
+  [
+   "turbopack",
+   null
+  ]
+ ],
+ "FlubuCore": [
+  [
+   "flubucore",
+   null
+  ],
+  [
+   "flubu",
+   null
+  ]
+ ],
+ "NUKE": [
+  [
+   "nuke.build",
+   null
+  ],
+  [
+   "nuke",
+   "dotnet"
+  ],
+  [
+   "nuke",
+   "build"
+  ]
+ ],
+ "Rspack": [
+  [
+   "rspack",
+   null
+  ]
+ ],
+ "Invoke-Build": [
+  [
+   "invoke-build",
+   null
+  ]
+ ],
+ "PlatformIO": [
+  [
+   "platformio",
+   null
+  ],
+  [
+   "pio",
+   "embedded"
+  ]
  ]
 }

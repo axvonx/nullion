@@ -1,0 +1,630 @@
+{
+ "cid": "assistive-technology",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Named built-in accessibility features of iOS, macOS, Android and Windows",
+   "why": "The sources list packages, driver files and article titles, while these are named features inside an OS that rarely have a package or article of their own.",
+   "answers": [
+    {
+     "name": "Guided Access",
+     "aliases": [
+      "iOS Guided Access"
+     ]
+    },
+    {
+     "name": "Back Tap",
+     "aliases": [
+      "iPhone Back Tap"
+     ]
+    },
+    {
+     "name": "Personal Voice",
+     "aliases": [
+      "Apple Personal Voice"
+     ]
+    },
+    {
+     "name": "Live Speech",
+     "aliases": [
+      "Apple Live Speech"
+     ]
+    },
+    {
+     "name": "Sound Recognition",
+     "aliases": [
+      "iOS Sound Recognition"
+     ]
+    },
+    {
+     "name": "Assistive Access",
+     "aliases": [
+      "Apple Assistive Access"
+     ]
+    },
+    {
+     "name": "Select to Speak",
+     "aliases": [
+      "Android Select to Speak"
+     ]
+    },
+    {
+     "name": "Hover Text",
+     "aliases": [
+      "macOS Hover Text"
+     ]
+    },
+    {
+     "name": "Vehicle Motion Cues",
+     "aliases": [
+      "Motion Cues"
+     ]
+    },
+    {
+     "name": "Color Filters",
+     "aliases": [
+      "Colour Filters"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.apple.com/accessibility/",
+     "path": "",
+     "why": "Apple's overview of its accessibility features"
+    },
+    {
+     "kind": "url",
+     "ref": "https://support.google.com/accessibility/android/answer/6006564",
+     "path": "",
+     "why": "Android accessibility features overview"
+    },
+    {
+     "kind": "url",
+     "ref": "https://support.microsoft.com/en-us/accessibility",
+     "path": "",
+     "why": "Windows accessibility features hub"
+    }
+   ]
+  },
+  {
+   "kind": "Augmentative and alternative communication (AAC) apps and speech devices",
+   "why": "The sources centre on blindness and braille, and AAC products are mostly proprietary tablet apps or dedicated devices absent from Linux repositories.",
+   "answers": [
+    {
+     "name": "Proloquo2Go",
+     "aliases": [
+      "Proloquo 2 Go"
+     ]
+    },
+    {
+     "name": "TouchChat",
+     "aliases": [
+      "TouchChat HD"
+     ]
+    },
+    {
+     "name": "LAMP Words for Life",
+     "aliases": [
+      "LAMP",
+      "LAMP WFL"
+     ]
+    },
+    {
+     "name": "Grid 3",
+     "aliases": [
+      "The Grid 3",
+      "Smartbox Grid 3"
+     ]
+    },
+    {
+     "name": "TD Snap",
+     "aliases": [
+      "Snap Core First",
+      "Tobii Dynavox Snap"
+     ]
+    },
+    {
+     "name": "CoughDrop",
+     "aliases": [
+      "Cough Drop"
+     ]
+    },
+    {
+     "name": "Cboard",
+     "aliases": [
+      "Cboard AAC"
+     ]
+    },
+    {
+     "name": "Avaz",
+     "aliases": [
+      "Avaz AAC"
+     ]
+    },
+    {
+     "name": "Predictable",
+     "aliases": [
+      "Predictable AAC"
+     ]
+    },
+    {
+     "name": "Proloquo4Text",
+     "aliases": [
+      "Proloquo 4 Text"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Augmentative and alternative communication",
+     "path": "",
+     "why": "AAC articles, including products"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Speech-generating_device",
+     "path": "",
+     "why": "Covers speech devices and their makers"
+    }
+   ]
+  },
+  {
+   "kind": "Head pointers, mouth-operated controllers and eye-gaze products",
+   "why": "Motor-access hardware comes from small commercial vendors, and none of the package, driver or braille sources cover it.",
+   "answers": [
+    {
+     "name": "GlassOuse",
+     "aliases": [
+      "Glassouse"
+     ]
+    },
+    {
+     "name": "Quha Zono",
+     "aliases": [
+      "Zono"
+     ]
+    },
+    {
+     "name": "HeadMouse Nano",
+     "aliases": [
+      "HeadMouse",
+      "HeadMouse Extreme"
+     ]
+    },
+    {
+     "name": "SmartNav",
+     "aliases": [
+      "NaturalPoint SmartNav"
+     ]
+    },
+    {
+     "name": "QuadStick",
+     "aliases": [
+      "Quad Stick"
+     ]
+    },
+    {
+     "name": "Jouse3",
+     "aliases": [
+      "Jouse",
+      "Jouse+"
+     ]
+    },
+    {
+     "name": "Camera Mouse",
+     "aliases": [
+      "CameraMouse"
+     ]
+    },
+    {
+     "name": "OptiKey",
+     "aliases": [
+      "Optikey"
+     ]
+    },
+    {
+     "name": "PCEye",
+     "aliases": [
+      "Tobii PCEye",
+      "PCEye Mini"
+     ]
+    },
+    {
+     "name": "TrackerPro",
+     "aliases": [
+      "Tracker Pro"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Sip-and-puff",
+     "path": "",
+     "why": "Sip-and-puff devices"
+    },
+    {
+     "kind": "github",
+     "ref": "OptiKey/OptiKey",
+     "path": "README.md",
+     "why": "Eye-gaze software and related trackers"
+    }
+   ]
+  },
+  {
+   "kind": "Commercial braille display and notetaker models",
+   "why": "The NVDA and BRLTTY driver listings give vendor or protocol codes, not the model names people type.",
+   "answers": [
+    {
+     "name": "BrailleNote Touch",
+     "aliases": [
+      "BrailleNote",
+      "BrailleNote Touch Plus"
+     ]
+    },
+    {
+     "name": "Focus 40 Blue",
+     "aliases": [
+      "Focus 40",
+      "Focus Blue"
+     ]
+    },
+    {
+     "name": "Mantis Q40",
+     "aliases": [
+      "APH Mantis",
+      "Mantis"
+     ]
+    },
+    {
+     "name": "Chameleon 20",
+     "aliases": [
+      "APH Chameleon",
+      "Chameleon"
+     ]
+    },
+    {
+     "name": "Orbit Reader 20",
+     "aliases": [
+      "Orbit Reader"
+     ]
+    },
+    {
+     "name": "Brailliant BI 40X",
+     "aliases": [
+      "Brailliant",
+      "Brailliant BI 40"
+     ]
+    },
+    {
+     "name": "Active Braille",
+     "aliases": [
+      "Handy Tech Active Braille"
+     ]
+    },
+    {
+     "name": "Dot Pad",
+     "aliases": [
+      "DotPad"
+     ]
+    },
+    {
+     "name": "Braille 'n Speak",
+     "aliases": [
+      "Braille n Speak",
+      "Braille and Speak"
+     ]
+    },
+    {
+     "name": "Braille Lite",
+     "aliases": [
+      "Braille Lite 40"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "nvaccess/nvda",
+     "path": "user_docs/en/userGuide.md",
+     "why": "Supported braille displays section names models"
+    },
+    {
+     "kind": "url",
+     "ref": "https://brltty.app/",
+     "path": "",
+     "why": "BRLTTY site describes supported displays"
+    }
+   ]
+  },
+  {
+   "kind": "DOS, OS/2, classic Mac OS and early Windows screen readers",
+   "why": "Discontinued commercial products are not in current Linux repositories and mostly lack their own Wikipedia article.",
+   "answers": [
+    {
+     "name": "outSPOKEN",
+     "aliases": [
+      "Outspoken",
+      "Berkeley Systems outSPOKEN"
+     ]
+    },
+    {
+     "name": "Vocal-Eyes",
+     "aliases": [
+      "VocalEyes",
+      "Vocal Eyes"
+     ]
+    },
+    {
+     "name": "IBM Screen Reader/2",
+     "aliases": [
+      "Screen Reader/2",
+      "IBM Screen Reader"
+     ]
+    },
+    {
+     "name": "HAL",
+     "aliases": [
+      "Dolphin HAL",
+      "Hal screen reader"
+     ]
+    },
+    {
+     "name": "ASAP",
+     "aliases": [
+      "Automatic Screen Access Program"
+     ]
+    },
+    {
+     "name": "Tinytalk",
+     "aliases": [
+      "Tiny Talk"
+     ]
+    },
+    {
+     "name": "Flipper",
+     "aliases": [
+      "Flipper screen reader"
+     ]
+    },
+    {
+     "name": "Window Bridge",
+     "aliases": [
+      "Slimware Window Bridge"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_screen_readers",
+     "path": "",
+     "why": "Table includes historical and DOS products"
+    }
+   ]
+  },
+  {
+   "kind": "Dyslexia and literacy support software",
+   "why": "These serve reading and writing difficulties and are sold to schools, outside the blindness focus and open-source packaging of the sources.",
+   "answers": [
+    {
+     "name": "Kurzweil 3000",
+     "aliases": [
+      "K3000"
+     ]
+    },
+    {
+     "name": "Read&Write",
+     "aliases": [
+      "Read and Write",
+      "Texthelp Read&Write",
+      "Read&Write Gold"
+     ]
+    },
+    {
+     "name": "ClaroRead",
+     "aliases": [
+      "Claro Read"
+     ]
+    },
+    {
+     "name": "Immersive Reader",
+     "aliases": [
+      "Microsoft Immersive Reader"
+     ]
+    },
+    {
+     "name": "Co:Writer",
+     "aliases": [
+      "CoWriter",
+      "Co Writer"
+     ]
+    },
+    {
+     "name": "Snap&Read",
+     "aliases": [
+      "Snap and Read"
+     ]
+    },
+    {
+     "name": "WordQ",
+     "aliases": [
+      "WordQ SpeakQ"
+     ]
+    },
+    {
+     "name": "Ghotit",
+     "aliases": [
+      "Ghotit Real Writer"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Dyslexia",
+     "path": "",
+     "why": "Dyslexia articles, may include software"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.callscotland.org.uk/downloads/posters-and-leaflets/",
+     "path": "",
+     "why": "Index of app wheels for dyslexia and other needs"
+    }
+   ]
+  },
+  {
+   "kind": "AI and camera-based visual aids and smart glasses",
+   "why": "They are recent phone apps and wearables, distributed through app stores and vendors rather than package repositories.",
+   "answers": [
+    {
+     "name": "Seeing AI",
+     "aliases": [
+      "Microsoft Seeing AI"
+     ]
+    },
+    {
+     "name": "Be My Eyes",
+     "aliases": [
+      "BeMyEyes",
+      "Be My AI"
+     ]
+    },
+    {
+     "name": "Lookout",
+     "aliases": [
+      "Google Lookout"
+     ]
+    },
+    {
+     "name": "OrCam MyEye",
+     "aliases": [
+      "OrCam",
+      "MyEye"
+     ]
+    },
+    {
+     "name": "Envision Glasses",
+     "aliases": [
+      "Envision AI",
+      "Envision"
+     ]
+    },
+    {
+     "name": "KNFB Reader",
+     "aliases": [
+      "KNFBReader",
+      "OneStep Reader"
+     ]
+    },
+    {
+     "name": "TapTapSee",
+     "aliases": [
+      "Tap Tap See"
+     ]
+    },
+    {
+     "name": "Aira",
+     "aliases": [
+      "Aira Explorer"
+     ]
+    },
+    {
+     "name": "eSight",
+     "aliases": [
+      "eSight Go",
+      "eSight glasses"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.applevis.com/apps",
+     "path": "",
+     "why": "Directory of apps for blind and low-vision users"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Blindness equipment",
+     "path": "",
+     "why": "Aids for blind people"
+    }
+   ]
+  },
+  {
+   "kind": "Captioning, transcription and hearing aids for deaf users",
+   "why": "No source targets deafness, and these are mostly recent mobile apps, OS features or telephone services.",
+   "answers": [
+    {
+     "name": "Live Transcribe",
+     "aliases": [
+      "Google Live Transcribe",
+      "Live Transcribe & Notification"
+     ]
+    },
+    {
+     "name": "Sound Amplifier",
+     "aliases": [
+      "Google Sound Amplifier"
+     ]
+    },
+    {
+     "name": "Live Listen",
+     "aliases": [
+      "Apple Live Listen"
+     ]
+    },
+    {
+     "name": "Sound Notifications",
+     "aliases": [
+      "Android Sound Notifications"
+     ]
+    },
+    {
+     "name": "Ava",
+     "aliases": [
+      "Ava captions"
+     ]
+    },
+    {
+     "name": "InnoCaption",
+     "aliases": [
+      "Inno Caption"
+     ]
+    },
+    {
+     "name": "CapTel",
+     "aliases": [
+      "Captioned Telephone"
+     ]
+    },
+    {
+     "name": "Name Recognition",
+     "aliases": [
+      "Apple Name Recognition"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Assistive technology for deaf and hard of hearing",
+     "path": "",
+     "why": "Deaf and hard-of-hearing aids, if the category title resolves"
+    },
+    {
+     "kind": "url",
+     "ref": "https://support.google.com/accessibility/android/answer/6006564",
+     "path": "",
+     "why": "Lists Android audio and captioning features"
+    }
+   ]
+  }
+ ]
+}

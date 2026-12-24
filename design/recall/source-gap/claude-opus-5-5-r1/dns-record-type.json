@@ -1,0 +1,420 @@
+{
+ "cid": "dns-record-type",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "RFC 1035 legacy mailbox and transfer types",
+   "why": "dnspython only ships rdata modules for types still worth parsing, and the Wikipedia link list keeps article links rather than the obsolete mnemonics, so the original 1987 experimental mail types fall through.",
+   "answers": [
+    {
+     "name": "MB",
+     "aliases": [
+      "mailbox record",
+      "mailbox domain name"
+     ]
+    },
+    {
+     "name": "MG",
+     "aliases": [
+      "mail group member",
+      "mail group record"
+     ]
+    },
+    {
+     "name": "MR",
+     "aliases": [
+      "mail rename",
+      "mail rename domain name"
+     ]
+    },
+    {
+     "name": "MINFO",
+     "aliases": [
+      "mailbox information",
+      "mailbox or mail list information"
+     ]
+    },
+    {
+     "name": "MD",
+     "aliases": [
+      "mail destination"
+     ]
+    },
+    {
+     "name": "MF",
+     "aliases": [
+      "mail forwarder"
+     ]
+    },
+    {
+     "name": "NULL",
+     "aliases": [
+      "null record",
+      "NULL RR"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/iana-dns-parameters.csv",
+     "path": "",
+     "why": "IANA RR TYPE registry rows 3-10, 14"
+    },
+    {
+     "kind": "github",
+     "ref": "miekg/dns",
+     "path": "types.go",
+     "why": "TypeMB, TypeMG, TypeMR, TypeMINFO constants"
+    }
+   ]
+  },
+  {
+   "kind": "Placeholder and reserved-by-request types with no RFC",
+   "why": "These were assigned by IANA for BIND internals, Nimrod, ATM or Eastlake drafts and never got a Wikipedia article or a dnspython rdata class.",
+   "answers": [
+    {
+     "name": "UINFO",
+     "aliases": []
+    },
+    {
+     "name": "UID",
+     "aliases": []
+    },
+    {
+     "name": "GID",
+     "aliases": []
+    },
+    {
+     "name": "UNSPEC",
+     "aliases": []
+    },
+    {
+     "name": "EID",
+     "aliases": [
+      "endpoint identifier"
+     ]
+    },
+    {
+     "name": "NIMLOC",
+     "aliases": [
+      "Nimrod locator"
+     ]
+    },
+    {
+     "name": "ATMA",
+     "aliases": [
+      "ATM address"
+     ]
+    },
+    {
+     "name": "SINK",
+     "aliases": [
+      "kitchen sink record"
+     ]
+    },
+    {
+     "name": "RKEY",
+     "aliases": [
+      "resource key"
+     ]
+    },
+    {
+     "name": "TALINK",
+     "aliases": [
+      "trust anchor link"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/iana-dns-parameters.csv",
+     "path": "",
+     "why": "lists every assigned TYPE incl. expert-review ones"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml#dns-parameters-4",
+     "path": "",
+     "why": "Resource Record (RR) TYPEs table"
+    }
+   ]
+  },
+  {
+   "kind": "Recently assigned types (2019 onward)",
+   "why": "The harvested Wikipedia snapshot and dnspython release lag IANA expert-review assignments made for DTN, drones, wallets and DNSSEC automation.",
+   "answers": [
+    {
+     "name": "DSYNC",
+     "aliases": [
+      "DNS synchronization record"
+     ]
+    },
+    {
+     "name": "RESINFO",
+     "aliases": [
+      "resolver information"
+     ]
+    },
+    {
+     "name": "WALLET",
+     "aliases": [
+      "wallet record"
+     ]
+    },
+    {
+     "name": "CLA",
+     "aliases": [
+      "convergence layer adapter"
+     ]
+    },
+    {
+     "name": "IPN",
+     "aliases": [
+      "interplanetary network record"
+     ]
+    },
+    {
+     "name": "HHIT",
+     "aliases": [
+      "hierarchical host identity tag"
+     ]
+    },
+    {
+     "name": "BRID",
+     "aliases": [
+      "broadcast remote ID"
+     ]
+    },
+    {
+     "name": "DOA",
+     "aliases": [
+      "digital object architecture"
+     ]
+    },
+    {
+     "name": "TA",
+     "aliases": [
+      "trust authorities",
+      "DNSSEC trust authorities"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/iana-dns-parameters.csv",
+     "path": "",
+     "why": "current registry snapshot"
+    },
+    {
+     "kind": "github",
+     "ref": "miekg/dns",
+     "path": "types.go",
+     "why": "tracks new TYPE constants"
+    }
+   ]
+  },
+  {
+   "kind": "Superseded first-generation DNSSEC types",
+   "why": "Modern libraries dropped rdata support for the RFC 2065/2535 DNSSEC types replaced by DNSKEY, RRSIG and NSEC, and the Wikipedia list gives them no linked article.",
+   "answers": [
+    {
+     "name": "SIG",
+     "aliases": [
+      "signature record"
+     ]
+    },
+    {
+     "name": "KEY",
+     "aliases": [
+      "key record"
+     ]
+    },
+    {
+     "name": "NXT",
+     "aliases": [
+      "next domain record"
+     ]
+    },
+    {
+     "name": "A6",
+     "aliases": [
+      "A6 record"
+     ]
+    },
+    {
+     "name": "DLV",
+     "aliases": [
+      "DNSSEC lookaside validation record"
+     ]
+    },
+    {
+     "name": "GPOS",
+     "aliases": [
+      "geographical position"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/iana-dns-parameters.csv",
+     "path": "",
+     "why": "rows 24, 25, 30, 38, 32769"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/rfc-index.xml",
+     "path": "",
+     "why": "RFC 2535 and RFC 2874 entries name these types"
+    }
+   ]
+  },
+  {
+   "kind": "Full spoken names of common types",
+   "why": "Both sources yield only mnemonics or module names, but players type the long form the scope accepts.",
+   "answers": [
+    {
+     "name": "mail exchanger record",
+     "aliases": [
+      "MX record",
+      "mail exchange record"
+     ]
+    },
+    {
+     "name": "canonical name record",
+     "aliases": [
+      "CNAME record",
+      "alias record"
+     ]
+    },
+    {
+     "name": "start of authority record",
+     "aliases": [
+      "SOA record",
+      "start of authority"
+     ]
+    },
+    {
+     "name": "pointer record",
+     "aliases": [
+      "PTR record",
+      "reverse DNS record"
+     ]
+    },
+    {
+     "name": "name server record",
+     "aliases": [
+      "NS record",
+      "nameserver record"
+     ]
+    },
+    {
+     "name": "service record",
+     "aliases": [
+      "SRV record",
+      "service locator"
+     ]
+    },
+    {
+     "name": "text record",
+     "aliases": [
+      "TXT record"
+     ]
+    },
+    {
+     "name": "certification authority authorization",
+     "aliases": [
+      "CAA record"
+     ]
+    },
+    {
+     "name": "delegation signer",
+     "aliases": [
+      "DS record"
+     ]
+    },
+    {
+     "name": "naming authority pointer",
+     "aliases": [
+      "NAPTR record"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_DNS_record_types.json",
+     "path": "",
+     "why": "description column gives each full name"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/iana-dns-parameters.csv",
+     "path": "",
+     "why": "Meaning column spells out names"
+    }
+   ]
+  },
+  {
+   "kind": "Hyphenated and variant mnemonic spellings",
+   "why": "dnspython module names normalise hyphens to underscores and drop registry spellings, so the official forms go unrecorded.",
+   "answers": [
+    {
+     "name": "NSAP-PTR",
+     "aliases": [
+      "NSAP_PTR",
+      "NSAP PTR"
+     ]
+    },
+    {
+     "name": "EUI48",
+     "aliases": [
+      "EUI-48 record"
+     ]
+    },
+    {
+     "name": "EUI64",
+     "aliases": [
+      "EUI-64 record"
+     ]
+    },
+    {
+     "name": "NSEC3PARAM",
+     "aliases": [
+      "NSEC3 parameters"
+     ]
+    },
+    {
+     "name": "OPENPGPKEY",
+     "aliases": [
+      "OpenPGP key record"
+     ]
+    },
+    {
+     "name": "SMIMEA",
+     "aliases": [
+      "S/MIME cert association"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/iana-dns-parameters.csv",
+     "path": "",
+     "why": "canonical mnemonic spellings"
+    },
+    {
+     "kind": "github",
+     "ref": "miekg/dns",
+     "path": "types.go",
+     "why": "string forms of each type"
+    }
+   ]
+  }
+ ]
+}

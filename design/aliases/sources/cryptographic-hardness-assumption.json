@@ -473,9 +473,44 @@
   }
  },
  "names": {
+  "ABDHE": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "AGCD": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "AOMDL": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "ATFE": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "ATFE"
+  },
+  "Approximate common divisor problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "BDHE": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -487,12 +522,33 @@
    "redirect": false,
    "to": null
   },
+  "CSP": {
+   "disambiguation": true,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": "CSP"
+  },
+  "Class group discrete log": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "DLOG": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Discrete logarithm"
+  },
+  "DSPR": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Decisional Diffle-Hellman assumption": {
    "disambiguation": false,
@@ -543,6 +599,13 @@
    "redirect": true,
    "to": "Integer factorization"
   },
+  "GAIP": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "GDLP": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -557,12 +620,26 @@
    "redirect": true,
    "to": "Discrete logarithm"
   },
+  "Graded DDH": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "HSSP": {
    "disambiguation": true,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": "HSSP"
+  },
+  "IDH": {
+   "disambiguation": true,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": "IDH"
   },
   "ISIS": {
    "disambiguation": false,
@@ -608,12 +685,92 @@
    "redirect": true,
    "to": "Kea (disambiguation)"
   },
+  "KerMDH": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "LCE": {
+   "disambiguation": true,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": "LCE"
+  },
+  "LIP": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Lip (disambiguation)"
+  },
   "LWR": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Light-water reactor"
+  },
+  "MCE": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "MCE"
+  },
+  "MDDH": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MLWR": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MT-GAIP": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Matrix DDH": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Module Learning With Rounding": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "ODH": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "ODH"
+  },
+  "OMDH": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "OMDL": {
    "disambiguation": false,
@@ -623,6 +780,27 @@
    ],
    "redirect": true,
    "to": "Dalma Airport"
+  },
+  "PKE": {
+   "disambiguation": true,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": "PKE"
+  },
+  "PKP": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "PKP"
+  },
+  "Permutation Equivalence Problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Prime decomposition": {
    "disambiguation": false,
@@ -683,12 +861,56 @@
    "redirect": true,
    "to": "Quadratic residuosity problem"
   },
+  "RLWR": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Ring-LWR": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SCSP": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Special Competitive Studies Project"
+  },
+  "SDLP": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from initialisms"
+   ],
+   "redirect": true,
+   "to": "Social Democratic and Labour Party"
+  },
   "SDP": {
    "disambiguation": true,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": "SDP"
+  },
+  "SIPP": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "SIPP"
+  },
+  "SSCDH": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "SSIP": {
    "disambiguation": false,
@@ -727,12 +949,26 @@
    "redirect": false,
    "to": null
   },
+  "Static DH": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Sum of subsets": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Subset sum problem"
+  },
+  "Twin DH": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "bilinear DH": {
    "disambiguation": false,
@@ -805,6 +1041,13 @@
    ],
    "redirect": true,
    "to": "Integer factorization"
+  },
+  "q-PKE": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "square root modulo n": {
    "disambiguation": false,

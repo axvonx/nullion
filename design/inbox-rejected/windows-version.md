@@ -50,3 +50,53 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Viper (suggested: heisenbug) — Viper was Microsoft Transaction Server
 - EBS 2008 (suggested: race) — Essential Business Server 2008 is a Windows Server-based product, not a Windows version itself.
 - Embedded Compact Extended (suggested: race) — Single-board computer form factor, not Windows
+
+## 2026-12-23
+
+- Acropolis (suggested: race) — Acropolis was a .NET client UI framework, not Windows.
+- Argo (suggested: heisenbug) — Argo was the Zune codename, not Windows.
+- Atlanta (suggested: heisenbug) — Microsoft Atlanta was a SQL Server monitoring cloud service.
+- Atlas (suggested: heisenbug) — Atlas was the ASP.NET AJAX codename.
+- Blackbird (suggested: heisenbug) — Blackbird was the MSN 2.0 codename, not Windows.
+- Cobalt (suggested: race) — Codename for x64 emulation on Windows on ARM; a component
+- Dallas (suggested: heisenbug) — Dallas was the Azure data marketplace, not Windows.
+- Development (suggested: heisenbug) — Generic word or table heading, not a Windows version.
+- Development 95 (suggested: heisenbug) — Table heading fragment, not a Windows version name.
+- Diamond (suggested: heisenbug) — Diamond is an HTC device, not a Windows version.
+- Diamond 2 (suggested: heisenbug) — Diamond 2 is an HTC device, not a Windows version.
+- Embedded / IoT (suggested: leak) — Category heading, not a Windows version.
+- Emerald (suggested: race) — XP Media Center Edition 2005 Update Rollup 2; edition update
+- Freestyle (suggested: heisenbug) — Windows XP Media Center Edition codename; an edition, out of scope
+- Harmony (suggested: heisenbug) — XP Media Center Edition 2004 codename; an edition, out of scope
+- Hydra (suggested: heisenbug) — NT 4.0 Terminal Server Edition codename; an edition, out of scope
+- Juneau (suggested: race) — Juneau is a Visual Studio/SQL tooling codename, not Windows.
+- Jupiter (suggested: race) — Windows 8 XAML UI framework codename, not an OS version.
+- KS20 (suggested: heisenbug) — KS20 is a device model, not a Windows version.
+- Katmai (suggested: race) — Katmai is SQL Server 2008, not Windows.
+- Kilimanjaro (suggested: race) — Kilimanjaro is SQL Server 2008 R2, not Windows.
+- Kumo (suggested: race) — Kumo was the Bing search codename, not Windows.
+- Lite (suggested: heisenbug) — Generic word, not a Windows version.
+- Lonestar (suggested: heisenbug) — XP Tablet PC Edition 2005 codename; an edition or update, not a version.
+- MVP Reconnect (suggested: heisenbug) — MVP program name, not a Windows version.
+- Media2Go (suggested: heisenbug) — Portable Media Center device platform, not a Windows version.
+- Microsoft Equipt (suggested: heisenbug) — Office-style product, not the Windows operating system.
+- Milan (suggested: race) — Codename for Microsoft Surface table hardware, not a Windows version.
+- Neo (suggested: race) — Likely a Windows Mobile device name, not an OS version.
+- Neon (suggested: race) — Project Neon was a design language, later Fluent Design.
+- Normandy (suggested: heisenbug) — Normandy was an internet server product codename, not Windows.
+- Palm-size PC | Palm-size PCs (suggested: leak) — Device class running Windows CE, not a Windows version.
+- Pink (suggested: heisenbug) — Pink was the Kin phone project, not a Windows version.
+- Pocket PCs (suggested: leak) — Device category, not a Windows version.
+- Portable Media Centers (suggested: race) — Device category, not a Windows version.
+- Rosario (suggested: heisenbug) — Rosario was Visual Studio/SQL Server codename, not Windows.
+- Shadow (suggested: heisenbug) — T-Mobile Shadow, a Windows Mobile phone, not an OS version.
+- Softsled (suggested: heisenbug) — Softsled was a media extender software codename, not Windows.
+- Springboard (suggested: race) — Security initiative behind XP SP2, not a Windows version.
+- Sunrise Atelier (suggested: heisenbug) — UI or design concept on the Windows Mobile page, not a version.
+- Tahoe (suggested: heisenbug) — Tahoe was not a Windows OS release codename.
+- Thunder (suggested: heisenbug) — Thunder was Visual Basic 1.0 codename, not Windows.
+- Wolverine (suggested: heisenbug) — TCP/IP stack for Windows for Workgroups, a component.
+
+## 2026-12-23, taken out of play by accepted-audit.py
+
+- Windows PE | Preinstallation Environment — Preinstallation deployment environment: a component or tool, not a Windows release

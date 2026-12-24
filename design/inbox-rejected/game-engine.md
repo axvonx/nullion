@@ -109,3 +109,14 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Adventure Creator (suggested: race) — Unity asset plugin for adventure games, a tool not an engine
 - Daedalic Engine (suggested: race) — Daedalic used Visionaire Studio and Unity; no engine publicly named Daedalic Engine
 - Medium Engine (suggested: race) — The Medium is a Bloober game built on Unreal Engine 4
+
+## 2026-12-22
+
+- Naninovel (suggested: race) — Visual novel framework plugin for Unity, not an engine
+- Amulet (suggested: race) — Lua game toolkit/framework, like LÖVE (out)
+- EasyRPG (suggested: leak) — Interpreter of RPG Maker games; interpreters are out
+- KAPLAY (suggested: race) — JavaScript game library (formerly Kaboom.js)
+- ScummVM | ScummVM www.scummvm.org 14 projects (suggested: race) — ScummVM is an interpreter, which the scope excludes.
+- libGDX | libgdx.com (suggested: race) — libGDX is a framework, which the scope excludes; the line is also a URL.
+- OGRE | www.ogre3d.org (suggested: race) — OGRE is a rendering library, which the scope excludes; the line is also a URL.
+- www.scummvm.org (suggested: race) — URL for ScummVM, an interpreter, which the scope excludes.

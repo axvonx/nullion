@@ -1,0 +1,652 @@
+{
+ "cid": "parser-generator",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "JavaScript and TypeScript ecosystem generators",
+   "why": "npm-era tools live on package pages and GitHub, and few have a Wikipedia article for the category to list.",
+   "answers": [
+    {
+     "name": "Jison",
+     "aliases": [
+      "jison parser generator"
+     ]
+    },
+    {
+     "name": "Lezer",
+     "aliases": [
+      "@lezer/generator",
+      "lezer-generator"
+     ]
+    },
+    {
+     "name": "Nearley",
+     "aliases": [
+      "nearley.js",
+      "nearleyc"
+     ]
+    },
+    {
+     "name": "Peggy",
+     "aliases": [
+      "peggyjs",
+      "peggy.js"
+     ]
+    },
+    {
+     "name": "Canopy",
+     "aliases": [
+      "canopy peg"
+     ]
+    },
+    {
+     "name": "Langium",
+     "aliases": [
+      "eclipse langium"
+     ]
+    },
+    {
+     "name": "Syntax",
+     "aliases": [
+      "syntax-cli"
+     ]
+    },
+    {
+     "name": "tsPEG",
+     "aliases": [
+      "ts-peg"
+     ]
+    },
+    {
+     "name": "JS/CC",
+     "aliases": [
+      "jscc"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://tomassetti.me/parsing-in-javascript/",
+     "path": "",
+     "why": "survey of JavaScript parsing tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/parser-generator",
+     "path": "",
+     "why": "repositories tagged parser-generator"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_parser_generators",
+     "path": "",
+     "why": "tables include tools without articles"
+    }
+   ]
+  },
+  {
+   "kind": "Rust, Go and other newer systems-language generators",
+   "why": "They are recent crates and modules, while the harvested trees show only the generators that C projects use.",
+   "answers": [
+    {
+     "name": "LALRPOP",
+     "aliases": [
+      "lalrpop"
+     ]
+    },
+    {
+     "name": "rust-peg",
+     "aliases": [
+      "peg crate"
+     ]
+    },
+    {
+     "name": "grmtools",
+     "aliases": [
+      "lrpar"
+     ]
+    },
+    {
+     "name": "Parol",
+     "aliases": [
+      "parol parser generator"
+     ]
+    },
+    {
+     "name": "Rustemo",
+     "aliases": []
+    },
+    {
+     "name": "goyacc",
+     "aliases": [
+      "go yacc",
+      "go tool yacc"
+     ]
+    },
+    {
+     "name": "Pigeon",
+     "aliases": [
+      "mna/pigeon"
+     ]
+    },
+    {
+     "name": "Gocc",
+     "aliases": [
+      "goccmack/gocc"
+     ]
+    },
+    {
+     "name": "Pest",
+     "aliases": [
+      "pest.rs"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://lib.rs/parsing",
+     "path": "",
+     "why": "Rust parser tooling index"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/parser-generator",
+     "path": "",
+     "why": "tagged repositories across languages"
+    },
+    {
+     "kind": "github",
+     "ref": "avelino/awesome-go",
+     "path": "README.md",
+     "why": "Go list with parser sections"
+    }
+   ]
+  },
+  {
+   "kind": "Python, Ruby, Perl and PHP generators",
+   "why": "Scripting-language tools are distributed through PyPI, RubyGems, CPAN and Packagist, and mostly lack encyclopedia articles.",
+   "answers": [
+    {
+     "name": "PLY",
+     "aliases": [
+      "python lex-yacc",
+      "ply.yacc"
+     ]
+    },
+    {
+     "name": "TatSu",
+     "aliases": [
+      "tatsu",
+      "竜 TatSu"
+     ]
+    },
+    {
+     "name": "Grako",
+     "aliases": []
+    },
+    {
+     "name": "Yapps",
+     "aliases": [
+      "yapps2",
+      "yet another python parser system"
+     ]
+    },
+    {
+     "name": "Racc",
+     "aliases": [
+      "ruby racc"
+     ]
+    },
+    {
+     "name": "Lrama",
+     "aliases": [
+      "ruby lrama"
+     ]
+    },
+    {
+     "name": "Treetop",
+     "aliases": [
+      "treetop ruby"
+     ]
+    },
+    {
+     "name": "Parse::RecDescent",
+     "aliases": [
+      "recdescent",
+      "parse recdescent"
+     ]
+    },
+    {
+     "name": "Parse::Yapp",
+     "aliases": [
+      "yapp"
+     ]
+    },
+    {
+     "name": "kmyacc",
+     "aliases": [
+      "phpyacc",
+      "kmyacc-forked"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://wiki.python.org/moin/LanguageParsing",
+     "path": "",
+     "why": "lists Python parsing tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://tomassetti.me/parsing-in-python/",
+     "path": "",
+     "why": "survey of Python generators"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_parser_generators",
+     "path": "",
+     "why": "covers scripting-language targets"
+    }
+   ]
+  },
+  {
+   "kind": "Java and .NET generators beyond the famous few",
+   "why": "The harvested source trees are C and C++ projects, and most JVM and .NET tools have no article of their own.",
+   "answers": [
+    {
+     "name": "Grammar-Kit",
+     "aliases": [
+      "grammarkit",
+      "intellij grammar-kit"
+     ]
+    },
+    {
+     "name": "Beaver",
+     "aliases": [
+      "beaver parser generator"
+     ]
+    },
+    {
+     "name": "BYACC/J",
+     "aliases": [
+      "byaccj",
+      "byacc/java"
+     ]
+    },
+    {
+     "name": "Jacc",
+     "aliases": [
+      "just another compiler compiler"
+     ]
+    },
+    {
+     "name": "Rats!",
+     "aliases": [
+      "rats",
+      "xtc rats"
+     ]
+    },
+    {
+     "name": "Grammatica",
+     "aliases": []
+    },
+    {
+     "name": "GPPG",
+     "aliases": [
+      "gardens point parser generator"
+     ]
+    },
+    {
+     "name": "TinyPG",
+     "aliases": [
+      "tiny parser generator"
+     ]
+    },
+    {
+     "name": "Hime",
+     "aliases": [
+      "hime parser generator"
+     ]
+    },
+    {
+     "name": "LLLPG",
+     "aliases": [
+      "loyc ll(k) parser generator"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://java-source.net/open-source/parser-generators",
+     "path": "",
+     "why": "directory of Java parser generators"
+    },
+    {
+     "kind": "url",
+     "ref": "https://tomassetti.me/parsing-in-java/",
+     "path": "",
+     "why": "survey of Java tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://tomassetti.me/parsing-in-csharp/",
+     "path": "",
+     "why": "survey of C# tools"
+    }
+   ]
+  },
+  {
+   "kind": "Functional, Lisp and Erlang language generators",
+   "why": "These ship with a compiler distribution or a small package archive that none of the harvested trees cover.",
+   "answers": [
+    {
+     "name": "ML-Yacc",
+     "aliases": [
+      "mlyacc",
+      "ml yacc"
+     ]
+    },
+    {
+     "name": "ml-antlr",
+     "aliases": [
+      "ml antlr"
+     ]
+    },
+    {
+     "name": "FsYacc",
+     "aliases": [
+      "f# yacc",
+      "fslexyacc"
+     ]
+    },
+    {
+     "name": "yecc",
+     "aliases": [
+      "erlang yecc"
+     ]
+    },
+    {
+     "name": "Neotoma",
+     "aliases": [
+      "erlang neotoma"
+     ]
+    },
+    {
+     "name": "Dypgen",
+     "aliases": []
+    },
+    {
+     "name": "BNFC",
+     "aliases": [
+      "bnf converter"
+     ]
+    },
+    {
+     "name": "Frown",
+     "aliases": [
+      "frown haskell"
+     ]
+    },
+    {
+     "name": "CL-Yacc",
+     "aliases": [
+      "common lisp yacc"
+     ]
+    },
+    {
+     "name": "Instaparse",
+     "aliases": [
+      "clojure instaparse"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_parser_generators",
+     "path": "",
+     "why": "lists ML, Haskell and Erlang targets"
+    },
+    {
+     "kind": "url",
+     "ref": "https://wiki.haskell.org/Applications_and_libraries/Compiler_tools",
+     "path": "",
+     "why": "Haskell parser and compiler tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/parser-generator",
+     "path": "",
+     "why": "tagged repositories across languages"
+    }
+   ]
+  },
+  {
+   "kind": "Smaller C and C++ generators and yacc variants",
+   "why": "The harvested C trees use Bison or their own generator, so independent rivals and yacc forks never appear in them.",
+   "answers": [
+    {
+     "name": "BtYacc",
+     "aliases": [
+      "backtracking yacc"
+     ]
+    },
+    {
+     "name": "Bisonc++",
+     "aliases": [
+      "bisoncpp",
+      "bisonc"
+     ]
+    },
+    {
+     "name": "peg/leg",
+     "aliases": [
+      "leg",
+      "peg and leg"
+     ]
+    },
+    {
+     "name": "PackCC",
+     "aliases": [
+      "packcc"
+     ]
+    },
+    {
+     "name": "DParser",
+     "aliases": [
+      "d parser"
+     ]
+    },
+    {
+     "name": "Hyacc",
+     "aliases": []
+    },
+    {
+     "name": "LLnextgen",
+     "aliases": [
+      "ll nextgen"
+     ]
+    },
+    {
+     "name": "Styx",
+     "aliases": [
+      "styx parser generator"
+     ]
+    },
+    {
+     "name": "langcc",
+     "aliases": []
+    },
+    {
+     "name": "PRECC",
+     "aliases": [
+      "pre-cc",
+      "preccx"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_parser_generators",
+     "path": "",
+     "why": "largest table of C and C++ generators"
+    },
+    {
+     "kind": "url",
+     "ref": "http://catalog.compilertools.net/lexparse.html",
+     "path": "",
+     "why": "catalog of free lexer and parser tools"
+    }
+   ]
+  },
+  {
+   "kind": "Academic and pre-web compiler toolkits",
+   "why": "They survive in papers, FTP archives and old catalogs, not in current repositories or their own articles.",
+   "answers": [
+    {
+     "name": "Eli",
+     "aliases": [
+      "eli compiler construction system"
+     ]
+    },
+    {
+     "name": "Cocktail",
+     "aliases": [
+      "cocktail toolbox",
+      "karlsruhe toolbox"
+     ]
+    },
+    {
+     "name": "PCCTS",
+     "aliases": [
+      "purdue compiler construction tool set"
+     ]
+    },
+    {
+     "name": "TREE-META",
+     "aliases": [
+      "tree meta",
+      "treemeta"
+     ]
+    },
+    {
+     "name": "CWIC",
+     "aliases": [
+      "compiler for writing and implementing compilers"
+     ]
+    },
+    {
+     "name": "FMQ",
+     "aliases": [
+      "fmq parser generator"
+     ]
+    },
+    {
+     "name": "Brooker-Morris Compiler Compiler",
+     "aliases": [
+      "brooker and morris compiler compiler",
+      "atlas compiler compiler"
+     ]
+    },
+    {
+     "name": "SID",
+     "aliases": [
+      "syntax improving device"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "1990s entries for compiler tools"
+    },
+    {
+     "kind": "url",
+     "ref": "http://catalog.compilertools.net/lexparse.html",
+     "path": "",
+     "why": "1990s tool catalog"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "includes historical grammar languages"
+    }
+   ]
+  },
+  {
+   "kind": "Commercial and DOS or Windows generators",
+   "why": "Closed-source products leave no trace in open-source trees, and most vanished before anyone wrote an article.",
+   "answers": [
+    {
+     "name": "AnaGram",
+     "aliases": [
+      "anagram parser generator"
+     ]
+    },
+    {
+     "name": "Visual Parse++",
+     "aliases": [
+      "visual parse",
+      "sandstone visual parse++"
+     ]
+    },
+    {
+     "name": "ProGrammar",
+     "aliases": [
+      "programmar parser"
+     ]
+    },
+    {
+     "name": "PCYACC",
+     "aliases": [
+      "pc yacc",
+      "abraxas pcyacc"
+     ]
+    },
+    {
+     "name": "MKS Yacc",
+     "aliases": [
+      "mks lex & yacc"
+     ]
+    },
+    {
+     "name": "Yacc++",
+     "aliases": [
+      "yacc++ and the language objects library"
+     ]
+    },
+    {
+     "name": "TP Yacc",
+     "aliases": [
+      "tply",
+      "turbo pascal yacc"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_parser_generators",
+     "path": "",
+     "why": "licence column marks proprietary tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://compilers.iecc.com/faq.txt",
+     "path": "",
+     "why": "comp.compilers FAQ names commercial tools"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,609 @@
+{
+ "cid": "sorting-algorithm",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "modern open-source library and hobbyist hybrid sorts",
+   "why": "These were released as GitHub repos or merged into standard libraries, mostly since 2014, and rarely get a Wikipedia article or category entry.",
+   "answers": [
+    {
+     "name": "quadsort",
+     "aliases": [
+      "quad sort"
+     ]
+    },
+    {
+     "name": "fluxsort",
+     "aliases": [
+      "flux sort"
+     ]
+    },
+    {
+     "name": "crumsort",
+     "aliases": [
+      "crum sort"
+     ]
+    },
+    {
+     "name": "glidesort",
+     "aliases": [
+      "glide sort"
+     ]
+    },
+    {
+     "name": "driftsort",
+     "aliases": [
+      "drift sort"
+     ]
+    },
+    {
+     "name": "ipnsort",
+     "aliases": [
+      "ipn sort"
+     ]
+    },
+    {
+     "name": "ska sort",
+     "aliases": [
+      "ska_sort",
+      "skasort"
+     ]
+    },
+    {
+     "name": "vqsort",
+     "aliases": [
+      "vectorized quicksort",
+      "Highway vqsort"
+     ]
+    },
+    {
+     "name": "drop-merge sort",
+     "aliases": [
+      "dropmerge sort",
+      "drop merge sort"
+     ]
+    },
+    {
+     "name": "spinsort",
+     "aliases": [
+      "spin sort"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Morwenn/cpp-sort",
+     "path": "docs/Sorters.md",
+     "why": "documents many modern sorters by name"
+    },
+    {
+     "kind": "github",
+     "ref": "Voultapher/sort-research-rs",
+     "path": "src",
+     "why": "collects modern sort implementations for benchmarking"
+    },
+    {
+     "kind": "github",
+     "ref": "scandum/quadsort",
+     "path": "README.md",
+     "why": "describes quadsort and links sibling sorts"
+    }
+   ]
+  },
+  {
+   "kind": "parallel, GPU and mesh sorts, and named sorting networks",
+   "why": "The sources centre on sequential sorts, while these come from parallel computing papers and GPU libraries.",
+   "answers": [
+    {
+     "name": "odd-even mergesort",
+     "aliases": [
+      "Batcher's odd-even mergesort",
+      "batcher sort"
+     ]
+    },
+    {
+     "name": "pairwise sorting network",
+     "aliases": [
+      "pairwise sort"
+     ]
+    },
+    {
+     "name": "AKS network",
+     "aliases": [
+      "AKS sorting network",
+      "Ajtai-Komlós-Szemerédi network"
+     ]
+    },
+    {
+     "name": "shearsort",
+     "aliases": [
+      "shear sort",
+      "snake sort"
+     ]
+    },
+    {
+     "name": "columnsort",
+     "aliases": [
+      "column sort",
+      "Leighton's columnsort"
+     ]
+    },
+    {
+     "name": "hyperquicksort",
+     "aliases": [
+      "hypercube quicksort"
+     ]
+    },
+    {
+     "name": "parallel sorting by regular sampling",
+     "aliases": [
+      "PSRS"
+     ]
+    },
+    {
+     "name": "IPS4o",
+     "aliases": [
+      "in-place parallel super scalar samplesort",
+      "ips4o sort"
+     ]
+    },
+    {
+     "name": "Onesweep",
+     "aliases": [
+      "onesweep radix sort"
+     ]
+    },
+    {
+     "name": "Cole's parallel merge sort",
+     "aliases": [
+      "Cole's merge sort",
+      "parallel merge sort"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "b0nes164/GPUSorting",
+     "path": "README.md",
+     "why": "GPU radix sorts including OneSweep"
+    },
+    {
+     "kind": "github",
+     "ref": "ips4o/ips4o",
+     "path": "README.md",
+     "why": "IPS4o implementation and references"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Sorting_network",
+     "path": "",
+     "why": "names the main network constructions"
+    }
+   ]
+  },
+  {
+   "kind": "joke and esoteric sorts from internet culture",
+   "why": "Wikipedia keeps only the few notable joke sorts, while most live in repos, forums and esoteric-programming pages.",
+   "answers": [
+    {
+     "name": "Stalin sort",
+     "aliases": [
+      "stalinsort",
+      "dictator sort"
+     ]
+    },
+    {
+     "name": "miracle sort",
+     "aliases": [
+      "miraclesort"
+     ]
+    },
+    {
+     "name": "Thanos sort",
+     "aliases": [
+      "thanossort"
+     ]
+    },
+    {
+     "name": "quantum bogosort",
+     "aliases": [
+      "quantum bogo sort"
+     ]
+    },
+    {
+     "name": "bogobogosort",
+     "aliases": [
+      "bogo bogo sort"
+     ]
+    },
+    {
+     "name": "bozosort",
+     "aliases": [
+      "bozo sort"
+     ]
+    },
+    {
+     "name": "intelligent design sort",
+     "aliases": [
+      "intelligentdesignsort"
+     ]
+    },
+    {
+     "name": "worstsort",
+     "aliases": [
+      "worst sort"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "gustavo-depaula/stalin-sort",
+     "path": "README.md",
+     "why": "home of Stalin sort"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.dangermouse.net/esoteric/bogobogosort.html",
+     "path": "",
+     "why": "defines bogobogosort"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Bogosort",
+     "path": "",
+     "why": "related-algorithms section lists several joke sorts"
+    }
+   ]
+  },
+  {
+   "kind": "external, tape and disk sorts",
+   "why": "Tape-era and database sorts are filed under external sorting or merging, not in the general sorting list.",
+   "answers": [
+    {
+     "name": "polyphase merge sort",
+     "aliases": [
+      "polyphase merge",
+      "polyphase sort"
+     ]
+    },
+    {
+     "name": "cascade merge sort",
+     "aliases": [
+      "cascade merge",
+      "cascade sort"
+     ]
+    },
+    {
+     "name": "oscillating merge sort",
+     "aliases": [
+      "oscillating sort"
+     ]
+    },
+    {
+     "name": "balanced k-way merge sort",
+     "aliases": [
+      "balanced merge sort",
+      "k-way merge sort",
+      "multiway merge sort"
+     ]
+    },
+    {
+     "name": "external merge sort",
+     "aliases": [
+      "external mergesort",
+      "external sort"
+     ]
+    },
+    {
+     "name": "distribution sweep-free external radix sort",
+     "aliases": [
+      "external radix sort"
+     ]
+    },
+    {
+     "name": "AlphaSort",
+     "aliases": [
+      "alpha sort"
+     ]
+    },
+    {
+     "name": "TeraSort",
+     "aliases": [
+      "tera sort",
+      "Hadoop TeraSort"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/dads-terms.tsv",
+     "path": "",
+     "why": "NIST dictionary covers external and merge sorts"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/External_sorting",
+     "path": "",
+     "why": "overview of external sorts"
+    }
+   ]
+  },
+  {
+   "kind": "in-place stable block merge and rotation sorts",
+   "why": "These are known by their implementers' names, while Wikipedia folds them into the block sort and merge sort articles.",
+   "answers": [
+    {
+     "name": "grailsort",
+     "aliases": [
+      "grail sort"
+     ]
+    },
+    {
+     "name": "holy grailsort",
+     "aliases": [
+      "holy grail sort"
+     ]
+    },
+    {
+     "name": "WikiSort",
+     "aliases": [
+      "wiki sort"
+     ]
+    },
+    {
+     "name": "blitsort",
+     "aliases": [
+      "blit sort"
+     ]
+    },
+    {
+     "name": "sqrtsort",
+     "aliases": [
+      "sqrt sort",
+      "square root sort"
+     ]
+    },
+    {
+     "name": "rotate merge sort",
+     "aliases": [
+      "rotation merge sort"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Gaming32/ArrayV",
+     "path": "src/main/java/io/github/arrayv/sorts",
+     "why": "sort visualizer with a large set of named sorts"
+    },
+    {
+     "kind": "github",
+     "ref": "BonzaiThePenguin/WikiSort",
+     "path": "README.md",
+     "why": "WikiSort home"
+    },
+    {
+     "kind": "github",
+     "ref": "Mrrl/GrailSort",
+     "path": "",
+     "why": "grailsort home"
+    }
+   ]
+  },
+  {
+   "kind": "run-adaptive mergesort variants from research papers",
+   "why": "Recent theory papers on merge policies name these, and Wikipedia mentions few of them outside the Timsort discussion.",
+   "answers": [
+    {
+     "name": "powersort",
+     "aliases": [
+      "power sort"
+     ]
+    },
+    {
+     "name": "peeksort",
+     "aliases": [
+      "peek sort"
+     ]
+    },
+    {
+     "name": "multiway powersort",
+     "aliases": [
+      "4-way powersort"
+     ]
+    },
+    {
+     "name": "Shivers sort",
+     "aliases": [
+      "shiverssort"
+     ]
+    },
+    {
+     "name": "adaptive Shivers sort",
+     "aliases": [
+      "adaptive shiverssort"
+     ]
+    },
+    {
+     "name": "α-merge sort",
+     "aliases": [
+      "alpha merge sort",
+      "alpha-merge sort"
+     ]
+    },
+    {
+     "name": "α-stack sort",
+     "aliases": [
+      "alpha stack sort",
+      "alpha-stack sort"
+     ]
+    },
+    {
+     "name": "natural merge sort",
+     "aliases": [
+      "natural mergesort"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "sebawild/nearly-optimal-mergesort-code",
+     "path": "",
+     "why": "powersort and peeksort code with comparisons"
+    },
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/1805.04154",
+     "path": "",
+     "why": "paper introducing peeksort and powersort"
+    },
+    {
+     "kind": "local",
+     "ref": "src/cpython/Objects/listsort.txt",
+     "path": "",
+     "why": "describes the powersort merge strategy"
+    }
+   ]
+  },
+  {
+   "kind": "string and suffix sorts",
+   "why": "General sorting lists assume atomic keys, so sorts specialised for strings are left to string-processing literature.",
+   "answers": [
+    {
+     "name": "multikey quicksort",
+     "aliases": [
+      "multi-key quicksort",
+      "three-way radix quicksort",
+      "3-way string quicksort"
+     ]
+    },
+    {
+     "name": "burstsort",
+     "aliases": [
+      "burst sort"
+     ]
+    },
+    {
+     "name": "MSD radix sort",
+     "aliases": [
+      "MSD string sort",
+      "most significant digit radix sort"
+     ]
+    },
+    {
+     "name": "LCP merge sort",
+     "aliases": [
+      "LCP mergesort",
+      "string mergesort"
+     ]
+    },
+    {
+     "name": "super scalar string sample sort",
+     "aliases": [
+      "string sample sort",
+      "S5",
+      "pS5"
+     ]
+    },
+    {
+     "name": "forward radix sort",
+     "aliases": [
+      "forward radixsort"
+     ]
+    },
+    {
+     "name": "CRadix sort",
+     "aliases": [
+      "CRadix",
+      "cache-efficient radix sort"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "bingmann/parallel-string-sorting",
+     "path": "",
+     "why": "collects many string sorters"
+    },
+    {
+     "kind": "github",
+     "ref": "rantala/string-sorting",
+     "path": "",
+     "why": "collection of string sorting implementations"
+    }
+   ]
+  },
+  {
+   "kind": "theoretical integer, oblivious and learned sorts",
+   "why": "These are known mainly from algorithms and database papers, under names a general sorting overview seldom lists.",
+   "answers": [
+    {
+     "name": "signature sort",
+     "aliases": [
+      "signature sorting"
+     ]
+    },
+    {
+     "name": "Kirkpatrick–Reisch sort",
+     "aliases": [
+      "Kirkpatrick-Reisch sorting"
+     ]
+    },
+    {
+     "name": "packed sorting",
+     "aliases": [
+      "packed sort",
+      "packed merge sort"
+     ]
+    },
+    {
+     "name": "zig-zag sort",
+     "aliases": [
+      "zigzag sort",
+      "zigzagsort"
+     ]
+    },
+    {
+     "name": "randomized Shellsort",
+     "aliases": [
+      "randomised shell sort"
+     ]
+    },
+    {
+     "name": "bucket oblivious sort",
+     "aliases": [
+      "oblivious bucket sort"
+     ]
+    },
+    {
+     "name": "LearnedSort",
+     "aliases": [
+      "learned sort"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Integer_sorting",
+     "path": "",
+     "why": "surveys the theoretical integer sorts"
+    },
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/1403.2777",
+     "path": "",
+     "why": "zig-zag sort paper, compares oblivious sorts"
+    }
+   ]
+  }
+ ]
+}

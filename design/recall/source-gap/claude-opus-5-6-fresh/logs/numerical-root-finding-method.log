@@ -1,0 +1,20 @@
+--- opus call, 40s, exit 0, prompt 9994 chars, stdout 8856 chars
+teration"]},
+{"name": "Irons–Tuck method", "aliases": ["Irons-Tuck", "Irons-Tuck acceleration"]}
+], "sources": [
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Fixed-point_iteration", "path": "", "why": "covers the iteration and its accelerations"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Anderson_acceleration", "path": "", "why": "covers Anderson acceleration and related methods"}
+]},
+{"kind": "interval and verified root-finding methods", "why": "They come from interval-arithmetic software and validated numerics, while GSL is floating-point only and Wikipedia folds them into broader articles.", "answers": [
+{"name": "Interval Newton method", "aliases": ["interval Newton", "Moore's interval Newton method"]},
+{"name": "Krawczyk method", "aliases": ["Krawczyk's method", "Krawczyk operator"]},
+{"name": "Hansen–Sengupta method", "aliases": ["Hansen-Sengupta", "Hansen-Sengupta operator"]},
+{"name": "Interval bisection", "aliases": ["interval bisection method", "branch and prune"]},
+{"name": "Multivariate interval Newton method", "aliases": ["interval Newton for systems"]},
+{"name": "Interval Gauss–Seidel Newton method", "aliases": ["interval Newton Gauss-Seidel"]}
+], "sources": [
+{"kind": "github", "ref": "JuliaIntervals/IntervalRootFinding.jl", "path": "docs/src", "why": "documents bisection, Newton and Krawczyk contractors"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Interval_arithmetic", "path": "", "why": "has an interval Newton section"}
+]}
+]}
+stderr: usage: 7108 in, 5638 out

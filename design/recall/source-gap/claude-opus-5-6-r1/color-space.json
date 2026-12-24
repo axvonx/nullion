@@ -1,0 +1,624 @@
+{
+ "cid": "color-space",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Designer and web-oriented perceptual/cylindrical spaces",
+   "why": "The colour library lists colour-science models, not the hue-based reparametrizations made for CSS, design tools and UI libraries.",
+   "answers": [
+    {
+     "name": "HSLuv",
+     "aliases": [
+      "HUSL"
+     ]
+    },
+    {
+     "name": "HPLuv",
+     "aliases": [
+      "HUSLp"
+     ]
+    },
+    {
+     "name": "OkLCh",
+     "aliases": [
+      "Oklch",
+      "Ok LCh"
+     ]
+    },
+    {
+     "name": "Okhsl",
+     "aliases": [
+      "OkHSL"
+     ]
+    },
+    {
+     "name": "Okhsv",
+     "aliases": [
+      "OkHSV"
+     ]
+    },
+    {
+     "name": "HWB",
+     "aliases": [
+      "Hue Whiteness Blackness"
+     ]
+    },
+    {
+     "name": "HCT",
+     "aliases": [
+      "Hue Chroma Tone",
+      "Material HCT"
+     ]
+    },
+    {
+     "name": "HSI",
+     "aliases": [
+      "Hue Saturation Intensity"
+     ]
+    },
+    {
+     "name": "HSP",
+     "aliases": [
+      "HSP color model"
+     ]
+    },
+    {
+     "name": "Cubehelix",
+     "aliases": [
+      "Cube helix"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "facelessuser/coloraide",
+     "path": "coloraide/spaces",
+     "why": "one file per space, very broad"
+    },
+    {
+     "kind": "github",
+     "ref": "color-js/color.js",
+     "path": "src/spaces",
+     "why": "one file per CSS and perceptual space"
+    },
+    {
+     "kind": "github",
+     "ref": "colorjs/color-space",
+     "path": "",
+     "why": "one file per space, includes odd ones"
+    }
+   ]
+  },
+  {
+   "kind": "Analog TV, photo and consumer video luma-chroma encodings",
+   "why": "The RGB dataset files list primaries, and the models directory folds luma-chroma encodings into generic YCbCr code rather than naming each broadcast or consumer variant.",
+   "answers": [
+    {
+     "name": "YIQ",
+     "aliases": [
+      "NTSC YIQ"
+     ]
+    },
+    {
+     "name": "YUV",
+     "aliases": [
+      "Y'UV"
+     ]
+    },
+    {
+     "name": "YDbDr",
+     "aliases": [
+      "SECAM YDbDr"
+     ]
+    },
+    {
+     "name": "YPbPr",
+     "aliases": [
+      "Y'PbPr",
+      "component video"
+     ]
+    },
+    {
+     "name": "xvYCC",
+     "aliases": [
+      "x.v.Color",
+      "extended-gamut YCC"
+     ]
+    },
+    {
+     "name": "sYCC",
+     "aliases": [
+      "sRGB YCC"
+     ]
+    },
+    {
+     "name": "PhotoYCC",
+     "aliases": [
+      "Photo YCC",
+      "Kodak PhotoYCC",
+      "PYCC"
+     ]
+    },
+    {
+     "name": "opYCC",
+     "aliases": [
+      "AdobeYCC",
+      "Adobe YCC 601"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Color space",
+     "path": "",
+     "why": "has articles on most of these encodings"
+    },
+    {
+     "kind": "local",
+     "ref": "src/linux/include/uapi/linux/videodev2.h",
+     "path": "",
+     "why": "V4L2 colorspace and YCbCr encoding enums"
+    },
+    {
+     "kind": "github",
+     "ref": "colorjs/color-space",
+     "path": "",
+     "why": "files for yiq, yuv, ydbdr, ypbpr, xvycc"
+    }
+   ]
+  },
+  {
+   "kind": "Camera log and HDR transfer encodings",
+   "why": "The listings read only gamut datasets and top-level model files, while log curves sit in a separate transfer_functions directory.",
+   "answers": [
+    {
+     "name": "S-Log3",
+     "aliases": [
+      "SLog3",
+      "Sony S-Log3"
+     ]
+    },
+    {
+     "name": "ARRI LogC3",
+     "aliases": [
+      "LogC",
+      "Log C",
+      "ARRI LogC"
+     ]
+    },
+    {
+     "name": "V-Log",
+     "aliases": [
+      "VLog",
+      "Panasonic V-Log"
+     ]
+    },
+    {
+     "name": "Canon Log 3",
+     "aliases": [
+      "C-Log3",
+      "CLog3"
+     ]
+    },
+    {
+     "name": "F-Log2",
+     "aliases": [
+      "FLog2",
+      "Fujifilm F-Log2"
+     ]
+    },
+    {
+     "name": "N-Log",
+     "aliases": [
+      "NLog",
+      "Nikon N-Log"
+     ]
+    },
+    {
+     "name": "Log3G10",
+     "aliases": [
+      "RED Log3G10"
+     ]
+    },
+    {
+     "name": "Cineon",
+     "aliases": [
+      "Cineon Log"
+     ]
+    },
+    {
+     "name": "Hybrid Log-Gamma",
+     "aliases": [
+      "HLG"
+     ]
+    },
+    {
+     "name": "Perceptual Quantizer",
+     "aliases": [
+      "PQ",
+      "SMPTE ST 2084"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "colour-science/colour",
+     "path": "colour/models/rgb/transfer_functions",
+     "why": "one file per log or HDR curve"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Log_profile",
+     "path": "",
+     "why": "lists vendor log profiles"
+    }
+   ]
+  },
+  {
+   "kind": "Color order and swatch systems",
+   "why": "These are physical atlases and commercial catalogues, not computable formulas, so a model-code directory does not list them.",
+   "answers": [
+    {
+     "name": "Munsell color system",
+     "aliases": [
+      "Munsell"
+     ]
+    },
+    {
+     "name": "Natural Color System",
+     "aliases": [
+      "NCS"
+     ]
+    },
+    {
+     "name": "Pantone Matching System",
+     "aliases": [
+      "Pantone",
+      "PMS"
+     ]
+    },
+    {
+     "name": "RAL",
+     "aliases": [
+      "RAL Classic",
+      "RAL colour standard"
+     ]
+    },
+    {
+     "name": "Ostwald color system",
+     "aliases": [
+      "Ostwald"
+     ]
+    },
+    {
+     "name": "Coloroid",
+     "aliases": [
+      "Coloroid color system"
+     ]
+    },
+    {
+     "name": "HKS",
+     "aliases": [
+      "HKS colour system"
+     ]
+    },
+    {
+     "name": "DIN 6164",
+     "aliases": [
+      "DIN color system"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Color space",
+     "path": "",
+     "why": "includes several color order systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Color_chart",
+     "path": "",
+     "why": "names commercial swatch systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_color_spaces_and_their_uses",
+     "path": "",
+     "why": "has a section on commercial color spaces"
+    }
+   ]
+  },
+  {
+   "kind": "Print and press CMYK characterizations",
+   "why": "The sources cover additive RGB and abstract models, while press conditions are published by print bodies as ICC profiles.",
+   "answers": [
+    {
+     "name": "SWOP",
+     "aliases": [
+      "U.S. Web Coated (SWOP) v2",
+      "US Web Coated SWOP"
+     ]
+    },
+    {
+     "name": "GRACoL",
+     "aliases": [
+      "GRACoL 2006",
+      "GRACoL2006 Coated1"
+     ]
+    },
+    {
+     "name": "FOGRA39",
+     "aliases": [
+      "Coated FOGRA39",
+      "ISO Coated v2"
+     ]
+    },
+    {
+     "name": "FOGRA51",
+     "aliases": [
+      "PSO Coated v3"
+     ]
+    },
+    {
+     "name": "FOGRA52",
+     "aliases": [
+      "PSO Uncoated v3"
+     ]
+    },
+    {
+     "name": "Japan Color 2001",
+     "aliases": [
+      "Japan Color 2001 Coated"
+     ]
+    },
+    {
+     "name": "CRPC6",
+     "aliases": [
+      "CGATS21 CRPC6"
+     ]
+    },
+    {
+     "name": "Hexachrome",
+     "aliases": [
+      "CMYKOG",
+      "Pantone Hexachrome"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.color.org/chardata/drsection1.xalter",
+     "path": "",
+     "why": "ICC registry of CMYK characterization data"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.color.org/registry/index.xalter",
+     "path": "",
+     "why": "ICC profile registry"
+    }
+   ]
+  },
+  {
+   "kind": "Color appearance model spaces",
+   "why": "The library keeps appearance models in a separate colour/appearance package outside the listed paths.",
+   "answers": [
+    {
+     "name": "CIECAM02",
+     "aliases": [
+      "CAM02"
+     ]
+    },
+    {
+     "name": "CIECAM97s",
+     "aliases": [
+      "CIECAM97"
+     ]
+    },
+    {
+     "name": "CAM16",
+     "aliases": [
+      "CAM16 JMh"
+     ]
+    },
+    {
+     "name": "CIECAM16",
+     "aliases": [
+      "CIE CAM16"
+     ]
+    },
+    {
+     "name": "ZCAM",
+     "aliases": []
+    },
+    {
+     "name": "RLAB",
+     "aliases": []
+    },
+    {
+     "name": "LLAB",
+     "aliases": [
+      "LLAB(l:c)"
+     ]
+    },
+    {
+     "name": "Hunt model",
+     "aliases": [
+      "Hunt",
+      "Hunt color appearance model"
+     ]
+    },
+    {
+     "name": "Nayatani et al. model",
+     "aliases": [
+      "Nayatani",
+      "Nayatani95"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "colour-science/colour",
+     "path": "colour/appearance",
+     "why": "one file per appearance model"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Color_appearance_model",
+     "path": "",
+     "why": "describes each model by name"
+    }
+   ]
+  },
+  {
+   "kind": "Operating system and graphics API color spaces",
+   "why": "The colour library names spaces by standard or camera, not by the platform constants and extended-range variants that APIs define.",
+   "answers": [
+    {
+     "name": "scRGB",
+     "aliases": [
+      "scRGB linear"
+     ]
+    },
+    {
+     "name": "Extended sRGB",
+     "aliases": [
+      "extended-range sRGB",
+      "esRGB"
+     ]
+    },
+    {
+     "name": "Linear sRGB",
+     "aliases": [
+      "sRGB linear",
+      "sRGB-linear"
+     ]
+    },
+    {
+     "name": "Extended Linear sRGB",
+     "aliases": [
+      "extended linear sRGB"
+     ]
+    },
+    {
+     "name": "Linear Display P3",
+     "aliases": [
+      "Display P3 linear"
+     ]
+    },
+    {
+     "name": "Generic RGB",
+     "aliases": [
+      "Generic RGB Profile",
+      "Apple Generic RGB"
+     ]
+    },
+    {
+     "name": "HDR10 ST 2084",
+     "aliases": [
+      "HDR10",
+      "BT.2020 PQ",
+      "BT2020 PQ"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "KhronosGroup/Vulkan-Docs",
+     "path": "appendices/VK_EXT_swapchain_colorspace.adoc",
+     "why": "Vulkan swapchain color space list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://developer.apple.com/documentation/coregraphics/cgcolorspace",
+     "path": "",
+     "why": "Core Graphics named color spaces"
+    },
+    {
+     "kind": "url",
+     "ref": "https://developer.android.com/reference/android/graphics/ColorSpace.Named",
+     "path": "",
+     "why": "Android named color spaces"
+    }
+   ]
+  },
+  {
+   "kind": "Vision-science and computer-vision research spaces",
+   "why": "Cone, opponent and segmentation spaces come from psychophysics and image-processing papers, not from the colorimetry standards and camera vendors the sources follow.",
+   "answers": [
+    {
+     "name": "LMS",
+     "aliases": [
+      "LMS color space",
+      "cone space"
+     ]
+    },
+    {
+     "name": "DKL",
+     "aliases": [
+      "Derrington-Krauskopf-Lennie",
+      "DKL color space"
+     ]
+    },
+    {
+     "name": "MacLeod-Boynton",
+     "aliases": [
+      "MacLeod-Boynton chromaticity diagram",
+      "MacLeod Boynton"
+     ]
+    },
+    {
+     "name": "rg chromaticity",
+     "aliases": [
+      "normalized rg",
+      "rg color space"
+     ]
+    },
+    {
+     "name": "TSL",
+     "aliases": [
+      "Tint Saturation Lightness",
+      "TSL color space"
+     ]
+    },
+    {
+     "name": "lαβ",
+     "aliases": [
+      "l alpha beta",
+      "Ruderman lab"
+     ]
+    },
+    {
+     "name": "I1I2I3",
+     "aliases": [
+      "Ohta color space",
+      "Ohta I1I2I3"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Color space",
+     "path": "",
+     "why": "has LMS, rg chromaticity and TSL articles"
+    },
+    {
+     "kind": "github",
+     "ref": "colorjs/color-space",
+     "path": "",
+     "why": "includes lms and tsl files"
+    }
+   ]
+  }
+ ]
+}

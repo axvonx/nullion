@@ -166,5 +166,285 @@
  "CDG": {
   "score": 0.66,
   "confidence": 0.68
+ },
+ "TCP Santa Cruz": {
+  "score": 0.67,
+  "confidence": 0.69
+ },
+ "TCP-Libra": {
+  "score": 0.43,
+  "confidence": 0.82
+ },
+ "TCP Peach": {
+  "score": 0.65,
+  "confidence": 0.64
+ },
+ "wVegas": {
+  "score": 1.65,
+  "confidence": 0.58
+ },
+ "BBR nanqinlang": {
+  "score": 1.68,
+  "confidence": 0.17
+ },
+ "ExLL": {
+  "score": 0.86,
+  "confidence": 0.6
+ },
+ "JTCP": {
+  "score": 0.77,
+  "confidence": 0.62
+ },
+ "Layered TCP": {
+  "score": 0.62,
+  "confidence": 0.69
+ },
+ "NF-TCP": {
+  "score": 0.47,
+  "confidence": 0.8
+ },
+ "PCC Proteus": {
+  "score": 0.33,
+  "confidence": 0.83
+ },
+ "PropRate": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "QTCP": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "SEARCH": {
+  "score": 1.16,
+  "confidence": 0.43
+ },
+ "Sync-TCP": {
+  "score": 1.93,
+  "confidence": 0.02
+ },
+ "TCP Brutal": {
+  "score": 0.76,
+  "confidence": 0.64
+ },
+ "TCP CERL": {
+  "score": 0.98,
+  "confidence": 0.51
+ },
+ "TCP Noordwijk": {
+  "score": 0.47,
+  "confidence": 0.75
+ },
+ "TCP-Bolt": {
+  "score": 1.09,
+  "confidence": 0.45
+ },
+ "XMP": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "ecMTCP": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "Vegas-A": {
+  "score": 1.06,
+  "confidence": 0.69
+ },
+ "Generalized FAST TCP": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "XCP": {
+  "score": 0.85,
+  "confidence": 0.74
+ },
+ "HSTCP-LP": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "HyStart++": {
+  "score": 0.83,
+  "confidence": 0.7
+ },
+ "C2TCP": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Slow Start": {
+  "score": 3.45,
+  "confidence": 0.62
+ },
+ "DECbit": {
+  "score": 0.76,
+  "confidence": 0.72
+ },
+ "A-Reno": {
+  "score": 3.32,
+  "confidence": 0.47
+ },
+ "D2TCP": {
+  "score": 0.81,
+  "confidence": 0.74
+ },
+ "4CP": {
+  "score": 1.45,
+  "confidence": 0.28
+ },
+ "ABC": {
+  "score": 1.74,
+  "confidence": 0.14
+ },
+ "Astraea": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "Aurora": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "BBRplus": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "CARD": {
+  "score": 0.65,
+  "confidence": 0.69
+ },
+ "DX": {
+  "score": 0.77,
+  "confidence": 0.62
+ },
+ "DeepCC": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ "EWTCP": {
+  "score": 0.43,
+  "confidence": 0.81
+ },
+ "GEMINI": {
+  "score": 0.42,
+  "confidence": 0.79
+ },
+ "Indigo": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "LEDBAT++": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "LIA": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "MOCC": {
+  "score": 0.62,
+  "confidence": 0.69
+ },
+ "MPCC": {
+  "score": 0.76,
+  "confidence": 0.64
+ },
+ "New-CWV": {
+  "score": 0.65,
+  "confidence": 0.67
+ },
+ "Nimbus": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "Orca": {
+  "score": 0.38,
+  "confidence": 0.84
+ },
+ "PERT": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "PowerTCP": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "RemyCC": {
+  "score": 0.26,
+  "confidence": 0.89
+ },
+ "Sage": {
+  "score": 2.91,
+  "confidence": 0.52
+ },
+ "TCP DUAL": {
+  "score": 0.76,
+  "confidence": 0.62
+ },
+ "TCP Peach+": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "Tri-S": {
+  "score": 3.27,
+  "confidence": 0.17
+ },
+ "VCP": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "MaxNet": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Limited Slow-Start": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "TCP ABE": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "TCP-FIT": {
+  "score": 0.23,
+  "confidence": 0.88
+ },
+ "D-TCP": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "Proportional Rate Reduction (PRR)": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "Congestion Window Validation (RFC 7661)": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "TCP Alternative Backoff (ABE)": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "A2DTCP": {
+  "score": 1.3,
+  "confidence": 0.58
+ },
+ "BALIA": {
+  "score": 0.63,
+  "confidence": 0.69
+ },
+ "L2DCT": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "OLIA": {
+  "score": 0.83,
+  "confidence": 0.7
+ },
+ "TCP Africa": {
+  "score": 0.7,
+  "confidence": 0.64
+ },
+ "TCP LoLa": {
+  "score": 0.52,
+  "confidence": 0.77
  }
 }

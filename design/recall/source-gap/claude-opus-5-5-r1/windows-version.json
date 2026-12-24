@@ -1,0 +1,499 @@
+{
+ "cid": "windows-version",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "internal codenames of released versions",
+   "why": "Category and head pages list marketing names, so the project names Microsoft used for shipped releases appear only inside article bodies and never as entries.",
+   "answers": [
+    {
+     "name": "Memphis",
+     "aliases": [
+      "Windows Memphis"
+     ]
+    },
+    {
+     "name": "Whistler",
+     "aliases": [
+      "Windows Whistler"
+     ]
+    },
+    {
+     "name": "Daytona",
+     "aliases": [
+      "Windows NT Daytona"
+     ]
+    },
+    {
+     "name": "Janus",
+     "aliases": [
+      "Windows Janus"
+     ]
+    },
+    {
+     "name": "Vienna",
+     "aliases": [
+      "Windows Vienna",
+      "Windows 7 Vienna"
+     ]
+    },
+    {
+     "name": "Threshold",
+     "aliases": [
+      "Windows Threshold"
+     ]
+    },
+    {
+     "name": "Redstone",
+     "aliases": [
+      "Windows Redstone"
+     ]
+    },
+    {
+     "name": "Sun Valley",
+     "aliases": [
+      "Windows Sun Valley"
+     ]
+    },
+    {
+     "name": "Blue",
+     "aliases": [
+      "Windows Blue"
+     ]
+    },
+    {
+     "name": "Millennium",
+     "aliases": [
+      "Windows Millennium"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Microsoft_codenames",
+     "path": "",
+     "why": "table of Windows codenames"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_operating_systems.json",
+     "path": "",
+     "why": "Microsoft Windows family with codenames"
+    }
+   ]
+  },
+  {
+   "kind": "niche Server product lines",
+   "why": "The Windows Server head and its category centre on the main dated releases and skip separately branded server products.",
+   "answers": [
+    {
+     "name": "Windows Home Server",
+     "aliases": [
+      "WHS"
+     ]
+    },
+    {
+     "name": "Windows Home Server 2011",
+     "aliases": [
+      "Vail"
+     ]
+    },
+    {
+     "name": "Windows Small Business Server",
+     "aliases": [
+      "SBS",
+      "Small Business Server"
+     ]
+    },
+    {
+     "name": "Windows Essential Business Server",
+     "aliases": [
+      "EBS"
+     ]
+    },
+    {
+     "name": "Windows MultiPoint Server",
+     "aliases": [
+      "MultiPoint Server"
+     ]
+    },
+    {
+     "name": "Windows Storage Server",
+     "aliases": []
+    },
+    {
+     "name": "Windows HPC Server 2008",
+     "aliases": [
+      "HPC Server 2008"
+     ]
+    },
+    {
+     "name": "Windows Compute Cluster Server 2003",
+     "aliases": [
+      "Compute Cluster Server"
+     ]
+    },
+    {
+     "name": "Windows Server 2016",
+     "aliases": []
+    },
+    {
+     "name": "Windows Server 2022",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows Server",
+     "path": "",
+     "why": "all server product articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Microsoft_Windows_versions",
+     "path": "",
+     "why": "server versions table"
+    }
+   ]
+  },
+  {
+   "kind": "cancelled Windows projects",
+   "why": "Category:Cancelled projects is generic (and the aircraft category is off-topic), so Windows projects that were never shipped are mostly unlisted.",
+   "answers": [
+    {
+     "name": "Neptune",
+     "aliases": [
+      "Windows Neptune"
+     ]
+    },
+    {
+     "name": "Nashville",
+     "aliases": [
+      "Windows Nashville",
+      "Windows 96"
+     ]
+    },
+    {
+     "name": "Odyssey",
+     "aliases": [
+      "Windows Odyssey"
+     ]
+    },
+    {
+     "name": "Blackcomb",
+     "aliases": [
+      "Windows Blackcomb"
+     ]
+    },
+    {
+     "name": "Windows 10X",
+     "aliases": [
+      "10X",
+      "Santorini"
+     ]
+    },
+    {
+     "name": "Windows Core OS",
+     "aliases": [
+      "WCOS"
+     ]
+    },
+    {
+     "name": "Polaris",
+     "aliases": [
+      "Windows Polaris"
+     ]
+    },
+    {
+     "name": "Photon",
+     "aliases": [
+      "Windows Mobile 7 Photon"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Microsoft_Windows_versions",
+     "path": "",
+     "why": "cancelled versions section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Microsoft_codenames",
+     "path": "",
+     "why": "cancelled Windows codenames"
+    }
+   ]
+  },
+  {
+   "kind": "early 16-bit and NT 3.x point releases",
+   "why": "Category:Windows has single articles for these eras, so point releases and variants inside them are not separate entries.",
+   "answers": [
+    {
+     "name": "Windows 2.0",
+     "aliases": [
+      "Windows 2"
+     ]
+    },
+    {
+     "name": "Windows 2.1",
+     "aliases": [
+      "Windows 2.1x"
+     ]
+    },
+    {
+     "name": "Windows/286",
+     "aliases": [
+      "Windows 286"
+     ]
+    },
+    {
+     "name": "Windows/386",
+     "aliases": [
+      "Windows 386"
+     ]
+    },
+    {
+     "name": "Windows 3.0",
+     "aliases": [
+      "Windows 3"
+     ]
+    },
+    {
+     "name": "Windows for Workgroups 3.11",
+     "aliases": [
+      "WfW 3.11",
+      "Windows for Workgroups"
+     ]
+    },
+    {
+     "name": "Windows 3.2",
+     "aliases": []
+    },
+    {
+     "name": "Windows NT 3.5",
+     "aliases": [
+      "NT 3.5"
+     ]
+    },
+    {
+     "name": "Windows NT 3.51",
+     "aliases": [
+      "NT 3.51"
+     ]
+    },
+    {
+     "name": "Windows 98 Second Edition",
+     "aliases": [
+      "Windows 98 SE",
+      "98SE"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Microsoft_Windows_versions",
+     "path": "",
+     "why": "per-release table"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/os-family-tree",
+     "path": "",
+     "why": "Windows lineage nodes"
+    }
+   ]
+  },
+  {
+   "kind": "CE and Mobile point releases",
+   "why": "The CE, Mobile and Phone heads are one article per line, so per-version releases such as Pocket PC 2002 or Mobile 6.5 are not entries.",
+   "answers": [
+    {
+     "name": "Pocket PC 2000",
+     "aliases": []
+    },
+    {
+     "name": "Pocket PC 2002",
+     "aliases": []
+    },
+    {
+     "name": "Windows Mobile 2003",
+     "aliases": []
+    },
+    {
+     "name": "Windows Mobile 5.0",
+     "aliases": [
+      "Windows Mobile 5"
+     ]
+    },
+    {
+     "name": "Windows Mobile 6.5",
+     "aliases": []
+    },
+    {
+     "name": "Windows CE .NET",
+     "aliases": [
+      "Windows CE 4.0"
+     ]
+    },
+    {
+     "name": "Windows Embedded CE 6.0",
+     "aliases": [
+      "Windows CE 6.0"
+     ]
+    },
+    {
+     "name": "Windows Phone 7.5",
+     "aliases": [
+      "Mango"
+     ]
+    },
+    {
+     "name": "Windows Phone 8",
+     "aliases": [
+      "Apollo"
+     ]
+    },
+    {
+     "name": "Windows Embedded Compact 7",
+     "aliases": [
+      "Windows CE 7"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows Mobile",
+     "path": "",
+     "why": "mobile release articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows CE",
+     "path": "",
+     "why": "CE version articles"
+    }
+   ]
+  },
+  {
+   "kind": "device-specific and recent variants",
+   "why": "These variants appeared recently or ship only on particular hardware, so the older categories and the win32 docs trees do not list them as versions.",
+   "answers": [
+    {
+     "name": "Windows RT",
+     "aliases": []
+    },
+    {
+     "name": "Windows RT 8.1",
+     "aliases": []
+    },
+    {
+     "name": "Windows 11 SE",
+     "aliases": []
+    },
+    {
+     "name": "Windows 10 IoT Core",
+     "aliases": [
+      "Windows 10 IoT"
+     ]
+    },
+    {
+     "name": "Windows Holographic",
+     "aliases": [
+      "Windows Mixed Reality"
+     ]
+    },
+    {
+     "name": "Windows 10 Team",
+     "aliases": []
+    },
+    {
+     "name": "Windows Thin PC",
+     "aliases": []
+    },
+    {
+     "name": "Windows Fundamentals for Legacy PCs",
+     "aliases": [
+      "WinFLP"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Microsoft_Windows_versions",
+     "path": "",
+     "why": "includes RT, SE, IoT variants"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows 10",
+     "path": "",
+     "why": "Windows 10 variant articles"
+    }
+   ]
+  },
+  {
+   "kind": "Embedded product releases",
+   "why": "The Windows Embedded head names the brand but not its dated, industry-specific releases.",
+   "answers": [
+    {
+     "name": "Windows Embedded POSReady",
+     "aliases": [
+      "POSReady"
+     ]
+    },
+    {
+     "name": "Windows Embedded Automotive",
+     "aliases": [
+      "Microsoft Auto"
+     ]
+    },
+    {
+     "name": "Windows Embedded Handheld",
+     "aliases": []
+    },
+    {
+     "name": "Windows Embedded Industry",
+     "aliases": []
+    },
+    {
+     "name": "Windows Embedded Standard 7",
+     "aliases": [
+      "WES7"
+     ]
+    },
+    {
+     "name": "Windows Embedded 8",
+     "aliases": []
+    },
+    {
+     "name": "Windows NT Embedded",
+     "aliases": [
+      "NT 4.0 Embedded"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Windows_Embedded",
+     "path": "",
+     "why": "family members list"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows Embedded",
+     "path": "",
+     "why": "embedded release articles"
+    }
+   ]
+  }
+ ]
+}

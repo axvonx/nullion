@@ -439,6 +439,13 @@
    "redirect": false,
    "to": null
   },
+  "BDE": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "BDE"
+  },
   "Berkdb": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -481,6 +488,20 @@
    "redirect": true,
    "to": "Btrieve"
   },
+  "Couchbase ForestDB": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Couchbase Magma": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Db3": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -494,6 +515,20 @@
    "rcats": [],
    "redirect": true,
    "to": "Berkeley DB"
+  },
+  "FAWN Datastore": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "H2 MVStore": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "HEAP": {
    "disambiguation": true,
@@ -603,6 +638,27 @@
    "redirect": false,
    "to": null
   },
+  "Queue for MySQL": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RMS": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "RMS"
+  },
+  "Raima Database Manager": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "SQLLite": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -645,12 +701,40 @@
    "redirect": true,
    "to": "TokuDB"
   },
+  "Trivial Database": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "DBM (computing)"
+  },
+  "Virtual Storage Access Method": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Virtual Storage Access Method"
+  },
+  "WiSS": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Xtrieve": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Btrieve"
+  },
+  "c-treeACE": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "libdb": {
    "disambiguation": false,
@@ -659,12 +743,26 @@
    "redirect": true,
    "to": "Berkeley DB"
   },
+  "solidDB": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "SolidDB"
+  },
   "tinycdb": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Cdb (software)"
+  },
+  "xVelocity": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   }
  }
 }

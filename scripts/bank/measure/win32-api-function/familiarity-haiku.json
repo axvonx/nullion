@@ -4,5 +4,134 @@
  },
  "Beep": {
   "score": 2.0
+ },
+ "SetFocus": {
+  "score": 3.0
+ },
+ "ShowWindow": {
+  "score": 5.0
+ },
+ "recv": {
+  "score": 3.0
+ },
+ "send": {
+  "score": 3.0
+ },
+ "socket": {
+  "score": 4.0
+ },
+ "DrawText": {
+  "score": 3.0
+ },
+ "Escape": {
+  "score": 2.0
+ },
+ "GetAsyncKeyState": {
+  "score": 2.0
+ },
+ "GetCursor": {
+  "score": 1.0
+ },
+ "GetCursorPos": {
+  "score": 2.0
+ },
+ "GetFocus": {
+  "score": 2.0
+ },
+ "GetParent": {
+  "score": 2.0
+ },
+ "LoadIcon": {
+  "score": 2.0
+ },
+ "Polygon": {
+  "score": 1.0
+ },
+ "Rectangle": {
+  "score": 2.0
+ },
+ "SetCursor": {
+  "score": 1.0
+ },
+ "SetWindowText": {
+  "score": 2.0
+ },
+ "accept": {
+  "score": 3.0
+ },
+ "bind": {
+  "score": 3.0
+ },
+ "gethostbyname": {
+  "score": 2.0
+ },
+ "recvfrom": {
+  "score": 1.0
+ },
+ "select": {
+  "score": 4.0
+ },
+ "sendto": {
+  "score": 1.0
+ },
+ "shutdown": {
+  "score": 2.0
+ },
+ "Arc": {
+  "score": 1.0
+ },
+ "FloodFill": {
+  "score": 1.0
+ },
+ "LockWorkStation": {
+  "score": 1.0
+ },
+ "Pie": {
+  "score": 0.0
+ },
+ "StartPage": {
+  "score": 1.0
+ },
+ "htons": {
+  "score": 2.0
+ },
+ "listen": {
+  "score": 3.0
+ },
+ "ntohl": {
+  "score": 1.0
+ },
+ "ntohs": {
+  "score": 1.0
+ },
+ "CoLoadLibrary": {
+  "score": 0.0
+ },
+ "EndTask": {
+  "score": 1.0
+ },
+ "GetCapture": {
+  "score": 1.0
+ },
+ "ILIsEqual": {
+  "score": 0.0
+ },
+ "ILIsParent": {
+  "score": 0.0
+ },
+ "IsWindowsServer": {
+  "score": 0.0
+ },
+ "CoFileTimeNow": {
+  "score": 0.0
+ },
+ "GetCurrentUmsThread": {
+  "score": 0.0
+ },
+ "LoadModule": {
+  "score": 1.0
+ },
+ "WSAHtons": {
+  "score": 0.0
  }
 }

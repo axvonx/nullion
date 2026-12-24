@@ -18,6 +18,15 @@
    "why": "ATD95 is a real color vision model/color space."
   }
  ],
+ "Adobe RGB (1998) linear": [
+  {
+   "outcome": "left: the precision guard flagged it (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.)",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Linear-light Adobe RGB, a named color space in CSS and libraries."
+  }
+ ],
  "BT.1886": [
   {
    "first_why": "BT.1886 is an EOTF, not a color space.",
@@ -80,6 +89,65 @@
    "why": "A transfer function (OETF), not a color space itself."
   }
  ],
+ "CAM16-JMh": [
+  {
+   "outcome": "left: the precision guard flagged it (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.)",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "CAM16-based JMh color space."
+  }
+ ],
+ "CIE LCh(uv)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "CIE LCh(uv) is a real polar form of CIELUV."
+  }
+ ],
+ "CIE XYZ D65": [
+  {
+   "of": "CIE XYZ",
+   "outcome": "aliased to CIE XYZ",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "alias",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "XYZ relative to D65 white point is a variant of CIE 1931 XYZ."
+  }
+ ],
+ "CIECAM97s": [
+  {
+   "first_why": "A color appearance model, not clearly a color space.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "CIE color appearance model; Wikipedia files these under Color space."
+  }
+ ],
+ "CRPC6": [
+  {
+   "of": "GRACoL",
+   "outcome": "left: alias of 'GRACoL', which is no tiered answer",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "alias",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "CGATS21 CRPC6 is the characterization data behind GRACoL 2006."
+  }
+ ],
+ "CSS color": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "reject",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "CSS color is a specification, not a single color space."
+  }
+ ],
  "Coding-independent code points (CICP)": [
   {
    "first_why": "CICP is a signaling scheme for color parameters, not itself a color space.",
@@ -104,6 +172,27 @@
    "why": "Analog video signal format; its color encoding is YPbPr."
   }
  ],
+ "Cubehelix": [
+  {
+   "first_why": "Cubehelix is a colormap scheme, not clearly a color space.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Implemented as a named color space in coloraide and D3."
+  }
+ ],
+ "D-Log": [
+  {
+   "outcome": "left: the precision guard flagged it (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.)",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "DJI D-Log is a real log encoding."
+  }
+ ],
  "DICOM GSDF": [
   {
    "outcome": "rejected",
@@ -111,6 +200,33 @@
    "verdict": "reject",
    "when": "2026-12-18 01:25 UTC",
    "why": "DICOM GSDF is a display grayscale function, not a color space."
+  }
+ ],
+ "DIN 6164": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "DIN 6164 is a real color system."
+  }
+ ],
+ "DIN99o": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "DIN99o is a real CIELAB-derived color space."
+  }
+ ],
+ "DKL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "The DKL color space is real."
   }
  ],
  "DaVinci Intermediate OETF": [
@@ -121,6 +237,81 @@
    "verdict": "alias",
    "when": "2026-12-18 01:25 UTC",
    "why": "OETF of DaVinci Intermediate color space/encoding."
+  },
+  {
+   "of": "DaVinci Intermediate",
+   "outcome": "left: alias of 'DaVinci Intermediate', which is no tiered answer",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "alias",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "The OETF is part of the DaVinci Intermediate encoding."
+  }
+ ],
+ "Display P3 Linear": [
+  {
+   "outcome": "left: the precision guard flagged it (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Linear-light Display P3, a CSS predefined space."
+  }
+ ],
+ "Extended Linear sRGB": [
+  {
+   "of": "Linear sRGB",
+   "outcome": "left: alias of 'Linear sRGB', which is no tiered answer",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "alias",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Extended-range variant of linear sRGB."
+  }
+ ],
+ "Extended sRGB": [
+  {
+   "first_why": "Ambiguous: esRGB, Apple extended sRGB, or a CSS variant.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Real named extended-range sRGB space, e.g. Apple extendedSRGB and esRGB."
+  }
+ ],
+ "FOGRA27": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "FOGRA27 is a real CMYK characterization."
+  }
+ ],
+ "FOGRA39": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "FOGRA39 is a real CMYK characterization."
+  }
+ ],
+ "FOGRA51": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "FOGRA51 is a real CMYK characterization."
+  }
+ ],
+ "FOGRA52": [
+  {
+   "outcome": "left: the precision guard flagged it (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.)",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "FOGRA52 is a real CMYK characterization."
   }
  ],
  "G18 Rec.709 Scene": [
@@ -175,6 +366,46 @@
    "why": "Gamma 2.2 encoding variant of Rec. 709"
   }
  ],
+ "GRACoL": [
+  {
+   "outcome": "left: the precision guard flagged it (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.)",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "GRACoL is a real CMYK print standard."
+  }
+ ],
+ "GRACoL 2006": [
+  {
+   "of": "GRACoL",
+   "outcome": "left: alias of 'GRACoL', which is no tiered answer",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "alias",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "GRACoL 2006 is the specific version of GRACoL."
+  }
+ ],
+ "Generic RGB": [
+  {
+   "first_why": "A named Apple profile, but generic and ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Apple ColorSync Generic RGB is a named RGB color space."
+  }
+ ],
+ "G–M": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "reject",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Fragment of a table heading, not a color space."
+  }
+ ],
  "H.273 / SMPTE ST 428-1": [
   {
    "outcome": "rejected",
@@ -196,6 +427,28 @@
    "why": "Unspecified code point placeholder, not a named color space"
   }
  ],
+ "HCT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "HCT is Google's Material color space."
+  }
+ ],
+ "HDR10 (SMPTE ST 2084)": [
+  {
+   "first_why": "A transfer function and gamut combination; the canonical name is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Rec. 2100",
+   "outcome": "aliased to Rec. 2100",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "alias",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "HDR10 uses BT.2020 primaries with PQ, the Rec. 2100 PQ encoding."
+  }
+ ],
  "HLG (BT.2100)": [
   {
    "first_why": "HLG is a transfer function; part of BT.2100 encoding.",
@@ -208,6 +461,50 @@
    "why": "HLG is a transfer function, not a color space"
   }
  ],
+ "HPLuv": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "HPLuv is a real HSLuv-family color space."
+  }
+ ],
+ "HSL P3": [
+  {
+   "first_why": "HSL over P3 primaries; may be a variant of HSL.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "HSL",
+   "outcome": "aliased to HSL",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "alias",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "HSL computed over Display P3 primaries."
+  }
+ ],
+ "HSL Rec.2020": [
+  {
+   "first_why": "HSL over Rec.2020 primaries; may be a variant of HSL.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "HSL",
+   "outcome": "aliased to HSL",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "alias",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "HSL computed over Rec. 2020 primaries."
+  }
+ ],
+ "HSP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "HSP is a real color model, from Darel Rex Finley."
+  }
+ ],
  "Hellwig 2022": [
   {
    "outcome": "accepted",
@@ -215,6 +512,40 @@
    "verdict": "accept",
    "when": "2026-12-18 01:25 UTC",
    "why": "Hellwig 2022 is a color appearance model with its own space."
+  }
+ ],
+ "Hellwig JMh": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Hellwig and Fairchild JMh color space."
+  }
+ ],
+ "Helmlab": [
+  {
+   "first_why": "Newly added space in libraries; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Recent named perceptual color space, implemented in color.js."
+  }
+ ],
+ "Helmlab Metric": [
+  {
+   "first_why": "Obscure Helmlab variant; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Helmlab",
+   "outcome": "left: alias of 'Helmlab', which is no tiered answer",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "alias",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Metric variant of Helmlab."
   }
  ],
  "Hunt": [
@@ -227,6 +558,28 @@
    "verdict": "accept",
    "when": "2026-12-18 01:25 UTC",
    "why": "Hunt color appearance model maps values to perceived color"
+  },
+  {
+   "first_why": "Hunt color appearance model; a model rather than a named space.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Hunt color appearance model maps values to perceived color"
+  }
+ ],
+ "Hunt model": [
+  {
+   "first_why": "A color appearance model, not clearly a color space.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.)",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Hunt color appearance model; Wikipedia files these under Color space."
   }
  ],
  "Hunter Lab 1966 (K_ab)": [
@@ -236,6 +589,34 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:25 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 22:58 UTC",
+   "why": ""
+  }
+ ],
+ "I1I2I3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Ohta's I1I2I3 is a real color space."
+  }
+ ],
+ "ICC profile": [
+  {
+   "first_why": "File format describing color mappings, not itself a color space.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "reject",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "File format describing color mappings, not itself a color space."
   }
  ],
  "IPT Ragoo 2021": [
@@ -245,6 +626,18 @@
    "verdict": "accept",
    "when": "2026-12-18 01:25 UTC",
    "why": "IPT Ragoo 2021 is a real IPT-derived color space."
+  }
+ ],
+ "ISCC–NBS": [
+  {
+   "first_why": "Color naming system, not clearly a color space.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.)",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Color designation system partitioning Munsell space into named regions."
   }
  ],
  "ITU-R BT.2100 HLG": [
@@ -280,6 +673,44 @@
    "verdict": "accept",
    "when": "2026-12-18 01:25 UTC",
    "why": "Iab is a real color space (Fairchild/Chen HDR-oriented)."
+  },
+  {
+   "first_why": "Iab is a function name in colour; the space and its definition are unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "reject",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Generic colour-library conversion function for IPT-like spaces, not a named space."
+  }
+ ],
+ "Japan Color 2001": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Japan Color 2001 is a real CMYK print standard."
+  }
+ ],
+ "Japan Color 2001 Coated": [
+  {
+   "of": "Japan Color 2001",
+   "outcome": "left: alias of 'Japan Color 2001', which is no tiered answer",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "alias",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "The Coated profile is a variant of Japan Color 2001."
+  }
+ ],
+ "JzCzhz": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Polar form of Jzazbz, a real color space."
   }
  ],
  "Kim 2009": [
@@ -292,6 +723,68 @@
    "verdict": "accept",
    "when": "2026-12-18 01:25 UTC",
    "why": "Kim et al. 2009 color appearance model, perceptual mapping"
+  },
+  {
+   "first_why": "Kim 2009 is a color appearance model, not clearly a space.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Kim et al. 2009 color appearance model, perceptual mapping"
+  }
+ ],
+ "LCh (D65)": [
+  {
+   "first_why": "LCh with D65 white point; variant of CIE LCh.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "CIELCh",
+   "outcome": "aliased to CIELCh",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "alias",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "CIELCh with a D65 white point."
+  }
+ ],
+ "LCh P3": [
+  {
+   "first_why": "LCh over Display P3; variant, not clearly separate.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "CIELCh",
+   "outcome": "aliased to CIELCh",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "alias",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "LCh restricted to the P3 gamut."
+  }
+ ],
+ "LCh Rec.2020": [
+  {
+   "first_why": "LCh over Rec.2020; variant, not clearly separate.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "CIELCh",
+   "outcome": "aliased to CIELCh",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "alias",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "LCh restricted to the Rec. 2020 gamut."
+  }
+ ],
+ "LCh sRGB": [
+  {
+   "first_why": "LCh over sRGB; variant, not clearly separate.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "CIELCh",
+   "outcome": "aliased to CIELCh",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "alias",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "LCh restricted to the sRGB gamut."
   }
  ],
  "LLAB": [
@@ -304,6 +797,19 @@
    "verdict": "accept",
    "when": "2026-12-18 01:25 UTC",
    "why": "LLAB color appearance model, named perceptual encoding"
+  }
+ ],
+ "Lab D65": [
+  {
+   "first_why": "CIE Lab with D65 white point; variant of CIELAB.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "CIELAB",
+   "outcome": "aliased to CIELAB",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "alias",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "CIELAB with a D65 white point."
   }
  ],
  "Linear Adobe RGB Scene": [
@@ -332,6 +838,16 @@
    "why": "Linear CIE XYZ with D65 white, variant of CIE XYZ"
   }
  ],
+ "Linear Display P3": [
+  {
+   "of": "Display P3",
+   "outcome": "aliased to Display P3",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "alias",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Linear variant of Display P3."
+  }
+ ],
  "Linear P3-D65 Scene": [
   {
    "first_why": "Linear P3-D65 variant; library-specific naming.",
@@ -343,6 +859,24 @@
    "verdict": "alias",
    "when": "2026-12-18 01:25 UTC",
    "why": "Linear P3-D65 variant of P3 color space"
+  }
+ ],
+ "Linear ProPhoto RGB": [
+  {
+   "outcome": "left: the precision guard flagged it (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.)",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Linear-light ProPhoto RGB, a named space."
+  }
+ ],
+ "Linear Rec. 2020": [
+  {
+   "outcome": "left: the precision guard flagged it (Linear-light variant of Rec. 2020; an alias or variant of another answer.)",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Linear-light Rec. 2020, a named space."
   }
  ],
  "Linear Rec.2020 Scene": [
@@ -371,6 +905,42 @@
    "why": "Linear-transfer variant of Rec. 709"
   }
  ],
+ "Linear sRGB": [
+  {
+   "outcome": "left: the precision guard flagged it (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.)",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Linear sRGB is a commonly named color space."
+  }
+ ],
+ "LogC4": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "ARRI LogC4 is a real log encoding."
+  }
+ ],
+ "MSH": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Moreland's Msh diverging color space."
+  }
+ ],
+ "MacLeod-Boynton": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "MacLeod-Boynton is a real chromaticity color space."
+  }
+ ],
  "Multiplexed Analogue Components (MAC)": [
   {
    "first_why": "MAC is an analogue TV transmission format; color encoding borderline.",
@@ -395,6 +965,73 @@
    "why": "Nayatani 95 color appearance model"
   }
  ],
+ "OKLCH (Display P3)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 22:58 UTC",
+   "why": ""
+  }
+ ],
+ "OKLCH (Rec. 2020)": [
+  {
+   "first_why": "OKLCH gamut-specific variant; unclear if separate.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "OKLCH",
+   "outcome": "aliased to Oklab",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "alias",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "OKLCH restricted to the Rec. 2020 gamut."
+  }
+ ],
+ "OKLCH (sRGB)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 22:58 UTC",
+   "why": ""
+  }
+ ],
+ "OKLrCh": [
+  {
+   "outcome": "left: the precision guard flagged it (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.)",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Polar form of OKLrab."
+  }
+ ],
+ "OKLrab": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Oklab variant with improved lightness estimate (Lr)."
+  }
+ ],
+ "Okhsl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Okhsl is a real color space."
+  }
+ ],
+ "Okhsv": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Okhsv is a real color space."
+  }
+ ],
  "PAL-M": [
   {
    "outcome": "left: the precision guard flagged it (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.)",
@@ -402,6 +1039,13 @@
    "verdict": "accept",
    "when": "2026-12-18 01:25 UTC",
    "why": "PAL-M is a Brazilian PAL color encoding variant, a real color encoding."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "PAL-M is a real analog TV color encoding system."
   }
  ],
  "PQ (BT.2100)": [
@@ -422,6 +1066,13 @@
    "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
    "verdict": "not asked",
    "when": "2026-12-18 01:25 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 22:58 UTC",
    "why": ""
   }
  ],
@@ -450,6 +1101,22 @@
    "verdict": "accept",
    "when": "2026-12-18 01:25 UTC",
    "why": "Protune is GoPro's log color encoding/profile; real named color encoding."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "GoPro Protune is a real log color encoding."
+  }
+ ],
+ "Quattron": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "reject",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Sharp TV display technology, not a color space."
   }
  ],
  "RLAB": [
@@ -464,6 +1131,63 @@
    "why": "RLAB color appearance model, named perceptual space"
   }
  ],
+ "Rec. 2020 OETF": [
+  {
+   "first_why": "Transfer function, not a color space itself.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Rec. 2020",
+   "outcome": "aliased to Rec. 2020",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "alias",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Rec. 2020 encoded with its OETF; a color.js space variant."
+  }
+ ],
+ "Rec. 2100 HLG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Rec. 2100 HLG is a real HDR color encoding."
+  }
+ ],
+ "Rec. 2100 PQ": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Rec. 2100 PQ is a real HDR color encoding."
+  }
+ ],
+ "Rec. 2100 linear": [
+  {
+   "first_why": "Linear variant of Rec. 2100; unclear if separate.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Rec. 2100",
+   "outcome": "aliased to Rec. 2100",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "alias",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Linear-light encoding variant of Rec. 2100 (BT.2100)"
+  }
+ ],
+ "Rec. 709 OETF": [
+  {
+   "first_why": "Transfer function, not a color space itself.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Rec. 709",
+   "outcome": "aliased to Rec. 709",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "alias",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Rec. 709 encoded with its camera OETF; a variant of Rec. 709"
+  }
+ ],
  "SMPTE ST 428-1": [
   {
    "outcome": "rejected",
@@ -471,6 +1195,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:25 UTC",
    "why": "A transfer function, not a color space."
+  }
+ ],
+ "SWOP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "SWOP is a real CMYK print standard."
   }
  ],
  "UCS": [
@@ -482,6 +1215,71 @@
    "why": "CIE 1960 UCS is a real color space."
   }
  ],
+ "Web colors": [
+  {
+   "first_why": "Named color set mapped to sRGB, not clearly a space.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "reject",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Set of named colors defined in sRGB, not a color space."
+  }
+ ],
+ "X11": [
+  {
+   "first_why": "X11 color names; the answer is ambiguous with the window system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "reject",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Ambiguous with the window system; color names are a list, not a space."
+  }
+ ],
+ "XYB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "XYB is a real color space, used in JPEG XL."
+  }
+ ],
+ "XYZ D50": [
+  {
+   "of": "CIE XYZ",
+   "outcome": "aliased to CIE XYZ",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "alias",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "XYZ with D50 white point is a variant of CIE XYZ."
+  }
+ ],
+ "XYZ absolute D65": [
+  {
+   "first_why": "Absolute XYZ D65 is a color.js variant; unclear if counted separately from XYZ.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "CIE XYZ",
+   "outcome": "aliased to CIE XYZ",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "alias",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Absolute-luminance D65 variant of the CIE XYZ space"
+  }
+ ],
+ "YCCK": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "YCCK is a real JPEG CMYK encoding."
+  }
+ ],
  "YCbCr (Rec. 601)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
@@ -489,6 +1287,43 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:25 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 22:58 UTC",
+   "why": ""
+  }
+ ],
+ "YCoCg-R": [
+  {
+   "of": "YCoCg",
+   "outcome": "aliased to YCoCg",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "alias",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "YCoCg-R is the reversible variant of YCoCg."
+  }
+ ],
+ "YIQ (NTSC)": [
+  {
+   "of": "YIQ",
+   "outcome": "aliased to YIQ",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "alias",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "YIQ is the NTSC color encoding."
+  }
+ ],
+ "YPbPr (MAC)": [
+  {
+   "of": "YPbPr",
+   "outcome": "aliased to YPbPr",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "alias",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Variant label of YPbPr."
   }
  ],
  "ZCAM": [
@@ -517,6 +1352,70 @@
    "verdict": "alias",
    "when": "2026-12-18 01:25 UTC",
    "why": "Log encoding function of ERIMM RGB; a function name, not separate space."
+  }
+ ],
+ "helmgen": [
+  {
+   "first_why": "Obscure Helmlab-related space; unverified.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Helmlab-family generation space, implemented in color.js and coloraide."
+  }
+ ],
+ "helmgenlch": [
+  {
+   "first_why": "Obscure Helmlab-related polar space; unverified.",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "helmgen",
+   "outcome": "left: alias of 'helmgen', which is no tiered answer",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "alias",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Polar LCh form of helmgen."
+  }
+ ],
+ "iCAM06": [
+  {
+   "first_why": "Image appearance model rather than a plain color space.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.)",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Named image color appearance model, same family as CIECAM."
+  }
+ ],
+ "lαβ": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Ruderman's lαβ is a real color space."
+  }
+ ],
+ "oRGB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "oRGB is a real opponent-color space."
+  }
+ ],
+ "opYCC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "opYCC is a real color encoding."
   }
  ],
  "sRGB AP1 scene": [
@@ -556,6 +1455,28 @@
    "verdict": "alias",
    "when": "2026-12-18 01:25 UTC",
    "why": "sRGB curve on Rec. 709 primaries is sRGB"
+  }
+ ],
+ "sRGB linear": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "Linear-light sRGB, a CSS predefined color space."
+  }
+ ],
+ "zcam_jmh": [
+  {
+   "first_why": "ZCAM JMh is a real color appearance model space; naming form uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "ZCAM",
+   "outcome": "aliased to ZCAM",
+   "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
+   "verdict": "alias",
+   "when": "2026-12-22 22:58 UTC",
+   "why": "JMh cylindrical form of the ZCAM appearance model space"
   }
  ]
 }

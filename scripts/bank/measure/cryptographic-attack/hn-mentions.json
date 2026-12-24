@@ -1,10 +1,26 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "Adaptive chosen-ciphertext attack": [
+   "cca2",
+   5
+  ],
+  "Algebraic attack": [
+   "algebraic cryptanalysis",
+   1
+  ],
+  "BIAS": [
+   "bluetooth impersonation attacks",
+   1
+  ],
   "Bleichenbacher's attack": [
    "bleichenbacher's attack",
    1
+  ],
+  "Cache timing attack": [
+   "cache timing attacks",
+   5
   ],
   "Coppersmith's attack": [
    "coppersmith's attack",
@@ -14,9 +30,17 @@
    "drown attack",
    1
   ],
+  "Distinguishing attack": [
+   "distinguishing attack",
+   2
+  ],
   "Dragonblood": [
    "dragonblood",
    1
+  ],
+  "EFAIL": [
+   "efail",
+   10
   ],
   "Fermat's factorization attack": [
    "fermat factorization",
@@ -26,9 +50,41 @@
    "flush+reload",
    2
   ],
+  "General number field sieve": [
+   "gnfs",
+   32
+  ],
+  "GoFetch": [
+   "gofetch",
+   5
+  ],
+  "Herivel tip": [
+   "herivel tip",
+   1
+  ],
   "Hertzbleed": [
    "hertzbleed",
    5
+  ],
+  "Identical-prefix collision attack": [
+   "identical-prefix collision",
+   1
+  ],
+  "Invisible salamanders": [
+   "invisible salamanders",
+   3
+  ],
+  "KyberSlash": [
+   "kyberslash",
+   5
+  ],
+  "LadderLeak": [
+   "ladderleak",
+   1
+  ],
+  "Lattice attack": [
+   "lattice attacks",
+   4
   ],
   "Logjam": [
    "logjam attack",
@@ -54,13 +110,37 @@
    "pohlig-hellman",
    1
   ],
+  "Pohlig–Hellman algorithm": [
+   "pohlig-hellman",
+   1
+  ],
+  "Pollard's p-1 algorithm": [
+   "pollard's p-1",
+   1
+  ],
   "Pollard's rho": [
    "pollard rho",
    10
   ],
+  "Power analysis attack": [
+   "power analysis attacks",
+   2
+  ],
+  "Reflection attack": [
+   "reflection attack",
+   5
+  ],
   "Rowhammer": [
    "rowhammer",
    143
+  ],
+  "SSL stripping": [
+   "sslstrip",
+   2
+  ],
+  "Shor's algorithm": [
+   "shors algorithm",
+   178
   ],
   "Spectre": [
    "spectre attack",
@@ -121,6 +201,14 @@
   "cold boot attack": [
    "cold boot attack",
    17
+  ],
+  "correlation power analysis": [
+   "correlation power analysis",
+   1
+  ],
+  "crib dragging": [
+   "crib-dragging",
+   1
   ],
   "dictionary attack": [
    "dictionary attack",
@@ -201,6 +289,10 @@
   "related-key attack": [
    "related-key attack",
    1
+  ],
+  "replay attack": [
+   "replay attacks",
+   94
   ],
   "second-preimage attack": [
    "second-preimage attack",

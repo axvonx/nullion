@@ -358,5 +358,297 @@
  "bozohttpd": {
   "score": 0.7,
   "confidence": 0.67
+ },
+ "RoadRunner": {
+  "score": 0.76,
+  "confidence": 0.64
+ },
+ "Apache TomEE": {
+  "score": 1.04,
+  "confidence": 0.76
+ },
+ "Grizzly": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "Open Liberty": {
+  "score": 1.27,
+  "confidence": 0.71
+ },
+ "Payara Server": {
+  "score": 0.91,
+  "confidence": 0.76
+ },
+ "Bandit": {
+  "score": 0.81,
+  "confidence": 0.56
+ },
+ "Bjoern": {
+  "score": 1.27,
+  "confidence": 0.34
+ },
+ "ESPAsyncWebServer": {
+  "score": 0.81,
+  "confidence": 0.79
+ },
+ "Ferron": {
+  "score": 0.61,
+  "confidence": 0.68
+ },
+ "FrankenPHP": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "Inets httpd": {
+  "score": 1.3,
+  "confidence": 0.6
+ },
+ "Lotus Domino Go Webserver": {
+  "score": 0.66,
+  "confidence": 0.67
+ },
+ "MochiWeb": {
+  "score": 0.75,
+  "confidence": 0.76
+ },
+ "RomPager": {
+  "score": 0.62,
+  "confidence": 0.69
+ },
+ "Static Web Server": {
+  "score": 1.66,
+  "confidence": 0.48
+ },
+ "Algernon": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "lwIP httpd": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "Caudium": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "Granian": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "JEUS": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "JOnAS": {
+  "score": 1.65,
+  "confidence": 0.49
+ },
+ "Jexus": {
+  "score": 0.83,
+  "confidence": 0.72
+ },
+ "Kore": {
+  "score": 1.45,
+  "confidence": 0.61
+ },
+ "Plexus": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "pshs": {
+  "score": 1.43,
+  "confidence": 0.26
+ },
+ "WebLogic Server": {
+  "score": 1.84,
+  "confidence": 0.55
+ },
+ "WebSphere Application Server": {
+  "score": 1.71,
+  "confidence": 0.6
+ },
+ "WildFly": {
+  "score": 1.49,
+  "confidence": 0.68
+ },
+ "Zope": {
+  "score": 0.81,
+  "confidence": 0.78
+ },
+ "IBM WebSphere Application Server": {
+  "score": 1.48,
+  "confidence": 0.67
+ },
+ "Oracle WebLogic Server": {
+  "score": 1.56,
+  "confidence": 0.64
+ },
+ "Windows httpd": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "Adobe JRun": {
+  "score": 0.68,
+  "confidence": 0.73
+ },
+ "Barracuda Web Server": {
+  "score": 0.69,
+  "confidence": 0.67
+ },
+ "Lotus Domino": {
+  "score": 1.25,
+  "confidence": 0.72
+ },
+ "uhttpd": {
+  "score": 1.39,
+  "confidence": 0.68
+ },
+ "BusyBox httpd": {
+  "score": 1.18,
+  "confidence": 0.68
+ },
+ "GlassFish": {
+  "score": 1.17,
+  "confidence": 0.76
+ },
+ "HFS": {
+  "score": 1.19,
+  "confidence": 0.76
+ },
+ "Helicon Ape": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Navisoft": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "NetDynamics Application Server": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "Netscape Application Server": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "OpenBSD httpd": {
+  "score": 1.39,
+  "confidence": 0.68
+ },
+ "Orion Application Server": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "SAP NetWeaver Application Server": {
+  "score": 1.03,
+  "confidence": 0.73
+ },
+ "IBM WebSphere Application Server Community Edition": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "Twisted Web": {
+  "score": 0.98,
+  "confidence": 0.71
+ },
+ "SAP NetWeaver": {
+  "score": 0.86,
+  "confidence": 0.72
+ },
+ "Virtuoso Universal Server": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "HTTP for VM": {
+  "score": 0.77,
+  "confidence": 0.62
+ },
+ "phttpd": {
+  "score": 0.95,
+  "confidence": 0.75
+ },
+ "Purveyor": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "WN": {
+  "score": 1.34,
+  "confidence": 0.36
+ },
+ "Eclipse Grizzly": {
+  "score": 0.53,
+  "confidence": 0.73
+ },
+ "TivoWeb": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "WWW Interactive Multipurpose Server": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "Webduino": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "Perlbal": {
+  "score": 0.68,
+  "confidence": 0.67
+ },
+ "Mobile Web Server": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "Hunchentoot": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "Merecat": {
+  "score": 1.33,
+  "confidence": 0.5
+ },
+ "Netscape FastTrack Server": {
+  "score": 0.7,
+  "confidence": 0.65
+ },
+ "OmniHTTPd": {
+  "score": 0.76,
+  "confidence": 0.76
+ },
+ "TinyWeb": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "publicfile": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "GN": {
+  "score": 2.8,
+  "confidence": 0.0
+ },
+ "GoServe": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "Kangle": {
+  "score": 0.72,
+  "confidence": 0.66
+ },
+ "OSU DECthreads HTTP server": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "RWS": {
+  "score": 0.99,
+  "confidence": 0.48
+ },
+ "WASD": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "TclHttpd": {
+  "score": 0.36,
+  "confidence": 0.84
  }
 }

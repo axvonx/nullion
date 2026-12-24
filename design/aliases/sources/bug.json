@@ -2316,6 +2316,13 @@
    "redirect": false,
    "to": "SAS"
   },
+  "SIOF": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "SQL inject": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -2728,6 +2735,13 @@
    "redirect": false,
    "to": "Arithmetic underflow"
   },
+  "byte order bug": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "code injection vulnerability": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -2773,6 +2787,13 @@
    "redirect": true,
    "to": "Division by zero"
   },
+  "dogpile effect": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "dot-dot-slash": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -2810,6 +2831,13 @@
    "redirect": false,
    "to": null
   },
+  "implicit fallthrough": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "insecure deserialization": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -2831,9 +2859,23 @@
    "redirect": false,
    "to": null
   },
+  "memory reordering bug": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "missed wakeup": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "missing memory fence": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -2875,6 +2917,13 @@
    "redirect": false,
    "to": null
   },
+  "software aging": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Software aging"
+  },
   "software decay": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -2908,6 +2957,13 @@
    "redirect": true,
    "to": "Stack buffer overflow"
   },
+  "static initialization order problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "terminal escape injection": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -2921,6 +2977,13 @@
    "rcats": [],
    "redirect": false,
    "to": "Typographical error"
+  },
+  "unaligned access": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "unhandled exception": {
    "disambiguation": false,

@@ -1,14 +1,46 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "CSScomb": [
+   "csscomb",
+   1
+  ],
+  "GNATformat": [
+   "gnatformat",
+   1
+  ],
   "GNU indent": [
    "gnu indent",
+   4
+  ],
+  "HTML Tidy": [
+   "html tidy",
    4
   ],
   "JuliaFormatter": [
    "juliaformatter",
    2
+  ],
+  "OpenTofu fmt": [
+   "tofu fmt",
+   2
+  ],
+  "Pretty Diff": [
+   "prettydiff",
+   2
+  ],
+  "Ruff": [
+   "ruff format",
+   20
+  ],
+  "SuperHTML": [
+   "superhtml",
+   2
+  ],
+  "add-trailing-comma": [
+   "add-trailing-comma",
+   1
   ],
   "astyle": [
    "artistic style",
@@ -34,9 +66,21 @@
    "cljfmt",
    4
   ],
+  "conform.nvim": [
+   "conform.nvim",
+   1
+  ],
   "csharpier": [
    "csharpier",
    11
+  ],
+  "dart format": [
+   "dart format",
+   2
+  ],
+  "deno fmt": [
+   "deno fmt",
+   6
   ],
   "djlint": [
    "djlint",
@@ -78,13 +122,29 @@
    "golines",
    2
   ],
+  "hongdown": [
+   "hongdown",
+   3
+  ],
   "hurlfmt": [
    "hurlfmt",
    1
   ],
+  "isort": [
+   "isort",
+   17
+  ],
   "jq": [
    "using jq",
    31
+  ],
+  "jqfmt": [
+   "jqfmt",
+   6
+  ],
+  "jsonpp": [
+   "jsonpp",
+   1
   ],
   "kdlfmt": [
    "kdlfmt",
@@ -105,6 +165,10 @@
   "luafmt": [
    "luafmt",
    1
+  ],
+  "mbake": [
+   "mbake",
+   2
   ],
   "mdformat": [
    "mdformat",
@@ -134,12 +198,24 @@
    "perltidy",
    4
   ],
+  "pgindent": [
+   "pgindent",
+   1
+  ],
   "php-cs-fixer": [
    "php-cs-fixer",
    2
   ],
+  "phpcbf": [
+   "phpcbf",
+   2
+  ],
   "pretty-php": [
    "pretty-php",
+   1
+  ],
+  "reorder-python-imports": [
+   "reorder-python-imports",
    1
   ],
   "rubyfmt": [
@@ -178,6 +254,10 @@
    "taplo",
    2
   ],
+  "terraform fmt": [
+   "terraform fmt",
+   1
+  ],
   "treefmt": [
    "treefmt",
    6
@@ -185,6 +265,10 @@
   "uncrustify": [
    "uncrustify",
    1
+  ],
+  "xmllint": [
+   "xmllint",
+   5
   ],
   "yamlfmt": [
    "yamlfmt",

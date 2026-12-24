@@ -346,5 +346,321 @@
  "Internet checksum": {
   "score": 2.5,
   "confidence": 0.52
+ },
+ "MetroHash128_1": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "MetroHash128_2": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "MetroHash64": {
+  "score": 0.99,
+  "confidence": 0.71
+ },
+ "xxHash32": {
+  "score": 1.75,
+  "confidence": 0.55
+ },
+ "xxHash64": {
+  "score": 1.94,
+  "confidence": 0.48
+ },
+ "XXH128": {
+  "score": 1.65,
+  "confidence": 0.58
+ },
+ "Crap8": {
+  "score": 1.09,
+  "confidence": 0.48
+ },
+ "GoodOAAT": {
+  "score": 0.86,
+  "confidence": 0.55
+ },
+ "MUM/mir": {
+  "score": 1.22,
+  "confidence": 0.38
+ },
+ "JSHash": {
+  "score": 1.04,
+  "confidence": 0.68
+ },
+ "X17": {
+  "score": 0.88,
+  "confidence": 0.58
+ },
+ "FastestHash": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "FNV1A_Pippip_Yurii": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "FNV1A_Totenschiff": {
+  "score": 0.35,
+  "confidence": 0.85
+ },
+ "PMPML_32": {
+  "score": 0.85,
+  "confidence": 0.56
+ },
+ "PMPML_64": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "Nilsimsa": {
+  "score": 0.95,
+  "confidence": 0.54
+ },
+ "UUHash": {
+  "score": 1.28,
+  "confidence": 0.6
+ },
+ "mirhashstrict32low": {
+  "score": 0.19,
+  "confidence": 0.93
+ },
+ "pair multiply-shift": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "MuseAir": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "Rupasov hash": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ "TEA hash": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "aeshash": {
+  "score": 0.64,
+  "confidence": 0.67
+ },
+ "dx_hack_hash": {
+  "score": 0.5,
+  "confidence": 0.77
+ },
+ "foldhash": {
+  "score": 1.29,
+  "confidence": 0.69
+ },
+ "half-MD4": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "ntHash": {
+  "score": 1.08,
+  "confidence": 0.46
+ },
+ "r5 hash": {
+  "score": 1.01,
+  "confidence": 0.48
+ },
+ "Jenkins One-at-a-Time": {
+  "score": 1.98,
+  "confidence": 0.6
+ },
+ "MurmurHash2A": {
+  "score": 1.77,
+  "confidence": 0.54
+ },
+ "MurmurHash3_x86_32": {
+  "score": 2.03,
+  "confidence": 0.61
+ },
+ "MurmurHash3_x86_128": {
+  "score": 1.87,
+  "confidence": 0.52
+ },
+ "MurmurHash3_x64_128": {
+  "score": 1.96,
+  "confidence": 0.48
+ },
+ "BKDR hash": {
+  "score": 1.4,
+  "confidence": 0.69
+ },
+ "CRC-16-CCITT": {
+  "score": 2.62,
+  "confidence": 0.62
+ },
+ "loselose": {
+  "score": 1.86,
+  "confidence": 0.4
+ },
+ "CRC-16/ARC": {
+  "score": 1.61,
+  "confidence": 0.59
+ },
+ "CRC-16/MODBUS": {
+  "score": 1.87,
+  "confidence": 0.51
+ },
+ "CRC-16/XMODEM": {
+  "score": 1.97,
+  "confidence": 0.48
+ },
+ "Fletcher-2": {
+  "score": 0.97,
+  "confidence": 0.73
+ },
+ "jhash": {
+  "score": 1.0,
+  "confidence": 0.63
+ },
+ "FarmHash128": {
+  "score": 1.35,
+  "confidence": 0.68
+ },
+ "FarmHash32": {
+  "score": 1.37,
+  "confidence": 0.66
+ },
+ "FarmHash64": {
+  "score": 1.47,
+  "confidence": 0.64
+ },
+ "HighwayHash64": {
+  "score": 0.79,
+  "confidence": 0.72
+ },
+ "multiply-shift": {
+  "score": 0.9,
+  "confidence": 0.68
+ },
+ "MurmurOAAT": {
+  "score": 1.6,
+  "confidence": 0.58
+ },
+ "CRC-64-ECMA": {
+  "score": 1.0,
+  "confidence": 0.72
+ },
+ "Fletcher-64": {
+  "score": 0.95,
+  "confidence": 0.72
+ },
+ "AP hash": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "CRC-15/CAN": {
+  "score": 0.88,
+  "confidence": 0.59
+ },
+ "CRC-16/KERMIT": {
+  "score": 1.35,
+  "confidence": 0.64
+ },
+ "CRC-32/BZIP2": {
+  "score": 2.73,
+  "confidence": 0.4
+ },
+ "CRC-32/MPEG-2": {
+  "score": 2.85,
+  "confidence": 0.47
+ },
+ "CRC-64/ISO": {
+  "score": 1.4,
+  "confidence": 0.62
+ },
+ "CRC-64/XZ": {
+  "score": 1.47,
+  "confidence": 0.6
+ },
+ "CRC-8/MAXIM-DOW": {
+  "score": 1.25,
+  "confidence": 0.66
+ },
+ "CRC-T10DIF": {
+  "score": 1.42,
+  "confidence": 0.55
+ },
+ "ChibiHash": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "DEK hash": {
+  "score": 1.06,
+  "confidence": 0.63
+ },
+ "GNU hash": {
+  "score": 0.92,
+  "confidence": 0.53
+ },
+ "Gear hash": {
+  "score": 0.58,
+  "confidence": 0.68
+ },
+ "LowLevelHash": {
+  "score": 0.5,
+  "confidence": 0.77
+ },
+ "QuickXorHash": {
+  "score": 1.11,
+  "confidence": 0.7
+ },
+ "RS hash": {
+  "score": 1.33,
+  "confidence": 0.66
+ },
+ "Rollsum": {
+  "score": 1.12,
+  "confidence": 0.71
+ },
+ "rsync rolling checksum": {
+  "score": 1.34,
+  "confidence": 0.68
+ },
+ "CRC-32K": {
+  "score": 2.36,
+  "confidence": 0.4
+ },
+ "CityHash128": {
+  "score": 1.71,
+  "confidence": 0.59
+ },
+ "CityHash32": {
+  "score": 1.49,
+  "confidence": 0.62
+ },
+ "CityHash64": {
+  "score": 1.67,
+  "confidence": 0.6
+ },
+ "CityHashCrc128": {
+  "score": 1.09,
+  "confidence": 0.68
+ },
+ "Lookup2": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "Marvin32": {
+  "score": 0.73,
+  "confidence": 0.65
+ },
+ "OSDB hash": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "MetroHash64_1": {
+  "score": 0.72,
+  "confidence": 0.66
+ },
+ "MetroHash64_2": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "MetroHash128": {
+  "score": 0.96,
+  "confidence": 0.68
  }
 }

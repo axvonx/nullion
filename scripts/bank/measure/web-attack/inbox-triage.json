@@ -1,4 +1,13 @@
 {
+ "0.CL request smuggling": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "0.CL request smuggling is a named PortSwigger desync variant."
+  }
+ ],
  "ALPACA": [
   {
    "outcome": "accepted",
@@ -6,6 +15,27 @@
    "verdict": "accept",
    "when": "2026-12-22 06:08 UTC",
    "why": "ALPACA: cross-protocol TLS attack on web servers, named in paper (2021)."
+  }
+ ],
+ "Access token injection": [
+  {
+   "first_why": "Real in OAuth/OIDC contexts but name varies; not clearly a standard named attack.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.)",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "RFC 9700 OAuth security BCP names access token injection as an attack."
+  }
+ ],
+ "Account pre-hijacking": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "Named in academic paper and Wikipedia; account takeover technique on web services."
   }
  ],
  "Account takeover": [
@@ -20,6 +50,45 @@
    "why": "Outcome of many attacks, not itself a web attack technique."
   }
  ],
+ "Authorization code injection": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "OAuth authorization code injection is named in the OAuth security BCP (RFC 9700)."
+  }
+ ],
+ "Blind request tunnelling": [
+  {
+   "first_why": "Blind request tunnelling is a PortSwigger section heading, a sub-technique of HTTP/2 request tunnelling.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "PortSwigger-named variant of HTTP/2 request tunnelling."
+  }
+ ],
+ "Broken Object Level Authorization (BOLA)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "BOLA is an OWASP API Top 10 named attack class."
+  }
+ ],
+ "Browser-powered request smuggling": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "Browser-powered request smuggling is a named attack class from PortSwigger research."
+  }
+ ],
  "Business logic attack": [
   {
    "first_why": "Broad category (OWASP business logic abuse); not a specific named attack.",
@@ -30,6 +99,55 @@
    "verdict": "accept",
    "when": "2026-12-22 06:08 UTC",
    "why": "PortSwigger and OWASP name business logic attacks as a web attack class."
+  }
+ ],
+ "Bypassing client authentication": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "Section heading describing a smuggling use, not a named attack."
+  }
+ ],
+ "Bypassing front-end security controls": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "Section heading describing a smuggling use, not a named attack."
+  }
+ ],
+ "CAPTCHA defeat": [
+  {
+   "first_why": "CAPTCHA bypass is real but generic descriptive name, not a distinct named attack.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "OWASP Automated Threat OAT-009 CAPTCHA Defeat against web applications."
+  }
+ ],
+ "CL.0": [
+  {
+   "of": "CL.0 request smuggling",
+   "outcome": "left: alias of 'CL.0 request smuggling', which is no tiered answer",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "Same attack as CL.0 request smuggling, testing heading."
+  }
+ ],
+ "CL.0 request smuggling": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "CL.0 request smuggling is a named smuggling variant."
   }
  ],
  "CL.TE request smuggling": [
@@ -54,6 +172,79 @@
    "why": "Named variant of cache poisoning from PortSwigger research; named variants are in scope."
   }
  ],
+ "Cache probing": [
+  {
+   "first_why": "Cache probing is a named browser history sniffing technique; borderline.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "Browser cache timing/history-sniffing technique; XS-Leaks wiki names cache probing."
+  }
+ ],
+ "Capturing other users' requests": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "Section heading describing a smuggling use, not a named attack."
+  }
+ ],
+ "Card cracking": [
+  {
+   "first_why": "Card cracking is a known carding fraud technique; web-specific naming is uncertain.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "OWASP Automated Threat OAT-010 Card Cracking."
+  }
+ ],
+ "Carding": [
+  {
+   "first_why": "Carding is fraud using stolen cards; web attack status is borderline.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "OWASP Automated Threat OAT-001 Carding; fibre namesake article irrelevant."
+  }
+ ],
+ "Client-side cache poisoning": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "Client-side cache poisoning is a named desync-based attack."
+  }
+ ],
+ "Client-side cache poisoning with a redirect": [
+  {
+   "of": "Client-side cache poisoning",
+   "outcome": "left: alias of 'Client-side cache poisoning', which is no tiered answer",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "Variant of client-side cache poisoning using a redirect."
+  }
+ ],
+ "Client-side pause-based desync": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "Client-side pause-based desync is a named attack variant."
+  }
+ ],
  "Client-side prototype pollution": [
   {
    "outcome": "accepted",
@@ -72,6 +263,81 @@
    "why": "Cookie bombing is a known cookie-based DoS/attack technique on web apps."
   }
  ],
+ "Cookie jar overflow": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "Cookie jar overflow is a named cookie attack."
+  }
+ ],
+ "Cookie sandwich": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "Cookie sandwich is a named cookie-parsing technique from PortSwigger research."
+  }
+ ],
+ "Cookiejacking": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "Cookiejacking is a named IE cookie theft attack by Rosario Valotta."
+  }
+ ],
+ "Covert redirect": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "Covert redirect is a named OAuth/OpenID open-redirect attack."
+  }
+ ],
+ "Credential cracking": [
+  {
+   "first_why": "Generic brute force on logins; likely out as generic attack.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "OWASP Automated Threat OAT-007 Credential Cracking against web logins."
+  }
+ ],
+ "Cross-site flashing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "Cross-site flashing is a named Flash-based web attack in OWASP."
+  }
+ ],
+ "Cross-site timing attack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "Cross-site timing attack is named in academic web security papers."
+  }
+ ],
+ "Cross-zone scripting": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "Cross-zone scripting is a named attack on browser security zones."
+  }
+ ],
  "DROWN": [
   {
    "outcome": "accepted",
@@ -79,6 +345,27 @@
    "verdict": "accept",
    "when": "2026-12-22 06:08 UTC",
    "why": "DROWN: cross-protocol SSLv2 attack decrypting TLS web traffic."
+  }
+ ],
+ "Denial of inventory": [
+  {
+   "first_why": "Denial of inventory is a known OWASP automated threat, borderline name.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "OWASP Automated Threat OAT-021 Denial of Inventory."
+  }
+ ],
+ "Double-clickjacking": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "DoubleClickjacking is a named clickjacking variant from 2025."
   }
  ],
  "Downgrade attack": [
@@ -91,6 +378,18 @@
    "verdict": "reject",
    "when": "2026-12-18 02:03 UTC",
    "why": "Generic protocol attack (TLS, SSH, Bluetooth); not web-specific, like man-in-the-middle"
+  }
+ ],
+ "Drag-and-drop jacking": [
+  {
+   "first_why": "Drag-and-drop jacking is a clickjacking variant; name usage uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "Named clickjacking variant using drag-and-drop to extract data cross-origin."
   }
  ],
  "Expression language injection": [
@@ -123,6 +422,15 @@
    "why": "Unrestricted file upload is OWASP and CWE-434; this is how players name it."
   }
  ],
+ "Filejacking": [
+  {
+   "outcome": "left: the precision guard flagged it (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "Filejacking is a named clickjacking-style browser file theft attack."
+  }
+ ],
  "Form grabbing": [
   {
    "outcome": "rejected",
@@ -130,6 +438,33 @@
    "verdict": "reject",
    "when": "2026-12-18 02:03 UTC",
    "why": "Form grabbing is a malware technique for stealing form data, not a web attack class."
+  }
+ ],
+ "Frame counting": [
+  {
+   "outcome": "left: the precision guard flagged it (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.)",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "Frame counting is a named XS-Leaks technique."
+  }
+ ],
+ "H2.CL request smuggling": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "H2.CL is a named HTTP/2 request smuggling variant from PortSwigger."
+  }
+ ],
+ "H2.TE request smuggling": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "H2.TE is a named HTTP/2 request smuggling variant from PortSwigger."
   }
  ],
  "HEIST": [
@@ -162,6 +497,84 @@
    "verdict": "alias",
    "when": "2026-12-22 06:08 UTC",
    "why": "Request splitting is a variant of HTTP splitting/smuggling; ambiguous."
+  }
+ ],
+ "HTTP request tunnelling": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "HTTP request tunnelling is named on PortSwigger's request smuggling page."
+  }
+ ],
+ "HTTP response smuggling": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "HTTP response smuggling is a named attack variant; also response queue poisoning."
+  }
+ ],
+ "HTTP verb tampering": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "HTTP verb tampering is an OWASP-named attack."
+  }
+ ],
+ "HTTP/2 CONTINUATION flood": [
+  {
+   "first_why": "CONTINUATION flood is a named HTTP/2 DoS but arguably a single bug class.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "Named HTTP/2 attack class (2024) affecting many server implementations."
+  }
+ ],
+ "HTTP/2 downgrading": [
+  {
+   "first_why": "HTTP/2 downgrading is an enabling mechanism rather than an attack, though often called HTTP/2 downgrade smuggling.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "Proxy translation mechanism enabling smuggling, not itself an attack."
+  }
+ ],
+ "HTTP/2 request splitting": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "HTTP/2 request splitting is a named PortSwigger attack variant."
+  }
+ ],
+ "HTTP/2 request tunnelling": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "HTTP/2 request tunnelling is a named attack variant."
+  }
+ ],
+ "Hash flooding": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "Hash flooding (HashDoS) is a named web application denial-of-service attack."
   }
  ],
  "JSON CSRF": [
@@ -202,6 +615,25 @@
    "why": "Lucky Thirteen: TLS CBC padding timing attack on TLS web traffic."
   }
  ],
+ "Non-blind request tunnelling using HEAD requests": [
+  {
+   "of": "HTTP/2 request tunnelling",
+   "outcome": "left: alias of 'HTTP/2 request tunnelling', which is no tiered answer",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "Technique for non-blind request tunnelling, a tunnelling variant."
+  }
+ ],
+ "OAuth mix-up attack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "OAuth IdP mix-up attack is named in the OAuth security BCP."
+  }
+ ],
  "Out-of-band SQL injection": [
   {
    "outcome": "accepted",
@@ -211,6 +643,24 @@
    "why": "Out-of-band SQL injection is a named variant of SQL injection."
   }
  ],
+ "PKCE downgrade attack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "PKCE downgrade attack is named in OAuth security literature."
+  }
+ ],
+ "Pass-the-cookie": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "Pass-the-cookie is a named session cookie theft attack."
+  }
+ ],
  "Password reset poisoning": [
   {
    "outcome": "accepted",
@@ -218,6 +668,36 @@
    "verdict": "accept",
    "when": "2026-12-22 06:08 UTC",
    "why": "Password reset poisoning is a PortSwigger-named host header attack."
+  }
+ ],
+ "Pause-based CL.0 desync": [
+  {
+   "first_why": "Pause-based CL.0 desync is a variant, possibly an alias of pause-based desync attacks.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "Pause-based desync is a PortSwigger-named request smuggling variant."
+  }
+ ],
+ "Pause-based desync": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "Pause-based desync is a named request smuggling technique from PortSwigger research."
+  }
+ ],
+ "Pause-based desync attacks": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "Pause-based desync attacks is a named attack class from PortSwigger research."
   }
  ],
  "Pharming": [
@@ -240,6 +720,24 @@
    "verdict": "alias",
    "when": "2026-12-22 06:08 UTC",
    "why": "Python-specific variant of insecure deserialization."
+  }
+ ],
+ "R.U.D.Y.": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "R.U.D.Y. is a named slow HTTP POST denial-of-service attack."
+  }
+ ],
+ "ROBOT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "ROBOT is a named Bleichenbacher attack on TLS used by web servers."
   }
  ],
  "Raccoon attack": [
@@ -272,6 +770,24 @@
    "why": "Reflected File Download is a named web attack (Oren Hafif, 2014)."
   }
  ],
+ "Relative Path Overwrite": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "Relative Path Overwrite (RPO) is a known named web attack technique."
+  }
+ ],
+ "Rosetta Flash": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "Rosetta Flash is a named attack abusing JSONP callbacks to run Flash."
+  }
+ ],
  "SOAP injection": [
   {
    "outcome": "accepted",
@@ -281,6 +797,15 @@
    "why": "SOAP injection is an OWASP-named injection against web services."
   }
  ],
+ "Scalping": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "Scalping is ticket resale, not a web attack name."
+  }
+ ],
  "Script gadget attack": [
   {
    "outcome": "accepted",
@@ -288,6 +813,28 @@
    "verdict": "accept",
    "when": "2026-12-22 06:08 UTC",
    "why": "Script gadgets: named XSS/CSP bypass technique from research paper (Lekies 2017)."
+  }
+ ],
+ "Scroll-to-text fragment leak": [
+  {
+   "first_why": "Scroll-to-text fragment leak is an XS-Leak-style technique, but not an established name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "XS-Leaks wiki documents the Scroll-to-Text Fragment leak technique."
+  }
+ ],
+ "Server-side pause-based desync": [
+  {
+   "of": "Pause-based desync attacks",
+   "outcome": "left: alias of 'Pause-based desync attacks', which is no tiered answer",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "Server-side variant of pause-based desync."
   }
  ],
  "Server-side prototype pollution": [
@@ -311,6 +858,51 @@
    "why": "Generic replay attack; the name is unclear and not an established web term."
   }
  ],
+ "Sidejacking": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "Sidejacking is a named session hijacking variant using sniffed cookies."
+  }
+ ],
+ "Single-packet attack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "Single-packet attack is a named race condition technique from PortSwigger."
+  }
+ ],
+ "Slow read attack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "Slow read is a named HTTP DoS attack on web servers."
+  }
+ ],
+ "TE.CL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "TE.CL is a named request smuggling variant."
+  }
+ ],
+ "TE.TE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "TE.TE is a named request smuggling variant."
+  }
+ ],
  "TIME attack": [
   {
    "outcome": "accepted",
@@ -318,6 +910,15 @@
    "verdict": "accept",
    "when": "2026-12-22 06:08 UTC",
    "why": "TIME attack: timing-based compression side channel on TLS, like CRIME/BREACH."
+  }
+ ],
+ "Triple Handshake attack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "Triple Handshake attack is a named TLS attack."
   }
  ],
  "Unkeyed header poisoning": [
@@ -342,6 +943,24 @@
    "why": "Targets users via compromised sites; a campaign tactic, not a web-specific attack class."
   }
  ],
+ "Web LLM attacks": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "LLM attacks are not web protocol attacks; mis-scraped from nav link."
+  }
+ ],
+ "Web cache entanglement": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "Web cache entanglement is a named cache attack from PortSwigger research."
+  }
+ ],
  "Website defacement": [
   {
    "outcome": "accepted",
@@ -349,6 +968,15 @@
    "verdict": "accept",
    "when": "2026-12-18 02:03 UTC",
    "why": "Website defacement is a named attack on websites, widely recognised."
+  }
+ ],
+ "XML signature wrapping": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:18 UTC",
+   "why": "XML signature wrapping is a named attack on XML and SAML signatures."
   }
  ],
  "XQuery injection": [

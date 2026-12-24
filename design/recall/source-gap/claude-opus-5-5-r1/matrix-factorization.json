@@ -1,0 +1,435 @@
+{
+ "cid": "matrix-factorization",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Randomized and hierarchical low-rank factorizations",
+   "why": "sklearn and mlpack ship only a few classic low-rank methods, and the Wikipedia categories hold few articles on the newer sketching and rank-structured (H-matrix) factorizations, so recent and fast-solver forms go unlisted.",
+   "answers": [
+    {
+     "name": "CUR decomposition",
+     "aliases": [
+      "CUR matrix approximation",
+      "CUR factorization"
+     ]
+    },
+    {
+     "name": "interpolative decomposition",
+     "aliases": [
+      "ID",
+      "matrix interpolative decomposition"
+     ]
+    },
+    {
+     "name": "randomized SVD",
+     "aliases": [
+      "randomised SVD",
+      "randomized singular value decomposition",
+      "RSVD"
+     ]
+    },
+    {
+     "name": "Nyström approximation",
+     "aliases": [
+      "Nystrom approximation",
+      "Nyström method"
+     ]
+    },
+    {
+     "name": "skeleton decomposition",
+     "aliases": [
+      "pseudo-skeleton decomposition",
+      "cross approximation"
+     ]
+    },
+    {
+     "name": "adaptive cross approximation",
+     "aliases": [
+      "ACA"
+     ]
+    },
+    {
+     "name": "hierarchically semiseparable factorization",
+     "aliases": [
+      "HSS",
+      "HSS factorization",
+      "hierarchically semiseparable matrix"
+     ]
+    },
+    {
+     "name": "HODLR factorization",
+     "aliases": [
+      "HODLR",
+      "hierarchically off-diagonal low-rank"
+     ]
+    },
+    {
+     "name": "butterfly factorization",
+     "aliases": [
+      "butterfly decomposition"
+     ]
+    },
+    {
+     "name": "Monarch factorization",
+     "aliases": [
+      "Monarch matrices"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Matrix_decomposition",
+     "path": "",
+     "why": "survey page with sections on CUR, interpolative and low-rank forms"
+    },
+    {
+     "kind": "github",
+     "ref": "scipy/scipy",
+     "path": "scipy/linalg/interpolative.py",
+     "why": "interpolative decomposition and randomized SVD routines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Hierarchical_matrix",
+     "path": "",
+     "why": "H-matrix, HODLR, HSS and cross approximation"
+    }
+   ]
+  },
+  {
+   "kind": "Named recommender-system matrix factorizations",
+   "why": "sklearn has no collaborative filtering, and mlpack's cf module covers only a few SVD and ALS variants, so the named methods from the recommender literature and libraries are missing.",
+   "answers": [
+    {
+     "name": "implicit alternating least squares",
+     "aliases": [
+      "implicit ALS",
+      "iALS",
+      "weighted ALS",
+      "WALS"
+     ]
+    },
+    {
+     "name": "Bayesian probabilistic matrix factorization",
+     "aliases": [
+      "BPMF"
+     ]
+    },
+    {
+     "name": "timeSVD++",
+     "aliases": [
+      "time SVD++",
+      "timeSVDpp"
+     ]
+    },
+    {
+     "name": "biased matrix factorization",
+     "aliases": [
+      "biased MF",
+      "biased SVD"
+     ]
+    },
+    {
+     "name": "logistic matrix factorization",
+     "aliases": [
+      "logistic MF",
+      "LMF"
+     ]
+    },
+    {
+     "name": "weighted matrix factorization",
+     "aliases": [
+      "WMF",
+      "weighted low-rank approximation"
+     ]
+    },
+    {
+     "name": "maximum-margin matrix factorization",
+     "aliases": [
+      "MMMF",
+      "maximum margin matrix factorization"
+     ]
+    },
+    {
+     "name": "collective matrix factorization",
+     "aliases": [
+      "CMF"
+     ]
+    },
+    {
+     "name": "PureSVD",
+     "aliases": [
+      "Pure SVD"
+     ]
+    },
+    {
+     "name": "Bayesian personalized ranking matrix factorization",
+     "aliases": [
+      "BPR-MF",
+      "BPR matrix factorization"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "benfred/implicit",
+     "path": "implicit",
+     "why": "implicit ALS, BPR and logistic MF modules"
+    },
+    {
+     "kind": "github",
+     "ref": "NicolasHug/Surprise",
+     "path": "surprise/prediction_algorithms",
+     "why": "SVD, SVD++ and NMF recommender algorithms"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Matrix_factorization_(recommender_systems)",
+     "path": "",
+     "why": "lists Funk MF, SVD++, asymmetric SVD, hybrid MF and other variants"
+    }
+   ]
+  },
+  {
+   "kind": "Incomplete and sparse direct factorizations",
+   "why": "The sources are dense ML libraries and abstract-theory categories, so the preconditioner and sparse-solver factorizations of numerical PDE work go unlisted.",
+   "answers": [
+    {
+     "name": "incomplete LU factorization",
+     "aliases": [
+      "ILU",
+      "incomplete LU",
+      "ILU(0)",
+      "ILU(k)"
+     ]
+    },
+    {
+     "name": "incomplete Cholesky factorization",
+     "aliases": [
+      "IC",
+      "incomplete Cholesky",
+      "IC(0)"
+     ]
+    },
+    {
+     "name": "ILUT",
+     "aliases": [
+      "threshold ILU",
+      "incomplete LU with threshold"
+     ]
+    },
+    {
+     "name": "modified incomplete Cholesky",
+     "aliases": [
+      "MIC",
+      "MIC(0)"
+     ]
+    },
+    {
+     "name": "multifrontal factorization",
+     "aliases": [
+      "multifrontal method",
+      "multifrontal LU"
+     ]
+    },
+    {
+     "name": "supernodal Cholesky factorization",
+     "aliases": [
+      "supernodal Cholesky",
+      "supernodal factorization"
+     ]
+    },
+    {
+     "name": "factorized sparse approximate inverse",
+     "aliases": [
+      "FSAI"
+     ]
+    },
+    {
+     "name": "modified Cholesky factorization",
+     "aliases": [
+      "modified Cholesky"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Numerical linear algebra",
+     "path": "",
+     "why": "holds incomplete LU and Cholesky articles"
+    },
+    {
+     "kind": "github",
+     "ref": "scipy/scipy",
+     "path": "scipy/sparse/linalg/_dsolve",
+     "why": "splu and spilu sparse LU and ILU"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Incomplete_LU_factorization",
+     "path": "",
+     "why": "ILU(0), ILU(k) and ILUT variants"
+    }
+   ]
+  },
+  {
+   "kind": "LAPACK-level orthogonal and pencil forms",
+   "why": "These forms are named in LAPACK and numerical-analysis texts rather than ML libraries or category pages, which list only the headline decompositions.",
+   "answers": [
+    {
+     "name": "QZ decomposition",
+     "aliases": [
+      "generalized Schur decomposition",
+      "QZ factorization"
+     ]
+    },
+    {
+     "name": "LQ decomposition",
+     "aliases": [
+      "LQ factorization"
+     ]
+    },
+    {
+     "name": "complete orthogonal decomposition",
+     "aliases": [
+      "COD"
+     ]
+    },
+    {
+     "name": "URV decomposition",
+     "aliases": [
+      "URV factorization"
+     ]
+    },
+    {
+     "name": "ULV decomposition",
+     "aliases": [
+      "ULV factorization"
+     ]
+    },
+    {
+     "name": "UTV decomposition",
+     "aliases": [
+      "UTV factorization"
+     ]
+    },
+    {
+     "name": "Aasen's factorization",
+     "aliases": [
+      "Aasen decomposition",
+      "LTLT factorization",
+      "LTLᵀ"
+     ]
+    },
+    {
+     "name": "real Schur decomposition",
+     "aliases": [
+      "real Schur form",
+      "quasi-triangular Schur form"
+     ]
+    },
+    {
+     "name": "generalized QR factorization",
+     "aliases": [
+      "GQR"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "scipy/scipy",
+     "path": "scipy/linalg",
+     "why": "_decomp_qz, _decomp_ldl, _decomp_cossin and related modules"
+    },
+    {
+     "kind": "github",
+     "ref": "Reference-LAPACK/lapack",
+     "path": "SRC",
+     "why": "driver routines name each factorization (gelqf, tzrzf, sytrf_aa, gghrd)"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Matrix_decomposition",
+     "path": "",
+     "why": "sections on QZ and other generalized forms"
+    }
+   ]
+  },
+  {
+   "kind": "Algebraic and symplectic canonical forms",
+   "why": "The sources are numerical libraries, and the categories they draw from miss the integer-ring, field and symplectic normal forms from algebra and physics.",
+   "answers": [
+    {
+     "name": "Smith normal form",
+     "aliases": [
+      "Smith decomposition"
+     ]
+    },
+    {
+     "name": "Hermite normal form",
+     "aliases": [
+      "HNF"
+     ]
+    },
+    {
+     "name": "Frobenius normal form",
+     "aliases": [
+      "rational canonical form"
+     ]
+    },
+    {
+     "name": "Jordan–Chevalley decomposition",
+     "aliases": [
+      "Jordan-Chevalley decomposition",
+      "SN decomposition"
+     ]
+    },
+    {
+     "name": "Weyr canonical form",
+     "aliases": [
+      "Weyr form"
+     ]
+    },
+    {
+     "name": "Sinkhorn normal form",
+     "aliases": [
+      "Sinkhorn decomposition"
+     ]
+    },
+    {
+     "name": "Williamson normal form",
+     "aliases": [
+      "Williamson's theorem",
+      "Williamson decomposition"
+     ]
+    },
+    {
+     "name": "Bloch–Messiah decomposition",
+     "aliases": [
+      "Bloch-Messiah decomposition",
+      "Euler decomposition"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Matrix normal forms",
+     "path": "",
+     "why": "enumerates the canonical and normal forms"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Matrix_decomposition",
+     "path": "",
+     "why": "sections on Smith, Sinkhorn and Jordan-Chevalley forms"
+    }
+   ]
+  }
+ ]
+}

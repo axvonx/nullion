@@ -1,0 +1,676 @@
+{
+ "cid": "state-management-library",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Flutter and Dart state management packages",
+   "why": "The sources are React, Vue and JavaScript awesome lists, so Dart packages published on pub.dev never appear.",
+   "answers": [
+    {
+     "name": "Riverpod",
+     "aliases": [
+      "flutter_riverpod",
+      "hooks_riverpod"
+     ]
+    },
+    {
+     "name": "Bloc",
+     "aliases": [
+      "flutter_bloc",
+      "BLoC",
+      "Cubit"
+     ]
+    },
+    {
+     "name": "Provider",
+     "aliases": [
+      "Flutter Provider",
+      "provider package"
+     ]
+    },
+    {
+     "name": "GetX",
+     "aliases": [
+      "get",
+      "Get"
+     ]
+    },
+    {
+     "name": "MobX.dart",
+     "aliases": [
+      "flutter_mobx",
+      "mobx dart"
+     ]
+    },
+    {
+     "name": "flutter_redux",
+     "aliases": [
+      "redux.dart",
+      "Flutter Redux"
+     ]
+    },
+    {
+     "name": "Fish Redux",
+     "aliases": [
+      "fish-redux",
+      "fish_redux"
+     ]
+    },
+    {
+     "name": "states_rebuilder",
+     "aliases": [
+      "states rebuilder"
+     ]
+    },
+    {
+     "name": "Scoped Model",
+     "aliases": [
+      "scoped_model"
+     ]
+    },
+    {
+     "name": "signals.dart",
+     "aliases": [
+      "signals_flutter",
+      "Dart Signals"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Solido/awesome-flutter",
+     "path": "README.md",
+     "why": "has a state management section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://api.github.com/search/repositories?q=topic:state-management+language:dart&per_page=100",
+     "path": "",
+     "why": "Dart repos tagged state-management"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.flutter.dev/data-and-backend/state-mgmt/options",
+     "path": "",
+     "why": "official list of approaches"
+    }
+   ]
+  },
+  {
+   "kind": "Native iOS and Android unidirectional state libraries",
+   "why": "The sources cover web JavaScript only, so Swift and Kotlin client-side stores are absent.",
+   "answers": [
+    {
+     "name": "The Composable Architecture",
+     "aliases": [
+      "TCA",
+      "swift-composable-architecture",
+      "Composable Architecture"
+     ]
+    },
+    {
+     "name": "ReSwift",
+     "aliases": [
+      "Swift Redux"
+     ]
+    },
+    {
+     "name": "ReactorKit",
+     "aliases": [
+      "Reactor Kit"
+     ]
+    },
+    {
+     "name": "Mavericks",
+     "aliases": [
+      "MvRx",
+      "Airbnb Mavericks"
+     ]
+    },
+    {
+     "name": "Mobius",
+     "aliases": [
+      "Spotify Mobius",
+      "Mobius.swift"
+     ]
+    },
+    {
+     "name": "Orbit MVI",
+     "aliases": [
+      "Orbit",
+      "orbit-mvi"
+     ]
+    },
+    {
+     "name": "MVIKotlin",
+     "aliases": [
+      "MVI Kotlin"
+     ]
+    },
+    {
+     "name": "Redux Kotlin",
+     "aliases": [
+      "redux-kotlin",
+      "ReduxKotlin"
+     ]
+    },
+    {
+     "name": "Katana",
+     "aliases": [
+      "katana-swift"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "vsouza/awesome-ios",
+     "path": "README.md",
+     "why": "lists Swift architecture and reactive libraries"
+    },
+    {
+     "kind": "url",
+     "ref": "https://api.github.com/search/repositories?q=topic:mvi+language:kotlin&per_page=100",
+     "path": "",
+     "why": "Kotlin MVI state libraries"
+    },
+    {
+     "kind": "url",
+     "ref": "https://api.github.com/search/repositories?q=topic:unidirectional-data-flow+language:swift&per_page=100",
+     "path": "",
+     "why": "Swift unidirectional stores"
+    }
+   ]
+  },
+  {
+   "kind": "Angular ecosystem stores",
+   "why": "There are React and Vue awesome lists but no Angular one, so only the stores famous outside Angular get in.",
+   "answers": [
+    {
+     "name": "NGXS",
+     "aliases": [
+      "@ngxs/store",
+      "ngxs store"
+     ]
+    },
+    {
+     "name": "Elf",
+     "aliases": [
+      "@ngneat/elf",
+      "ngneat elf"
+     ]
+    },
+    {
+     "name": "NgRx SignalStore",
+     "aliases": [
+      "SignalStore",
+      "@ngrx/signals",
+      "NgRx Signals"
+     ]
+    },
+    {
+     "name": "NgRx ComponentStore",
+     "aliases": [
+      "ComponentStore",
+      "@ngrx/component-store"
+     ]
+    },
+    {
+     "name": "RxAngular State",
+     "aliases": [
+      "@rx-angular/state",
+      "RxState",
+      "rx-angular"
+     ]
+    },
+    {
+     "name": "MiniRx",
+     "aliases": [
+      "mini-rx-store",
+      "MiniRx Store"
+     ]
+    },
+    {
+     "name": "StateAdapt",
+     "aliases": [
+      "state-adapt",
+      "@state-adapt/angular"
+     ]
+    },
+    {
+     "name": "angular-redux",
+     "aliases": [
+      "ng2-redux",
+      "@angular-redux/store"
+     ]
+    },
+    {
+     "name": "ngRedux",
+     "aliases": [
+      "ng-redux"
+     ]
+    },
+    {
+     "name": "Akita",
+     "aliases": [
+      "@datorama/akita",
+      "Datorama Akita"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "PatrickJS/awesome-angular",
+     "path": "README.md",
+     "why": "has state management entries"
+    },
+    {
+     "kind": "url",
+     "ref": "https://api.github.com/search/repositories?q=topic:state-management+topic:angular&per_page=100",
+     "path": "",
+     "why": "Angular repos tagged state-management"
+    }
+   ]
+  },
+  {
+   "kind": "Stores for ClojureScript, F#, C#/Blazor and Rust front ends",
+   "why": "The sources list JavaScript and TypeScript packages, not front-end libraries from other languages' registries.",
+   "answers": [
+    {
+     "name": "re-frame",
+     "aliases": [
+      "reframe",
+      "re frame"
+     ]
+    },
+    {
+     "name": "Elmish",
+     "aliases": [
+      "Fable Elmish",
+      "Fable.Elmish"
+     ]
+    },
+    {
+     "name": "Fluxor",
+     "aliases": [
+      "Blazor Fluxor",
+      "Fluxor.Blazor.Web"
+     ]
+    },
+    {
+     "name": "Blazor-State",
+     "aliases": [
+      "Blazor State",
+      "TimeWarp.State"
+     ]
+    },
+    {
+     "name": "Redux.NET",
+     "aliases": [
+      "Redux .NET"
+     ]
+    },
+    {
+     "name": "Yewdux",
+     "aliases": [
+      "yew redux"
+     ]
+    },
+    {
+     "name": "Bounce",
+     "aliases": [
+      "yew bounce"
+     ]
+    },
+    {
+     "name": "Fulcro",
+     "aliases": [
+      "Fulcrologic Fulcro"
+     ]
+    },
+    {
+     "name": "Citrus",
+     "aliases": [
+      "clj-commons citrus",
+      "Scrum"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "AdrienTorris/awesome-blazor",
+     "path": "README.md",
+     "why": "lists Blazor state libraries"
+    },
+    {
+     "kind": "github",
+     "ref": "jetli/awesome-yew",
+     "path": "README.md",
+     "why": "lists Yew state crates"
+    },
+    {
+     "kind": "url",
+     "ref": "https://api.github.com/search/repositories?q=topic:re-frame+language:clojure&per_page=100",
+     "path": "",
+     "why": "ClojureScript re-frame ecosystem"
+    }
+   ]
+  },
+  {
+   "kind": "Retired 2014-2016 Flux implementations and single-tree stores",
+   "why": "Awesome lists are pruned to maintained projects, so the losers of the pre-Redux Flux wars were removed or never added.",
+   "answers": [
+    {
+     "name": "Fluxible",
+     "aliases": [
+      "Yahoo Fluxible"
+     ]
+    },
+    {
+     "name": "Marty.js",
+     "aliases": [
+      "Marty",
+      "martyjs"
+     ]
+    },
+    {
+     "name": "McFly",
+     "aliases": [
+      "mcfly flux"
+     ]
+    },
+    {
+     "name": "DeLorean.js",
+     "aliases": [
+      "DeLorean",
+      "deloreanjs"
+     ]
+    },
+    {
+     "name": "NuclearJS",
+     "aliases": [
+      "Nuclear.js",
+      "nuclear-js"
+     ]
+    },
+    {
+     "name": "Baobab",
+     "aliases": [
+      "baobab.js"
+     ]
+    },
+    {
+     "name": "Cerebral",
+     "aliases": [
+      "CerebralJS",
+      "cerebral.js"
+     ]
+    },
+    {
+     "name": "Freezer",
+     "aliases": [
+      "freezer-js",
+      "Freezer.js"
+     ]
+    },
+    {
+     "name": "Fluxxor",
+     "aliases": []
+    },
+    {
+     "name": "Flummox",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "voronianski/flux-comparison",
+     "path": "README.md",
+     "why": "side-by-side list of Flux implementations"
+    },
+    {
+     "kind": "url",
+     "ref": "https://registry.npmjs.org/-/v1/search?text=keywords:flux&size=250",
+     "path": "",
+     "why": "npm packages with the flux keyword"
+    }
+   ]
+  },
+  {
+   "kind": "Standalone signal and fine-grained reactivity libraries",
+   "why": "Many are recent or framework-agnostic, so lists organised around React and Vue components have no place for them.",
+   "answers": [
+    {
+     "name": "alien-signals",
+     "aliases": [
+      "alien signals"
+     ]
+    },
+    {
+     "name": "usignal",
+     "aliases": [
+      "µsignal"
+     ]
+    },
+    {
+     "name": "Signalium",
+     "aliases": []
+    },
+    {
+     "name": "Reactively",
+     "aliases": [
+      "@reactively/core"
+     ]
+    },
+    {
+     "name": "Maverick Signals",
+     "aliases": [
+      "@maverick-js/signals"
+     ]
+    },
+    {
+     "name": "S.js",
+     "aliases": [
+      "s-js",
+      "SJS"
+     ]
+    },
+    {
+     "name": "Flyd",
+     "aliases": [
+      "flyd.js"
+     ]
+    },
+    {
+     "name": "Preact Signals",
+     "aliases": [
+      "@preact/signals",
+      "@preact/signals-core"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "transitive-bullshit/js-reactivity-benchmark",
+     "path": "README.md",
+     "why": "benchmarks many signal libraries by name"
+    },
+    {
+     "kind": "url",
+     "ref": "https://registry.npmjs.org/-/v1/search?text=keywords:signals&size=250",
+     "path": "",
+     "why": "npm packages with the signals keyword"
+    }
+   ]
+  },
+  {
+   "kind": "Server-state, GraphQL and normalised client caches",
+   "why": "Awesome lists file these under data fetching or GraphQL, so a filter looking for state management tends to drop them.",
+   "answers": [
+    {
+     "name": "urql",
+     "aliases": [
+      "@urql/core",
+      "Graphcache"
+     ]
+    },
+    {
+     "name": "Relay",
+     "aliases": [
+      "Relay Store",
+      "react-relay",
+      "Relay Modern"
+     ]
+    },
+    {
+     "name": "Apollo Client",
+     "aliases": [
+      "@apollo/client",
+      "Apollo"
+     ]
+    },
+    {
+     "name": "Pinia Colada",
+     "aliases": [
+      "@pinia/colada"
+     ]
+    },
+    {
+     "name": "TanStack DB",
+     "aliases": [
+      "@tanstack/db"
+     ]
+    },
+    {
+     "name": "Orbit.js",
+     "aliases": [
+      "Orbit",
+      "orbitjs"
+     ]
+    },
+    {
+     "name": "Falcor",
+     "aliases": [
+      "Netflix Falcor"
+     ]
+    },
+    {
+     "name": "Normy",
+     "aliases": [
+      "@normy/core"
+     ]
+    },
+    {
+     "name": "RTK Query",
+     "aliases": [
+      "RTKQ",
+      "Redux Toolkit Query"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "chentsulin/awesome-graphql",
+     "path": "README.md",
+     "why": "lists GraphQL clients with caches"
+    },
+    {
+     "kind": "url",
+     "ref": "https://registry.npmjs.org/-/v1/search?text=keywords:normalized-cache&size=250",
+     "path": "",
+     "why": "npm normalised caches"
+    }
+   ]
+  },
+  {
+   "kind": "Pre-React MVC model and data layers",
+   "why": "These date from about 2008-2014 and are known as MVC frameworks, a label the state-management filter does not match.",
+   "answers": [
+    {
+     "name": "Backbone.js",
+     "aliases": [
+      "Backbone",
+      "Backbone models"
+     ]
+    },
+    {
+     "name": "Ember Data",
+     "aliases": [
+      "ember-data",
+      "WarpDrive"
+     ]
+    },
+    {
+     "name": "Knockout.js",
+     "aliases": [
+      "Knockout",
+      "KnockoutJS",
+      "Knockout observables"
+     ]
+    },
+    {
+     "name": "Spine.js",
+     "aliases": [
+      "Spine"
+     ]
+    },
+    {
+     "name": "CanJS",
+     "aliases": [
+      "can.js",
+      "can-observe",
+      "can-define"
+     ]
+    },
+    {
+     "name": "Ampersand.js",
+     "aliases": [
+      "ampersand-state",
+      "ampersand-model",
+      "AmpersandJS"
+     ]
+    },
+    {
+     "name": "JSData",
+     "aliases": [
+      "js-data",
+      "angular-data"
+     ]
+    },
+    {
+     "name": "Knockback.js",
+     "aliases": [
+      "Knockback"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "tastejs/todomvc",
+     "path": "learn.json",
+     "why": "enumerates MVC-era frameworks"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:JavaScript web frameworks",
+     "path": "",
+     "why": "includes historical MVC frameworks"
+    },
+    {
+     "kind": "url",
+     "ref": "https://registry.npmjs.org/-/v1/search?text=keywords:backbone&size=250",
+     "path": "",
+     "why": "Backbone-era model packages"
+    }
+   ]
+  }
+ ]
+}

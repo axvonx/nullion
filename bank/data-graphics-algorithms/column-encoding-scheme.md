@@ -4,16 +4,17 @@ id: column-encoding-scheme · domain: data-graphics-algorithms · status: approv
 
 ## Off-by-one
 - run-length encoding | RLE | Run Length Encoding / Bit-Packing Hybrid | Run-length coded | RLE Compression | Run-length | Run length coding | RL Encoding (auto)
-- dictionary encoding | dictionary compression | dictionary | dict encoding | Byte dictionary | substitution coder | Arrow dictionary array | RLE_DICTIONARY | Global dictionary | Order-preserving dictionary (auto)
+- dictionary encoding | dictionary compression | dictionary | dict encoding | Byte dictionary | substitution coder | Arrow dictionary array | RLE_DICTIONARY | Global dictionary | Order-preserving dictionary | SharedDictionaryEncoding (auto)
 
 ## Works on my machine
 
 ## Null pointer exception
-- delta encoding | delta | delta coding | delta compression | data differencing | Differential compression (auto)
-- bit packing | bit packed (auto)
+- delta encoding | delta | delta coding | delta compression | data differencing | Differential compression | DeltaBlockEncoding (auto)
+- bit packing | bit packed | BlockBitPackingEncoding | FixedBitWidthEncoding (auto)
 - variable-byte encoding | VByte (auto)
 - Gorilla (auto)
 - Plain (auto)
+- Varint encoding (auto)
 
 ## Memory leak
 - Huffman coding | Huffman encoding (auto)
@@ -30,6 +31,7 @@ id: column-encoding-scheme · domain: data-graphics-algorithms · status: approv
 - BtrBlocks (auto)
 - DICT_FSST (auto)
 - Elias gamma coding | Elias gamma | gamma coding (auto)
+- Zigzag encoding (auto)
 
 ## Heisenbug
 - T64 (auto)
@@ -51,7 +53,7 @@ id: column-encoding-scheme · domain: data-graphics-algorithms · status: approv
 - OptPFD (auto)
 - SIMD-BP128 | BP128 (auto)
 - BitWeaving (auto)
-- frame of reference | FOR (auto)
+- frame of reference | FOR | SimdForBitpackEncoding (auto)
 - front coding | incremental encoding | prefix encoding (auto)
 - Byte stream split (auto)
 - Delta-length byte array (auto)
@@ -78,6 +80,28 @@ id: column-encoding-scheme · domain: data-graphics-algorithms · status: approv
 - Direct (auto)
 - Short Repeat (auto)
 - Partitioned Elias-Fano | PEF (auto)
+- BUFF (auto)
+- ByteSlice (auto)
+- COMMONDELTA_COMP (auto)
+- DELTARANGE_COMP (auto)
+- DateTimeParts (auto)
+- Mainly constant encoding (auto)
+- OnPair (auto)
+- PDICT (auto)
+- QMX (auto)
+- SimplePFOR (auto)
+- TS_2DIFF (auto)
+- VSEncoding (auto)
+- fpzip (auto)
+- FrequencyPartitionEncoding (auto)
+- Mostly n (auto)
+- SubIntSplitEncoding (auto)
+- decimal-byte-parts (auto)
+- Elias delta coding | Elias δ coding (auto)
+- Golomb coding (auto)
+- Byte shuffle (auto)
+- SentinelEncoding (auto)
+- SparseBoolEncoding (auto)
 
 ## Bit Flip
 - Varint-G8IU
@@ -88,3 +112,13 @@ id: column-encoding-scheme · domain: data-graphics-algorithms · status: approv
 - Compressed common delta (suggested: race)
 - Compressed delta range | delta range compression (suggested: race)
 - Delta value encoding (suggested: race)
+- ALM (suggested: race)
+- BLOCKDICT_COMP (suggested: heisenbug)
+- DELTA32K (suggested: heisenbug)
+- DELTAVAL (suggested: heisenbug)
+- Exponential-Golomb coding (suggested: race)
+- Fibonacci coding (suggested: race)
+- GCDDELTA (suggested: heisenbug)
+- Hu-Tucker coding (suggested: race)
+- RLBE (suggested: heisenbug)
+- ndzip (suggested: heisenbug)

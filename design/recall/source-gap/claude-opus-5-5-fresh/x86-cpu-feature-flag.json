@@ -1,0 +1,542 @@
+{
+ "cid": "x86-cpu-feature-flag",
+ "model": "claude-opus-5-5",
+ "run": "fresh",
+ "gaps": [
+  {
+   "kind": "Legacy CPUID leaf 1 baseline flags",
+   "why": "Wiki categories and 'feature flag' prose harvesting cover named extensions, not the terse original EDX/ECX bits every cpuinfo line starts with.",
+   "answers": [
+    {
+     "name": "cmov",
+     "aliases": [
+      "CMOV"
+     ]
+    },
+    {
+     "name": "cx8",
+     "aliases": [
+      "CX8",
+      "CMPXCHG8B"
+     ]
+    },
+    {
+     "name": "pge",
+     "aliases": [
+      "PGE"
+     ]
+    },
+    {
+     "name": "mtrr",
+     "aliases": [
+      "MTRR"
+     ]
+    },
+    {
+     "name": "pat",
+     "aliases": [
+      "PAT"
+     ]
+    },
+    {
+     "name": "fxsr",
+     "aliases": [
+      "FXSR",
+      "FXSAVE"
+     ]
+    },
+    {
+     "name": "sep",
+     "aliases": [
+      "SEP",
+      "SYSENTER"
+     ]
+    },
+    {
+     "name": "vme",
+     "aliases": [
+      "VME"
+     ]
+    },
+    {
+     "name": "monitor",
+     "aliases": [
+      "MONITOR",
+      "MWAIT"
+     ]
+    },
+    {
+     "name": "xtpr",
+     "aliases": [
+      "xTPR"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux/arch/x86/include/asm/cpufeatures.h",
+     "path": "",
+     "why": "word 0 and word 4 list every leaf 1 bit"
+    },
+    {
+     "kind": "local",
+     "ref": "src/freebsd/sys/x86/include/specialreg.h",
+     "path": "",
+     "why": "CPUID_* and CPUID2_* defines"
+    }
+   ]
+  },
+  {
+   "kind": "AMD-only extension flags",
+   "why": "Intel-centric wiki instruction categories omit AMD's own extended-leaf bits, many of them retired.",
+   "answers": [
+    {
+     "name": "3dnow",
+     "aliases": [
+      "3DNow!"
+     ]
+    },
+    {
+     "name": "3dnowext",
+     "aliases": [
+      "Extended 3DNow!"
+     ]
+    },
+    {
+     "name": "sse4a",
+     "aliases": [
+      "SSE4a"
+     ]
+    },
+    {
+     "name": "xop",
+     "aliases": [
+      "XOP"
+     ]
+    },
+    {
+     "name": "fma4",
+     "aliases": [
+      "FMA4"
+     ]
+    },
+    {
+     "name": "tbm",
+     "aliases": [
+      "TBM"
+     ]
+    },
+    {
+     "name": "lwp",
+     "aliases": [
+      "LWP"
+     ]
+    },
+    {
+     "name": "abm",
+     "aliases": [
+      "ABM",
+      "LZCNT"
+     ]
+    },
+    {
+     "name": "mmxext",
+     "aliases": [
+      "MMXEXT",
+      "Extended MMX"
+     ]
+    },
+    {
+     "name": "misalignsse",
+     "aliases": [
+      "MisAlignSse"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux/arch/x86/include/asm/cpufeatures.h",
+     "path": "",
+     "why": "words 1 and 6 hold AMD extended flags"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/x86-extensions.tsv",
+     "path": "",
+     "why": "extension table with vendor column"
+    }
+   ]
+  },
+  {
+   "kind": "Linux synthetic and software-defined flags",
+   "why": "These are kernel-invented cpuinfo names, absent from CPUID manuals, wiki pages and LLVM feature lists.",
+   "answers": [
+    {
+     "name": "nonstop_tsc",
+     "aliases": []
+    },
+    {
+     "name": "rep_good",
+     "aliases": []
+    },
+    {
+     "name": "nopl",
+     "aliases": []
+    },
+    {
+     "name": "xtopology",
+     "aliases": []
+    },
+    {
+     "name": "tsc_reliable",
+     "aliases": []
+    },
+    {
+     "name": "tsc_known_freq",
+     "aliases": []
+    },
+    {
+     "name": "aperfmperf",
+     "aliases": [
+      "APERF/MPERF"
+     ]
+    },
+    {
+     "name": "arch_perfmon",
+     "aliases": []
+    },
+    {
+     "name": "cpuid_fault",
+     "aliases": []
+    },
+    {
+     "name": "ring3mwait",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux/arch/x86/include/asm/cpufeatures.h",
+     "path": "",
+     "why": "word 3 Linux-defined mappings"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/x86/include/asm/cpufeatures.h",
+     "why": "canonical list with comments"
+    }
+   ]
+  },
+  {
+   "kind": "Virtualization and memory-encryption sub-features",
+   "why": "Sources name VT-x and AMD-V as families but not the per-capability SVM, SEV and VMX bits the kernel prints separately.",
+   "answers": [
+    {
+     "name": "nrip_save",
+     "aliases": [
+      "NRIPS"
+     ]
+    },
+    {
+     "name": "vmcb_clean",
+     "aliases": []
+    },
+    {
+     "name": "flushbyasid",
+     "aliases": []
+    },
+    {
+     "name": "decodeassists",
+     "aliases": []
+    },
+    {
+     "name": "avic",
+     "aliases": [
+      "AVIC"
+     ]
+    },
+    {
+     "name": "vgif",
+     "aliases": [
+      "vGIF"
+     ]
+    },
+    {
+     "name": "sev_es",
+     "aliases": [
+      "SEV-ES"
+     ]
+    },
+    {
+     "name": "sev_snp",
+     "aliases": [
+      "SEV-SNP"
+     ]
+    },
+    {
+     "name": "sme",
+     "aliases": [
+      "SME"
+     ]
+    },
+    {
+     "name": "vpid",
+     "aliases": [
+      "VPID"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux/arch/x86/include/asm/cpufeatures.h",
+     "path": "",
+     "why": "word 15 SVM and word 19 SEV flags"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux/arch/x86/include/asm/vmxfeatures.h",
+     "path": "",
+     "why": "VMX capability flag names"
+    }
+   ]
+  },
+  {
+   "kind": "Power and thermal management flags",
+   "why": "CPUID leaf 6 thermal and HWP bits are platform plumbing that no wiki instruction or microarchitecture category enumerates.",
+   "answers": [
+    {
+     "name": "dtherm",
+     "aliases": [
+      "DTS"
+     ]
+    },
+    {
+     "name": "ida",
+     "aliases": [
+      "Turbo Boost",
+      "IDA"
+     ]
+    },
+    {
+     "name": "arat",
+     "aliases": [
+      "ARAT"
+     ]
+    },
+    {
+     "name": "pln",
+     "aliases": [
+      "PLN"
+     ]
+    },
+    {
+     "name": "pts",
+     "aliases": [
+      "PTS"
+     ]
+    },
+    {
+     "name": "hwp",
+     "aliases": [
+      "HWP",
+      "Speed Shift"
+     ]
+    },
+    {
+     "name": "hwp_epp",
+     "aliases": []
+    },
+    {
+     "name": "hwp_notify",
+     "aliases": []
+    },
+    {
+     "name": "hfi",
+     "aliases": [
+      "HFI"
+     ]
+    },
+    {
+     "name": "cpb",
+     "aliases": [
+      "Core Performance Boost"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux/arch/x86/include/asm/cpufeatures.h",
+     "path": "",
+     "why": "word 14 thermal/power flags"
+    }
+   ]
+  },
+  {
+   "kind": "Recent ISA extensions (2023 onward)",
+   "why": "Extensions announced recently have little wiki coverage yet and may postdate the harvested snapshots.",
+   "answers": [
+    {
+     "name": "AVX-IFMA",
+     "aliases": [
+      "avx_ifma",
+      "avxifma"
+     ]
+    },
+    {
+     "name": "AVX-VNNI-INT8",
+     "aliases": [
+      "avx_vnni_int8",
+      "avxvnniint8"
+     ]
+    },
+    {
+     "name": "AVX-NE-CONVERT",
+     "aliases": [
+      "avx_ne_convert",
+      "avxneconvert"
+     ]
+    },
+    {
+     "name": "CMPccXADD",
+     "aliases": [
+      "cmpccxadd"
+     ]
+    },
+    {
+     "name": "AMX-FP16",
+     "aliases": [
+      "amx_fp16"
+     ]
+    },
+    {
+     "name": "AMX-COMPLEX",
+     "aliases": [
+      "amx_complex"
+     ]
+    },
+    {
+     "name": "SHA512",
+     "aliases": [
+      "sha512"
+     ]
+    },
+    {
+     "name": "SM4",
+     "aliases": [
+      "sm4"
+     ]
+    },
+    {
+     "name": "FRED",
+     "aliases": [
+      "fred"
+     ]
+    },
+    {
+     "name": "LAM",
+     "aliases": [
+      "lam",
+      "Linear Address Masking"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/llvm/llvm/lib/Target/X86/X86.td",
+     "path": "",
+     "why": "SubtargetFeature definitions"
+    },
+    {
+     "kind": "local",
+     "ref": "src/llvm/llvm/include/llvm/TargetParser/X86TargetParser.def",
+     "path": "",
+     "why": "feature name table"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux/arch/x86/include/asm/cpufeatures.h",
+     "path": "",
+     "why": "words 12 and 16"
+    }
+   ]
+  },
+  {
+   "kind": "VIA/Zhaoxin PadLock flags",
+   "why": "A non-Intel, non-AMD vendor (Taiwan/China) whose crypto engine bits appear in no x86 wiki category.",
+   "answers": [
+    {
+     "name": "rng",
+     "aliases": [
+      "PadLock RNG",
+      "xstore"
+     ]
+    },
+    {
+     "name": "rng_en",
+     "aliases": []
+    },
+    {
+     "name": "ace",
+     "aliases": [
+      "PadLock ACE"
+     ]
+    },
+    {
+     "name": "ace_en",
+     "aliases": []
+    },
+    {
+     "name": "ace2",
+     "aliases": [
+      "ACE2"
+     ]
+    },
+    {
+     "name": "ace2_en",
+     "aliases": []
+    },
+    {
+     "name": "phe",
+     "aliases": [
+      "PadLock Hash Engine"
+     ]
+    },
+    {
+     "name": "phe_en",
+     "aliases": []
+    },
+    {
+     "name": "pmm",
+     "aliases": [
+      "PadLock Montgomery Multiplier"
+     ]
+    },
+    {
+     "name": "pmm_en",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux/arch/x86/include/asm/cpufeatures.h",
+     "path": "",
+     "why": "word 5 VIA/Cyrix/Centaur flags"
+    },
+    {
+     "kind": "local",
+     "ref": "src/freebsd/sys/x86/include/specialreg.h",
+     "path": "",
+     "why": "VIA_CPUID_* defines"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,637 @@
+{
+ "cid": "lossless-compression-algorithm",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "integer and posting-list codecs",
+   "why": "The Wikipedia categories stop at textbook universal codes and lzbench only tests byte-stream compressors, so search-engine and database integer coders are missed.",
+   "answers": [
+    {
+     "name": "PForDelta",
+     "aliases": [
+      "PFOR-Delta",
+      "PFD",
+      "Patched Frame of Reference"
+     ]
+    },
+    {
+     "name": "Simple-8b",
+     "aliases": [
+      "Simple8b"
+     ]
+    },
+    {
+     "name": "Simple-9",
+     "aliases": [
+      "Simple9",
+      "S9"
+     ]
+    },
+    {
+     "name": "Simple-16",
+     "aliases": [
+      "Simple16",
+      "S16"
+     ]
+    },
+    {
+     "name": "Stream VByte",
+     "aliases": [
+      "StreamVByte"
+     ]
+    },
+    {
+     "name": "Group Varint",
+     "aliases": [
+      "Group Varint Encoding",
+      "GVB"
+     ]
+    },
+    {
+     "name": "SIMD-BP128",
+     "aliases": [
+      "BP128",
+      "SIMDBP128"
+     ]
+    },
+    {
+     "name": "OptPFD",
+     "aliases": [
+      "OptPForDelta",
+      "OptPFor"
+     ]
+    },
+    {
+     "name": "Elias-Fano coding",
+     "aliases": [
+      "Elias-Fano",
+      "Elias-Fano encoding"
+     ]
+    },
+    {
+     "name": "Binary interpolative coding",
+     "aliases": [
+      "Interpolative coding"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "lemire/FastPFor",
+     "path": "README.md",
+     "why": "lists implemented integer codecs"
+    },
+    {
+     "kind": "github",
+     "ref": "powturbo/TurboPFor-Integer-Compression",
+     "path": "README.md",
+     "why": "benchmarks many integer codecs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/1908.10598",
+     "path": "",
+     "why": "survey of inverted index compression"
+    }
+   ]
+  },
+  {
+   "kind": "floating-point, time-series and column-store codecs",
+   "why": "These come from recent database papers and engines, which general compression categories and byte-stream benchmarks do not track.",
+   "answers": [
+    {
+     "name": "Gorilla",
+     "aliases": [
+      "Gorilla compression",
+      "Gorilla XOR encoding"
+     ]
+    },
+    {
+     "name": "Chimp",
+     "aliases": [
+      "Chimp128"
+     ]
+    },
+    {
+     "name": "ALP",
+     "aliases": [
+      "Adaptive Lossless Floating-Point Compression"
+     ]
+    },
+    {
+     "name": "Patas",
+     "aliases": [
+      "Patas compression"
+     ]
+    },
+    {
+     "name": "FSST",
+     "aliases": [
+      "Fast Static Symbol Table"
+     ]
+    },
+    {
+     "name": "fpzip",
+     "aliases": []
+    },
+    {
+     "name": "Sprintz",
+     "aliases": []
+    },
+    {
+     "name": "Elf",
+     "aliases": [
+      "Elf compression",
+      "Erasing-based lossless floating-point compression"
+     ]
+    },
+    {
+     "name": "Pseudodecimal encoding",
+     "aliases": [
+      "PDE",
+      "Pseudodecimal"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "duckdb/duckdb",
+     "path": "src/storage/compression",
+     "why": "one file or folder per column codec"
+    },
+    {
+     "kind": "github",
+     "ref": "cwida/ALP",
+     "path": "README.md",
+     "why": "compares ALP with rival float codecs"
+    }
+   ]
+  },
+  {
+   "kind": "lossless audio codecs",
+   "why": "Wikipedia files these under a separate audio codec category, and lzbench tests only general-purpose compressors.",
+   "answers": [
+    {
+     "name": "WavPack",
+     "aliases": [
+      "WV"
+     ]
+    },
+    {
+     "name": "Shorten",
+     "aliases": [
+      "SHN"
+     ]
+    },
+    {
+     "name": "True Audio",
+     "aliases": [
+      "TTA"
+     ]
+    },
+    {
+     "name": "OptimFROG",
+     "aliases": [
+      "OFR"
+     ]
+    },
+    {
+     "name": "TAK",
+     "aliases": [
+      "Tom's lossless Audio Kompressor"
+     ]
+    },
+    {
+     "name": "Meridian Lossless Packing",
+     "aliases": [
+      "MLP"
+     ]
+    },
+    {
+     "name": "MPEG-4 ALS",
+     "aliases": [
+      "Audio Lossless Coding",
+      "MPEG-4 Audio Lossless Coding"
+     ]
+    },
+    {
+     "name": "Dolby TrueHD",
+     "aliases": [
+      "TrueHD"
+     ]
+    },
+    {
+     "name": "Windows Media Audio Lossless",
+     "aliases": [
+      "WMA Lossless"
+     ]
+    },
+    {
+     "name": "Lossless Audio",
+     "aliases": [
+      "LA"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Lossless audio codecs",
+     "path": "",
+     "why": "direct category of this kind"
+    },
+    {
+     "kind": "url",
+     "ref": "https://wiki.hydrogenaud.io/index.php?title=Lossless_comparison",
+     "path": "",
+     "why": "compares lossless audio codecs"
+    }
+   ]
+  },
+  {
+   "kind": "lossless image, fax and video codecs",
+   "why": "Image and video coders sit in media categories or research papers rather than the general compression listings.",
+   "answers": [
+    {
+     "name": "LOCO-I",
+     "aliases": [
+      "Low Complexity Lossless Compression for Images"
+     ]
+    },
+    {
+     "name": "CALIC",
+     "aliases": [
+      "Context-based Adaptive Lossless Image Codec"
+     ]
+    },
+    {
+     "name": "FELICS",
+     "aliases": [
+      "Fast Efficient Lossless Image Compression System"
+     ]
+    },
+    {
+     "name": "QOI",
+     "aliases": [
+      "Quite OK Image",
+      "Quite OK Image Format"
+     ]
+    },
+    {
+     "name": "FLIF",
+     "aliases": [
+      "Free Lossless Image Format"
+     ]
+    },
+    {
+     "name": "JBIG",
+     "aliases": [
+      "JBIG1"
+     ]
+    },
+    {
+     "name": "Modified Huffman",
+     "aliases": [
+      "MH",
+      "CCITT Group 3 1D"
+     ]
+    },
+    {
+     "name": "Modified Modified READ",
+     "aliases": [
+      "MMR",
+      "CCITT Group 4",
+      "Group 4 compression"
+     ]
+    },
+    {
+     "name": "HuffYUV",
+     "aliases": [
+      "Huffyuv"
+     ]
+    },
+    {
+     "name": "Lagarith",
+     "aliases": [
+      "Lagarith Lossless Codec"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Image compression",
+     "path": "",
+     "why": "image coding methods"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Lossless video codecs",
+     "path": "",
+     "why": "lossless video codecs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_codecs",
+     "path": "",
+     "why": "has lossless image and video sections"
+    }
+   ]
+  },
+  {
+   "kind": "retro console, home-computer and demoscene packers",
+   "why": "These are documented by homebrew and ROM-hacking communities, not by encyclopedia categories or modern PC benchmarks.",
+   "answers": [
+    {
+     "name": "Exomizer",
+     "aliases": []
+    },
+    {
+     "name": "ZX0",
+     "aliases": []
+    },
+    {
+     "name": "ZX7",
+     "aliases": []
+    },
+    {
+     "name": "LZSA",
+     "aliases": [
+      "LZSA1",
+      "LZSA2"
+     ]
+    },
+    {
+     "name": "aPLib",
+     "aliases": [
+      "aPLib compression"
+     ]
+    },
+    {
+     "name": "PuCrunch",
+     "aliases": [
+      "Pucrunch"
+     ]
+    },
+    {
+     "name": "Kosinski",
+     "aliases": [
+      "Kosinski compression"
+     ]
+    },
+    {
+     "name": "Nemesis",
+     "aliases": [
+      "Nemesis compression"
+     ]
+    },
+    {
+     "name": "Yaz0",
+     "aliases": [
+      "SZS compression"
+     ]
+    },
+    {
+     "name": "Shrinkler",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "emmanuel-marty/lzsa",
+     "path": "README.md",
+     "why": "compares 8-bit packers"
+    },
+    {
+     "kind": "github",
+     "ref": "flamewing/mdcomp",
+     "path": "",
+     "why": "implements Mega Drive formats"
+    },
+    {
+     "kind": "url",
+     "ref": "https://segaretro.org/Kosinski_compression",
+     "path": "",
+     "why": "Sega compression reference"
+    }
+   ]
+  },
+  {
+   "kind": "context-mixing and neural compressors",
+   "why": "They are known by project or paper name from compression contests and machine-learning papers, and are too slow for lzbench.",
+   "answers": [
+    {
+     "name": "cmix",
+     "aliases": []
+    },
+    {
+     "name": "NNCP",
+     "aliases": [
+      "Neural Network Compression Program"
+     ]
+    },
+    {
+     "name": "PAQ8L",
+     "aliases": []
+    },
+    {
+     "name": "PAQ8PX",
+     "aliases": []
+    },
+    {
+     "name": "lstm-compress",
+     "aliases": [
+      "LSTM compress"
+     ]
+    },
+    {
+     "name": "DeepZip",
+     "aliases": []
+    },
+    {
+     "name": "BB-ANS",
+     "aliases": [
+      "Bits Back with ANS",
+      "Bits-back ANS"
+     ]
+    },
+    {
+     "name": "PPMd",
+     "aliases": [
+      "PPMII",
+      "PPMd var.H"
+     ]
+    },
+    {
+     "name": "DURILCA",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.mattmahoney.net/dc/text.html",
+     "path": "",
+     "why": "ranks and describes text compressors"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.mattmahoney.net/dc/dce.html",
+     "path": "",
+     "why": "explains context-mixing algorithms"
+    }
+   ]
+  },
+  {
+   "kind": "genomic sequence and read compressors",
+   "why": "They are published in bioinformatics venues and rarely have their own article in a general compression category.",
+   "answers": [
+    {
+     "name": "BioCompress",
+     "aliases": [
+      "Biocompress-2"
+     ]
+    },
+    {
+     "name": "GenCompress",
+     "aliases": []
+    },
+    {
+     "name": "DNACompress",
+     "aliases": []
+    },
+    {
+     "name": "GeCo",
+     "aliases": [
+      "GeCo2",
+      "GeCo3"
+     ]
+    },
+    {
+     "name": "MFCompress",
+     "aliases": []
+    },
+    {
+     "name": "DSRC",
+     "aliases": [
+      "DSRC 2"
+     ]
+    },
+    {
+     "name": "fqzcomp",
+     "aliases": [
+      "Fqzcomp"
+     ]
+    },
+    {
+     "name": "Quip",
+     "aliases": []
+    },
+    {
+     "name": "SPRING",
+     "aliases": [
+      "Spring"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Compression_of_genomic_sequencing_data",
+     "path": "",
+     "why": "lists genomic compression tools"
+    },
+    {
+     "kind": "github",
+     "ref": "cobilab/geco3",
+     "path": "README.md",
+     "why": "DNA compressor with related work"
+    }
+   ]
+  },
+  {
+   "kind": "operating-system, memory and hardware compression algorithms",
+   "why": "They live in kernel source, vendor specifications and architecture papers instead of the public compression lists.",
+   "answers": [
+    {
+     "name": "WKdm",
+     "aliases": [
+      "Wilson-Kaplan direct-mapped"
+     ]
+    },
+    {
+     "name": "842",
+     "aliases": [
+      "IBM 842",
+      "842 compression"
+     ]
+    },
+    {
+     "name": "LZJB",
+     "aliases": []
+    },
+    {
+     "name": "LZNT1",
+     "aliases": []
+    },
+    {
+     "name": "XPRESS",
+     "aliases": [
+      "LZ77 Xpress",
+      "Xpress Huffman",
+      "MS-XCA"
+     ]
+    },
+    {
+     "name": "LZVN",
+     "aliases": []
+    },
+    {
+     "name": "Base-Delta-Immediate",
+     "aliases": [
+      "BDI",
+      "Base-Delta-Immediate compression"
+     ]
+    },
+    {
+     "name": "Frequent Pattern Compression",
+     "aliases": []
+    },
+    {
+     "name": "C-Pack",
+     "aliases": [
+      "CPACK"
+     ]
+    },
+    {
+     "name": "GDeflate",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "lib",
+     "why": "kernel compressors, including 842"
+    },
+    {
+     "kind": "local",
+     "ref": "src/illumos-gate",
+     "path": "usr/src/uts/common/fs/zfs",
+     "why": "ZFS compressors, including LZJB"
+    },
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-xca/a8b7cb0a-92a6-4187-a23b-5e14273b96f8",
+     "path": "",
+     "why": "Microsoft Xpress and LZNT1 spec"
+    }
+   ]
+  }
+ ]
+}

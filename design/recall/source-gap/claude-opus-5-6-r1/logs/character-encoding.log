@@ -1,0 +1,21 @@
+--- opus call, 52s, exit 0, prompt 11187 chars, stdout 10418 chars
+ansformation Formats", "path": "", "why": "enumerates UTFs including obscure ones"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Comparison_of_Unicode_encodings", "path": "", "why": "compares deployed and historical forms"},
+{"kind": "local", "ref": "refs/rfc-index.xml", "path": "", "why": "titles of UTF-related RFCs"}
+]},
+{"kind": "Library and bibliographic character sets", "why": "They come from library cataloguing standards and MARC records, a field that operating-system and database converters rarely cover.", "answers": [
+{"name": "MARC-8", "aliases": ["MARC8", "MARC-8 encoding"]},
+{"name": "ANSEL", "aliases": ["ANSI/NISO Z39.47", "Z39.47", "American National Standard for Extended Latin"]},
+{"name": "ISO 5426", "aliases": ["ISO 5426:1983"]},
+{"name": "ISO 5427", "aliases": ["ISO 5427 Cyrillic"]},
+{"name": "ISO 5428", "aliases": ["ISO 5428 Greek"]},
+{"name": "ISO 6438", "aliases": ["African coded character set"]},
+{"name": "EACC", "aliases": ["East Asian Character Code", "ANSI/NISO Z39.64", "REACC"]},
+{"name": "CCCII", "aliases": ["Chinese Character Code for Information Interchange"]}
+], "sources": [
+{"kind": "url", "ref": "https://www.loc.gov/marc/specifications/speccharmarc8.html", "path": "", "why": "MARC-8 component sets"},
+{"kind": "url", "ref": "https://www.rfc-editor.org/rfc/rfc1345.txt", "path": "", "why": "tables of ISO-registered bibliographic sets"},
+{"kind": "wiki", "ref": "Category:Character sets", "path": "", "why": "articles on library sets"}
+]}
+]}
+stderr: usage: 7884 in, 7030 out

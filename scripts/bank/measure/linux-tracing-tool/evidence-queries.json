@@ -1506,5 +1506,739 @@
    "criticalstat-bpfcc",
    null
   ]
+ ],
+ "ftrace histogram triggers": [
+  [
+   "histogram triggers",
+   "ftrace"
+  ],
+  [
+   "histogram trigger",
+   "trace"
+  ]
+ ],
+ "trace_printk": [
+  [
+   "trace_printk",
+   null
+  ]
+ ],
+ "Tracy": [
+  [
+   "tracy profiler",
+   null
+  ],
+  [
+   "tracy",
+   "profiler"
+  ]
+ ],
+ "LTTng Scope": [
+  [
+   "lttng scope",
+   null
+  ],
+  [
+   "lttng-scope",
+   null
+  ]
+ ],
+ "wachy": [
+  [
+   "wachy",
+   "tracing"
+  ],
+  [
+   "wachy",
+   "ebpf"
+  ]
+ ],
+ "EZTrace": [
+  [
+   "eztrace",
+   null
+  ]
+ ],
+ "Kernel markers": [
+  [
+   "kernel markers",
+   null
+  ],
+  [
+   "linux kernel markers",
+   null
+  ]
+ ],
+ "heaptrack": [
+  [
+   "heaptrack",
+   null
+  ]
+ ],
+ "Trace Performance Monitoring and Diagnostics Monitor (TPDM)": [
+  [
+   "tpdm",
+   "coresight"
+  ],
+  [
+   "trace performance monitoring and diagnostics monitor",
+   null
+  ]
+ ],
+ "RV wwnr monitor": [
+  [
+   "rv wwnr monitor",
+   null
+  ],
+  [
+   "wwnr",
+   "monitor"
+  ]
+ ],
+ "usbmon": [
+  [
+   "usbmon",
+   null
+  ]
+ ],
+ "Retis": [
+  [
+   "retis",
+   "packet"
+  ],
+  [
+   "retis",
+   "ebpf"
+  ]
+ ],
+ "System Trace Module (STM)": [
+  [
+   "system trace module",
+   null
+  ],
+  [
+   "stm_source",
+   null
+  ]
+ ],
+ "fatrace": [
+  [
+   "fatrace",
+   null
+  ]
+ ],
+ "ptrace": [
+  [
+   "ptrace",
+   "linux"
+  ],
+  [
+   "ptrace",
+   "syscall"
+  ]
+ ],
+ "GPUVis": [
+  [
+   "gpuvis",
+   null
+  ]
+ ],
+ "OpenCSD": [
+  [
+   "opencsd",
+   null
+  ],
+  [
+   "open coresight decoder",
+   null
+  ]
+ ],
+ "ETMv4": [
+  [
+   "etmv4",
+   null
+  ],
+  [
+   "etm4x",
+   null
+  ]
+ ],
+ "kubectl-trace": [
+  [
+   "kubectl-trace",
+   null
+  ],
+  [
+   "kubectl trace",
+   "bpftrace"
+  ]
+ ],
+ "synthetic events": [
+  [
+   "synthetic events",
+   "ftrace"
+  ],
+  [
+   "synthetic events",
+   "trace"
+  ]
+ ],
+ "Palanteer": [
+  [
+   "palanteer",
+   null
+  ]
+ ],
+ "Pernosco": [
+  [
+   "pernosco",
+   null
+  ]
+ ],
+ "Paraver": [
+  [
+   "paraver",
+   "trace"
+  ],
+  [
+   "paraver",
+   "bsc"
+  ]
+ ],
+ "Perfetto trace processor": [
+  [
+   "perfetto trace processor",
+   null
+  ],
+  [
+   "trace processor",
+   "perfetto"
+  ]
+ ],
+ "Score-P": [
+  [
+   "score-p",
+   null
+  ],
+  [
+   "scorep",
+   null
+  ]
+ ],
+ "CoreSight System Configuration Manager": [
+  [
+   "coresight system configuration manager",
+   null
+  ],
+  [
+   "coresight",
+   "configuration"
+  ]
+ ],
+ "rtla hwnoise": [
+  [
+   "rtla hwnoise",
+   null
+  ],
+  [
+   "hwnoise",
+   null
+  ]
+ ],
+ "VizTracer": [
+  [
+   "viztracer",
+   null
+  ]
+ ],
+ "latrace": [
+  [
+   "latrace",
+   null
+  ]
+ ],
+ "LatencyTOP": [
+  [
+   "latencytop",
+   null
+  ]
+ ],
+ "memray": [
+  [
+   "memray",
+   null
+  ]
+ ],
+ "LTTV": [
+  [
+   "lttv",
+   null
+  ]
+ ],
+ "Kindling": [
+  [
+   "kindling",
+   "ebpf"
+  ],
+  [
+   "kindling",
+   "tracing"
+  ]
+ ],
+ "DTraceToolkit": [
+  [
+   "dtracetoolkit",
+   null
+  ]
+ ],
+ "ipftrace2": [
+  [
+   "ipftrace2",
+   null
+  ]
+ ],
+ "hist triggers": [
+  [
+   "hist triggers",
+   null
+  ],
+  [
+   "hist trigger",
+   "ftrace"
+  ]
+ ],
+ "Traceshark": [
+  [
+   "traceshark",
+   null
+  ]
+ ],
+ "DProbes": [
+  [
+   "dprobes",
+   null
+  ],
+  [
+   "dynamic probes",
+   "linux"
+  ]
+ ],
+ "TAU": [
+  [
+   "tau",
+   "profiling"
+  ],
+  [
+   "tuning and analysis utilities",
+   null
+  ]
+ ],
+ "ROCProfiler": [
+  [
+   "rocprofiler",
+   null
+  ],
+  [
+   "rocprof",
+   "amd"
+  ]
+ ],
+ "dotnet-trace": [
+  [
+   "dotnet-trace",
+   null
+  ]
+ ],
+ "magic-trace": [
+  [
+   "magic-trace",
+   null
+  ],
+  [
+   "magic trace",
+   "intel"
+  ]
+ ],
+ "lurk": [
+  [
+   "lurk",
+   "strace"
+  ],
+  [
+   "lurk",
+   "syscalls"
+  ]
+ ],
+ "Intel Trace Analyzer and Collector": [
+  [
+   "intel trace analyzer and collector",
+   null
+  ],
+  [
+   "itac",
+   "mpi"
+  ]
+ ],
+ "Linux Trace Toolkit": [
+  [
+   "linux trace toolkit",
+   null
+  ],
+  [
+   "ltt",
+   "trace"
+  ]
+ ],
+ "Dispatch Trace Log": [
+  [
+   "dispatch trace log",
+   null
+  ],
+  [
+   "dtl",
+   "powerpc"
+  ]
+ ],
+ "LTTng Analyses": [
+  [
+   "lttng analyses",
+   null
+  ],
+  [
+   "lttng-analyses",
+   null
+  ]
+ ],
+ "System Trace Module": [
+  [
+   "system trace module",
+   null
+  ],
+  [
+   "stm",
+   "mipi"
+  ]
+ ],
+ "stm_ftrace": [
+  [
+   "stm_ftrace",
+   null
+  ]
+ ],
+ "Scalasca": [
+  [
+   "scalasca",
+   null
+  ]
+ ],
+ "simple-pt": [
+  [
+   "simple-pt",
+   null
+  ],
+  [
+   "simple pt",
+   "intel"
+  ]
+ ],
+ "ACPICA Trace Facility": [
+  [
+   "acpica trace facility",
+   null
+  ],
+  [
+   "acpica",
+   "trace"
+  ]
+ ],
+ "Trace Buffer Extension (TRBE)": [
+  [
+   "trace buffer extension",
+   null
+  ],
+  [
+   "trbe",
+   "coresight"
+  ]
+ ],
+ "Bytehound": [
+  [
+   "bytehound",
+   null
+  ]
+ ],
+ "ViTE": [
+  [
+   "vite",
+   "trace"
+  ],
+  [
+   "visual trace explorer",
+   null
+  ]
+ ],
+ "Systrace": [
+  [
+   "systrace",
+   "android"
+  ],
+  [
+   "systrace",
+   "trace"
+  ]
+ ],
+ "FunctionTrace": [
+  [
+   "functiontrace",
+   null
+  ]
+ ],
+ "Arm ETE": [
+  [
+   "embedded trace extension",
+   null
+  ],
+  [
+   "ete",
+   "arm"
+  ]
+ ],
+ "Extrae": [
+  [
+   "extrae",
+   "trace"
+  ],
+  [
+   "extrae",
+   "paraver"
+  ]
+ ],
+ "Inspektor Gadget": [
+  [
+   "inspektor gadget",
+   null
+  ]
+ ],
+ "Omnitrace": [
+  [
+   "omnitrace",
+   "amd"
+  ],
+  [
+   "rocprof-sys",
+   null
+  ]
+ ],
+ "LLVM XRay": [
+  [
+   "llvm xray",
+   null
+  ],
+  [
+   "xray",
+   "llvm"
+  ]
+ ],
+ "Babeltrace": [
+  [
+   "babeltrace",
+   null
+  ],
+  [
+   "babeltrace2",
+   null
+  ]
+ ],
+ "sotruss": [
+  [
+   "sotruss",
+   null
+  ]
+ ],
+ "libipt": [
+  [
+   "libipt",
+   null
+  ],
+  [
+   "intel processor trace",
+   "libipt"
+  ]
+ ],
+ "Undo LiveRecorder": [
+  [
+   "undo liverecorder",
+   null
+  ],
+  [
+   "liverecorder",
+   "undo"
+  ]
+ ],
+ "Jumpshot": [
+  [
+   "jumpshot",
+   "mpi"
+  ],
+  [
+   "jumpshot",
+   "trace"
+  ]
+ ],
+ "perf trace": [
+  [
+   "perf trace",
+   null
+  ]
+ ],
+ "relayfs": [
+  [
+   "relayfs",
+   null
+  ],
+  [
+   "relay",
+   "kernel"
+  ]
+ ],
+ "OTF2": [
+  [
+   "otf2",
+   null
+  ],
+  [
+   "open trace format 2",
+   null
+  ]
+ ],
+ "USDT": [
+  [
+   "usdt",
+   "tracing"
+  ],
+  [
+   "user statically defined tracing",
+   null
+  ]
+ ],
+ "latency-collector": [
+  [
+   "latency-collector",
+   null
+  ],
+  [
+   "latency collector",
+   "tracing"
+  ]
+ ],
+ "tracexec": [
+  [
+   "tracexec",
+   null
+  ]
+ ],
+ "HUATUO": [
+  [
+   "huatuo",
+   "ebpf"
+  ],
+  [
+   "huatuo",
+   "tracing"
+  ]
+ ],
+ "Vampir": [
+  [
+   "vampir",
+   "trace"
+  ],
+  [
+   "vampir",
+   "hpc"
+  ]
+ ],
+ "ROCTracer": [
+  [
+   "roctracer",
+   null
+  ]
+ ],
+ "go tool trace": [
+  [
+   "go tool trace",
+   null
+  ]
+ ],
+ "Java Flight Recorder": [
+  [
+   "java flight recorder",
+   null
+  ],
+  [
+   "jfr",
+   "java"
+  ]
+ ],
+ "jprobes": [
+  [
+   "jprobes",
+   null
+  ],
+  [
+   "jprobe",
+   "kprobes"
+  ]
+ ],
+ "mtrace": [
+  [
+   "mtrace",
+   "malloc"
+  ],
+  [
+   "mtrace",
+   "glibc"
+  ]
+ ],
+ "NVIDIA Nsight Systems": [
+  [
+   "nsight systems",
+   null
+  ],
+  [
+   "nsys",
+   "nvidia"
+  ]
+ ],
+ "VampirTrace": [
+  [
+   "vampirtrace",
+   null
+  ]
+ ],
+ "Runtime Verification": [
+  [
+   "runtime verification",
+   "kernel"
+  ]
+ ],
+ "HiSilicon PCIe Tune and Trace (PTT)": [
+  [
+   "hisilicon ptt",
+   null
+  ],
+  [
+   "hisilicon pcie tune and trace",
+   null
+  ]
+ ],
+ "Branch Trace Store": [
+  [
+   "branch trace store",
+   null
+  ],
+  [
+   "bts",
+   "intel"
+  ]
  ]
 }

@@ -1,4 +1,13 @@
 {
+ ".NET memory model": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Delta consistency (Wikipedia lists it under consistency models, but it is a replicated-service/distributed-systems time-bounded consistency level (eventual consistency variant), out of scope per spec's replicated-database consistency levels.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": ".NET/CLI memory model is a real language-runtime model, like Java and C#."
+  }
+ ],
  "Causal+ consistency": [
   {
    "first_why": "Distributed-systems model (COPS); variant of causal memory, but replicated-store scope is ambiguous.",
@@ -9,6 +18,15 @@
    "verdict": "reject",
    "when": "2026-12-18 03:01 UTC",
    "why": "COPS geo-replicated key-value store consistency level; replicated-database levels are out of scope"
+  }
+ ],
+ "Chapel memory consistency model": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Delta consistency (Wikipedia lists it under consistency models, but it is a replicated-service/distributed-systems time-bounded consistency level (eventual consistency variant), out of scope per spec's replicated-database consistency levels.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Chapel defines a memory consistency model in its language spec."
   }
  ],
  "DRF-SC": [
@@ -28,6 +46,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:41 UTC",
    "why": "DRFrlx is a named data-race-free model with relaxed atomics (Sinclair et al.)."
+  }
+ ],
+ "DRFx": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Delta consistency (Wikipedia lists it under consistency models, but it is a replicated-service/distributed-systems time-bounded consistency level (eventual consistency variant), out of scope per spec's replicated-database consistency levels.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "DRFx is a real published memory model (Marino et al.) with data-race-free exceptions."
+  }
+ ],
+ "Dag consistency": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Delta consistency (Wikipedia lists it under consistency models, but it is a replicated-service/distributed-systems time-bounded consistency level (eventual consistency variant), out of scope per spec's replicated-database consistency levels.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Dag consistency is a real Cilk/Blumofe model from the literature."
   }
  ],
  "Data-race-free": [
@@ -69,6 +105,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:41 UTC",
    "why": "Named temporal consistency model from Beehive software DSM (Singla et al. 1997)"
+  },
+  {
+   "first_why": "Real Wikipedia-listed consistency model, but it's a distributed/time-bounded one; scope ambiguous.",
+   "found_n": 6,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Wikipedia lists it under consistency models, but it is a replicated-service/distributed-systems time-bounded consistency level (eventual consistency variant), out of scope per spec's replicated-database consistency levels.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Delta consistency (Wikipedia lists it under consistency models, but it is a replicated-service/distributed-systems time-bounded consistency level (eventual consistency variant), out of scope per spec's replicated-database consistency levels.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Named shared-memory model (Beehive, Singla et al.); Wikipedia lists it under consistency models."
   }
  ],
  "Flat model": [
@@ -80,6 +126,16 @@
    "run": "precision check 4/7; flagged (stayed in the Inbox): Flat model (Generic phrase, not a recognized memory consistency model name; no evidence it exists as one.); Properly labeled models (Properly-labeled (PL) programs are a class of programs in Gharachorloo's work on release consistency, not a distinct named model; generic plural description.); Flowing model (Not a known memory consistency model; looks invented from memory with no source.)",
    "verdict": "accept",
    "when": "2026-12-22 05:41 UTC",
+   "why": "Flat: named operational ARMv8 concurrency model (Pulte et al. 2018)."
+  },
+  {
+   "first_why": "Flat model is the Flur et al. ARM operational model; real but ambiguous name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Delta consistency (Wikipedia lists it under consistency models, but it is a replicated-service/distributed-systems time-bounded consistency level (eventual consistency variant), out of scope per spec's replicated-database consistency levels.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
    "why": "Flat: named operational ARMv8 concurrency model (Pulte et al. 2018)."
   }
  ],
@@ -93,6 +149,13 @@
    "verdict": "accept",
    "when": "2026-12-22 05:41 UTC",
    "why": "Flowing: named operational ARM concurrency model (Flur et al. 2016)."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Delta consistency (Wikipedia lists it under consistency models, but it is a replicated-service/distributed-systems time-bounded consistency level (eventual consistency variant), out of scope per spec's replicated-database consistency levels.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Flowing model is a real ARM operational memory model (Pulte et al.)."
   }
  ],
  "Fork consistency": [
@@ -104,6 +167,178 @@
    "why": "Untrusted-server service consistency, not shared-memory ordering; out as service consistency level."
   }
  ],
+ "GAM": [
+  {
+   "first_why": "GAM (General Atomic Memory model, Zhang et al.) is real, but the name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Delta consistency (Wikipedia lists it under consistency models, but it is a replicated-service/distributed-systems time-bounded consistency level (eventual consistency variant), out of scope per spec's replicated-database consistency levels.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "General Atomic Memory model, Zhang et al. 2018; a named weak memory model."
+  }
+ ],
+ "IBM 370 memory model": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Delta consistency (Wikipedia lists it under consistency models, but it is a replicated-service/distributed-systems time-bounded consistency level (eventual consistency variant), out of scope per spec's replicated-database consistency levels.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "IBM 370 is a historical ISA with a defined TSO-like memory model."
+  }
+ ],
+ "IBM System/370 memory model": [
+  {
+   "of": "IBM 370 memory model",
+   "outcome": "left: alias of 'IBM 370 memory model', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Delta consistency (Wikipedia lists it under consistency models, but it is a replicated-service/distributed-systems time-bounded consistency level (eventual consistency variant), out of scope per spec's replicated-database consistency levels.)",
+   "verdict": "alias",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Same model, alternate spelling of IBM 370 memory model."
+  }
+ ],
+ "Kotlin memory model": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Delta consistency (Wikipedia lists it under consistency models, but it is a replicated-service/distributed-systems time-bounded consistency level (eventual consistency variant), out of scope per spec's replicated-database consistency levels.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Kotlin/Native has a documented memory model; a language-level model."
+  }
+ ],
+ "Local DRF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Delta consistency (Wikipedia lists it under consistency models, but it is a replicated-service/distributed-systems time-bounded consistency level (eventual consistency variant), out of scope per spec's replicated-database consistency levels.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Local DRF is a real model (Dolan et al., PLDI 2018) for OCaml."
+  }
+ ],
+ "MIPS memory model": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Delta consistency (Wikipedia lists it under consistency models, but it is a replicated-service/distributed-systems time-bounded consistency level (eventual consistency variant), out of scope per spec's replicated-database consistency levels.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "MIPS ISA defines a memory model, a hardware ISA model."
+  }
+ ],
+ "MPI RMA memory model": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Delta consistency (Wikipedia lists it under consistency models, but it is a replicated-service/distributed-systems time-bounded consistency level (eventual consistency variant), out of scope per spec's replicated-database consistency levels.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "MPI-3 RMA defines separate and unified memory models."
+  }
+ ],
+ "Metal memory model": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Delta consistency (Wikipedia lists it under consistency models, but it is a replicated-service/distributed-systems time-bounded consistency level (eventual consistency variant), out of scope per spec's replicated-database consistency levels.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Metal Shading Language defines a GPU memory model."
+  }
+ ],
+ "Modular relaxed dependencies": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Delta consistency (Wikipedia lists it under consistency models, but it is a replicated-service/distributed-systems time-bounded consistency level (eventual consistency variant), out of scope per spec's replicated-database consistency levels.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Modular relaxed dependencies is a real published memory model (Paviotti et al., ESOP 2020)."
+  }
+ ],
+ "ORC11": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Delta consistency (Wikipedia lists it under consistency models, but it is a replicated-service/distributed-systems time-bounded consistency level (eventual consistency variant), out of scope per spec's replicated-database consistency levels.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "ORC11 is a real model from the RustBelt/iRC11 literature."
+  }
+ ],
+ "OpenSHMEM memory model": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Delta consistency (Wikipedia lists it under consistency models, but it is a replicated-service/distributed-systems time-bounded consistency level (eventual consistency variant), out of scope per spec's replicated-database consistency levels.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "OpenSHMEM specifies a memory model for PGAS programming."
+  }
+ ],
+ "PA-RISC memory model": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Delta consistency (Wikipedia lists it under consistency models, but it is a replicated-service/distributed-systems time-bounded consistency level (eventual consistency variant), out of scope per spec's replicated-database consistency levels.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "PA-RISC is an ISA with a defined memory ordering model."
+  }
+ ],
+ "PLpc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Delta consistency (Wikipedia lists it under consistency models, but it is a replicated-service/distributed-systems time-bounded consistency level (eventual consistency variant), out of scope per spec's replicated-database consistency levels.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "PLpc is a real property-labeled model from Gharachorloo et al."
+  }
+ ],
+ "POP model": [
+  {
+   "first_why": "POP (Partial Order Propagation) is real, from Alglave et al.'s ARM work, but the name is obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Delta consistency (Wikipedia lists it under consistency models, but it is a replicated-service/distributed-systems time-bounded consistency level (eventual consistency variant), out of scope per spec's replicated-database consistency levels.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "POP (Partial Order Propagation) model, Flur et al. 2016; a named ARMv8 model."
+  }
+ ],
+ "PTSO": [
+  {
+   "first_why": "Persistent TSO is a persistency model; it may not be a plain consistency model.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Delta consistency (Wikipedia lists it under consistency models, but it is a replicated-service/distributed-systems time-bounded consistency level (eventual consistency variant), out of scope per spec's replicated-database consistency levels.)",
+   "verdict": "reject",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Persistency model for NVM ordering; its consistency part is plain x86-TSO."
+  }
+ ],
+ "Pomsets with preconditions": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Delta consistency (Wikipedia lists it under consistency models, but it is a replicated-service/distributed-systems time-bounded consistency level (eventual consistency variant), out of scope per spec's replicated-database consistency levels.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Pomsets with preconditions is a real memory model (Jeffrey and Riely)."
+  }
+ ],
+ "Promising 2.0": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Delta consistency (Wikipedia lists it under consistency models, but it is a replicated-service/distributed-systems time-bounded consistency level (eventual consistency variant), out of scope per spec's replicated-database consistency levels.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Promising Semantics 2.0 is a real published model (Lee et al., PLDI 2020)."
+  }
+ ],
+ "Promising-ARM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Delta consistency (Wikipedia lists it under consistency models, but it is a replicated-service/distributed-systems time-bounded consistency level (eventual consistency variant), out of scope per spec's replicated-database consistency levels.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Promising-ARM is a real operational model (Pulte et al. PLDI 2019)."
+  }
+ ],
  "Properly labeled models": [
   {
    "first_why": "Properly labeled is a Gharachorloo class of models, real but a category.",
@@ -113,6 +348,16 @@
    "run": "precision check 4/7; flagged (stayed in the Inbox): Flat model (Generic phrase, not a recognized memory consistency model name; no evidence it exists as one.); Properly labeled models (Properly-labeled (PL) programs are a class of programs in Gharachorloo's work on release consistency, not a distinct named model; generic plural description.); Flowing model (Not a known memory consistency model; looks invented from memory with no source.)",
    "verdict": "accept",
    "when": "2026-12-22 05:41 UTC",
+   "why": "Gharachorloo's PL/PLpc programmer-centric memory models, analogous to DRF."
+  },
+  {
+   "first_why": "Properly labeled is a Gharachorloo class of models, real but a category.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Delta consistency (Wikipedia lists it under consistency models, but it is a replicated-service/distributed-systems time-bounded consistency level (eventual consistency variant), out of scope per spec's replicated-database consistency levels.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
    "why": "Gharachorloo's PL/PLpc programmer-centric memory models, analogous to DRF."
   }
  ],
@@ -162,6 +407,15 @@
    "why": "Rust officially adopts the C++20 atomics memory model."
   }
  ],
+ "SYCL memory model": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Delta consistency (Wikipedia lists it under consistency models, but it is a replicated-service/distributed-systems time-bounded consistency level (eventual consistency variant), out of scope per spec's replicated-database consistency levels.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "SYCL defines its own memory model."
+  }
+ ],
  "Safe semantics": [
   {
    "first_why": "Lamport's safe register semantics; shared-memory related but a register-level notion, not clearly a model.",
@@ -195,6 +449,24 @@
    "why": "Generic term for strict replica consistency, not a specific named memory model."
   }
  ],
+ "Strong release-acquire": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Delta consistency (Wikipedia lists it under consistency models, but it is a replicated-service/distributed-systems time-bounded consistency level (eventual consistency variant), out of scope per spec's replicated-database consistency levels.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Strong release-acquire is a real named model (Lahav et al.)."
+  }
+ ],
+ "Titanium memory model": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Delta consistency (Wikipedia lists it under consistency models, but it is a replicated-service/distributed-systems time-bounded consistency level (eventual consistency variant), out of scope per spec's replicated-database consistency levels.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Titanium language has a documented memory model."
+  }
+ ],
  "Vector-field consistency": [
   {
    "outcome": "rejected",
@@ -202,6 +474,33 @@
    "verdict": "reject",
    "when": "2026-12-18 03:01 UTC",
    "why": "Replica consistency for multiplayer games, not a shared-memory ordering model."
+  }
+ ],
+ "WeakestMO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Delta consistency (Wikipedia lists it under consistency models, but it is a replicated-service/distributed-systems time-bounded consistency level (eventual consistency variant), out of scope per spec's replicated-database consistency levels.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "WeakestMO is a real published memory model (Chakraborty and Vafeiadis, POPL 2019)."
+  }
+ ],
+ "WebGPU memory model": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Delta consistency (Wikipedia lists it under consistency models, but it is a replicated-service/distributed-systems time-bounded consistency level (eventual consistency variant), out of scope per spec's replicated-database consistency levels.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "WebGPU/WGSL defines a memory model, a GPU API model."
+  }
+ ],
+ "view-based consistency": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Delta consistency (Wikipedia lists it under consistency models, but it is a replicated-service/distributed-systems time-bounded consistency level (eventual consistency variant), out of scope per spec's replicated-database consistency levels.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "View-based consistency is a real DSM model (Huang et al.)."
   }
  ],
  "x86-CC": [

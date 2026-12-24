@@ -33,3 +33,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - RK67 (suggested: race) — Generic stages/order label in Khashin's table, a description not a name.
 - SDIRK_2_1_2 (suggested: heisenbug) — ARKODE Butcher-table constant passed as parameter, not a typed solver name.
 - Verner / AutoVern (suggested: race) — Combined doc heading, not one name; Verner methods belong on their own line.
+
+## 2026-12-22
+
+- PureGebal (suggested: heisenbug) — Pure-Julia LAPACK gebal matrix balancing routine, not an ODE solver
+- adaptive_krylov (suggested: heisenbug) — An option/keyword for exponential integrators, not a solver.

@@ -202,5 +202,161 @@
  "pseudodecimal encoding": {
   "score": 0.65,
   "confidence": 0.7
+ },
+ "DELTARANGE_COMP": {
+  "score": 1.07,
+  "confidence": 0.44
+ },
+ "DateTimeParts": {
+  "score": 1.67,
+  "confidence": 0.43
+ },
+ "Mainly constant encoding": {
+  "score": 1.04,
+  "confidence": 0.47
+ },
+ "OnPair": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "PDICT": {
+  "score": 0.86,
+  "confidence": 0.56
+ },
+ "QMX": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "SimplePFOR": {
+  "score": 1.0,
+  "confidence": 0.7
+ },
+ "TS_2DIFF": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "VSEncoding": {
+  "score": 1.06,
+  "confidence": 0.45
+ },
+ "fpzip": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "FrequencyPartitionEncoding": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "Mostly n": {
+  "score": 1.85,
+  "confidence": 0.09
+ },
+ "SubIntSplitEncoding": {
+  "score": 0.35,
+  "confidence": 0.83
+ },
+ "decimal-byte-parts": {
+  "score": 1.28,
+  "confidence": 0.34
+ },
+ "Plain": {
+  "score": 2.77,
+  "confidence": 0.02
+ },
+ "Zigzag encoding": {
+  "score": 1.9,
+  "confidence": 0.5
+ },
+ "Varint encoding": {
+  "score": 3.03,
+  "confidence": 0.6
+ },
+ "Huffman coding": {
+  "score": 3.5,
+  "confidence": 0.12
+ },
+ "Bit-vector encoding": {
+  "score": 2.44,
+  "confidence": 0.56
+ },
+ "Constant encoding": {
+  "score": 1.3,
+  "confidence": 0.32
+ },
+ "Null suppression": {
+  "score": 1.54,
+  "confidence": 0.49
+ },
+ "AZ64": {
+  "score": 1.91,
+  "confidence": 0.4
+ },
+ "MOSTLY16": {
+  "score": 0.96,
+  "confidence": 0.51
+ },
+ "MOSTLY32": {
+  "score": 1.01,
+  "confidence": 0.46
+ },
+ "MOSTLY8": {
+  "score": 1.07,
+  "confidence": 0.46
+ },
+ "BtrBlocks": {
+  "score": 0.93,
+  "confidence": 0.54
+ },
+ "DICT_FSST": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "Elias gamma coding": {
+  "score": 1.65,
+  "confidence": 0.6
+ },
+ "Elias delta coding": {
+  "score": 1.43,
+  "confidence": 0.66
+ },
+ "Golomb coding": {
+  "score": 1.41,
+  "confidence": 0.64
+ },
+ "Byte shuffle": {
+  "score": 0.89,
+  "confidence": 0.58
+ },
+ "SentinelEncoding": {
+  "score": 1.66,
+  "confidence": 0.48
+ },
+ "SparseBoolEncoding": {
+  "score": 1.03,
+  "confidence": 0.65
+ },
+ "Direct": {
+  "score": 2.41,
+  "confidence": 0.14
+ },
+ "Short Repeat": {
+  "score": 1.92,
+  "confidence": 0.36
+ },
+ "Partitioned Elias-Fano": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "BUFF": {
+  "score": 1.28,
+  "confidence": 0.37
+ },
+ "ByteSlice": {
+  "score": 1.06,
+  "confidence": 0.5
+ },
+ "COMMONDELTA_COMP": {
+  "score": 1.33,
+  "confidence": 0.36
  }
 }

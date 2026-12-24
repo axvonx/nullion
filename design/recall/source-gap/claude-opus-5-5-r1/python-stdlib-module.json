@@ -1,0 +1,373 @@
+{
+ "cid": "python-stdlib-module",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Modules removed by PEP 594 in Python 3.13",
+   "why": "The sources are current main-branch listings, so the dead-battery modules deleted in 3.13 no longer have files in Lib, Modules or Doc/library.",
+   "answers": [
+    {
+     "name": "telnetlib",
+     "aliases": []
+    },
+    {
+     "name": "cgi",
+     "aliases": []
+    },
+    {
+     "name": "cgitb",
+     "aliases": []
+    },
+    {
+     "name": "imghdr",
+     "aliases": []
+    },
+    {
+     "name": "nntplib",
+     "aliases": []
+    },
+    {
+     "name": "audioop",
+     "aliases": []
+    },
+    {
+     "name": "crypt",
+     "aliases": []
+    },
+    {
+     "name": "pipes",
+     "aliases": []
+    },
+    {
+     "name": "sndhdr",
+     "aliases": []
+    },
+    {
+     "name": "xdrlib",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://peps.python.org/pep-0594/",
+     "path": "",
+     "why": "lists every module removed in 3.13"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.python.org/3.12/py-modindex.html",
+     "path": "",
+     "why": "last module index that still documents them"
+    }
+   ]
+  },
+  {
+   "kind": "Python 2 standard library modules",
+   "why": "The sources describe CPython 3 main only, so modules that existed only in the 2.x line are absent.",
+   "answers": [
+    {
+     "name": "urllib2",
+     "aliases": []
+    },
+    {
+     "name": "urlparse",
+     "aliases": []
+    },
+    {
+     "name": "httplib",
+     "aliases": []
+    },
+    {
+     "name": "cPickle",
+     "aliases": [
+      "cpickle"
+     ]
+    },
+    {
+     "name": "cStringIO",
+     "aliases": [
+      "cstringio"
+     ]
+    },
+    {
+     "name": "StringIO",
+     "aliases": []
+    },
+    {
+     "name": "commands",
+     "aliases": []
+    },
+    {
+     "name": "md5",
+     "aliases": []
+    },
+    {
+     "name": "sets",
+     "aliases": []
+    },
+    {
+     "name": "popen2",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://docs.python.org/2.7/py-modindex.html",
+     "path": "",
+     "why": "full Python 2.7 module index"
+    }
+   ]
+  },
+  {
+   "kind": "Python 3 modules removed before 3.13",
+   "why": "Modules dropped from Python 3.8 to 3.12 are gone from current main, so no main-branch listing names them.",
+   "answers": [
+    {
+     "name": "distutils",
+     "aliases": []
+    },
+    {
+     "name": "imp",
+     "aliases": []
+    },
+    {
+     "name": "asyncore",
+     "aliases": []
+    },
+    {
+     "name": "asynchat",
+     "aliases": []
+    },
+    {
+     "name": "smtpd",
+     "aliases": []
+    },
+    {
+     "name": "binhex",
+     "aliases": []
+    },
+    {
+     "name": "formatter",
+     "aliases": []
+    },
+    {
+     "name": "parser",
+     "aliases": []
+    },
+    {
+     "name": "symbol",
+     "aliases": []
+    },
+    {
+     "name": "macpath",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://docs.python.org/3.11/py-modindex.html",
+     "path": "",
+     "why": "module index that still lists most of these"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.python.org/3.8/py-modindex.html",
+     "path": "",
+     "why": "module index that still lists parser, symbol and formatter"
+    }
+   ]
+  },
+  {
+   "kind": "Submodules documented only inside the parent package's page",
+   "why": "These submodules have no .rst file and no top-level file of their own, so file listings never show their dotted names.",
+   "answers": [
+    {
+     "name": "importlib.abc",
+     "aliases": []
+    },
+    {
+     "name": "importlib.machinery",
+     "aliases": []
+    },
+    {
+     "name": "importlib.util",
+     "aliases": []
+    },
+    {
+     "name": "multiprocessing.pool",
+     "aliases": []
+    },
+    {
+     "name": "multiprocessing.managers",
+     "aliases": []
+    },
+    {
+     "name": "multiprocessing.connection",
+     "aliases": []
+    },
+    {
+     "name": "multiprocessing.dummy",
+     "aliases": []
+    },
+    {
+     "name": "multiprocessing.sharedctypes",
+     "aliases": []
+    },
+    {
+     "name": "curses.textpad",
+     "aliases": []
+    },
+    {
+     "name": "json.tool",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/python-modindex.txt",
+     "path": "",
+     "why": "module index that includes dotted submodules"
+    },
+    {
+     "kind": "github",
+     "ref": "python/cpython",
+     "path": "Doc/library/multiprocessing.rst",
+     "why": "module:: directives for the submodules"
+    },
+    {
+     "kind": "github",
+     "ref": "python/cpython",
+     "path": "Doc/library/importlib.rst",
+     "why": "module:: directives for abc, machinery and util"
+    }
+   ]
+  },
+  {
+   "kind": "Backend and codec submodules inside packages",
+   "why": "These live in Lib subdirectories and are documented within dbm.rst, codecs.rst or pyexpat.rst, so neither a top-level file listing nor a per-file doc listing reaches them.",
+   "answers": [
+    {
+     "name": "dbm.gnu",
+     "aliases": []
+    },
+    {
+     "name": "dbm.ndbm",
+     "aliases": []
+    },
+    {
+     "name": "dbm.dumb",
+     "aliases": []
+    },
+    {
+     "name": "dbm.sqlite3",
+     "aliases": []
+    },
+    {
+     "name": "encodings.idna",
+     "aliases": []
+    },
+    {
+     "name": "encodings.mbcs",
+     "aliases": []
+    },
+    {
+     "name": "encodings.utf_8_sig",
+     "aliases": []
+    },
+    {
+     "name": "xml.parsers.expat.errors",
+     "aliases": []
+    },
+    {
+     "name": "xml.parsers.expat.model",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/python-modindex.txt",
+     "path": "",
+     "why": "lists these dotted modules"
+    },
+    {
+     "kind": "github",
+     "ref": "python/cpython",
+     "path": "Doc/library/dbm.rst",
+     "why": "module:: directives for the dbm backends"
+    },
+    {
+     "kind": "github",
+     "ref": "python/cpython",
+     "path": "Doc/library/codecs.rst",
+     "why": "module:: directives for the encodings submodules"
+    }
+   ]
+  },
+  {
+   "kind": "test package and test.support helpers",
+   "why": "These are all documented on a single test.rst page and live in Lib/test/support, so the file-level listings name at most test.",
+   "answers": [
+    {
+     "name": "test",
+     "aliases": []
+    },
+    {
+     "name": "test.support",
+     "aliases": []
+    },
+    {
+     "name": "test.regrtest",
+     "aliases": []
+    },
+    {
+     "name": "test.support.socket_helper",
+     "aliases": []
+    },
+    {
+     "name": "test.support.script_helper",
+     "aliases": []
+    },
+    {
+     "name": "test.support.bytecode_helper",
+     "aliases": []
+    },
+    {
+     "name": "test.support.threading_helper",
+     "aliases": []
+    },
+    {
+     "name": "test.support.os_helper",
+     "aliases": []
+    },
+    {
+     "name": "test.support.import_helper",
+     "aliases": []
+    },
+    {
+     "name": "test.support.warnings_helper",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "python/cpython",
+     "path": "Doc/library/test.rst",
+     "why": "module:: directives for every helper"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/python-modindex.txt",
+     "path": "",
+     "why": "module index lists them"
+    }
+   ]
+  }
+ ]
+}

@@ -1016,5 +1016,703 @@
    "bypass slow division",
    null
   ]
+ ],
+ "Autobox elimination": [
+  [
+   "autobox elimination",
+   null
+  ]
+ ],
+ "Live range splitting": [
+  [
+   "live range splitting",
+   null
+  ]
+ ],
+ "Loop perforation": [
+  [
+   "loop perforation",
+   null
+  ]
+ ],
+ "niche optimization": [
+  [
+   "niche optimization",
+   null
+  ],
+  [
+   "niche",
+   "enum"
+  ]
+ ],
+ "loop skewing": [
+  [
+   "loop skewing",
+   null
+  ]
+ ],
+ "List scheduling": [
+  [
+   "list scheduling",
+   "instruction"
+  ]
+ ],
+ "Enabling transformation": [
+  [
+   "enabling transformation",
+   null
+  ],
+  [
+   "enabling transformations",
+   null
+  ]
+ ],
+ "Pettis-Hansen code positioning": [
+  [
+   "pettis-hansen",
+   null
+  ],
+  [
+   "pettis and hansen",
+   null
+  ]
+ ],
+ "Guarded devirtualization": [
+  [
+   "guarded devirtualization",
+   null
+  ]
+ ],
+ "Destination propagation": [
+  [
+   "destination propagation",
+   "copy"
+  ]
+ ],
+ "Value range propagation": [
+  [
+   "value range propagation",
+   null
+  ],
+  [
+   "vrp",
+   "compiler"
+  ]
+ ],
+ "lock coarsening": [
+  [
+   "lock coarsening",
+   null
+  ],
+  [
+   "lock coalescing",
+   null
+  ]
+ ],
+ "switch conversion": [
+  [
+   "switch conversion",
+   "gcc"
+  ]
+ ],
+ "Diamond tiling": [
+  [
+   "diamond tiling",
+   null
+  ]
+ ],
+ "Lock elision": [
+  [
+   "lock elision",
+   null
+  ]
+ ],
+ "Batch normalization folding": [
+  [
+   "batch norm folding",
+   null
+  ],
+  [
+   "batch normalization folding",
+   null
+  ],
+  [
+   "bn folding",
+   "inference"
+  ]
+ ],
+ "Defunctionalization": [
+  [
+   "defunctionalization",
+   "compiler"
+  ]
+ ],
+ "Superblock formation": [
+  [
+   "superblock formation",
+   null
+  ]
+ ],
+ "Null check elimination": [
+  [
+   "null check elimination",
+   null
+  ]
+ ],
+ "Transpose folding": [
+  [
+   "transpose folding",
+   null
+  ]
+ ],
+ "swing modulo scheduling": [
+  [
+   "swing modulo scheduling",
+   null
+  ],
+  [
+   "sms",
+   "modulo"
+  ]
+ ],
+ "Percolation scheduling": [
+  [
+   "percolation scheduling",
+   null
+  ]
+ ],
+ "return value optimization": [
+  [
+   "return value optimization",
+   null
+  ],
+  [
+   "rvo",
+   "copy"
+  ]
+ ],
+ "Array regrouping": [
+  [
+   "array regrouping",
+   null
+  ]
+ ],
+ "Global code motion": [
+  [
+   "global code motion",
+   null
+  ],
+  [
+   "gcm",
+   "scheduling"
+  ]
+ ],
+ "loop reversal": [
+  [
+   "loop reversal",
+   null
+  ]
+ ],
+ "Function reordering": [
+  [
+   "function reordering",
+   "linker"
+  ]
+ ],
+ "Allocation sinking": [
+  [
+   "allocation sinking",
+   null
+  ]
+ ],
+ "type specialization": [
+  [
+   "type specialization",
+   "jit"
+  ]
+ ],
+ "stack slot coloring": [
+  [
+   "stack slot coloring",
+   null
+  ]
+ ],
+ "Multi-output fusion": [
+  [
+   "multi-output fusion",
+   null
+  ]
+ ],
+ "Operator fusion": [
+  [
+   "operator fusion",
+   "graph"
+  ]
+ ],
+ "named return value optimization": [
+  [
+   "named return value optimization",
+   null
+  ],
+  [
+   "nrvo",
+   null
+  ]
+ ],
+ "Case-of-case": [
+  [
+   "case-of-case",
+   null
+  ],
+  [
+   "case of case",
+   "ghc"
+  ]
+ ],
+ "Field reordering": [
+  [
+   "field reordering",
+   "struct"
+  ]
+ ],
+ "Case of known constructor": [
+  [
+   "case of known constructor",
+   null
+  ],
+  [
+   "known constructor",
+   "ghc"
+  ]
+ ],
+ "Indirect call promotion": [
+  [
+   "indirect call promotion",
+   null
+  ],
+  [
+   "icp",
+   "profile"
+  ]
+ ],
+ "loop normalization": [
+  [
+   "loop normalization",
+   "compiler"
+  ]
+ ],
+ "on-stack replacement": [
+  [
+   "on-stack replacement",
+   null
+  ],
+  [
+   "on stack replacement",
+   null
+  ],
+  [
+   "osr",
+   "jit"
+  ]
+ ],
+ "predictive commoning": [
+  [
+   "predictive commoning",
+   null
+  ]
+ ],
+ "register coalescing": [
+  [
+   "register coalescing",
+   null
+  ]
+ ],
+ "Constructor specialization": [
+  [
+   "constructor specialization",
+   null
+  ]
+ ],
+ "Identical code folding": [
+  [
+   "identical code folding",
+   null
+  ],
+  [
+   "icf",
+   "linker"
+  ]
+ ],
+ "Block Placement": [
+  [
+   "basic block placement",
+   null
+  ],
+  [
+   "block placement",
+   "compiler"
+  ]
+ ],
+ "Reverse if-conversion": [
+  [
+   "reverse if-conversion",
+   null
+  ]
+ ],
+ "Implicit null check": [
+  [
+   "implicit null check",
+   null
+  ],
+  [
+   "implicit null checks",
+   null
+  ]
+ ],
+ "strip mining": [
+  [
+   "strip mining",
+   "loop"
+  ],
+  [
+   "loop sectioning",
+   null
+  ]
+ ],
+ "load elimination": [
+  [
+   "load elimination",
+   null
+  ],
+  [
+   "redundant load elimination",
+   null
+  ]
+ ],
+ "Let floating": [
+  [
+   "let floating",
+   null
+  ],
+  [
+   "let-floating",
+   null
+  ]
+ ],
+ "Modulo variable expansion": [
+  [
+   "modulo variable expansion",
+   null
+  ]
+ ],
+ "Supercompilation": [
+  [
+   "supercompilation",
+   null
+  ]
+ ],
+ "worker/wrapper transformation": [
+  [
+   "worker/wrapper transformation",
+   null
+  ],
+  [
+   "worker wrapper",
+   "ghc"
+  ]
+ ],
+ "Scalar expansion": [
+  [
+   "scalar expansion",
+   null
+  ]
+ ],
+ "Lambda lifting": [
+  [
+   "lambda lifting",
+   null
+  ]
+ ],
+ "Dead stripping": [
+  [
+   "dead stripping",
+   null
+  ],
+  [
+   "dead code stripping",
+   null
+  ]
+ ],
+ "phi optimization": [
+  [
+   "phi optimization",
+   "ssa"
+  ]
+ ],
+ "shortcut fusion": [
+  [
+   "shortcut fusion",
+   null
+  ],
+  [
+   "foldr/build",
+   null
+  ]
+ ],
+ "Modulo scheduling": [
+  [
+   "modulo scheduling",
+   null
+  ]
+ ],
+ "machine code outlining": [
+  [
+   "machine outlining",
+   null
+  ],
+  [
+   "machine code outlining",
+   null
+  ],
+  [
+   "machine outliner",
+   null
+  ]
+ ],
+ "Hyperblock formation": [
+  [
+   "hyperblock formation",
+   null
+  ]
+ ],
+ "store merging": [
+  [
+   "store merging",
+   null
+  ]
+ ],
+ "Induction variable recognition and elimination": [
+  [
+   "induction variable elimination",
+   null
+  ],
+  [
+   "induction variable recognition",
+   null
+  ]
+ ],
+ "Internalize Global Symbols": [
+  [
+   "internalize",
+   "llvm"
+  ],
+  [
+   "internalize global symbols",
+   null
+  ]
+ ],
+ "Dominator-based value numbering": [
+  [
+   "dominator-based value numbering",
+   null
+  ],
+  [
+   "dominator value numbering",
+   null
+  ]
+ ],
+ "Branch chaining": [
+  [
+   "branch chaining",
+   null
+  ]
+ ],
+ "Array contraction": [
+  [
+   "array contraction",
+   null
+  ]
+ ],
+ "Inline caching": [
+  [
+   "inline caching",
+   null
+  ],
+  [
+   "polymorphic inline cache",
+   null
+  ],
+  [
+   "inline cache",
+   "polymorphic"
+  ]
+ ],
+ "Delay slot filling": [
+  [
+   "delay slot filling",
+   null
+  ],
+  [
+   "delay slot scheduling",
+   null
+  ]
+ ],
+ "If-combining": [
+  [
+   "if-combining",
+   "compiler"
+  ],
+  [
+   "if combining",
+   "compiler"
+  ]
+ ],
+ "Treegion scheduling": [
+  [
+   "treegion scheduling",
+   null
+  ]
+ ],
+ "Write barrier elimination": [
+  [
+   "write barrier elimination",
+   null
+  ]
+ ],
+ "Contification": [
+  [
+   "contification",
+   null
+  ]
+ ],
+ "Static argument transformation": [
+  [
+   "static argument transformation",
+   null
+  ]
+ ],
+ "All-reduce combining": [
+  [
+   "all-reduce combining",
+   null
+  ],
+  [
+   "all-reduce combiner",
+   null
+  ],
+  [
+   "allreduce combiner",
+   null
+  ]
+ ],
+ "wavefront parallelization": [
+  [
+   "wavefront parallelization",
+   null
+  ]
+ ],
+ "Macro-fusion scheduling": [
+  [
+   "macro fusion",
+   "scheduling"
+  ]
+ ],
+ "Loop optimization": [
+  [
+   "loop optimization",
+   "compiler"
+  ],
+  [
+   "loop optimisation",
+   "compiler"
+  ]
+ ],
+ "Interprocedural constant propagation": [
+  [
+   "interprocedural constant propagation",
+   null
+  ],
+  [
+   "ipcp",
+   "gcc"
+  ]
+ ],
+ "loop coalescing": [
+  [
+   "loop coalescing",
+   null
+  ]
+ ],
+ "Tail merging": [
+  [
+   "tail merging",
+   null
+  ],
+  [
+   "cross jumping",
+   null
+  ]
+ ],
+ "Structure splitting": [
+  [
+   "structure splitting",
+   "field"
+  ],
+  [
+   "struct splitting",
+   "field"
+  ]
+ ],
+ "Eta expansion": [
+  [
+   "eta expansion",
+   null
+  ]
+ ],
+ "Loop fission and fusion": [
+  [
+   "loop fission and fusion",
+   null
+  ],
+  [
+   "loop fusion and fission",
+   null
+  ],
+  [
+   "loop fusion",
+   "fission"
+  ]
+ ],
+ "MemCpyOpt": [
+  [
+   "memcpyopt",
+   null
+  ]
+ ],
+ "Array padding": [
+  [
+   "array padding",
+   "cache"
+  ]
+ ],
+ "Store-to-load forwarding": [
+  [
+   "store-to-load forwarding",
+   null
+  ],
+  [
+   "store forwarding",
+   "load"
+  ]
+ ],
+ "AoS to SoA conversion": [
+  [
+   "aos to soa",
+   null
+  ],
+  [
+   "array of structures to structure of arrays",
+   null
+  ]
  ]
 }

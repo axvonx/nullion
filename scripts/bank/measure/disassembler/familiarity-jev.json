@@ -314,5 +314,321 @@
  "otool": {
   "score": 2.33,
   "confidence": 0.62
+ },
+ "OllyDbg": {
+  "score": 2.71,
+  "confidence": 0.65
+ },
+ "dis": {
+  "score": 2.47,
+  "confidence": 0.17
+ },
+ "dumpbin": {
+  "score": 1.88,
+  "confidence": 0.52
+ },
+ "angr": {
+  "score": 1.9,
+  "confidence": 0.64
+ },
+ "DeDe": {
+  "score": 1.23,
+  "confidence": 0.37
+ },
+ "Sothink SWF Decompiler": {
+  "score": 0.74,
+  "confidence": 0.77
+ },
+ "VB Decompiler": {
+  "score": 1.51,
+  "confidence": 0.68
+ },
+ "cuobjdump": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "nvdisasm": {
+  "score": 1.05,
+  "confidence": 0.76
+ },
+ "z80dasm": {
+  "score": 0.66,
+  "confidence": 0.67
+ },
+ "PE Explorer": {
+  "score": 1.81,
+  "confidence": 0.65
+ },
+ "Relyze": {
+  "score": 0.93,
+  "confidence": 0.7
+ },
+ "UQBT": {
+  "score": 0.5,
+  "confidence": 0.77
+ },
+ "JustDecompile": {
+  "score": 2.29,
+  "confidence": 0.69
+ },
+ "Medusa": {
+  "score": 0.98,
+  "confidence": 0.5
+ },
+ "Metasm": {
+  "score": 1.17,
+  "confidence": 0.74
+ },
+ "W32Dasm": {
+  "score": 1.98,
+  "confidence": 0.63
+ },
+ "libopcodes": {
+  "score": 0.74,
+  "confidence": 0.7
+ },
+ "Online Disassembler": {
+  "score": 1.76,
+  "confidence": 0.57
+ },
+ "BeebDis": {
+  "score": 0.46,
+  "confidence": 0.76
+ },
+ "Champollion": {
+  "score": 0.12,
+  "confidence": 0.97
+ },
+ "ChunkSpy": {
+  "score": 0.46,
+  "confidence": 0.76
+ },
+ "DCC": {
+  "score": 1.26,
+  "confidence": 0.37
+ },
+ "Ddisasm": {
+  "score": 1.25,
+  "confidence": 0.39
+ },
+ "Flasm": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "Cerbero Profiler": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "LDasm": {
+  "score": 1.44,
+  "confidence": 0.59
+ },
+ "Dare": {
+  "score": 1.18,
+  "confidence": 0.44
+ },
+ "ded": {
+  "score": 1.64,
+  "confidence": 0.38
+ },
+ "dedexer": {
+  "score": 1.65,
+  "confidence": 0.5
+ },
+ "dewolf": {
+  "score": 1.35,
+  "confidence": 0.34
+ },
+ "DREAM": {
+  "score": 1.07,
+  "confidence": 0.46
+ },
+ "Borg Disassembler": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ "GDA": {
+  "score": 1.9,
+  "confidence": 0.43
+ },
+ "IRA": {
+  "score": 1.16,
+  "confidence": 0.42
+ },
+ "dcc6502": {
+  "score": 0.67,
+  "confidence": 0.67
+ },
+ "dxa": {
+  "score": 1.67,
+  "confidence": 0.14
+ },
+ "dz80": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "envydis": {
+  "score": 0.83,
+  "confidence": 0.69
+ },
+ "m2c": {
+  "score": 0.76,
+  "confidence": 0.7
+ },
+ "mgbdis": {
+  "score": 0.72,
+  "confidence": 0.66
+ },
+ "oatdump": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "unidasm": {
+  "score": 1.88,
+  "confidence": 0.66
+ },
+ "unrpyc": {
+  "score": 1.73,
+  "confidence": 0.51
+ },
+ "yaxpeax": {
+  "score": 0.87,
+  "confidence": 0.7
+ },
+ "DiztinGUIsh": {
+  "score": 0.92,
+  "confidence": 0.71
+ },
+ "Porosity": {
+  "score": 0.56,
+  "confidence": 0.68
+ },
+ "SkoolKit": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "UE Explorer": {
+  "score": 1.79,
+  "confidence": 0.47
+ },
+ "UndertaleModTool": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "d52": {
+  "score": 1.03,
+  "confidence": 0.46
+ },
+ "f9dasm": {
+  "score": 1.22,
+  "confidence": 0.61
+ },
+ "unpyc3": {
+  "score": 1.11,
+  "confidence": 0.76
+ },
+ "wdis": {
+  "score": 1.1,
+  "confidence": 0.46
+ },
+ "Gigahorse": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "Heimdall": {
+  "score": 1.21,
+  "confidence": 0.6
+ },
+ "Interactive Delphi Reconstructor": {
+  "score": 0.84,
+  "confidence": 0.76
+ },
+ "LJD": {
+  "score": 0.77,
+  "confidence": 0.6
+ },
+ "LLM4Decompile": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "PEBrowse Professional": {
+  "score": 1.45,
+  "confidence": 0.67
+ },
+ "Panoramix": {
+  "score": 0.91,
+  "confidence": 0.54
+ },
+ "Phoenix": {
+  "score": 1.49,
+  "confidence": 0.54
+ },
+ "PyLingual": {
+  "score": 0.66,
+  "confidence": 0.67
+ },
+ "ReSource": {
+  "score": 1.39,
+  "confidence": 0.57
+ },
+ "Regenerator": {
+  "score": 0.93,
+  "confidence": 0.52
+ },
+ "SourceGen": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ "libdisasm": {
+  "score": 1.42,
+  "confidence": 0.7
+ },
+ "luadec": {
+  "score": 1.01,
+  "confidence": 0.75
+ },
+ "spirv-dis": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "unluac": {
+  "score": 1.49,
+  "confidence": 0.68
+ },
+ "wasm-decompile": {
+  "score": 0.65,
+  "confidence": 0.69
+ },
+ "wasm-dis": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "wasm-objdump": {
+  "score": 0.84,
+  "confidence": 0.73
+ },
+ "wasm2wat": {
+  "score": 0.9,
+  "confidence": 0.8
+ },
+ "HT Editor": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "BIEW": {
+  "score": 1.21,
+  "confidence": 0.66
+ },
+ "Dedaub Decompiler": {
+  "score": 1.12,
+  "confidence": 0.74
+ },
+ "Hacker Disassembler Engine": {
+  "score": 1.6,
+  "confidence": 0.61
+ },
+ "spirv-cross": {
+  "score": 0.63,
+  "confidence": 0.73
  }
 }

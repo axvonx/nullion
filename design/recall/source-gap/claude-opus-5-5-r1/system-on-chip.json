@@ -1,0 +1,586 @@
+{
+ "cid": "system-on-chip",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "32-bit ARM SoCs of the pre-arm64 era",
+   "why": "Every DT listing is under arch/arm64, so SoCs that only ever ran 32-bit ARM kernels (arch/arm) are never opened.",
+   "answers": [
+    {
+     "name": "Samsung S3C2410",
+     "aliases": [
+      "S3C2410"
+     ]
+    },
+    {
+     "name": "Atmel AT91SAM9260",
+     "aliases": [
+      "AT91SAM9260",
+      "SAM9260"
+     ]
+    },
+    {
+     "name": "Marvell Kirkwood",
+     "aliases": [
+      "Kirkwood",
+      "88F6281"
+     ]
+    },
+    {
+     "name": "TI AM335x",
+     "aliases": [
+      "AM3358",
+      "Sitara AM335x"
+     ]
+    },
+    {
+     "name": "NXP i.MX6",
+     "aliases": [
+      "i.MX6Q",
+      "i.MX 6",
+      "imx6"
+     ]
+    },
+    {
+     "name": "OMAP4430",
+     "aliases": [
+      "OMAP 4430"
+     ]
+    },
+    {
+     "name": "NVIDIA Tegra 2",
+     "aliases": [
+      "Tegra 2",
+      "Tegra 250"
+     ]
+    },
+    {
+     "name": "Allwinner A20",
+     "aliases": [
+      "A20",
+      "sun7i"
+     ]
+    },
+    {
+     "name": "Freescale i.MX28",
+     "aliases": [
+      "i.MX28",
+      "imx28"
+     ]
+    },
+    {
+     "name": "Samsung Exynos 4210",
+     "aliases": [
+      "Exynos 4210"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/arm/boot/dts",
+     "why": "per-vendor dtsi files for 32-bit ARM SoCs"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "arch/arm/boot/dts",
+     "why": "same tree, local copy"
+    }
+   ]
+  },
+  {
+   "kind": "arm64 SoCs from vendors outside the 12 listed dirs",
+   "why": "The plan opens only 12 vendor folders under arch/arm64/boot/dts, which skips HiSilicon, Marvell, Realtek, Unisoc, Amazon, APM, Cavium and others.",
+   "answers": [
+    {
+     "name": "HiSilicon Kirin 960",
+     "aliases": [
+      "Kirin 960",
+      "Hi3660"
+     ]
+    },
+    {
+     "name": "HiSilicon Kirin 620",
+     "aliases": [
+      "Kirin 620",
+      "Hi6220"
+     ]
+    },
+    {
+     "name": "HiSilicon Hi3798CV200",
+     "aliases": [
+      "Hi3798CV200",
+      "Hi3798"
+     ]
+    },
+    {
+     "name": "Marvell Armada 3700",
+     "aliases": [
+      "Armada 3720",
+      "Armada 37xx"
+     ]
+    },
+    {
+     "name": "Marvell Armada 8040",
+     "aliases": [
+      "Armada 8K",
+      "Armada 8040"
+     ]
+    },
+    {
+     "name": "Realtek RTD1295",
+     "aliases": [
+      "RTD1295"
+     ]
+    },
+    {
+     "name": "Unisoc SC9863A",
+     "aliases": [
+      "SC9863A",
+      "Spreadtrum SC9863A"
+     ]
+    },
+    {
+     "name": "Annapurna Labs Alpine v2",
+     "aliases": [
+      "Alpine v2",
+      "AL-324"
+     ]
+    },
+    {
+     "name": "AppliedMicro X-Gene",
+     "aliases": [
+      "X-Gene",
+      "APM X-Gene 1"
+     ]
+    },
+    {
+     "name": "Cavium ThunderX",
+     "aliases": [
+      "ThunderX",
+      "CN88xx"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/arm64/boot/dts",
+     "why": "all vendor dirs, including the unlisted ones"
+    }
+   ]
+  },
+  {
+   "kind": "Intel x86 Atom and client SoCs",
+   "why": "x86 has no device trees and no Intel SoC list is among the wiki sources (only AMD APUs).",
+   "answers": [
+    {
+     "name": "Intel Bay Trail",
+     "aliases": [
+      "Bay Trail",
+      "Valleyview"
+     ]
+    },
+    {
+     "name": "Intel Merrifield",
+     "aliases": [
+      "Merrifield",
+      "Tangier"
+     ]
+    },
+    {
+     "name": "Intel Medfield",
+     "aliases": [
+      "Medfield",
+      "Penwell"
+     ]
+    },
+    {
+     "name": "Intel Moorestown",
+     "aliases": [
+      "Moorestown",
+      "Lincroft"
+     ]
+    },
+    {
+     "name": "Intel Gemini Lake",
+     "aliases": [
+      "Gemini Lake"
+     ]
+    },
+    {
+     "name": "Intel Denverton",
+     "aliases": [
+      "Denverton",
+      "Atom C3000"
+     ]
+    },
+    {
+     "name": "Intel Snow Ridge",
+     "aliases": [
+      "Snow Ridge",
+      "Atom P5900"
+     ]
+    },
+    {
+     "name": "Intel Lakefield",
+     "aliases": [
+      "Lakefield"
+     ]
+    },
+    {
+     "name": "Intel Jasper Lake",
+     "aliases": [
+      "Jasper Lake"
+     ]
+    },
+    {
+     "name": "Intel Quark X1000",
+     "aliases": [
+      "Quark SoC X1000",
+      "Clanton"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "arch/x86/include/asm/intel-family.h",
+     "why": "model defines with codename comments"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Intel_Atom_processors",
+     "path": "",
+     "why": "enumerates Atom SoC codenames"
+    }
+   ]
+  },
+  {
+   "kind": "Non-ARM 8/16/32-bit microcontroller families",
+   "why": "The only MCU category is ARM-based, and Linux DTs do not cover bare-metal MCUs.",
+   "answers": [
+    {
+     "name": "TI TMS1000",
+     "aliases": [
+      "TMS1000",
+      "TMS 1000"
+     ]
+    },
+    {
+     "name": "Motorola 68HC08",
+     "aliases": [
+      "68HC08",
+      "HC08",
+      "MC68HC08"
+     ]
+    },
+    {
+     "name": "Freescale HCS12",
+     "aliases": [
+      "HCS12",
+      "68HC12",
+      "S12"
+     ]
+    },
+    {
+     "name": "Freescale S08",
+     "aliases": [
+      "HCS08",
+      "S08"
+     ]
+    },
+    {
+     "name": "STM8",
+     "aliases": [
+      "ST STM8"
+     ]
+    },
+    {
+     "name": "Microchip dsPIC",
+     "aliases": [
+      "dsPIC33",
+      "dsPIC30F"
+     ]
+    },
+    {
+     "name": "Parallax Propeller",
+     "aliases": [
+      "Propeller",
+      "P8X32A"
+     ]
+    },
+    {
+     "name": "Cypress PSoC",
+     "aliases": [
+      "PSoC",
+      "PSoC 1"
+     ]
+    },
+    {
+     "name": "Infineon AURIX",
+     "aliases": [
+      "AURIX",
+      "TriCore AURIX"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Microcontrollers",
+     "path": "",
+     "why": "all MCU families, any ISA"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+     "path": "",
+     "why": "lists families by vendor"
+    }
+   ]
+  },
+  {
+   "kind": "MIPS and PowerPC router, network and embedded SoCs",
+   "why": "The plan has no arch/mips or arch/powerpc listing, and the wiki categories are ARM-only.",
+   "answers": [
+    {
+     "name": "Atheros AR9331",
+     "aliases": [
+      "AR9331"
+     ]
+    },
+    {
+     "name": "Qualcomm Atheros QCA9558",
+     "aliases": [
+      "QCA9558"
+     ]
+    },
+    {
+     "name": "MediaTek MT7621",
+     "aliases": [
+      "MT7621",
+      "MT7621A"
+     ]
+    },
+    {
+     "name": "Ralink RT3052",
+     "aliases": [
+      "RT3052",
+      "RT305x"
+     ]
+    },
+    {
+     "name": "Ingenic JZ4780",
+     "aliases": [
+      "JZ4780"
+     ]
+    },
+    {
+     "name": "Broadcom BCM6358",
+     "aliases": [
+      "BCM6358"
+     ]
+    },
+    {
+     "name": "Loongson 2K1000",
+     "aliases": [
+      "2K1000",
+      "LS2K1000"
+     ]
+    },
+    {
+     "name": "Freescale P2020",
+     "aliases": [
+      "P2020",
+      "QorIQ P2020"
+     ]
+    },
+    {
+     "name": "Freescale MPC8548",
+     "aliases": [
+      "MPC8548",
+      "PowerQUICC III MPC8548"
+     ]
+    },
+    {
+     "name": "NetLogic XLP",
+     "aliases": [
+      "XLP",
+      "Broadcom XLP"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/mips/boot/dts",
+     "why": "dtsi per MIPS SoC"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/powerpc/boot/dts",
+     "why": "dts per PowerPC SoC"
+    },
+    {
+     "kind": "github",
+     "ref": "openwrt/openwrt",
+     "path": "target/linux",
+     "why": "router SoC targets"
+    }
+   ]
+  },
+  {
+   "kind": "Console and handheld custom SoCs",
+   "why": "Console chips are semi-custom with no Linux DTs and no vendor list in the sources, and they are named by codename.",
+   "answers": [
+    {
+     "name": "AMD Liverpool",
+     "aliases": [
+      "Liverpool",
+      "PS4 SoC"
+     ]
+    },
+    {
+     "name": "Xbox One Durango",
+     "aliases": [
+      "Durango",
+      "Xbox One SoC"
+     ]
+    },
+    {
+     "name": "Scorpio Engine",
+     "aliases": [
+      "Xbox One X SoC",
+      "Project Scorpio"
+     ]
+    },
+    {
+     "name": "Xbox 360 XCGPU",
+     "aliases": [
+      "XCGPU",
+      "Vejle"
+     ]
+    },
+    {
+     "name": "Emotion Engine",
+     "aliases": [
+      "PS2 Emotion Engine",
+      "EE"
+     ]
+    },
+    {
+     "name": "CPU AGB",
+     "aliases": [
+      "Game Boy Advance CPU"
+     ]
+    },
+    {
+     "name": "NVIDIA T239",
+     "aliases": [
+      "T239",
+      "Switch 2 SoC"
+     ]
+    },
+    {
+     "name": "AMD Van Gogh",
+     "aliases": [
+      "Van Gogh",
+      "Aerith"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units",
+     "path": "",
+     "why": "console GPU/SoC section"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/mame",
+     "why": "console drivers name their chips"
+    }
+   ]
+  },
+  {
+   "kind": "Open-source and research SoC platforms",
+   "why": "Research SoCs live in papers and repos, not in the Linux trees or the vendor product lists.",
+   "answers": [
+    {
+     "name": "PULPissimo",
+     "aliases": [
+      "pulpissimo"
+     ]
+    },
+    {
+     "name": "Cheshire",
+     "aliases": [
+      "PULP Cheshire"
+     ]
+    },
+    {
+     "name": "Chipyard",
+     "aliases": [
+      "chipyard"
+     ]
+    },
+    {
+     "name": "X-HEEP",
+     "aliases": [
+      "eXtendible Heterogeneous Energy-Efficient Platform"
+     ]
+    },
+    {
+     "name": "PicoSoC",
+     "aliases": [
+      "picosoc"
+     ]
+    },
+    {
+     "name": "Briey",
+     "aliases": [
+      "Briey SoC",
+      "VexRiscv Briey"
+     ]
+    },
+    {
+     "name": "Columbia ESP",
+     "aliases": [
+      "ESP",
+      "Embedded Scalable Platform"
+     ]
+    },
+    {
+     "name": "Carfield",
+     "aliases": [
+      "PULP Carfield"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "riscv/riscv-cores-list",
+     "path": "README.md",
+     "why": "tables of cores and SoC platforms"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/RISC-V.links.txt",
+     "path": "",
+     "why": "links to RISC-V SoC projects"
+    }
+   ]
+  }
+ ]
+}

@@ -1,4 +1,12 @@
 {
+ "API Documenter": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called @microsoft/api-documenter, api-documenter",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "ApiGen": [
   {
    "source": "model memory",
@@ -11,6 +19,22 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "AutoDuck": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "AutoGSDoc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called autogsdoc, gnustep autogsdoc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Breathe": [
@@ -59,6 +83,22 @@
    "when": "2026-12-21"
   }
  ],
+ "DelphiCodeToDoc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dgeni": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called dgeni",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Doc++": [
   {
    "source": "model memory",
@@ -79,12 +119,56 @@
    "when": "2026-12-21"
   }
  ],
+ "DocFlex/Javadoc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called DocFlex",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Doctave": [
+  {
+   "source": "github:testthedocs/awesome-docs README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://github.com/topics/documentation-site",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called doctave cli",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Document! X": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-5-r1, claude-opus-5-6-fresh, claude-opus-5-6-r1; also called Document X, DocumentX, document x, documentx",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Documenter.jl": [
   {
    "source": "model memory",
    "under": "claude-opus-5-5",
    "via": "probe-tail.py (claude-opus-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Docz": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called docz",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "ESDoc": [
@@ -143,6 +227,14 @@
    "under": "claude-haiku-5-5",
    "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Handsdown": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "HappyDoc": [
@@ -218,6 +310,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Literate.jl": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Literate",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Magidoc": [
   {
    "source": "https://awesome.ecosyste.ms/lists/pengqun%2Fawesome-documentation",
@@ -230,6 +330,20 @@
    "text": "Magidoc",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Marginalia": [
+  {
+   "source": "url:https://ashkenas.com/docco/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called clojure marginalia",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Mkd": [
@@ -298,6 +412,30 @@
    "when": "2026-12-21"
   }
  ],
+ "PlDoc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called pl/sql pldoc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Portray": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Puppet Strings": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called puppet-strings",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "QDoc": [
   {
    "source": "model memory",
@@ -314,6 +452,36 @@
    "when": "2026-12-06"
   }
  ],
+ "React Styleguidist": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Styleguidist, styleguidist",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Rocco": [
+  {
+   "source": "url:https://ashkenas.com/docco/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called rocco",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SassDoc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called sassdoc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Scalar": [
   {
    "source": "model memory",
@@ -328,6 +496,34 @@
    "under": "claude-haiku-5-5",
    "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Shocco": [
+  {
+   "source": "url:https://ashkenas.com/docco/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called shocco",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SourceDocs": [
+  {
+   "source": "github:matteocrippa/awesome-swift README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "SourceKitten": [
@@ -356,6 +552,22 @@
    "text": "SpectaQL",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Spectacle": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sphinx-Gallery": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called sphinx gallery",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Swag": [
@@ -400,6 +612,22 @@
    "under": "claude-opus-5-5",
    "via": "probe-tail.py (claude-opus-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Zensical": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh, claude-opus-5-6-r1; also called zensical",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ansible-doctor": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ansible doctor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "apiDoc": [
@@ -468,6 +696,20 @@
    "when": "2026-12-06"
   }
  ],
+ "dumi": [
+  {
+   "source": "url:https://github.com/topics/documentation-site",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called umijs dumi",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "fpdoc": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_documentation_generators",
@@ -496,6 +738,36 @@
    "when": "2026-12-21"
   }
  ],
+ "helm-docs": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called helm docs",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "jsdoc-to-markdown": [
+  {
+   "source": "url:https://github.com/topics/documentation-generator",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called jsdoc2md",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "lazydocs": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "perldoc": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_documentation_generators",
@@ -504,12 +776,36 @@
    "when": "2026-12-06"
   }
  ],
+ "pkgdown": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "postgresql_autodoc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh, claude-opus-5-6-r1; also called pg autodoc, postgresql autodoc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "protoc-gen-doc": [
   {
    "source": "https://github.com/pengqun/awesome-documentation",
    "text": "protoc-gen-doc",
    "via": "authority-finds.py (documentation-generator.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "raml2html": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "roxygen2": [
@@ -524,6 +820,42 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "shdoc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called shdoc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "tbls": [
+  {
+   "source": "url:https://github.com/topics/documentation-tool",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-6-fresh, claude-opus-5-6-r1; also called tbls",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "terraform-docs": [
+  {
+   "source": "github:shuaibiyy/awesome-tf README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called terraform docs, tfdocs",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "xyd": [

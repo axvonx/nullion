@@ -285,3 +285,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/fuzzer.md: 0.
 - Left for you in the Inbox: 4 (0 unsure, 0 proposed aliases, 4 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 02:06 UTC (Sonnet; its 5 unsure to Opus, which answered 4; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (44): APIFuzzer, AxMan, CLsmith, COMRaider, ConFuzzius, ContractFuzzer, Crowbar, DIE, EvoMaster, Fuzz4All, GraphicsFuzz, HEALER, HFL, Harvey, HyperCube, ILF, IOCTL Fuzzer, ISIC, IoTFuzzer, ItyFuzz, Jazzer.js, Mayhem, Medusa, PHP-Fuzzer, ProcessorFuzz, RFUZZ, Revizor, RustSmith, SQLancer, Sharefuzz, SiliFuzz, Smartian, TheHuzz, TnT-Fuzzer, Verismith, afl.rs, beSTORM, crashme, cross_fuzz, mangleme, python-afl, spirv-fuzz, wasm-smith, wtf.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/fuzzer.md: 0.
+- Left for you in the Inbox: 5 (1 unsure, 0 proposed aliases, 4 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

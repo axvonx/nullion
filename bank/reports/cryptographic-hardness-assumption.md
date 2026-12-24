@@ -195,3 +195,27 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/cryptographic-hardness-assumption.md: 0.
 - Left for you in the Inbox: 4 (4 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 19:04 UTC (Sonnet; its 0 unsure to Opus, which answered 0; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/cryptographic-hardness-assumption.md: 0.
+- Left for you in the Inbox: 4 (4 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 23:02 UTC (Sonnet; its 6 unsure to Opus, which answered 6; precision check 9/10; flagged (stayed in the Inbox): Unbalanced Oil and Vinegar problem (UOV is the name of a signature scheme; the underlying assumption is the MQ problem or the UOV key-recovery problem, so this is a scheme name rather than a standard assumption name. Unsure it counts.))
+
+- Accepted into their suggested tiers as (auto), no source names them (49): Algebraic One-More Discrete Logarithm, Alternating Trilinear Form Equivalence, Augmented Bilinear Diffie-Hellman Exponent, Bilinear Diffie-Hellman Exponent, Class Group Discrete Logarithm, Conjugacy Search Problem, Decomposition Search Problem, Evasive LWE, Goldreich's One-Way Function, Group Factorization Search Problem, Hard Subgroup Membership Problem, KEA3, Kernel Matrix Diffie-Hellman, LRSW Assumption, Legendre PRF Assumption, Linear Code Equivalence, Matrix Diffie-Hellman, Matrix Code Equivalence, Module-LWR, Multi-Target Group Action Inverse Problem, One Endomorphism Problem, One-More Diffie-Hellman, Oracle Diffie-Hellman, PRF-ODH, Permutation code equivalence, Restricted syndrome decoding, Ring Learning With Rounding, Semidirect discrete logarithm problem, Sequential squaring assumption, Simultaneous conjugacy search problem, Strong Diffie-Hellman, Strong root assumption, Supersingular Decision Diffie-Hellman, Whipped MQ, Adaptive root assumption, dependent RSA, Group action inverse problem, k-SIS, Lattice isomorphism problem, Low order assumption, parallelization problem, Permuted kernel problem, q-Power Knowledge of Exponent, Repeated squaring assumption, Sparse LPN, Supersingular computational Diffie-Hellman, Supersingular decisional Diffie-Hellman, Supersingular isogeny path problem, Uber assumption.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/cryptographic-hardness-assumption.md: 1.
+- Left for you in the Inbox: 7 (7 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-24 17:45 UTC (Sonnet; its 9 unsure to Opus, which answered 9; precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): BASIS assumption (Not sure it exists as a named, standard assumption; no source evidence; unverifiable from memory.); Dual LPN (Dual LPN is a formulation/variant of LPN (dual form), not a distinct named assumption; alias of Learning Parity with Noise.); Order assumption (This is a generic, unclear name. The group order problem is not a standard named hardness assumption, and I am unsure it exists under that name, so I reject it.))
+
+- Accepted into their suggested tiers as (auto), no source names them (22): Braid Diffie-Hellman Problem, Unbalanced Oil and Vinegar problem, Code equivalence problem, Decisional small polynomial ratio, Fractional root assumption, Gap bilinear Diffie-Hellman, Graded decisional Diffie-Hellman, Ideal coset problem, Inverse Diffie-Hellman, Learning subspace with noise, Matsumoto-Imai problem, One-more-ISIS, Power knowledge of exponent, Representation problem, Root problem, SelfTargetMSIS, Semigroup action problem, Sparse subset sum problem, Static Diffie-Hellman problem, Twin Diffie-Hellman, Twisted conjugacy problem, p-subgroup assumption.
+- Folded into an existing answer as an alias (1): Strong RSA in class groups -> strong RSA.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/cryptographic-hardness-assumption.md: 1.
+- Left for you in the Inbox: 8 (8 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

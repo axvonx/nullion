@@ -246,5 +246,453 @@
  "Naiad": {
   "score": 0.86,
   "confidence": 0.74
+ },
+ "Timeplus": {
+  "score": 0.65,
+  "confidence": 0.72
+ },
+ "Timeplus Proton": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "Ververica Platform": {
+  "score": 1.31,
+  "confidence": 0.68
+ },
+ "SAP ESP": {
+  "score": 0.86,
+  "confidence": 0.79
+ },
+ "Apache Edgent": {
+  "score": 0.85,
+  "confidence": 0.78
+ },
+ "Apache SAMOA": {
+  "score": 0.68,
+  "confidence": 0.74
+ },
+ "ArkFlow": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "CapyMOA": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "Maki Nage": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "NebulaStream": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "Nussknacker": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "Onyx": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ "PySAD": {
+  "score": 0.38,
+  "confidence": 0.81
+ },
+ "SABER": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "SensorBee": {
+  "score": 0.69,
+  "confidence": 0.72
+ },
+ "Squall": {
+  "score": 1.06,
+  "confidence": 0.48
+ },
+ "Swave": {
+  "score": 1.39,
+  "confidence": 0.52
+ },
+ "MUPD8": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "Teknek": {
+  "score": 1.48,
+  "confidence": 0.25
+ },
+ "Redpanda Connect": {
+  "score": 1.21,
+  "confidence": 0.72
+ },
+ "Trident-ML": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "Wingfoil": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "RaftLib": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "RapidMind": {
+  "score": 0.26,
+  "confidence": 0.87
+ },
+ "BrookGPU": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "Benthos": {
+  "score": 1.17,
+  "confidence": 0.76
+ },
+ "FS2": {
+  "score": 1.48,
+  "confidence": 0.68
+ },
+ "eKuiper": {
+  "score": 0.67,
+  "confidence": 0.74
+ },
+ "Apache NiFi": {
+  "score": 2.22,
+  "confidence": 0.66
+ },
+ "StreamSets Data Collector": {
+  "score": 1.44,
+  "confidence": 0.7
+ },
+ "StreamBase": {
+  "score": 0.91,
+  "confidence": 0.76
+ },
+ "Apache Pekko Streams": {
+  "score": 1.17,
+  "confidence": 0.78
+ },
+ "Bacon.js": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "Highland.js": {
+  "score": 0.61,
+  "confidence": 0.71
+ },
+ "RxJS": {
+  "score": 1.88,
+  "confidence": 0.52
+ },
+ "RxJava": {
+  "score": 1.82,
+  "confidence": 0.54
+ },
+ "AthenaX": {
+  "score": 0.53,
+  "confidence": 0.72
+ },
+ "FastStream": {
+  "score": 0.9,
+  "confidence": 0.52
+ },
+ "Fluvio": {
+  "score": 0.68,
+  "confidence": 0.74
+ },
+ "HStreamDB": {
+  "score": 0.7,
+  "confidence": 0.74
+ },
+ "LaminarDB": {
+  "score": 0.27,
+  "confidence": 0.89
+ },
+ "NVIDIA DeepStream SDK": {
+  "score": 1.24,
+  "confidence": 0.78
+ },
+ "Numaflow": {
+  "score": 0.99,
+  "confidence": 0.8
+ },
+ "Quix Streams": {
+  "score": 0.96,
+  "confidence": 0.76
+ },
+ "StormCV": {
+  "score": 0.93,
+  "confidence": 0.55
+ },
+ "Streamparse": {
+  "score": 1.19,
+  "confidence": 0.77
+ },
+ "Streamz": {
+  "score": 1.1,
+  "confidence": 0.75
+ },
+ "Summingbird": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "Tigon": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "WindFlow": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "Samza-Luwak": {
+  "score": 0.83,
+  "confidence": 0.58
+ },
+ "Tremor": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "Truviso": {
+  "score": 0.46,
+  "confidence": 0.77
+ },
+ "Apache Pekko": {
+  "score": 0.99,
+  "confidence": 0.76
+ },
+ "Gazette": {
+  "score": 0.42,
+  "confidence": 0.81
+ },
+ "Jubatus": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "Scramjet Cloud Platform": {
+  "score": 0.17,
+  "confidence": 0.93
+ },
+ "Tributary": {
+  "score": 1.02,
+  "confidence": 0.5
+ },
+ "Turbine": {
+  "score": 0.89,
+  "confidence": 0.56
+ },
+ "Embiot": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "hailstorm": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "Straw": {
+  "score": 2.38,
+  "confidence": 0.0
+ },
+ "Noria": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "SEEP": {
+  "score": 0.84,
+  "confidence": 0.58
+ },
+ "TimeStream": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ "Blink": {
+  "score": 1.4,
+  "confidence": 0.71
+ },
+ "BriskStream": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "Coral8": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "DBSP": {
+  "score": 0.35,
+  "confidence": 0.83
+ },
+ "DBToaster": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "DataTorrent RTS": {
+  "score": 0.54,
+  "confidence": 0.72
+ },
+ "DeltaStream": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "Denormalized": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "Drizzle": {
+  "score": 0.43,
+  "confidence": 0.82
+ },
+ "Epsio": {
+  "score": 2.25,
+  "confidence": 0.23
+ },
+ "StreamDM": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "Apache StreamPipes": {
+  "score": 1.07,
+  "confidence": 0.79
+ },
+ "IBM Streams (SPL)": {
+  "score": 0.81,
+  "confidence": 0.78
+ },
+ "Streamiz.Kafka.Net": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Apama": {
+  "score": 0.62,
+  "confidence": 0.74
+ },
+ "Streamline": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "CocoIndex": {
+  "score": 0.18,
+  "confidence": 0.93
+ },
+ "Coast": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "Aiven for Apache Flink": {
+  "score": 1.14,
+  "confidence": 0.64
+ },
+ "Confluent Cloud for Apache Flink": {
+  "score": 1.61,
+  "confidence": 0.58
+ },
+ "Hydroflow": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "Storm Trident": {
+  "score": 1.6,
+  "confidence": 0.45
+ },
+ "ZIO Streams": {
+  "score": 1.15,
+  "confidence": 0.78
+ },
+ "Alibaba Cloud Realtime Compute for Apache Flink": {
+  "score": 1.22,
+  "confidence": 0.7
+ },
+ "Broadway": {
+  "score": 1.0,
+  "confidence": 0.49
+ },
+ "Cloudera Streaming Analytics": {
+  "score": 0.68,
+  "confidence": 0.73
+ },
+ "Decodable": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "Delta Live Tables": {
+  "score": 1.61,
+  "confidence": 0.66
+ },
+ "Estuary Flow": {
+  "score": 0.72,
+  "confidence": 0.66
+ },
+ "GenStage": {
+  "score": 1.13,
+  "confidence": 0.76
+ },
+ "Microsoft StreamInsight": {
+  "score": 0.91,
+  "confidence": 0.76
+ },
+ "Monix": {
+  "score": 1.02,
+  "confidence": 0.78
+ },
+ "Oracle Event Processing": {
+  "score": 0.63,
+  "confidence": 0.74
+ },
+ "Spring Cloud Data Flow": {
+  "score": 1.43,
+  "confidence": 0.7
+ },
+ "TIBCO BusinessEvents": {
+  "score": 0.96,
+  "confidence": 0.77
+ },
+ "Feldera": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "Goka": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "JStorm": {
+  "score": 1.26,
+  "confidence": 0.72
+ },
+ "Puma": {
+  "score": 1.64,
+  "confidence": 0.48
+ },
+ "Apache RocketMQ Streams": {
+  "score": 0.94,
+  "confidence": 0.72
+ },
+ "SmallRye Mutiny": {
+  "score": 0.73,
+  "confidence": 0.74
+ },
+ "StreamBox": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ "Stylus": {
+  "score": 0.89,
+  "confidence": 0.53
+ },
+ "Tencent Cloud Oceanus": {
+  "score": 0.88,
+  "confidence": 0.78
+ },
+ "Tribeca": {
+  "score": 0.23,
+  "confidence": 0.92
+ },
+ "WebSphere Business Events": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "openPDC": {
+  "score": 0.42,
+  "confidence": 0.8
  }
 }

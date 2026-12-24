@@ -1,0 +1,19 @@
+{
+ "since": "dfcdb507",
+ "new": 165,
+ "flags": [
+  {
+   "name": "GloriaJS",
+   "v": "same",
+   "why": "GloriaJS is the Gloria static site generator's package name",
+   "of": "Gloria"
+  },
+  {
+   "name": "PHPoole",
+   "v": "same",
+   "why": "PHPoole was renamed Cecil; same project",
+   "of": "Cecil"
+  }
+ ],
+ "applied": true
+}

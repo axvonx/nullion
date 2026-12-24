@@ -1,0 +1,644 @@
+{
+ "cid": "programming-paradigm",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Formal models of concurrency and process calculi",
+   "why": "The wiki categories cover paradigms and OO languages, and source trees rarely name theoretical concurrency models, which Wikipedia files under separate categories.",
+   "answers": [
+    {
+     "name": "pi-calculus",
+     "aliases": [
+      "π-calculus",
+      "pi calculus"
+     ]
+    },
+    {
+     "name": "Calculus of communicating systems",
+     "aliases": [
+      "CCS"
+     ]
+    },
+    {
+     "name": "Ambient calculus",
+     "aliases": [
+      "mobile ambients"
+     ]
+    },
+    {
+     "name": "Join-calculus",
+     "aliases": [
+      "join calculus"
+     ]
+    },
+    {
+     "name": "Algebra of communicating processes",
+     "aliases": [
+      "ACP"
+     ]
+    },
+    {
+     "name": "Petri nets",
+     "aliases": [
+      "Petri net",
+      "place/transition net"
+     ]
+    },
+    {
+     "name": "Kahn process networks",
+     "aliases": [
+      "KPN",
+      "Kahn process network",
+      "process networks"
+     ]
+    },
+    {
+     "name": "Communicating sequential processes",
+     "aliases": [
+      "CSP"
+     ]
+    },
+    {
+     "name": "Tuple spaces",
+     "aliases": [
+      "Linda",
+      "tuple space",
+      "Linda tuple spaces"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Process calculi",
+     "path": "",
+     "why": "lists the named calculi"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Models of computation",
+     "path": "",
+     "why": "lists abstract computation models"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Process_calculus",
+     "path": "",
+     "why": "names the main calculi and related models"
+    }
+   ]
+  },
+  {
+   "kind": "Parallel, GPU and distributed programming models",
+   "why": "These are named in HPC papers and vendor guides and filed under parallel computing, not under programming paradigms.",
+   "answers": [
+    {
+     "name": "Bulk synchronous parallel",
+     "aliases": [
+      "BSP",
+      "bulk synchronous parallelism"
+     ]
+    },
+    {
+     "name": "Partitioned global address space",
+     "aliases": [
+      "PGAS"
+     ]
+    },
+    {
+     "name": "SPMD",
+     "aliases": [
+      "single program multiple data"
+     ]
+    },
+    {
+     "name": "SIMT",
+     "aliases": [
+      "single instruction multiple threads"
+     ]
+    },
+    {
+     "name": "MapReduce",
+     "aliases": [
+      "map-reduce",
+      "map reduce"
+     ]
+    },
+    {
+     "name": "Fork-join",
+     "aliases": [
+      "fork-join model",
+      "fork/join"
+     ]
+    },
+    {
+     "name": "Data parallelism",
+     "aliases": [
+      "data-parallel programming",
+      "data parallel"
+     ]
+    },
+    {
+     "name": "Task parallelism",
+     "aliases": [
+      "task-parallel programming",
+      "task-based programming"
+     ]
+    },
+    {
+     "name": "Message passing",
+     "aliases": [
+      "message-passing programming"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Parallel computing",
+     "path": "",
+     "why": "holds the parallel model articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Parallel_programming_model",
+     "path": "",
+     "why": "classifies and names parallel models"
+    }
+   ]
+  },
+  {
+   "kind": "Logic and constraint programming variants",
+   "why": "The sources are weighted to OO and systems code, while these variants are named in logic programming literature and its own categories.",
+   "answers": [
+    {
+     "name": "Answer set programming",
+     "aliases": [
+      "ASP"
+     ]
+    },
+    {
+     "name": "Inductive logic programming",
+     "aliases": [
+      "ILP"
+     ]
+    },
+    {
+     "name": "Abductive logic programming",
+     "aliases": [
+      "ALP"
+     ]
+    },
+    {
+     "name": "Constraint logic programming",
+     "aliases": [
+      "CLP"
+     ]
+    },
+    {
+     "name": "Concurrent constraint logic programming",
+     "aliases": [
+      "concurrent constraint programming"
+     ]
+    },
+    {
+     "name": "Probabilistic logic programming",
+     "aliases": [
+      "PLP"
+     ]
+    },
+    {
+     "name": "Functional logic programming",
+     "aliases": [
+      "functional-logic programming"
+     ]
+    },
+    {
+     "name": "Constraint Handling Rules",
+     "aliases": [
+      "CHR"
+     ]
+    },
+    {
+     "name": "Relational programming",
+     "aliases": [
+      "miniKanren-style programming"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Logic programming",
+     "path": "",
+     "why": "collects the logic programming variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Logic_programming",
+     "path": "",
+     "why": "has sections on the named extensions"
+    }
+   ]
+  },
+  {
+   "kind": "Foundational computation models and rewriting styles",
+   "why": "These come from computability theory and combinatory logic, and the source trees and paradigm categories seldom name them as programming styles.",
+   "answers": [
+    {
+     "name": "Lambda calculus",
+     "aliases": [
+      "λ-calculus",
+      "lambda-calculus"
+     ]
+    },
+    {
+     "name": "Combinatory logic",
+     "aliases": [
+      "combinator calculus",
+      "SKI combinator calculus"
+     ]
+    },
+    {
+     "name": "Term rewriting",
+     "aliases": [
+      "term rewriting system",
+      "rewriting"
+     ]
+    },
+    {
+     "name": "String rewriting",
+     "aliases": [
+      "semi-Thue system",
+      "string rewriting system"
+     ]
+    },
+    {
+     "name": "Graph rewriting",
+     "aliases": [
+      "graph transformation",
+      "graph reduction"
+     ]
+    },
+    {
+     "name": "Interaction nets",
+     "aliases": [
+      "interaction net",
+      "interaction combinators"
+     ]
+    },
+    {
+     "name": "Markov algorithm",
+     "aliases": [
+      "Markov algorithms",
+      "normal algorithm"
+     ]
+    },
+    {
+     "name": "Cellular automata",
+     "aliases": [
+      "cellular automaton"
+     ]
+    },
+    {
+     "name": "Register machine",
+     "aliases": [
+      "counter machine"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Models of computation",
+     "path": "",
+     "why": "lists foundational models"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Model_of_computation",
+     "path": "",
+     "why": "groups sequential, functional and concurrent models"
+    },
+    {
+     "kind": "url",
+     "ref": "https://esolangs.org/wiki/Esolang:Categorization",
+     "path": "",
+     "why": "names computational models and paradigms used to class languages"
+    }
+   ]
+  },
+  {
+   "kind": "Recent and research paradigms",
+   "why": "They spread through recent papers and new language docs, so mature C, C++ and Java codebases and older category pages under-report them.",
+   "answers": [
+    {
+     "name": "Probabilistic programming",
+     "aliases": [
+      "PPL",
+      "probabilistic programming language"
+     ]
+    },
+    {
+     "name": "Differentiable programming",
+     "aliases": [
+      "automatic differentiation programming"
+     ]
+    },
+    {
+     "name": "Quantum programming",
+     "aliases": [
+      "quantum computing model"
+     ]
+    },
+    {
+     "name": "Reversible computing",
+     "aliases": [
+      "reversible programming"
+     ]
+    },
+    {
+     "name": "Choreographic programming",
+     "aliases": [
+      "choreographies"
+     ]
+    },
+    {
+     "name": "Multitier programming",
+     "aliases": [
+      "tierless programming",
+      "multi-tier programming"
+     ]
+    },
+    {
+     "name": "Algebraic effects",
+     "aliases": [
+      "effect handlers",
+      "effect-oriented programming"
+     ]
+    },
+    {
+     "name": "Bidirectional programming",
+     "aliases": [
+      "bidirectional transformations",
+      "lenses"
+     ]
+    },
+    {
+     "name": "Incremental computing",
+     "aliases": [
+      "self-adjusting computation",
+      "incremental computation"
+     ]
+    },
+    {
+     "name": "Local-first programming",
+     "aliases": [
+      "local-first"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Programming_paradigm",
+     "path": "",
+     "why": "its paradigm sidebar includes newer entries"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/dblp-venues.tsv",
+     "path": "",
+     "why": "venue names expose research paradigm names"
+    }
+   ]
+  },
+  {
+   "kind": "Synchronous, dataflow and reactive sub-styles",
+   "why": "They belong to embedded control, signal processing and academic FRP work, areas that the chosen trees and OO categories do not cover.",
+   "answers": [
+    {
+     "name": "Synchronous programming",
+     "aliases": [
+      "synchronous reactive programming",
+      "synchronous language"
+     ]
+    },
+    {
+     "name": "Functional reactive programming",
+     "aliases": [
+      "FRP"
+     ]
+    },
+    {
+     "name": "Synchronous dataflow",
+     "aliases": [
+      "SDF",
+      "synchronous data flow"
+     ]
+    },
+    {
+     "name": "Flow-based programming",
+     "aliases": [
+      "FBP"
+     ]
+    },
+    {
+     "name": "Stream processing",
+     "aliases": [
+      "stream programming"
+     ]
+    },
+    {
+     "name": "Event-driven programming",
+     "aliases": [
+      "event-based programming"
+     ]
+    },
+    {
+     "name": "Automata-based programming",
+     "aliases": [
+      "state machine programming"
+     ]
+    },
+    {
+     "name": "Dataflow programming",
+     "aliases": [
+      "data flow programming"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Dataflow_programming",
+     "path": "",
+     "why": "names dataflow relatives and languages"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Synchronous_programming_language",
+     "path": "",
+     "why": "covers the synchronous family"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Reactive_programming",
+     "path": "",
+     "why": "names reactive variants"
+    }
+   ]
+  },
+  {
+   "kind": "Point-free, stack and array styles",
+   "why": "These are named in the docs and wikis of small language communities such as APL and Forth, none of which are in the harvested trees.",
+   "answers": [
+    {
+     "name": "Concatenative programming",
+     "aliases": [
+      "concatenative"
+     ]
+    },
+    {
+     "name": "Stack-oriented programming",
+     "aliases": [
+      "stack-based programming",
+      "stack-based"
+     ]
+    },
+    {
+     "name": "Tacit programming",
+     "aliases": [
+      "point-free style",
+      "point-free programming",
+      "pointfree"
+     ]
+    },
+    {
+     "name": "Array programming",
+     "aliases": [
+      "array-oriented programming",
+      "vector programming"
+     ]
+    },
+    {
+     "name": "Function-level programming",
+     "aliases": [
+      "function-level",
+      "FP-style programming"
+     ]
+    },
+    {
+     "name": "Value-level programming",
+     "aliases": [
+      "value-level"
+     ]
+    },
+    {
+     "name": "Applicative programming",
+     "aliases": [
+      "applicative"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://concatenative.org/wiki/view/Concatenative%20language",
+     "path": "",
+     "why": "community page on the concatenative family"
+    },
+    {
+     "kind": "url",
+     "ref": "https://aplwiki.com/wiki/Tacit_programming",
+     "path": "",
+     "why": "array community's account of tacit style"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_programming_languages_by_type",
+     "path": "",
+     "why": "groups languages by style, including array and concatenative"
+    }
+   ]
+  },
+  {
+   "kind": "Object-oriented offshoots and separation-of-concerns styles",
+   "why": "Mostly 1990s and 2000s software engineering research terms, which appear in papers rather than in codebases or lists of OO languages.",
+   "answers": [
+    {
+     "name": "Subject-oriented programming",
+     "aliases": [
+      "subject-oriented"
+     ]
+    },
+    {
+     "name": "Feature-oriented programming",
+     "aliases": [
+      "FOP",
+      "feature-oriented software development"
+     ]
+    },
+    {
+     "name": "Role-oriented programming",
+     "aliases": [
+      "role-based programming"
+     ]
+    },
+    {
+     "name": "Context-oriented programming",
+     "aliases": [
+      "COP"
+     ]
+    },
+    {
+     "name": "Agent-oriented programming",
+     "aliases": [
+      "AOP",
+      "agent-based programming"
+     ]
+    },
+    {
+     "name": "Prototype-based programming",
+     "aliases": [
+      "prototypal programming",
+      "classless programming"
+     ]
+    },
+    {
+     "name": "Language-oriented programming",
+     "aliases": [
+      "LOP"
+     ]
+    },
+    {
+     "name": "Intentional programming",
+     "aliases": [
+      "intentional"
+     ]
+    },
+    {
+     "name": "Data-oriented programming",
+     "aliases": [
+      "DOP"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Programming_paradigm",
+     "path": "",
+     "why": "sidebar lists many of these offshoots"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Aspect-oriented programming",
+     "path": "",
+     "why": "collects separation-of-concerns styles"
+    }
+   ]
+  }
+ ]
+}

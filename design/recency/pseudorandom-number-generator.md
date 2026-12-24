@@ -1,6 +1,6 @@
 # Recency: pseudorandom-number-generator (Name a pseudorandom number generator)
 
-75 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
+270 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
 
 ## 1. Lifted one tier by a confirmed rise (0; 0 would move in the bank)
 

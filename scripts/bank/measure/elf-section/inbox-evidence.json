@@ -1,4 +1,12 @@
 {
+ ".AMDGPU.config": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AMDGPU.config",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  ".ARM.exidx": [
   {
    "source": "model memory",
@@ -13,6 +21,52 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ ".BTF.ext": [
+  {
+   "source": "github:libbpf/libbpf src/libbpf.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BTF.ext",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ ".IA_64.unwind": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called IA_64.unwind",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ ".MIPS.abiflags": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MIPS.abiflags",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ ".MIPS.options": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called MIPS.options",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ ".PPC.EMB.apuinfo": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  ".SUNW_ancillary": [
@@ -103,6 +157,14 @@
    "when": "2026-12-07"
   }
  ],
+ ".SUNW_signature": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  ".SUNW_syminfo": [
   {
    "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
@@ -159,6 +221,14 @@
    "when": "2026-12-21"
   }
  ],
+ ".ccmram": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ccmram",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  ".conflict": [
   {
    "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
@@ -175,6 +245,20 @@
    "when": "2026-12-21"
   }
  ],
+ ".data.rel.ro.local": [
+  {
+   "source": "github:gcc-mirror/gcc gcc/varasm.cc",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  ".data1": [
   {
    "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
@@ -189,6 +273,14 @@
    "text": "debug",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ ".debug_gdb_scripts": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  ".debug_line_str": [
@@ -255,12 +347,56 @@
    "when": "2026-12-21"
   }
  ],
+ ".dram0.data": [
+  {
+   "source": "github:espressif/esp-idf components/esp_system/ld/esp32/sections.ld.in",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called dram0.data",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ ".eeprom": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called eeprom",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  ".exit.text": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ ".flash.rodata": [
+  {
+   "source": "github:espressif/esp-idf components/esp_system/ld/esp32/sections.ld.in",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called flash.rodata",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ ".fuse": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called fuse",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  ".gdb_index": [
@@ -279,6 +415,14 @@
    "when": "2026-12-21"
   }
  ],
+ ".gnu.build.attributes": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  ".gnu.conflict": [
   {
    "source": "model memory",
@@ -295,12 +439,48 @@
    "when": "2026-12-21"
   }
  ],
+ ".gnu.linkonce.this_module": [
+  {
+   "source": "github:gcc-mirror/gcc gcc/varasm.cc",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ ".gnu.lto_.opts": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called .gnu.lto_",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ ".gnu.prelink_undo": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called gnu.prelink_undo",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  ".gnu.version_d": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  ".gnu.warning": [
@@ -309,6 +489,38 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ ".gnu_debugdata": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MiniDebugInfo, gnu_debugdata",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ ".go.buildinfo": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called go.buildinfo",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ ".gopclntab": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called gopclntab, pclntab",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ ".gosymtab": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called gosymtab",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  ".gptab": [
@@ -335,6 +547,22 @@
    "when": "2026-12-21"
   }
  ],
+ ".hipFatBinSegment": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called hipFatBinSegment",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ ".hip_fatbin": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called hip_fatbin",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  ".igot.plt": [
   {
    "source": "model memory",
@@ -349,6 +577,36 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ ".iram0.text": [
+  {
+   "source": "github:espressif/esp-idf components/esp_system/ld/esp32/sections.ld.in",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called iram0.text",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ ".isr_vector": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called isr_vector",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ ".itablink": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called itablink",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  ".jcr": [
@@ -407,6 +665,50 @@
    "when": "2026-12-06"
   }
  ],
+ ".maps": [
+  {
+   "source": "github:libbpf/libbpf src/libbpf.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called maps",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ ".noinit": [
+  {
+   "source": "github:espressif/esp-idf components/esp_system/ld/esp32/sections.ld.in",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called noinit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ ".noptrbss": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called noptrbss",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ ".noptrdata": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called noptrdata",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  ".note": [
   {
    "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
@@ -421,12 +723,134 @@
    "when": "2026-12-06"
   }
  ],
+ ".note.android.ident": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called note.android.ident",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ ".note.dlopen": [
+  {
+   "source": "github:NetBSD/src sys/sys/exec_elf.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://uapi-group.org/specifications/specs/elf_dlopen_metadata/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called note.dlopen",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ ".note.gnu.gold-version": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ ".note.go.buildid": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called note.go.buildid",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ ".note.netbsd.ident": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called note.netbsd.ident",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ ".note.openbsd.ident": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called note.openbsd.ident",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  ".note.package": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ ".nv.constant0": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called nv.constant0",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ ".nv.global": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called nv.global",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ ".nv.info": [
+  {
+   "source": "url:https://docs.nvidia.com/cuda/cuda-binary-utilities/index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called nv.info",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ ".nv.shared": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called nv.shared",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ ".nvFatBinSegment": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called nvFatBinSegment",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ ".nv_fatbin": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called nv_fatbin",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ ".opd": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called official procedure descriptors, opd",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  ".orc_unwind": [
@@ -451,6 +875,22 @@
    "text": "preinit_array",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ ".progmem.data": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called .progmem, progmem",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ ".reginfo": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called .MIPS.reginfo, reginfo",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  ".rel.text": [
@@ -509,6 +949,36 @@
    "when": "2026-12-06"
   }
  ],
+ ".sframe": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called sframe",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ ".sha256_sig": [
+  {
+   "source": "github:AppImage/AppImageSpec draft.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called sha256_sig",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ ".sig_key": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called sig_key",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  ".smp_locks": [
   {
    "source": "model memory",
@@ -541,6 +1011,20 @@
    "when": "2026-12-21"
   }
  ],
+ ".struct_ops": [
+  {
+   "source": "github:libbpf/libbpf src/libbpf.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called struct_ops",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  ".symtab_shndx": [
   {
    "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
@@ -557,6 +1041,20 @@
    "when": "2026-12-21"
   }
  ],
+ ".text.hot": [
+  {
+   "source": "github:gcc-mirror/gcc gcc/varasm.cc",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  ".text.startup": [
   {
    "source": "model memory",
@@ -571,6 +1069,50 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ ".toc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called .TOC.",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ ".typelink": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called typelink",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ ".upd_info": [
+  {
+   "source": "github:AppImage/AppImageSpec draft.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called upd_info",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ ".vectors": [
+  {
+   "source": "github:espressif/esp-idf components/esp_system/ld/esp32/sections.ld.in",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called vectors",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "SUNW_ancillary_strtab": [
@@ -637,6 +1179,54 @@
    "when": "2026-12-21"
   }
  ],
+ "__libc_atexit": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "__libc_freeres_ptrs": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "__llvm_covmap": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called llvm_covmap",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "__llvm_prf_cnts": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called llvm_prf_cnts",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "__llvm_prf_data": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called llvm_prf_data",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "__llvm_prf_names": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called llvm_prf_names",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "__mcount_loc": [
   {
    "source": "model memory",
@@ -645,12 +1235,134 @@
    "when": "2026-12-21"
   }
  ],
+ "__patchable_function_entries": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called patchable_function_entries",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "__sancov_guards": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called sancov_guards",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "__versions": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "asan_globals": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "cgroup_skb/ingress": [
+  {
+   "source": "github:libbpf/libbpf src/libbpf.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called cgroup_skb",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "kprobe": [
+  {
+   "source": "github:libbpf/libbpf src/libbpf.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called kprobe/",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "license": [
+  {
+   "source": "github:libbpf/libbpf src/libbpf.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:License",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "sk_msg": [
+  {
+   "source": "github:libbpf/libbpf src/libbpf.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "tracepoint": [
+  {
+   "source": "github:libbpf/libbpf src/libbpf.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called tp, tracepoint/",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "xdp": [
+  {
+   "source": "github:libbpf/libbpf src/libbpf.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SEC(\"xdp\")",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "xray_instr_map": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

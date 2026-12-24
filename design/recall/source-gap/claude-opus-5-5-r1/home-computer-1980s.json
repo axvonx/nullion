@@ -1,0 +1,451 @@
+{
+ "cid": "home-computer-1980s",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Eastern bloc home computers and ZX/Apple clones",
+   "why": "The listings cover only nine Western and Japanese vendor folders in MAME, so Soviet, East German, Czechoslovak, Bulgarian and Hungarian machines filed under other folders are never read.",
+   "answers": [
+    {
+     "name": "Pravetz 82",
+     "aliases": [
+      "Pravetz 8",
+      "Pravets 82",
+      "Правец 82"
+     ]
+    },
+    {
+     "name": "Agat",
+     "aliases": [
+      "Agat-7",
+      "Агат"
+     ]
+    },
+    {
+     "name": "Elektronika BK-0010",
+     "aliases": [
+      "BK-0010",
+      "BK 0010",
+      "Электроника БК-0010"
+     ]
+    },
+    {
+     "name": "Robotron KC 85",
+     "aliases": [
+      "KC 85",
+      "KC85/2",
+      "HC 900"
+     ]
+    },
+    {
+     "name": "Didaktik Gama",
+     "aliases": [
+      "Didaktik"
+     ]
+    },
+    {
+     "name": "PMD 85",
+     "aliases": [
+      "Tesla PMD 85"
+     ]
+    },
+    {
+     "name": "Radio-86RK",
+     "aliases": [
+      "Radio 86RK",
+      "Радио-86РК"
+     ]
+    },
+    {
+     "name": "Videoton TV Computer",
+     "aliases": [
+      "TVC",
+      "Videoton TVC"
+     ]
+    },
+    {
+     "name": "Primo",
+     "aliases": [
+      "Microkey Primo"
+     ]
+    },
+    {
+     "name": "Meritum",
+     "aliases": [
+      "Mera-Elzab Meritum"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mamedev/mame",
+     "path": "src/mame/ussr",
+     "why": "Soviet machine drivers (Agat, BK, Radio-86RK)"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Soviet computers",
+     "path": "",
+     "why": "enumerates Soviet home micros"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Home computers",
+     "path": "",
+     "why": "lists Eastern bloc lines and clones"
+    }
+   ]
+  },
+  {
+   "kind": "British and French independent home micros",
+   "why": "Amstrad, Dragon, Oric, Memotech, Camputers, Enterprise, Tatung and Thomson have their own MAME folders, and none of them is in the listing set.",
+   "answers": [
+    {
+     "name": "Amstrad CPC 464",
+     "aliases": [
+      "Amstrad CPC",
+      "CPC 464",
+      "CPC"
+     ]
+    },
+    {
+     "name": "Dragon 32",
+     "aliases": [
+      "Dragon 32/64",
+      "Dragon 64"
+     ]
+    },
+    {
+     "name": "Oric-1",
+     "aliases": [
+      "Oric 1",
+      "Oric Atmos",
+      "Oric"
+     ]
+    },
+    {
+     "name": "Memotech MTX",
+     "aliases": [
+      "MTX500",
+      "MTX512"
+     ]
+    },
+    {
+     "name": "Camputers Lynx",
+     "aliases": [
+      "Lynx 48K"
+     ]
+    },
+    {
+     "name": "Enterprise 64",
+     "aliases": [
+      "Enterprise 128",
+      "Elan Enterprise"
+     ]
+    },
+    {
+     "name": "Tatung Einstein",
+     "aliases": [
+      "Einstein TC-01"
+     ]
+    },
+    {
+     "name": "Jupiter Ace",
+     "aliases": [
+      "Jupiter Cantab Jupiter Ace"
+     ]
+    },
+    {
+     "name": "Thomson MO5",
+     "aliases": [
+      "MO5",
+      "Thomson TO7",
+      "TO7/70",
+      "Thomson TO8"
+     ]
+    },
+    {
+     "name": "Matra Alice",
+     "aliases": [
+      "Alice"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mamedev/mame",
+     "path": "src/mame/amstrad",
+     "why": "CPC and PCW drivers"
+    },
+    {
+     "kind": "github",
+     "ref": "mamedev/mame",
+     "path": "src/mame/thomson",
+     "why": "TO7, MO5 and TO8 family"
+    },
+    {
+     "kind": "github",
+     "ref": "mamedev/mame",
+     "path": "src/mame/memotech",
+     "why": "MTX series"
+    }
+   ]
+  },
+  {
+   "kind": "US makers outside Commodore/Apple/Atari/IBM",
+   "why": "The Tandy, Texas Instruments, Coleco, Mattel and Spectravideo drivers sit in vendor folders the plan never lists.",
+   "answers": [
+    {
+     "name": "TRS-80 Color Computer",
+     "aliases": [
+      "CoCo",
+      "Tandy Color Computer",
+      "Color Computer 2",
+      "CoCo 3"
+     ]
+    },
+    {
+     "name": "TI-99/4A",
+     "aliases": [
+      "TI 99/4A",
+      "Texas Instruments TI-99/4A",
+      "TI-99"
+     ]
+    },
+    {
+     "name": "Coleco Adam",
+     "aliases": [
+      "Adam"
+     ]
+    },
+    {
+     "name": "Mattel Aquarius",
+     "aliases": [
+      "Aquarius"
+     ]
+    },
+    {
+     "name": "TRS-80 MC-10",
+     "aliases": [
+      "MC-10",
+      "Tandy MC-10"
+     ]
+    },
+    {
+     "name": "Spectravideo SV-318",
+     "aliases": [
+      "SV-318",
+      "Spectravideo SV-328",
+      "SVI-328"
+     ]
+    },
+    {
+     "name": "Tandy 1000",
+     "aliases": [
+      "Tandy 1000 EX",
+      "Tandy 1000 SX"
+     ]
+    },
+    {
+     "name": "Laser 128",
+     "aliases": [
+      "VTech Laser 128"
+     ]
+    },
+    {
+     "name": "Franklin Ace 1000",
+     "aliases": [
+      "Franklin Ace"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mamedev/mame",
+     "path": "src/mame/trs",
+     "why": "TRS-80, CoCo, MC-10 and Dragon drivers"
+    },
+    {
+     "kind": "github",
+     "ref": "mamedev/mame",
+     "path": "src/mame/ti",
+     "why": "TI-99/4A driver"
+    },
+    {
+     "kind": "github",
+     "ref": "mamedev/mame",
+     "path": "src/mame/coleco",
+     "why": "Adam driver"
+    }
+   ]
+  },
+  {
+   "kind": "MSX machines and other Japanese makers",
+   "why": "Only the NEC, Sharp and Sega folders are listed, so MSX models and Fujitsu, Sord, Casio, Toshiba, Hitachi and Matsushita machines are skipped; the MSX head names only the standard, not the models.",
+   "answers": [
+    {
+     "name": "Fujitsu FM-7",
+     "aliases": [
+      "FM-7",
+      "FM-77",
+      "FM-8"
+     ]
+    },
+    {
+     "name": "Sord M5",
+     "aliases": [
+      "M5"
+     ]
+    },
+    {
+     "name": "Yamaha CX5M",
+     "aliases": [
+      "CX5M"
+     ]
+    },
+    {
+     "name": "Sony HitBit",
+     "aliases": [
+      "Hit Bit",
+      "HB-75",
+      "HB-F1XD"
+     ]
+    },
+    {
+     "name": "Panasonic FS-A1",
+     "aliases": [
+      "FS-A1"
+     ]
+    },
+    {
+     "name": "Casio PV-2000",
+     "aliases": [
+      "PV-2000"
+     ]
+    },
+    {
+     "name": "Toshiba Pasopia",
+     "aliases": [
+      "Pasopia 7"
+     ]
+    },
+    {
+     "name": "Hitachi Basic Master Level 3",
+     "aliases": [
+      "MB-6890",
+      "Basic Master"
+     ]
+    },
+    {
+     "name": "National JR-100",
+     "aliases": [
+      "JR-100",
+      "Panasonic JR-100"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mamedev/mame",
+     "path": "src/mame/msx",
+     "why": "per-model MSX machine lists"
+    },
+    {
+     "kind": "github",
+     "ref": "mamedev/mame",
+     "path": "src/mame/fujitsu",
+     "why": "FM-7 family"
+    },
+    {
+     "kind": "github",
+     "ref": "mamedev/mame",
+     "path": "src/mame/sord",
+     "why": "Sord M5"
+    }
+   ]
+  },
+  {
+   "kind": "Home-oriented business, portable and PC-compatible machines",
+   "why": "The IBM folder holds only IBM's own machines, so CP/M portables and 1980s PC compatibles sold for the home by other vendors are absent.",
+   "answers": [
+    {
+     "name": "Osborne 1",
+     "aliases": [
+      "Osborne"
+     ]
+    },
+    {
+     "name": "Kaypro II",
+     "aliases": [
+      "Kaypro 2",
+      "Kaypro"
+     ]
+    },
+    {
+     "name": "Amstrad PC1512",
+     "aliases": [
+      "PC1512",
+      "Amstrad PC1640"
+     ]
+    },
+    {
+     "name": "Amstrad PCW",
+     "aliases": [
+      "PCW 8256",
+      "Joyce"
+     ]
+    },
+    {
+     "name": "Compaq Portable",
+     "aliases": [
+      "Compaq Portable PC"
+     ]
+    },
+    {
+     "name": "Leading Edge Model D",
+     "aliases": [
+      "Leading Edge"
+     ]
+    },
+    {
+     "name": "Epson HX-20",
+     "aliases": [
+      "HX-20"
+     ]
+    },
+    {
+     "name": "Tandy Model 100",
+     "aliases": [
+      "TRS-80 Model 100",
+      "Model 100"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mamedev/mame",
+     "path": "src/mame/osborne",
+     "why": "Osborne drivers"
+    },
+    {
+     "kind": "github",
+     "ref": "mamedev/mame",
+     "path": "src/mame/kaypro",
+     "why": "Kaypro drivers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:IBM PC compatibles",
+     "path": "",
+     "why": "enumerates 1980s PC-compatible lines"
+    }
+   ]
+  }
+ ]
+}

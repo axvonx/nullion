@@ -189,6 +189,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:54 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:47 UTC",
+   "why": ""
   }
  ],
  "Amazon KF8 (MOBI 8)": [
@@ -204,6 +211,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:54 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:47 UTC",
    "why": ""
   }
  ],
@@ -228,6 +242,15 @@
    "why": "Andrew toolkit compound document format, not data serialization"
   }
  ],
+ "Apache Fory": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Apache Fory (formerly Fury) is a real serialization framework with its own binary protocol."
+  }
+ ],
  "Apache Thrift (JSON protocol)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
@@ -241,6 +264,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:54 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:47 UTC",
    "why": ""
   }
  ],
@@ -350,6 +380,15 @@
    "why": "BCF is a named XML-based BIM exchange format."
   }
  ],
+ "BCS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Binary Canonical Serialization, Move/Diem's serialization format; real, named."
+  }
+ ],
  "BED": [
   {
    "outcome": "accepted",
@@ -404,6 +443,15 @@
    "why": "Binary-to-text encoding, not structured data serialization"
   }
  ],
+ "Bebop": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Bebop is a schema-based binary serialization format."
+  }
+ ],
  "BeerXML": [
   {
    "outcome": "accepted",
@@ -448,6 +496,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:54 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:47 UTC",
+   "why": ""
   }
  ],
  "Binary XML": [
@@ -457,6 +512,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:39 UTC",
    "why": "Generic binary encodings of XML; listed in Wikipedia's data serialization formats category."
+  }
+ ],
+ "Binary property list": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Binary property list is Apple's binary plist format with its own spec."
   }
  ],
  "BinaryPack": [
@@ -469,6 +533,15 @@
    "verdict": "reject",
    "when": "2026-12-22 05:54 UTC",
    "why": "JavaScript library implementing a MessagePack-derived encoding, not a standalone format."
+  }
+ ],
+ "Bincode": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Bincode is a Rust binary serialization format."
   }
  ],
  "BioPAX": [
@@ -505,6 +578,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:39 UTC",
    "why": "Chrome-internal IndexedDB wrapper, not a named format"
+  }
+ ],
+ "Borsh": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Borsh is a binary serialization format used in NEAR/Solana."
   }
  ],
  "CAEX": [
@@ -604,6 +686,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:54 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:47 UTC",
    "why": ""
   }
  ],
@@ -737,6 +826,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:39 UTC",
    "why": "Genomics alignment file format, domain-specific"
+  }
+ ],
+ "CSON": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "CSON is a JSON-like text format using CoffeeScript syntax."
   }
  ],
  "CSTA (XML)": [
@@ -949,6 +1047,15 @@
    "why": "SBOM vocabulary expressed in XML, not a serialization format"
   }
  ],
+ "D-Bus wire format": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "D-Bus defines its own wire marshalling format."
+  }
+ ],
  "DATEX II": [
   {
    "first_why": "XML traffic information exchange standard; domain-specific.",
@@ -1101,6 +1208,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:54 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:47 UTC",
+   "why": ""
   }
  ],
  "Dhall": [
@@ -1165,6 +1279,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:54 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:47 UTC",
+   "why": ""
   }
  ],
  "EDHOC CID (CBOR sequence)": [
@@ -1180,6 +1301,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:54 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:47 UTC",
    "why": ""
   }
  ],
@@ -1291,6 +1419,27 @@
    "why": "EBIF: binary interchange format for interactive TV content"
   }
  ],
+ "Erlang External Term Format": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Erlang External Term Format is a real binary serialization format."
+  }
+ ],
+ "Ethereum ABI encoding": [
+  {
+   "first_why": "Ethereum ABI encoding is a real wire encoding but borderline as a standalone format.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Specified wire encoding for Ethereum contract calls and data."
+  }
+ ],
  "European Data Format": [
   {
    "first_why": "Medical time series file format (EEG); domain-specific.",
@@ -1325,6 +1474,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:39 UTC",
    "why": "XDF: NASA XML-based scientific data format"
+  }
+ ],
+ "FAST": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "FAST protocol is a binary encoding for FIX market data."
   }
  ],
  "FASTA": [
@@ -1423,6 +1581,27 @@
    "why": "Astronomy image and data file format, not a general serialization format"
   }
  ],
+ "FIX tag-value encoding": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "FIX tag-value is the classic FIX message encoding."
+  }
+ ],
+ "Feather": [
+  {
+   "first_why": "Feather is Arrow IPC file format; name ambiguous and overlaps Arrow.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Named columnar on-disk format for data frames from the Arrow project."
+  }
+ ],
  "FictionBook": [
   {
    "first_why": "XML-based e-book format; domain document format, borderline",
@@ -1433,6 +1612,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:39 UTC",
    "why": "E-book document format, not a structured-data serialization format"
+  }
+ ],
+ "FlatGeobuf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "FlatGeobuf is a binary geospatial encoding built on FlatBuffers."
   }
  ],
  "Flow Cytometry Standard": [
@@ -1505,6 +1693,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:54 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:47 UTC",
    "why": ""
   }
  ],
@@ -1622,6 +1817,15 @@
    "why": "Named protobuf-encoded real-time transit feed format"
   }
  ],
+ "GVariant": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "GVariant is GLib's binary serialization format."
+  }
+ ],
  "GXL": [
   {
    "outcome": "accepted",
@@ -1691,6 +1895,27 @@
    "why": "GSF: named binary format for sonar sensor data"
   }
  ],
+ "GeoParquet": [
+  {
+   "first_why": "GeoParquet is a Parquet metadata specification; borderline variant of Parquet.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Named Parquet variant with its own spec, allowed under In rules."
+  }
+ ],
+ "Geobuf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Geobuf is a compact protobuf-based geospatial format."
+  }
+ ],
  "Godot binary resource": [
   {
    "outcome": "accepted",
@@ -1714,6 +1939,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:54 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:47 UTC",
+   "why": ""
   }
  ],
  "Godot text resource (.tres)": [
@@ -1729,6 +1961,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:54 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:47 UTC",
    "why": ""
   }
  ],
@@ -1793,6 +2032,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:39 UTC",
    "why": "JSON-based HTTP archive format"
+  }
+ ],
+ "HCL": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "HCL is a configuration language, not primarily a serialization format."
   }
  ],
  "HL7 v2": [
@@ -1911,6 +2159,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:54 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:47 UTC",
+   "why": ""
   }
  ],
  "IPTC G2 ConceptItem (NewsML-G2)": [
@@ -1926,6 +2181,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:54 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:47 UTC",
    "why": ""
   }
  ],
@@ -1943,6 +2205,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:54 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:47 UTC",
+   "why": ""
   }
  ],
  "IPTC G2 NewsItem (NewsML-G2)": [
@@ -1958,6 +2227,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:54 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:47 UTC",
    "why": ""
   }
  ],
@@ -1975,6 +2251,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:54 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:47 UTC",
+   "why": ""
   }
  ],
  "IPTC G2 PackageItem (NewsML-G2)": [
@@ -1991,6 +2274,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:54 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:47 UTC",
+   "why": ""
   }
  ],
  "IPTC G2 PlanningItem (NewsML-G2)": [
@@ -2006,6 +2296,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:54 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:47 UTC",
    "why": ""
   }
  ],
@@ -2030,6 +2327,18 @@
    "why": "Zip-packaged agricultural task data; domain file type"
   }
  ],
+ "ISO 20022": [
+  {
+   "first_why": "ISO 20022 is a messaging standard with XML syntax; borderline.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Financial messaging standard and data dictionary, not an encoding format itself."
+  }
+ ],
  "ISO 2709": [
   {
    "first_why": "Bibliographic record interchange format; borderline",
@@ -2040,6 +2349,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:39 UTC",
    "why": "Named bibliographic record interchange format"
+  }
+ ],
+ "ISO 8583": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "ISO 8583 is a binary message format for financial transactions."
   }
  ],
  "IXML": [
@@ -2239,6 +2557,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:54 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:47 UTC",
+   "why": ""
   }
  ],
  "JSON Web Signature": [
@@ -2324,6 +2649,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:54 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:47 UTC",
+   "why": ""
   }
  ],
  "KDE Karbon (.karbon)": [
@@ -2339,6 +2671,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:54 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:47 UTC",
    "why": ""
   }
  ],
@@ -2379,6 +2718,18 @@
    "verdict": "accept",
    "when": "2026-12-18 01:39 UTC",
    "why": "XML-based geographic data format"
+  }
+ ],
+ "Kiwi": [
+  {
+   "first_why": "Kiwi is a real schema-based binary format but obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Evan Wallace's schema-based binary format, used by Figma."
   }
  ],
  "LAS": [
@@ -2664,6 +3015,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:54 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:47 UTC",
+   "why": ""
   }
  ],
  "MS-NRBF": [
@@ -2793,6 +3151,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:54 UTC",
    "why": "WHATWG spec for embedding structured data in HTML; scope lists HTML-embedded data."
+  },
+  {
+   "first_why": "Microdata is HTML-embedded data markup; the name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "WHATWG spec for embedding structured data in HTML; scope lists HTML-embedded data."
   }
  ],
  "MoML": [
@@ -2823,6 +3191,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:39 UTC",
    "why": "Notation3 (N3) is an RDF serialization format."
+  }
+ ],
+ "NBT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "NBT (Named Binary Tag) is Minecraft's binary data format."
   }
  ],
  "NEXUS": [
@@ -2992,6 +3369,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:54 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:47 UTC",
+   "why": ""
   }
  ],
  "OPC UA NodeSet": [
@@ -3108,6 +3492,15 @@
    "why": "Domain-specific filament tag data; not a general serialization format"
   }
  ],
+ "OpenStep property list": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "OpenStep property list is the original ASCII plist text format."
+  }
+ ],
  "OpenStreetMap XML": [
   {
    "outcome": "accepted",
@@ -3130,6 +3523,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:54 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:47 UTC",
    "why": ""
   }
  ],
@@ -3197,6 +3597,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:54 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:47 UTC",
    "why": ""
   }
  ],
@@ -3274,6 +3681,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:54 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:47 UTC",
+   "why": ""
   }
  ],
  "PKIX CRL (X.509 DER)": [
@@ -3290,6 +3704,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:54 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:47 UTC",
+   "why": ""
   }
  ],
  "PKIX certificate (X.509 DER)": [
@@ -3305,6 +3726,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:54 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:47 UTC",
    "why": ""
   }
  ],
@@ -3388,6 +3816,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:54 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:47 UTC",
+   "why": ""
   }
  ],
  "Parasolid XT (text)": [
@@ -3403,6 +3838,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:54 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:47 UTC",
    "why": ""
   }
  ],
@@ -3420,6 +3862,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:54 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:47 UTC",
+   "why": ""
   }
  ],
  "Parasolid transmit format (text X_T)": [
@@ -3435,6 +3884,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:54 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:47 UTC",
    "why": ""
   }
  ],
@@ -3452,6 +3908,22 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:54 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:47 UTC",
+   "why": ""
+  }
+ ],
+ "Postcard": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Postcard is a Rust binary serialization wire format."
   }
  ],
  "Protein Data Bank": [
@@ -3477,6 +3949,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:54 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:47 UTC",
+   "why": ""
   }
  ],
  "Protocol Buffers (proto2)": [
@@ -3493,6 +3972,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:54 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:47 UTC",
+   "why": ""
   }
  ],
  "Protocol Buffers (proto3)": [
@@ -3508,6 +3994,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:54 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:47 UTC",
    "why": ""
   }
  ],
@@ -3540,6 +4033,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
    "verdict": "unsure",
    "when": "2026-12-22 05:54 UTC",
+   "why": "Possibly a Python object notation format; no source confirms it"
+  },
+  {
+   "first_why": "Pyon is a JSON-based Python object notation; obscure, verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:47 UTC",
    "why": "Possibly a Python object notation format; no source confirms it"
   }
  ],
@@ -3597,12 +4100,28 @@
    "why": "Named columnar file format for storing structured Hive data"
   }
  ],
+ "RDFa": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "RDFa embeds RDF in HTML attributes; a markup syntax, not clearly a serialization format."
+  }
+ ],
  "RESP (REdis Serialization Protocol)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
    "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:54 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:47 UTC",
    "why": ""
   }
  ],
@@ -3616,6 +4135,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:39 UTC",
    "why": "Tagged text format for exchanging citation records"
+  }
+ ],
+ "RLP": [
+  {
+   "of": "Recursive Length Prefix",
+   "outcome": "left: alias of 'Recursive Length Prefix', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "alias",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "RLP is the abbreviation of Recursive Length Prefix."
   }
  ],
  "RNDF": [
@@ -3646,6 +4175,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:39 UTC",
    "why": "Service discovery convention built on XML; not a general serialization format."
+  }
+ ],
+ "Recursive Length Prefix": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Recursive Length Prefix is Ethereum's serialization encoding."
   }
  ],
  "RelPipe": [
@@ -3732,6 +4270,18 @@
    "why": "Systems biology model vocabulary on XML"
   }
  ],
+ "SCALE": [
+  {
+   "first_why": "SCALE is Substrate's real codec; name ambiguous but valid format.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Substrate's Simple Concatenated Aggregate Little-Endian codec format."
+  }
+ ],
  "SCIP": [
   {
    "first_why": "SCIP is a protobuf-based code intelligence index format; borderline.",
@@ -3754,6 +4304,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:39 UTC",
    "why": "Selective-disclosure token format built on JWT"
+  }
+ ],
+ "SDLang": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "SDLang is Simple Declarative Language, a data text format."
   }
  ],
  "SDP": [
@@ -3822,6 +4381,18 @@
    "why": "Defines KLV, a general key-length-value binary data encoding"
   }
  ],
+ "SNBT": [
+  {
+   "first_why": "SNBT is the text form of NBT; a variant maybe counted with NBT.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Distinct text syntax for NBT data, like Ion text."
+  }
+ ],
  "SOAP": [
   {
    "first_why": "SOAP is a messaging protocol with an XML envelope; borderline.",
@@ -3856,6 +4427,17 @@
    "verdict": "alias",
    "when": "2026-12-22 05:54 UTC",
    "why": "Version of SOAP, listed on the serialization-format comparison page"
+  },
+  {
+   "first_why": "XML messaging protocol; listed in comparison page",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "SOAP",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "alias",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Version of SOAP, listed on the serialization-format comparison page"
   }
  ],
  "SOAP 1.2": [
@@ -3879,6 +4461,17 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
    "verdict": "alias",
    "when": "2026-12-22 05:54 UTC",
+   "why": "Version of SOAP, listed on the serialization-format comparison page"
+  },
+  {
+   "first_why": "XML messaging protocol version; listed in comparison page",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "SOAP",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "alias",
+   "when": "2026-12-23 00:47 UTC",
    "why": "Version of SOAP, listed on the serialization-format comparison page"
   }
  ],
@@ -3915,6 +4508,16 @@
    "why": "Certificate signing request data format; narrow, not a serialization format."
   }
  ],
+ "SSZ": [
+  {
+   "of": "Simple Serialize",
+   "outcome": "left: alias of 'Simple Serialize', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "alias",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "SSZ is the abbreviation of Simple Serialize."
+  }
+ ],
  "STEP Part 21 (zipped)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
@@ -3928,6 +4531,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:54 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:47 UTC",
    "why": ""
   }
  ],
@@ -3967,6 +4577,24 @@
    "why": "XML vocabulary for software ID tags, not a serialization format itself"
   }
  ],
+ "SWIFT MT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "SWIFT MT is a message format for financial messaging."
+  }
+ ],
+ "Safetensors": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Safetensors is a tensor serialization file format."
+  }
+ ],
  "Sample and Data Relationship Format": [
   {
    "first_why": "SDRF is a tab-delimited biology metadata format; domain-specific.",
@@ -3992,6 +4620,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:54 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:47 UTC",
    "why": ""
   }
  ],
@@ -4090,6 +4725,17 @@
    "verdict": "alias",
    "when": "2026-12-22 05:54 UTC",
    "why": "EXI serialization of the same SensML format, defined in the same RFC."
+  },
+  {
+   "first_why": "SenML EXI serialization; the listing is a media type and the name is spelled oddly.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "SensML (JSON)",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "alias",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "EXI serialization of the same SensML format, defined in the same RFC."
   }
  ],
  "SensML (JSON)": [
@@ -4131,6 +4777,17 @@
    "verdict": "alias",
    "when": "2026-12-22 05:54 UTC",
    "why": "XML serialization of the same SensML format, defined in the same RFC."
+  },
+  {
+   "first_why": "SenML XML serialization; the listing is a media type and the name is spelled oddly.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "SensML (JSON)",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "alias",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "XML serialization of the same SensML format, defined in the same RFC."
   }
  ],
  "SensML+CBOR": [
@@ -4155,6 +4812,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:39 UTC",
    "why": "GIS vector file format, domain-specific not serialization"
+  }
+ ],
+ "Simple Serialize": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Simple Serialize is Ethereum consensus serialization format."
   }
  ],
  "Sitemaps": [
@@ -4250,6 +4916,18 @@
    "why": "Text format encoding biological sequence alignments"
   }
  ],
+ "StrictYAML": [
+  {
+   "first_why": "StrictYAML is a restricted YAML variant; own spec but derived.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Primarily a Python parser library for a YAML subset."
+  }
+ ],
  "Substation Configuration Language": [
   {
    "first_why": "SCL is an XML configuration format for substations; domain-specific.",
@@ -4295,6 +4973,24 @@
    "why": "TNEF is a named binary encapsulation format for structured properties."
   }
  ],
+ "TOON": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "TOON is a real compact JSON-like format for LLM input."
+  }
+ ],
+ "TRADACOMS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "TRADACOMS is a UK EDI message standard."
+  }
+ ],
  "TTML": [
   {
    "outcome": "accepted",
@@ -4338,6 +5034,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:39 UTC",
    "why": "CMS content type built on ASN.1, not a standalone format"
+  }
+ ],
+ "TopoJSON": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "TopoJSON is a JSON extension encoding topology, with its own spec."
   }
  ],
  "Training Center XML": [
@@ -4517,6 +5222,16 @@
    "why": "Subtitle file format, domain-specific, not serialization format"
   }
  ],
+ "VDF": [
+  {
+   "of": "Valve KeyValues",
+   "outcome": "left: alias of 'Valve KeyValues', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "alias",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "VDF is Valve Data Format, same as KeyValues."
+  }
+ ],
  "Value Change Dump (VCD)": [
   {
    "first_why": "VCD is an EDA simulation dump text format; domain-specific.",
@@ -4527,6 +5242,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:39 UTC",
    "why": "EDA simulation dump file format, domain-specific"
+  }
+ ],
+ "Valve KeyValues": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Valve KeyValues is Valve's text data format."
   }
  ],
  "Variable Message Format (VMF)": [
@@ -4627,6 +5351,25 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:54 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:47 UTC",
+   "why": ""
+  }
+ ],
+ "Well-known binary": [
+  {
+   "first_why": "WKB is a binary geometry encoding, a real format, but a niche domain; owner decides.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "OGC binary encoding of geometry data, a real format."
   }
  ],
  "Well-known text (WKT)": [
@@ -4757,6 +5500,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:54 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:47 UTC",
+   "why": ""
   }
  ],
  "XMI (XML Metadata Interchange)": [
@@ -4772,6 +5522,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:54 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:47 UTC",
    "why": ""
   }
  ],
@@ -4958,6 +5715,18 @@
    "why": "Form URL encoding is a named encoding for key-value data."
   }
  ],
+ "cXML": [
+  {
+   "first_why": "cXML is a real business-document XML protocol, but it's an XML vocabulary, not a serialization format itself.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "XML vocabulary and protocol for commerce, not a serialization format."
+  }
+ ],
  "glTF JSON": [
   {
    "first_why": "JSON-based 3D scene format; domain-specific.",
@@ -5007,6 +5776,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Microdata (HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:54 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:47 UTC",
    "why": ""
   }
  ],

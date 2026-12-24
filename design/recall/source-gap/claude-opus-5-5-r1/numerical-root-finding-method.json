@@ -1,0 +1,392 @@
+{
+ "cid": "numerical-root-finding-method",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "high-order and multiple-root Newton variants from journals",
+   "why": "GSL ships only plain Newton, secant and Steffensen, and the Wikipedia category holds only methods with their own article, so the many journal-paper variants are absent.",
+   "answers": [
+    {
+     "name": "Super-Halley method",
+     "aliases": [
+      "super Halley"
+     ]
+    },
+    {
+     "name": "Chebyshev–Halley methods",
+     "aliases": [
+      "Chebyshev-Halley family"
+     ]
+    },
+    {
+     "name": "Schröder's method",
+     "aliases": [
+      "Schroder's method",
+      "Schroeder's method"
+     ]
+    },
+    {
+     "name": "Potra–Pták method",
+     "aliases": [
+      "Potra-Ptak method"
+     ]
+    },
+    {
+     "name": "Weerakoon–Fernando method",
+     "aliases": [
+      "trapezoidal Newton method"
+     ]
+    },
+    {
+     "name": "King's method",
+     "aliases": [
+      "King's family"
+     ]
+    },
+    {
+     "name": "Thukral's method",
+     "aliases": [
+      "Thukral8",
+      "Thukral16"
+     ]
+    },
+    {
+     "name": "Esser's method",
+     "aliases": []
+    },
+    {
+     "name": "Traub's method",
+     "aliases": [
+      "Traub–Ostrowski method"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "JuliaMath/Roots.jl",
+     "path": "src",
+     "why": "one file per named method: Derivative, DerivativeFree, Bracketing"
+    },
+    {
+     "kind": "github",
+     "ref": "boostorg/math",
+     "path": "include/boost/math/tools/roots.hpp",
+     "why": "Halley, Schröder and Newton iterations"
+    }
+   ]
+  },
+  {
+   "kind": "large-scale nonlinear system solvers",
+   "why": "GSL multiroots covers only Newton, Broyden and hybrid Powell, so the solvers used for PDE-scale systems are not listed.",
+   "answers": [
+    {
+     "name": "Jacobian-free Newton–Krylov",
+     "aliases": [
+      "JFNK",
+      "Newton-Krylov",
+      "Newton-GMRES"
+     ]
+    },
+    {
+     "name": "Anderson acceleration",
+     "aliases": [
+      "Anderson mixing"
+     ]
+    },
+    {
+     "name": "inexact Newton method",
+     "aliases": [
+      "truncated Newton for systems"
+     ]
+    },
+    {
+     "name": "chord method",
+     "aliases": [
+      "simplified Newton method"
+     ]
+    },
+    {
+     "name": "Shamanskii method",
+     "aliases": [
+      "Shamanskii's method"
+     ]
+    },
+    {
+     "name": "Picard iteration",
+     "aliases": [
+      "Picard method"
+     ]
+    },
+    {
+     "name": "nonlinear GMRES",
+     "aliases": [
+      "NGMRES"
+     ]
+    },
+    {
+     "name": "ASPIN",
+     "aliases": [
+      "additive Schwarz preconditioned inexact Newton"
+     ]
+    },
+    {
+     "name": "Schubert's method",
+     "aliases": [
+      "sparse Broyden method"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "petsc/petsc",
+     "path": "src/snes/impls",
+     "why": "one directory per SNES nonlinear solver"
+    },
+    {
+     "kind": "github",
+     "ref": "scipy/scipy",
+     "path": "scipy/optimize/_nonlin.py",
+     "why": "Broyden variants, Anderson, Newton–Krylov"
+    },
+    {
+     "kind": "github",
+     "ref": "LLNL/sundials",
+     "path": "src/kinsol",
+     "why": "KINSOL Newton, Picard and fixed-point strategies"
+    }
+   ]
+  },
+  {
+   "kind": "modern bracketing and safeguarded variants",
+   "why": "GSL's bracketing set stops at bisection, false position and Brent, and recent methods such as ITP appeared after it was written.",
+   "answers": [
+    {
+     "name": "ITP method",
+     "aliases": [
+      "interpolate truncate project"
+     ]
+    },
+    {
+     "name": "Pegasus method",
+     "aliases": [
+      "Dowell–Jarratt method"
+     ]
+    },
+    {
+     "name": "Alefeld–Potra–Shi method",
+     "aliases": [
+      "TOMS 748",
+      "Alefeld-Potra-Shi"
+     ]
+    },
+    {
+     "name": "Zhang's method",
+     "aliases": [
+      "Zhang's improvement of Brent's method"
+     ]
+    },
+    {
+     "name": "Lith–Boonkkamp–IJzerman method",
+     "aliases": [
+      "LithBoonkkampIJzerman"
+     ]
+    },
+    {
+     "name": "inverse quadratic interpolation",
+     "aliases": [
+      "IQI"
+     ]
+    },
+    {
+     "name": "Brent–Dekker method",
+     "aliases": [
+      "zeroin"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "JuliaMath/Roots.jl",
+     "path": "src/Bracketing",
+     "why": "ITP, Alefeld–Potra–Shi, Chandrupatla, Ridders, false-position variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/ITP_method",
+     "path": "",
+     "why": "ITP and the bracketing methods it compares against"
+    }
+   ]
+  },
+  {
+   "kind": "classical and simultaneous polynomial root-finders",
+   "why": "GSL has no polynomial root module in these listings, and the classical pre-computer methods are scattered outside the root-finding category.",
+   "answers": [
+    {
+     "name": "Graeffe's method",
+     "aliases": [
+      "Dandelin–Graeffe method",
+      "root-squaring method"
+     ]
+    },
+    {
+     "name": "Bernoulli's method",
+     "aliases": []
+    },
+    {
+     "name": "quotient-difference algorithm",
+     "aliases": [
+      "QD algorithm",
+      "Rutishauser's QD"
+     ]
+    },
+    {
+     "name": "Börsch-Supan method",
+     "aliases": [
+      "Borsch-Supan method"
+     ]
+    },
+    {
+     "name": "Nourein's method",
+     "aliases": []
+    },
+    {
+     "name": "Lin's method",
+     "aliases": [
+      "Lin–Bairstow method"
+     ]
+    },
+    {
+     "name": "splitting circle method",
+     "aliases": [
+      "Schönhage's splitting circle"
+     ]
+    },
+    {
+     "name": "Weierstrass method",
+     "aliases": [
+      "WDK method"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Polynomial_root-finding",
+     "path": "",
+     "why": "survey of named polynomial methods"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Category:Polynomial_root-finding_algorithms",
+     "path": "",
+     "why": "category of polynomial root-finders"
+    }
+   ]
+  },
+  {
+   "kind": "interval and validated root-finding methods",
+   "why": "Interval arithmetic libraries are a separate ecosystem that GSL and the general category do not cover.",
+   "answers": [
+    {
+     "name": "interval Newton method",
+     "aliases": [
+      "Moore's interval Newton"
+     ]
+    },
+    {
+     "name": "Krawczyk method",
+     "aliases": [
+      "Krawczyk operator"
+     ]
+    },
+    {
+     "name": "Hansen–Sengupta method",
+     "aliases": [
+      "Hansen-Sengupta operator"
+     ]
+    },
+    {
+     "name": "interval bisection",
+     "aliases": [
+      "branch and prune"
+     ]
+    },
+    {
+     "name": "Moore–Skelboe algorithm",
+     "aliases": []
+    },
+    {
+     "name": "Kantorovich test",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "JuliaIntervals/IntervalRootFinding.jl",
+     "path": "src",
+     "why": "Newton, Krawczyk and bisection contractors"
+    }
+   ]
+  },
+  {
+   "kind": "homotopy and continuation methods",
+   "why": "Path-tracking solvers come from numerical algebraic geometry and bifurcation software, not from scalar root libraries.",
+   "answers": [
+    {
+     "name": "homotopy continuation",
+     "aliases": [
+      "numerical continuation"
+     ]
+    },
+    {
+     "name": "pseudo-arclength continuation",
+     "aliases": [
+      "Keller's pseudo-arclength"
+     ]
+    },
+    {
+     "name": "Davidenko's method",
+     "aliases": [
+      "Davidenko method"
+     ]
+    },
+    {
+     "name": "Newton homotopy",
+     "aliases": [
+      "global Newton"
+     ]
+    },
+    {
+     "name": "predictor–corrector continuation",
+     "aliases": []
+    },
+    {
+     "name": "polyhedral homotopy",
+     "aliases": [
+      "Huber–Sturmfels homotopy"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Numerical_continuation",
+     "path": "",
+     "why": "names the continuation methods"
+    },
+    {
+     "kind": "github",
+     "ref": "JuliaHomotopyContinuation/HomotopyContinuation.jl",
+     "path": "src",
+     "why": "homotopy types and trackers"
+    }
+   ]
+  }
+ ]
+}

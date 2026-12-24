@@ -1,4 +1,38 @@
 {
+ "3DNow! Professional": [
+  {
+   "of": "3DNow!",
+   "outcome": "left: proposed as an alias of 3DNow! (a confirmed line: the owner applies)",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 2 more flagged); flagged (stayed in the Inbox): Zvfbfwma (A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.); FEAT_SVE_AES (Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.); FEAT_DotProd (Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.); FEAT_RDM (Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.); FEAT_FCMA (Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.); FEAT_FHM (Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.); Zvfhmin (Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Athlon XP's 3DNow! plus SSE; a variant of 3DNow!."
+  }
+ ],
+ "ARMv6 SIMD": [
+  {
+   "first_why": "Real ARMv6 media SIMD, but not a standard extension name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 2 more flagged); flagged (stayed in the Inbox): Zvfbfwma (A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.); FEAT_SVE_AES (Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.); FEAT_DotProd (Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.); FEAT_RDM (Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.); FEAT_FCMA (Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.); FEAT_FHM (Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.); Zvfhmin (Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "ARMv6 media SIMD instructions, a named packed-data extension."
+  }
+ ],
+ "CVT16": [
+  {
+   "first_why": "AMD half-float conversion extension; mostly conversions, and F16C is the usual name.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 2 more flagged); flagged (stayed in the Inbox): Zvfbfwma (A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.); FEAT_SVE_AES (Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.); FEAT_DotProd (Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.); FEAT_RDM (Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.); FEAT_FCMA (Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.); FEAT_FHM (Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.); Zvfhmin (Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "AMD's name for F16C half-float conversion instructions, not a vector extension."
+  }
+ ],
  "DL Boost": [
   {
    "first_why": "Intel marketing umbrella for AVX-512 VNNI/BF16; not clearly its own extension, so owner decides.",
@@ -19,6 +53,148 @@
    "verdict": "accept",
    "when": "2026-12-22 05:55 UTC",
    "why": "Intel's vendor brand for its VNNI/BF16 SIMD instruction extensions; brand names count."
+  },
+  {
+   "first_why": "Intel marketing umbrella for AVX-512 VNNI/BF16; not clearly its own extension, so owner decides.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 2 more flagged); flagged (stayed in the Inbox): Zvfbfwma (A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.); FEAT_SVE_AES (Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.); FEAT_DotProd (Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.); FEAT_RDM (Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.); FEAT_FCMA (Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.); FEAT_FHM (Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.); Zvfhmin (Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Intel's vendor brand for its VNNI/BF16 SIMD instruction extensions; brand names count."
+  }
+ ],
+ "DSP": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 2 more flagged); flagged (stayed in the Inbox): Zvfbfwma (A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.); FEAT_SVE_AES (Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.); FEAT_DotProd (Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.); FEAT_RDM (Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.); FEAT_FCMA (Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.); FEAT_FHM (Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.); Zvfhmin (Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Generic word 'DSP' is excluded by scope."
+  }
+ ],
+ "Double Hummer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 2 more flagged); flagged (stayed in the Inbox): Zvfbfwma (A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.); FEAT_SVE_AES (Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.); FEAT_DotProd (Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.); FEAT_RDM (Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.); FEAT_FCMA (Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.); FEAT_FHM (Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.); Zvfhmin (Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Blue Gene/L paired-double SIMD FPU, a real named extension."
+  }
+ ],
+ "ESP32-S3 PIE": [
+  {
+   "first_why": "Xtensa PIE is real SIMD, but the name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 2 more flagged); flagged (stayed in the Inbox): Zvfbfwma (A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.); FEAT_SVE_AES (Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.); FEAT_DotProd (Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.); FEAT_RDM (Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.); FEAT_FCMA (Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.); FEAT_FHM (Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.); Zvfhmin (Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Espressif PIE gives the ESP32-S3 128-bit SIMD instructions."
+  }
+ ],
+ "FEAT_DotProd": [
+  {
+   "first_why": "Arm feature flag for NEON dot product; a subset, not an extension name.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.)",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 2 more flagged); flagged (stayed in the Inbox): Zvfbfwma (A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.); FEAT_SVE_AES (Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.); FEAT_DotProd (Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.); FEAT_RDM (Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.); FEAT_FCMA (Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.); FEAT_FHM (Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.); Zvfhmin (Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Arm dot product extension, a named Advanced SIMD subset like AVX-VNNI."
+  }
+ ],
+ "FEAT_FCMA": [
+  {
+   "first_why": "Arm feature flag for complex-number NEON instructions; borderline.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.)",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 2 more flagged); flagged (stayed in the Inbox): Zvfbfwma (A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.); FEAT_SVE_AES (Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.); FEAT_DotProd (Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.); FEAT_RDM (Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.); FEAT_FCMA (Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.); FEAT_FHM (Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.); Zvfhmin (Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Arm complex-number SIMD extension, named separately by architects."
+  }
+ ],
+ "FEAT_FHM": [
+  {
+   "first_why": "Arm FP16 multiply-long feature flag; borderline.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.)",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 2 more flagged); flagged (stayed in the Inbox): Zvfbfwma (A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.); FEAT_SVE_AES (Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.); FEAT_DotProd (Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.); FEAT_RDM (Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.); FEAT_FCMA (Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.); FEAT_FHM (Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.); Zvfhmin (Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Arm FP16 multiply-long SIMD extension, a named optional feature."
+  }
+ ],
+ "FEAT_RDM": [
+  {
+   "first_why": "Arm rounding doubling multiply feature flag; borderline.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.)",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 2 more flagged); flagged (stayed in the Inbox): Zvfbfwma (A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.); FEAT_SVE_AES (Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.); FEAT_DotProd (Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.); FEAT_RDM (Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.); FEAT_FCMA (Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.); FEAT_FHM (Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.); Zvfhmin (Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Armv8.1 rounding doubling multiply SIMD extension, a named feature."
+  }
+ ],
+ "FEAT_SVE_AES": [
+  {
+   "first_why": "SVE2 AES subset, feature-flag name.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.)",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 2 more flagged); flagged (stayed in the Inbox): Zvfbfwma (A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.); FEAT_SVE_AES (Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.); FEAT_DotProd (Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.); FEAT_RDM (Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.); FEAT_FCMA (Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.); FEAT_FHM (Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.); Zvfhmin (Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Optional SVE2 vector AES extension, a named vector subset."
+  }
+ ],
+ "FEAT_SVE_BitPerm": [
+  {
+   "first_why": "SVE2 bit-permute subset, feature-flag name.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 2 more flagged); flagged (stayed in the Inbox): Zvfbfwma (A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.); FEAT_SVE_AES (Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.); FEAT_DotProd (Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.); FEAT_RDM (Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.); FEAT_FCMA (Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.); FEAT_FHM (Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.); Zvfhmin (Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Optional SVE2 bit-permute extension, a named vector subset."
+  }
+ ],
+ "Fusion F1": [
+  {
+   "first_why": "Tensilica DSP core, not clearly an extension.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 2 more flagged); flagged (stayed in the Inbox): Zvfbfwma (A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.); FEAT_SVE_AES (Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.); FEAT_DotProd (Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.); FEAT_RDM (Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.); FEAT_FCMA (Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.); FEAT_FHM (Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.); Zvfhmin (Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Tensilica Fusion F1 is a DSP core, not an extension."
+  }
+ ],
+ "HPC-ACE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 2 more flagged); flagged (stayed in the Inbox): Zvfbfwma (A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.); FEAT_SVE_AES (Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.); FEAT_DotProd (Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.); FEAT_RDM (Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.); FEAT_FCMA (Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.); FEAT_FHM (Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.); Zvfhmin (Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Fujitsu SPARC64 SIMD extension, real and named."
+  }
+ ],
+ "HPC-ACE2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 2 more flagged); flagged (stayed in the Inbox): Zvfbfwma (A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.); FEAT_SVE_AES (Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.); FEAT_DotProd (Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.); FEAT_RDM (Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.); FEAT_FCMA (Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.); FEAT_FHM (Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.); Zvfhmin (Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Fujitsu SPARC64 XIfx successor extension, real and named."
   }
  ],
  "HiFi": [
@@ -28,6 +204,110 @@
    "verdict": "accept",
    "when": "2026-12-22 05:55 UTC",
    "why": "Cadence Tensilica HiFi is a real DSP core family with SIMD instruction extensions."
+  },
+  {
+   "first_why": "Tensilica HiFi is a DSP family; unclear if it counts as an extension.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 2 more flagged); flagged (stayed in the Inbox): Zvfbfwma (A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.); FEAT_SVE_AES (Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.); FEAT_DotProd (Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.); FEAT_RDM (Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.); FEAT_FCMA (Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.); FEAT_FHM (Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.); Zvfhmin (Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Tensilica HiFi is a DSP core family, not an ISA extension."
+  }
+ ],
+ "HiFi 2": [
+  {
+   "first_why": "HiFi 2 is a DSP core generation, not clearly an extension.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 2 more flagged); flagged (stayed in the Inbox): Zvfbfwma (A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.); FEAT_SVE_AES (Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.); FEAT_DotProd (Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.); FEAT_RDM (Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.); FEAT_FCMA (Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.); FEAT_FHM (Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.); Zvfhmin (Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "HiFi 2 is a DSP core generation, not an extension."
+  }
+ ],
+ "HiFi 3": [
+  {
+   "first_why": "HiFi 3 is a DSP core generation, not clearly an extension.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 2 more flagged); flagged (stayed in the Inbox): Zvfbfwma (A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.); FEAT_SVE_AES (Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.); FEAT_DotProd (Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.); FEAT_RDM (Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.); FEAT_FCMA (Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.); FEAT_FHM (Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.); Zvfhmin (Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "HiFi 3 is a DSP core generation, not an extension."
+  }
+ ],
+ "HiFi 4": [
+  {
+   "first_why": "HiFi 4 is a DSP core generation, not clearly an extension.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 2 more flagged); flagged (stayed in the Inbox): Zvfbfwma (A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.); FEAT_SVE_AES (Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.); FEAT_DotProd (Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.); FEAT_RDM (Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.); FEAT_FCMA (Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.); FEAT_FHM (Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.); Zvfhmin (Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "HiFi 4 is a DSP core generation, not an extension."
+  }
+ ],
+ "HiFi 5": [
+  {
+   "first_why": "HiFi 5 is a DSP core generation, not clearly an extension.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 2 more flagged); flagged (stayed in the Inbox): Zvfbfwma (A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.); FEAT_SVE_AES (Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.); FEAT_DotProd (Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.); FEAT_RDM (Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.); FEAT_FCMA (Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.); FEAT_FHM (Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.); Zvfhmin (Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "HiFi 5 is a DSP core generation, not an extension."
+  }
+ ],
+ "Horus": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 2 more flagged); flagged (stayed in the Inbox): Zvfbfwma (A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.); FEAT_SVE_AES (Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.); FEAT_DotProd (Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.); FEAT_RDM (Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.); FEAT_FCMA (Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.); FEAT_FHM (Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.); Zvfhmin (Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Not a SIMD extension; likely a namesake or unrelated entry."
+  }
+ ],
+ "IBM 3090 Vector Facility": [
+  {
+   "of": "System/370 Vector Facility",
+   "outcome": "left: alias of 'System/370 Vector Facility', which is no tiered answer",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 2 more flagged); flagged (stayed in the Inbox): Zvfbfwma (A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.); FEAT_SVE_AES (Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.); FEAT_DotProd (Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.); FEAT_RDM (Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.); FEAT_FCMA (Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.); FEAT_FHM (Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.); Zvfhmin (Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Same IBM vector facility under another name."
+  }
+ ],
+ "LRBni": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 2 more flagged); flagged (stayed in the Inbox): Zvfbfwma (A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.); FEAT_SVE_AES (Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.); FEAT_DotProd (Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.); FEAT_RDM (Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.); FEAT_FCMA (Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.); FEAT_FHM (Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.); Zvfhmin (Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Larrabee New Instructions, a real 512-bit vector ISA."
+  }
+ ],
+ "MAX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 2 more flagged); flagged (stayed in the Inbox): Zvfbfwma (A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.); FEAT_SVE_AES (Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.); FEAT_DotProd (Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.); FEAT_RDM (Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.); FEAT_FCMA (Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.); FEAT_FHM (Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.); Zvfhmin (Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "HP PA-RISC MAX multimedia SIMD extension (also Alpha MAX), a real vector extension."
+  }
+ ],
+ "MAX-2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 2 more flagged); flagged (stayed in the Inbox): Zvfbfwma (A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.); FEAT_SVE_AES (Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.); FEAT_DotProd (Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.); FEAT_RDM (Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.); FEAT_FCMA (Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.); FEAT_FHM (Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.); Zvfhmin (Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "PA-RISC MAX-2 multimedia SIMD extension."
   }
  ],
  "MIPS DSP ASE": [
@@ -37,6 +317,25 @@
    "verdict": "accept",
    "when": "2026-12-22 05:55 UTC",
    "why": "MIPS DSP ASE is a real MIPS SIMD-style DSP extension."
+  }
+ ],
+ "MVE-F": [
+  {
+   "of": "Helium",
+   "outcome": "aliased to Helium",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 2 more flagged); flagged (stayed in the Inbox): Zvfbfwma (A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.); FEAT_SVE_AES (Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.); FEAT_DotProd (Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.); FEAT_RDM (Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.); FEAT_FCMA (Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.); FEAT_FHM (Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.); Zvfhmin (Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Floating-point part of Helium (MVE)."
+  }
+ ],
+ "MXU2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 2 more flagged); flagged (stayed in the Inbox): Zvfbfwma (A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.); FEAT_SVE_AES (Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.); FEAT_DotProd (Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.); FEAT_RDM (Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.); FEAT_FCMA (Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.); FEAT_FHM (Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.); Zvfhmin (Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Ingenic XBurst SIMD extension, real."
   }
  ],
  "Paired singles": [
@@ -51,6 +350,15 @@
    "why": "Gekko/Broadway PowerPC paired-single SIMD float extension, named by its vendor"
   }
  ],
+ "QPX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 2 more flagged); flagged (stayed in the Inbox): Zvfbfwma (A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.); FEAT_SVE_AES (Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.); FEAT_DotProd (Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.); FEAT_RDM (Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.); FEAT_FCMA (Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.); FEAT_FHM (Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.); Zvfhmin (Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Blue Gene/Q Quad Processing eXtension, a SIMD FPU."
+  }
+ ],
  "RISC-V P extension": [
   {
    "outcome": "accepted",
@@ -58,6 +366,18 @@
    "verdict": "accept",
    "when": "2026-12-22 05:55 UTC",
    "why": "RISC-V P (packed SIMD) extension is a real named extension."
+  }
+ ],
+ "SPE2": [
+  {
+   "first_why": "PowerPC SPE successor; uncertain it exists as named.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 2 more flagged); flagged (stayed in the Inbox): Zvfbfwma (A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.); FEAT_SVE_AES (Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.); FEAT_DotProd (Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.); FEAT_RDM (Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.); FEAT_FCMA (Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.); FEAT_FHM (Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.); Zvfhmin (Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "NXP Signal Processing Engine 2, a Power e200 SIMD extension."
   }
  ],
  "SVE2.1": [
@@ -73,6 +393,52 @@
    "why": "SVE2.1 is a version of SVE2"
   }
  ],
+ "SVE2.2": [
+  {
+   "first_why": "Arm SVE2 point release; unclear if a separate answer.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "SVE2",
+   "outcome": "aliased to SVE2",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 2 more flagged); flagged (stayed in the Inbox): Zvfbfwma (A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.); FEAT_SVE_AES (Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.); FEAT_DotProd (Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.); FEAT_RDM (Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.); FEAT_FCMA (Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.); FEAT_FHM (Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.); Zvfhmin (Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Point release of SVE2."
+  }
+ ],
+ "System/370 Vector Facility": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 2 more flagged); flagged (stayed in the Inbox): Zvfbfwma (A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.); FEAT_SVE_AES (Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.); FEAT_DotProd (Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.); FEAT_RDM (Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.); FEAT_FCMA (Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.); FEAT_FHM (Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.); Zvfhmin (Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "IBM System/370 vector extension, historical."
+  }
+ ],
+ "VDSPv2": [
+  {
+   "first_why": "C-SKY vector DSP extension; obscure, name uncertain.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 2 more flagged); flagged (stayed in the Inbox): Zvfbfwma (A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.); FEAT_SVE_AES (Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.); FEAT_DotProd (Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.); FEAT_RDM (Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.); FEAT_FCMA (Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.); FEAT_FHM (Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.); Zvfhmin (Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "C-SKY vector DSP SIMD extension."
+  }
+ ],
+ "VFP short vectors": [
+  {
+   "first_why": "VFP vector mode is real but a descriptive phrase.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 2 more flagged); flagged (stayed in the Inbox): Zvfbfwma (A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.); FEAT_SVE_AES (Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.); FEAT_DotProd (Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.); FEAT_RDM (Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.); FEAT_FCMA (Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.); FEAT_FHM (Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.); Zvfhmin (Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "A descriptive phrase for a mode of VFP."
+  }
+ ],
  "VMX128": [
   {
    "first_why": "VMX128 is Xbox 360 AltiVec variant; separate extension or alias of AltiVec unclear.",
@@ -84,6 +450,168 @@
    "verdict": "alias",
    "when": "2026-12-22 05:55 UTC",
    "why": "Xbox 360 Xenon variant of VMX/AltiVec with 128 registers"
+  }
+ ],
+ "Vector Facility for z/Architecture": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 2 more flagged); flagged (stayed in the Inbox): Zvfbfwma (A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.); FEAT_SVE_AES (Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.); FEAT_DotProd (Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.); FEAT_RDM (Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.); FEAT_FCMA (Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.); FEAT_FHM (Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.); Zvfhmin (Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "z13 vector extension, real and named."
+  }
+ ],
+ "Vector-Enhancements Facility 2": [
+  {
+   "first_why": "s390x vector enhancement facility; unclear if a separate answer.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 2 more flagged); flagged (stayed in the Inbox): Zvfbfwma (A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.); FEAT_SVE_AES (Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.); FEAT_DotProd (Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.); FEAT_RDM (Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.); FEAT_FCMA (Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.); FEAT_FHM (Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.); Zvfhmin (Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Named z/Architecture vector extension (VXE2)."
+  }
+ ],
+ "Vector-Enhancements Facility 3": [
+  {
+   "first_why": "s390x vector enhancements 3; borderline.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 2 more flagged); flagged (stayed in the Inbox): Zvfbfwma (A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.); FEAT_SVE_AES (Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.); FEAT_DotProd (Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.); FEAT_RDM (Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.); FEAT_FCMA (Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.); FEAT_FHM (Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.); Zvfhmin (Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Named z/Architecture vector extension (VXE3)."
+  }
+ ],
+ "Vector-Packed-Decimal Facility": [
+  {
+   "first_why": "s390x vector packed decimal facility; borderline.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 2 more flagged); flagged (stayed in the Inbox): Zvfbfwma (A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.); FEAT_SVE_AES (Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.); FEAT_DotProd (Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.); FEAT_RDM (Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.); FEAT_FCMA (Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.); FEAT_FHM (Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.); Zvfhmin (Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Decimal arithmetic in vector registers, not lane-parallel SIMD."
+  }
+ ],
+ "Vector-Packed-Decimal-Enhancement Facility": [
+  {
+   "first_why": "s390x packed-decimal enhancement facility; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 2 more flagged); flagged (stayed in the Inbox): Zvfbfwma (A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.); FEAT_SVE_AES (Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.); FEAT_DotProd (Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.); FEAT_RDM (Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.); FEAT_FCMA (Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.); FEAT_FHM (Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.); Zvfhmin (Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Packed-decimal enhancement, not lane-parallel SIMD."
+  }
+ ],
+ "XCVsimd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 2 more flagged); flagged (stayed in the Inbox): Zvfbfwma (A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.); FEAT_SVE_AES (Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.); FEAT_DotProd (Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.); FEAT_RDM (Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.); FEAT_FCMA (Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.); FEAT_FHM (Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.); Zvfhmin (Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "CORE-V packed SIMD RISC-V extension."
+  }
+ ],
+ "XpulpNN": [
+  {
+   "first_why": "PULP NN SIMD extension; non-standard and obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 2 more flagged); flagged (stayed in the Inbox): Zvfbfwma (A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.); FEAT_SVE_AES (Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.); FEAT_DotProd (Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.); FEAT_RDM (Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.); FEAT_FCMA (Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.); FEAT_FHM (Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.); Zvfhmin (Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "PULP RISC-V custom packed-SIMD extension for neural networks."
+  }
+ ],
+ "XpulpV2": [
+  {
+   "first_why": "PULP SIMD extension; non-standard and obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 2 more flagged); flagged (stayed in the Inbox): Zvfbfwma (A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.); FEAT_SVE_AES (Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.); FEAT_DotProd (Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.); FEAT_RDM (Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.); FEAT_FCMA (Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.); FEAT_FHM (Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.); Zvfhmin (Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "PULP RISC-V custom extension that includes packed SIMD."
+  }
+ ],
+ "Zve32f": [
+  {
+   "first_why": "RVV embedded subset; may be its own extension.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 2 more flagged); flagged (stayed in the Inbox): Zvfbfwma (A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.); FEAT_SVE_AES (Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.); FEAT_DotProd (Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.); FEAT_RDM (Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.); FEAT_FCMA (Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.); FEAT_FHM (Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.); Zvfhmin (Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Named RISC-V embedded vector extension; scope counts named subsets as their own extensions."
+  }
+ ],
+ "Zve64f": [
+  {
+   "first_why": "RVV embedded subset; may be its own extension.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 2 more flagged); flagged (stayed in the Inbox): Zvfbfwma (A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.); FEAT_SVE_AES (Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.); FEAT_DotProd (Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.); FEAT_RDM (Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.); FEAT_FCMA (Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.); FEAT_FHM (Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.); Zvfhmin (Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Named RISC-V embedded vector extension (64-bit elements, single-precision float)."
+  }
+ ],
+ "Zve64x": [
+  {
+   "first_why": "Real RISC-V embedded vector subset; unclear if Z-subsets count separately from RVV.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 2 more flagged); flagged (stayed in the Inbox): Zvfbfwma (A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.); FEAT_SVE_AES (Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.); FEAT_DotProd (Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.); FEAT_RDM (Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.); FEAT_FCMA (Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.); FEAT_FHM (Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.); Zvfhmin (Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Named RISC-V embedded vector extension (64-bit integer elements)."
+  }
+ ],
+ "Zvfbfwma": [
+  {
+   "first_why": "Real RISC-V vector BF16 extension; policy on Z-subsets needed.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.)",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 2 more flagged); flagged (stayed in the Inbox): Zvfbfwma (A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.); FEAT_SVE_AES (Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.); FEAT_DotProd (Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.); FEAT_RDM (Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.); FEAT_FCMA (Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.); FEAT_FHM (Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.); Zvfhmin (Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Ratified RISC-V vector BF16 widening multiply-add extension; named vector extension."
+  }
+ ],
+ "Zvfhmin": [
+  {
+   "first_why": "Real RISC-V vector FP16 minimal extension; policy on Z-subsets needed.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.)",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 2 more flagged); flagged (stayed in the Inbox): Zvfbfwma (A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.); FEAT_SVE_AES (Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.); FEAT_DotProd (Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.); FEAT_RDM (Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.); FEAT_FCMA (Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.); FEAT_FHM (Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.); Zvfhmin (Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Ratified RISC-V minimal vector half-precision extension; named vector extension."
+  }
+ ],
+ "iWMMXt2": [
+  {
+   "first_why": "Real Wireless MMX 2 for XScale; may alias iWMMXt, which isn't listed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 2 more flagged); flagged (stayed in the Inbox): Zvfbfwma (A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.); FEAT_SVE_AES (Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.); FEAT_DotProd (Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.); FEAT_RDM (Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.); FEAT_FCMA (Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.); FEAT_FHM (Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.); Zvfhmin (Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:17 UTC",
+   "why": "Real Intel/Marvell Wireless MMX 2 SIMD extension; iWMMXt not in category."
   }
  ]
 }

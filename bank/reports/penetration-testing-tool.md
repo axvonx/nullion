@@ -196,3 +196,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/penetration-testing-tool.md: 1.
 - Left for you in the Inbox: 169 (149 unsure, 0 proposed aliases, 20 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 19:18 UTC (Sonnet; its 19 unsure to Opus, which answered 19; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (47): PyRIT, jadx, $ mitmrelay, findomain $, AADInternals, AntSword, Behinder, Certify, CloudBrute, CloudFox, Counterfit, Cycript, Detectify, GATTacker, Goby, Godzilla, GraphRunner, InsightAppSec, Intruder, MicroBurst, Nighthawk, PentAGI, Qualys VMDR, SafetyKatz, SharpDPAPI, SharpUp, SharpView, Stormspotter, Strix, Universal Radio Hacker, WebInspect, Whisker, Yakit, pyWhisker, GrayhatWarfare, Cloud-Katana, CloudMapper, FestIN, Leonidas, S3 Inspector, SkyArk, Smogcloud, aws_pwn, awspx, azucar, CS Suite, mkit.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/penetration-testing-tool.md: 26.
+- Left for you in the Inbox: 165 (145 unsure, 0 proposed aliases, 20 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

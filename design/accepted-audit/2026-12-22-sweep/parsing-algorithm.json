@@ -1,0 +1,22 @@
+{
+ "since": "dfcdb507",
+ "new": 17,
+ "flags": [
+  {
+   "name": "Chu-Liu/Edmonds algorithm",
+   "v": "out",
+   "why": "Graph spanning-arborescence algorithm, not a parsing algorithm itself"
+  },
+  {
+   "name": "Floyd-Evans productions",
+   "v": "out",
+   "why": "Production language notation for writing parsers, not an algorithm"
+  },
+  {
+   "name": "Parser combinators",
+   "v": "out",
+   "why": "Programming technique or library style, not one named algorithm"
+  }
+ ],
+ "applied": true
+}

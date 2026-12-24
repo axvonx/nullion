@@ -1,0 +1,25 @@
+--- opus call, 38s, exit 0, prompt 9632 chars, stdout 7751 chars
+d Setter", "IGS"]},
+{"name": "Member Ignoring Method", "aliases": ["MIM"]},
+{"name": "Leaking Inner Class", "aliases": ["LIC"]},
+{"name": "No Low Memory Resolver", "aliases": ["NLMR"]},
+{"name": "Durable Wakelock", "aliases": ["Durable Wake Lock"]},
+{"name": "Heavy AsyncTask", "aliases": ["Heavy Async Task"]},
+{"name": "Init OnDraw", "aliases": ["Init ONDRAW"]},
+{"name": "Data Transmission Without Compression", "aliases": []}],
+"sources": [
+{"kind": "github", "ref": "GeoffreyHecht/paprika", "path": "README.md", "why": "Android smell detector"}]},
+{"kind": "Functional and Elixir-specific smells", "why": "The sources assume class-based languages, so process, macro and pattern-matching smells are missing.", "answers": [
+{"name": "GenServer Envy", "aliases": []},
+{"name": "Agent Obsession", "aliases": []},
+{"name": "Unsupervised Process", "aliases": ["Unsupervised Processes"]},
+{"name": "Complex Extractions in Clauses", "aliases": ["Complex Extraction in Clauses"]},
+{"name": "Dynamic Atom Creation", "aliases": []},
+{"name": "Speculative Assumptions", "aliases": []},
+{"name": "Unnecessary Macros", "aliases": ["Unnecessary Macro"]},
+{"name": "Unrelated Multi-Clause Function", "aliases": ["Complex Multi-Clause Function"]}],
+"sources": [
+{"kind": "github", "ref": "lucasvegi/Elixir-Code-Smells", "path": "README.md", "why": "catalogue of Elixir smells"},
+{"kind": "github", "ref": "elixir-lang/elixir", "path": "lib/elixir/pages/anti-patterns", "why": "official anti-pattern guides"}]}
+]}
+stderr: usage: 7047 in, 5383 out

@@ -28,5 +28,15 @@
   "title": "muzero",
   "verdict": "own",
   "about": "DeepMind's model-based RL agent, successor to AlphaZero"
+ },
+ "Actor-critic algorithm": {
+  "title": "actor-critic",
+  "verdict": "own",
+  "about": "reinforcement learning method combining policy and value networks"
+ },
+ "Go-Explore": {
+  "title": "go-explore",
+  "verdict": "own",
+  "about": "Uber's RL exploration algorithm for hard Atari games"
  }
 }

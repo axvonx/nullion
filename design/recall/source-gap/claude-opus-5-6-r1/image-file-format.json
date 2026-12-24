@@ -1,0 +1,693 @@
+{
+ "cid": "image-file-format",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "8-bit and 16-bit home computer paint and screen formats",
+   "why": "ImageMagick has almost no coders for C64, Atari, Spectrum or MSX pictures, and Wikipedia rarely gives them their own articles.",
+   "answers": [
+    {
+     "name": "Koala Painter",
+     "aliases": [
+      "KoalaPaint",
+      "KOA",
+      "Koala"
+     ]
+    },
+    {
+     "name": "DEGAS",
+     "aliases": [
+      "DEGAS Elite",
+      "PI1",
+      "PC1"
+     ]
+    },
+    {
+     "name": "NEOchrome",
+     "aliases": [
+      "NEO"
+     ]
+    },
+    {
+     "name": "Spectrum 512",
+     "aliases": [
+      "SPU",
+      "SPC"
+     ]
+    },
+    {
+     "name": "ZX Spectrum SCR",
+     "aliases": [
+      "SCR",
+      "ZX Spectrum screen"
+     ]
+    },
+    {
+     "name": "Tiny Stuff",
+     "aliases": [
+      "TNY",
+      "Tiny"
+     ]
+    },
+    {
+     "name": "Doodle",
+     "aliases": [
+      "Doodle!",
+      "C64 Doodle"
+     ]
+    },
+    {
+     "name": "Advanced Art Studio",
+     "aliases": [
+      "OCP Art Studio"
+     ]
+    },
+    {
+     "name": "Crack Art",
+     "aliases": [
+      "CA1"
+     ]
+    },
+    {
+     "name": "MSX Screen 8",
+     "aliases": [
+      "SC8"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://recoil.sourceforge.net/formats.html",
+     "path": "",
+     "why": "RECOIL's list of retro picture formats by platform"
+    },
+    {
+     "kind": "url",
+     "ref": "http://fileformats.archiveteam.org/wiki/Graphics",
+     "path": "",
+     "why": "broad index of graphics formats"
+    }
+   ]
+  },
+  {
+   "kind": "camera raw formats",
+   "why": "ImageMagick reads camera raw through one coder file, so a listing of file names never shows the individual vendor formats.",
+   "answers": [
+    {
+     "name": "CR2",
+     "aliases": [
+      "Canon Raw 2",
+      "Canon CR2"
+     ]
+    },
+    {
+     "name": "CR3",
+     "aliases": [
+      "Canon Raw 3",
+      "Canon CR3"
+     ]
+    },
+    {
+     "name": "NEF",
+     "aliases": [
+      "Nikon Electronic Format"
+     ]
+    },
+    {
+     "name": "ARW",
+     "aliases": [
+      "Sony Alpha Raw",
+      "Sony ARW"
+     ]
+    },
+    {
+     "name": "RAF",
+     "aliases": [
+      "Fujifilm RAF",
+      "Fuji Raw"
+     ]
+    },
+    {
+     "name": "ORF",
+     "aliases": [
+      "Olympus Raw Format"
+     ]
+    },
+    {
+     "name": "RW2",
+     "aliases": [
+      "Panasonic RW2"
+     ]
+    },
+    {
+     "name": "PEF",
+     "aliases": [
+      "Pentax Electronic File"
+     ]
+    },
+    {
+     "name": "X3F",
+     "aliases": [
+      "Sigma X3F",
+      "Foveon X3F"
+     ]
+    },
+    {
+     "name": "3FR",
+     "aliases": [
+      "Hasselblad 3FR"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ImageMagick/ImageMagick",
+     "path": "coders/dng.c",
+     "why": "registers each raw format by name inside the file"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Raw_image_format",
+     "path": "",
+     "why": "lists raw extensions by camera vendor"
+    }
+   ]
+  },
+  {
+   "kind": "geospatial, planetary and medical raster formats",
+   "why": "These belong to specialist toolkits such as GDAL, and the only GIS category harvested covers vector formats.",
+   "answers": [
+    {
+     "name": "GeoTIFF",
+     "aliases": [
+      "GTiff",
+      "Geo TIFF"
+     ]
+    },
+    {
+     "name": "MrSID",
+     "aliases": [
+      "SID",
+      "Multiresolution Seamless Image Database"
+     ]
+    },
+    {
+     "name": "ECW",
+     "aliases": [
+      "Enhanced Compression Wavelet"
+     ]
+    },
+    {
+     "name": "NITF",
+     "aliases": [
+      "National Imagery Transmission Format"
+     ]
+    },
+    {
+     "name": "ERDAS Imagine",
+     "aliases": [
+      "HFA",
+      "ERDAS IMG"
+     ]
+    },
+    {
+     "name": "VICAR",
+     "aliases": [
+      "VICAR image"
+     ]
+    },
+    {
+     "name": "CADRG",
+     "aliases": [
+      "Compressed ARC Digitized Raster Graphics"
+     ]
+    },
+    {
+     "name": "BSB",
+     "aliases": [
+      "BSB raster chart",
+      "KAP"
+     ]
+    },
+    {
+     "name": "NIfTI",
+     "aliases": [
+      "NIfTI-1",
+      "NII"
+     ]
+    },
+    {
+     "name": "Cloud Optimized GeoTIFF",
+     "aliases": [
+      "COG"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "OSGeo/gdal",
+     "path": "frmts",
+     "why": "one directory per raster driver"
+    },
+    {
+     "kind": "url",
+     "ref": "https://gdal.org/en/stable/drivers/raster/index.html",
+     "path": "",
+     "why": "full raster driver table with long names"
+    }
+   ]
+  },
+  {
+   "kind": "native documents of paint and photo editors",
+   "why": "They are proprietary or app-specific project files, so ImageMagick supports only a few and most lack a Wikipedia article.",
+   "answers": [
+    {
+     "name": "KRA",
+     "aliases": [
+      "Krita document",
+      "Krita KRA"
+     ]
+    },
+    {
+     "name": "PSP",
+     "aliases": [
+      "PaintShop Pro image",
+      "PSPIMAGE"
+     ]
+    },
+    {
+     "name": "PDN",
+     "aliases": [
+      "Paint.NET image"
+     ]
+    },
+    {
+     "name": "Aseprite",
+     "aliases": [
+      "ASE",
+      "ASEPRITE file"
+     ]
+    },
+    {
+     "name": "SAI",
+     "aliases": [
+      "PaintTool SAI"
+     ]
+    },
+    {
+     "name": "CLIP",
+     "aliases": [
+      "Clip Studio Paint",
+      "Clip Studio Format"
+     ]
+    },
+    {
+     "name": "PSB",
+     "aliases": [
+      "Photoshop Big",
+      "Large Document Format"
+     ]
+    },
+    {
+     "name": "Procreate",
+     "aliases": [
+      "Procreate file"
+     ]
+    },
+    {
+     "name": "CPT",
+     "aliases": [
+      "Corel Photo-Paint"
+     ]
+    },
+    {
+     "name": "MDP",
+     "aliases": [
+      "MediBang Paint",
+      "FireAlpaca MDP"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "http://fileformats.archiveteam.org/wiki/Graphics",
+     "path": "",
+     "why": "indexes editor-native formats"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_file_formats.json",
+     "path": "",
+     "why": "raster graphics section lists editor formats"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/DROID_SignatureFile_V125.xml",
+     "path": "",
+     "why": "PRONOM names many proprietary image formats"
+    }
+   ]
+  },
+  {
+   "kind": "native files of vector drawing programs",
+   "why": "ImageMagick is raster-first, and the vector category harvested is limited to GIS.",
+   "answers": [
+    {
+     "name": "CDR",
+     "aliases": [
+      "CorelDRAW",
+      "CorelDraw file"
+     ]
+    },
+    {
+     "name": "AI",
+     "aliases": [
+      "Adobe Illustrator Artwork",
+      "Adobe Illustrator"
+     ]
+    },
+    {
+     "name": "XAR",
+     "aliases": [
+      "Xara",
+      "Xara X"
+     ]
+    },
+    {
+     "name": "FreeHand",
+     "aliases": [
+      "FH",
+      "Macromedia FreeHand"
+     ]
+    },
+    {
+     "name": "ODG",
+     "aliases": [
+      "OpenDocument Graphics",
+      "OpenDocument Drawing"
+     ]
+    },
+    {
+     "name": "FIG",
+     "aliases": [
+      "Xfig",
+      "Xfig format"
+     ]
+    },
+    {
+     "name": "CMX",
+     "aliases": [
+      "Corel Metafile Exchange",
+      "Corel Presentation Exchange"
+     ]
+    },
+    {
+     "name": "DRW",
+     "aliases": [
+      "Micrografx Draw",
+      "Micrografx Designer"
+     ]
+    },
+    {
+     "name": "Sketch",
+     "aliases": [
+      "Sketch file"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Vector graphics file formats",
+     "path": "",
+     "why": "vector format articles, if the category exists under this name"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_file_formats.json",
+     "path": "",
+     "why": "has a vector graphics section"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/DROID_SignatureFile_V125.xml",
+     "path": "",
+     "why": "names CorelDRAW, FreeHand and Illustrator versions"
+    }
+   ]
+  },
+  {
+   "kind": "game and GPU texture formats",
+   "why": "They are defined by game engines and graphics vendors, and ImageMagick covers little beyond DDS.",
+   "answers": [
+    {
+     "name": "KTX",
+     "aliases": [
+      "Khronos Texture",
+      "KTX1"
+     ]
+    },
+    {
+     "name": "KTX2",
+     "aliases": [
+      "KTX 2.0"
+     ]
+    },
+    {
+     "name": "VTF",
+     "aliases": [
+      "Valve Texture Format"
+     ]
+    },
+    {
+     "name": "BLP",
+     "aliases": [
+      "Blizzard Picture",
+      "Blizzard texture"
+     ]
+    },
+    {
+     "name": "PVR",
+     "aliases": [
+      "PowerVR texture",
+      "PVRTC file"
+     ]
+    },
+    {
+     "name": "WAL",
+     "aliases": [
+      "Quake 2 texture",
+      "Quake II WAL"
+     ]
+    },
+    {
+     "name": "FTEX",
+     "aliases": [
+      "FTC",
+      "FTU",
+      "Independence War 2 texture"
+     ]
+    },
+    {
+     "name": "PKM",
+     "aliases": [
+      "ETC1 PKM"
+     ]
+    },
+    {
+     "name": "TIM",
+     "aliases": [
+      "PlayStation TIM",
+      "PSX TIM"
+     ]
+    },
+    {
+     "name": "TPL",
+     "aliases": [
+      "GameCube TPL",
+      "Texture Palette Library"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "python-pillow/Pillow",
+     "path": "src/PIL",
+     "why": "plugin files for BLP, FTEX and WAL"
+    },
+    {
+     "kind": "url",
+     "ref": "http://fileformats.archiveteam.org/wiki/Graphics",
+     "path": "",
+     "why": "index includes texture and console formats"
+    }
+   ]
+  },
+  {
+   "kind": "operating system and desktop native picture and icon formats",
+   "why": "They belong to one platform's own toolkit, such as RISC OS, Haiku, GEM or Android, which the ImageMagick listing and the general category mostly skip.",
+   "answers": [
+    {
+     "name": "ICNS",
+     "aliases": [
+      "Apple Icon Image",
+      "Apple Icon Image format"
+     ]
+    },
+    {
+     "name": "HVIF",
+     "aliases": [
+      "Haiku Vector Icon Format"
+     ]
+    },
+    {
+     "name": "RISC OS Sprite",
+     "aliases": [
+      "Acorn Sprite",
+      "Sprite file"
+     ]
+    },
+    {
+     "name": "RISC OS Draw",
+     "aliases": [
+      "Acorn Draw",
+      "DrawFile"
+     ]
+    },
+    {
+     "name": "GEM Metafile",
+     "aliases": [
+      "GEM GEM",
+      "GEM VDI metafile"
+     ]
+    },
+    {
+     "name": "MacPaint",
+     "aliases": [
+      "PNTG",
+      "MacPaint image"
+     ]
+    },
+    {
+     "name": "VectorDrawable",
+     "aliases": [
+      "Android Vector Drawable",
+      "AVD"
+     ]
+    },
+    {
+     "name": "IconVG",
+     "aliases": [
+      "IVG"
+     ]
+    },
+    {
+     "name": "TinyVG",
+     "aliases": [
+      "TVG",
+      "Tiny Vector Graphics"
+     ]
+    },
+    {
+     "name": "CUR",
+     "aliases": [
+      "Windows cursor"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Graphics file formats",
+     "path": "",
+     "why": "image format articles across platforms"
+    },
+    {
+     "kind": "url",
+     "ref": "http://fileformats.archiveteam.org/wiki/Graphics",
+     "path": "",
+     "why": "index covers platform-native and icon formats"
+    }
+   ]
+  },
+  {
+   "kind": "obscure Unix workstation and lab bitmaps known to Netpbm",
+   "why": "They date from 1980s and 1990s window systems and lab hardware that Netpbm converts but ImageMagick never implemented.",
+   "answers": [
+    {
+     "name": "MGR bitmap",
+     "aliases": [
+      "MGR"
+     ]
+    },
+    {
+     "name": "Andrew Toolkit raster",
+     "aliases": [
+      "ATK raster",
+      "Andrew raster"
+     ]
+    },
+    {
+     "name": "CMU window manager bitmap",
+     "aliases": [
+      "CMUWM"
+     ]
+    },
+    {
+     "name": "Usenix FaceSaver",
+     "aliases": [
+      "FaceSaver",
+      "FS"
+     ]
+    },
+    {
+     "name": "Lisp Machine bitmap",
+     "aliases": [
+      "LispM",
+      "Lispm bitmap"
+     ]
+    },
+    {
+     "name": "Sun icon",
+     "aliases": [
+      "Sun Icon format"
+     ]
+    },
+    {
+     "name": "QRT",
+     "aliases": [
+      "QRT ray tracer output"
+     ]
+    },
+    {
+     "name": "Bio-Rad confocal",
+     "aliases": [
+      "Biorad",
+      "Bio-Rad PIC"
+     ]
+    },
+    {
+     "name": "Bennet Yee face",
+     "aliases": [
+      "YBM",
+      "ybm face"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://netpbm.sourceforge.net/doc/directory.html",
+     "path": "",
+     "why": "lists every converter with its format's name"
+    }
+   ]
+  }
+ ]
+}

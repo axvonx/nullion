@@ -1,4 +1,16 @@
 {
+ ".EMERSON": [
+  {
+   "first_why": "Only on ICANN termination list; delegation unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": ".emerson brand TLD, delegated then terminated"
+  }
+ ],
  ".about": [
   {
    "first_why": "Listed as retired, but I can't confirm .about was ever delegated.",
@@ -19,6 +31,127 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:05 UTC",
    "why": "Cannot confirm .about was ever delegated in the root zone."
+  },
+  {
+   "first_why": "Listed as retired, but I can't confirm .about was ever delegated.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Cannot confirm .about was ever delegated in the root zone."
+  }
+ ],
+ ".aeg": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Listed in IANA root db as .aeg."
+  }
+ ],
+ ".africamagic": [
+  {
+   "first_why": "Only on termination list; delegation unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": ".africamagic, MultiChoice brand TLD, delegated then terminated"
+  }
+ ],
+ ".aigo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Listed in IANA root db as .aigo."
+  }
+ ],
+ ".amex": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Delegated brand gTLD .amex."
+  }
+ ],
+ ".amfam": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Delegated brand gTLD .amfam."
+  }
+ ],
+ ".analytics": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Delegated gTLD .analytics, in IANA root db."
+  }
+ ],
+ ".android": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Delegated gTLD .android, in IANA root db."
+  }
+ ],
+ ".anquan": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Delegated IDN-era gTLD .anquan."
+  }
+ ],
+ ".anz": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Delegated brand gTLD .anz."
+  }
+ ],
+ ".aquarelle": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Delegated brand gTLD .aquarelle."
+  }
+ ],
+ ".arte": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Delegated brand gTLD .arte."
+  }
+ ],
+ ".asda": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Delegated brand gTLD .asda."
   }
  ],
  ".bangla": [
@@ -54,6 +187,61 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:05 UTC",
    "why": "Cannot confirm .bazaar was ever delegated."
+  },
+  {
+   "first_why": "Applied for in the 2012 round; I can't confirm delegation.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Cannot confirm .bazaar was ever delegated."
+  }
+ ],
+ ".bcn": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Delegated city gTLD .bcn (Barcelona)."
+  }
+ ],
+ ".bestbuy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Delegated brand gTLD .bestbuy."
+  }
+ ],
+ ".bing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Delegated brand gTLD .bing."
+  }
+ ],
+ ".blanco": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Listed in IANA root db as .blanco."
+  }
+ ],
+ ".blockbuster": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Delegated brand gTLD .blockbuster."
   }
  ],
  ".blockchain": [
@@ -66,6 +254,60 @@
    "verdict": "reject",
    "when": "2026-12-18 01:47 UTC",
    "why": "Alternative-root name (Unstoppable Domains), never in the DNS root zone."
+  }
+ ],
+ ".blue": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Delegated generic gTLD .blue."
+  }
+ ],
+ ".bms": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Delegated brand gTLD .bms."
+  }
+ ],
+ ".bnl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Delegated brand gTLD .bnl."
+  }
+ ],
+ ".bofa": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Delegated brand gTLD .bofa."
+  }
+ ],
+ ".bom": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Delegated gTLD .bom, in IANA root db."
+  }
+ ],
+ ".broadway": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Delegated gTLD .broadway, in IANA root db."
   }
  ],
  ".calendar": [
@@ -88,6 +330,421 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:05 UTC",
    "why": "Google applied in 2012; delegation not confirmed."
+  },
+  {
+   "first_why": "Applied for in the 2012 round; I can't confirm it was delegated.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Google applied in 2012; delegation not confirmed."
+  }
+ ],
+ ".capitalone": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Delegated brand gTLD .capitalone."
+  }
+ ],
+ ".caravan": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Delegated brand gTLD .caravan."
+  }
+ ],
+ ".cards": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Delegated generic gTLD .cards."
+  }
+ ],
+ ".cba": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Delegated brand gTLD .cba."
+  }
+ ],
+ ".cbn": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Delegated brand gTLD .cbn."
+  }
+ ],
+ ".ceb": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real gTLD in IANA root db"
+  }
+ ],
+ ".cfa": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real gTLD (CFA Institute)"
+  }
+ ],
+ ".chloe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real brand gTLD"
+  }
+ ],
+ ".chrysler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real brand gTLD"
+  }
+ ],
+ ".cipriani": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real brand gTLD"
+  }
+ ],
+ ".citadel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real brand gTLD"
+  }
+ ],
+ ".citic": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real brand gTLD"
+  }
+ ],
+ ".cityeats": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real brand gTLD"
+  }
+ ],
+ ".clinique": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real brand gTLD"
+  }
+ ],
+ ".clubmed": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real brand gTLD"
+  }
+ ],
+ ".comsec": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real brand gTLD"
+  }
+ ],
+ ".courses": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real generic gTLD"
+  }
+ ],
+ ".credit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real generic gTLD"
+  }
+ ],
+ ".creditcard": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real generic gTLD"
+  }
+ ],
+ ".crs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real gTLD in IANA root db"
+  }
+ ],
+ ".cruises": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real generic gTLD"
+  }
+ ],
+ ".csc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real brand gTLD"
+  }
+ ],
+ ".cuisinella": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real brand gTLD"
+  }
+ ],
+ ".dabur": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real brand gTLD"
+  }
+ ],
+ ".doosan": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real brand gTLD"
+  }
+ ],
+ ".dot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real gTLD (Dot Chinese Website)"
+  }
+ ],
+ ".dtv": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real brand gTLD"
+  }
+ ],
+ ".duck": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real brand gTLD"
+  }
+ ],
+ ".dupont": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real brand gTLD"
+  }
+ ],
+ ".durban": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real geographic gTLD"
+  }
+ ],
+ ".dvag": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real brand gTLD"
+  }
+ ],
+ ".epost": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real brand gTLD"
+  }
+ ],
+ ".epson": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real brand gTLD"
+  }
+ ],
+ ".ericsson": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real brand gTLD"
+  }
+ ],
+ ".etisalat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real brand gTLD"
+  }
+ ],
+ ".eurovision": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real brand gTLD"
+  }
+ ],
+ ".everbank": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real brand gTLD"
+  }
+ ],
+ ".fairwinds": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real brand gTLD"
+  }
+ ],
+ ".fans": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real generic gTLD"
+  }
+ ],
+ ".flir": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real brand gTLD"
+  }
+ ],
+ ".fly": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real Google gTLD"
+  }
+ ],
+ ".foodnetwork": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real brand gTLD"
+  }
+ ],
+ ".forex": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real generic gTLD"
+  }
+ ],
+ ".frontdoor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real brand gTLD"
+  }
+ ],
+ ".ftr": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real brand gTLD"
   }
  ],
  ".fur": [
@@ -99,6 +756,51 @@
    "why": "OpenNIC alternative-root TLD, not in the DNS root zone."
   }
  ],
+ ".furniture": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Delegated gTLD .furniture, in IANA root db."
+  }
+ ],
+ ".gallo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": ".gallo was a delegated brand gTLD (Gallo Vineyards)."
+  }
+ ],
+ ".gallup": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": ".gallup was a delegated brand gTLD."
+  }
+ ],
+ ".gbiz": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": ".gbiz was a delegated Google gTLD."
+  }
+ ],
+ ".gea": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": ".gea was a delegated brand gTLD (GEA Group)."
+  }
+ ],
  ".geo": [
   {
    "outcome": "rejected",
@@ -106,6 +808,159 @@
    "verdict": "reject",
    "when": "2026-12-18 01:47 UTC",
    "why": ".geo was proposed but never delegated."
+  }
+ ],
+ ".george": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": ".george was a delegated brand gTLD (Walmart/ASDA)."
+  }
+ ],
+ ".ggee": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": ".ggee was a delegated gTLD (GMO Internet)."
+  }
+ ],
+ ".glade": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": ".glade was a delegated gTLD, later terminated; retired TLDs count."
+  }
+ ],
+ ".gle": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": ".gle was a delegated Google brand gTLD."
+  }
+ ],
+ ".gmo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": ".gmo was a delegated gTLD (GMO Internet)."
+  }
+ ],
+ ".goldpoint": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": ".goldpoint was a delegated brand gTLD (Yodobashi)."
+  }
+ ],
+ ".goodhands": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": ".goodhands was a delegated gTLD, later terminated; retired counts."
+  }
+ ],
+ ".goodyear": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": ".goodyear was a delegated brand gTLD."
+  }
+ ],
+ ".goog": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": ".goog was a delegated Google brand gTLD."
+  }
+ ],
+ ".gop": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": ".gop was a delegated gTLD (Republican State Leadership Committee)."
+  }
+ ],
+ ".gotv": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": ".gotv was a delegated gTLD, later terminated; retired counts."
+  }
+ ],
+ ".grainger": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": ".grainger was a delegated brand gTLD."
+  }
+ ],
+ ".hangout": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": ".hangout was a delegated Google gTLD."
+  }
+ ],
+ ".hbo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": ".hbo was a delegated brand gTLD."
+  }
+ ],
+ ".hdfc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": ".hdfc was a delegated brand gTLD."
+  }
+ ],
+ ".hdfcbank": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": ".hdfcbank was a delegated brand gTLD."
+  }
+ ],
+ ".help": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": ".help was a delegated Uniregistry gTLD."
   }
  ],
  ".hermès": [
@@ -127,6 +982,389 @@
    "verdict": "alias",
    "when": "2026-12-22 06:05 UTC",
    "why": "Brand spelling of delegated ASCII brand TLD .hermes"
+  },
+  {
+   "first_why": "IANA's TLD is ASCII .hermes; accented hermès not a delegated string, possible alias.",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "hermes",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Brand spelling of delegated ASCII brand TLD .hermes"
+  }
+ ],
+ ".hgtv": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": ".hgtv was a delegated gTLD, later terminated; retired counts."
+  }
+ ],
+ ".hiphop": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": ".hiphop was a delegated Uniregistry gTLD."
+  }
+ ],
+ ".hisamitsu": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": ".hisamitsu was a delegated brand gTLD."
+  }
+ ],
+ ".homedepot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": ".homedepot was a delegated brand gTLD."
+  }
+ ],
+ ".ieee": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": ".ieee was a delegated brand gTLD."
+  }
+ ],
+ ".ikano": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": ".ikano was a delegated brand gTLD."
+  }
+ ],
+ ".imamat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": ".imamat was a delegated gTLD (Imamat of Ismaili Muslims)."
+  }
+ ],
+ ".insure": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": ".insure was a delegated gTLD."
+  }
+ ],
+ ".intel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": ".intel was a delegated gTLD, later terminated; retired counts."
+  }
+ ],
+ ".iselect": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": ".iselect was a delegated gTLD, later terminated; retired counts."
+  }
+ ],
+ ".iveco": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": ".iveco was a delegated gTLD, later terminated; retired counts."
+  }
+ ],
+ ".iwc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": ".iwc was a delegated gTLD, later terminated; retired counts."
+  }
+ ],
+ ".jcb": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": ".jcb was a delegated brand gTLD."
+  }
+ ],
+ ".jcp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": ".jcp was a delegated gTLD, later terminated; retired counts."
+  }
+ ],
+ ".jlc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": ".jlc was a delegated gTLD, later terminated; retired counts."
+  }
+ ],
+ ".jll": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": ".jll was a delegated brand gTLD."
+  }
+ ],
+ ".jmp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": ".jmp was a delegated brand gTLD."
+  }
+ ],
+ ".jnj": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": ".jnj was a delegated brand gTLD."
+  }
+ ],
+ ".jpmorgan": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": ".jpmorgan was a delegated brand gTLD."
+  }
+ ],
+ ".jprs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Delegated TLD .jprs in IANA root db."
+  }
+ ],
+ ".juniper": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real delegated brand TLD .juniper."
+  }
+ ],
+ ".kddi": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real delegated TLD .kddi."
+  }
+ ],
+ ".kfh": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real delegated TLD .kfh."
+  }
+ ],
+ ".kia": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real delegated TLD .kia."
+  }
+ ],
+ ".kids": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real delegated TLD .kids."
+  }
+ ],
+ ".kinder": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real delegated TLD .kinder."
+  }
+ ],
+ ".komatsu": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real delegated TLD .komatsu."
+  }
+ ],
+ ".logo": [
+  {
+   "first_why": "Appears on termination page; delegation to root not confirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Cannot confirm .logo was ever delegated to the root"
+  }
+ ],
+ ".lpl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real TLD .lpl."
+  }
+ ],
+ ".mcdonalds": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Brand gTLD .mcdonalds, listed in IANA root db."
+  }
+ ],
+ ".mnet": [
+  {
+   "first_why": "Only on ICANN termination page; delegation unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": ".mnet, MultiChoice brand TLD, delegated then terminated"
+  }
+ ],
+ ".mtpc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Listed in IANA root db."
+  }
+ ],
+ ".mzansimagic": [
+  {
+   "first_why": "Only on ICANN termination page; delegation unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": ".mzansimagic, MultiChoice brand TLD, delegated then terminated"
+  }
+ ],
+ ".nab": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Listed in IANA root db."
+  }
+ ],
+ ".nadex": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Listed in IANA root db."
+  }
+ ],
+ ".naspers": [
+  {
+   "first_why": "Only on ICANN termination page; delegation unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": ".naspers brand TLD, delegated then terminated"
+  }
+ ],
+ ".natura": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Listed in IANA root db."
+  }
+ ],
+ ".netbank": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Listed in IANA root db."
+  }
+ ],
+ ".newholland": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Listed in IANA root db."
+  }
+ ],
+ ".next": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Listed in IANA root db."
   }
  ],
  ".ngo and .ong": [
@@ -136,6 +1374,258 @@
    "verdict": "reject",
    "when": "2026-12-18 01:47 UTC",
    "why": "Two TLDs combined in one article title; not a single answer."
+  }
+ ],
+ ".nhk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Listed in IANA root db."
+  }
+ ],
+ ".nico": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Listed in IANA root db."
+  }
+ ],
+ ".nowruz": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Listed in IANA root db."
+  }
+ ],
+ ".nowtv": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Listed in IANA root db."
+  }
+ ],
+ ".off": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Listed in IANA root db."
+  }
+ ],
+ ".olayan": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Listed in IANA root db."
+  }
+ ],
+ ".olayangroup": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Listed in IANA root db."
+  }
+ ],
+ ".oldnavy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Listed in IANA root db."
+  }
+ ],
+ ".ollo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Listed in IANA root db."
+  }
+ ],
+ ".onl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Listed in IANA root db."
+  }
+ ],
+ ".onyourside": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Listed in IANA root db."
+  }
+ ],
+ ".orientexpress": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Listed in IANA root db."
+  }
+ ],
+ ".ott": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Listed in IANA root db."
+  }
+ ],
+ ".page": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Listed in IANA root db; Google's .page."
+  }
+ ],
+ ".panerai": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Listed in IANA root db."
+  }
+ ],
+ ".pars": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Listed in IANA root db."
+  }
+ ],
+ ".partners": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Listed in IANA root db."
+  }
+ ],
+ ".parts": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real gTLD .parts in IANA root zone database"
+  }
+ ],
+ ".passagens": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Delegated gTLD, later terminated; retired TLDs count"
+  }
+ ],
+ ".payu": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Delegated gTLD (PayU), later terminated; retired counts"
+  }
+ ],
+ ".pet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real gTLD .pet in root zone"
+  }
+ ],
+ ".pin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real gTLD .pin in root zone"
+  }
+ ],
+ ".ping": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real gTLD .ping in root zone"
+  }
+ ],
+ ".pioneer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real gTLD .pioneer (Pioneer Corp) in root zone"
+  }
+ ],
+ ".place": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real gTLD .place in root zone"
+  }
+ ],
+ ".play": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real Google gTLD .play in root zone"
+  }
+ ],
+ ".playstation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real brand gTLD .playstation in root zone"
+  }
+ ],
+ ".pnc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real brand gTLD .pnc in root zone"
   }
  ],
  ".podcast": [
@@ -158,6 +1648,97 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:05 UTC",
    "why": "Listed as defunct, but delegation is unconfirmed."
+  },
+  {
+   "first_why": "Listed on a page of defunct TLDs; delegation unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Listed as defunct, but delegation is unconfirmed."
+  }
+ ],
+ ".pohl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real brand gTLD .pohl in root zone"
+  }
+ ],
+ ".politie": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real gTLD .politie in root zone"
+  }
+ ],
+ ".praxi": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real brand gTLD .praxi in root zone"
+  }
+ ],
+ ".prod": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real Google gTLD .prod in root zone"
+  }
+ ],
+ ".prof": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real gTLD .prof in root zone"
+  }
+ ],
+ ".protection": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real gTLD .protection in root zone"
+  }
+ ],
+ ".pru": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real brand gTLD .pru in root zone"
+  }
+ ],
+ ".read": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real gTLD .read in root zone"
+  }
+ ],
+ ".realestate": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real gTLD .realestate in root zone"
   }
  ],
  ".register": [
@@ -180,6 +1761,160 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:05 UTC",
    "why": "Listed as defunct, but delegation is unconfirmed."
+  },
+  {
+   "first_why": "Listed on a page of defunct TLDs; delegation unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Listed as defunct, but delegation is unconfirmed."
+  }
+ ],
+ ".repair": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real gTLD .repair in root zone"
+  }
+ ],
+ ".rexroth": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real brand gTLD .rexroth in root zone"
+  }
+ ],
+ ".richardli": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real gTLD .richardli in root zone"
+  }
+ ],
+ ".rightathome": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Delegated gTLD, later terminated; retired counts"
+  }
+ ],
+ ".ril": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real brand gTLD .ril in root zone"
+  }
+ ],
+ ".safety": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real gTLD .safety in root zone"
+  }
+ ],
+ ".sapo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Delegated gTLD .sapo, later terminated; retired counts"
+  }
+ ],
+ ".science": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real gTLD .science in root zone"
+  }
+ ],
+ ".scjohnson": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Delegated brand gTLD, later terminated; retired counts"
+  }
+ ],
+ ".scor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Delegated brand gTLD, later terminated; retired counts"
+  }
+ ],
+ ".secure": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real gTLD .secure in root zone"
+  }
+ ],
+ ".select": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real gTLD .select in root zone"
+  }
+ ],
+ ".sener": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real brand gTLD .sener in root zone"
+  }
+ ],
+ ".ses": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Delegated brand gTLD, later terminated; retired counts"
+  }
+ ],
+ ".seven": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real gTLD .seven in root zone"
+  }
+ ],
+ ".sew": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real gTLD .sew in root zone"
   }
  ],
  ".shabaka": [
@@ -193,6 +1928,366 @@
    "verdict": "alias",
    "when": "2026-12-18 01:47 UTC",
    "why": "Transliterated name of the delegated Arabic gTLD شبكة."
+  }
+ ],
+ ".shangrila": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real brand gTLD .shangrila in root zone"
+  }
+ ],
+ ".shia": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Delegated gTLD, later terminated; retired counts"
+  }
+ ],
+ ".shiksha": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real gTLD .shiksha in root zone"
+  }
+ ],
+ ".shouji": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real gTLD .shouji in root zone"
+  }
+ ],
+ ".showtime": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real delegated gTLD (.showtime), later terminated."
+  }
+ ],
+ ".shriram": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real delegated brand gTLD (.shriram), later terminated."
+  }
+ ],
+ ".silk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real delegated gTLD."
+  }
+ ],
+ ".sina": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real delegated brand gTLD."
+  }
+ ],
+ ".skin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real delegated gTLD."
+  }
+ ],
+ ".sky": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real delegated brand gTLD."
+  }
+ ],
+ ".sling": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real delegated brand gTLD."
+  }
+ ],
+ ".social": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real delegated gTLD."
+  }
+ ],
+ ".softbank": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real delegated brand gTLD."
+  }
+ ],
+ ".sohu": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real delegated brand gTLD."
+  }
+ ],
+ ".srl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real delegated gTLD."
+  }
+ ],
+ ".srt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real delegated gTLD (.srt), later terminated."
+  }
+ ],
+ ".stada": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real delegated brand gTLD."
+  }
+ ],
+ ".starhub": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real delegated brand gTLD (.starhub), later terminated."
+  }
+ ],
+ ".statebank": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real delegated brand gTLD."
+  }
+ ],
+ ".statefarm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real delegated brand gTLD."
+  }
+ ],
+ ".statoil": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real delegated brand gTLD (.statoil), later terminated."
+  }
+ ],
+ ".stc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real delegated brand gTLD."
+  }
+ ],
+ ".stcgroup": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real delegated brand gTLD."
+  }
+ ],
+ ".supersport": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real delegated gTLD (.supersport), later terminated."
+  }
+ ],
+ ".supply": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real delegated gTLD."
+  }
+ ],
+ ".surgery": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real delegated gTLD."
+  }
+ ],
+ ".swatch": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real delegated brand gTLD."
+  }
+ ],
+ ".swiftcover": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real delegated brand gTLD (.swiftcover), later terminated."
+  }
+ ],
+ ".symantec": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real delegated brand gTLD (.symantec), later terminated."
+  }
+ ],
+ ".tab": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real delegated gTLD."
+  }
+ ],
+ ".taobao": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real delegated brand gTLD."
+  }
+ ],
+ ".target": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real delegated brand gTLD."
+  }
+ ],
+ ".tatamotors": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real delegated brand gTLD."
+  }
+ ],
+ ".tci": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real delegated gTLD (.tci), later terminated."
+  }
+ ],
+ ".tdk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real delegated brand gTLD."
+  }
+ ],
+ ".telecity": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real delegated brand gTLD (.telecity), later terminated."
+  }
+ ],
+ ".telefonica": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real delegated brand gTLD (.telefonica), later terminated."
+  }
+ ],
+ ".tmall": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real delegated brand gTLD."
+  }
+ ],
+ ".vanguard": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real delegated brand gTLD."
+  }
+ ],
+ ".voting": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real delegated gTLD."
   }
  ],
  ".weibo": [
@@ -209,6 +2304,85 @@
    "verdict": "accept",
    "when": "2026-12-22 06:05 UTC",
    "why": ".weibo is a delegated gTLD."
+  },
+  {
+   "outcome": "left: clashes with a tiered name",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Delegated gTLD .weibo, in IANA root db."
+  }
+ ],
+ ".winners": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real delegated brand gTLD."
+  }
+ ],
+ ".woodside": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real delegated brand gTLD."
+  }
+ ],
+ ".xihuan": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real delegated gTLD (.xihuan), later terminated."
+  }
+ ],
+ ".you": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real delegated gTLD."
+  }
+ ],
+ ".zappos": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real brand gTLD in IANA root db."
+  }
+ ],
+ ".zara": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real brand gTLD in IANA root db."
+  }
+ ],
+ ".zippo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Delegated brand gTLD, later terminated; past TLDs count."
+  }
+ ],
+ ".zuerich": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real geographic gTLD for Zurich."
   }
  ],
  ".ร้าน": [
@@ -231,6 +2405,25 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:05 UTC",
    "why": "Alias xn--42c2d9a is คอม; delegation of ร้าน is unconfirmed."
+  },
+  {
+   "first_why": "xn--42c2d9a is คอม, not ร้าน; name and code mismatch.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Alias xn--42c2d9a is คอม; delegation of ร้าน is unconfirmed."
+  }
+ ],
+ ".გე": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Georgian IDN ccTLD (xn--node), delegated."
   }
  ],
  ".コム": [
@@ -283,6 +2476,330 @@
    "why": "Transliterated name of the UAE's delegated IDN ccTLD."
   }
  ],
+ "KPN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real TLD .kpn."
+  }
+ ],
+ "KYKNET": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real TLD .kyknet, in IANA root db."
+  }
+ ],
+ "Kuok Group": [
+  {
+   "first_why": "TLD is .kuokgroup; spaced brand name differs from typeable TLD.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Names .kuokgroup, in IANA root database"
+  }
+ ],
+ "LANXESS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real TLD .lanxess."
+  }
+ ],
+ "LLP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real gTLD .llp."
+  }
+ ],
+ "LPL Financial": [
+  {
+   "first_why": "TLD is .lplfinancial; spaced display name differs.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Names .lplfinancial, in IANA root database"
+  }
+ ],
+ "LTDA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real gTLD .ltda."
+  }
+ ],
+ "La Caixa": [
+  {
+   "first_why": "TLD is .lacaixa; spaced display name differs from TLD string.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Names .lacaixa, in IANA root database"
+  }
+ ],
+ "La Mer": [
+  {
+   "first_why": "TLD is .lamer; spaced display name differs from TLD string.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Names .lamer, in IANA root database"
+  }
+ ],
+ "La Trobe": [
+  {
+   "first_why": "TLD is .latrobe; spaced display name differs.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Names .latrobe, in IANA root database"
+  }
+ ],
+ "LaSalle": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real TLD .lasalle."
+  }
+ ],
+ "Ladbrokes": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real TLD .ladbrokes."
+  }
+ ],
+ "Lancaster": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real TLD .lancaster."
+  }
+ ],
+ "Lancia": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real TLD .lancia."
+  }
+ ],
+ "Lancôme": [
+  {
+   "first_why": "TLD is .lancome; display has accent.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Names .lancome, in IANA root database"
+  }
+ ],
+ "Land": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real gTLD .land."
+  }
+ ],
+ "Land Rover": [
+  {
+   "first_why": "TLD is .landrover; spaced display name differs.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Names .landrover, in IANA root database"
+  }
+ ],
+ "LeFrak": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real TLD .lefrak."
+  }
+ ],
+ "Liaison": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real TLD .liaison."
+  }
+ ],
+ "Life Insurance": [
+  {
+   "first_why": "TLD is .lifeinsurance; spaced display name differs.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Names .lifeinsurance, in IANA root database"
+  }
+ ],
+ "Lipsy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real TLD .lipsy."
+  }
+ ],
+ "Locus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real TLD .locus."
+  }
+ ],
+ "Lotto": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real gTLD .lotto."
+  }
+ ],
+ "Lundbeck": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real TLD .lundbeck."
+  }
+ ],
+ "MAIF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real TLD .maif."
+  }
+ ],
+ "MAN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real gTLD .man."
+  }
+ ],
+ "MEO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Listed in IANA root db."
+  }
+ ],
+ "MMA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Listed in IANA root db."
+  }
+ ],
+ "Macy's": [
+  {
+   "first_why": "TLD is .macys; apostrophe differs from TLD string.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Names .macys, in IANA root database"
+  }
+ ],
+ "Map": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Listed in IANA root db."
+  }
+ ],
+ "Markets": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Listed in IANA root db."
+  }
+ ],
+ "Marshalls": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Listed in IANA root db."
+  }
+ ],
+ "Memorial": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Listed in IANA root db."
+  }
+ ],
  "Microsoft": [
   {
    "outcome": "left: clashes with a tiered name",
@@ -297,6 +2814,49 @@
    "verdict": "accept",
    "when": "2026-12-22 06:05 UTC",
    "why": ".microsoft is a delegated brand gTLD."
+  },
+  {
+   "outcome": "left: clashes with a tiered name",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Delegated brand gTLD .microsoft, listed in IANA root db."
+  }
+ ],
+ "Mint": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Listed in IANA root db."
+  }
+ ],
+ "Montblanc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Listed in IANA root db."
+  }
+ ],
+ "Mopar": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Listed in IANA root db."
+  }
+ ],
+ "Mormon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Listed in IANA root db."
   }
  ],
  "Movistar": [
@@ -313,6 +2873,43 @@
    "verdict": "accept",
    "when": "2026-12-22 06:05 UTC",
    "why": ".movistar is a delegated brand gTLD."
+  },
+  {
+   "outcome": "left: clashes with a tiered name",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Delegated brand gTLD .movistar, in IANA root db."
+  }
+ ],
+ "MultiChoice": [
+  {
+   "first_why": "Only on ICANN termination page; delegation unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": ".multichoice brand TLD, delegated then terminated"
+  }
+ ],
+ "Mutual": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Listed in IANA root db."
+  }
+ ],
+ "Mutuelle": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Listed in IANA root db."
   }
  ],
  "NEC": [
@@ -329,6 +2926,104 @@
    "verdict": "accept",
    "when": "2026-12-22 06:05 UTC",
    "why": ".nec is a delegated brand gTLD."
+  },
+  {
+   "outcome": "left: clashes with a tiered name",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Delegated brand gTLD .nec, in IANA root db."
+  }
+ ],
+ "PamperedChef": [
+  {
+   "first_why": "Applied-for string; no evidence it was ever delegated.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": ".pamperedchef brand TLD, delegated then later terminated and removed"
+  }
+ ],
+ "Pусский": [
+  {
+   "first_why": "Mixed Latin P with Cyrillic; likely corrupted .русский; delegation unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "русский",
+   "outcome": "left: alias of 'русский', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Mixed-script misspelling of the IDN TLD .русский"
+  }
+ ],
+ "Spiegel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Delegated brand gTLD .spiegel."
+  }
+ ],
+ "Toshiba": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Delegated brand gTLD .toshiba."
+  }
+ ],
+ "Xperia": [
+  {
+   "first_why": "Sony's .xperia application; delegation unverified.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": ".xperia, Sony brand TLD, delegated then later removed"
+  }
+ ],
+ "like": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real TLD .like."
+  }
+ ],
+ "living": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real TLD .living."
+  }
+ ],
+ "loan": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real gTLD .loan."
+  }
+ ],
+ "loans": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Real gTLD .loans."
   }
  ],
  "volvo": [
@@ -345,6 +3040,49 @@
    "verdict": "accept",
    "when": "2026-12-22 06:05 UTC",
    "why": ".volvo is a delegated brand gTLD."
+  },
+  {
+   "outcome": "left: clashes with a tiered name",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Delegated brand gTLD .volvo, in IANA root db."
+  }
+ ],
+ "xn--3oq18vl8pn36a": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Punycode for .大众汽车, delegated brand IDN gTLD."
+  }
+ ],
+ "xn--jlq61u9w7b": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Punycode for .诺基亚 (Nokia), delegated IDN gTLD."
+  }
+ ],
+ "xn--kpu716f": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Punycode for .手表, delegated IDN gTLD."
+  }
+ ],
+ "xn--pbt977c": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:06 UTC",
+   "why": "Punycode for .珠宝, delegated IDN gTLD."
   }
  ],
  "日本": [

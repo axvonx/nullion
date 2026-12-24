@@ -1,13 +1,21 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "Academic Torrents": [
+   "academic torrents",
+   6
+  ],
   "Ace Stream": [
    "acestream",
    4
   ],
   "Aimster": [
    "madster",
+   1
+  ],
+  "AirDC++": [
+   "airdc++",
    1
   ],
   "Audiogalaxy": [
@@ -18,13 +26,33 @@
    "bearshare",
    5
   ],
+  "BiglyBT": [
+   "biglybt",
+   3
+  ],
   "BitTorrent": [
    "bittorrent",
    724
   ],
+  "CuteMX": [
+   "cutemx",
+   1
+  ],
   "DC++": [
    "dc++",
    19
+  ],
+  "Dat": [
+   "dat protocol",
+   3
+  ],
+  "FilePizza": [
+   "filepizza",
+   10
+  ],
+  "Freehaven": [
+   "freehaven",
+   2
   ],
   "FrostWire": [
    "frostwire",
@@ -50,6 +78,18 @@
    "grokster",
    9
   ],
+  "Hub-Link": [
+   "hub-link",
+   4
+  ],
+  "Hypercore": [
+   "hypercore",
+   22
+  ],
+  "I2P": [
+   "invisible internet project",
+   4
+  ],
   "I2PSnark": [
    "i2psnark",
    3
@@ -58,13 +98,41 @@
    "ipfs",
    459
   ],
+  "Kademlia": [
+   "kademlia",
+   35
+  ],
   "Kazaa": [
    "kazaa",
    64
   ],
+  "Kazaa Lite": [
+   "kazaa lite",
+   1
+  ],
+  "LBRY": [
+   "lbry",
+   7
+  ],
   "LimeWire": [
    "limewire",
    157
+  ],
+  "LocalSend": [
+   "localsend",
+   128
+  ],
+  "MLDonkey": [
+   "mldonkey",
+   3
+  ],
+  "Magic Wormhole": [
+   "magic wormhole",
+   79
+  ],
+  "Mainline DHT": [
+   "bittorrent dht",
+   21
   ],
   "Mojo Nation": [
    "mojo nation",
@@ -81,6 +149,26 @@
   "NitroShare": [
    "nitroshare",
    1
+  ],
+  "OnionShare": [
+   "onionshare",
+   7
+  ],
+  "OurTunes": [
+   "ourtunes",
+   1
+  ],
+  "PairDrop": [
+   "pairdrop",
+   37
+  ],
+  "PeerCast": [
+   "peercast",
+   2
+  ],
+  "PirateBox": [
+   "piratebox",
+   9
   ],
   "Resilio Sync": [
    "resilio",
@@ -101,6 +189,10 @@
   "Syncthing": [
    "syncthing",
    793
+  ],
+  "Tixati": [
+   "tixati",
+   3
   ],
   "Tribler": [
    "tribler",
@@ -126,6 +218,22 @@
    "wirehog",
    2
   ],
+  "XDCC": [
+   "xdcc",
+   11
+  ],
+  "XNap": [
+   "xnap",
+   1
+  ],
+  "XoloX": [
+   "xolox",
+   1
+  ],
+  "Xunlei": [
+   "xunlei",
+   1
+  ],
   "ZeroNet": [
    "zeronet",
    14
@@ -149,6 +257,10 @@
   "ktorrent": [
    "ktorrent",
    5
+  ],
+  "libtorrent": [
+   "libtorrent",
+   30
   ],
   "qBittorrent": [
    "qbittorrent",

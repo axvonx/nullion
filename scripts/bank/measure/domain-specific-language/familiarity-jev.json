@@ -2386,5 +2386,441 @@
  "Grap": {
   "score": 1.09,
   "confidence": 0.45
+ },
+ "BioNetGen Language": {
+  "score": 0.19,
+  "confidence": 0.91
+ },
+ "BlockDiag": {
+  "score": 0.99,
+  "confidence": 0.74
+ },
+ "CSSL": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "D2": {
+  "score": 1.3,
+  "confidence": 0.37
+ },
+ "DMIS": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "Dynatrace Query Language": {
+  "score": 0.72,
+  "confidence": 0.66
+ },
+ "Earthfile": {
+  "score": 1.25,
+  "confidence": 0.71
+ },
+ "Event Query Language": {
+  "score": 1.09,
+  "confidence": 0.68
+ },
+ "FEEL": {
+  "score": 0.73,
+  "confidence": 0.74
+ },
+ "Fe": {
+  "score": 1.19,
+  "confidence": 0.4
+ },
+ "Huff": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ "Kappa": {
+  "score": 0.9,
+  "confidence": 0.54
+ },
+ "LogQL": {
+  "score": 1.8,
+  "confidence": 0.55
+ },
+ "LogsQL": {
+  "score": 1.14,
+  "confidence": 0.64
+ },
+ "Marlowe": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "MetricsQL": {
+  "score": 1.32,
+  "confidence": 0.64
+ },
+ "NRQL": {
+  "score": 1.12,
+  "confidence": 0.74
+ },
+ "Noir": {
+  "score": 0.76,
+  "confidence": 0.65
+ },
+ "Nomnoml": {
+  "score": 0.9,
+  "confidence": 0.8
+ },
+ "PDL2": {
+  "score": 0.65,
+  "confidence": 0.69
+ },
+ "Pikchr": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "Polar": {
+  "score": 0.59,
+  "confidence": 0.74
+ },
+ "SIMAN": {
+  "score": 1.02,
+  "confidence": 0.62
+ },
+ "SLAM II": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "Strudel": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "Grasshopper": {
+  "score": 1.31,
+  "confidence": 0.59
+ },
+ "Gradle Groovy DSL": {
+  "score": 1.82,
+  "confidence": 0.55
+ },
+ "HiveQL": {
+  "score": 2.32,
+  "confidence": 0.61
+ },
+ "Bitcoin Script": {
+  "score": 1.25,
+  "confidence": 0.8
+ },
+ "Caddyfile": {
+  "score": 1.93,
+  "confidence": 0.51
+ },
+ "DBML": {
+  "score": 1.33,
+  "confidence": 0.76
+ },
+ "Flux": {
+  "score": 1.89,
+  "confidence": 0.45
+ },
+ "InfluxQL": {
+  "score": 1.25,
+  "confidence": 0.73
+ },
+ "JQL": {
+  "score": 2.27,
+  "confidence": 0.62
+ },
+ "Power Fx": {
+  "score": 1.14,
+  "confidence": 0.78
+ },
+ "SCUMM": {
+  "score": 1.0,
+  "confidence": 0.8
+ },
+ "SOQL": {
+  "score": 1.26,
+  "confidence": 0.79
+ },
+ "SOSL": {
+  "score": 0.71,
+  "confidence": 0.78
+ },
+ "Sigma": {
+  "score": 1.47,
+  "confidence": 0.26
+ },
+ "Snort rules language": {
+  "score": 1.22,
+  "confidence": 0.69
+ },
+ "Suricata rules": {
+  "score": 1.05,
+  "confidence": 0.68
+ },
+ "Zeek scripting language": {
+  "score": 1.02,
+  "confidence": 0.74
+ },
+ "Clarion": {
+  "score": 1.08,
+  "confidence": 0.7
+ },
+ "OpenEdge Advanced Business Language": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "webMethods Flow": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "BPEL": {
+  "score": 1.01,
+  "confidence": 0.78
+ },
+ "SysML": {
+  "score": 1.1,
+  "confidence": 0.74
+ },
+ "qmake": {
+  "score": 1.48,
+  "confidence": 0.7
+ },
+ "Textile": {
+  "score": 1.38,
+  "confidence": 0.72
+ },
+ "Alda": {
+  "score": 0.68,
+  "confidence": 0.75
+ },
+ "Vega-Lite": {
+  "score": 1.39,
+  "confidence": 0.76
+ },
+ "Workflow Description Language": {
+  "score": 0.75,
+  "confidence": 0.76
+ },
+ "Yul": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "ZIL": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "ActDiag": {
+  "score": 0.48,
+  "confidence": 0.79
+ },
+ "Bytefield": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "Erd": {
+  "score": 2.47,
+  "confidence": 0.19
+ },
+ "seqdiag": {
+  "score": 1.24,
+  "confidence": 0.71
+ },
+ "Vega": {
+  "score": 1.34,
+  "confidence": 0.66
+ },
+ "CA-IDEAL": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "Collaborative human interpreter": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "Programmable Macro Language": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "Biological Dynamics Markup Language": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "Data Access Language": {
+  "score": 1.91,
+  "confidence": 0.42
+ },
+ "Energy Systems Language": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "Kodu": {
+  "score": 1.01,
+  "confidence": 0.84
+ },
+ "STELLA": {
+  "score": 0.88,
+  "confidence": 0.56
+ },
+ "Substation Configuration Language": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "UML-RSDS": {
+  "score": 0.22,
+  "confidence": 0.89
+ },
+ "VDML": {
+  "score": 0.29,
+  "confidence": 0.87
+ },
+ "KCL": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "Nickel": {
+  "score": 1.0,
+  "confidence": 0.52
+ },
+ "VDM": {
+  "score": 0.76,
+  "confidence": 0.72
+ },
+ "Action Code Script": {
+  "score": 0.57,
+  "confidence": 0.71
+ },
+ "Antimony": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ "Bicep": {
+  "score": 1.92,
+  "confidence": 0.48
+ },
+ "Cadence": {
+  "score": 1.57,
+  "confidence": 0.5
+ },
+ "Cairo": {
+  "score": 1.32,
+  "confidence": 0.64
+ },
+ "Cedar": {
+  "score": 0.72,
+  "confidence": 0.63
+ },
+ "ChoiceScript": {
+  "score": 0.64,
+  "confidence": 0.78
+ },
+ "Circom": {
+  "score": 0.67,
+  "confidence": 0.78
+ },
+ "Clarity": {
+  "score": 1.26,
+  "confidence": 0.56
+ },
+ "ESQL": {
+  "score": 1.97,
+  "confidence": 0.46
+ },
+ "FetchXML": {
+  "score": 0.86,
+  "confidence": 0.78
+ },
+ "Harlowe": {
+  "score": 0.69,
+  "confidence": 0.76
+ },
+ "Ink": {
+  "score": 1.25,
+  "confidence": 0.61
+ },
+ "LIGO": {
+  "score": 1.06,
+  "confidence": 0.48
+ },
+ "LookML": {
+  "score": 1.07,
+  "confidence": 0.81
+ },
+ "Michelson": {
+  "score": 0.54,
+  "confidence": 0.75
+ },
+ "Move": {
+  "score": 1.32,
+  "confidence": 0.34
+ },
+ "Nextflow": {
+  "score": 1.68,
+  "confidence": 0.6
+ },
+ "Papyrus": {
+  "score": 0.69,
+  "confidence": 0.68
+ },
+ "Power Query M": {
+  "score": 1.32,
+  "confidence": 0.74
+ },
+ "PuzzleScript": {
+  "score": 0.8,
+  "confidence": 0.78
+ },
+ "Ren'Py": {
+  "score": 1.37,
+  "confidence": 0.8
+ },
+ "Scilla": {
+  "score": 0.69,
+  "confidence": 0.72
+ },
+ "Sentinel": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "Snakemake": {
+  "score": 1.68,
+  "confidence": 0.61
+ },
+ "Splunk Search Processing Language": {
+  "score": 1.64,
+  "confidence": 0.61
+ },
+ "URScript": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "Sway": {
+  "score": 0.7,
+  "confidence": 0.68
+ },
+ "TraceQL": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "Twee": {
+  "score": 0.81,
+  "confidence": 0.68
+ },
+ "VAL": {
+  "score": 1.46,
+  "confidence": 0.24
+ },
+ "YARA-L": {
+  "score": 0.86,
+  "confidence": 0.73
+ },
+ "nwdiag": {
+  "score": 0.69,
+  "confidence": 0.67
+ },
+ "packetdiag": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "rackdiag": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "WaveDrom": {
+  "score": 0.86,
+  "confidence": 0.73
  }
 }

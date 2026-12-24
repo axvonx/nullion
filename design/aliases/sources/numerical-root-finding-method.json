@@ -581,9 +581,23 @@
   }
  },
  "names": {
+  "APS method": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Aberth–Ehrlich method": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Additive Schwarz preconditioned inexact Newton": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -645,6 +659,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Bisection method"
+  },
+  "Derivative-free spectral algorithm for nonlinear equations": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Ehrlich method": {
    "disambiguation": false,
@@ -712,6 +733,13 @@
   "Jenkins–Traub algorithm for polynomial zeros": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Lobachevsky–Graeffe method": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -814,6 +842,34 @@
    "redirect": false,
    "to": null
   },
+  "PTC": {
+   "disambiguation": true,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": "PTC"
+  },
+  "Parallel chord method": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "QD algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "QD method": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Quasi-Newton inverse least squares method": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -881,6 +937,13 @@
    "redirect": true,
    "to": "Newton's method"
   },
+  "VAS method": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Van Wijngaarden–Dekker–Brent method": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -929,6 +992,15 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "homotopy method": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Fixed-point computation"
   },
   "method of false assumption": {
    "disambiguation": false,

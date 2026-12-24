@@ -1,4 +1,55 @@
 {
+ "ALPACA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "ALPACA is a named cross-protocol TLS attack (2021), distinct from the Dynetics HLS namesake."
+  }
+ ],
+ "BHT algorithm": [
+  {
+   "first_why": "BHT is a quantum collision-finding algorithm; an attack on hashes, but an algorithm.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Quantum collision-finding attack on hashes; analogous to the birthday attack."
+  }
+ ],
+ "BIAS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "BIAS is a named Bluetooth impersonation attack on pairing authentication."
+  }
+ ],
+ "BKZ": [
+  {
+   "first_why": "BKZ is a lattice reduction algorithm, a tool of attacks rather than an attack itself.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Lattice reduction algorithm; a building block used inside attacks, not an attack."
+  }
+ ],
+ "BLUFFS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "BLUFFS is a named Bluetooth session key derivation attack."
+  }
+ ],
  "Bernstein's cache-timing attack": [
   {
    "outcome": "accepted",
@@ -6,6 +57,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:19 UTC",
    "why": "Bernstein's AES cache-timing attack is a named side-channel attack."
+  }
+ ],
+ "Beullens' attack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Beullens' attack broke Rainbow signature scheme; named in literature."
+  }
+ ],
+ "Castryck-Decru attack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Castryck-Decru attack broke SIDH; named cryptanalysis method."
   }
  ],
  "EFAIL": [
@@ -18,6 +87,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:53 UTC",
    "why": "Named attack using CBC/CFB malleability gadgets against OpenPGP and S/MIME"
+  }
+ ],
+ "Evict+Reload": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Evict+Reload is a named cache side-channel attack, like Flush+Reload."
   }
  ],
  "Flush+Flush": [
@@ -38,6 +116,60 @@
    "why": "Frey-Rück attack is a named discrete-log reduction on elliptic curves."
   }
  ],
+ "Friedman test": [
+  {
+   "first_why": "Friedman test is a cryptanalytic method, but the name is ambiguous with the statistical test.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Friedman's index-of-coincidence method against Vigenère, like Kasiski examination."
+  }
+ ],
+ "General number field sieve": [
+  {
+   "first_why": "GNFS is a factoring algorithm used to attack RSA; algorithm, not named attack.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Factoring attack on RSA; comparable to index calculus in the scope."
+  }
+ ],
+ "Grill method": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Grill method is Rejewski's named Enigma cryptanalysis technique."
+  }
+ ],
+ "Grover's algorithm": [
+  {
+   "first_why": "Grover's algorithm is a quantum search weakening symmetric keys; algorithm, not named attack.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Quantum key search on symmetric ciphers; a named cryptanalytic method."
+  }
+ ],
+ "Guess-and-determine attack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Guess-and-determine attack is a named stream cipher cryptanalysis family."
+  }
+ ],
  "HEIST": [
   {
    "outcome": "accepted",
@@ -56,6 +188,15 @@
    "why": "Herding attack is Kelsey-Kohno's named hash attack."
   }
  ],
+ "Herivel tip": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Herivel tip is a named cryptanalytic method against Enigma."
+  }
+ ],
  "Identical-prefix collision attack": [
   {
    "outcome": "accepted",
@@ -63,6 +204,33 @@
    "verdict": "accept",
    "when": "2026-12-22 05:19 UTC",
    "why": "Identical-prefix collision attack is a standard named collision type."
+  }
+ ],
+ "Ineffective fault attack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Ineffective fault attack is a named fault attack method."
+  }
+ ],
+ "Information set decoding": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Information set decoding is a named attack on code-based cryptosystems."
+  }
+ ],
+ "Invisible salamanders": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Invisible salamanders is a named attack on AEAD key commitment."
   }
  ],
  "Joux's multicollision attack": [
@@ -74,6 +242,15 @@
    "why": "Joux's multicollision attack on iterated hashes is a named method."
   }
  ],
+ "KNOB attack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "KNOB attack is a named Bluetooth key-entropy downgrade attack."
+  }
+ ],
  "Kelsey-Schneier second-preimage attack": [
   {
    "outcome": "accepted",
@@ -83,6 +260,24 @@
    "why": "Kelsey-Schneier second-preimage attack is a named hash attack."
   }
  ],
+ "KyberSlash": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "KyberSlash is a named timing attack on Kyber implementations."
+  }
+ ],
+ "LadderLeak": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "LadderLeak is a named side-channel attack on ECDSA."
+  }
+ ],
  "Lattice attack": [
   {
    "outcome": "accepted",
@@ -90,6 +285,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:19 UTC",
    "why": "Lattice attack is a named family against public-key schemes."
+  }
+ ],
+ "Long message second preimage attack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Kelsey-Schneier long message second preimage attack on hash functions."
   }
  ],
  "Lucky Microseconds": [
@@ -102,6 +306,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:19 UTC",
    "why": "Albrecht–Paterson 2016 named Lucky 13 variant against Amazon s2n"
+  },
+  {
+   "first_why": "Lucky Microseconds is a real Lucky 13 variant on Amazon s2n; obscure naming.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Albrecht–Paterson 2016 named Lucky 13 variant against Amazon s2n"
   }
  ],
  "MOV attack": [
@@ -113,6 +327,15 @@
    "why": "MOV attack reduces ECDLP to finite fields; named method."
   }
  ],
+ "Minerva": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Minerva is a named timing attack on ECDSA nonce leakage."
+  }
+ ],
  "Multicollision attack": [
   {
    "of": "Joux's multicollision attack",
@@ -121,6 +344,13 @@
    "verdict": "alias",
    "when": "2026-12-22 05:19 UTC",
    "why": "Multicollision attack is Joux's method generically."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Joux multicollision attack on iterated hash functions, a named family."
   }
  ],
  "Nonce reuse attack": [
@@ -154,6 +384,24 @@
    "why": "PTW attack is a named WEP key-recovery attack."
   }
  ],
+ "Partitioning oracle attack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Partitioning oracle attack is a named attack on AEAD with passwords."
+  }
+ ],
+ "Persistent fault analysis": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Persistent fault analysis is a named fault attack on block ciphers."
+  }
+ ],
  "Pollard's p-1 algorithm": [
   {
    "outcome": "accepted",
@@ -161,6 +409,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:19 UTC",
    "why": "Pollard's p-1 is a named factoring attack on RSA moduli."
+  }
+ ],
+ "PortSmash": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "PortSmash is a named SMT side-channel attack recovering keys."
+  }
+ ],
+ "Primal attack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Primal attack is a named lattice attack on LWE."
   }
  ],
  "ROCA": [
@@ -184,6 +450,15 @@
    "why": "Raccoon attack is a named TLS timing attack on DH."
   }
  ],
+ "Rodding": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Rodding is a named Bletchley technique against Lorenz cipher."
+  }
+ ],
  "SLOTH": [
   {
    "outcome": "accepted",
@@ -191,6 +466,27 @@
    "verdict": "accept",
    "when": "2026-12-22 05:19 UTC",
    "why": "SLOTH is a named attack on TLS using weak hashes in transcripts."
+  }
+ ],
+ "Safe-error attack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Safe-error attack is a named fault attack."
+  }
+ ],
+ "Shor's algorithm": [
+  {
+   "first_why": "Shor's algorithm breaks RSA/ECC; an algorithm, borderline as a named attack.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Breaks RSA and ECC; comparable to Pollard's rho and index calculus."
   }
  ],
  "SigSpoof": [
@@ -210,6 +506,22 @@
    "verdict": "alias",
    "when": "2026-12-22 05:19 UTC",
    "why": "Smart's attack is a named ECDLP attack on anomalous curves."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Smart's attack on anomalous elliptic curves, a named public-key attack."
+  }
+ ],
+ "Statistical ineffective fault attack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "SIFA is a named statistical fault attack on ciphers."
   }
  ],
  "TEMPEST": [
@@ -222,6 +534,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:53 UTC",
    "why": "NSA emanation-security standard codename, not an attack method"
+  }
+ ],
+ "TPM-Fail": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "TPM-Fail is a named timing attack on TPM ECDSA."
   }
  ],
  "Template attack": [
@@ -272,6 +593,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:19 UTC",
    "why": "Literature name for Wang's differential collision attacks on MD5/SHA-1"
+  },
+  {
+   "first_why": "Wang's MD5/SHA-1 collision attacks are real but name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Literature name for Wang's differential collision attacks on MD5/SHA-1"
   }
  ],
  "Zero-correlation linear cryptanalysis": [
@@ -301,6 +632,15 @@
    "why": "chopchop is a named WEP attack by KoreK."
   }
  ],
+ "clock method": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Clock method is Rozycki's named Enigma cryptanalysis technique."
+  }
+ ],
  "compression oracle attack": [
   {
    "first_why": "Generic term; CRIME/BREACH are specific named compression oracle attacks.",
@@ -310,6 +650,16 @@
    "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Lucky Microseconds (Variant/alias of the Lucky Thirteen attack family (Lucky Microseconds is a related-named 2015 attack on s2n/timing); not clearly a distinct widely named entry, unsure it stands alone.); Wang's attack (Generic name for Wang et al.'s MD5/SHA-1 collision work; not the name used in the literature, which is usually 'Wang's attack on MD5' or collision attack; too vague.); compression oracle attack (Generic description of the CRIME/BREACH class rather than a distinct name; the named attacks CRIME and BREACH are the proper entries.)",
    "verdict": "accept",
    "when": "2026-12-22 05:19 UTC",
+   "why": "Named attack family covering CRIME, BREACH, TIME, like padding oracle attack"
+  },
+  {
+   "first_why": "Generic term; CRIME/BREACH are specific named compression oracle attacks.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
    "why": "Named attack family covering CRIME, BREACH, TIME, like padding oracle attack"
   }
  ],
@@ -331,6 +681,15 @@
    "why": "Crib dragging is a named attack on reused keystreams."
   }
  ],
+ "dual attack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Dual attack is a named lattice attack on LWE."
+  }
+ ],
  "expandable message attack": [
   {
    "outcome": "accepted",
@@ -338,6 +697,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:19 UTC",
    "why": "Expandable message attack is a named method by Kelsey-Schneier."
+  }
+ ],
+ "fast correlation attack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Fast correlation attack is a named stream cipher cryptanalysis family."
+  }
+ ],
+ "fault sensitivity analysis": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Fault sensitivity analysis is a named fault attack method."
   }
  ],
  "forbidden attack": [
@@ -356,6 +733,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:19 UTC",
    "why": "Generalized birthday attack is Wagner's named algorithm."
+  }
+ ],
+ "glitch attack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Glitch attacks (clock/voltage glitching) are a named fault attack family."
   }
  ]
 }

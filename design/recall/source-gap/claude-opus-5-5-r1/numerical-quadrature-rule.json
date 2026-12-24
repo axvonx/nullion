@@ -1,0 +1,443 @@
+{
+ "cid": "numerical-quadrature-rule",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Classical named Newton–Cotes and textbook composite rules",
+   "why": "Boost.Math's quadrature directory only ships modern adaptive rules (trapezoidal, tanh-sinh, Gauss, Gauss–Kronrod), so the classical hand-computation rules from older numerical analysis and surveying texts never appear as file or class names.",
+   "answers": [
+    {
+     "name": "Simpson's 3/8 rule",
+     "aliases": [
+      "Simpson's second rule",
+      "3/8 rule"
+     ]
+    },
+    {
+     "name": "Boole's rule",
+     "aliases": [
+      "Bode's rule"
+     ]
+    },
+    {
+     "name": "Weddle's rule",
+     "aliases": []
+    },
+    {
+     "name": "Hardy's rule",
+     "aliases": []
+    },
+    {
+     "name": "Durand's rule",
+     "aliases": []
+    },
+    {
+     "name": "Shovelton's rule",
+     "aliases": []
+    },
+    {
+     "name": "Milne's rule",
+     "aliases": [
+      "Milne rule"
+     ]
+    },
+    {
+     "name": "Midpoint rule",
+     "aliases": [
+      "rectangle rule",
+      "midpoint quadrature"
+     ]
+    },
+    {
+     "name": "Gregory's formula",
+     "aliases": [
+      "Gregory integration formula",
+      "Gregory quadrature"
+     ]
+    },
+    {
+     "name": "Romberg integration",
+     "aliases": [
+      "Romberg's method",
+      "Romberg quadrature"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Newton%E2%80%93Cotes_formulas",
+     "path": "",
+     "why": "tables closed and open Newton–Cotes rules by name"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Numerical integration (quadrature)",
+     "path": "",
+     "why": "enumerates named quadrature rule articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://mathworld.wolfram.com/Newton-CotesFormulas.html",
+     "path": "",
+     "why": "lists Durand, Hardy, Weddle, Shovelton rules"
+    }
+   ]
+  },
+  {
+   "kind": "Gaussian rules for other weight functions and fixed endpoints",
+   "why": "Boost implements only Gauss–Legendre and Gauss–Kronrod, so the classical weight-function families and endpoint-constrained variants are not named in the listed headers.",
+   "answers": [
+    {
+     "name": "Gauss–Hermite quadrature",
+     "aliases": [
+      "Gauss-Hermite",
+      "Hermite quadrature"
+     ]
+    },
+    {
+     "name": "Gauss–Laguerre quadrature",
+     "aliases": [
+      "Gauss-Laguerre",
+      "Laguerre quadrature"
+     ]
+    },
+    {
+     "name": "Chebyshev–Gauss quadrature",
+     "aliases": [
+      "Gauss–Chebyshev quadrature",
+      "Gauss-Chebyshev"
+     ]
+    },
+    {
+     "name": "Gauss–Jacobi quadrature",
+     "aliases": [
+      "Gauss-Jacobi",
+      "Jacobi quadrature"
+     ]
+    },
+    {
+     "name": "Gauss–Radau quadrature",
+     "aliases": [
+      "Radau quadrature",
+      "Gauss-Radau"
+     ]
+    },
+    {
+     "name": "Gauss–Lobatto quadrature",
+     "aliases": [
+      "Lobatto quadrature",
+      "Gauss-Lobatto",
+      "Gauss–Lobatto–Legendre"
+     ]
+    },
+    {
+     "name": "Gauss–Gegenbauer quadrature",
+     "aliases": [
+      "Gegenbauer quadrature"
+     ]
+    },
+    {
+     "name": "Gauss–Turán quadrature",
+     "aliases": [
+      "Turán quadrature"
+     ]
+    },
+    {
+     "name": "Golub–Welsch algorithm",
+     "aliases": [
+      "Golub-Welsch"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Gaussian_quadrature",
+     "path": "",
+     "why": "lists Gaussian variants by weight function"
+    },
+    {
+     "kind": "github",
+     "ref": "scipy/scipy",
+     "path": "scipy/special/_orthogonal.py",
+     "why": "roots_* functions for each Gauss family"
+    }
+   ]
+  },
+  {
+   "kind": "Nested and embedded error-estimating rules",
+   "why": "Boost only names Gauss–Kronrod, so other nested families from the QUADPACK and Cubature literature (Patterson, Clenshaw–Curtis, Fejér, Genz–Keister) are absent.",
+   "answers": [
+    {
+     "name": "Clenshaw–Curtis quadrature",
+     "aliases": [
+      "Clenshaw-Curtis",
+      "Fejér's second rule"
+     ]
+    },
+    {
+     "name": "Fejér quadrature",
+     "aliases": [
+      "Fejér's first rule",
+      "Fejer quadrature"
+     ]
+    },
+    {
+     "name": "Gauss–Patterson quadrature",
+     "aliases": [
+      "Patterson quadrature",
+      "Kronrod–Patterson",
+      "Patterson extension"
+     ]
+    },
+    {
+     "name": "Genz–Keister quadrature",
+     "aliases": [
+      "Genz-Keister"
+     ]
+    },
+    {
+     "name": "Genz–Malik rule",
+     "aliases": [
+      "Genz-Malik cubature"
+     ]
+    },
+    {
+     "name": "Lyness–Jespersen rules",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Clenshaw%E2%80%93Curtis_quadrature",
+     "path": "",
+     "why": "covers Clenshaw–Curtis and Fejér rules"
+    },
+    {
+     "kind": "url",
+     "ref": "https://people.sc.fsu.edu/~jburkardt/cpp_src/quadrature_rules/quadrature_rules.html",
+     "path": "",
+     "why": "Burkardt's catalogue of named 1D rule tables"
+    }
+   ]
+  },
+  {
+   "kind": "Simplex, triangle, sphere and cube cubature tables",
+   "why": "The sources are one-dimensional library code, so multidimensional cubature tables published in finite-element and geometry papers are never listed.",
+   "answers": [
+    {
+     "name": "Dunavant rules",
+     "aliases": [
+      "Dunavant triangle rules",
+      "Dunavant quadrature"
+     ]
+    },
+    {
+     "name": "Strang–Fix rules",
+     "aliases": [
+      "Strang-Fix quadrature"
+     ]
+    },
+    {
+     "name": "Hammer–Stroud rules",
+     "aliases": [
+      "Hammer-Stroud"
+     ]
+    },
+    {
+     "name": "Grundmann–Möller rules",
+     "aliases": [
+      "Grundmann-Moller"
+     ]
+    },
+    {
+     "name": "Xiao–Gimbutas rules",
+     "aliases": [
+      "Xiao-Gimbutas"
+     ]
+    },
+    {
+     "name": "Lebedev quadrature",
+     "aliases": [
+      "Lebedev grid",
+      "Lebedev–Laikov"
+     ]
+    },
+    {
+     "name": "Stroud cubature",
+     "aliases": [
+      "Stroud's rules",
+      "Stroud cube rules"
+     ]
+    },
+    {
+     "name": "Radon's rule",
+     "aliases": [
+      "Radon 7-point rule"
+     ]
+    },
+    {
+     "name": "Smolyak sparse grid",
+     "aliases": [
+      "Smolyak quadrature",
+      "sparse grid quadrature"
+     ]
+    },
+    {
+     "name": "Witherden–Vincent rules",
+     "aliases": [
+      "Witherden-Vincent"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://people.sc.fsu.edu/~jburkardt/cpp_src/triangle_dunavant_rule/triangle_dunavant_rule.html",
+     "path": "",
+     "why": "Burkardt's simplex rule collections"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Lebedev_quadrature",
+     "path": "",
+     "why": "sphere cubature"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Sparse_grid",
+     "path": "",
+     "why": "Smolyak construction"
+    }
+   ]
+  },
+  {
+   "kind": "Quasi-Monte Carlo point sets and lattice rules",
+   "why": "Boost only has naive Monte Carlo, and QMC rules live in statistics and finance libraries rather than in quadrature headers or kernel and compiler trees.",
+   "answers": [
+    {
+     "name": "Sobol sequence",
+     "aliases": [
+      "Sobol'",
+      "Sobol' sequence"
+     ]
+    },
+    {
+     "name": "Halton sequence",
+     "aliases": []
+    },
+    {
+     "name": "Faure sequence",
+     "aliases": []
+    },
+    {
+     "name": "Niederreiter sequence",
+     "aliases": []
+    },
+    {
+     "name": "Hammersley set",
+     "aliases": [
+      "Hammersley point set"
+     ]
+    },
+    {
+     "name": "Korobov lattice rule",
+     "aliases": [
+      "Korobov rule"
+     ]
+    },
+    {
+     "name": "Rank-1 lattice rule",
+     "aliases": [
+      "lattice rule"
+     ]
+    },
+    {
+     "name": "Fibonacci lattice",
+     "aliases": [
+      "Fibonacci lattice rule"
+     ]
+    },
+    {
+     "name": "Van der Corput sequence",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Low-discrepancy_sequence",
+     "path": "",
+     "why": "enumerates named QMC sequences"
+    },
+    {
+     "kind": "github",
+     "ref": "scipy/scipy",
+     "path": "scipy/stats/_qmc.py",
+     "why": "Sobol, Halton and other QMC engines"
+    }
+   ]
+  },
+  {
+   "kind": "Oscillatory and singular-integrand schemes",
+   "why": "Boost's tanh-sinh and Ooura Fourier files cover only part of this family, and the classical Filon, Levin and product-integration rules for oscillatory or singular integrands appear in specialist papers instead.",
+   "answers": [
+    {
+     "name": "Filon quadrature",
+     "aliases": [
+      "Filon's method",
+      "Filon-type quadrature"
+     ]
+    },
+    {
+     "name": "Levin method",
+     "aliases": [
+      "Levin quadrature",
+      "Levin collocation"
+     ]
+    },
+    {
+     "name": "Longman's method",
+     "aliases": []
+    },
+    {
+     "name": "Clenshaw–Curtis–Filon",
+     "aliases": []
+    },
+    {
+     "name": "Ooura–Mori method",
+     "aliases": [
+      "Ooura-Mori double exponential"
+     ]
+    },
+    {
+     "name": "Euler–Maclaurin formula",
+     "aliases": [
+      "Euler-Maclaurin summation"
+     ]
+    },
+    {
+     "name": "Kahaner's rules",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Filon_quadrature",
+     "path": "",
+     "why": "Filon and related oscillatory rules"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Euler%E2%80%93Maclaurin_formula",
+     "path": "",
+     "why": "endpoint-corrected trapezoid"
+    }
+   ]
+  }
+ ]
+}

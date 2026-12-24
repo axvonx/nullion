@@ -49,12 +49,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Abstract tile assembly model": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called aTAM, tile assembly model",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Accumulator machine": [
   {
    "source": "https://en.wikipedia.org/wiki/Model_of_computation",
    "text": "Accumulator machine",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Algebraic computation tree": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called algebraic decision tree",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Algebraic decision tree": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called algebraic decision tree model",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Alternating automaton": [
@@ -89,6 +113,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Asynchronous shared memory model": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called asynchronous shared-memory, shared memory model",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Attributed graph grammar": [
   {
    "source": "https://en.wikipedia.org/wiki/Attributed_graph_grammar",
@@ -110,6 +142,14 @@
    "under": "Wikipedia Category:Models of computation (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Beeping model": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called beep model",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Bigraph": [
@@ -159,12 +199,36 @@
    "when": "2026-12-06"
   }
  ],
+ "CESK machine": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CESK",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "CO-OPN": [
   {
    "source": "https://en.wikipedia.org/wiki/CO-OPN",
    "text": "CO-OPN",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "CONGEST model": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called CONGEST",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cache-oblivious model": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ideal cache model, ideal-cache model",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Circuits over sets of natural numbers": [
@@ -212,6 +276,22 @@
    "under": "Wikipedia Category:Models of computation (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Communication complexity model": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Yao's model, two-party communication model",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Congested clique": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called congested clique model",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Context-sensitive grammar": [
@@ -274,6 +354,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Discrete event model": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DE model, discrete event system, discrete-event",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Double pushout graph rewriting": [
   {
    "source": "https://en.wikipedia.org/wiki/Double_pushout_graph_rewriting",
@@ -288,6 +376,14 @@
    "text": "Dualistic Petri nets",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Dynamic dataflow": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DDF",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "E-LOTOS": [
@@ -449,6 +545,22 @@
    "when": "2026-12-07"
   }
  ],
+ "Heard-Of model": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called HO model, heard of model",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Heterochronous dataflow": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called HDF",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "HighLife": [
   {
    "source": "https://en.wikipedia.org/wiki/Highlife_%28cellular_automaton%29",
@@ -465,6 +577,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Infinite-time Turing machine": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ITTM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Input/output automaton": [
   {
    "source": "https://en.wikipedia.org/wiki/Input/output_automaton",
@@ -473,12 +593,54 @@
    "when": "2026-12-07"
   }
  ],
+ "Interactive proof system": [
+  {
+   "source": "wiki:Category:Computational complexity theory",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Interactive proof system",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called interactive Turing machine",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Iterated immediate snapshot model": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called IIS model, iterated immediate snapshot",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Kappa calculus": [
   {
    "source": "https://en.wikipedia.org/wiki/Kappa_calculus",
    "text": "Subset of lambda calculus",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "LOCAL model": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Distributed_computing",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called LOCAL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "LOTOS": [
@@ -534,6 +696,34 @@
    "when": "2026-12-07"
   }
  ],
+ "Linear optical quantum computing": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Quantum_computing",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Linear optical quantum computing",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called KLM protocol, LOQC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Malament–Hogarth spacetime computer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Malament–Hogarth machine",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Matrix grammar": [
   {
    "source": "https://en.wikipedia.org/wiki/Matrix_grammar",
@@ -563,6 +753,20 @@
    "under": "Wikipedia Category:Models of computation (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Message passing model": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Distributed_computing",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called asynchronous message-passing model, message-passing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Multidimensional Turing machine": [
@@ -635,6 +839,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Ordinal Turing machine": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called OTM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Parameterized synchronous dataflow": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PSDF, parameterized dataflow",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Parity automaton": [
   {
    "source": "https://en.wikipedia.org/wiki/Automata_theory",
@@ -673,6 +893,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Physarum machine": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called slime mould computing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Population protocol": [
   {
    "source": "https://en.wikipedia.org/wiki/Population_protocol",
@@ -695,6 +923,14 @@
    "text": "Post machines",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Pregel model": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Pregel, think like a vertex, vertex-centric model",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Prioritized Petri net": [
@@ -737,12 +973,46 @@
    "when": "2026-12-07"
   }
  ],
+ "Quantum lambda calculus": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Quantum random-access machine": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called QRAM model",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Quantum walk": [
   {
    "source": "https://en.wikipedia.org/wiki/Quantum_walk",
    "text": "Quantum variations of random walks",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "wiki:Category:Quantum computing",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Quantum walk",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called quantum random walk",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Rabin automaton": [
@@ -800,6 +1070,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Scenario-aware dataflow": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SADF",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Seeds": [
   {
    "source": "https://en.wikipedia.org/wiki/Seeds_%28cellular_automaton%29",
@@ -846,6 +1124,30 @@
    "when": "2026-12-07"
   }
  ],
+ "Span program": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called monotone span program",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Splicing system": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called H system, Head splicing system",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sticker system": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called sticker model, sticker systems",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Storage modification machine": [
   {
    "source": "model memory",
@@ -862,12 +1164,28 @@
    "when": "2026-12-07"
   }
  ],
+ "Streaming model": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called data stream model, turnstile model",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Streett automaton": [
   {
    "source": "https://en.wikipedia.org/wiki/Automata_theory",
    "text": "Streett automaton",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Synchronous reactive model": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SR model, synchronous-reactive",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "System U": [
@@ -884,6 +1202,20 @@
    "text": "Tagged Deterministic Finite Automaton",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Three Instruction Machine": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Abstract_machine",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called TIM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Topological quantum computer": [
@@ -946,6 +1278,14 @@
    "text": "Type-1",
    "via": "authority-finds.py (computational-model.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Type-2 Turing machine": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called type 2 machine",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "UML state machine": [
@@ -1028,6 +1368,28 @@
    "text": "Mathematical model of abstract computation",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Work-depth model": [
+  {
+   "source": "local:refs/dads-terms.tsv",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called work-span model",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ZINC abstract machine": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ZAM, ZINC machine",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "ZX-calculus": [

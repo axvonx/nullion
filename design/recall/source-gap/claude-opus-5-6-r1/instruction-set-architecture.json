@@ -1,0 +1,723 @@
+{
+ "cid": "instruction-set-architecture",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "4-bit and minor-vendor 8/16-bit microcontroller ISAs",
+   "why": "Compiler backends skip parts too small for C, and Wikipedia usually covers them as chip families outside the ISA category.",
+   "answers": [
+    {
+     "name": "TMS1000",
+     "aliases": [
+      "TMS 1000",
+      "TI TMS1000"
+     ]
+    },
+    {
+     "name": "COP400",
+     "aliases": [
+      "COPS",
+      "National COP400",
+      "COP4"
+     ]
+    },
+    {
+     "name": "COP8",
+     "aliases": [
+      "National COP8",
+      "COP800"
+     ]
+    },
+    {
+     "name": "HMCS40",
+     "aliases": [
+      "Hitachi HMCS40",
+      "HMCS-40"
+     ]
+    },
+    {
+     "name": "uCOM-4",
+     "aliases": [
+      "NEC uCOM-4",
+      "μCOM-4",
+      "ucom4"
+     ]
+    },
+    {
+     "name": "MELPS 4",
+     "aliases": [
+      "Mitsubishi MELPS 4",
+      "MELPS-4"
+     ]
+    },
+    {
+     "name": "TLCS-90",
+     "aliases": [
+      "Toshiba TLCS-90",
+      "TLCS90"
+     ]
+    },
+    {
+     "name": "TLCS-900",
+     "aliases": [
+      "Toshiba TLCS-900",
+      "TLCS900"
+     ]
+    },
+    {
+     "name": "ST6",
+     "aliases": [
+      "ST62",
+      "STMicroelectronics ST6"
+     ]
+    },
+    {
+     "name": "F2MC-16",
+     "aliases": [
+      "F2MC-16LX",
+      "Fujitsu F2MC-16",
+      "F2MC16"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mamedev/mame",
+     "path": "src/devices/cpu",
+     "why": "one directory per emulated CPU family"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "",
+     "why": "local MAME corpus, CPU cores under src/devices/cpu if included"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Microcontrollers",
+     "path": "",
+     "why": "microcontroller families by name"
+    }
+   ]
+  },
+  {
+   "kind": "1950s-70s mainframe and scientific computer ISAs",
+   "why": "These instruction sets carry the name of the whole computer, so Wikipedia files them under mainframes or early computers, and modern toolchains never targeted them.",
+   "answers": [
+    {
+     "name": "IBM 7090",
+     "aliases": [
+      "IBM 7094",
+      "IBM 7090/7094",
+      "7090"
+     ]
+    },
+    {
+     "name": "IBM 1401",
+     "aliases": [
+      "1401",
+      "IBM 1400 series"
+     ]
+    },
+    {
+     "name": "IBM 1620",
+     "aliases": [
+      "1620"
+     ]
+    },
+    {
+     "name": "IBM 650",
+     "aliases": [
+      "650"
+     ]
+    },
+    {
+     "name": "CDC 6600",
+     "aliases": [
+      "CDC 6000 series",
+      "Control Data 6600"
+     ]
+    },
+    {
+     "name": "GE-600 series",
+     "aliases": [
+      "GE 600",
+      "GE-635",
+      "GE-645",
+      "Honeywell 6000"
+     ]
+    },
+    {
+     "name": "UNIVAC 1100/2200 series",
+     "aliases": [
+      "UNIVAC 1100",
+      "UNIVAC 1108",
+      "Unisys 2200"
+     ]
+    },
+    {
+     "name": "Burroughs B5000",
+     "aliases": [
+      "B5000",
+      "B5500",
+      "Burroughs B5500"
+     ]
+    },
+    {
+     "name": "ICT 1900 series",
+     "aliases": [
+      "ICL 1900",
+      "ICT 1900"
+     ]
+    },
+    {
+     "name": "English Electric KDF9",
+     "aliases": [
+      "KDF9",
+      "KDF 9"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Mainframe computers",
+     "path": "",
+     "why": "mainframe families by name"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Transistorized computers",
+     "path": "",
+     "why": "second-generation machines"
+    },
+    {
+     "kind": "github",
+     "ref": "simh/simh",
+     "path": "",
+     "why": "top-level directories and README name simulated historical machines"
+    }
+   ]
+  },
+  {
+   "kind": "Minicomputer ISAs beyond DEC",
+   "why": "Each vendor's instruction set is documented under the machine's name, in minicomputer categories rather than ISA ones.",
+   "answers": [
+    {
+     "name": "Data General Nova",
+     "aliases": [
+      "DG Nova",
+      "Nova"
+     ]
+    },
+    {
+     "name": "Data General Eclipse",
+     "aliases": [
+      "DG Eclipse",
+      "Eclipse"
+     ]
+    },
+    {
+     "name": "HP 2100",
+     "aliases": [
+      "HP 2116",
+      "HP 1000",
+      "HP 21xx"
+     ]
+    },
+    {
+     "name": "Interdata 7/32",
+     "aliases": [
+      "Interdata 8/32",
+      "Interdata 7/32 and 8/32"
+     ]
+    },
+    {
+     "name": "Varian 620",
+     "aliases": [
+      "Varian Data Machines 620",
+      "620/i"
+     ]
+    },
+    {
+     "name": "CDC 1700",
+     "aliases": [
+      "Control Data 1700"
+     ]
+    },
+    {
+     "name": "Honeywell 316",
+     "aliases": [
+      "H316",
+      "DDP-516",
+      "Honeywell 516",
+      "Series 16"
+     ]
+    },
+    {
+     "name": "IBM 1130",
+     "aliases": [
+      "1130"
+     ]
+    },
+    {
+     "name": "IBM Series/1",
+     "aliases": [
+      "Series/1"
+     ]
+    },
+    {
+     "name": "Norsk Data ND-100",
+     "aliases": [
+      "ND-100",
+      "NORD-100"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Minicomputers",
+     "path": "",
+     "why": "minicomputer families by name"
+    },
+    {
+     "kind": "github",
+     "ref": "simh/simh",
+     "path": "",
+     "why": "simulators for Nova, HP2100, Interdata, H316 and others"
+    }
+   ]
+  },
+  {
+   "kind": "Digital signal processor ISAs",
+   "why": "Most DSPs were programmed with closed vendor tools, so open compiler trees omit them and Wikipedia files them as DSP chips.",
+   "answers": [
+    {
+     "name": "SHARC",
+     "aliases": [
+      "ADSP-21000",
+      "Super Harvard Architecture",
+      "ADSP-2106x"
+     ]
+    },
+    {
+     "name": "ADSP-2100",
+     "aliases": [
+      "ADSP-21xx",
+      "ADSP-2100 family"
+     ]
+    },
+    {
+     "name": "TigerSHARC",
+     "aliases": [
+      "ADSP-TS",
+      "ADSP-TS201"
+     ]
+    },
+    {
+     "name": "DSP56000",
+     "aliases": [
+      "Motorola 56000",
+      "DSP56k",
+      "56k"
+     ]
+    },
+    {
+     "name": "TMS320C2000",
+     "aliases": [
+      "TI C2000",
+      "C28x",
+      "TMS320C28x"
+     ]
+    },
+    {
+     "name": "TMS320C5000",
+     "aliases": [
+      "TMS320C54x",
+      "C54x",
+      "TMS320C55x",
+      "C55x"
+     ]
+    },
+    {
+     "name": "TMS320C3x",
+     "aliases": [
+      "TMS320C30",
+      "C3x"
+     ]
+    },
+    {
+     "name": "StarCore",
+     "aliases": [
+      "SC140",
+      "StarCore SC100"
+     ]
+    },
+    {
+     "name": "μPD7720",
+     "aliases": [
+      "uPD7720",
+      "NEC 7720",
+      "NEC uPD7720"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Digital signal processors",
+     "path": "",
+     "why": "DSP families by name"
+    },
+    {
+     "kind": "github",
+     "ref": "bminor/binutils-gdb",
+     "path": "include/elf/common.h",
+     "why": "EM_ machine constants include many DSPs"
+    },
+    {
+     "kind": "github",
+     "ref": "mamedev/mame",
+     "path": "src/devices/cpu",
+     "why": "directories for emulated DSP cores"
+    }
+   ]
+  },
+  {
+   "kind": "Embedded and manycore ISAs with dropped or out-of-tree toolchains",
+   "why": "The compiler and emulator listings show only the current tree, so ports that were removed or never merged leave no directory.",
+   "answers": [
+    {
+     "name": "TILE-Gx",
+     "aliases": [
+      "TILEGx",
+      "Tilera",
+      "TILE"
+     ]
+    },
+    {
+     "name": "TILEPro",
+     "aliases": [
+      "TILE-Pro",
+      "TILE64"
+     ]
+    },
+    {
+     "name": "Imagination META",
+     "aliases": [
+      "Meta",
+      "Metag",
+      "META ATP"
+     ]
+    },
+    {
+     "name": "S+core",
+     "aliases": [
+      "Score",
+      "Sunplus S+core"
+     ]
+    },
+    {
+     "name": "CompactRISC",
+     "aliases": [
+      "CR16",
+      "CRX"
+     ]
+    },
+    {
+     "name": "picoChip",
+     "aliases": [
+      "picoArray"
+     ]
+    },
+    {
+     "name": "MeP",
+     "aliases": [
+      "Media Embedded Processor",
+      "Toshiba MeP"
+     ]
+    },
+    {
+     "name": "KVX",
+     "aliases": [
+      "Kalray KVX",
+      "Kalray MPPA",
+      "K1"
+     ]
+    },
+    {
+     "name": "D10V",
+     "aliases": [
+      "Mitsubishi D10V"
+     ]
+    },
+    {
+     "name": "D30V",
+     "aliases": [
+      "Mitsubishi D30V"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "bminor/binutils-gdb",
+     "path": "include/elf/common.h",
+     "why": "registered ELF machine numbers with vendor names"
+    },
+    {
+     "kind": "github",
+     "ref": "bminor/binutils-gdb",
+     "path": "bfd",
+     "why": "cpu-*.c file per supported architecture"
+    },
+    {
+     "kind": "local",
+     "ref": "src/llvm/llvm/include/llvm/BinaryFormat/ELF.h",
+     "path": "",
+     "why": "LLVM copy of the EM_ machine list"
+    }
+   ]
+  },
+  {
+   "kind": "Soviet and Eastern Bloc computer ISAs",
+   "why": "The sources lean on Western and still-supported architectures, while these are filed by country as Soviet or Polish computers.",
+   "answers": [
+    {
+     "name": "BESM-6",
+     "aliases": [
+      "БЭСМ-6",
+      "BESM6"
+     ]
+    },
+    {
+     "name": "Minsk-32",
+     "aliases": [
+      "Минск-32",
+      "Minsk 32"
+     ]
+    },
+    {
+     "name": "Minsk-22",
+     "aliases": [
+      "Минск-22",
+      "Minsk-2"
+     ]
+    },
+    {
+     "name": "Setun",
+     "aliases": [
+      "Сетунь"
+     ]
+    },
+    {
+     "name": "M-20",
+     "aliases": [
+      "М-20",
+      "M-220",
+      "M-222"
+     ]
+    },
+    {
+     "name": "Ural-1",
+     "aliases": [
+      "Ural",
+      "Урал-1"
+     ]
+    },
+    {
+     "name": "Odra 1204",
+     "aliases": [
+      "Odra",
+      "ODRA 1204"
+     ]
+    },
+    {
+     "name": "MERA-400",
+     "aliases": [
+      "Mera 400"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Soviet computer systems",
+     "path": "",
+     "why": "Soviet machines by name"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Soviet_computer_systems",
+     "path": "",
+     "why": "list of Soviet computer families"
+    }
+   ]
+  },
+  {
+   "kind": "Textbook and classroom ISAs",
+   "why": "They live in textbooks and course simulators, with no silicon vendor and usually no mainstream compiler or emulator port.",
+   "answers": [
+    {
+     "name": "MIX",
+     "aliases": [
+      "Knuth's MIX",
+      "MIX 1009"
+     ]
+    },
+    {
+     "name": "Y86-64",
+     "aliases": [
+      "Y86"
+     ]
+    },
+    {
+     "name": "Hack",
+     "aliases": [
+      "Hack computer",
+      "Nand2Tetris Hack"
+     ]
+    },
+    {
+     "name": "MARIE",
+     "aliases": [
+      "Machine Architecture that is Really Intuitive and Easy"
+     ]
+    },
+    {
+     "name": "Little Man Computer",
+     "aliases": [
+      "LMC"
+     ]
+    },
+    {
+     "name": "CARDIAC",
+     "aliases": [
+      "CARDboard Illustrative Aid to Computation"
+     ]
+    },
+    {
+     "name": "SAP-1",
+     "aliases": [
+      "Simple-As-Possible computer",
+      "SAP"
+     ]
+    },
+    {
+     "name": "RiSC-16",
+     "aliases": [
+      "Ridiculously Simple Computer"
+     ]
+    },
+    {
+     "name": "LC-2",
+     "aliases": [
+      "Little Computer 2",
+      "LC2"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Educational abstract machines",
+     "path": "",
+     "why": "teaching machines by name"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_computer_simulation_software",
+     "path": "",
+     "why": "may name classroom machine simulators"
+    }
+   ]
+  },
+  {
+   "kind": "GPU, vector and coprocessor ISAs",
+   "why": "The sources are CPU-centred, and graphics or accelerator instruction sets are filed as GPU architectures or folded into one compiler target.",
+   "answers": [
+    {
+     "name": "Graphics Core Next",
+     "aliases": [
+      "GCN",
+      "AMD GCN"
+     ]
+    },
+    {
+     "name": "RDNA",
+     "aliases": [
+      "AMD RDNA"
+     ]
+    },
+    {
+     "name": "CDNA",
+     "aliases": [
+      "AMD CDNA"
+     ]
+    },
+    {
+     "name": "TeraScale",
+     "aliases": [
+      "AMD TeraScale",
+      "R600"
+     ]
+    },
+    {
+     "name": "Cell SPU",
+     "aliases": [
+      "SPU",
+      "Synergistic Processing Unit",
+      "SPE"
+     ]
+    },
+    {
+     "name": "VideoCore IV QPU",
+     "aliases": [
+      "VideoCore",
+      "QPU",
+      "VideoCore IV"
+     ]
+    },
+    {
+     "name": "NEC SX-Aurora Vector Engine",
+     "aliases": [
+      "SX-Aurora TSUBASA",
+      "NEC VE",
+      "Vector Engine"
+     ]
+    },
+    {
+     "name": "Falcon",
+     "aliases": [
+      "Nvidia Falcon",
+      "Fast Logic Controller",
+      "FUC"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://llvm.org/docs/AMDGPUUsage.html",
+     "path": "",
+     "why": "lists AMD GPU ISA generations"
+    },
+    {
+     "kind": "github",
+     "ref": "envytools/envytools",
+     "path": "envydis",
+     "why": "one disassembler file per Nvidia engine ISA"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Graphics microarchitectures",
+     "path": "",
+     "why": "GPU architectures by name"
+    }
+   ]
+  }
+ ]
+}

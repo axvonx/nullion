@@ -1,0 +1,24 @@
+{
+ "since": "dfcdb507",
+ "new": 37,
+ "flags": [
+  {
+   "name": "Curl",
+   "v": "out",
+   "why": "Curl is a programming language for web apps, not a markup language"
+  },
+  {
+   "name": "Trac WikiFormatting",
+   "v": "same",
+   "why": "Trac's own name for its wiki markup",
+   "of": "Trac wiki markup"
+  },
+  {
+   "name": "Wikidot syntax",
+   "v": "same",
+   "why": "Same Wikidot wiki markup under another name",
+   "of": "Wikidot markup"
+  }
+ ],
+ "applied": true
+}

@@ -8,6 +8,42 @@
    "why": "Curve family category on neuromancer.sk, not a specific named curve."
   }
  ],
+ "BLS12-383": [
+  {
+   "outcome": "left: the precision guard flagged it (No source; I know BLS12-381 and BLS12-377, not a standard BLS12-383. Unsure it exists.)",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BLS12-383 (No source; I know BLS12-381 and BLS12-377, not a standard BLS12-383. Unsure it exists.); wapip192v1 (No source; I know the Chinese WAPI curve as a 192-bit curve but not this name, so I can't confirm it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "BLS12-383 pairing curve, in MIRACL core as BLS12383."
+  }
+ ],
+ "BLS12-446": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BLS12-383 (No source; I know BLS12-381 and BLS12-377, not a standard BLS12-383. Unsure it exists.); wapip192v1 (No source; I know the Chinese WAPI curve as a 192-bit curve but not this name, so I can't confirm it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "BLS12-446 pairing curve, published in pairing key-size papers."
+  }
+ ],
+ "BLS12-461": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BLS12-383 (No source; I know BLS12-381 and BLS12-377, not a standard BLS12-383. Unsure it exists.); wapip192v1 (No source; I know the Chinese WAPI curve as a 192-bit curve but not this name, so I can't confirm it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "BLS12-461 pairing curve, in MIRACL core."
+  }
+ ],
+ "BLS24-479": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BLS12-383 (No source; I know BLS12-381 and BLS12-377, not a standard BLS12-383. Unsure it exists.); wapip192v1 (No source; I know the Chinese WAPI curve as a 192-bit curve but not this name, so I can't confirm it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "BLS24-479 pairing curve, in MIRACL core."
+  }
+ ],
  "BLS48-581": [
   {
    "outcome": "accepted",
@@ -24,6 +60,38 @@
    "verdict": "reject",
    "when": "2026-12-18 01:53 UTC",
    "why": "Family label (Barreto-Naehrig), not a specific curve; BN254 is the named curve."
+  }
+ ],
+ "BN(2,254)": [
+  {
+   "first_why": "BN(2,254) is paper notation for a BN curve; the name is unclear.",
+   "found_n": 3,
+   "judge": "opus",
+   "of": "BN254",
+   "outcome": "aliased to BN254",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BLS12-383 (No source; I know BLS12-381 and BLS12-377, not a standard BLS12-383. Unsure it exists.); wapip192v1 (No source; I know the Chinese WAPI curve as a 192-bit curve but not this name, so I can't confirm it exists.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "Paper notation for a 254-bit BN pairing-friendly curve, i.e. BN254"
+  }
+ ],
+ "BN-P256": [
+  {
+   "of": "FP256BN",
+   "outcome": "left: alias of 'FP256BN', which is no tiered answer",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BLS12-383 (No source; I know BLS12-381 and BLS12-377, not a standard BLS12-383. Unsure it exists.); wapip192v1 (No source; I know the Chinese WAPI curve as a 192-bit curve but not this name, so I can't confirm it exists.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "TPM name for the same BN curve as Fp256BN."
+  }
+ ],
+ "BN-P638": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BLS12-383 (No source; I know BLS12-381 and BLS12-377, not a standard BLS12-383. Unsure it exists.); wapip192v1 (No source; I know the Chinese WAPI curve as a 192-bit curve but not this name, so I can't confirm it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "TPM 2.0 BN 638-bit curve."
   }
  ],
  "BN462": [
@@ -80,6 +148,15 @@
    "why": "Curve9767 is a real Pornin curve over F_{9767^19}."
   }
  ],
+ "EcGFp5": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BLS12-383 (No source; I know BLS12-381 and BLS12-377, not a standard BLS12-383. Unsure it exists.); wapip192v1 (No source; I know the Chinese WAPI curve as a 192-bit curve but not this name, so I can't confirm it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "Pornin's ecGFp5 curve over GF(p^5), used in Plonky2."
+  }
+ ],
  "Ed-on-BLS12-377": [
   {
    "outcome": "accepted",
@@ -87,6 +164,51 @@
    "verdict": "accept",
    "when": "2026-12-22 05:24 UTC",
    "why": "Ed-on-BLS12-377 is a real curve from the Zexe paper and arkworks."
+  }
+ ],
+ "Ed25519": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BLS12-383 (No source; I know BLS12-381 and BLS12-377, not a standard BLS12-383. Unsure it exists.); wapip192v1 (No source; I know the Chinese WAPI curve as a 192-bit curve but not this name, so I can't confirm it exists.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "Ed25519 is a signature scheme; the curve is Curve25519 (or edwards25519)."
+  }
+ ],
+ "FP256BN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BLS12-383 (No source; I know BLS12-381 and BLS12-377, not a standard BLS12-383. Unsure it exists.); wapip192v1 (No source; I know the Chinese WAPI curve as a 192-bit curve but not this name, so I can't confirm it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "Fp256BN, a 256-bit BN curve from ISO and TPM use."
+  }
+ ],
+ "FP512BN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BLS12-383 (No source; I know BLS12-381 and BLS12-377, not a standard BLS12-383. Unsure it exists.); wapip192v1 (No source; I know the Chinese WAPI curve as a 192-bit curve but not this name, so I can't confirm it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "Fp512BN, a 512-bit BN curve in ISO 15946-5 and MIRACL."
+  }
+ ],
+ "Fp254BNb": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BLS12-383 (No source; I know BLS12-381 and BLS12-377, not a standard BLS12-383. Unsure it exists.); wapip192v1 (No source; I know the Chinese WAPI curve as a 192-bit curve but not this name, so I can't confirm it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "Fp254BNb is a BN curve from Pereira et al., used in mcl."
+  }
+ ],
+ "GLS254": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BLS12-383 (No source; I know BLS12-381 and BLS12-377, not a standard BLS12-383. Unsure it exists.); wapip192v1 (No source; I know the Chinese WAPI curve as a 192-bit curve but not this name, so I can't confirm it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "GLS254 is a binary GLS curve from a paper, implemented in crrl."
   }
  ],
  "KSS": [
@@ -134,6 +256,78 @@
    "why": "Category of curves (NUMS) on catalogues, not a specific curve name."
   }
  ],
+ "NUMSP256D1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BLS12-383 (No source; I know BLS12-381 and BLS12-377, not a standard BLS12-383. Unsure it exists.); wapip192v1 (No source; I know the Chinese WAPI curve as a 192-bit curve but not this name, so I can't confirm it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "NUMS curve numsp256d1 from the Microsoft NUMS draft."
+  }
+ ],
+ "NUMSP256T1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BLS12-383 (No source; I know BLS12-381 and BLS12-377, not a standard BLS12-383. Unsure it exists.); wapip192v1 (No source; I know the Chinese WAPI curve as a 192-bit curve but not this name, so I can't confirm it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "NUMS twisted Edwards curve numsp256t1."
+  }
+ ],
+ "NUMSP384D1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BLS12-383 (No source; I know BLS12-381 and BLS12-377, not a standard BLS12-383. Unsure it exists.); wapip192v1 (No source; I know the Chinese WAPI curve as a 192-bit curve but not this name, so I can't confirm it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "NUMS curve numsp384d1."
+  }
+ ],
+ "NUMSP384T1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BLS12-383 (No source; I know BLS12-381 and BLS12-377, not a standard BLS12-383. Unsure it exists.); wapip192v1 (No source; I know the Chinese WAPI curve as a 192-bit curve but not this name, so I can't confirm it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "NUMS twisted Edwards curve numsp384t1."
+  }
+ ],
+ "NUMSP512D1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BLS12-383 (No source; I know BLS12-381 and BLS12-377, not a standard BLS12-383. Unsure it exists.); wapip192v1 (No source; I know the Chinese WAPI curve as a 192-bit curve but not this name, so I can't confirm it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "NUMS curve numsp512d1."
+  }
+ ],
+ "NUMSP512T1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BLS12-383 (No source; I know BLS12-381 and BLS12-377, not a standard BLS12-383. Unsure it exists.); wapip192v1 (No source; I know the Chinese WAPI curve as a 192-bit curve but not this name, so I can't confirm it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "NUMS twisted Edwards curve numsp512t1."
+  }
+ ],
+ "Oakley-EC2N-3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BLS12-383 (No source; I know BLS12-381 and BLS12-377, not a standard BLS12-383. Unsure it exists.); wapip192v1 (No source; I know the Chinese WAPI curve as a 192-bit curve but not this name, so I can't confirm it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "Oakley group 3 elliptic curve over GF(2^155), RFC 2409."
+  }
+ ],
+ "Oakley-EC2N-4": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BLS12-383 (No source; I know BLS12-381 and BLS12-377, not a standard BLS12-383. Unsure it exists.); wapip192v1 (No source; I know the Chinese WAPI curve as a 192-bit curve but not this name, so I can't confirm it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "Oakley group 4 elliptic curve over GF(2^185), RFC 2409."
+  }
+ ],
  "Tweedledee": [
   {
    "outcome": "accepted",
@@ -162,6 +356,72 @@
    "why": "Wei25519 is the Weierstrass form of Curve25519, the same curve."
   }
  ],
+ "brainpoolP160t1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BLS12-383 (No source; I know BLS12-381 and BLS12-377, not a standard BLS12-383. Unsure it exists.); wapip192v1 (No source; I know the Chinese WAPI curve as a 192-bit curve but not this name, so I can't confirm it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "Brainpool twisted curve, RFC 5639."
+  }
+ ],
+ "brainpoolP192t1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BLS12-383 (No source; I know BLS12-381 and BLS12-377, not a standard BLS12-383. Unsure it exists.); wapip192v1 (No source; I know the Chinese WAPI curve as a 192-bit curve but not this name, so I can't confirm it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "Brainpool twisted curve, RFC 5639."
+  }
+ ],
+ "brainpoolP224t1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BLS12-383 (No source; I know BLS12-381 and BLS12-377, not a standard BLS12-383. Unsure it exists.); wapip192v1 (No source; I know the Chinese WAPI curve as a 192-bit curve but not this name, so I can't confirm it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "Brainpool twisted curve, RFC 5639."
+  }
+ ],
+ "brainpoolP320t1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BLS12-383 (No source; I know BLS12-381 and BLS12-377, not a standard BLS12-383. Unsure it exists.); wapip192v1 (No source; I know the Chinese WAPI curve as a 192-bit curve but not this name, so I can't confirm it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "Brainpool twisted curve, RFC 5639."
+  }
+ ],
+ "decaf448": [
+  {
+   "first_why": "Decaf448 is a group encoding over Curve448, not clearly a separate curve.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BLS12-383 (No source; I know BLS12-381 and BLS12-377, not a standard BLS12-383. Unsure it exists.); wapip192v1 (No source; I know the Chinese WAPI curve as a 192-bit curve but not this name, so I can't confirm it exists.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "Prime-order group encoding over Curve448 (RFC 9496), not a separate curve"
+  }
+ ],
+ "do255e": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BLS12-383 (No source; I know BLS12-381 and BLS12-377, not a standard BLS12-383. Unsure it exists.); wapip192v1 (No source; I know the Chinese WAPI curve as a 192-bit curve but not this name, so I can't confirm it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "do255e is Pornin's double-odd curve."
+  }
+ ],
+ "do255s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BLS12-383 (No source; I know BLS12-381 and BLS12-377, not a standard BLS12-383. Unsure it exists.); wapip192v1 (No source; I know the Chinese WAPI curve as a 192-bit curve but not this name, so I can't confirm it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "do255s is Pornin's double-odd curve."
+  }
+ ],
  "id-GostR3410-2001-CryptoPro-A-ParamSet": [
   {
    "outcome": "accepted",
@@ -171,6 +431,24 @@
    "why": "A real GOST R 34.10-2001 CryptoPro parameter set curve, named in RFC 4357."
   }
  ],
+ "id-GostR3410-2001-CryptoPro-B-ParamSet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BLS12-383 (No source; I know BLS12-381 and BLS12-377, not a standard BLS12-383. Unsure it exists.); wapip192v1 (No source; I know the Chinese WAPI curve as a 192-bit curve but not this name, so I can't confirm it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "CryptoPro-B GOST R 34.10-2001 curve parameter set."
+  }
+ ],
+ "id-GostR3410-2001-CryptoPro-C-ParamSet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BLS12-383 (No source; I know BLS12-381 and BLS12-377, not a standard BLS12-383. Unsure it exists.); wapip192v1 (No source; I know the Chinese WAPI curve as a 192-bit curve but not this name, so I can't confirm it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "CryptoPro-C GOST R 34.10-2001 curve parameter set."
+  }
+ ],
  "id-tc26-gost-3410-2012-256-paramSetA": [
   {
    "outcome": "accepted",
@@ -178,6 +456,51 @@
    "verdict": "accept",
    "when": "2026-12-22 05:24 UTC",
    "why": "A real TC26 GOST R 34.10-2012 curve parameter set, from RFC 7836."
+  }
+ ],
+ "id-tc26-gost-3410-2012-512-paramSetA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BLS12-383 (No source; I know BLS12-381 and BLS12-377, not a standard BLS12-383. Unsure it exists.); wapip192v1 (No source; I know the Chinese WAPI curve as a 192-bit curve but not this name, so I can't confirm it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "TC26 512-bit GOST 34.10-2012 curve set A."
+  }
+ ],
+ "id-tc26-gost-3410-2012-512-paramSetB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BLS12-383 (No source; I know BLS12-381 and BLS12-377, not a standard BLS12-383. Unsure it exists.); wapip192v1 (No source; I know the Chinese WAPI curve as a 192-bit curve but not this name, so I can't confirm it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "TC26 512-bit GOST 34.10-2012 curve set B."
+  }
+ ],
+ "id-tc26-gost-3410-2012-512-paramSetC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BLS12-383 (No source; I know BLS12-381 and BLS12-377, not a standard BLS12-383. Unsure it exists.); wapip192v1 (No source; I know the Chinese WAPI curve as a 192-bit curve but not this name, so I can't confirm it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "TC26 512-bit GOST 34.10-2012 curve set C."
+  }
+ ],
+ "jq255e": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BLS12-383 (No source; I know BLS12-381 and BLS12-377, not a standard BLS12-383. Unsure it exists.); wapip192v1 (No source; I know the Chinese WAPI curve as a 192-bit curve but not this name, so I can't confirm it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "jq255e is Pornin's Jq255 curve."
+  }
+ ],
+ "jq255s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BLS12-383 (No source; I know BLS12-381 and BLS12-377, not a standard BLS12-383. Unsure it exists.); wapip192v1 (No source; I know the Chinese WAPI curve as a 192-bit curve but not this name, so I can't confirm it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "jq255s is Pornin's Jq255 curve."
   }
  ],
  "prime192v2": [
@@ -198,6 +521,15 @@
    "why": "prime239v1 is a real X9.62 curve."
   }
  ],
+ "ristretto255": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BLS12-383 (No source; I know BLS12-381 and BLS12-377, not a standard BLS12-383. Unsure it exists.); wapip192v1 (No source; I know the Chinese WAPI curve as a 192-bit curve but not this name, so I can't confirm it exists.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "ristretto255 is a prime-order group abstraction over Curve25519, not a curve itself."
+  }
+ ],
  "secp112r1": [
   {
    "outcome": "accepted",
@@ -214,6 +546,60 @@
    "verdict": "accept",
    "when": "2026-12-22 05:24 UTC",
    "why": "secq256k1 is a real curve, the secp256k1 cycle partner, used in Zero-knowledge circuits (Secq)."
+  }
+ ],
+ "wap-wsg-idm-ecid-wtls1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BLS12-383 (No source; I know BLS12-381 and BLS12-377, not a standard BLS12-383. Unsure it exists.); wapip192v1 (No source; I know the Chinese WAPI curve as a 192-bit curve but not this name, so I can't confirm it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "WAP WTLS curve 1, in OpenSSL."
+  }
+ ],
+ "wap-wsg-idm-ecid-wtls12": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BLS12-383 (No source; I know BLS12-381 and BLS12-377, not a standard BLS12-383. Unsure it exists.); wapip192v1 (No source; I know the Chinese WAPI curve as a 192-bit curve but not this name, so I can't confirm it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "WAP WTLS curve 12, in OpenSSL."
+  }
+ ],
+ "wap-wsg-idm-ecid-wtls7": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BLS12-383 (No source; I know BLS12-381 and BLS12-377, not a standard BLS12-383. Unsure it exists.); wapip192v1 (No source; I know the Chinese WAPI curve as a 192-bit curve but not this name, so I can't confirm it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "WAP WTLS curve 7, in OpenSSL."
+  }
+ ],
+ "wap-wsg-idm-ecid-wtls8": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BLS12-383 (No source; I know BLS12-381 and BLS12-377, not a standard BLS12-383. Unsure it exists.); wapip192v1 (No source; I know the Chinese WAPI curve as a 192-bit curve but not this name, so I can't confirm it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "WAP WTLS curve 8, in OpenSSL."
+  }
+ ],
+ "wap-wsg-idm-ecid-wtls9": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BLS12-383 (No source; I know BLS12-381 and BLS12-377, not a standard BLS12-383. Unsure it exists.); wapip192v1 (No source; I know the Chinese WAPI curve as a 192-bit curve but not this name, so I can't confirm it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "WAP WTLS curve 9, in OpenSSL."
+  }
+ ],
+ "wapip192v1": [
+  {
+   "outcome": "left: the precision guard flagged it (No source; I know the Chinese WAPI curve as a 192-bit curve but not this name, so I can't confirm it exists.)",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BLS12-383 (No source; I know BLS12-381 and BLS12-377, not a standard BLS12-383. Unsure it exists.); wapip192v1 (No source; I know the Chinese WAPI curve as a 192-bit curve but not this name, so I can't confirm it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "wapip192v1 is the Chinese WAPI 192-bit curve, in OpenSSL."
   }
  ]
 }

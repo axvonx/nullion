@@ -28,5 +28,10 @@
   "title": "Tee_(command)",
   "verdict": "namesake",
   "about": "tee shell command duplicating stdin to files"
+ },
+ "syscall": {
+  "title": "System_call",
+  "verdict": "parent",
+  "about": "System calls in operating systems generally"
  }
 }

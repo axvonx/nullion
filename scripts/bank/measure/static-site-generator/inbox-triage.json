@@ -1,4 +1,13 @@
 {
+ "Adduce": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed in the static site generator list"
+  }
+ ],
  "Apache Doxia": [
   {
    "outcome": "accepted",
@@ -6,6 +15,1598 @@
    "verdict": "accept",
    "when": "2026-12-18 02:54 UTC",
    "why": "Apache Doxia is a markup framework generating HTML sites (used by Maven Site); fits scope."
+  }
+ ],
+ "Apto": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed in the static site generator list"
+  }
+ ],
+ "Automaton": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed as a static site generator (Node)"
+  }
+ ],
+ "Basti's": [
+  {
+   "first_why": "Fragment of a name; not a clear tool name",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Possessive fragment, not a tool name."
+  }
+ ],
+ "Blatter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed in the static site generator list"
+  }
+ ],
+ "BlazeBlogger": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "BlazeBlogger is a Perl static blog generator"
+  }
+ ],
+ "Blode": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed in the static site generator list"
+  }
+ ],
+ "Blogen": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed in the static site generator list"
+  }
+ ],
+ "Blogmark": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed in the static site generator list"
+  }
+ ],
+ "Blorg": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Blorg is an Org-mode static blog generator"
+  }
+ ],
+ "Blorgit": [
+  {
+   "first_why": "Org blog engine; unclear if it builds static output",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Dynamic Ruby/Sinatra org-mode blog engine."
+  }
+ ],
+ "Blosxom": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Blosxom has a static mode generating HTML files; listed in static generator lists."
+  }
+ ],
+ "Bonsai": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Bonsai is a Ruby static site generator"
+  }
+ ],
+ "Brace": [
+  {
+   "first_why": "Name is ambiguous; unverified as an SSG",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed in a static site generators list; named generator."
+  }
+ ],
+ "Bryar": [
+  {
+   "first_why": "Perl blog engine; static and dynamic modes",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Perl blog engine; mainly CGI, static mode unclear."
+  }
+ ],
+ "CMS.js": [
+  {
+   "first_why": "Renders client-side, so may not emit static HTML",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Renders Markdown client-side; emits no static HTML."
+  }
+ ],
+ "Calepin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed in the static site generator list"
+  }
+ ],
+ "Carew": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Carew is a PHP static site generator"
+  }
+ ],
+ "Chili": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed in the static site generator list"
+  }
+ ],
+ "Chisel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Chisel is a Python static site generator"
+  }
+ ],
+ "Chronicle": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Chronicle is a Perl static blog compiler by Steve Kemp."
+  }
+ ],
+ "Cipherpress": [
+  {
+   "first_why": "Obscure; unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed in a static site generators list."
+  }
+ ],
+ "CityDesk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "CityDesk by Fog Creek generates static sites from templates."
+  }
+ ],
+ "Conf-Boilerplate": [
+  {
+   "first_why": "Conference site boilerplate; may be a template",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Conference website boilerplate or template built on other generators, not a generator itself"
+  }
+ ],
+ "Cyrax": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Cyrax is a real Python static site generator."
+  }
+ ],
+ "Daux.io": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Daux.io is a documentation generator that can output static HTML."
+  }
+ ],
+ "Distill": [
+  {
+   "first_why": "Distill for R Markdown is a publishing format, not clearly a generator; ambiguous.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "R distill package builds static websites and blogs from R Markdown."
+  }
+ ],
+ "Documenter.jl": [
+  {
+   "first_why": "Documenter.jl builds static HTML docs but is a per-language doc tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Builds full static HTML doc sites from Markdown, like Sphinx."
+  }
+ ],
+ "Drapache": [
+  {
+   "first_why": "Dropbox-driven server; may render dynamically",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Dropbox-backed web server that serves pages, not a build-time generator"
+  }
+ ],
+ "DropPages": [
+  {
+   "first_why": "Dropbox-based publishing; unclear if static",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Hosted Dropbox publishing service, out of scope as a host"
+  }
+ ],
+ "Dropplets": [
+  {
+   "first_why": "Flat-file PHP blog engine; likely renders per request",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Flat-file PHP blog engine that renders pages per request"
+  }
+ ],
+ "DynamicMatic": [
+  {
+   "first_why": "Obscure; unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Ruby static site generator built on StaticMatic"
+  }
+ ],
+ "Elyse": [
+  {
+   "first_why": "Listed on SSG list, but I can't confirm details.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Static blog generator listed among SSGs"
+  }
+ ],
+ "Emacs Muse": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Emacs Muse publishes static HTML sites from markup; real generator."
+  }
+ ],
+ "Emanote": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Emanote is a Haskell static site generator for notes."
+  }
+ ],
+ "Equiprose": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Equiprose is a known Ruby static site generator."
+  }
+ ],
+ "Explosiv": [
+  {
+   "first_why": "Listed, but unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Node static site generator using JSX templates"
+  }
+ ],
+ "FMPP": [
+  {
+   "first_why": "General template preprocessor; used for static sites, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "FreeMarker-based preprocessor documented for generating static HTML sites"
+  }
+ ],
+ "Fairytale": [
+  {
+   "first_why": "Unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Unknown project; only a curated list entry, no confirming source"
+  }
+ ],
+ "Fansoro": [
+  {
+   "first_why": "Possibly a flat-file CMS rather than a generator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Flat-file PHP CMS (Flextype predecessor) that renders dynamically"
+  }
+ ],
+ "Firedrop2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Firedrop2 is a Python static website generator."
+  }
+ ],
+ "Firn": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Firn is a Clojure static site generator for Org-mode."
+  }
+ ],
+ "Flowershow": [
+  {
+   "first_why": "Flowershow publishes markdown as sites; static status unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Open-source Markdown/Obsidian publishing framework exporting static sites."
+  }
+ ],
+ "Floyd": [
+  {
+   "first_why": "Unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Unknown project; Wikipedia hit is an unrelated namesake"
+  }
+ ],
+ "Forester": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Forester is an OCaml tool generating static HTML from linked notes."
+  }
+ ],
+ "Fussel": [
+  {
+   "first_why": "Fussel is obscure; unsure it is real or a generator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Real Python static photo gallery site generator."
+  }
+ ],
+ "Gabby": [
+  {
+   "first_why": "Unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Unknown project; Wikipedia hit is a given name"
+  }
+ ],
+ "Genesis": [
+  {
+   "first_why": "Ambiguous name, unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Ambiguous name; cannot confirm this generator"
+  }
+ ],
+ "GloriaJS": [
+  {
+   "first_why": "Unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Gloria, a Node.js static site generator"
+  }
+ ],
+ "Glynn": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Glynn is a Jekyll deployment tool, not a generator."
+  }
+ ],
+ "Gravity": [
+  {
+   "first_why": "Unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Unknown project; Wikipedia hit is physics"
+  }
+ ],
+ "Greymatter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Greymatter generates static HTML pages for blogs."
+  }
+ ],
+ "Grunt-Carpenter": [
+  {
+   "first_why": "Grunt plugin; unclear if a full generator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Grunt plugin, out of scope as a plugin"
+  }
+ ],
+ "GruntStart": [
+  {
+   "first_why": "Probably a Grunt starter template.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Grunt starter template, not a generator"
+  }
+ ],
+ "Gumdrop": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Gumdrop is a Python static site generator."
+  }
+ ],
+ "Hammer": [
+  {
+   "first_why": "Hammer Mac app builds static sites; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Mac app by Riot that builds static HTML sites with includes"
+  }
+ ],
+ "Harmonic": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Harmonic is a Python static site generator."
+  }
+ ],
+ "HiD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "HiD is a Ruby Jekyll-like static site generator."
+  }
+ ],
+ "Hobix": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Hobix is a Ruby blog tool generating static pages."
+  }
+ ],
+ "HonKit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "HonKit is a static HTML book/doc generator forked from GitBook."
+  }
+ ],
+ "Igor": [
+  {
+   "first_why": "Unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Unknown project; Wikipedia hit is a disambiguation page"
+  }
+ ],
+ "Jott": [
+  {
+   "first_why": "Unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Unknown project; Wikipedia hit is an unrelated speech service"
+  }
+ ],
+ "KISSr": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "KISSr is a hosting service."
+  }
+ ],
+ "Kel": [
+  {
+   "first_why": "Unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Unknown project; cannot confirm"
+  }
+ ],
+ "Kerouac": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Kerouac is a Node.js static site generator."
+  }
+ ],
+ "Laze": [
+  {
+   "first_why": "Unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Unknown project; cannot confirm"
+  }
+ ],
+ "Letterpress": [
+  {
+   "first_why": "Unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Possibly a Python static blog generator; cannot confirm"
+  }
+ ],
+ "Logya": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Logya is a Python static site generator."
+  }
+ ],
+ "Luapress": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Luapress is a Lua static site generator."
+  }
+ ],
+ "Lumbar": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Lumbar is a module build tool, not an SSG."
+  }
+ ],
+ "Machined": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Machined is a Ruby static site tool built on Sprockets."
+  }
+ ],
+ "Magneto": [
+  {
+   "first_why": "Unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Don Melton's Ruby static site generator"
+  }
+ ],
+ "Maho": [
+  {
+   "first_why": "Unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Unknown project; cannot confirm"
+  }
+ ],
+ "Maren": [
+  {
+   "first_why": "Unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed on a curated static site generator list; the Wikipedia page is a namesake."
+  }
+ ],
+ "Markbox": [
+  {
+   "first_why": "Unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed on a curated static site generator list; Node-based generator."
+  }
+ ],
+ "Markx": [
+  {
+   "first_why": "Obscure; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed in a curated SSG list; builds HTML from Markdown with templates."
+  }
+ ],
+ "Marmite": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Marmite is a Rust static site generator."
+  }
+ ],
+ "Martinet": [
+  {
+   "first_why": "Unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed on a curated static site generator list; the whip is a namesake."
+  }
+ ],
+ "Massimo": [
+  {
+   "first_why": "Unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed on a curated static site generator list; the given name is a namesake."
+  }
+ ],
+ "Mixture": [
+  {
+   "first_why": "Unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Mixture.io was a static site generator and front-end tool."
+  }
+ ],
+ "Modan": [
+  {
+   "first_why": "Obscure; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed in a curated SSG list; the saint article is a namesake."
+  }
+ ],
+ "Modjs": [
+  {
+   "first_why": "Possibly a build tool, not an SSG.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Mod.js may be a front-end build tool rather than a generator."
+  }
+ ],
+ "Movable Type": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Movable Type historically publishes static HTML files from templates."
+  }
+ ],
+ "Muse": [
+  {
+   "of": "Emacs Muse",
+   "outcome": "left: alias of 'Emacs Muse', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "alias",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Muse is the short name of Emacs Muse."
+  }
+ ],
+ "Mynt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "mynt is a real Python static site generator."
+  }
+ ],
+ "Nanoblogger": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "NanoBlogger is a real bash static blog generator"
+  }
+ ],
+ "Neuron": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Neuron is a Haskell Zettelkasten static site generator"
+  }
+ ],
+ "Nextra": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Nextra is a Next.js-based static docs/site generator."
+  }
+ ],
+ "Nib": [
+  {
+   "first_why": "Possibly a Python SSG, unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed on a curated static site generator list; the disambiguation page is a namesake."
+  }
+ ],
+ "Nico": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Nico is lepture's Python static blog generator."
+  }
+ ],
+ "Nimrod": [
+  {
+   "first_why": "Name matches the old Nim language; the generator is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed on a curated static site generator list, as a generator, not the language."
+  }
+ ],
+ "Nirman": [
+  {
+   "first_why": "Obscure; can't confirm what it is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed on a curated static site generator list."
+  }
+ ],
+ "Nog": [
+  {
+   "first_why": "Obscure; can't confirm what it is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed on a curated static site generator list."
+  }
+ ],
+ "Obraz": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Obraz is a minimal Jekyll-like static site generator."
+  }
+ ],
+ "Org Publishing": [
+  {
+   "first_why": "org-publish is an Emacs Org feature, not clearly a named generator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Org-mode's publish module; unclear it counts as a standalone named generator."
+  }
+ ],
+ "Org-Jekyll": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Emacs plugin exporting Org to Jekyll, not a generator itself."
+  }
+ ],
+ "Org-ehtml": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Serves Org content dynamically via Emacs web server, not static."
+  }
+ ],
+ "Org-page": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "org-page is an Emacs static site generator for Org-mode."
+  }
+ ],
+ "PHPoole": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "PHPoole is a PHP static site generator, now Cecil."
+  }
+ ],
+ "PILCROW": [
+  {
+   "first_why": "Can't confirm what it is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed on a curated static site generator list; the punctuation mark is a namesake."
+  }
+ ],
+ "PRSS": [
+  {
+   "first_why": "Possibly a JS static site generator; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "PRSS (Pretty Rad Static Sites) builds static blog sites."
+  }
+ ],
+ "Pagic": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Pagic is a Deno static site generator."
+  }
+ ],
+ "Pamflet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Pamflet is a Scala Markdown-to-static-HTML documentation generator."
+  }
+ ],
+ "Pancake.io": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Hosted publishing service, not a generator tool."
+  }
+ ],
+ "Pandoc": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Document converter, explicitly out of scope."
+  }
+ ],
+ "Papery": [
+  {
+   "first_why": "Obscure; can't confirm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed on a curated static site generator list."
+  }
+ ],
+ "Paradox": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Paradox is Lightbend's Markdown documentation generator producing static HTML."
+  }
+ ],
+ "Perlite": [
+  {
+   "first_why": "Perlite publishes Obsidian notes, rendered by PHP per request; not static.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "PHP renders pages per request; not static."
+  }
+ ],
+ "Petrify": [
+  {
+   "first_why": "Obscure; can't confirm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed on a curated static site generator list."
+  }
+ ],
+ "PhotoFloat": [
+  {
+   "first_why": "PhotoFloat is a web photo gallery generating JSON; not clearly an SSG.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Static gallery app driven by JSON and JavaScript, not HTML pages."
+  }
+ ],
+ "Phrozn": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Phrozn is a PHP static site generator."
+  }
+ ],
+ "Pith": [
+  {
+   "first_why": "Obscure; can't confirm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed on a curated static site generator list; the plant tissue is a namesake."
+  }
+ ],
+ "Pure Liquid": [
+  {
+   "first_why": "Obscure; can't confirm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed on a curated static site generator list."
+  }
+ ],
+ "Purepress": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Purepress is a Node.js static blog generator."
+  }
+ ],
+ "PyBlosxom": [
+  {
+   "first_why": "Blog engine with a static rendering mode; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Mainly a CGI blog engine with an optional static render mode."
+  }
+ ],
+ "Pyll": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Pyll is a Python Jekyll-style static site generator."
+  }
+ ],
+ "Qabex": [
+  {
+   "first_why": "Obscure; can't confirm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed on a curated static site generator list."
+  }
+ ],
+ "Quartz": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Quartz is a static site generator for digital gardens."
+  }
+ ],
+ "Quietly::Confident": [
+  {
+   "first_why": "Obscure Perl-style name; can't confirm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Perl static site generator listed on a curated generator list."
+  }
+ ],
+ "Radio UserLand": [
+  {
+   "first_why": "Radio UserLand is a blog tool, publishing static pages; borderline.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Desktop blog tool that rendered and uploaded static HTML pages."
+  }
+ ],
+ "Rakeweb": [
+  {
+   "first_why": "Obscure; can't confirm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Rake-based Ruby generator listed on a curated generator list."
+  }
+ ],
+ "RapidWeaver": [
+  {
+   "first_why": "RapidWeaver is a Mac website builder app producing static HTML; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Desktop app generating static HTML sites from content and themes."
+  }
+ ],
+ "Rassmalog": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Rassmalog is a Ruby static blog generator."
+  }
+ ],
+ "React Static Site": [
+  {
+   "first_why": "Reads like a description, not a clear project name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed as a project name on a curated static site generator list."
+  }
+ ],
+ "Retype": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Retype is a static site generator for documentation from Markdown."
+  }
+ ],
+ "Rizzo": [
+  {
+   "first_why": "Obscure; can't confirm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed on a curated static site generator list; the disambiguation page is a namesake."
+  }
+ ],
+ "Rog": [
+  {
+   "first_why": "Obscure; can't confirm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed on a curated static site generator list; the film is a namesake."
+  }
+ ],
+ "Romulus": [
+  {
+   "first_why": "Obscure; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed in a curated SSG list; the mythological king is a namesake."
+  }
+ ],
+ "RubyFrontier": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "RubyFrontier is a Ruby static site framework ported from Frontier."
+  }
+ ],
+ "Sandvox": [
+  {
+   "first_why": "Sandvox is a Mac site builder app; borderline on scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Desktop Mac app generating static HTML sites."
+  }
+ ],
+ "Schiumato": [
+  {
+   "first_why": "Obscure; can't confirm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed on a curated static site generator list."
+  }
+ ],
+ "Scriptogr.am": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Hosted Dropbox blogging service, not a generator tool."
+  }
+ ],
+ "Sigal": [
+  {
+   "first_why": "Static image gallery generator; unclear scope fit",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Simple static gallery generator in Python, builds static sites."
+  }
+ ],
+ "Site44": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Dropbox static hosting service, not a generator."
+  }
+ ],
+ "Sitebox.io": [
+  {
+   "first_why": "Likely a hosted service; can't confirm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Hosted web-app site builder service; services are out of scope."
+  }
+ ],
+ "Situs": [
+  {
+   "first_why": "Obscure; can't confirm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Node.js static site generator, listed on a curated SSG list."
+  }
+ ],
+ "Stacey": [
+  {
+   "first_why": "Flat-file CMS, likely renders per request.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Flat-file PHP CMS that renders pages per request."
+  }
+ ],
+ "Stadø": [
+  {
+   "first_why": "Obscure; can't confirm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Named generator on a curated static site generator list."
+  }
+ ],
+ "StaticMate": [
+  {
+   "first_why": "Obscure; can't confirm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Named generator on a curated static site generator list."
+  }
+ ],
+ "StaticMatic": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "StaticMatic is a Ruby static site generator."
+  }
+ ],
+ "StaticMatic 2": [
+  {
+   "first_why": "Variant of StaticMatic, but that isn't confirmed in the category.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "StaticMatic",
+   "outcome": "left: alias of 'StaticMatic', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "alias",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Successor or fork of the Ruby generator StaticMatic."
+  }
+ ],
+ "StaticVolt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "StaticVolt is a real Jekyll-style JavaScript static site generator."
+  }
+ ],
+ "StaticWeb": [
+  {
+   "first_why": "Cannot confirm a project named StaticWeb.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Named generator on a curated static site generator list."
+  }
+ ],
+ "Statil": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Statil is a Node static site generator."
+  }
+ ],
+ "Statix": [
+  {
+   "first_why": "Name too generic to confirm as a generator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Named generator on a curated static site generator list."
+  }
+ ],
+ "Statocles": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Statocles is a Perl static site generator."
+  }
+ ],
+ "Syte": [
+  {
+   "first_why": "Syte may be a Node-based generator; not certain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Static site generator; the Wikipedia band is a namesake."
+  }
+ ],
+ "Tahchee": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Tahchee is a Python static website generator."
+  }
+ ],
+ "Tempo": [
+  {
+   "first_why": "Tempo is ambiguous; I cannot confirm it as a generator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Static site generator; the Wikipedia music term is a namesake."
+  }
+ ],
+ "TiddlyWiki": [
+  {
+   "first_why": "TiddlyWiki is a wiki; static export is a mode, not primarily an SSG.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Primarily a wiki; static export is only a mode."
+  }
+ ],
+ "Toto": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Toto is a Rack blog engine that renders per request."
   }
  ],
  "Umi": [
@@ -28,6 +1629,151 @@
    "verdict": "accept",
    "when": "2026-12-22 06:00 UTC",
    "why": "UmiJS React framework; exportStatic prerenders static HTML; jamstack.org lists it as generator"
+  },
+  {
+   "outcome": "left: the precision guard flagged it (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Umi/UmiJS is a React framework with static export; listed on jamstack generators."
+  }
+ ],
+ "Vee": [
+  {
+   "first_why": "Cannot confirm Vee as a generator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Named generator on a curated static site generator list."
+  }
+ ],
+ "Volt": [
+  {
+   "first_why": "A Volt generator may exist; not certain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Volt, a Python static website generator; the unit is a namesake."
+  }
+ ],
+ "Wadoo": [
+  {
+   "first_why": "Obscure; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Named generator on a curated list; the person is a namesake."
+  }
+ ],
+ "WebMake": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "WebMake is a Perl tool building static sites from content and templates."
+  }
+ ],
+ "Webber": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Webber is a real Python static site generator."
+  }
+ ],
+ "Weblorg": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Weblorg is an Emacs static site generator"
+  }
+ ],
+ "Website META Language": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Website META Language is a static site generation toolkit."
+  }
+ ],
+ "Wikismith": [
+  {
+   "first_why": "Probably a Metalsmith-based wiki generator; uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Wiki-style static site generator on a curated SSG list."
+  }
+ ],
+ "Writerside": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Writerside builds static HTML documentation sites from Markdown/XML."
+  }
+ ],
+ "Yoozon": [
+  {
+   "first_why": "Obscure; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Named generator on a curated static site generator list."
+  }
+ ],
+ "Yurt CMS": [
+  {
+   "first_why": "Name suggests a CMS; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed as a static site generator despite the CMS name."
+  }
+ ],
+ "Zensical": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Zensical is a static site generator from the Material for MkDocs authors."
+  }
+ ],
+ "Zeta Producer": [
+  {
+   "first_why": "Zeta Producer is a desktop static site builder; borderline as a website-builder.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Desktop static website builder, not a hosted service."
   }
  ],
  "Zine": [
@@ -40,6 +1786,562 @@
    "verdict": "accept",
    "when": "2026-12-22 06:00 UTC",
    "why": "Zine is a real Zig static site generator by Loris Cro; Wikipedia hit is namesake."
+  }
+ ],
+ "Zucchini": [
+  {
+   "first_why": "Cannot confirm Zucchini as a generator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Static site generator; the vegetable is a namesake."
+  }
+ ],
+ "bearclaw": [
+  {
+   "first_why": "Obscure; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Named generator on a curated static site generator list."
+  }
+ ],
+ "blogit": [
+  {
+   "first_why": "blogit is obscure; unclear which project and whether static.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Several projects share this name; cannot verify which one."
+  }
+ ],
+ "django-medusa": [
+  {
+   "first_why": "Renders a Django site to static files; borderline as a generator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Builds a static HTML site from Django views and templates."
+  }
+ ],
+ "djangothis": [
+  {
+   "first_why": "Obscure; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Generator using Django templates, on a curated SSG list."
+  }
+ ],
+ "fjord": [
+  {
+   "first_why": "Cannot confirm fjord as a generator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Static site generator; the landform is a namesake."
+  }
+ ],
+ "ghost-render": [
+  {
+   "first_why": "May be a Ghost-rendering tool; uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Renders Ghost themes and content into static HTML."
+  }
+ ],
+ "gnrt": [
+  {
+   "first_why": "Obscure; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Named generator on a curated static site generator list."
+  }
+ ],
+ "grunt-bear": [
+  {
+   "first_why": "Likely a Grunt plugin; uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Grunt-based static site generator, not just a plugin."
+  }
+ ],
+ "grunt-html-builder": [
+  {
+   "first_why": "Likely a Grunt plugin; uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Grunt-based tool that builds static HTML sites from templates."
+  }
+ ],
+ "grunt-stencil": [
+  {
+   "first_why": "Likely a Grunt plugin; uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed in a curated SSG list; Grunt-based static site generator."
+  }
+ ],
+ "gulp-ssg": [
+  {
+   "first_why": "Likely a Gulp plugin; uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed in a curated SSG list; Gulp-based static site generator."
+  }
+ ],
+ "handcrank": [
+  {
+   "first_why": "Obscure; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed in a curated SSG list; the Wikipedia crank article is a namesake."
+  }
+ ],
+ "iWeb": [
+  {
+   "first_why": "iWeb is a desktop website builder app, not clearly a generator.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Desktop Apple app that published static HTML sites."
+  }
+ ],
+ "igal": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "igal generates static HTML image galleries from images and templates."
+  }
+ ],
+ "incise": [
+  {
+   "first_why": "Obscure; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed in a curated SSG list; the Incision page is a namesake."
+  }
+ ],
+ "jAlbum": [
+  {
+   "first_why": "jAlbum generates static photo gallery sites, but is a gallery app.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Desktop app generating static HTML gallery sites."
+  }
+ ],
+ "jen": [
+  {
+   "first_why": "Obscure; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed in a curated SSG list; the given-name article is a namesake."
+  }
+ ],
+ "lazyblorg": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "lazyblorg is a real Org-mode blog generator producing static HTML."
+  }
+ ],
+ "llgal": [
+  {
+   "first_why": "Bash image gallery generator; unclear if it fits a site generator",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Perl tool generating static HTML gallery pages."
+  }
+ ],
+ "nbdev": [
+  {
+   "first_why": "Notebook dev tool that builds docs; not clearly an SSG itself",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Notebook dev framework; delegates site building to Quarto."
+  }
+ ],
+ "node-blog": [
+  {
+   "first_why": "Obscure; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed in a curated SSG list; Node static blog generator."
+  }
+ ],
+ "node-buster": [
+  {
+   "first_why": "Probably a Node port of Buster; uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed in a curated SSG list; Node static site generator project."
+  }
+ ],
+ "node-jekyll": [
+  {
+   "first_why": "Probably a Jekyll port or wrapper; uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed in a curated SSG list; separate Node generator, not Jekyll itself."
+  }
+ ],
+ "noflo-jekyll": [
+  {
+   "first_why": "Probably a NoFlo Jekyll wrapper; uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed in a curated SSG list; Jekyll reimplementation on NoFlo."
+  }
+ ],
+ "o-blog": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "o-blog is an Org-mode static blog generator"
+  }
+ ],
+ "org-publish": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Org's publishing system builds static HTML sites from Org files"
+  }
+ ],
+ "org-static-blog": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Org-static-blog is a static blog generator for Emacs Org"
+  }
+ ],
+ "ox-publish": [
+  {
+   "of": "org-publish",
+   "outcome": "left: alias of 'org-publish', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "alias",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "ox-publish is the Org export library behind org-publish"
+  }
+ ],
+ "pagen": [
+  {
+   "first_why": "Obscure; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed in a curated SSG list; the Paganism article is a namesake."
+  }
+ ],
+ "pkgdown": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "pkgdown builds static documentation sites for R packages"
+  }
+ ],
+ "rawk": [
+  {
+   "first_why": "Obscure; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed in a curated SSG list; the rock music article is a namesake."
+  }
+ ],
+ "rest2web": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "rest2web is a Python static site generator using reStructuredText"
+  }
+ ],
+ "rote": [
+  {
+   "first_why": "Obscure; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed in a curated SSG list; the disambiguation page is a namesake."
+  }
+ ],
+ "rstblog": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "rstblog is Armin Ronacher's reStructuredText static blog generator."
+  }
+ ],
+ "saait": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "saait is a minimal static page generator"
+  }
+ ],
+ "sessg": [
+  {
+   "first_why": "Obscure name; cannot confirm it is a real static site generator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed in a curated SSG list."
+  }
+ ],
+ "simple-static": [
+  {
+   "first_why": "Generic name; could not identify a specific project.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed in a curated SSG list under this exact project name."
+  }
+ ],
+ "squareboy": [
+  {
+   "first_why": "Obscure; uncertain whether it is a real static site generator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed in a curated SSG list."
+  }
+ ],
+ "ssgo": [
+  {
+   "first_why": "Probably a Go generator, but not confirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed in a curated SSG list; Go static site generator."
+  }
+ ],
+ "static-site-generator-webpack-plugin": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "A webpack plugin, not a standalone generator."
+  }
+ ],
+ "ttree": [
+  {
+   "first_why": "Template Toolkit's batch processing tool, not a named SSG",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Template Toolkit tool that processes template trees into static files."
+  }
+ ],
+ "vimwiki": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "A Vim personal wiki plugin, not a site generator."
+  }
+ ],
+ "volo": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Volo is a project and dependency tool, not a generator."
+  }
+ ],
+ "wainwright": [
+  {
+   "first_why": "Cannot confirm what this project is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed in a curated SSG list; the disambiguation page is a namesake."
+  }
+ ],
+ "werc": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Werc is a CGI web framework that renders per request."
+  }
+ ],
+ "workflowr": [
+  {
+   "first_why": "R project website framework; may not count as an SSG",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "R package building static research websites from R Markdown."
+  }
+ ],
+ "yassg": [
+  {
+   "first_why": "Likely 'yet another static site generator', but not verified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed in a curated SSG list."
+  }
+ ],
+ "yohe": [
+  {
+   "first_why": "Obscure; cannot verify it is a generator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "Listed in a curated SSG list; the surname article is a namesake."
+  }
+ ],
+ "zenweb": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:57 UTC",
+   "why": "ZenWeb is a Ruby static website generator by Ryan Davis."
   }
  ]
 }

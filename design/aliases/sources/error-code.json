@@ -109,6 +109,27 @@
    "title": "Binary Golay code",
    "wikidata": []
   },
+  "Concatenated error correction code": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "lead": "In coding theory, <b>concatenated codes</b> form a class of error-correcting codes that are derived by combining an <b>inner code</b> and an <b>outer code</b>. They were conceived in 1966 by Dave Forney as a solution to the problem of finding a code that has both exponentially decreasing error probability with increasing block length and polynomial-time decoding complexity.\nConcatenated codes became widely used in space communications in the 1970s.",
+   "missing": false,
+   "qid": "Q5158264",
+   "redirects": {
+    "Concatenated code": [],
+    "Concatenated codes": [],
+    "Concatenated coding": [],
+    "Concatenated error correction codes": [
+     "Redirects from plurals"
+    ],
+    "Inner code": [],
+    "Outer code": []
+   },
+   "title": "Concatenated error correction code",
+   "wikidata": [
+    "concatenated error correction code"
+   ]
+  },
   "Constant-weight code": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1101,6 +1122,13 @@
   }
  },
  "names": {
+  "1-Wire CRC": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "2D parity": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1150,6 +1178,13 @@
    "redirect": true,
    "to": "BCH code"
   },
+  "CAN CRC": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "CCITT CRC": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1171,6 +1206,34 @@
    "redirect": true,
    "to": "Cyclic redundancy check"
   },
+  "CRC-32/AAL5": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CRC-32/AIXM": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CRC-32/DECT-B": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CRC-64/GO-ECMA": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Cauchy RS code": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1184,6 +1247,20 @@
    "rcats": [],
    "redirect": true,
    "to": "Parity bit"
+  },
+  "Clause 74 FEC": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Committee on Uniform Securities Identification Procedures check digit": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Constraint length": {
    "disambiguation": false,
@@ -1240,6 +1317,20 @@
    "rcats": [],
    "redirect": true,
    "to": "Cyclic redundancy check"
+  },
+  "DNP3 CRC": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Dallas CRC-8": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Digital Fountain": {
    "disambiguation": false,
@@ -1380,6 +1471,55 @@
    "redirect": false,
    "to": null
   },
+  "ISO/IEC 7064 MOD 11-10": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "ISO/IEC 7064 MOD 11-2": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "ISO/IEC 7064 MOD 37,36": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "ISO/IEC 7064 MOD 97-10": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "International Bank Account Number check digits": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "International Securities Identification Number check digit": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "International Standard Serial Number check digit": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Iterative Error Correction": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1452,6 +1592,13 @@
    "redirect": true,
    "to": "Luhn algorithm"
   },
+  "Modbus CRC": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Modulus 10": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1472,6 +1619,27 @@
    "rcats": [],
    "redirect": true,
    "to": "Multidimensional parity-check code"
+  },
+  "NR code": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "OTN FEC": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "OpenPGP CRC-24": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "PV code": {
    "disambiguation": false,
@@ -1536,12 +1704,40 @@
    "redirect": true,
    "to": "Trellis coded modulation"
   },
+  "RDP": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "RDP"
+  },
+  "RLNC": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "RS coding": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Reed–Solomon error correction"
+  },
+  "RS(528,514) FEC": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RS(544,514) FEC": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Rateless erasure code": {
    "disambiguation": false,
@@ -1664,12 +1860,33 @@
    "redirect": true,
    "to": "Berger code"
   },
+  "Universal Product Code check digit": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Unix System V checksum": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "SYSV checksum"
+  },
+  "VT code": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Vehicle Identification Number check digit": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Vertical redundancy checking": {
    "disambiguation": false,
@@ -1709,6 +1926,13 @@
    "redirect": true,
    "to": "Hadamard code"
   },
+  "XMODEM CRC": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "balanced code": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1735,6 +1959,13 @@
    ],
    "redirect": true,
    "to": "Code"
+  },
+  "container number check digit": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "cyclical redundancy check": {
    "disambiguation": false,
@@ -1814,6 +2045,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Fountain code"
+  },
+  "routing transit number check digit": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "vertical redundancy check": {
    "disambiguation": false,

@@ -1,4 +1,27 @@
 {
+ "2-EXPSPACE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 2EXPSPACE, double exponential space",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "3-EXPTIME": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 3-EXP, 3EXPTIME, triple exponential time",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AC0": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
  "ACC^0": [
   {
    "source": "batch-00.txt line 5",
@@ -8,11 +31,18 @@
    "when": "2026-12-06"
   }
  ],
- "AC^0/poly": [
+ "ACKERMANN": [
   {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "source": "url:https://en.wikipedia.org/wiki/Fast-growing_hierarchy",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ACK, F_omega, F_ω, Fω",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "AC^0[2]": [
@@ -22,11 +52,35 @@
    "when": "2026-12-06"
   }
  ],
+ "AEXP(poly)": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AEXP_pol, AEXPpoly, STA(*, 2^poly, poly)",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AM^cc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called AMcc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "AM_EXP": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "APEPP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Abundant Polynomial Empty Pigeonhole Principle",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "APP": [
@@ -43,6 +97,26 @@
    "under": "Wikipedia Category:Complexity classes (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/TFNP",
+   "text": "APX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "A[1]": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Parameterized_complexity",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called A1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "AvgE": [
@@ -80,11 +154,33 @@
    "when": "2026-12-06"
   }
  ],
+ "BP(NP_R^0)": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BP(NP0R), Boolean part of NP_R^0",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "BPEXP": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "BPLD": [
+  {
+   "source": "url:https://arxiv.org/abs/1011.2152",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Bounded-error Probabilistic Local Decision",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "BPP^NP": [
@@ -93,6 +189,14 @@
    "under": "calibration probe (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "BPP^cc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called BPPcc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "BP·PP": [
@@ -131,6 +235,14 @@
    "when": "2026-12-06"
   }
  ],
+ "CBPL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Catalytic BPL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "CFL": [
   {
    "source": "unknown",
@@ -154,11 +266,89 @@
    "when": "2026-12-06"
   }
  ],
+ "CLP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Catalytic Logspace Polynomial Time",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CLS": [
+  {
+   "source": "url:https://arxiv.org/abs/1804.03450",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://arxiv.org/abs/2202.07761",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/TFNP",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Continuous Local Search",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CNL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Catalytic Nondeterministic Logspace, catalytic NL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "CSL": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "CSPACE": [
+  {
+   "source": "url:https://complexityzoo.net/Complexity_Zoo:C",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Catalytic_computing",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CSPACE(s, c), Catalytic Space",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CUL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Catalytic Unambiguous Logspace",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Choiceless Logarithmic Space": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Descriptive_complexity_theory",
+   "text": "Choiceless Logarithmic Space",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "D#P": [
@@ -175,6 +365,14 @@
    "when": "2026-12-06"
   }
  ],
+ "DMRC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Deterministic MapReduce Class",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "DiffAC⁰": [
   {
    "source": "unknown",
@@ -187,6 +385,64 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "DynAC0": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Dyn-AC0, DynAC^0",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DynCQ": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Dyn-CQ",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DynProp": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Dyn-Prop",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DynQF": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Dyn-QF",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "EOPL": [
+  {
+   "source": "url:https://arxiv.org/abs/1804.03450",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://arxiv.org/abs/2202.07761",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/TFNP",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called End of Potential Line, EndOfPotentialLine",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "EQP": [
@@ -216,6 +472,50 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "FO(DTC)": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called FO[DTC]",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FO(LFP)": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Descriptive_complexity_theory",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called FO[LFP]",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FO(PFP)": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Descriptive_complexity_theory",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called FO[PFP]",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FO(TC)": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called FO[TC]",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "FOLL": [
@@ -288,6 +588,14 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "HO": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Descriptive_complexity_theory",
+   "text": "HO",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "HVPZK": [
@@ -367,6 +675,28 @@
    "under": "Wikipedia Category:Complexity classes (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "LCP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Locally Checkable Proofs",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LD": [
+  {
+   "source": "url:https://arxiv.org/abs/1011.2152",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Local Decision",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "LFew": [
@@ -462,6 +792,14 @@
    "when": "2026-12-06"
   }
  ],
+ "MIP^co": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called MIP commuting operator, MIP^co",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "MIP^ns": [
   {
    "source": "unknown",
@@ -474,6 +812,28 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "MRC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MapReduce Class",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "M[1]": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Parameterized_complexity",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called M1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "MaxNP": [
@@ -640,11 +1000,33 @@
    "when": "2026-12-06"
   }
  ],
+ "NLD": [
+  {
+   "source": "url:https://arxiv.org/abs/1011.2152",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Nondeterministic Local Decision",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "NLINSPACE": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "NONELEMENTARY": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TFNP",
+   "text": "NONELEMENTARY",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "NP": [
@@ -712,6 +1094,22 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "NP^cc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called NPcc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "NP_R": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called BSS NP, NP over the reals",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "NQP": [
@@ -815,6 +1213,46 @@
    "when": "2026-12-06"
   }
  ],
+ "PH": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Descriptive_complexity_theory",
+   "text": "Polynomial hierarchy PH",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PH^cc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called PHcc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PLC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Polynomial Long Choice",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PPA-k": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called PPA-p, PPA_k",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PP^cc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called PPcc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "PQP": [
   {
    "source": "https://satoshihada.github.io/complexity-zoo/welcome.html",
@@ -843,6 +1281,36 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "PSPACE^cc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called PSPACEcc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PTIME (relational queries)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Descriptive_complexity_theory",
+   "text": "Relational queries computable in polynomial time",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PWPP": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/TFNP",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Polynomial Weak Pigeonhole Principle",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "PZK": [
@@ -931,6 +1399,14 @@
    "when": "2026-12-06"
   }
  ],
+ "PreciseQMA": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called precise QMA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "PromiseBPP": [
   {
    "source": "model memory",
@@ -994,6 +1470,20 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "QCPH": [
+  {
+   "source": "url:https://complexityzoo.net/Complexity_Zoo",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called quantum-classical polynomial hierarchy",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "QL": [
@@ -1183,6 +1673,62 @@
    "when": "2026-12-06"
   }
  ],
+ "SO": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Descriptive_complexity_theory",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called second-order logic class",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SO(Horn)": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Descriptive_complexity_theory",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called SO-Horn",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SO(Krom)": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Descriptive_complexity_theory",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called SO-Krom",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SOPL": [
+  {
+   "source": "url:https://arxiv.org/abs/2202.07761",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Sink of Potential Line",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SPARSE": [
   {
    "source": "unknown",
@@ -1288,6 +1834,20 @@
    "when": "2026-12-06"
   }
  ],
+ "UEOPL": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/TFNP",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Unique End of Potential Line, UniqueEOPL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "UL": [
   {
    "source": "unknown",
@@ -1302,6 +1862,14 @@
    "when": "2026-12-06"
   }
  ],
+ "UPP^cc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called UPPcc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "UP_cc": [
   {
    "source": "unknown",
@@ -1314,6 +1882,50 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "VBP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "VF": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "VNP": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/VP_(complexity)",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Valiant's NP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "VP": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/VP_(complexity)",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Valiant's P",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "W*[t]": [
@@ -1337,6 +1949,20 @@
    "when": "2026-12-06"
   }
  ],
+ "W[2]": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Parameterized_complexity",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called W2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "W[P]": [
   {
    "source": "unknown",
@@ -1358,11 +1984,25 @@
    "when": "2026-12-06"
   }
  ],
+ "XALP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "XL": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called slicewise logspace",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "XNL": [
@@ -1420,6 +2060,14 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "avgUnitaryBQP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called average-case unitaryBQP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "coAM_{EXP}": [
@@ -1575,6 +2223,14 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "coNP^cc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called coNPcc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "coPZK": [
@@ -1836,6 +2492,88 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "para-NP": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Parameterized_complexity",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called paraNP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "stateBQP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called state-BQP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "statePSPACE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called state-PSPACE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "stateQIP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called state-QIP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "stateQMA": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called state-QMA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "unitaryBQP": [
+  {
+   "source": "url:https://arxiv.org/abs/2306.13073",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called unitary-BQP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "unitaryPSPACE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called unitary-PSPACE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "unitaryQIP": [
+  {
+   "source": "url:https://arxiv.org/abs/2306.13073",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called unitary-QIP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Θ2P": [

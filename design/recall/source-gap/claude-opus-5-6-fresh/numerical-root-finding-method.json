@@ -1,0 +1,549 @@
+{
+ "cid": "numerical-root-finding-method",
+ "model": "claude-opus-5-6",
+ "run": "fresh",
+ "gaps": [
+  {
+   "kind": "multipoint and high-order iterations from the numerical-analysis literature",
+   "why": "GSL ships only a few classical solvers and the Wikipedia category lists only methods with their own article, so methods known by their paper authors are absent.",
+   "answers": [
+    {
+     "name": "King's method",
+     "aliases": [
+      "King's family",
+      "King's fourth-order method"
+     ]
+    },
+    {
+     "name": "Jarratt's method",
+     "aliases": [
+      "Jarratt method",
+      "Jarratt's fourth-order method"
+     ]
+    },
+    {
+     "name": "Ostrowski's method",
+     "aliases": [
+      "Ostrowski method",
+      "Ostrowski's fourth-order method"
+     ]
+    },
+    {
+     "name": "Kung–Traub method",
+     "aliases": [
+      "Kung-Traub",
+      "Kung-Traub family"
+     ]
+    },
+    {
+     "name": "Weerakoon–Fernando method",
+     "aliases": [
+      "Weerakoon-Fernando",
+      "trapezoidal Newton's method"
+     ]
+    },
+    {
+     "name": "Potra–Pták method",
+     "aliases": [
+      "Potra-Ptak",
+      "Potra-Ptak method"
+     ]
+    },
+    {
+     "name": "Super-Halley method",
+     "aliases": [
+      "super Halley",
+      "super-Halley's method"
+     ]
+    },
+    {
+     "name": "Schröder's method",
+     "aliases": [
+      "Schroder's method",
+      "Schroeder's method"
+     ]
+    },
+    {
+     "name": "Chebyshev's method",
+     "aliases": [
+      "Chebyshev method",
+      "Euler-Chebyshev method"
+     ]
+    },
+    {
+     "name": "Traub–Steffensen method",
+     "aliases": [
+      "Traub-Steffensen"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "JuliaMath/Roots.jl",
+     "path": "docs/src/reference.md",
+     "why": "documents many high-order methods by author"
+    },
+    {
+     "kind": "github",
+     "ref": "JuliaMath/Roots.jl",
+     "path": "src",
+     "why": "solver docstrings cite the named methods"
+    }
+   ]
+  },
+  {
+   "kind": "quasi-Newton, Krylov and globalised solvers for nonlinear systems",
+   "why": "GSL multiroots covers only the hybrid, Newton and Broyden families, and the Wikipedia category is mostly about scalar and polynomial methods.",
+   "answers": [
+    {
+     "name": "Newton–Krylov method",
+     "aliases": [
+      "Newton-Krylov",
+      "Jacobian-free Newton-Krylov",
+      "JFNK"
+     ]
+    },
+    {
+     "name": "Inexact Newton method",
+     "aliases": [
+      "inexact Newton",
+      "truncated Newton for systems"
+     ]
+    },
+    {
+     "name": "DF-SANE",
+     "aliases": [
+      "DFSANE",
+      "derivative-free spectral algorithm for nonlinear equations"
+     ]
+    },
+    {
+     "name": "Bad Broyden method",
+     "aliases": [
+      "Broyden's second method",
+      "bad Broyden"
+     ]
+    },
+    {
+     "name": "Klement's method",
+     "aliases": [
+      "Klement",
+      "Klement method"
+     ]
+    },
+    {
+     "name": "Pseudo-transient continuation",
+     "aliases": [
+      "pseudo-transient method",
+      "PTC"
+     ]
+    },
+    {
+     "name": "Damped Newton method",
+     "aliases": [
+      "damped Newton",
+      "Newton's method with line search"
+     ]
+    },
+    {
+     "name": "Chord method",
+     "aliases": [
+      "simplified Newton method",
+      "parallel chord method"
+     ]
+    },
+    {
+     "name": "Shamanskii method",
+     "aliases": [
+      "Shamanskii's method"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "SciML/NonlinearSolve.jl",
+     "path": "docs/src/solvers/nonlinear_system_solvers.md",
+     "why": "lists system solvers by method"
+    },
+    {
+     "kind": "github",
+     "ref": "scipy/scipy",
+     "path": "scipy/optimize/_nonlin.py",
+     "why": "Broyden, Anderson and Krylov solvers with references"
+    },
+    {
+     "kind": "url",
+     "ref": "https://petsc.org/release/manual/snes/",
+     "path": "",
+     "why": "PETSc nonlinear solver chapter"
+    }
+   ]
+  },
+  {
+   "kind": "regula falsi variants and recent bracketing methods",
+   "why": "GSL has only bisection, false position and Brent for bracketing, and Wikipedia covers most variants as sections or redirects rather than category members.",
+   "answers": [
+    {
+     "name": "Pegasus method",
+     "aliases": [
+      "Pegasus",
+      "Pegasus algorithm"
+     ]
+    },
+    {
+     "name": "Anderson–Björck method",
+     "aliases": [
+      "Anderson-Bjorck",
+      "Anderson-Björck algorithm"
+     ]
+    },
+    {
+     "name": "Anderson–Björck–King method",
+     "aliases": [
+      "Anderson-Bjorck-King"
+     ]
+    },
+    {
+     "name": "Illinois algorithm",
+     "aliases": [
+      "Illinois method"
+     ]
+    },
+    {
+     "name": "Chandrupatla's method",
+     "aliases": [
+      "Chandrupatla",
+      "Chandrupatla's algorithm"
+     ]
+    },
+    {
+     "name": "TOMS 748",
+     "aliases": [
+      "Algorithm 748",
+      "Alefeld-Potra-Shi",
+      "TOMS748"
+     ]
+    },
+    {
+     "name": "Zhang's method",
+     "aliases": [
+      "Zhang method"
+     ]
+    },
+    {
+     "name": "Bisected direct quadratic regula falsi",
+     "aliases": [
+      "BDQRF"
+     ]
+    },
+    {
+     "name": "Bus–Dekker method",
+     "aliases": [
+      "Bus and Dekker",
+      "Bus-Dekker algorithm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "jacobwilliams/roots-fortran",
+     "path": "README.md",
+     "why": "table of bracketing methods with references"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Regula_falsi",
+     "path": "",
+     "why": "sections on the improved variants"
+    }
+   ]
+  },
+  {
+   "kind": "classical and simultaneous polynomial root-finders",
+   "why": "GSL keeps polynomial solving outside the two harvested files, and older or specialist polynomial methods often lack a Wikipedia article in the category.",
+   "answers": [
+    {
+     "name": "Lin's method",
+     "aliases": [
+      "Lin method"
+     ]
+    },
+    {
+     "name": "Lin–Bairstow method",
+     "aliases": [
+      "Lin-Bairstow"
+     ]
+    },
+    {
+     "name": "Bernoulli's method",
+     "aliases": [
+      "Bernoulli method"
+     ]
+    },
+    {
+     "name": "Graeffe's method",
+     "aliases": [
+      "Dandelin-Graeffe method",
+      "root-squaring method",
+      "Dandelin–Lobachevsky–Graeffe method"
+     ]
+    },
+    {
+     "name": "Quotient-difference algorithm",
+     "aliases": [
+      "QD algorithm",
+      "Rutishauser's QD algorithm"
+     ]
+    },
+    {
+     "name": "Börsch-Supan method",
+     "aliases": [
+      "Borsch-Supan",
+      "Börsch-Supan's method"
+     ]
+    },
+    {
+     "name": "Gargantini–Henrici method",
+     "aliases": [
+      "Gargantini-Henrici"
+     ]
+    },
+    {
+     "name": "Horner's method",
+     "aliases": [
+      "Ruffini-Horner method",
+      "Horner's root-finding method"
+     ]
+    },
+    {
+     "name": "Madsen–Reid method",
+     "aliases": [
+      "Madsen-Reid",
+      "Madsen's method"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Polynomial_root-finding",
+     "path": "",
+     "why": "surveys polynomial methods and their history"
+    },
+    {
+     "kind": "github",
+     "ref": "jacobwilliams/polyroots-fortran",
+     "path": "README.md",
+     "why": "lists polynomial solvers and their references"
+    }
+   ]
+  },
+  {
+   "kind": "homotopy and continuation methods",
+   "why": "They belong to numerical algebraic geometry and continuation packages, which neither GSL nor the root-finding category covers.",
+   "answers": [
+    {
+     "name": "Homotopy continuation",
+     "aliases": [
+      "homotopy continuation method",
+      "homotopy method"
+     ]
+    },
+    {
+     "name": "Polyhedral homotopy",
+     "aliases": [
+      "polyhedral homotopy continuation",
+      "Huber-Sturmfels method"
+     ]
+    },
+    {
+     "name": "Total degree homotopy",
+     "aliases": [
+      "Bezout homotopy"
+     ]
+    },
+    {
+     "name": "Newton homotopy",
+     "aliases": [
+      "Newton homotopy method"
+     ]
+    },
+    {
+     "name": "Fixed-point homotopy",
+     "aliases": [
+      "fixed point homotopy"
+     ]
+    },
+    {
+     "name": "Parameter homotopy",
+     "aliases": [
+      "coefficient-parameter homotopy"
+     ]
+    },
+    {
+     "name": "Davidenko's method",
+     "aliases": [
+      "Davidenko method"
+     ]
+    },
+    {
+     "name": "Chow–Yorke algorithm",
+     "aliases": [
+      "Chow-Yorke",
+      "probability-one homotopy"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Numerical_algebraic_geometry",
+     "path": "",
+     "why": "describes the homotopy types"
+    },
+    {
+     "kind": "github",
+     "ref": "JuliaHomotopyContinuation/HomotopyContinuation.jl",
+     "path": "docs/src",
+     "why": "documents start systems and homotopies"
+    }
+   ]
+  },
+  {
+   "kind": "fixed-point acceleration and averaged iterations",
+   "why": "They are filed under fixed-point theory, sequence acceleration or process engineering rather than root-finding, and GSL's root solvers do not include them.",
+   "answers": [
+    {
+     "name": "Anderson acceleration",
+     "aliases": [
+      "Anderson mixing",
+      "Anderson's method"
+     ]
+    },
+    {
+     "name": "Wegstein's method",
+     "aliases": [
+      "Wegstein method",
+      "Wegstein"
+     ]
+    },
+    {
+     "name": "Picard iteration",
+     "aliases": [
+      "Picard's method",
+      "successive substitution"
+     ]
+    },
+    {
+     "name": "Mann iteration",
+     "aliases": [
+      "Mann's iteration"
+     ]
+    },
+    {
+     "name": "Ishikawa iteration",
+     "aliases": [
+      "Ishikawa's iteration"
+     ]
+    },
+    {
+     "name": "Krasnoselskii–Mann iteration",
+     "aliases": [
+      "Krasnoselskii-Mann",
+      "KM iteration"
+     ]
+    },
+    {
+     "name": "Halpern iteration",
+     "aliases": [
+      "Halpern's iteration"
+     ]
+    },
+    {
+     "name": "Irons–Tuck method",
+     "aliases": [
+      "Irons-Tuck",
+      "Irons-Tuck acceleration"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Fixed-point_iteration",
+     "path": "",
+     "why": "covers the iteration and its accelerations"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Anderson_acceleration",
+     "path": "",
+     "why": "covers Anderson acceleration and related methods"
+    }
+   ]
+  },
+  {
+   "kind": "interval and verified root-finding methods",
+   "why": "They come from interval-arithmetic software and validated numerics, while GSL is floating-point only and Wikipedia folds them into broader articles.",
+   "answers": [
+    {
+     "name": "Interval Newton method",
+     "aliases": [
+      "interval Newton",
+      "Moore's interval Newton method"
+     ]
+    },
+    {
+     "name": "Krawczyk method",
+     "aliases": [
+      "Krawczyk's method",
+      "Krawczyk operator"
+     ]
+    },
+    {
+     "name": "Hansen–Sengupta method",
+     "aliases": [
+      "Hansen-Sengupta",
+      "Hansen-Sengupta operator"
+     ]
+    },
+    {
+     "name": "Interval bisection",
+     "aliases": [
+      "interval bisection method",
+      "branch and prune"
+     ]
+    },
+    {
+     "name": "Multivariate interval Newton method",
+     "aliases": [
+      "interval Newton for systems"
+     ]
+    },
+    {
+     "name": "Interval Gauss–Seidel Newton method",
+     "aliases": [
+      "interval Newton Gauss-Seidel"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "JuliaIntervals/IntervalRootFinding.jl",
+     "path": "docs/src",
+     "why": "documents bisection, Newton and Krawczyk contractors"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Interval_arithmetic",
+     "path": "",
+     "why": "has an interval Newton section"
+    }
+   ]
+  }
+ ]
+}

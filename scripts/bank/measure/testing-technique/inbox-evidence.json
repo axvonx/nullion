@@ -1,4 +1,12 @@
 {
+ "A/A testing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called A/A test",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "API testing": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Software_testing",
@@ -26,12 +34,60 @@
    "when": "2026-12-06"
   }
  ],
+ "Abuse case testing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called misuse case testing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Agile testing": [
   {
    "source": "https://en.wikipedia.org/wiki/Agile_testing",
    "text": "Software testing practice",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "All-defs coverage": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called all definitions coverage, all-defs",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "All-du-paths coverage": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called all-du-paths, du-path coverage",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "All-uses coverage": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called all uses criterion, all-uses",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Authorization testing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called access control testing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Base choice testing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called base choice coverage",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Benchmark testing": [
@@ -50,6 +106,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Boolean expression testing": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Code_coverage",
+   "text": "Boolean expression",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Bottom-up integration testing": [
   {
    "source": "model memory",
@@ -58,12 +122,28 @@
    "when": "2026-12-21"
   }
  ],
+ "Bounded exhaustive testing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called small scope testing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Breakpoint testing": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Bug bash": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called bug bashing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Capacity testing": [
@@ -133,12 +213,40 @@
    "when": "2026-12-06"
   }
  ],
+ "Condition/decision coverage": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Code_coverage",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Modified_condition/decision_coverage",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called C/DC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Configuration testing": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Context bounding": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called iterative context bounding, preemption bounding",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Continuous testing": [
@@ -193,6 +301,34 @@
    "when": "2026-12-06"
   }
  ],
+ "Deterministic simulation testing": [
+  {
+   "source": "github:asatarin/testing-distributed-systems README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called DST, deterministic simulation, simulation testing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Differential query plans": [
+  {
+   "source": "github:sqlancer/sqlancer README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DQP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Directed fuzzing": [
   {
    "source": "model memory",
@@ -207,6 +343,22 @@
    "text": "Testing process to determine security weaknesses",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Each choice testing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called each choice coverage",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Equivalence modulo inputs": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called EMI, EMI testing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Fagan inspection": [
@@ -247,6 +399,14 @@
    "under": "claude-haiku-5-5",
    "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Hallway testing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called hallway usability testing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Happy path testing": [
@@ -296,12 +456,62 @@
    "when": "2026-12-07"
   }
  ],
+ "Internationalization testing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called i18n testing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LCSAJ": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Code_coverage",
+   "text": "Linear Code Sequence and Jump",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Code_coverage",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called LCSAJ, jump-to-jump path coverage, linear code sequence and jump",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Lightweight software test automation": [
   {
    "source": "https://en.wikipedia.org/wiki/Lightweight_software_test_automation",
    "text": "Lightweight software test automation",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Lineage-driven fault injection": [
+  {
+   "source": "github:asatarin/testing-distributed-systems README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called LDFI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Linearizability checking": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called linearizability testing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Localization testing": [
@@ -336,6 +546,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Multivariate testing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MVT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Mutation coverage": [
   {
    "source": "model memory",
@@ -352,12 +570,62 @@
    "when": "2026-12-21"
   }
  ],
+ "Network partition testing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called partition testing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Non-optimizing reference engine construction": [
+  {
+   "source": "github:sqlancer/sqlancer README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called NoREC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Object-oriented testing": [
   {
    "source": "https://en.wikipedia.org/wiki/Software_testing_tactics",
    "text": "object-oriented",
    "via": "authority-finds.py (testing-technique.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Parameter value coverage": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Code_coverage",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PVC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pivoted Query Synthesis": [
+  {
+   "source": "github:sqlancer/sqlancer README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PQS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Prime path coverage": [
@@ -368,6 +636,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Probabilistic concurrency testing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PCT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Pseudo-oracle testing": [
   {
    "source": "model memory",
@@ -376,12 +652,34 @@
    "when": "2026-12-21"
   }
  ],
- "Randoop feedback-directed random testing": [
+ "Query Partitioning": [
   {
    "source": "model memory",
-   "under": "claude-sonnet-5-5",
-   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
-   "when": "2026-12-21"
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Record and replay testing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called record-replay",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Red teaming": [
+  {
+   "source": "github:enaqx/awesome-pentest README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called red team exercise, red team testing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Regression test selection": [
@@ -423,6 +721,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Schedule fuzzing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called concurrency fuzzing, interleaving fuzzing, thread interleaving fuzzing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Search-based software testing": [
   {
    "source": "model memory",
@@ -447,6 +753,22 @@
    "when": "2026-12-21"
   }
  ],
+ "Skeletal program enumeration": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SPE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Soap opera testing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called soap opera tests",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Software inspection": [
   {
    "source": "https://en.wikipedia.org/wiki/Software_inspection",
@@ -461,6 +783,20 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Stateless model checking": [
+  {
+   "source": "github:asatarin/testing-distributed-systems README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called systematic concurrency testing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Static application security testing": [
@@ -487,12 +823,84 @@
    "when": "2026-12-06"
   }
  ],
+ "Swarm testing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called swarm fuzzing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Syntax testing": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Synthetic monitoring": [
+  {
+   "source": "url:https://martinfowler.com/testing/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Synthetic monitoring",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called active monitoring, synthetic testing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Systematic concurrency testing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called stateless model checking",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Taint analysis": [
+  {
+   "source": "github:secfigo/Awesome-Fuzzing README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called dynamic taint analysis",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Tap compare": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called tap-compare testing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ternary Logic Partitioning": [
+  {
+   "source": "github:sqlancer/sqlancer README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called TLP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Test Template Framework": [
@@ -524,6 +932,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Test suite minimization": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called test suite reduction",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Testing in production": [
   {
    "source": "model memory",
@@ -538,6 +954,14 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Tour-based testing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called exploratory testing tours, testing tours",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Trace table": [
@@ -570,6 +994,20 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "combinatorial testing": [
+  {
+   "source": "url:https://csrc.nist.gov/projects/automated-combinatorial-testing-for-software",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called n-wise testing, t-wise testing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "fault injection": [

@@ -593,5 +593,413 @@
    "kelips",
    null
   ]
+ ],
+ "GlusterFS DHT": [
+  [
+   "glusterfs dht",
+   null
+  ],
+  [
+   "gluster",
+   "distributed"
+  ]
+ ],
+ "ScyllaDB": [
+  [
+   "scylladb",
+   null
+  ],
+  [
+   "scylla",
+   "cassandra"
+  ]
+ ],
+ "Canon": [
+  [
+   "canon",
+   "hierarchical"
+  ],
+  [
+   "canon",
+   "dht"
+  ]
+ ],
+ "Simple Sloppy Semantic Database": [
+  [
+   "simple sloppy semantic database",
+   null
+  ],
+  [
+   "sssd",
+   "dht"
+  ]
+ ],
+ "GlusterFS elastic hash": [
+  [
+   "elastic hash",
+   "gluster"
+  ],
+  [
+   "elastic hashing",
+   "glusterfs"
+  ]
+ ],
+ "Rainbow Skip Graph": [
+  [
+   "rainbow skip graph",
+   null
+  ],
+  [
+   "rainbow",
+   "skip"
+  ]
+ ],
+ "D1HT": [
+  [
+   "d1ht",
+   null
+  ],
+  [
+   "one-hop hash table",
+   "distributed"
+  ]
+ ],
+ "I2P NetDB": [
+  [
+   "i2p netdb",
+   null
+  ],
+  [
+   "netdb",
+   "i2p"
+  ],
+  [
+   "i2p network database",
+   null
+  ]
+ ],
+ "Freenet": [
+  [
+   "freenet",
+   "network"
+  ],
+  [
+   "freenet",
+   "anonymous"
+  ]
+ ],
+ "Holochain": [
+  [
+   "holochain",
+   null
+  ]
+ ],
+ "Chord#": [
+  [
+   "chord#",
+   "chord"
+  ],
+  [
+   "chord sharp",
+   "dht"
+  ]
+ ],
+ "GNUnet": [
+  [
+   "gnunet",
+   null
+  ]
+ ],
+ "ZHT": [
+  [
+   "zht",
+   "hash"
+  ],
+  [
+   "zero-hop distributed hash table",
+   null
+  ],
+  [
+   "zht",
+   "zero-hop"
+  ]
+ ],
+ "Kad network": [
+  [
+   "kad network",
+   null
+  ],
+  [
+   "kademlia",
+   "emule"
+  ]
+ ],
+ "Distance Halving DHT": [
+  [
+   "distance halving",
+   "dht"
+  ],
+  [
+   "distance-halving",
+   "hash"
+  ]
+ ],
+ "HyperCup": [
+  [
+   "hypercup",
+   null
+  ],
+  [
+   "hypercup",
+   "overlay"
+  ]
+ ],
+ "TON DHT": [
+  [
+   "ton dht",
+   null
+  ],
+  [
+   "the open network",
+   "dht"
+  ],
+  [
+   "ton",
+   "kademlia"
+  ]
+ ],
+ "Meghdoot": [
+  [
+   "meghdoot",
+   null
+  ]
+ ],
+ "Znet": [
+  [
+   "znet",
+   "dht"
+  ],
+  [
+   "znet",
+   "overlay"
+  ]
+ ],
+ "BATON": [
+  [
+   "baton",
+   "overlay"
+  ],
+  [
+   "baton",
+   "tree"
+  ]
+ ],
+ "Broose": [
+  [
+   "broose",
+   "dht"
+  ]
+ ],
+ "Dynomite": [
+  [
+   "dynomite",
+   "netflix"
+  ],
+  [
+   "dynomite",
+   "dynamo"
+  ]
+ ],
+ "Swarm": [
+  [
+   "swarm",
+   "ethereum"
+  ],
+  [
+   "swarm",
+   "bzz"
+  ],
+  [
+   "swarm",
+   "dht"
+  ]
+ ],
+ "Prefix hash tree": [
+  [
+   "prefix hash tree",
+   null
+  ],
+  [
+   "pht",
+   "trie"
+  ]
+ ],
+ "Mercury": [
+  [
+   "mercury",
+   "range"
+  ],
+  [
+   "mercury",
+   "dht"
+  ]
+ ],
+ "P-Ring": [
+  [
+   "p-ring",
+   "range"
+  ],
+  [
+   "p-ring",
+   "peer"
+  ]
+ ],
+ "OpenStack Swift ring": [
+  [
+   "swift ring",
+   "openstack"
+  ],
+  [
+   "openstack swift",
+   "ring"
+  ],
+  [
+   "swift ring",
+   null
+  ]
+ ],
+ "Vuze DHT": [
+  [
+   "vuze dht",
+   null
+  ],
+  [
+   "azureus dht",
+   null
+  ],
+  [
+   "vuze",
+   "kademlia"
+  ]
+ ],
+ "HyperDHT": [
+  [
+   "hyperdht",
+   null
+  ]
+ ],
+ "Beehive": [
+  [
+   "beehive",
+   "dht"
+  ],
+  [
+   "beehive",
+   "proactive"
+  ]
+ ],
+ "OneHop": [
+  [
+   "onehop",
+   "dht"
+  ],
+  [
+   "one-hop",
+   "dht"
+  ],
+  [
+   "onehop",
+   "lookup"
+  ]
+ ],
+ "Whānau": [
+  [
+   "whānau",
+   "dht"
+  ],
+  [
+   "whanau",
+   "dht"
+  ],
+  [
+   "whanau",
+   "sybil"
+  ]
+ ],
+ "TomP2P": [
+  [
+   "tomp2p",
+   null
+  ]
+ ],
+ "DHash": [
+  [
+   "dhash",
+   "chord"
+  ],
+  [
+   "dhash",
+   "dht"
+  ]
+ ],
+ "Open Chord": [
+  [
+   "open chord",
+   "dht"
+  ],
+  [
+   "openchord",
+   "java"
+  ]
+ ],
+ "Khashmir": [
+  [
+   "khashmir",
+   null
+  ],
+  [
+   "khashmir",
+   "bittorrent"
+  ]
+ ],
+ "Elliptics": [
+  [
+   "elliptics",
+   "storage"
+  ],
+  [
+   "elliptics",
+   "dht"
+  ]
+ ],
+ "P-Grid": [
+  [
+   "p-grid",
+   "overlay"
+  ],
+  [
+   "pgrid",
+   "peer"
+  ]
+ ],
+ "Entangled": [
+  [
+   "entangled",
+   "kademlia"
+  ],
+  [
+   "entangled",
+   "dht"
+  ]
+ ],
+ "RELOAD": [
+  [
+   "reload",
+   "p2psip"
+  ],
+  [
+   "resource location and discovery",
+   "p2p"
+  ]
  ]
 }

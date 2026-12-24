@@ -1,0 +1,347 @@
+{
+ "cid": "turing-award-winner",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Everyday, nickname and initialled name forms of laureates",
+   "why": "81 answers matches the full laureate count through the 2025 award, so probably no person is missing; the category gives only one article title per person, not the other forms players type.",
+   "answers": [
+    {
+     "name": "Tony Hoare",
+     "aliases": [
+      "C. A. R. Hoare",
+      "CAR Hoare",
+      "Charles Antony Richard Hoare",
+      "Hoare"
+     ]
+    },
+    {
+     "name": "Edgar F. Codd",
+     "aliases": [
+      "Ted Codd",
+      "Edgar Codd",
+      "E. F. Codd",
+      "Codd"
+     ]
+    },
+    {
+     "name": "Fred Brooks",
+     "aliases": [
+      "Frederick Brooks",
+      "Frederick P. Brooks Jr.",
+      "Brooks"
+     ]
+    },
+    {
+     "name": "Jim Gray",
+     "aliases": [
+      "James Gray",
+      "James Nicholas Gray"
+     ]
+    },
+    {
+     "name": "Charles P. Thacker",
+     "aliases": [
+      "Chuck Thacker",
+      "Charles Thacker",
+      "Thacker"
+     ]
+    },
+    {
+     "name": "Edmund M. Clarke",
+     "aliases": [
+      "Ed Clarke",
+      "Edmund Clarke"
+     ]
+    },
+    {
+     "name": "E. Allen Emerson",
+     "aliases": [
+      "Allen Emerson",
+      "Ernest Allen Emerson"
+     ]
+    },
+    {
+     "name": "David Patterson",
+     "aliases": [
+      "Dave Patterson",
+      "David A. Patterson"
+     ]
+    },
+    {
+     "name": "John L. Hennessy",
+     "aliases": [
+      "John Hennessy",
+      "Hennessy"
+     ]
+    },
+    {
+     "name": "Frances Allen",
+     "aliases": [
+      "Fran Allen",
+      "Frances E. Allen"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://amturing.acm.org/alphabetical.cfm",
+     "path": "",
+     "why": "ACM's own list, with formal names"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Turing_Award",
+     "path": "",
+     "why": "table of all recipients with common names"
+    }
+   ]
+  },
+  {
+   "kind": "Laureates with diacritics, transliterated or non-English name forms",
+   "why": "The category stores a single English-Wikipedia spelling, so unaccented, native-order and full birth-name variants are not listed.",
+   "answers": [
+    {
+     "name": "Fernando J. Corbató",
+     "aliases": [
+      "Fernando Corbato",
+      "Corbató",
+      "Corbato",
+      "Corby"
+     ]
+    },
+    {
+     "name": "Andrew Yao",
+     "aliases": [
+      "Andrew Chi-Chih Yao",
+      "Yao Qizhi",
+      "姚期智"
+     ]
+    },
+    {
+     "name": "Raj Reddy",
+     "aliases": [
+      "Dabbala Rajagopal Reddy",
+      "D. Raj Reddy"
+     ]
+    },
+    {
+     "name": "Yann LeCun",
+     "aliases": [
+      "Yann Le Cun",
+      "LeCun"
+     ]
+    },
+    {
+     "name": "Shafi Goldwasser",
+     "aliases": [
+      "Shafrira Goldwasser",
+      "Goldwasser"
+     ]
+    },
+    {
+     "name": "Ole-Johan Dahl",
+     "aliases": [
+      "Ole Johan Dahl",
+      "Dahl"
+     ]
+    },
+    {
+     "name": "Edsger W. Dijkstra",
+     "aliases": [
+      "Edsger Dijkstra",
+      "Edsger Wybe Dijkstra",
+      "Dijkstra"
+     ]
+    },
+    {
+     "name": "Joseph Sifakis",
+     "aliases": [
+      "Iosif Sifakis",
+      "Sifakis"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Turing_Award",
+     "path": "",
+     "why": "lists every recipient; linked articles give name variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://amturing.acm.org/alphabetical.cfm",
+     "path": "",
+     "why": "official ACM spellings"
+    }
+   ]
+  },
+  {
+   "kind": "Recent laureates (2020 onward)",
+   "why": "Category membership depends on editors tagging each biography, so new winners are the likeliest to lag; the count of 81 suggests they are already in, so treat this as a check.",
+   "answers": [
+    {
+     "name": "Charles H. Bennett",
+     "aliases": [
+      "Charles Bennett",
+      "Charlie Bennett"
+     ]
+    },
+    {
+     "name": "Gilles Brassard",
+     "aliases": [
+      "Brassard"
+     ]
+    },
+    {
+     "name": "Andrew Barto",
+     "aliases": [
+      "Andrew G. Barto",
+      "Andy Barto",
+      "Barto"
+     ]
+    },
+    {
+     "name": "Richard S. Sutton",
+     "aliases": [
+      "Richard Sutton",
+      "Rich Sutton",
+      "Sutton"
+     ]
+    },
+    {
+     "name": "Avi Wigderson",
+     "aliases": [
+      "Wigderson"
+     ]
+    },
+    {
+     "name": "Robert Metcalfe",
+     "aliases": [
+      "Bob Metcalfe",
+      "Robert M. Metcalfe",
+      "Metcalfe"
+     ]
+    },
+    {
+     "name": "Jack Dongarra",
+     "aliases": [
+      "Jack J. Dongarra",
+      "Dongarra"
+     ]
+    },
+    {
+     "name": "Alfred Aho",
+     "aliases": [
+      "Al Aho",
+      "Alfred V. Aho",
+      "Aho"
+     ]
+    },
+    {
+     "name": "Jeffrey Ullman",
+     "aliases": [
+      "Jeff Ullman",
+      "Jeffrey D. Ullman",
+      "Ullman"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://amturing.acm.org/byyear.cfm",
+     "path": "",
+     "why": "official chronological list, newest winners included"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Turing_Award",
+     "path": "",
+     "why": "recipients table by year"
+    }
+   ]
+  },
+  {
+   "kind": "Laureates known mainly outside core computer science (numerical analysis, logic, economics, film graphics)",
+   "why": "Their biographies are often tagged first under another field or prize, so a single hand-tagged category is their only route in; also a check, given the count of 81.",
+   "answers": [
+    {
+     "name": "Herbert A. Simon",
+     "aliases": [
+      "Herbert Simon",
+      "Herb Simon"
+     ]
+    },
+    {
+     "name": "James H. Wilkinson",
+     "aliases": [
+      "James Wilkinson",
+      "Jim Wilkinson",
+      "J. H. Wilkinson"
+     ]
+    },
+    {
+     "name": "William Kahan",
+     "aliases": [
+      "Velvel Kahan",
+      "William M. Kahan",
+      "Kahan"
+     ]
+    },
+    {
+     "name": "Dana Scott",
+     "aliases": [
+      "Dana S. Scott",
+      "Dana Stewart Scott"
+     ]
+    },
+    {
+     "name": "Michael O. Rabin",
+     "aliases": [
+      "Michael Rabin",
+      "Rabin"
+     ]
+    },
+    {
+     "name": "Edwin Catmull",
+     "aliases": [
+      "Ed Catmull",
+      "Catmull"
+     ]
+    },
+    {
+     "name": "Pat Hanrahan",
+     "aliases": [
+      "Patrick Hanrahan",
+      "Patrick M. Hanrahan",
+      "Hanrahan"
+     ]
+    },
+    {
+     "name": "Allen Newell",
+     "aliases": [
+      "Newell"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://amturing.acm.org/byyear.cfm",
+     "path": "",
+     "why": "official list regardless of field"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Turing_Award",
+     "path": "",
+     "why": "recipients table with citations"
+    }
+   ]
+  }
+ ]
+}

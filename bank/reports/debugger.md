@@ -264,3 +264,19 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/debugger.md: 2.
 - Left for you in the Inbox: 4 (4 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 19:04 UTC (Sonnet; its 0 unsure to Opus, which answered 0; precision check 2/2)
+
+- Accepted into their suggested tiers as (auto), no source names them (2): Chrome DevTools, Firefox Developer Tools.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/debugger.md: 0.
+- Left for you in the Inbox: 4 (4 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 03:39 UTC (Sonnet; its 19 unsure to Opus, which answered 18; precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.))
+
+- Accepted into their suggested tiers as (auto), no source names them (45): Cheat Engine, SID, Affinic Debugger, BGB, C-SPY, CA InterTest, CEDF, Cordbg, Cortex-Debug, CrossView Pro, Devel::ptkdb, Emulicious, FLIT, GLSL-Debugger, IBM Debug Tool, MDbg, MULTI, Micromon, MobDebug, MonAm, No$GBA, OpenVMS Debugger, PIX, ProDG, PyDbg, PyKD, RAD Debugger, Rasta Ring 0 Debugger, RemedyBG, SOS, SOSEX, TSO TEST, Voltron, WinAppDbg, ZSID, dnSpy, gDEBugger, netcoredbg, pdb++, phpdbg, probe-rs, pry-byebug, pyOCD, wdb, xdb.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/debugger.md: 2.
+- Left for you in the Inbox: 6 (6 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

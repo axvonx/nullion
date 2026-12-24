@@ -1,0 +1,489 @@
+{
+ "cid": "storage-engine",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Go and Rust embedded key-value libraries",
+   "why": "The sources are C/C++ server source trees and one wiki category, so recent engines published as Go modules or Rust crates never appear in them.",
+   "answers": [
+    {
+     "name": "Badger",
+     "aliases": [
+      "BadgerDB",
+      "dgraph badger"
+     ]
+    },
+    {
+     "name": "bbolt",
+     "aliases": [
+      "BoltDB",
+      "Bolt",
+      "etcd bbolt"
+     ]
+    },
+    {
+     "name": "Pebble",
+     "aliases": [
+      "cockroachdb pebble"
+     ]
+    },
+    {
+     "name": "goleveldb",
+     "aliases": [
+      "leveldb go",
+      "syndtr goleveldb"
+     ]
+    },
+    {
+     "name": "sled",
+     "aliases": [
+      "sled.rs"
+     ]
+    },
+    {
+     "name": "fjall",
+     "aliases": [
+      "fjall-rs"
+     ]
+    },
+    {
+     "name": "AgateDB",
+     "aliases": [
+      "agatedb"
+     ]
+    },
+    {
+     "name": "LotusDB",
+     "aliases": [
+      "lotusdb"
+     ]
+    },
+    {
+     "name": "RoseDB",
+     "aliases": [
+      "rosedb"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "avelino/awesome-go",
+     "path": "README.md",
+     "why": "Database section lists Go embedded KV stores"
+    },
+    {
+     "kind": "github",
+     "ref": "rust-unofficial/awesome-rust",
+     "path": "README.md",
+     "why": "Database section lists Rust storage engines"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Key-value databases",
+     "path": "",
+     "why": "enumerates named KV engines"
+    }
+   ]
+  },
+  {
+   "kind": "Unix dbm family and C hash-file libraries",
+   "why": "These are small system libraries outside any database server tree, so storage/ directory listings cannot contain them.",
+   "answers": [
+    {
+     "name": "dbm",
+     "aliases": [
+      "Unix dbm"
+     ]
+    },
+    {
+     "name": "ndbm",
+     "aliases": [
+      "new dbm"
+     ]
+    },
+    {
+     "name": "gdbm",
+     "aliases": [
+      "GNU dbm",
+      "GDBM"
+     ]
+    },
+    {
+     "name": "sdbm",
+     "aliases": []
+    },
+    {
+     "name": "tdb",
+     "aliases": [
+      "Trivial Database",
+      "Samba tdb"
+     ]
+    },
+    {
+     "name": "QDBM",
+     "aliases": [
+      "Quick Database Manager"
+     ]
+    },
+    {
+     "name": "cdb",
+     "aliases": [
+      "constant database",
+      "tinycdb"
+     ]
+    },
+    {
+     "name": "Kyoto Cabinet",
+     "aliases": [
+      "kyotocabinet"
+     ]
+    },
+    {
+     "name": "Tokyo Cabinet",
+     "aliases": [
+      "tokyocabinet"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/cpython",
+     "path": "Lib/dbm",
+     "why": "Python's dbm backends name the dbm family"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/man-pages-names.txt",
+     "path": "",
+     "why": "dbm_open and related man pages"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/DBM_(computing)",
+     "path": "",
+     "why": "lists dbm successors and implementations"
+    }
+   ]
+  },
+  {
+   "kind": "Historical ISAM and record managers",
+   "why": "These are proprietary pre-open-source products from mainframe, DOS and Windows vendors, with no presence in modern GitHub storage directories.",
+   "answers": [
+    {
+     "name": "Btrieve",
+     "aliases": [
+      "Pervasive PSQL engine"
+     ]
+    },
+    {
+     "name": "C-ISAM",
+     "aliases": [
+      "Informix C-ISAM"
+     ]
+    },
+    {
+     "name": "c-tree",
+     "aliases": [
+      "c-treeACE",
+      "FairCom c-tree"
+     ]
+    },
+    {
+     "name": "VSAM",
+     "aliases": [
+      "Virtual Storage Access Method"
+     ]
+    },
+    {
+     "name": "Microsoft Jet",
+     "aliases": [
+      "Jet Database Engine",
+      "Jet Red"
+     ]
+    },
+    {
+     "name": "Extensible Storage Engine",
+     "aliases": [
+      "ESE",
+      "JET Blue",
+      "esent"
+     ]
+    },
+    {
+     "name": "Raima",
+     "aliases": [
+      "db_Vista",
+      "RDM"
+     ]
+    },
+    {
+     "name": "Borland Database Engine",
+     "aliases": [
+      "BDE"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/ISAM",
+     "path": "",
+     "why": "lists ISAM implementations"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Database engines",
+     "path": "",
+     "why": "historical named engines"
+    }
+   ]
+  },
+  {
+   "kind": "Defunct third-party MySQL engines",
+   "why": "The source trees only show engines that ship in current MySQL-family code, so removed and vendor-only plug-ins are missing.",
+   "answers": [
+    {
+     "name": "Falcon",
+     "aliases": [
+      "MySQL Falcon"
+     ]
+    },
+    {
+     "name": "PBXT",
+     "aliases": [
+      "PrimeBase XT"
+     ]
+    },
+    {
+     "name": "Gemini",
+     "aliases": [
+      "NuSphere Gemini"
+     ]
+    },
+    {
+     "name": "BerkeleyDB handler",
+     "aliases": [
+      "BDB",
+      "MySQL BDB engine"
+     ]
+    },
+    {
+     "name": "IBMDB2I",
+     "aliases": [
+      "DB2 for i engine"
+     ]
+    },
+    {
+     "name": "Brighthouse",
+     "aliases": [
+      "Infobright"
+     ]
+    },
+    {
+     "name": "ScaleDB",
+     "aliases": []
+    },
+    {
+     "name": "InfiniDB",
+     "aliases": [
+      "Calpont InfiniDB"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_MySQL_database_engines",
+     "path": "",
+     "why": "tables of MySQL engines incl. defunct"
+    }
+   ]
+  },
+  {
+   "kind": "Non-MySQL servers' internal and pluggable engines",
+   "why": "The sources only list MySQL, MariaDB, Postgres and ClickHouse directories, so engines inside other servers (MongoDB, Tarantool, FoundationDB, Riak, TiKV, SQL Server) are missed.",
+   "answers": [
+    {
+     "name": "WiredTiger",
+     "aliases": [
+      "WT"
+     ]
+    },
+    {
+     "name": "MMAPv1",
+     "aliases": [
+      "mmapv1"
+     ]
+    },
+    {
+     "name": "MongoRocks",
+     "aliases": []
+    },
+    {
+     "name": "memtx",
+     "aliases": [
+      "Tarantool memtx"
+     ]
+    },
+    {
+     "name": "Vinyl",
+     "aliases": [
+      "Tarantool vinyl"
+     ]
+    },
+    {
+     "name": "Redwood",
+     "aliases": [
+      "FoundationDB Redwood"
+     ]
+    },
+    {
+     "name": "Bitcask",
+     "aliases": [
+      "Riak Bitcask"
+     ]
+    },
+    {
+     "name": "eLevelDB",
+     "aliases": [
+      "Basho eleveldb"
+     ]
+    },
+    {
+     "name": "Titan",
+     "aliases": [
+      "TiKV Titan"
+     ]
+    },
+    {
+     "name": "Hekaton",
+     "aliases": [
+      "In-Memory OLTP"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mongodb/mongo",
+     "path": "src/mongo/db/storage",
+     "why": "MongoDB storage engine dirs"
+    },
+    {
+     "kind": "github",
+     "ref": "tarantool/tarantool",
+     "path": "src/box",
+     "why": "memtx and vinyl engines"
+    },
+    {
+     "kind": "github",
+     "ref": "apple/foundationdb",
+     "path": "fdbserver",
+     "why": "KeyValueStore engines incl. Redwood"
+    }
+   ]
+  },
+  {
+   "kind": "JVM embedded storage engines",
+   "why": "Java libraries are distributed through Maven, not database server source trees, and they rarely fall under the wiki category.",
+   "answers": [
+    {
+     "name": "MapDB",
+     "aliases": []
+    },
+    {
+     "name": "Xodus",
+     "aliases": [
+      "JetBrains Xodus"
+     ]
+    },
+    {
+     "name": "Berkeley DB Java Edition",
+     "aliases": [
+      "BDB JE",
+      "JE"
+     ]
+    },
+    {
+     "name": "MVStore",
+     "aliases": [
+      "H2 MVStore"
+     ]
+    },
+    {
+     "name": "Persistit",
+     "aliases": [
+      "Akiban Persistit"
+     ]
+    },
+    {
+     "name": "HaloDB",
+     "aliases": []
+    },
+    {
+     "name": "Chronicle Map",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "akullpp/awesome-java",
+     "path": "README.md",
+     "why": "Database section lists embedded stores"
+    }
+   ]
+  },
+  {
+   "kind": "Research storage engines",
+   "why": "Academic engines live in papers and research repos, not in production server trees or the wiki data-storage category.",
+   "answers": [
+    {
+     "name": "FASTER",
+     "aliases": [
+      "Microsoft FASTER"
+     ]
+    },
+    {
+     "name": "Shore-MT",
+     "aliases": []
+    },
+    {
+     "name": "PebblesDB",
+     "aliases": []
+    },
+    {
+     "name": "Masstree",
+     "aliases": []
+    },
+    {
+     "name": "SILT",
+     "aliases": [
+      "Small Index Large Table"
+     ]
+    },
+    {
+     "name": "FAWN-DS",
+     "aliases": [
+      "FAWN"
+     ]
+    },
+    {
+     "name": "WiscKey",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://dbdb.io/browse",
+     "path": "",
+     "why": "Database of Databases incl. research engines"
+    }
+   ]
+  }
+ ]
+}

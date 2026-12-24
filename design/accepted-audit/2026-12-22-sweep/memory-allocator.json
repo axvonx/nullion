@@ -1,0 +1,25 @@
+{
+ "since": "dfcdb507",
+ "new": 53,
+ "flags": [
+  {
+   "name": "heap_1",
+   "v": "same",
+   "why": "heap_1 is FreeRTOS heap_1 without its project prefix",
+   "of": "FreeRTOS heap_1"
+  },
+  {
+   "name": "heap_2",
+   "v": "same",
+   "why": "heap_2 is FreeRTOS heap_2 without its project prefix",
+   "of": "FreeRTOS heap_2"
+  },
+  {
+   "name": "sys_heap",
+   "v": "same",
+   "why": "sys_heap is Zephyr sys_heap without its project prefix",
+   "of": "Zephyr sys_heap"
+  }
+ ],
+ "applied": true
+}

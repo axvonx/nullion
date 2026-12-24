@@ -1,0 +1,578 @@
+{
+ "cid": "unix-daemon",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "macOS and Apple daemons",
+   "why": "The sources are FreeBSD directories, the Linux kernel and a short Wikipedia list, none of which index Apple's closed or separately released daemons.",
+   "answers": [
+    {
+     "name": "opendirectoryd",
+     "aliases": [
+      "Open Directory daemon"
+     ]
+    },
+    {
+     "name": "locationd",
+     "aliases": []
+    },
+    {
+     "name": "securityd",
+     "aliases": []
+    },
+    {
+     "name": "trustd",
+     "aliases": []
+    },
+    {
+     "name": "fseventsd",
+     "aliases": []
+    },
+    {
+     "name": "distnoted",
+     "aliases": []
+    },
+    {
+     "name": "nsurlsessiond",
+     "aliases": []
+    },
+    {
+     "name": "sharingd",
+     "aliases": []
+    },
+    {
+     "name": "cloudd",
+     "aliases": []
+    },
+    {
+     "name": "syspolicyd",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.manpagez.com/man/8/",
+     "path": "",
+     "why": "index of macOS section 8 man pages"
+    }
+   ]
+  },
+  {
+   "kind": "Third-party server daemons from ports and distro packages",
+   "why": "FreeBSD's base tree holds only bundled daemons, so separately packaged servers are absent unless Wikipedia's short list names them.",
+   "answers": [
+    {
+     "name": "slapd",
+     "aliases": [
+      "OpenLDAP"
+     ]
+    },
+    {
+     "name": "mongod",
+     "aliases": [
+      "MongoDB"
+     ]
+    },
+    {
+     "name": "clamd",
+     "aliases": [
+      "ClamAV"
+     ]
+    },
+    {
+     "name": "vsftpd",
+     "aliases": [
+      "Very Secure FTP Daemon"
+     ]
+    },
+    {
+     "name": "proftpd",
+     "aliases": [
+      "ProFTPD"
+     ]
+    },
+    {
+     "name": "dnsmasq",
+     "aliases": []
+    },
+    {
+     "name": "squid",
+     "aliases": [
+      "Squid proxy"
+     ]
+    },
+    {
+     "name": "fail2ban-server",
+     "aliases": [
+      "fail2ban"
+     ]
+    },
+    {
+     "name": "mosquitto",
+     "aliases": [
+      "Eclipse Mosquitto"
+     ]
+    },
+    {
+     "name": "collectd",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "SELinuxProject/refpolicy",
+     "path": "policy/modules/services",
+     "why": "roughly one policy module per packaged service"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Unix network-related software",
+     "path": "",
+     "why": "network servers and tools for Unix"
+    }
+   ]
+  },
+  {
+   "kind": "systemd component daemons",
+   "why": "The systemd tree is in the local corpora but the plan searches only the FreeBSD and kernel trees.",
+   "answers": [
+    {
+     "name": "systemd-logind",
+     "aliases": [
+      "logind"
+     ]
+    },
+    {
+     "name": "systemd-resolved",
+     "aliases": [
+      "resolved"
+     ]
+    },
+    {
+     "name": "systemd-networkd",
+     "aliases": [
+      "networkd"
+     ]
+    },
+    {
+     "name": "systemd-timesyncd",
+     "aliases": [
+      "timesyncd"
+     ]
+    },
+    {
+     "name": "systemd-machined",
+     "aliases": [
+      "machined"
+     ]
+    },
+    {
+     "name": "systemd-oomd",
+     "aliases": [
+      "oomd"
+     ]
+    },
+    {
+     "name": "systemd-homed",
+     "aliases": [
+      "homed"
+     ]
+    },
+    {
+     "name": "systemd-hostnamed",
+     "aliases": [
+      "hostnamed"
+     ]
+    },
+    {
+     "name": "systemd-localed",
+     "aliases": [
+      "localed"
+     ]
+    },
+    {
+     "name": "systemd-coredump",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/systemd/man",
+     "path": "",
+     "why": "one man page per systemd service"
+    },
+    {
+     "kind": "github",
+     "ref": "systemd/systemd",
+     "path": "units",
+     "why": "unit files for the shipped daemons"
+    }
+   ]
+  },
+  {
+   "kind": "Linux desktop, session and hardware-support daemons",
+   "why": "These come from freedesktop.org, GNOME and similar userland projects, which neither a BSD base system nor the kernel tree contains.",
+   "answers": [
+    {
+     "name": "udisksd",
+     "aliases": [
+      "udisks",
+      "udisks2"
+     ]
+    },
+    {
+     "name": "gnome-keyring-daemon",
+     "aliases": [
+      "gnome-keyring"
+     ]
+    },
+    {
+     "name": "colord",
+     "aliases": []
+    },
+    {
+     "name": "accounts-daemon",
+     "aliases": [
+      "AccountsService"
+     ]
+    },
+    {
+     "name": "packagekitd",
+     "aliases": [
+      "PackageKit"
+     ]
+    },
+    {
+     "name": "rtkit-daemon",
+     "aliases": [
+      "rtkit",
+      "RealtimeKit"
+     ]
+    },
+    {
+     "name": "fwupd",
+     "aliases": []
+    },
+    {
+     "name": "wireplumber",
+     "aliases": [
+      "WirePlumber"
+     ]
+    },
+    {
+     "name": "ModemManager",
+     "aliases": []
+    },
+    {
+     "name": "gdm",
+     "aliases": [
+      "GNOME Display Manager",
+      "gdm3"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Freedesktop.org",
+     "path": "",
+     "why": "freedesktop.org projects, many of them daemons"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:X display managers",
+     "path": "",
+     "why": "lists display manager daemons"
+    }
+   ]
+  },
+  {
+   "kind": "OpenBSD and NetBSD daemons",
+   "why": "Only FreeBSD's directories are listed, so daemons written for the sibling BSDs and never imported are missed.",
+   "answers": [
+    {
+     "name": "relayd",
+     "aliases": []
+    },
+    {
+     "name": "smtpd",
+     "aliases": [
+      "OpenSMTPD"
+     ]
+    },
+    {
+     "name": "bgpd",
+     "aliases": [
+      "OpenBGPD"
+     ]
+    },
+    {
+     "name": "ospfd",
+     "aliases": []
+    },
+    {
+     "name": "iked",
+     "aliases": [
+      "OpenIKED"
+     ]
+    },
+    {
+     "name": "sndiod",
+     "aliases": [
+      "sndio"
+     ]
+    },
+    {
+     "name": "slowcgi",
+     "aliases": []
+    },
+    {
+     "name": "vmd",
+     "aliases": []
+    },
+    {
+     "name": "sensorsd",
+     "aliases": []
+    },
+    {
+     "name": "npfd",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openbsd/src",
+     "path": "usr.sbin",
+     "why": "OpenBSD system daemons"
+    },
+    {
+     "kind": "github",
+     "ref": "openbsd/src",
+     "path": "sbin",
+     "why": "iked and other low-level daemons"
+    },
+    {
+     "kind": "github",
+     "ref": "NetBSD/src",
+     "path": "usr.sbin",
+     "why": "NetBSD system daemons"
+    }
+   ]
+  },
+  {
+   "kind": "Solaris and illumos daemons",
+   "why": "The System V line has its own service, zone and fault managers, and the local illumos tree is not among the searched trees.",
+   "answers": [
+    {
+     "name": "svc.startd",
+     "aliases": [
+      "startd"
+     ]
+    },
+    {
+     "name": "svc.configd",
+     "aliases": [
+      "configd"
+     ]
+    },
+    {
+     "name": "fmd",
+     "aliases": [
+      "fault manager daemon"
+     ]
+    },
+    {
+     "name": "zoneadmd",
+     "aliases": []
+    },
+    {
+     "name": "dlmgmtd",
+     "aliases": []
+    },
+    {
+     "name": "in.mpathd",
+     "aliases": [
+      "mpathd"
+     ]
+    },
+    {
+     "name": "picld",
+     "aliases": []
+    },
+    {
+     "name": "syseventd",
+     "aliases": []
+    },
+    {
+     "name": "ipmgmtd",
+     "aliases": []
+    },
+    {
+     "name": "nwamd",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/illumos-gate/usr/src/cmd",
+     "path": "",
+     "why": "source directories of illumos commands and daemons"
+    },
+    {
+     "kind": "github",
+     "ref": "illumos/illumos-gate",
+     "path": "usr/src/man/man8",
+     "why": "administration and daemon man pages"
+    }
+   ]
+  },
+  {
+   "kind": "Cloud-native, container and monitoring daemons",
+   "why": "They are recent, mostly Go or Rust projects released on GitHub, outside any OS base tree and newer than most of the Wikipedia list.",
+   "answers": [
+    {
+     "name": "kubelet",
+     "aliases": []
+    },
+    {
+     "name": "kube-proxy",
+     "aliases": []
+    },
+    {
+     "name": "etcd",
+     "aliases": []
+    },
+    {
+     "name": "crio",
+     "aliases": [
+      "CRI-O"
+     ]
+    },
+    {
+     "name": "flanneld",
+     "aliases": [
+      "flannel"
+     ]
+    },
+    {
+     "name": "prometheus",
+     "aliases": [
+      "Prometheus"
+     ]
+    },
+    {
+     "name": "node_exporter",
+     "aliases": [
+      "node exporter"
+     ]
+    },
+    {
+     "name": "envoy",
+     "aliases": [
+      "Envoy proxy"
+     ]
+    },
+    {
+     "name": "traefik",
+     "aliases": [
+      "Traefik"
+     ]
+    },
+    {
+     "name": "fluentd",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "cncf/landscape",
+     "path": "landscape.yml",
+     "why": "catalogue of cloud-native projects"
+    },
+    {
+     "kind": "url",
+     "ref": "https://kubernetes.io/docs/reference/command-line-tools-reference/",
+     "path": "",
+     "why": "lists the Kubernetes component daemons"
+    }
+   ]
+  },
+  {
+   "kind": "Android native daemons",
+   "why": "Android runs its own init-started userland on the Linux kernel, which neither the kernel tree nor desktop and BSD lists cover.",
+   "answers": [
+    {
+     "name": "zygote",
+     "aliases": [
+      "zygote64"
+     ]
+    },
+    {
+     "name": "adbd",
+     "aliases": [
+      "Android Debug Bridge daemon"
+     ]
+    },
+    {
+     "name": "vold",
+     "aliases": [
+      "volume daemon"
+     ]
+    },
+    {
+     "name": "netd",
+     "aliases": []
+    },
+    {
+     "name": "installd",
+     "aliases": []
+    },
+    {
+     "name": "lmkd",
+     "aliases": [
+      "low memory killer daemon"
+     ]
+    },
+    {
+     "name": "logd",
+     "aliases": []
+    },
+    {
+     "name": "surfaceflinger",
+     "aliases": [
+      "SurfaceFlinger"
+     ]
+    },
+    {
+     "name": "servicemanager",
+     "aliases": []
+    },
+    {
+     "name": "healthd",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "aosp-mirror/platform_system_core",
+     "path": "rootdir/init.rc",
+     "why": "starts the core Android daemons"
+    },
+    {
+     "kind": "url",
+     "ref": "https://android.googlesource.com/platform/system/sepolicy/+/refs/heads/main/private/file_contexts",
+     "path": "",
+     "why": "labels nearly every Android daemon binary"
+    }
+   ]
+  }
+ ]
+}

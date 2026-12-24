@@ -1,0 +1,635 @@
+{
+ "cid": "combinatorial-optimization-heuristic",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "metaphor-based swarm and nature-inspired metaheuristics (2000s onward)",
+   "why": "Wikipedia categories hold only methods with their own article, and jMetal's directory lists only multiobjective algorithms, so the large single-objective metaphor literature is missed.",
+   "answers": [
+    {
+     "name": "Grey wolf optimizer",
+     "aliases": [
+      "GWO",
+      "gray wolf optimizer",
+      "grey wolf optimization"
+     ]
+    },
+    {
+     "name": "Whale optimization algorithm",
+     "aliases": [
+      "WOA"
+     ]
+    },
+    {
+     "name": "Cuckoo search",
+     "aliases": [
+      "cuckoo search algorithm"
+     ]
+    },
+    {
+     "name": "Bat algorithm",
+     "aliases": [
+      "bat-inspired algorithm"
+     ]
+    },
+    {
+     "name": "Harmony search",
+     "aliases": [
+      "HS",
+      "harmony search algorithm"
+     ]
+    },
+    {
+     "name": "Gravitational search algorithm",
+     "aliases": [
+      "GSA"
+     ]
+    },
+    {
+     "name": "Imperialist competitive algorithm",
+     "aliases": [
+      "ICA"
+     ]
+    },
+    {
+     "name": "Teaching-learning-based optimization",
+     "aliases": [
+      "TLBO"
+     ]
+    },
+    {
+     "name": "Biogeography-based optimization",
+     "aliases": [
+      "BBO"
+     ]
+    },
+    {
+     "name": "Harris hawks optimization",
+     "aliases": [
+      "HHO"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_metaphor-based_metaheuristics",
+     "path": "",
+     "why": "article listing metaphor-based methods"
+    },
+    {
+     "kind": "github",
+     "ref": "thieu1995/mealpy",
+     "path": "README.md",
+     "why": "tables of implemented metaheuristics"
+    },
+    {
+     "kind": "github",
+     "ref": "fcampelo/EC-Bestiary",
+     "path": "README.md",
+     "why": "catalogue of metaphor-based methods"
+    }
+   ]
+  },
+  {
+   "kind": "vehicle routing and TSP construction and improvement heuristics",
+   "why": "These are named in operations research surveys and routing code, usually as sections of problem articles rather than as category members.",
+   "answers": [
+    {
+     "name": "Sweep algorithm",
+     "aliases": [
+      "sweep heuristic",
+      "Gillett-Miller sweep"
+     ]
+    },
+    {
+     "name": "Farthest insertion",
+     "aliases": [
+      "farthest insertion heuristic"
+     ]
+    },
+    {
+     "name": "Nearest insertion",
+     "aliases": [
+      "nearest insertion heuristic"
+     ]
+    },
+    {
+     "name": "3-opt",
+     "aliases": [
+      "three-opt"
+     ]
+    },
+    {
+     "name": "2-opt*",
+     "aliases": [
+      "2-opt star"
+     ]
+    },
+    {
+     "name": "CROSS-exchange",
+     "aliases": [
+      "cross exchange"
+     ]
+    },
+    {
+     "name": "Fisher-Jaikumar algorithm",
+     "aliases": [
+      "generalized assignment heuristic",
+      "Fisher and Jaikumar"
+     ]
+    },
+    {
+     "name": "Petal algorithm",
+     "aliases": [
+      "petal heuristic"
+     ]
+    },
+    {
+     "name": "Route-first cluster-second",
+     "aliases": [
+      "route first, cluster second"
+     ]
+    },
+    {
+     "name": "Space-filling curve heuristic",
+     "aliases": [
+      "spacefilling curve heuristic"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "yorak/VeRyPy",
+     "path": "README.md",
+     "why": "library of classical CVRP heuristics"
+    },
+    {
+     "kind": "url",
+     "ref": "https://developers.google.com/optimization/routing/routing_options",
+     "path": "",
+     "why": "lists first-solution and local search strategies"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Travelling_salesman_problem",
+     "path": "",
+     "why": "heuristics section"
+    }
+   ]
+  },
+  {
+   "kind": "scheduling heuristics and dispatching rules",
+   "why": "Production scheduling rules sit under scheduling topics and manufacturing texts, not under the optimization or heuristic categories harvested.",
+   "answers": [
+    {
+     "name": "NEH heuristic",
+     "aliases": [
+      "NEH",
+      "Nawaz-Enscore-Ham"
+     ]
+    },
+    {
+     "name": "Shifting bottleneck heuristic",
+     "aliases": [
+      "shifting bottleneck procedure"
+     ]
+    },
+    {
+     "name": "Campbell-Dudek-Smith heuristic",
+     "aliases": [
+      "CDS",
+      "CDS heuristic"
+     ]
+    },
+    {
+     "name": "Palmer's heuristic",
+     "aliases": [
+      "Palmer slope index",
+      "slope index"
+     ]
+    },
+    {
+     "name": "Apparent tardiness cost",
+     "aliases": [
+      "ATC",
+      "ATC rule"
+     ]
+    },
+    {
+     "name": "Shortest processing time",
+     "aliases": [
+      "SPT",
+      "SPT rule"
+     ]
+    },
+    {
+     "name": "Earliest due date",
+     "aliases": [
+      "EDD",
+      "EDD rule"
+     ]
+    },
+    {
+     "name": "Most work remaining",
+     "aliases": [
+      "MWKR",
+      "MWR"
+     ]
+    },
+    {
+     "name": "Critical ratio",
+     "aliases": [
+      "critical ratio rule"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Pabloo22/job_shop_lib",
+     "path": "job_shop_lib/dispatching/rules",
+     "why": "job shop dispatching rules in code"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Flow-shop_scheduling",
+     "path": "",
+     "why": "names flow shop heuristics"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Shifting_bottleneck_heuristic",
+     "path": "",
+     "why": "job shop heuristic article"
+    }
+   ]
+  },
+  {
+   "kind": "MIP primal heuristics",
+   "why": "They are named in integer programming papers and solver source files, which none of the sources cover.",
+   "answers": [
+    {
+     "name": "Feasibility pump",
+     "aliases": [
+      "feaspump"
+     ]
+    },
+    {
+     "name": "Relaxation induced neighborhood search",
+     "aliases": [
+      "RINS"
+     ]
+    },
+    {
+     "name": "Relaxation enforced neighborhood search",
+     "aliases": [
+      "RENS"
+     ]
+    },
+    {
+     "name": "Distance induced neighborhood search",
+     "aliases": [
+      "DINS"
+     ]
+    },
+    {
+     "name": "Local branching",
+     "aliases": [
+      "local branching heuristic"
+     ]
+    },
+    {
+     "name": "Proximity search",
+     "aliases": [
+      "proximity heuristic"
+     ]
+    },
+    {
+     "name": "Shift-and-propagate",
+     "aliases": [
+      "shift and propagate"
+     ]
+    },
+    {
+     "name": "Guided diving",
+     "aliases": [
+      "guided dive"
+     ]
+    },
+    {
+     "name": "Coefficient diving",
+     "aliases": [
+      "coef diving"
+     ]
+    },
+    {
+     "name": "Feasibility jump",
+     "aliases": [
+      "FJ"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "scipopt/scip",
+     "path": "src/scip",
+     "why": "one heur_*.c file per primal heuristic"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.scipopt.org/doc/html/group__PRIMALHEURISTICS.php",
+     "path": "",
+     "why": "documented list of primal heuristics"
+    }
+   ]
+  },
+  {
+   "kind": "stochastic local search for SAT and constraint satisfaction",
+   "why": "These belong to the satisfiability and AI literature, and most variants are named only in solver code and papers.",
+   "answers": [
+    {
+     "name": "WalkSAT",
+     "aliases": [
+      "Walk-SAT"
+     ]
+    },
+    {
+     "name": "GSAT",
+     "aliases": [
+      "greedy SAT"
+     ]
+    },
+    {
+     "name": "Min-conflicts algorithm",
+     "aliases": [
+      "min-conflicts",
+      "min-conflicts heuristic"
+     ]
+    },
+    {
+     "name": "Novelty+",
+     "aliases": [
+      "Novelty plus"
+     ]
+    },
+    {
+     "name": "Adaptive Novelty+",
+     "aliases": [
+      "AdaptNovelty+"
+     ]
+    },
+    {
+     "name": "Scaling and probabilistic smoothing",
+     "aliases": [
+      "SAPS"
+     ]
+    },
+    {
+     "name": "Pure additive weighting scheme",
+     "aliases": [
+      "PAWS"
+     ]
+    },
+    {
+     "name": "probSAT",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "dtompkins/ubcsat",
+     "path": "src",
+     "why": "implements many SAT local search algorithms"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/WalkSAT",
+     "path": "",
+     "why": "covers WalkSAT and GSAT"
+    }
+   ]
+  },
+  {
+   "kind": "graph colouring and partitioning heuristics",
+   "why": "They are filed under graph theory topics or named only in graph library code, outside the harvested categories.",
+   "answers": [
+    {
+     "name": "DSatur",
+     "aliases": [
+      "degree of saturation",
+      "saturation largest first"
+     ]
+    },
+    {
+     "name": "Recursive largest first",
+     "aliases": [
+      "RLF",
+      "recursive largest first algorithm"
+     ]
+    },
+    {
+     "name": "Welsh-Powell algorithm",
+     "aliases": [
+      "Welsh-Powell",
+      "largest first"
+     ]
+    },
+    {
+     "name": "TabuCol",
+     "aliases": [
+      "Tabucol"
+     ]
+    },
+    {
+     "name": "PartialCol",
+     "aliases": [
+      "PartialCol algorithm"
+     ]
+    },
+    {
+     "name": "Smallest last",
+     "aliases": [
+      "smallest-last ordering"
+     ]
+    },
+    {
+     "name": "Fiduccia-Mattheyses algorithm",
+     "aliases": [
+      "FM algorithm",
+      "Fiduccia-Mattheyses"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "networkx/networkx",
+     "path": "networkx/algorithms/coloring/greedy_coloring.py",
+     "why": "named greedy colouring strategies"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Graph coloring",
+     "path": "",
+     "why": "includes colouring algorithm articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Graph_partition",
+     "path": "",
+     "why": "names partitioning heuristics"
+    }
+   ]
+  },
+  {
+   "kind": "bin packing and rectangle packing heuristics",
+   "why": "Packing rules are named in packing surveys and texture-atlas code, while the sources list general methods and problem articles.",
+   "answers": [
+    {
+     "name": "Best-fit decreasing",
+     "aliases": [
+      "BFD",
+      "best fit decreasing"
+     ]
+    },
+    {
+     "name": "Worst-fit",
+     "aliases": [
+      "worst fit",
+      "WF"
+     ]
+    },
+    {
+     "name": "Bottom-left heuristic",
+     "aliases": [
+      "bottom-left",
+      "BL heuristic"
+     ]
+    },
+    {
+     "name": "Bottom-left-fill",
+     "aliases": [
+      "BLF",
+      "bottom-left fill"
+     ]
+    },
+    {
+     "name": "Maximal rectangles",
+     "aliases": [
+      "MaxRects",
+      "max rects"
+     ]
+    },
+    {
+     "name": "Skyline algorithm",
+     "aliases": [
+      "skyline packing",
+      "skyline bottom-left"
+     ]
+    },
+    {
+     "name": "Guillotine algorithm",
+     "aliases": [
+      "guillotine packing"
+     ]
+    },
+    {
+     "name": "Next-fit decreasing height",
+     "aliases": [
+      "NFDH"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "juj/RectangleBinPack",
+     "path": "",
+     "why": "MaxRects, skyline, guillotine and shelf packers"
+    },
+    {
+     "kind": "github",
+     "ref": "secnot/rectpack",
+     "path": "README.md",
+     "why": "lists packing algorithms and variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Bin_packing_problem",
+     "path": "",
+     "why": "lists online and offline packing heuristics"
+    }
+   ]
+  },
+  {
+   "kind": "estimation of distribution algorithms",
+   "why": "Wikipedia treats most of these as entries inside one article, and jMetal's multiobjective listing does not cover the classic single-objective ones.",
+   "answers": [
+    {
+     "name": "Population-based incremental learning",
+     "aliases": [
+      "PBIL"
+     ]
+    },
+    {
+     "name": "Univariate marginal distribution algorithm",
+     "aliases": [
+      "UMDA"
+     ]
+    },
+    {
+     "name": "Compact genetic algorithm",
+     "aliases": [
+      "cGA",
+      "compact GA"
+     ]
+    },
+    {
+     "name": "Extended compact genetic algorithm",
+     "aliases": [
+      "ECGA",
+      "extended compact GA"
+     ]
+    },
+    {
+     "name": "Bayesian optimization algorithm",
+     "aliases": [
+      "BOA"
+     ]
+    },
+    {
+     "name": "Hierarchical Bayesian optimization algorithm",
+     "aliases": [
+      "hBOA",
+      "hierarchical BOA"
+     ]
+    },
+    {
+     "name": "Mutual information maximizing input clustering",
+     "aliases": [
+      "MIMIC"
+     ]
+    },
+    {
+     "name": "Linkage tree genetic algorithm",
+     "aliases": [
+      "LTGA"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Estimation_of_distribution_algorithm",
+     "path": "",
+     "why": "lists EDAs by model type"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "since": "dfcdb507",
+ "new": 36,
+ "flags": [
+  {
+   "name": "DEC Multinational Character Set",
+   "v": "same",
+   "why": "Full name of DEC MCS",
+   "of": "DEC MCS"
+  },
+  {
+   "name": "Greek (ISO 8859-7)",
+   "v": "same",
+   "why": "Same standard, with a descriptive label added",
+   "of": "ISO 8859-7"
+  },
+  {
+   "name": "Six-bit Transcode",
+   "v": "same",
+   "why": "IBM's six-bit Transcode under another name",
+   "of": "IBM Transcode"
+  },
+  {
+   "name": "INIS 7-bit",
+   "v": "same",
+   "why": "INIS is the 7-bit set",
+   "of": "INIS"
+  }
+ ],
+ "applied": true
+}

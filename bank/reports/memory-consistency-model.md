@@ -212,3 +212,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/memory-consistency-model.md: 4.
 - Left for you in the Inbox: 4 (4 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 19:15 UTC (Sonnet; its 4 unsure to Opus, which answered 4; precision check 9/10; flagged (stayed in the Inbox): Delta consistency (Wikipedia lists it under consistency models, but it is a replicated-service/distributed-systems time-bounded consistency level (eventual consistency variant), out of scope per spec's replicated-database consistency levels.))
+
+- Accepted into their suggested tiers as (auto), no source names them (27): Flowing model, .NET memory model, Chapel memory consistency model, DRFx, Dag consistency, GAM, IBM 370 memory model, Kotlin memory model, MIPS memory model, MPI RMA memory model, Metal memory model, Modular relaxed dependencies, ORC11, OpenSHMEM memory model, PA-RISC memory model, PLpc, POP model, Pomsets with preconditions, Promising 2.0, Promising-ARM, SYCL memory model, Strong release-acquire, Titanium memory model, WeakestMO, WebGPU memory model, Local DRF, view-based consistency.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/memory-consistency-model.md: 1.
+- Left for you in the Inbox: 4 (4 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -1,0 +1,694 @@
+{
+ "cid": "tech-conference",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Language, framework and web developer community conferences",
+   "why": "dblp lists only academic venues and Wikipedia categories cover only the few developer events with their own article, so most community-run language and web conferences are absent.",
+   "answers": [
+    {
+     "name": "RailsConf",
+     "aliases": [
+      "Rails Conf"
+     ]
+    },
+    {
+     "name": "RubyKaigi",
+     "aliases": [
+      "Ruby Kaigi"
+     ]
+    },
+    {
+     "name": "DjangoCon",
+     "aliases": [
+      "DjangoCon US",
+      "DjangoCon Europe"
+     ]
+    },
+    {
+     "name": "ElixirConf",
+     "aliases": [
+      "Elixir Conf"
+     ]
+    },
+    {
+     "name": "CppCon",
+     "aliases": [
+      "C++ Con",
+      "Cpp Con"
+     ]
+    },
+    {
+     "name": "React Conf",
+     "aliases": [
+      "ReactConf"
+     ]
+    },
+    {
+     "name": "Laracon",
+     "aliases": [
+      "Laracon US",
+      "Laracon EU"
+     ]
+    },
+    {
+     "name": "Clojure/conj",
+     "aliases": [
+      "Clojure Conj"
+     ]
+    },
+    {
+     "name": "CSSconf",
+     "aliases": [
+      "CSS Conf"
+     ]
+    },
+    {
+     "name": "Devoxx",
+     "aliases": [
+      "Devoxx Belgium",
+      "JavaPolis"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "tech-conferences/conference-data",
+     "path": "conferences",
+     "why": "per-year, per-topic JSON of developer conferences"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Programming language conferences",
+     "path": "",
+     "why": "language conferences with articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://confs.tech/",
+     "path": "",
+     "why": "searchable list of developer conferences"
+    }
+   ]
+  },
+  {
+   "kind": "Vendor user and platform conferences",
+   "why": "No planned category targets company-run events, and these usually appear only inside the vendor's own article.",
+   "answers": [
+    {
+     "name": "Google Cloud Next",
+     "aliases": [
+      "Cloud Next"
+     ]
+    },
+    {
+     "name": "Microsoft Ignite",
+     "aliases": [
+      "Ignite",
+      "TechEd"
+     ]
+    },
+    {
+     "name": "VMworld",
+     "aliases": [
+      "VMware Explore"
+     ]
+    },
+    {
+     "name": "Snowflake Summit",
+     "aliases": [
+      "Snowflake Data Cloud Summit"
+     ]
+    },
+    {
+     "name": "SAP Sapphire",
+     "aliases": [
+      "SAPPHIRE NOW",
+      "Sapphire"
+     ]
+    },
+    {
+     "name": "Adobe MAX",
+     "aliases": [
+      "MAX"
+     ]
+    },
+    {
+     "name": "GitHub Universe",
+     "aliases": [
+      "Universe"
+     ]
+    },
+    {
+     "name": "HashiConf",
+     "aliases": [
+      "HashiCorp Conference"
+     ]
+    },
+    {
+     "name": "Red Hat Summit",
+     "aliases": []
+    },
+    {
+     "name": "Splunk .conf",
+     "aliases": [
+      ".conf",
+      "Splunk conf"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Technology conferences",
+     "path": "",
+     "why": "broad category including vendor events"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Microsoft conferences",
+     "path": "",
+     "why": "Microsoft event series"
+    },
+    {
+     "kind": "github",
+     "ref": "tech-conferences/conference-data",
+     "path": "conferences",
+     "why": "includes many vendor developer events"
+    }
+   ]
+  },
+  {
+   "kind": "Regional and smaller security conferences",
+   "why": "The hacker conventions category holds only events notable enough for an article, and dblp covers only academic security venues.",
+   "answers": [
+    {
+     "name": "BSides",
+     "aliases": [
+      "Security BSides",
+      "BSidesLV",
+      "BSides Las Vegas"
+     ]
+    },
+    {
+     "name": "Nullcon",
+     "aliases": [
+      "nullcon Goa"
+     ]
+    },
+    {
+     "name": "Ekoparty",
+     "aliases": [
+      "Ekoparty Security Conference"
+     ]
+    },
+    {
+     "name": "OffensiveCon",
+     "aliases": [
+      "Offensive Con"
+     ]
+    },
+    {
+     "name": "REcon",
+     "aliases": [
+      "Recon Montreal"
+     ]
+    },
+    {
+     "name": "Hexacon",
+     "aliases": []
+    },
+    {
+     "name": "TROOPERS",
+     "aliases": [
+      "Troopers Conference"
+     ]
+    },
+    {
+     "name": "Hack.lu",
+     "aliases": [
+      "hacklu"
+     ]
+    },
+    {
+     "name": "Wild West Hackin' Fest",
+     "aliases": [
+      "WWHF",
+      "Wild West Hacking Fest"
+     ]
+    },
+    {
+     "name": "NorthSec",
+     "aliases": [
+      "NSEC"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://infocon.org/cons/",
+     "path": "",
+     "why": "archive directory with one folder per hacker con"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Computer_security_conference",
+     "path": "",
+     "why": "prose list of security conferences"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer security conferences",
+     "path": "",
+     "why": "security events beyond hacker conventions"
+    }
+   ]
+  },
+  {
+   "kind": "DevOps, cloud, data and practitioner conferences",
+   "why": "These industry events are neither academic, Linux-specific nor trade shows, so they fall between every category in the plan.",
+   "answers": [
+    {
+     "name": "SREcon",
+     "aliases": [
+      "SRE Con"
+     ]
+    },
+    {
+     "name": "Velocity",
+     "aliases": [
+      "O'Reilly Velocity",
+      "Velocity Conference"
+     ]
+    },
+    {
+     "name": "Strata Data Conference",
+     "aliases": [
+      "Strata",
+      "Strata + Hadoop World"
+     ]
+    },
+    {
+     "name": "GOTO",
+     "aliases": [
+      "GOTO Conference",
+      "GOTO Copenhagen",
+      "JAOO"
+     ]
+    },
+    {
+     "name": "NDC",
+     "aliases": [
+      "NDC Oslo",
+      "Norwegian Developers Conference"
+     ]
+    },
+    {
+     "name": "Monitorama",
+     "aliases": []
+    },
+    {
+     "name": "Kafka Summit",
+     "aliases": []
+    },
+    {
+     "name": "PyData",
+     "aliases": [
+      "PyData Global"
+     ]
+    },
+    {
+     "name": "DevOps Enterprise Summit",
+     "aliases": [
+      "DOES",
+      "Enterprise Technology Leadership Summit"
+     ]
+    },
+    {
+     "name": "ServerlessConf",
+     "aliases": [
+      "Serverlessconf"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "tech-conferences/conference-data",
+     "path": "conferences",
+     "why": "has devops, data and general topic files"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.usenix.org/conferences/byname",
+     "path": "",
+     "why": "USENIX series by name, including SREcon"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.infoq.com/conferences/",
+     "path": "",
+     "why": "practitioner conference coverage"
+    }
+   ]
+  },
+  {
+   "kind": "Startup, business-tech and regional technology expos",
+   "why": "The trade-show categories are narrowly computer, game or Las Vegas based, missing startup summits and expos in Europe, Asia and the Middle East.",
+   "answers": [
+    {
+     "name": "Web Summit",
+     "aliases": [
+      "Dublin Web Summit"
+     ]
+    },
+    {
+     "name": "Slush",
+     "aliases": [
+      "Slush Helsinki"
+     ]
+    },
+    {
+     "name": "VivaTech",
+     "aliases": [
+      "Viva Technology"
+     ]
+    },
+    {
+     "name": "GITEX",
+     "aliases": [
+      "GITEX Global",
+      "Gulf Information Technology Exhibition"
+     ]
+    },
+    {
+     "name": "TechCrunch Disrupt",
+     "aliases": [
+      "Disrupt"
+     ]
+    },
+    {
+     "name": "LEAP",
+     "aliases": [
+      "LEAP Riyadh"
+     ]
+    },
+    {
+     "name": "CEATEC",
+     "aliases": [
+      "CEATEC Japan"
+     ]
+    },
+    {
+     "name": "Collision",
+     "aliases": [
+      "Collision Conference",
+      "Web Summit Vancouver"
+     ]
+    },
+    {
+     "name": "The Next Web Conference",
+     "aliases": [
+      "TNW Conference",
+      "TNW"
+     ]
+    },
+    {
+     "name": "Bengaluru Tech Summit",
+     "aliases": [
+      "Bangalore Tech Summit"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Technology conferences",
+     "path": "",
+     "why": "startup and general technology summits"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Information technology trade shows",
+     "path": "",
+     "why": "international IT expos"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Consumer electronics trade shows",
+     "path": "",
+     "why": "regional electronics shows"
+    }
+   ]
+  },
+  {
+   "kind": "Retrocomputing festivals and demoparties",
+   "why": "These hobbyist gatherings sit under demoscene and retrocomputing headings, not the computer, Linux or hacker conference categories used.",
+   "answers": [
+    {
+     "name": "Vintage Computer Festival",
+     "aliases": [
+      "VCF",
+      "VCF East",
+      "VCF West"
+     ]
+    },
+    {
+     "name": "KansasFest",
+     "aliases": [
+      "KFest"
+     ]
+    },
+    {
+     "name": "Assembly",
+     "aliases": [
+      "Assembly Summer",
+      "ASM"
+     ]
+    },
+    {
+     "name": "Revision",
+     "aliases": [
+      "Revision demoparty"
+     ]
+    },
+    {
+     "name": "Breakpoint",
+     "aliases": [
+      "Breakpoint demoparty"
+     ]
+    },
+    {
+     "name": "The Gathering",
+     "aliases": [
+      "TG"
+     ]
+    },
+    {
+     "name": "The Party",
+     "aliases": [
+      "The Party demoparty"
+     ]
+    },
+    {
+     "name": "Evoke",
+     "aliases": [
+      "Evoke demoparty"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Demo parties",
+     "path": "",
+     "why": "demoparty series"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.demoparty.net/",
+     "path": "",
+     "why": "demoparty directory"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.pouet.net/parties.php",
+     "path": "",
+     "why": "party index by name"
+    }
+   ]
+  },
+  {
+   "kind": "Open-source project and BSD conferences",
+   "why": "The Linux and free-software categories list only projects' events with articles, and kernel source trees mention few conferences by name.",
+   "answers": [
+    {
+     "name": "BSDCan",
+     "aliases": [
+      "BSD Can"
+     ]
+    },
+    {
+     "name": "EuroBSDCon",
+     "aliases": [
+      "EuroBSD Con"
+     ]
+    },
+    {
+     "name": "AsiaBSDCon",
+     "aliases": [
+      "Asia BSD Con"
+     ]
+    },
+    {
+     "name": "PGConf",
+     "aliases": [
+      "PGConf.EU",
+      "PGConf NYC",
+      "PostgreSQL Conference"
+     ]
+    },
+    {
+     "name": "NixCon",
+     "aliases": [
+      "Nix Con"
+     ]
+    },
+    {
+     "name": "Linux Plumbers Conference",
+     "aliases": [
+      "LPC",
+      "Linux Plumbers"
+     ]
+    },
+    {
+     "name": "All Systems Go!",
+     "aliases": [
+      "All Systems Go",
+      "systemd.conf"
+     ]
+    },
+    {
+     "name": "Blender Conference",
+     "aliases": [
+      "BCON"
+     ]
+    },
+    {
+     "name": "DrupalCon",
+     "aliases": [
+      "Drupal Con"
+     ]
+    },
+    {
+     "name": "WordCamp",
+     "aliases": [
+      "WordCamp US",
+      "WordCamp Europe"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://lwn.net/Calendar/",
+     "path": "",
+     "why": "community calendar of free-software events"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.freebsd.org/events/",
+     "path": "",
+     "why": "BSD conference listings"
+    },
+    {
+     "kind": "url",
+     "ref": "https://lwn.net/Archives/ConferenceByYear/",
+     "path": "",
+     "why": "conference coverage index by event"
+    }
+   ]
+  },
+  {
+   "kind": "Recent AI industry and practitioner events",
+   "why": "The AI category and dblp are dominated by peer-reviewed venues and lag behind industry events launched in recent years.",
+   "answers": [
+    {
+     "name": "AI Engineer World's Fair",
+     "aliases": [
+      "AI Engineer Summit",
+      "AI Engineer"
+     ]
+    },
+    {
+     "name": "OpenAI DevDay",
+     "aliases": [
+      "DevDay"
+     ]
+    },
+    {
+     "name": "Data + AI Summit",
+     "aliases": [
+      "Databricks Data + AI Summit",
+      "Spark Summit",
+      "Spark + AI Summit"
+     ]
+    },
+    {
+     "name": "Ai4",
+     "aliases": [
+      "Ai4 Conference"
+     ]
+    },
+    {
+     "name": "World Artificial Intelligence Conference",
+     "aliases": [
+      "WAIC"
+     ]
+    },
+    {
+     "name": "ODSC",
+     "aliases": [
+      "Open Data Science Conference"
+     ]
+    },
+    {
+     "name": "PyTorch Conference",
+     "aliases": [
+      "PyTorch Conf"
+     ]
+    },
+    {
+     "name": "The AI Summit",
+     "aliases": [
+      "AI Summit London",
+      "AI Summit New York"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "tech-conferences/conference-data",
+     "path": "conferences",
+     "why": "recent years include data and AI events"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.ai.engineer/",
+     "path": "",
+     "why": "AI Engineer event series"
+    },
+    {
+     "kind": "url",
+     "ref": "https://events.linuxfoundation.org/",
+     "path": "",
+     "why": "lists PyTorch Conference and other AI events"
+    }
+   ]
+  }
+ ]
+}

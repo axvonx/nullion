@@ -1,0 +1,23 @@
+--- opus call, 45s, exit 0, prompt 9002 chars, stdout 7811 chars
+oud Flow", "aliases": ["Yunxiao Flow", "Apsara DevOps Flow"]},
+{"name": "CODING CI", "aliases": ["Tencent CODING", "CODING Continuous Integration"]},
+{"name": "Gitee Go", "aliases": ["GiteeGo"]},
+{"name": "Huawei CodeArts Build", "aliases": ["CodeArts Build", "CloudBuild"]},
+{"name": "flow.ci", "aliases": ["flowci", "flow-platform-x"]}],
+"sources": [
+{"kind": "github", "ref": "cncf/landscape", "path": "landscape.yml", "why": "CI and CD category includes Chinese vendors"},
+{"kind": "github", "ref": "TencentBlueKing/bk-ci", "path": "README.md", "why": "confirms BK-CI only"}]},
+{"kind": "Nix, Guix and language-ecosystem CI", "why": "They serve one package ecosystem and are listed only in that community's own pages.", "answers": [
+{"name": "Hercules CI", "aliases": ["hercules-ci"]},
+{"name": "Garnix", "aliases": ["garnix CI"]},
+{"name": "Cuirass", "aliases": ["GNU Guix Cuirass", "Guix Cuirass"]},
+{"name": "OfBorg", "aliases": ["ofborg"]},
+{"name": "buildbot-nix", "aliases": ["Buildbot Nix"]},
+{"name": "OCaml-CI", "aliases": ["ocaml-ci"]},
+{"name": "debci", "aliases": ["Debian CI", "ci.debian.net"]}],
+"sources": [
+{"kind": "github", "ref": "nix-community/awesome-nix", "path": "README.md", "why": "lists Nix CI tools"},
+{"kind": "url", "ref": "https://wiki.nixos.org/wiki/Continuous_Integration", "path": "", "why": "Nix wiki page on CI options"},
+{"kind": "url", "ref": "https://guix.gnu.org/manual/en/html_node/Continuous-Integration.html", "path": "", "why": "documents Cuirass"}]}
+]}
+stderr: usage: 6529 in, 5771 out

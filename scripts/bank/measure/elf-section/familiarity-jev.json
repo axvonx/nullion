@@ -290,5 +290,593 @@
  ".deplibs": {
   "score": 1.05,
   "confidence": 0.64
+ },
+ ".data1": {
+  "score": 1.32,
+  "confidence": 0.63
+ },
+ ".gptab": {
+  "score": 1.0,
+  "confidence": 0.64
+ },
+ ".lbss": {
+  "score": 1.52,
+  "confidence": 0.46
+ },
+ ".ldata": {
+  "score": 1.39,
+  "confidence": 0.62
+ },
+ ".line": {
+  "score": 1.14,
+  "confidence": 0.69
+ },
+ ".lit8": {
+  "score": 0.81,
+  "confidence": 0.68
+ },
+ ".lrodata": {
+  "score": 1.19,
+  "confidence": 0.68
+ },
+ ".rodata1": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ ".sbss": {
+  "score": 2.07,
+  "confidence": 0.64
+ },
+ ".sdata": {
+  "score": 2.21,
+  "confidence": 0.61
+ },
+ ".symtab_shndx": {
+  "score": 0.66,
+  "confidence": 0.67
+ },
+ ".SUNW_bss": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ ".SUNW_capchain": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ ".SUNW_capinfo": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ ".SUNW_dynsymnsort": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ ".SUNW_dynsymsort": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ ".SUNW_dyntlssort": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ ".SUNW_symtabnsort": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ ".SUNW_symtabsort": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ ".SUNW_symtlssort": {
+  "score": 0.18,
+  "confidence": 0.9
+ },
+ "SUNW_heap": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "SUNW_phname": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "SUNW_reloc": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "SUNW_version": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ ".gnu.conflict": {
+  "score": 0.62,
+  "confidence": 0.71
+ },
+ ".note": {
+  "score": 2.27,
+  "confidence": 0.62
+ },
+ ".debug": {
+  "score": 2.61,
+  "confidence": 0.62
+ },
+ ".preinit_array": {
+  "score": 1.13,
+  "confidence": 0.7
+ },
+ ".ARM.exidx": {
+  "score": 0.87,
+  "confidence": 0.7
+ },
+ ".ARM.extab": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ ".data.rel.ro": {
+  "score": 1.54,
+  "confidence": 0.61
+ },
+ ".debug_loc": {
+  "score": 0.94,
+  "confidence": 0.71
+ },
+ ".debug_macro": {
+  "score": 0.71,
+  "confidence": 0.71
+ },
+ ".group": {
+  "score": 1.32,
+  "confidence": 0.66
+ },
+ ".plt.sec": {
+  "score": 0.91,
+  "confidence": 0.68
+ },
+ ".rel.text": {
+  "score": 1.97,
+  "confidence": 0.46
+ },
+ ".rela.data": {
+  "score": 1.64,
+  "confidence": 0.58
+ },
+ ".text.startup": {
+  "score": 1.21,
+  "confidence": 0.65
+ },
+ ".gnu.version_d": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ ".MIPS.abiflags": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ ".debug_gdb_scripts": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ ".eeprom": {
+  "score": 0.82,
+  "confidence": 0.6
+ },
+ ".isr_vector": {
+  "score": 2.02,
+  "confidence": 0.45
+ },
+ ".maps": {
+  "score": 1.6,
+  "confidence": 0.48
+ },
+ ".noinit": {
+  "score": 1.33,
+  "confidence": 0.65
+ },
+ ".text.hot": {
+  "score": 0.99,
+  "confidence": 0.68
+ },
+ ".toc": {
+  "score": 0.95,
+  "confidence": 0.69
+ },
+ ".SUNW_ancillary": {
+  "score": 0.35,
+  "confidence": 0.83
+ },
+ ".SUNW_cap": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ ".SUNW_symsort": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ ".SUNW_syminfo": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ ".SUNW_ctf": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ ".SUNW_ldynsym": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ ".SUNW_move": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "SUNW_ancillary_strtab": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ ".altinstr_replacement": {
+  "score": 0.51,
+  "confidence": 0.75
+ },
+ ".altinstructions": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ ".debug_line_str": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ ".debug_loclists": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ ".debug_pubnames": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ ".debug_rnglists": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ ".debug_str_offsets": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ ".debug_types": {
+  "score": 0.94,
+  "confidence": 0.72
+ },
+ ".exit.text": {
+  "score": 0.92,
+  "confidence": 0.55
+ },
+ ".gdb_index": {
+  "score": 0.76,
+  "confidence": 0.71
+ },
+ ".gnu.attributes": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ ".gnu.warning": {
+  "score": 0.5,
+  "confidence": 0.77
+ },
+ ".head.text": {
+  "score": 1.58,
+  "confidence": 0.18
+ },
+ ".igot.plt": {
+  "score": 1.24,
+  "confidence": 0.62
+ },
+ ".iplt": {
+  "score": 1.54,
+  "confidence": 0.6
+ },
+ ".llvm_addrsig": {
+  "score": 0.27,
+  "confidence": 0.87
+ },
+ ".orc_unwind": {
+  "score": 0.82,
+  "confidence": 0.58
+ },
+ ".rela.eh_frame": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ ".riscv.attributes": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ ".stabstr": {
+  "score": 0.64,
+  "confidence": 0.69
+ },
+ ".text.unlikely": {
+  "score": 1.05,
+  "confidence": 0.67
+ },
+ ".AMDGPU.config": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ ".BTF.ext": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ ".IA_64.unwind": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ ".MIPS.options": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ ".data.rel.ro.local": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ ".gnu.build.attributes": {
+  "score": 0.54,
+  "confidence": 0.75
+ },
+ ".gnu_debugdata": {
+  "score": 0.91,
+  "confidence": 0.7
+ },
+ ".go.buildinfo": {
+  "score": 0.91,
+  "confidence": 0.55
+ },
+ ".gopclntab": {
+  "score": 0.97,
+  "confidence": 0.64
+ },
+ ".note.android.ident": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ ".note.gnu.gold-version": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ ".note.go.buildid": {
+  "score": 0.9,
+  "confidence": 0.68
+ },
+ ".note.netbsd.ident": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ ".note.openbsd.ident": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ ".opd": {
+  "score": 0.85,
+  "confidence": 0.69
+ },
+ ".progmem.data": {
+  "score": 0.69,
+  "confidence": 0.68
+ },
+ ".sframe": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ ".vectors": {
+  "score": 1.89,
+  "confidence": 0.45
+ },
+ "__libc_atexit": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "kprobe": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "license": {
+  "score": 1.46,
+  "confidence": 0.54
+ },
+ "tracepoint": {
+  "score": 0.8,
+  "confidence": 0.6
+ },
+ "xdp": {
+  "score": 0.49,
+  "confidence": 0.78
+ },
+ ".conflict": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ ".gnu.liblist": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ ".jcr": {
+  "score": 0.77,
+  "confidence": 0.65
+ },
+ ".note.package": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ ".smp_locks": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ ".stack": {
+  "score": 2.81,
+  "confidence": 0.59
+ },
+ ".static_call_sites": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ ".tdata1": {
+  "score": 0.94,
+  "confidence": 0.7
+ },
+ "__bug_table": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "__kcrctab": {
+  "score": 0.7,
+  "confidence": 0.64
+ },
+ "__ksymtab_gpl": {
+  "score": 1.13,
+  "confidence": 0.64
+ },
+ "__mcount_loc": {
+  "score": 0.53,
+  "confidence": 0.73
+ },
+ "__versions": {
+  "score": 1.21,
+  "confidence": 0.64
+ },
+ ".PPC.EMB.apuinfo": {
+  "score": 0.07,
+  "confidence": 0.98
+ },
+ ".SUNW_signature": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ ".ccmram": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ ".dram0.data": {
+  "score": 0.65,
+  "confidence": 0.69
+ },
+ ".flash.rodata": {
+  "score": 1.13,
+  "confidence": 0.65
+ },
+ ".fuse": {
+  "score": 0.62,
+  "confidence": 0.67
+ },
+ ".gnu.lto_.opts": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ ".gnu.prelink_undo": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ ".gosymtab": {
+  "score": 0.91,
+  "confidence": 0.7
+ },
+ ".hipFatBinSegment": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ ".hip_fatbin": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ ".iram0.text": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ ".itablink": {
+  "score": 1.44,
+  "confidence": 0.54
+ },
+ ".noptrbss": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ ".noptrdata": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ ".note.dlopen": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ ".nv.constant0": {
+  "score": 0.23,
+  "confidence": 0.89
+ },
+ ".nv.global": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ ".nv.info": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ ".nv.shared": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ ".nvFatBinSegment": {
+  "score": 0.13,
+  "confidence": 0.96
+ },
+ ".nv_fatbin": {
+  "score": 0.29,
+  "confidence": 0.87
+ },
+ ".struct_ops": {
+  "score": 0.8,
+  "confidence": 0.6
+ },
+ ".typelink": {
+  "score": 0.54,
+  "confidence": 0.72
+ },
+ "__libc_freeres_ptrs": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "__llvm_covmap": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "__llvm_prf_cnts": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "__llvm_prf_data": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "__llvm_prf_names": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "__patchable_function_entries": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "__sancov_guards": {
+  "score": 0.68,
+  "confidence": 0.67
+ },
+ "asan_globals": {
+  "score": 0.9,
+  "confidence": 0.69
+ },
+ "cgroup_skb/ingress": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "sk_msg": {
+  "score": 0.46,
+  "confidence": 0.76
+ },
+ "xray_instr_map": {
+  "score": 0.3,
+  "confidence": 0.87
  }
 }

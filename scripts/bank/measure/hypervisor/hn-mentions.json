@@ -1,5 +1,5 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "AWS Nitro hypervisor": [
@@ -10,6 +10,14 @@
    "cp/40",
    1
   ],
+  "CP/CMS": [
+   "cp/cms",
+   4
+  ],
+  "CertiKOS": [
+   "certikos",
+   3
+  ],
   "Citrix XenServer": [
    "xenserver",
    14
@@ -18,13 +26,33 @@
    "cloud-hypervisor",
    45
   ],
+  "Cooperative Linux": [
+   "colinux",
+   34
+  ],
   "Firecracker": [
    "aws firecracker",
    15
   ],
+  "GiantVM": [
+   "giantvm",
+   1
+  ],
   "Hyper-V": [
    "hyper-v",
    261
+  ],
+  "HyperKit": [
+   "hyperkit",
+   4
+  ],
+  "IBM CP-40": [
+   "ibm cp-40",
+   1
+  ],
+  "KQEMU": [
+   "kqemu",
+   1
   ],
   "KVM": [
    "kernel-based virtual machine",
@@ -36,6 +64,18 @@
   ],
   "LynxSecure": [
    "lynxsecure",
+   1
+  ],
+  "Mac-on-Linux": [
+   "mac-on-linux",
+   4
+  ],
+  "Microsoft Hyper-V Server": [
+   "hyper-v server",
+   5
+  ],
+  "Microsoft Virtual Server 2005 R2": [
+   "virtual server 2005 r2",
    1
   ],
   "NOVA": [
@@ -58,6 +98,18 @@
    "oracle vm",
    8
   ],
+  "Oracle VM Server for SPARC": [
+   "ldoms",
+   1
+  ],
+  "PHYP": [
+   "phyp",
+   1
+  ],
+  "PR/SM": [
+   "pr/sm",
+   2
+  ],
   "Parallels Desktop": [
    "parallels desktop",
    12
@@ -70,6 +122,14 @@
    "powervm",
    7
   ],
+  "Proxmox VE": [
+   "proxmox",
+   950
+  ],
+  "Proxmox Virtual Environment": [
+   "proxmox virtual environment",
+   10
+  ],
   "QEMU": [
    "qemu",
    1253
@@ -78,6 +138,30 @@
    "qnx hypervisor",
    4
   ],
+  "Red Hat Virtualization": [
+   "red hat virtualization",
+   2
+  ],
+  "Samsung RKP": [
+   "real-time kernel protection",
+   1
+  ],
+  "SimpleVisor": [
+   "simplevisor",
+   2
+  ],
+  "SmartOS": [
+   "smartos",
+   68
+  ],
+  "StratoVirt": [
+   "stratovirt",
+   2
+  ],
+  "User Mode Linux": [
+   "user-mode linux",
+   36
+  ],
   "VM/370": [
    "vm/370",
    13
@@ -85,6 +169,10 @@
   "VM/ESA": [
    "vm/esa",
    3
+  ],
+  "VM/XA": [
+   "vm/xa",
+   1
   ],
   "VMware ESX Server": [
    "esx server",
@@ -114,6 +202,14 @@
    "vmware workstation",
    58
   ],
+  "Veertu Desktop": [
+   "veertu",
+   1
+  ],
+  "Virtual Server 2005 R2": [
+   "virtual server 2005 r2",
+   1
+  ],
   "VirtualBox": [
    "virtualbox",
    336
@@ -130,9 +226,21 @@
    "xen cloud platform",
    1
   ],
+  "XenClient": [
+   "xenclient",
+   1
+  ],
   "crosvm": [
    "crosvm",
    15
+  ],
+  "kvmtool": [
+   "kvmtool",
+   1
+  ],
+  "libkrun": [
+   "libkrun",
+   59
   ],
   "pKVM": [
    "pkvm",

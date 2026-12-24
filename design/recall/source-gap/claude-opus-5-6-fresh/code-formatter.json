@@ -1,0 +1,461 @@
+{
+ "cid": "code-formatter",
+ "model": "claude-opus-5-6",
+ "run": "fresh",
+ "gaps": [
+  {
+   "kind": "Discontinued or superseded open-source formatters for modern languages",
+   "why": "conform.nvim lists formatters people wire into Neovim today, so tools abandoned before or soon after it appeared were never added.",
+   "answers": [
+    {
+     "name": "brittany",
+     "aliases": [
+      "brittany haskell"
+     ]
+    },
+    {
+     "name": "hindent",
+     "aliases": []
+    },
+    {
+     "name": "floskell",
+     "aliases": []
+    },
+    {
+     "name": "Scalariform",
+     "aliases": []
+    },
+    {
+     "name": "PythonTidy",
+     "aliases": [
+      "python tidy"
+     ]
+    },
+    {
+     "name": "formatR",
+     "aliases": [
+      "format r"
+     ]
+    },
+    {
+     "name": "ruby-beautify",
+     "aliases": [
+      "rbeautify",
+      "ruby beautify"
+     ]
+    },
+    {
+     "name": "esformatter",
+     "aliases": [
+      "es formatter"
+     ]
+    },
+    {
+     "name": "phpfmt",
+     "aliases": [
+      "php fmt"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Glavin001/atom-beautify",
+     "path": "src/beautifiers",
+     "why": "one file per beautifier, from the Atom era"
+    },
+    {
+     "kind": "github",
+     "ref": "sbdchd/neoformat",
+     "path": "autoload/neoformat/formatters",
+     "why": "older Vim plugin, per-language formatter definitions"
+    },
+    {
+     "kind": "github",
+     "ref": "vim-autoformat/vim-autoformat",
+     "path": "plugin/defaults.vim",
+     "why": "older default formatter list"
+    }
+   ]
+  },
+  {
+   "kind": "Web beautifiers and tidiers for HTML, CSS and JavaScript from before Prettier",
+   "why": "The sole listing postdates Prettier's takeover, so the earlier generation of web tidiers is mostly absent.",
+   "answers": [
+    {
+     "name": "HTML Tidy",
+     "aliases": [
+      "tidy",
+      "tidy-html5",
+      "htmltidy"
+     ]
+    },
+    {
+     "name": "CSSTidy",
+     "aliases": [
+      "css tidy"
+     ]
+    },
+    {
+     "name": "CSScomb",
+     "aliases": [
+      "css comb"
+     ]
+    },
+    {
+     "name": "Pretty Diff",
+     "aliases": [
+      "prettydiff"
+     ]
+    },
+    {
+     "name": "stylefmt",
+     "aliases": [
+      "cssfmt"
+     ]
+    },
+    {
+     "name": "perfectionist",
+     "aliases": [
+      "postcss perfectionist"
+     ]
+    },
+    {
+     "name": "cssbeautify",
+     "aliases": [
+      "css beautify"
+     ]
+    },
+    {
+     "name": "jsfmt",
+     "aliases": [
+      "js fmt"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Glavin001/atom-beautify",
+     "path": "README.md",
+     "why": "table of web languages and their beautifiers"
+    },
+    {
+     "kind": "github",
+     "ref": "sbdchd/neoformat",
+     "path": "README.md",
+     "why": "formatters listed by language, including older web tools"
+    }
+   ]
+  },
+  {
+   "kind": "Commercial and Windows-era standalone source formatters",
+   "why": "Neovim plugin listings and open-source trees do not cover paid, closed or GUI-driven formatters.",
+   "answers": [
+    {
+     "name": "Jalopy",
+     "aliases": [
+      "jalopy java formatter"
+     ]
+    },
+    {
+     "name": "Jindent",
+     "aliases": []
+    },
+    {
+     "name": "Jacobe",
+     "aliases": []
+    },
+    {
+     "name": "Polystyle",
+     "aliases": [
+      "poly style"
+     ]
+    },
+    {
+     "name": "SourceFormatX",
+     "aliases": [
+      "source format x"
+     ]
+    },
+    {
+     "name": "GreatCode",
+     "aliases": [
+      "great code",
+      "gc greatcode"
+     ]
+    },
+    {
+     "name": "JEDI Code Format",
+     "aliases": [
+      "jcf",
+      "jedi code formatter"
+     ]
+    },
+    {
+     "name": "UniversalIndentGUI",
+     "aliases": [
+      "universal indent gui"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Pretty-printing",
+     "path": "",
+     "why": "overview article on code beautifiers"
+    },
+    {
+     "kind": "github",
+     "ref": "rishirdua/awesome-code-formatters",
+     "path": "README.md",
+     "why": "curated formatter list by language"
+    }
+   ]
+  },
+  {
+   "kind": "IDE and editor extensions that are named formatters",
+   "why": "The listing holds command-line programs that Neovim can call, not add-ons that run only inside Visual Studio, VS Code, Atom or Sublime Text.",
+   "answers": [
+    {
+     "name": "CodeMaid",
+     "aliases": [
+      "code maid"
+     ]
+    },
+    {
+     "name": "XAML Styler",
+     "aliases": [
+      "xamlstyler"
+     ]
+    },
+    {
+     "name": "Atom Beautify",
+     "aliases": [
+      "atom-beautify"
+     ]
+    },
+    {
+     "name": "Unibeautify",
+     "aliases": []
+    },
+    {
+     "name": "JsFormat",
+     "aliases": [
+      "js format"
+     ]
+    },
+    {
+     "name": "HTML-CSS-JS Prettify",
+     "aliases": [
+      "htmlprettify",
+      "html css js prettify"
+     ]
+    },
+    {
+     "name": "SublimeAStyleFormatter",
+     "aliases": [
+      "sublime astyle formatter"
+     ]
+    },
+    {
+     "name": "Eclipse code formatter",
+     "aliases": [
+      "eclipse formatter",
+      "eclipse java formatter"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://packagecontrol.io/search/format",
+     "path": "",
+     "why": "Sublime Text formatting packages"
+    },
+    {
+     "kind": "url",
+     "ref": "https://marketplace.visualstudio.com/search?target=VSCode&category=Formatters",
+     "path": "",
+     "why": "VS Code marketplace formatter category"
+    }
+   ]
+  },
+  {
+   "kind": "Database-vendor and T-SQL or PL/SQL formatters",
+   "why": "The sources favour open-source command-line SQL tools and miss those used through websites, SSMS or Windows database clients.",
+   "answers": [
+    {
+     "name": "Poor Man's T-SQL Formatter",
+     "aliases": [
+      "poor mans tsql formatter",
+      "poorsql"
+     ]
+    },
+    {
+     "name": "SQLinForm",
+     "aliases": [
+      "sql in form"
+     ]
+    },
+    {
+     "name": "Instant SQL Formatter",
+     "aliases": [
+      "dpriver"
+     ]
+    },
+    {
+     "name": "SQL Pretty Printer",
+     "aliases": [
+      "sqlpp"
+     ]
+    },
+    {
+     "name": "ApexSQL Refactor",
+     "aliases": [
+      "apex sql refactor"
+     ]
+    },
+    {
+     "name": "CockroachDB sqlfmt",
+     "aliases": [
+      "cockroach sqlfmt"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/sql-formatter",
+     "path": "",
+     "why": "projects tagged as SQL formatters"
+    },
+    {
+     "kind": "url",
+     "ref": "https://stackoverflow.com/questions/tagged/sql-formatter",
+     "path": "",
+     "why": "questions naming SQL formatters"
+    }
+   ]
+  },
+  {
+   "kind": "Enterprise, legacy BASIC and shell-scripting language formatters",
+   "why": "ABAP, VBA and PowerShell are mostly edited in vendor IDEs, so Neovim users rarely contribute their formatters.",
+   "answers": [
+    {
+     "name": "ABAP Cleaner",
+     "aliases": [
+      "abap-cleaner",
+      "sap abap cleaner"
+     ]
+    },
+    {
+     "name": "ABAP Pretty Printer",
+     "aliases": [
+      "pretty printer abap"
+     ]
+    },
+    {
+     "name": "Smart Indenter",
+     "aliases": [
+      "vba smart indenter",
+      "office automation smart indenter"
+     ]
+    },
+    {
+     "name": "PowerShell-Beautifier",
+     "aliases": [
+      "powershell beautifier"
+     ]
+    },
+    {
+     "name": "beautysh",
+     "aliases": [
+      "beautify_bash",
+      "beautify bash"
+     ]
+    },
+    {
+     "name": "Tidy.pl",
+     "aliases": [
+      "autoit tidy",
+      "tidy autoit"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "SAP/abap-cleaner",
+     "path": "README.md",
+     "why": "names the ABAP formatting tools"
+    },
+    {
+     "kind": "github",
+     "ref": "analysis-tools-dev/static-analysis",
+     "path": "data/tools",
+     "why": "one file per tool, tagged by language, including formatters"
+    }
+   ]
+  },
+  {
+   "kind": "Early Unix, Pascal and Fortran pretty-printers",
+   "why": "The code trees hold current sources and the listing is modern, so formatters from the 1970s to 1990s appear only by accident.",
+   "answers": [
+    {
+     "name": "cb",
+     "aliases": [
+      "c beautifier",
+      "unix cb"
+     ]
+    },
+    {
+     "name": "bcpp",
+     "aliases": [
+      "c++ beautifier"
+     ]
+    },
+    {
+     "name": "ptop",
+     "aliases": [
+      "free pascal ptop",
+      "pascal ptop"
+     ]
+    },
+    {
+     "name": "NEATER2",
+     "aliases": [
+      "neater 2"
+     ]
+    },
+    {
+     "name": "floppy",
+     "aliases": [
+      "fortran floppy"
+     ]
+    },
+    {
+     "name": "TIDY",
+     "aliases": [
+      "fortran tidy"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Pretty-printing",
+     "path": "",
+     "why": "history section on early pretty-printers"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "older computing dictionary with pretty-printer entries"
+    }
+   ]
+  }
+ ]
+}

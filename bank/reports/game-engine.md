@@ -200,6 +200,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/game-engine.md: 3.
 - Left for you in the Inbox: 4 (4 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-22 23:04 UTC (Sonnet; its 17 unsure to Opus, which answered 14; precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.))
+
+- Accepted into their suggested tiers as (auto), no source names them (41): Arcade Game Designer, Asura, BGI/Ethornell, Bitsy, Blam Engine, CatSystem2, DarkPlaces, Dragon Engine, EDuke32, Enfusion, Evolution Engine, FTEQW, ForzaTech, GZDoom, Graphic Adventure Creator, Hedgehog Engine, Isogenic Engine, Magma Engine, MegaZeux, Monogatari, NESmaker, Professional Adventure Writer, PuzzleScript, RealLive, Recoil, SiglusEngine, Slipspace Engine, Swarm Engine, TADS, The Games Factory, The Quill, Tiger Engine, Wolf RPG Editor, Wonderland Engine, X-Ray Engine, YU-RIS, DragonRuby Game Toolkit, Flickgame, Pixel Vision 8, Torque 2D, TyranoBuilder.
+- Folded into an existing answer as an alias (2): Clickteam Fusion 2.5 -> Clickteam Fusion, Multimedia Fusion 2 -> Clickteam Fusion.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/game-engine.md: 8.
+- Left for you in the Inbox: 10 (10 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Pipeline report
 
 Generated 2026-12-07 02:28 UTC by scripts/bank/pipeline.py (stages built by pipeline v0 (unversioned) + v1). Status stays `approved`: approval is the owner's call.

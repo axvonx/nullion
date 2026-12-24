@@ -23,6 +23,26 @@
    "when": "2026-12-07"
   }
  ],
+ "AWS X-Ray": [
+  {
+   "source": "url:https://cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://learn.microsoft.com/en-us/azure/architecture/aws-professional/services",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2, claude-opus-5-6-r1; also called Amazon X-Ray, X-Ray",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "ActiveXperts Network Monitor": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
@@ -47,12 +67,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Aether": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Aether",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Agenta": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Agenta",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Aggregate Network Manager": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
    "text": "Aggregate Network Manager",
    "via": "authority-finds.py (monitoring-system.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Agnost AI": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Agnost AI",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "AirWave": [
@@ -69,6 +113,14 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Akmatori": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Akmatori",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "AlertFox": [
@@ -95,12 +147,44 @@
    "when": "2026-12-06"
   }
  ],
+ "Alibaba Cloud CloudMonitor": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called CloudMonitor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Alibaba Cloud Simple Log Service": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Alibaba Cloud Logs Service",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Allegro Network Multimeter": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
    "text": "Allegro Network Multimeters",
    "via": "authority-finds.py (monitoring-system.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Amazon Managed Service for Prometheus": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2; also called AMP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ambera Forge": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Ambera Forge",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Apica": [
@@ -125,6 +209,14 @@
    "text": "AppNeta",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "AppOptics": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "AppOptics",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "AppSignal": [
@@ -159,6 +251,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Arize Phoenix": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Arize Phoenix",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Aspecto": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Aspecto",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Atatus": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
@@ -173,6 +281,14 @@
    "text": "IT management software",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Aternity": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Aternity",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "AthTek NetWalk Enterprise Edition": [
@@ -191,12 +307,76 @@
    "when": "2026-12-06"
   }
  ],
+ "Axiom": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Axiom",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Azure Application Insights": [
+  {
+   "source": "url:https://cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://learn.microsoft.com/en-us/azure/architecture/aws-professional/services",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://learn.microsoft.com/en-us/azure/azure-monitor/overview",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2, claude-opus-5-6-r1; also called App Insights, Azure Application Insights",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Azure Log Analytics": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2, claude-opus-5-6-r1; also called Log Analytics",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "BGPmon": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
    "text": "BGPmon",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "BMC PATROL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2, claude-opus-5-6-r1; also called PATROL, Patrol",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Beszel": [
+  {
+   "source": "github:awesome-foss/awesome-sysadmin README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Better Stack": [
@@ -207,12 +387,36 @@
    "when": "2026-12-06"
   }
  ],
+ "BetterDB Monitor": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "BetterDB Monitor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "BitDive": [
   {
    "source": "https://github.com/Enapiuz/awesome-monitoring",
    "text": "BitDive",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Blue Matador": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Blue Matador",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BlueWave Uptime": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "BlueWave Uptime",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Bluepill": [
@@ -223,12 +427,34 @@
    "when": "2026-12-06"
   }
  ],
+ "Borgmon": [
+  {
+   "source": "url:https://sre.google/sre-book/practical-alerting/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Google Borgmon",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Bosun": [
   {
    "source": "https://www.context-awesome.com/list/crazy-canux/awesome-monitoring",
    "text": "Bosun",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "BrowserTrace": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "BrowserTrace",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "BugSense": [
@@ -255,6 +481,22 @@
    "when": "2026-12-06"
   }
  ],
+ "CA Unicenter": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2; also called Unicenter, Unicenter TNG",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CAT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Dianping CAT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "CITTIO": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
@@ -269,6 +511,22 @@
    "text": "Caligare Flow Inspector",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Canopy": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Facebook Canopy",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Caprock": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Caprock",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Capsa": [
@@ -335,6 +593,32 @@
    "when": "2026-12-06"
   }
  ],
+ "Chronosphere": [
+  {
+   "source": "github:adriannovegil/awesome-observability README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:cncf/landscape landscape.yml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Chronosphere",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Circonus": [
   {
    "source": "model memory",
@@ -349,6 +633,22 @@
    "text": "Ciscoworks",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Cloudprober": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Cloudprober",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cognipeer Observability": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Cognipeer Observability",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Collectl": [
@@ -374,6 +674,14 @@
    "when": "2026-12-06"
   }
  ],
+ "ConSol OMD": [
+  {
+   "source": "https://github.com/crazy-canux/awesome-monitoring/README.md",
+   "text": "ConSol OMD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "ConnectWise Automate": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
@@ -382,12 +690,88 @@
    "when": "2026-12-06"
   }
  ],
+ "CoreDash": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "CoreDash",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Coroot": [
+  {
+   "source": "github:adriannovegil/awesome-observability README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:cncf/landscape landscape.yml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "coroot",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cortex": [
+  {
+   "source": "github:adriannovegil/awesome-observability README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:cncf/landscape landscape.yml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2, claude-opus-5-6-r1; also called Cortex Metrics, Cortex metrics",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Cortex",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CrashPilot": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "CrashPilot",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Cricket": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
    "text": "Cricket",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "CronAlive": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "CronAlive",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Cronitor": [
@@ -404,6 +788,72 @@
    "text": "DEC Polycenter",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Dapper": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Google Dapper",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dash0": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Dash0",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DataBuff": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "DataBuff",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DataV": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Datav",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DeadBro": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "DeadBro",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DeepFlow": [
+  {
+   "source": "github:adriannovegil/awesome-observability README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:cncf/landscape landscape.yml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "DeepFlow",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Distinct Network Monitor": [
@@ -430,6 +880,30 @@
    "when": "2026-12-06"
   }
  ],
+ "Drumbeats": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Drumbeats",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Edge Stream Hub": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Edge Stream Hub",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ElastAlert": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "ElastAlert",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Elastic APM": [
   {
    "source": "model memory",
@@ -446,6 +920,30 @@
    "when": "2026-12-06"
   }
  ],
+ "Epsagon": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Epsagon",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Epure": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Epure",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Errbit": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "EventSentry": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
@@ -460,6 +958,14 @@
    "text": "Exoprise",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ExplorViz": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "ExplorViz",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "ExtraHop": [
@@ -494,12 +1000,56 @@
    "when": "2026-12-06"
   }
  ],
+ "Fettle": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Fettle",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Firebase Crashlytics": [
+  {
+   "source": "url:https://github.com/topics/error-monitoring",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Crashlytics",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Firebase Crashlytics",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Fivenines": [
   {
    "source": "https://github.com/Enapiuz/awesome-monitoring",
    "text": "Fivenines",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Flapjack": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Flapjack",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FlareWarden": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "FlareWarden",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "FlowMon": [
@@ -556,6 +1106,20 @@
    "when": "2026-12-06"
   }
  ],
+ "Freshping": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Freshping",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "GEM Network Monitoring": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
@@ -596,12 +1160,54 @@
    "when": "2026-12-06"
   }
  ],
+ "GenClass Runtime": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "GenClass Runtime",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Geneos": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Geneos",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "GlassWire": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
    "text": "Glasswire",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "GlitchTip": [
+  {
+   "source": "github:awesome-selfhosted/awesome-selfhosted README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:ripienaar/free-for-dev README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Glitch Tip",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "GlitchTip",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Glowroot": [
@@ -612,12 +1218,94 @@
    "when": "2026-12-21"
   }
  ],
+ "Google Cloud Trace": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2, claude-opus-5-6-r1; also called Cloud Trace, Stackdriver Trace",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "GotSiteMonitor": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
    "text": "GotSiteMonitor",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Grafana Cloud": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Grafana Cloud",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Grafana Mimir": [
+  {
+   "source": "github:adriannovegil/awesome-observability README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:cncf/landscape landscape.yml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2, claude-opus-5-6-r1; also called Mimir",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Grafana Mimir",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Grafana Tempo": [
+  {
+   "source": "github:adriannovegil/awesome-observability README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:cncf/landscape landscape.yml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:crazy-canux/awesome-monitoring README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2; also called Tempo",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Grafana Tempo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Grafterm": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Grafterm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Graphical Network Monitor": [
@@ -634,6 +1322,14 @@
    "text": "GroundWork",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Guance": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Guance",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "HP Business Service Management": [
@@ -674,6 +1370,28 @@
    "text": "harpia",
    "via": "authority-finds.py (monitoring-system.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://github.com/crazy-canux/awesome-monitoring/README.md",
+   "text": "harpia",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "HauntOps": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "HauntOps",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Helicone": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Helicone",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Heroix Longitude": [
@@ -700,6 +1418,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Hubble": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Hubble",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Humio": [
   {
    "source": "model memory",
@@ -708,12 +1434,28 @@
    "when": "2026-12-21"
   }
  ],
+ "HyperDX": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Hyperping": [
   {
    "source": "https://github.com/Enapiuz/awesome-monitoring",
    "text": "Hyperping",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "IBM Cloud Monitoring": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "IBM Director": [
@@ -811,6 +1553,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Instrumental": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Instrumental",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Integrien": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
@@ -871,12 +1621,36 @@
    "when": "2026-12-07"
   }
  ],
+ "JavaMelody": [
+  {
+   "source": "https://github.com/crazy-canux/awesome-monitoring/README.md",
+   "text": "javamelody github",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Jiploo": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
    "text": "Jiploo.com Website Monitoring\"",
    "via": "authority-finds.py (monitoring-system.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Kamon": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Kamon",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kapacitor": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Kapacitor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Kaseya Network Monitor": [
@@ -903,6 +1677,70 @@
    "when": "2026-12-06"
   }
  ],
+ "Kiali": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Kiali",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kieker": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Kieker",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kilobat CLI": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Kilobat CLI",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "KittyTrace": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "KittyTrace",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kloudfuse": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Kloudfuse",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "KubeEye": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "KubeEye",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kuberhealthy": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Kuberhealthy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LLMBrake": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "LLMBrake",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "LPAR2RRD": [
   {
    "source": "https://en.wikipedia.org/wiki/LPAR2RRD",
@@ -919,12 +1757,52 @@
    "when": "2026-12-06"
   }
  ],
+ "Laminar": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Laminar",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Langfuse": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Langfuse",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Langtrace": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Langtrace",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Last9": [
   {
    "source": "https://github.com/Enapiuz/awesome-monitoring",
    "text": "Last9",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "LastPing": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "LastPing",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Latitude": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Latitude",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Librato": [
@@ -935,12 +1813,66 @@
    "when": "2026-12-21"
   }
  ],
+ "Lightstep": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "servicenow - Cloud Observability",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Link Quality at a Glance": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
    "text": "Link Quality at a Glance",
    "via": "authority-finds.py (monitoring-system.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "LogBrew": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "LogBrew",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LogCompress": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "LogCompress",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LogDNA": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "logdna",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2; also called LogDNA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LogDrop": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "LogDrop",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LogReducer": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "LogReducer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Logentries": [
@@ -995,6 +1927,52 @@
    "when": "2026-12-21"
   }
  ],
+ "Lookspan": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Lookspan",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LynxDB": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "LynxDB",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "M3": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Uber M3",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "M3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MB3R Stack": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "MB3R Stack",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MCPOp": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "MCPOp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Mackerel": [
   {
    "source": "model memory",
@@ -1027,6 +2005,22 @@
    "when": "2026-12-07"
   }
  ],
+ "Measure": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Measure",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Merlonix": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Merlonix",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "MeterWare": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
@@ -1043,6 +2037,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Micromegas": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Micromegas",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Microsoft System Center Advisor": [
   {
    "source": "https://wikipedia.com/wiki/Category:System_administration",
@@ -1057,6 +2059,14 @@
    "text": "Middleware Observability Platform",
    "via": "authority-finds.py (monitoring-system.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Mist": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Mist",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Moira": [
@@ -1081,12 +2091,42 @@
    "when": "2026-12-07"
   }
  ],
+ "MonALISA": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Mona Lisa",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Monarch": [
+  {
+   "source": "wiki:Monarch (software)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Google Monarch",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Monitis": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
    "text": "monitis",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Monitive": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Monitive",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Monitoring Genie": [
@@ -1113,6 +2153,30 @@
    "when": "2026-12-06"
   }
  ],
+ "Muscula": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Muscula",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MyPerf4J": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "MyPerf4J",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MyScale Telemetry": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "MyScale Telemetry",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "N-central": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
@@ -1127,6 +2191,22 @@
    "text": "NMIS",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Nagdash": [
+  {
+   "source": "https://github.com/crazy-canux/awesome-monitoring/README.md",
+   "text": "nagdash github",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Nagstamon": [
+  {
+   "source": "https://github.com/crazy-canux/awesome-monitoring/README.md",
+   "text": "nagstamon",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "NeDi": [
@@ -1153,6 +2233,14 @@
    "when": "2026-12-06"
   }
  ],
+ "NetCockpit": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "NetCockpit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "NetCrunch": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
@@ -1175,6 +2263,14 @@
    "text": "Netflow Tracker",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "NetIQ AppManager": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called AppManager",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "NetMRG": [
@@ -1279,6 +2375,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Netflix Atlas": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Netflix Atlas",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Netflix Atlas",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Netflix Vector": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Netflix Vector",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Netrounds": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
@@ -1303,6 +2421,22 @@
    "when": "2026-12-07"
   }
  ],
+ "NexClipper": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "NexClipper",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "NextReset": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "NextReset",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Nightingale": [
   {
    "source": "https://github.com/Enapiuz/awesome-monitoring",
@@ -1311,12 +2445,52 @@
    "when": "2026-12-06"
   }
  ],
+ "Nika": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Nika",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Noction Flow Analyzer": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
    "text": "Noction Flow Analyzer",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "NthLayer": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "NthLayer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Nuberio": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Nuberio",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "OCI Monitoring": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Oracle Cloud Monitoring",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "OMD (Open Monitoring Distribution)": [
+  {
+   "source": "https://github.com/crazy-canux/awesome-monitoring/README.md",
+   "text": "ConSol OMD git",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "OPNET AppResponse Xpert": [
@@ -1359,12 +2533,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Observability in a Box (OIB)": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Observability in a Box (OIB)",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Observatorium": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Observatorium",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Observer": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
    "text": "Observer",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Odin": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Odin",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Oh Dear": [
@@ -1391,6 +2589,76 @@
    "when": "2026-12-06"
   }
  ],
+ "Open-Falcon": [
+  {
+   "source": "github:adriannovegil/awesome-observability README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:cncf/landscape landscape.yml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called OpenFalcon",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "OpenFault": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "OpenFault",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "OpenLIT": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "OpenLIT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "OpenObserve": [
+  {
+   "source": "github:adriannovegil/awesome-observability README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:cncf/landscape landscape.yml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2, claude-opus-5-6-r1; also called Open Observe, ZincObserve",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "OpenObserve",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "OpenSpans": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "OpenSpans",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "OpenTelemetry": [
   {
    "source": "https://www.context-awesome.com/list/crazy-canux/awesome-monitoring",
@@ -1415,12 +2683,44 @@
    "when": "2026-12-07"
   }
  ],
+ "Opik": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Opik",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Opserver": [
+  {
+   "source": "https://github.com/crazy-canux/awesome-monitoring/README.md",
+   "text": "Opserver",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Opservo": [
   {
    "source": "https://github.com/Enapiuz/awesome-monitoring",
    "text": "Opservo",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Opstrace": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Opstrace",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Opsview": [
+  {
+   "source": "https://github.com/crazy-canux/awesome-monitoring/README.md",
+   "text": "Opsview core",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Oracle Enterprise Manager": [
@@ -1437,6 +2737,14 @@
    "text": "Oracle Enterprise Manager Ops Center",
    "via": "authority-finds.py (monitoring-system.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "OrcaReplay": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "OrcaReplay",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Osmius": [
@@ -1469,6 +2777,14 @@
    "text": "Overseer Network Monitor",
    "via": "authority-finds.py (monitoring-system.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Oxynote": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Oxynote",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "PA Server Monitor": [
@@ -1567,6 +2883,40 @@
    "when": "2026-12-06"
   }
  ],
+ "Pingstack": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Pingstack",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pixie": [
+  {
+   "source": "github:adriannovegil/awesome-observability README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:cncf/landscape landscape.yml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2; also called New Relic Pixie",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Pixie",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Plenet Network Management": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
@@ -1583,12 +2933,44 @@
    "when": "2026-12-07"
   }
  ],
+ "Preflight": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Preflight",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Prismix": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Prismix",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Prognosis": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
    "text": "Prognosis",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "PromPilot": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "PromPilot",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PromViz": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "PromViz",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Prometheus Alertmanager": [
@@ -1607,6 +2989,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Pydantic Logfire": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Pydantic Logfire",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Raritan PowerIQ": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
@@ -1623,6 +3013,14 @@
    "when": "2026-12-21"
   }
  ],
+ "RealOpInsight": [
+  {
+   "source": "https://github.com/crazy-canux/awesome-monitoring/README.md",
+   "text": "realopinsight",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Reconnoiter": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
@@ -1631,12 +3029,52 @@
    "when": "2026-12-06"
   }
  ],
+ "Replayowl": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Replayowl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Respan": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Respan",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "ResponseNetworks": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
    "text": "ResponseNetworks",
    "via": "authority-finds.py (monitoring-system.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Rius": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Rius",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Rivana": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Rivana",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Robusta": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "robusta",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Rollbar": [
@@ -1661,6 +3099,14 @@
    "text": "Network management tool",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "SLO-Tracker": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "SLO-Tracker",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "SMARTHawk 4": [
@@ -1717,6 +3163,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Scouter": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Scouter",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "ScriptLogic Perspective": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
@@ -1731,6 +3185,22 @@
    "text": "Scrutinizer NetFlow",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Scuba": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Facebook Scuba",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Seerlens": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Seerlens",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Sematext Cloud": [
@@ -1763,6 +3233,14 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Server Density": [
+  {
+   "source": "https://github.com/crazy-canux/awesome-monitoring/README.md",
+   "text": "Server Density",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Server Monitor": [
@@ -1849,6 +3327,30 @@
    "when": "2026-12-07"
   }
  ],
+ "Site24x7": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2, claude-opus-5-6-r1; also called ManageEngine Site24x7",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SiteWatcher": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "SiteWatcher",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SnowOps Labs": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "SnowOps Labs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "SolarWinds": [
   {
    "source": "model memory",
@@ -1909,6 +3411,14 @@
    "when": "2026-12-06"
   }
  ],
+ "SourceryKit": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "SourceryKit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Spiceworks": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_network_monitoring_systems",
@@ -1929,6 +3439,20 @@
    "when": "2026-12-06"
   }
  ],
+ "Spong": [
+  {
+   "source": "url:https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "StableNet": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
@@ -1943,6 +3467,30 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Stagemonitor": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Stagemonitor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "StatLite": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "StatLite",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "StatsD": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "statsd",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "StatusCake": [
@@ -1983,6 +3531,22 @@
    "when": "2026-12-07"
   }
  ],
+ "SunNet Manager": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Supermon": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SysUptime": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
@@ -2013,6 +3577,40 @@
    "text": "TIBCO Hawk",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Tencent Cloud Log Service": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Tencent Cloud Log Service",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Thanos": [
+  {
+   "source": "github:adriannovegil/awesome-observability README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:cncf/landscape landscape.yml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Thanos",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "The Dude": [
@@ -2063,6 +3661,30 @@
    "when": "2026-12-06"
   }
  ],
+ "Traccia": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Traccia",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TraceKit": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "TraceKit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TrackJS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Track JS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Trisul Network Analytics": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
@@ -2077,6 +3699,14 @@
    "text": "Uchiwa",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Uncoil": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Uncoil",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Uptime.com": [
@@ -2103,6 +3733,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Uptrack": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Uptrack",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Uptrends": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
@@ -2117,6 +3755,14 @@
    "text": "Verax NMS",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Vessel": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Vessel",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "VictoriaMetrics": [
@@ -2143,12 +3789,28 @@
    "when": "2026-12-07"
   }
  ],
+ "Visual Sentinel": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Visual Sentinel",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "VisualPulse": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
    "text": "VisualPulse",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Vivere": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Vivere",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "VoIPmonitor": [
@@ -2159,12 +3821,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Vobo": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Vobo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "WHSR Host Uptime Monitor": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
    "text": "WHSR Host Uptime Monitor",
    "via": "authority-finds.py (monitoring-system.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Waitcher": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Waitcher",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "WatchFor": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "WatchFor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "WatchMouse": [
@@ -2231,12 +3917,28 @@
    "when": "2026-12-06"
   }
  ],
+ "WhaTap": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "WhaTap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "WhatsUp Gold": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
    "text": "WhatsUp Gold",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Whilo Trace": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Whilo Trace",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "XorMon": [
@@ -2247,12 +3949,26 @@
    "when": "2026-12-07"
   }
  ],
+ "Yorker": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "Yorker",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Zenoss": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_network_monitoring_systems",
    "text": "Zenoss Core",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/crazy-canux/awesome-monitoring/README.md",
+   "text": "Zenoss enterprise",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Zyrion Traverse": [
@@ -2263,12 +3979,84 @@
    "when": "2026-12-06"
   }
  ],
+ "agent-watch": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "agent-watch",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "agenttrace": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "agenttrace",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "burn0": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "burn0",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "certfan": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "certfan",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "coffeesaint": [
+  {
+   "source": "https://github.com/crazy-canux/awesome-monitoring/README.md",
+   "text": "coffeesaint",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "coffeesaint github": [
+  {
+   "source": "https://github.com/crazy-canux/awesome-monitoring/README.md",
+   "text": "coffeesaint github",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ctxflow.sh": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "ctxflow.sh",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "devalerts": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "devalerts",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "dpad": [
   {
    "source": "https://github.com/Enapiuz/awesome-monitoring",
    "text": "dpad",
    "via": "authority-finds.py (monitoring-system.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "drainwatch": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "drainwatch",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "eG Enterprise": [
@@ -2285,6 +4073,22 @@
    "text": "elmah.io",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "exit1.dev": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "exit1.dev",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "grafana-llmops-forge": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "grafana-llmops-forge",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "groundcover": [
@@ -2311,6 +4115,30 @@
    "when": "2026-12-07"
   }
  ],
+ "kausa": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "kausa",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "kibbr": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "kibbr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "logden": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "logden",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "ntop": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
@@ -2325,6 +4153,14 @@
    "text": "Free software for monitoring traffic on a computer network",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "onWatch": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "onWatch",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "op5 Monitor": [
@@ -2351,6 +4187,30 @@
    "when": "2026-12-07"
   }
  ],
+ "piqc": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "piqc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "qryn": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "qryn",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "realornoise": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "realornoise",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "remstats": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
@@ -2359,12 +4219,92 @@
    "when": "2026-12-07"
   }
  ],
+ "ros2_pulse": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "ros2_pulse",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "sFlow-RT": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
    "text": "sFlow-RT",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "secure-log2test": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "secure-log2test",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "server-spy": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "server-spy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "servicepilot": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "servicepilot",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "spantruth": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "spantruth",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sunwatch": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "sunwatch",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "super-devops": [
+  {
+   "source": "https://github.com/crazy-canux/awesome-monitoring/README.md",
+   "text": "super-devops",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "swagger-stats": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "swagger-stats",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "telemetry.dev": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "telemetry.dev",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "traceroot": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "traceroot",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "trafd": [
@@ -2389,6 +4329,22 @@
    "text": "Open source network traffic monitor",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "whatbroke": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "whatbroke",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "zeroreads": [
+  {
+   "source": "https://github.com/adriannovegil/awesome-observability/README.md",
+   "text": "zeroreads",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ]
 }

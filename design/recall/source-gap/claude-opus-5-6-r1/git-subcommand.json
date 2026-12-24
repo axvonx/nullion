@@ -1,0 +1,367 @@
+{
+ "cid": "git-subcommand",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "commands documented without a git- filename prefix",
+   "why": "A Documentation listing filtered on git-* pages skips commands whose page is named differently, though git's command list includes them.",
+   "answers": [
+    {
+     "name": "gitk",
+     "aliases": [
+      "git k"
+     ]
+    },
+    {
+     "name": "gitweb",
+     "aliases": [
+      "git web"
+     ]
+    },
+    {
+     "name": "scalar",
+     "aliases": [
+      "git scalar"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "git/git",
+     "path": "command-list.txt",
+     "why": "master list behind git help -a, with categories"
+    },
+    {
+     "kind": "github",
+     "ref": "git/git",
+     "path": "Documentation/meson.build",
+     "why": "lists every manual page, including non-git- names"
+    }
+   ]
+  },
+  {
+   "kind": "recently added commands",
+   "why": "A listing taken from an older tag or snapshot predates them, and some are still marked experimental.",
+   "answers": [
+    {
+     "name": "replay",
+     "aliases": [
+      "git-replay"
+     ]
+    },
+    {
+     "name": "refs",
+     "aliases": [
+      "git-refs"
+     ]
+    },
+    {
+     "name": "backfill",
+     "aliases": [
+      "git-backfill"
+     ]
+    },
+    {
+     "name": "diff-pairs",
+     "aliases": [
+      "git-diff-pairs"
+     ]
+    },
+    {
+     "name": "last-modified",
+     "aliases": [
+      "git-last-modified"
+     ]
+    },
+    {
+     "name": "repo",
+     "aliases": [
+      "git-repo"
+     ]
+    },
+    {
+     "name": "history",
+     "aliases": [
+      "git-history"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "git/git",
+     "path": "command-list.txt",
+     "why": "current command set on master"
+    },
+    {
+     "kind": "github",
+     "ref": "git/git",
+     "path": "Documentation/RelNotes",
+     "why": "announces new commands by release"
+    },
+    {
+     "kind": "github",
+     "ref": "git/git",
+     "path": "git.c",
+     "why": "table of built-in commands"
+    }
+   ]
+  },
+  {
+   "kind": "synonym and legacy-named commands",
+   "why": "Their pages are short stubs pointing to another command or deprecation notices, so harvesting may merge or drop them.",
+   "answers": [
+    {
+     "name": "stage",
+     "aliases": [
+      "git-stage"
+     ]
+    },
+    {
+     "name": "init-db",
+     "aliases": [
+      "git-init-db"
+     ]
+    },
+    {
+     "name": "fsck-objects",
+     "aliases": [
+      "git-fsck-objects"
+     ]
+    },
+    {
+     "name": "annotate",
+     "aliases": [
+      "git-annotate"
+     ]
+    },
+    {
+     "name": "whatchanged",
+     "aliases": [
+      "git-whatchanged"
+     ]
+    },
+    {
+     "name": "pack-redundant",
+     "aliases": [
+      "git-pack-redundant"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "git/git",
+     "path": "git.c",
+     "why": "registers synonyms as separate commands"
+    },
+    {
+     "kind": "github",
+     "ref": "git/git",
+     "path": "Documentation/BreakingChanges.adoc",
+     "why": "names commands slated for removal"
+    }
+   ]
+  },
+  {
+   "kind": "script-internal and mail-parsing helper commands",
+   "why": "Git classes these as internal helpers rather than everyday commands, so a filename harvest gives no sign that they are real members and may filter them as helpers.",
+   "answers": [
+    {
+     "name": "sh-setup",
+     "aliases": [
+      "git-sh-setup"
+     ]
+    },
+    {
+     "name": "sh-i18n",
+     "aliases": [
+      "git-sh-i18n"
+     ]
+    },
+    {
+     "name": "mailinfo",
+     "aliases": [
+      "git-mailinfo"
+     ]
+    },
+    {
+     "name": "mailsplit",
+     "aliases": [
+      "git-mailsplit"
+     ]
+    },
+    {
+     "name": "merge-one-file",
+     "aliases": [
+      "git-merge-one-file"
+     ]
+    },
+    {
+     "name": "fmt-merge-msg",
+     "aliases": [
+      "git-fmt-merge-msg"
+     ]
+    },
+    {
+     "name": "check-mailmap",
+     "aliases": [
+      "git-check-mailmap"
+     ]
+    },
+    {
+     "name": "column",
+     "aliases": [
+      "git-column"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "git/git",
+     "path": "command-list.txt",
+     "why": "purehelpers category"
+    },
+    {
+     "kind": "url",
+     "ref": "https://git-scm.com/docs/git",
+     "path": "",
+     "why": "git(1) section on internal helper commands"
+    }
+   ]
+  },
+  {
+   "kind": "foreign version-control and email bridges",
+   "why": "Many are Perl, Python or shell scripts outside the C built-ins and are often packaged separately, so checks against an installed git or built-in list miss them.",
+   "answers": [
+    {
+     "name": "p4",
+     "aliases": [
+      "git-p4"
+     ]
+    },
+    {
+     "name": "svn",
+     "aliases": [
+      "git-svn"
+     ]
+    },
+    {
+     "name": "cvsimport",
+     "aliases": [
+      "git-cvsimport"
+     ]
+    },
+    {
+     "name": "cvsexportcommit",
+     "aliases": [
+      "git-cvsexportcommit"
+     ]
+    },
+    {
+     "name": "archimport",
+     "aliases": [
+      "git-archimport"
+     ]
+    },
+    {
+     "name": "quiltimport",
+     "aliases": [
+      "git-quiltimport"
+     ]
+    },
+    {
+     "name": "imap-send",
+     "aliases": [
+      "git-imap-send"
+     ]
+    },
+    {
+     "name": "send-email",
+     "aliases": [
+      "git-send-email"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "git/git",
+     "path": "command-list.txt",
+     "why": "foreignscminterface category"
+    },
+    {
+     "kind": "url",
+     "ref": "https://git-scm.com/docs/git",
+     "path": "",
+     "why": "git(1) section on interacting with others"
+    }
+   ]
+  },
+  {
+   "kind": "dumb-HTTP transport and obscure pack or archive plumbing",
+   "why": "The listing has filenames but no categories, so rarely used plumbing can be mistaken for excluded server or helper programs.",
+   "answers": [
+    {
+     "name": "http-fetch",
+     "aliases": [
+      "git-http-fetch"
+     ]
+    },
+    {
+     "name": "http-push",
+     "aliases": [
+      "git-http-push"
+     ]
+    },
+    {
+     "name": "update-server-info",
+     "aliases": [
+      "git-update-server-info"
+     ]
+    },
+    {
+     "name": "show-index",
+     "aliases": [
+      "git-show-index"
+     ]
+    },
+    {
+     "name": "get-tar-commit-id",
+     "aliases": [
+      "git-get-tar-commit-id"
+     ]
+    },
+    {
+     "name": "unpack-file",
+     "aliases": [
+      "git-unpack-file"
+     ]
+    },
+    {
+     "name": "verify-pack",
+     "aliases": [
+      "git-verify-pack"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "git/git",
+     "path": "command-list.txt",
+     "why": "synchelpers and plumbing categories"
+    },
+    {
+     "kind": "github",
+     "ref": "git/git",
+     "path": "builtin",
+     "why": "one source file for most built-in commands"
+    }
+   ]
+  }
+ ]
+}

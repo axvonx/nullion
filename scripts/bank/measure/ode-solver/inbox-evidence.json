@@ -1,10 +1,58 @@
 {
+ "AB5": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqAdamsBashforthMoulton.AB5",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ABDF2": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqBDF.ABDF2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ABM32": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqAdamsBashforthMoulton.ABM32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ABM43": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqAdamsBashforthMoulton.ABM43",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ABM54": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqAdamsBashforthMoulton.ABM54",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "ACDC": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "AN5": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqNordsieck.AN5",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Adams method": [
@@ -21,12 +69,74 @@
    "when": "2026-12-06"
   }
  ],
+ "Adams-Bashforth": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqAdamsBashforthMoulton.AB3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqAdamsBashforthMoulton.AB4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Adams-Moulton": [
   {
    "source": "https://docs.sciml.ai/DiffEqDocs/dev/solvers/ode_solve/",
    "text": "deSolveDiffEq.impAdams",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "AitkenNeville": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqExtrapolation.AitkenNeville",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Alshina2": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowOrderRK.Alshina2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Alshina3": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowOrderRK.Alshina3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Alshina6": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowOrderRK.Alshina6",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Anas5(w)": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowOrderRK.Anas5(w)",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Assimulo": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "AutoDP5": [
@@ -83,6 +193,18 @@
    "text": "deSolveDiffEq.bdf_d",
    "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://docs.sciml.ai/DiffEqDocs/stable/solvers/ode_solve/",
+   "text": "deSolveDiffEq.bdf_d",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "deSolveDiffEq.bdf_d",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "BS3": [
@@ -91,6 +213,14 @@
    "text": "OrdinaryDiffEqLowOrderRK.BS3",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "BS5": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowOrderRK.BS5",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Backward Euler method": [
@@ -105,6 +235,12 @@
    "text": "Backward Euler",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "GeometricIntegratorsDiffEq.GIImplicitEuler",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Beeman's algorithm": [
@@ -119,6 +255,20 @@
    "text": "Beeman's algorithm",
    "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Berkeley Madonna": [
+  {
+   "source": "wiki:Berkeley Madonna",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Madonna",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Blanes-Moan": [
@@ -153,6 +303,48 @@
    "text": "SciPyDiffEq.RK23",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://docs.sciml.ai/DiffEqDocs/stable/solvers/ode_solve/",
+   "text": "BridgeDiffEq.BridgeBS3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "BridgeDiffEq.BridgeBS3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Boris pusher": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Boris algorithm, Boris method",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BridgeDiffEq": [
+  {
+   "source": "https://docs.sciml.ai/DiffEqDocs/stable/solvers/ode_solve/",
+   "text": "BridgeDiffEq",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "BridgeDiffEq",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BridgeDiffEq.jl": [
+  {
+   "source": "https://docs.sciml.ai/DiffEqDocs/stable/solvers/ode_solve/",
+   "text": "BridgeDiffEq.jl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Bulirsch–Stoer method": [
@@ -161,6 +353,142 @@
    "text": "Bulirsch–Stoer algorithm",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "CFRLDDRK64": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowStorageRK.CFRLDDRK64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CKLLSRK43_2": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowStorageRK.CKLLSRK43_2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CKLLSRK54_3C": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowStorageRK.CKLLSRK54_3C",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CKLLSRK54_3C_3R": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowStorageRK.CKLLSRK54_3C_3R",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CKLLSRK54_3M_3R": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowStorageRK.CKLLSRK54_3M_3R",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CKLLSRK54_3M_4R": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowStorageRK.CKLLSRK54_3M_4R",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CKLLSRK54_3N_3R": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowStorageRK.CKLLSRK54_3N_3R",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CKLLSRK54_3N_4R": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowStorageRK.CKLLSRK54_3N_4R",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CKLLSRK65_4M_4R": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowStorageRK.CKLLSRK65_4M_4R",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CKLLSRK75_4M_5R": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowStorageRK.CKLLSRK75_4M_5R",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CKLLSRK85_4C_3R": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowStorageRK.CKLLSRK85_4C_3R",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CKLLSRK85_4FM_4R": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowStorageRK.CKLLSRK85_4FM_4R",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CKLLSRK85_4M_3R": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowStorageRK.CKLLSRK85_4M_3R",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CKLLSRK85_4P_3R": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowStorageRK.CKLLSRK85_4P_3R",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CKLLSRK95_4C": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowStorageRK.CKLLSRK95_4C",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CKLLSRK95_4M": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowStorageRK.CKLLSRK95_4M",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CKLLSRK95_4S": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowStorageRK.CKLLSRK95_4S",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "CVODE": [
@@ -175,6 +503,20 @@
    "text": "Sundials.CVODE_Adams",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "Sundials.CVODE_BDF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CarpenterKennedy2N54": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowStorageRK.CarpenterKennedy2N54",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Cash4": [
@@ -231,6 +573,30 @@
    "when": "2026-12-06"
   }
  ],
+ "DASKR": [
+  {
+   "source": "https://docs.sciml.ai/DiffEqDocs/stable/solvers/ode_solve/",
+   "text": "DASKR.jl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DDEABM": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "ODEInterfaceDiffEq.ddeabm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DDEBDF": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "ODEInterfaceDiffEq.ddebdf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "DDRIV": [
   {
    "source": "model memory",
@@ -271,6 +637,30 @@
    "when": "2026-12-21"
   }
  ],
+ "DGLDDRK73_C": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowStorageRK.DGLDDRK73_C",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DGLDDRK84_C": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowStorageRK.DGLDDRK84_C",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DGLDDRK84_F": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowStorageRK.DGLDDRK84_F",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "DKLAG6": [
   {
    "source": "model memory",
@@ -279,12 +669,44 @@
    "when": "2026-12-21"
   }
  ],
+ "DP8": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqHighOrderRK.DP8",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DPM-Solver": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DPM Solver",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DPM-Solver++": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DPM++",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "DVERK": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "DiffEqGPU": [
+  {
+   "source": "https://docs.sciml.ai/DiffEqDocs/stable/solvers/ode_solve/",
+   "text": "DiffEqGPU",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Dormand-Prince": [
@@ -311,6 +733,12 @@
    "text": "SciPyDiffEq.RK45",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowOrderRK.DP5",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "EPIRK4s3A": [
@@ -345,6 +773,62 @@
    "when": "2026-12-07"
   }
  ],
+ "EPIRK5s3": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqExponentialRK.EPIRK5s3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ESDIRK436L2SA2": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqSDIRK.ESDIRK436L2SA2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ESDIRK437L2SA": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqSDIRK.ESDIRK437L2SA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ESDIRK547L2SA2": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqSDIRK.ESDIRK547L2SA2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ESDIRK54I8L2SA": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqSDIRK.ESDIRK54I8L2SA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ESERK5": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqStabilizedRK.ESERK5",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ETD2": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqExponentialRK.ETD2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "ETDRK2": [
   {
    "source": "https://docs.sciml.ai/DiffEqDocs/v6.19/solvers/ode_solve/",
@@ -375,6 +859,20 @@
    "text": "EXPRB53s3",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Euler's method": [
+  {
+   "source": "https://docs.sciml.ai/DiffEqDocs/stable/solvers/ode_solve/",
+   "text": "GeometricIntegratorsDiffEq.GIEuler",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "GeometricIntegratorsDiffEq.GIEuler",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Exp4": [
@@ -479,12 +977,48 @@
    "when": "2026-12-07"
   }
  ],
+ "ExtrapolationMidpointDeuflhard": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqExtrapolation.ExtrapolationMidpointDeuflhard",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "FATODE": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "FBDF": [
+  {
+   "source": "github:SciML/DiffEqDocs.jl docs/src/solvers/ode_solve.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://docs.sciml.ai/DiffEqDocs/stable/solvers/ode_solve/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called QNDF, fixed-leading coefficient BDF",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FRK65(w=0)": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowOrderRK.FRK65(w=0)",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Feagin10": [
@@ -531,6 +1065,54 @@
    "text": "GISRK3",
    "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "GPUEuler": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "SimpleDiffEq.GPUEuler",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GPURK4": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "SimpleDiffEq.GPURK4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GPUSimpleATsit5": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "SimpleDiffEq.GPUSimpleATsit5",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GPUVern7": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "SimpleDiffEq.GPUVern7",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GPUVern9": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "SimpleDiffEq.GPUVern9",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GRK4A": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqRosenbrock.GRK4A",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "GRK4T": [
@@ -581,6 +1163,104 @@
    "when": "2026-12-07"
   }
  ],
+ "GeometricIntegrators.jl": [
+  {
+   "source": "https://docs.sciml.ai/DiffEqDocs/stable/solvers/ode_solve/",
+   "text": "GeometricIntegrators.jl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GeometricIntegratorsDiffEq": [
+  {
+   "source": "https://docs.sciml.ai/DiffEqDocs/stable/solvers/ode_solve/",
+   "text": "GeometricIntegratorsDiffEq",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "GeometricIntegratorsDiffEq",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GeometricIntegratorsDiffEq.GICrouzeix": [
+  {
+   "source": "https://docs.sciml.ai/DiffEqDocs/stable/solvers/ode_solve/",
+   "text": "GeometricIntegratorsDiffEq.GICrouzeix",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "GeometricIntegratorsDiffEq.GICrouzeix",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GeometricIntegratorsDiffEq.GIGLRK(s)": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "GeometricIntegratorsDiffEq.GIGLRK(s)",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GeometricIntegratorsDiffEq.GIKutta": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "GeometricIntegratorsDiffEq.GIKutta",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GeometricIntegratorsDiffEq.GIQinZhang": [
+  {
+   "source": "https://docs.sciml.ai/DiffEqDocs/stable/solvers/ode_solve/",
+   "text": "GeometricIntegratorsDiffEq.GIQinZhang",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "GeometricIntegratorsDiffEq.GIQinZhang",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GeometricIntegratorsDiffEq.GIRK438": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "GeometricIntegratorsDiffEq.GIRK438",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GeometricIntegratorsDiffEq.GIRunge": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "GeometricIntegratorsDiffEq.GIRunge",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GeometricIntegratorsDiffEq.GISRK3": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "GeometricIntegratorsDiffEq.GISRK3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GeometricIntegratorsDiffEq.GISSPRK3": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "GeometricIntegratorsDiffEq.GISSPRK3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "HNV": [
   {
    "source": "https://math.ivanovo.ac.ru/dalgebra/Khashin/rk/sh_rk.html",
@@ -597,12 +1277,34 @@
    "when": "2026-12-07"
   }
  ],
+ "Hairer42": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqSDIRK.Hairer42",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Hamming's method": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Heun's method": [
+  {
+   "source": "https://docs.sciml.ai/DiffEqDocs/stable/solvers/ode_solve/",
+   "text": "GeometricIntegratorsDiffEq.GIHeun2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "GeometricIntegratorsDiffEq.GIHeun2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Heun's method (second order)": [
@@ -637,6 +1339,22 @@
    "when": "2026-12-07"
   }
  ],
+ "HochOst4": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqExponentialRK.HochOst4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "IAS15": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Implicit midpoint": [
   {
    "source": "https://docs.sciml.ai/DiffEqDocs/v6.19/solvers/ode_solve/",
@@ -649,6 +1367,44 @@
    "text": "GIImplicitMidpoint",
    "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "GeometricIntegratorsDiffEq.GIImplicitMidpoint",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ImplicitDeuflhardExtrapolation": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqExtrapolation.ImplicitDeuflhardExtrapolation",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ImplicitEulerExtrapolation": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqExtrapolation.ImplicitEulerExtrapolation",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "JVODE_Adams": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqNordsieck.JVODE_Adams",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "JiTCODE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called jitcode",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "KVAERNO_4_2_3": [
@@ -675,12 +1431,44 @@
    "when": "2026-12-07"
   }
  ],
+ "KenCarp3": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqSDIRK.KenCarp3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "KenCarp4": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "KenCarp47": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqSDIRK.KenCarp47",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "KenCarp5": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqSDIRK.KenCarp5",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "KenCarp58": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqSDIRK.KenCarp58",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Kraaijevanger-Spijker": [
@@ -705,6 +1493,52 @@
    "when": "2026-12-07"
   }
  ],
+ "Kutta's 3/8 rule": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called 3/8 rule, 3/8-rule Runge-Kutta, RK 3/8, Runge-Kutta 3/8",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "KuttaPRK2p5": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqPRK.KuttaPRK2p5",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kvaerno3": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqSDIRK.Kvaerno3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kvaerno4": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqSDIRK.Kvaerno4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kvaerno5": [
+  {
+   "source": "github:patrick-kidger/diffrax diffrax/_solver",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Kværnø 5/4",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "LIMEX": [
   {
    "source": "model memory",
@@ -727,6 +1561,14 @@
    "text": "deSolveDiffEq.lsodes",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "LSODI": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DLSODI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Lawson-Euler": [
@@ -759,12 +1601,38 @@
    "when": "2026-12-07"
   }
  ],
+ "Lobatto IIIA": [
+  {
+   "source": "https://docs.sciml.ai/DiffEqDocs/stable/solvers/ode_solve/",
+   "text": "GeometricIntegratorsDiffEq.GILobattoIIIA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "GeometricIntegratorsDiffEq.GILobattoIIIA(s)",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Lobatto IIIB": [
   {
    "source": "https://docs.sciml.ai/DiffEqDocs/v6.19/solvers/ode_solve/",
    "text": "GILobattoIIIB",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://docs.sciml.ai/DiffEqDocs/stable/solvers/ode_solve/",
+   "text": "GeometricIntegratorsDiffEq.GILobattoIIIB",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "GeometricIntegratorsDiffEq.GILobattoIIIB(s)",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Lobatto IIIC": [
@@ -773,6 +1641,18 @@
    "text": "GILobattoIIIC",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://docs.sciml.ai/DiffEqDocs/stable/solvers/ode_solve/",
+   "text": "GeometricIntegratorsDiffEq.GILobattoIIIC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "GeometricIntegratorsDiffEq.GILobattoIIIC(s)",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Lobatto IIID": [
@@ -781,6 +1661,18 @@
    "text": "GILobattoIIID",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://docs.sciml.ai/DiffEqDocs/stable/solvers/ode_solve/",
+   "text": "GeometricIntegratorsDiffEq.GILobattoIIID",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "GeometricIntegratorsDiffEq.GILobattoIIID(s)",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Lobatto IIIE": [
@@ -789,6 +1681,18 @@
    "text": "GILobattoIIIE",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://docs.sciml.ai/DiffEqDocs/stable/solvers/ode_solve/",
+   "text": "GeometricIntegratorsDiffEq.GILobattoIIIE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "GeometricIntegratorsDiffEq.GILobattoIIIE(s)",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Lobatto IIIF": [
@@ -797,6 +1701,18 @@
    "text": "GILobattoIIIF",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://docs.sciml.ai/DiffEqDocs/stable/solvers/ode_solve/",
+   "text": "GeometricIntegratorsDiffEq.GILobattoIIIF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "GeometricIntegratorsDiffEq.GILobattoIIIF(s)",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Local linearization method": [
@@ -805,6 +1721,22 @@
    "text": "Numerical method for differential equations",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "LoopEuler": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "SimpleDiffEq.LoopEuler",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LoopRK4": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "SimpleDiffEq.LoopRK4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Low-Storage Methods": [
@@ -829,12 +1761,58 @@
    "when": "2026-12-06"
   }
  ],
+ "MEBDF2": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqBDF.MEBDF2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "MEBDFI": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "MERCURIUS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MSRK5": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowOrderRK.MSRK5",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MSRK6": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowOrderRK.MSRK6",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MUSN": [
+  {
+   "source": "url:https://www.netlib.org/ode/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MUSL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Mathcad odesolve": [
@@ -851,6 +1829,30 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "NDBLSRK124": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowStorageRK.NDBLSRK124",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "NDBLSRK134": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowStorageRK.NDBLSRK134",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "NDBLSRK144": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowStorageRK.NDBLSRK144",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "NDF": [
@@ -897,6 +1899,22 @@
    "when": "2026-12-06"
   }
  ],
+ "NordsieckBDF": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqBDF.NordsieckBDF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "NorsettEuler": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqExponentialRK.NorsettEuler",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Numerov method": [
   {
    "source": "https://en.wikipedia.org/wiki/Numerov%27s_method",
@@ -919,12 +1937,28 @@
    "when": "2026-12-07"
   }
  ],
+ "ODESolve": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called REDUCE ODESolve",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "ODEX": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "ORK256": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowStorageRK.ORK256",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Operator splitting": [
@@ -941,12 +1975,44 @@
    "when": "2026-12-06"
   }
  ],
+ "OrdinaryDiffEq.jl": [
+  {
+   "source": "https://docs.sciml.ai/DiffEqDocs/stable/solvers/ode_solve/",
+   "text": "OrdinaryDiffEqAMF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Orthogonal collocation": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Owren-Zen 3": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowOrderRK.OwrenZen3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Owren-Zen 4": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowOrderRK.OwrenZen4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Owren-Zen 5": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowOrderRK.OwrenZen5",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "PASVA3": [
@@ -979,6 +2045,20 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "https://docs.sciml.ai/DiffEqDocs/stable/solvers/ode_solve/",
+   "text": "PETScDiffEq",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PFRK87(w=0)": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqHighOrderRK.PFRK87(w=0)",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "PRK": [
@@ -1021,6 +2101,86 @@
    "when": "2026-12-07"
   }
  ],
+ "ParsaniKetchesonDeconinck3S105": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowStorageRK.ParsaniKetchesonDeconinck3S105",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ParsaniKetchesonDeconinck3S173": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowStorageRK.ParsaniKetchesonDeconinck3S173",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ParsaniKetchesonDeconinck3S184": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowStorageRK.ParsaniKetchesonDeconinck3S184",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ParsaniKetchesonDeconinck3S205": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowStorageRK.ParsaniKetchesonDeconinck3S205",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ParsaniKetchesonDeconinck3S32": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowStorageRK.ParsaniKetchesonDeconinck3S32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ParsaniKetchesonDeconinck3S53": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowStorageRK.ParsaniKetchesonDeconinck3S53",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ParsaniKetchesonDeconinck3S82": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowStorageRK.ParsaniKetchesonDeconinck3S82",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ParsaniKetchesonDeconinck3S94": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowStorageRK.ParsaniKetchesonDeconinck3S94",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ProbNumDiffEq.EK0": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "ProbNumDiffEq.EK0(order=3)",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ProbNumDiffEq.EK1": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "ProbNumDiffEq.EK1(order=3)",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "ProbNumDiffEq.jl": [
   {
    "source": "https://docs.sciml.ai/DiffEqDocs/dev/solvers/ode_solve/",
@@ -1035,6 +2195,14 @@
    "when": "2026-12-06"
   }
  ],
+ "PyDSTool": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "QBDF": [
   {
    "source": "https://docs.sciml.ai/DiffEqDocs/v6.19/solvers/ode_solve/",
@@ -1043,12 +2211,160 @@
    "when": "2026-12-07"
   }
  ],
+ "QBDF1": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqBDF.QBDF1",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "QBDF2": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqBDF.QBDF2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "QNDF": [
+  {
+   "source": "github:SciML/DiffEqDocs.jl docs/src/solvers/ode_solve.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called quasi-constant step NDF",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "QNDF1": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqBDF.QNDF1",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "QNDF2": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqBDF.QNDF2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Qin–Zhang": [
   {
    "source": "https://docs.sciml.ai/DiffEqDocs/v6.19/solvers/ode_solve/",
    "text": "GIQinZhang",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "QuDiffEq": [
+  {
+   "source": "https://docs.sciml.ai/DiffEqDocs/stable/solvers/ode_solve/",
+   "text": "QuDiffEq",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "QuDiffEq",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "QuDiffEq.QuLDE(k)": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "QuDiffEq.QuLDE(k)",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "QuDiffEq.QuNLDE(k,ϵ)": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "QuDiffEq.QuNLDE(k,ϵ)",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "QuDiffEq.jl": [
+  {
+   "source": "https://docs.sciml.ai/DiffEqDocs/stable/solvers/ode_solve/",
+   "text": "QuDiffEq.jl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "QuantumNLDiffEq": [
+  {
+   "source": "https://docs.sciml.ai/DiffEqDocs/stable/solvers/ode_solve/",
+   "text": "QuantumNLDiffEq",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "RDPK3Sp35": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowStorageRK.RDPK3Sp35",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "RDPK3Sp49": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowStorageRK.RDPK3Sp49",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "RDPK3Sp510": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowStorageRK.RDPK3Sp510",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "RDPK3SpFSAL35": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowStorageRK.RDPK3SpFSAL35",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "RDPK3SpFSAL49": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowStorageRK.RDPK3SpFSAL49",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "RDPK3SpFSAL510": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowStorageRK.RDPK3SpFSAL510",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "RK46NL": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowStorageRK.RK46NL",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "RK67a": [
@@ -1099,12 +2415,90 @@
    "when": "2026-12-07"
   }
  ],
+ "RKC": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqStabilizedRK.RKC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "RKO65": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowOrderRK.RKO65",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "RKSUITE": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "ROCK2": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqStabilizedRK.ROCK2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ROCK4": [
+  {
+   "source": "github:SciML/DiffEqDocs.jl docs/src/solvers/ode_solve.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ROCK2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ROS2": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqRosenbrock.ROS2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ROS2PR": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqRosenbrock.ROS2PR",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ROS2S": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqRosenbrock.ROS2S",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ROS3": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqRosenbrock.ROS3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ROS34PRw": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqRosenbrock.ROS34PRw",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "ROS34PW1a": [
@@ -1123,12 +2517,72 @@
    "when": "2026-12-06"
   }
  ],
+ "ROS34PW2": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqRosenbrock.ROS34PW2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ROS34PW3": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqRosenbrock.ROS34PW3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ROS3P": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqRosenbrock.ROS3P",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ROS3PR": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqRosenbrock.ROS3PR",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ROS3PRL": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqRosenbrock.ROS3PRL",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ROS3PRL2": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqRosenbrock.ROS3PRL2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Radau IA": [
   {
    "source": "https://docs.sciml.ai/DiffEqDocs/v6.19/solvers/ode_solve/",
    "text": "GIRadauIA",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://docs.sciml.ai/DiffEqDocs/stable/solvers/ode_solve/",
+   "text": "GeometricIntegratorsDiffEq.GIRadauIA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "GeometricIntegratorsDiffEq.GIRadauIA(s)",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Radau IIA": [
@@ -1137,6 +2591,32 @@
    "text": "deSolveDiffEq.radau",
    "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://docs.sciml.ai/DiffEqDocs/stable/solvers/ode_solve/",
+   "text": "GeometricIntegratorsDiffEq.GIRadauIIA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "GeometricIntegratorsDiffEq.GIRadauIIA(s)",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqFIRK.RadauIIA5",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "RadauIIA3": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqFIRK.RadauIIA3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Ralston's method": [
@@ -1145,6 +2625,24 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "GeometricIntegratorsDiffEq.GIRalston2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "GeometricIntegratorsDiffEq.GIRalston3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowOrderRK.Ralston",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Ralston's second-order method": [
@@ -1169,6 +2667,90 @@
    "text": "Time-stepping algorithm in molecular dynamics",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Rodas23W": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqRosenbrock.Rodas23W",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Rodas3": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqRosenbrock.Rodas3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Rodas3P": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqRosenbrock.Rodas3P",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Rodas4": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqRosenbrock.Rodas4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Rodas42": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqRosenbrock.Rodas42",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Rodas4P": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqRosenbrock.Rodas4P",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Rodas4P2": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqRosenbrock.Rodas4P2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Rodas5": [
+  {
+   "source": "url:https://docs.sciml.ai/DiffEqDocs/stable/solvers/ode_solve/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Rodas5P",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Rodas5P": [
+  {
+   "source": "github:SciML/DiffEqDocs.jl docs/src/solvers/ode_solve.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Rodas5",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Ros4LStab": [
@@ -1205,6 +2787,12 @@
    "text": "Rosenbrock Methods",
    "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://docs.sciml.ai/DiffEqDocs/stable/solvers/ode_solve/",
+   "text": "Rosenbrock / Rosenbrock-W",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Rosenbrock-W methods": [
@@ -1219,6 +2807,36 @@
    "text": "Rosenbrock-W Methods",
    "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Rosenbrock23": [
+  {
+   "source": "url:https://docs.sciml.ai/DiffEqDocs/stable/solvers/ode_solve/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Rosenbrock32": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqRosenbrock.Rosenbrock32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "RosenbrockW6S4OS": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqRosenbrock.RosenbrockW6S4OS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Runge's method": [
@@ -1261,6 +2879,30 @@
    "text": "GeometricIntegratorsDiffEq.GIRK416",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://docs.sciml.ai/DiffEqDocs/stable/solvers/ode_solve/",
+   "text": "BridgeDiffEq.BridgeR3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "BridgeDiffEq.BridgeR3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqExplicitRK.ExplicitRK",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "GeometricIntegratorsDiffEq.GIRK4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Runge-Kutta-Nyström": [
@@ -1305,6 +2947,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Ruth's method": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Ruth third-order",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SAYFY_ABURUB_6_3_4": [
   {
    "source": "https://docs.sciml.ai/DiffEqDocs/v6.19/solvers/ode_solve/",
@@ -1341,12 +2991,156 @@
    "when": "2026-12-07"
   }
  ],
+ "SERK2": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqStabilizedRK.SERK2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SHLDDRK64": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowStorageRK.SHLDDRK64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SIR54": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowOrderRK.SIR54",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "SSPRK": [
   {
    "source": "https://docs.sciml.ai/DiffEqDocs/dev/solvers/ode_solve/",
    "text": "OrdinaryDiffEqSSPRK",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SSPRK104": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqSSPRK.SSPRK104",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SSPRK22": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqSSPRK.SSPRK22",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SSPRK33": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqSSPRK.SSPRK33",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SSPRK43": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqSSPRK.SSPRK43",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SSPRK432": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqSSPRK.SSPRK432",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SSPRK53": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqSSPRK.SSPRK53",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SSPRK53_2N1": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqSSPRK.SSPRK53_2N1",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SSPRK54": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqSSPRK.SSPRK54",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SSPRK63": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqSSPRK.SSPRK63",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SSPRK73": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqSSPRK.SSPRK73",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SSPRK83": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqSSPRK.SSPRK83",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SSPRK932": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqSSPRK.SSPRK932",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SSPRKMSVS32": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqSSPRK.SSPRKMSVS32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SSPRKMSVS43": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqSSPRK.SSPRKMSVS43",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SSPSDIRK2": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqSDIRK.SSPSDIRK2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "STRIDE": [
@@ -1365,6 +3159,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Scholz4_7": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqRosenbrock.Scholz4_7",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Semi-implicit Euler method": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Runge%E2%80%93Kutta_methods",
@@ -1379,6 +3181,38 @@
    "when": "2026-12-07"
   }
  ],
+ "SimpleATsit5": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "SimpleDiffEq.SimpleATsit5",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SimpleEuler": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "SimpleDiffEq.SimpleEuler",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SimpleRK4": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "SimpleDiffEq.SimpleRK4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SimpleTsit5": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "SimpleDiffEq.SimpleTsit5",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Stabilized Runge-Kutta": [
   {
    "source": "https://docs.sciml.ai/DiffEqDocs/dev/solvers/ode_solve/",
@@ -1387,12 +3221,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Stabilized explicit methods": [
+  {
+   "source": "https://docs.sciml.ai/DiffEqDocs/stable/solvers/ode_solve/",
+   "text": "Stabilized Explicit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Stabilized implicit Runge-Kutta": [
   {
    "source": "https://docs.sciml.ai/DiffEqDocs/dev/solvers/ode_solve/",
    "text": "OrdinaryDiffEqStabilizedIRK",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Stepanov 5": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowOrderRK.Stepanov5",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Strang splitting": [
@@ -1433,6 +3283,14 @@
    "when": "2026-12-07"
   }
  ],
+ "TIDES": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Taylor Integrator of Differential Equations",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "TR-BDF2": [
   {
    "source": "model memory",
@@ -1447,6 +3305,14 @@
    "text": "TRBDF2_3_3_2",
    "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "TSLDDRK74": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowStorageRK.TSLDDRK74",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "TanYam7": [
@@ -1487,6 +3353,84 @@
    "text": "TsitPap8",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "VCAB3": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqAdamsBashforthMoulton.VCAB3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "VCAB4": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqAdamsBashforthMoulton.VCAB4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "VCAB5": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqAdamsBashforthMoulton.VCAB5",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "VCABM": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqAdamsBashforthMoulton.VCABM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "VCABM3": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqAdamsBashforthMoulton.VCABM3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "VCABM4": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqAdamsBashforthMoulton.VCABM4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "VCABM5": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqAdamsBashforthMoulton.VCABM5",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "VNODE-LP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called VNODE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "VODPK": [
+  {
+   "source": "url:https://www.netlib.org/ode/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DVODPK",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Variational integrator": [
@@ -1539,6 +3483,50 @@
    "when": "2026-12-07"
   }
  ],
+ "Vern6": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqVerner.Vern6",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Vern7": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqVerner.Vern7",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Vern8": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqVerner.Vern8",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Vern9": [
+  {
+   "source": "github:SciML/DiffEqDocs.jl docs/src/solvers/ode_solve.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://docs.sciml.ai/DiffEqDocs/stable/solvers/ode_solve/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Verner 9/8",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Verner": [
   {
    "source": "https://docs.sciml.ai/DiffEqDocs/dev/solvers/ode_solve/",
@@ -1555,12 +3543,28 @@
    "when": "2026-12-07"
   }
  ],
+ "WHFast": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Wisdom-Holman": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "XPPAUT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called XPP, XPP-Aut",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Yoshida integrator": [
@@ -1607,12 +3611,60 @@
    "when": "2026-12-21"
   }
  ],
+ "heyoka": [
+  {
+   "source": "github:bluescarni/heyoka README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called heyoka.py",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "impAdams_d": [
+  {
+   "source": "https://docs.sciml.ai/DiffEqDocs/stable/solvers/ode_solve/",
+   "text": "deSolveDiffEq.impAdams_d",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "deSolveDiffEq.impAdams_d",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "midpoint method": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "GeometricIntegratorsDiffEq.GIMidpoint",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqLowOrderRK.Midpoint",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "mstep": [
   {
    "source": "https://docs.sciml.ai/DiffEqDocs/dev/solvers/ode_solve/",
    "text": "mstep",
    "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://docs.sciml.ai/DiffEqDocs/stable/solvers/ode_solve/",
+   "text": "mstep",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "ode113": [
@@ -1635,6 +3687,12 @@
    "text": "ode23 –> BS3",
    "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://docs.sciml.ai/DiffEqDocs/stable/solvers/ode_solve/",
+   "text": "ode23 –> BS3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "ode23 (Bogacki–Shampine)": [
@@ -1643,6 +3701,18 @@
    "text": "deSolveDiffEq.ode23",
    "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://docs.sciml.ai/DiffEqDocs/stable/solvers/ode_solve/",
+   "text": "deSolveDiffEq.ode23",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "deSolveDiffEq.ode23",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "ode23t": [
@@ -1665,6 +3735,12 @@
    "text": "ode23t –> Trapezoid",
    "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://docs.sciml.ai/DiffEqDocs/stable/solvers/ode_solve/",
+   "text": "ode23t –> Trapezoid",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "ode23tb": [
@@ -1707,6 +3783,40 @@
    "text": "deSolveDiffEq.ode45",
    "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://docs.sciml.ai/DiffEqDocs/stable/solvers/ode_solve/",
+   "text": "deSolveDiffEq.ode45",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "deSolveDiffEq.ode45",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ode4ms": [
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "ODE.ode4ms",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ode4s": [
+  {
+   "source": "https://docs.sciml.ai/DiffEqDocs/stable/solvers/ode_solve/",
+   "text": "ODE.ode4s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "ODE.ode4s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "ode78": [
@@ -1731,6 +3841,14 @@
    "when": "2026-12-21"
   }
  ],
+ "odespy": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "predictor–corrector method": [
   {
    "source": "https://en.wikipedia.org/wiki/Linear_multistep_method",
@@ -1745,6 +3863,18 @@
    "text": "deSolveDiffEq.rk4",
    "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://docs.sciml.ai/DiffEqDocs/stable/solvers/ode_solve/",
+   "text": "deSolveDiffEq.rk4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "deSolveDiffEq.rk4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "rk78dp": [
@@ -1763,12 +3893,28 @@
    "when": "2026-12-07"
   }
  ],
+ "scikits.odes": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called scikits-odes",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "torchdiffeq": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "torchode": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "trapezoidal method": [
@@ -1789,6 +3935,12 @@
    "text": "trapezoidal rule",
    "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://github.com/SciML/DiffEqDocs.jl/docs/src/solvers/ode_solve.md",
+   "text": "OrdinaryDiffEqSDIRK.Trapezoid",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ]
 }

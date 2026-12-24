@@ -1,0 +1,184 @@
+{
+ "since": "dfcdb507",
+ "new": 208,
+ "flags": [
+  {
+   "name": "_bisim",
+   "v": "out",
+   "why": "Code module identifier, not the measure's own name"
+  },
+  {
+   "name": "_cao",
+   "v": "out",
+   "why": "Code module identifier, not the measure's own name"
+  },
+  {
+   "name": "_clark",
+   "v": "out",
+   "why": "Code module identifier, not the measure's own name"
+  },
+  {
+   "name": "_clement",
+   "v": "out",
+   "why": "Code module identifier, not the measure's own name"
+  },
+  {
+   "name": "_cohen_kappa",
+   "v": "out",
+   "why": "Code module identifier, not the measure's own name"
+  },
+  {
+   "name": "_cole",
+   "v": "out",
+   "why": "Code module identifier, not the measure's own name"
+  },
+  {
+   "name": "_cormode_lz",
+   "v": "out",
+   "why": "Code module identifier, not the measure's own name"
+  },
+  {
+   "name": "_lig3",
+   "v": "out",
+   "why": "Code module identifier, not the measure's own name"
+  },
+  {
+   "name": "_maarel",
+   "v": "out",
+   "why": "Code module identifier, not the measure's own name"
+  },
+  {
+   "name": "_marking",
+   "v": "out",
+   "why": "Code module identifier, not the measure's own name"
+  },
+  {
+   "name": "_marking_metric",
+   "v": "out",
+   "why": "Code module identifier, not the measure's own name"
+  },
+  {
+   "name": "_masi",
+   "v": "out",
+   "why": "Code module identifier, not the measure's own name"
+  },
+  {
+   "name": "_mcewen_michael",
+   "v": "out",
+   "why": "Code module identifier, not the measure's own name"
+  },
+  {
+   "name": "_millar",
+   "v": "out",
+   "why": "Code module identifier, not the measure's own name"
+  },
+  {
+   "name": "_ms_contingency",
+   "v": "out",
+   "why": "Code module identifier, not the measure's own name"
+  },
+  {
+   "name": "_pearson_chi_squared",
+   "v": "out",
+   "why": "Code module identifier, not the measure's own name"
+  },
+  {
+   "name": "_positional_q_gram_overlap",
+   "v": "out",
+   "why": "Code module identifier, not the measure's own name"
+  },
+  {
+   "name": "_prefix",
+   "v": "same",
+   "why": "Code identifier for prefix similarity",
+   "of": "Longest common prefix"
+  },
+  {
+   "name": "_quantitative_jaccard",
+   "v": "out",
+   "why": "Code module identifier, not the measure's own name"
+  },
+  {
+   "name": "_rees_levenshtein",
+   "v": "out",
+   "why": "Code module identifier, not the measure's own name"
+  },
+  {
+   "name": "_relaxed_hamming",
+   "v": "out",
+   "why": "Code module identifier, not the measure's own name"
+  },
+  {
+   "name": "_roberts",
+   "v": "out",
+   "why": "Code module identifier, not the measure's own name"
+  },
+  {
+   "name": "_steffensen",
+   "v": "out",
+   "why": "Code module identifier, not the measure's own name"
+  },
+  {
+   "name": "_suffix",
+   "v": "same",
+   "why": "Code identifier for suffix similarity",
+   "of": "Longest common suffix"
+  },
+  {
+   "name": "_tarantula",
+   "v": "out",
+   "why": "Code module identifier, not the measure's own name"
+  },
+  {
+   "name": "_tetrachoric",
+   "v": "out",
+   "why": "Code module identifier, not the measure's own name"
+  },
+  {
+   "name": "_tichy",
+   "v": "out",
+   "why": "Code module identifier, not the measure's own name"
+  },
+  {
+   "name": "_unigram_subtuple",
+   "v": "out",
+   "why": "Code module identifier, not the measure's own name"
+  },
+  {
+   "name": "_upholt",
+   "v": "out",
+   "why": "Code module identifier, not the measure's own name"
+  },
+  {
+   "name": "Baroni-Urbani and Buser similarity",
+   "v": "same",
+   "why": "Original Baroni-Urbani and Buser similarity is variant I",
+   "of": "Baroni-Urbani-Buser I"
+  },
+  {
+   "name": "Covington distance",
+   "v": "same",
+   "why": "Same Covington measure with suffix added",
+   "of": "Covington"
+  },
+  {
+   "name": "Indice de Similitude-Guth",
+   "v": "same",
+   "why": "ISG abbreviates Indice de Similitude-Guth",
+   "of": "ISG"
+  },
+  {
+   "name": "Match Rating Approach comparison",
+   "v": "same",
+   "why": "Same MRA comparison measure",
+   "of": "Match rating approach"
+  },
+  {
+   "name": "Rogers-Tanimoto coefficient",
+   "v": "same",
+   "why": "Same measure with suffix added",
+   "of": "Rogers-Tanimoto"
+  }
+ ],
+ "applied": true
+}

@@ -1,7 +1,19 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "CRI-O": [
+   "cri-o",
+   15
+  ],
+  "Envoy": [
+   "envoy proxy",
+   20
+  ],
+  "Fluentd": [
+   "fluentd",
+   18
+  ],
   "ModemManager": [
    "modemmanager",
    14
@@ -14,9 +26,21 @@
    "networkmanager",
    79
   ],
+  "OpenOSPFD": [
+   "openospfd",
+   1
+  ],
   "PipeWire": [
    "pipewire",
    355
+  ],
+  "Traefik": [
+   "traefik",
+   353
+  ],
+  "UnrealIRCd": [
+   "unrealircd",
+   5
   ],
   "WindowServer": [
    "windowserver",
@@ -42,6 +66,10 @@
    "airportd",
    3
   ],
+  "amd": [
+   "berkeley automounter",
+   1
+  ],
   "amfid": [
    "amfid",
    1
@@ -65,6 +93,10 @@
   "apcupsd": [
    "apcupsd",
    3
+  ],
+  "apmd": [
+   "apmd",
+   4
   ],
   "apt-cacher-ng": [
    "apt-cacher-ng",
@@ -93,6 +125,10 @@
   "auditd": [
    "auditd",
    27
+  ],
+  "automount": [
+   "automount",
+   17
   ],
   "avahi-daemon": [
    "avahi-daemon",
@@ -148,6 +184,10 @@
   ],
   "bootpd": [
    "bootpd",
+   1
+  ],
+  "bpflogd": [
+   "bpflogd",
    1
   ],
   "bpftune": [
@@ -274,9 +314,17 @@
    "dbus",
    253
   ],
+  "dhclient": [
+   "dhclient",
+   3
+  ],
   "dhcpd": [
    "dhcpd",
    43
+  ],
+  "dhcrelay": [
+   "dhcrelay",
+   1
   ],
   "dicod": [
    "dicod",
@@ -342,6 +390,10 @@
    "ergochat",
    4
   ],
+  "esound": [
+   "esound",
+   2
+  ],
   "etcd": [
    "etcd",
    234
@@ -353,6 +405,10 @@
   "exim": [
    "exim4",
    10
+  ],
+  "fail2ban-server": [
+   "fail2ban",
+   260
   ],
   "fairplayd": [
    "fairplayd",
@@ -370,9 +426,17 @@
    "fcgiwrap",
    5
   ],
+  "fcron": [
+   "fcron",
+   4
+  ],
   "feedbackd": [
    "feedbackd",
    1
+  ],
+  "fetchmail": [
+   "fetchmail",
+   19
   ],
   "findmybeaconingd": [
    "findmybeaconingd",
@@ -385,6 +449,14 @@
   "fingerd": [
    "fingerd",
    13
+  ],
+  "firewalld": [
+   "firewalld",
+   35
+  ],
+  "fmd": [
+   "fault management daemon",
+   1
   ],
   "followupd": [
    "followupd",
@@ -470,6 +542,10 @@
    "hostapd",
    28
   ],
+  "hotplugd": [
+   "hotplugd",
+   1
+  ],
   "httpd": [
    "httpd",
    233
@@ -482,8 +558,24 @@
    "icinga2",
    3
   ],
+  "identd": [
+   "identd",
+   3
+  ],
   "identityservicesd": [
    "identityservicesd",
+   1
+  ],
+  "idmapd": [
+   "idmapd",
+   2
+  ],
+  "in.rlogind": [
+   "rlogind",
+   2
+  ],
+  "in.rshd": [
+   "rshd",
    1
   ],
   "incrond": [
@@ -493,6 +585,10 @@
   "inetd": [
    "inetd",
    47
+  ],
+  "influxd": [
+   "influxd",
+   1
   ],
   "init": [
    "init process",
@@ -590,6 +686,14 @@
    "kthreadd",
    1
   ],
+  "kube-proxy": [
+   "kube-proxy",
+   20
+  ],
+  "kubelet": [
+   "kubelet",
+   55
+  ],
   "launchd": [
    "launchd",
    134
@@ -605,6 +709,10 @@
   "lighttpd": [
    "lighttpd",
    40
+  ],
+  "lmkd": [
+   "low memory killer daemon",
+   1
   ],
   "locationd": [
    "locationd",
@@ -713,6 +821,10 @@
   "mongod": [
    "mongod",
    2
+  ],
+  "mopd": [
+   "mopd",
+   4
   ],
   "mosquitto": [
    "mosquitto",
@@ -1002,6 +1114,10 @@
    "qmail",
    68
   ],
+  "qpsmtpd": [
+   "qpsmtpd",
+   1
+  ],
   "quasselcore": [
    "quassel core",
    1
@@ -1041,6 +1157,10 @@
   "redsocks": [
    "redsocks",
    1
+  ],
+  "relayd": [
+   "relayd",
+   18
   ],
   "remctld": [
    "remctl",
@@ -1174,12 +1294,20 @@
    "siriknowledged",
    2
   ],
+  "slaacd": [
+   "slaacd",
+   3
+  ],
   "slapd": [
    "slapd",
    5
   ],
   "slim": [
    "slimframework",
+   1
+  ],
+  "slowcgi": [
+   "slowcgi",
    1
   ],
   "slurmctld": [
@@ -1270,6 +1398,10 @@
    "supervise-daemon",
    2
   ],
+  "surfaceflinger": [
+   "surfaceflinger",
+   11
+  ],
   "suricata": [
    "suricata",
    25
@@ -1321,6 +1453,10 @@
   "systemd": [
    "systemd",
    2715
+  ],
+  "systemd-coredump": [
+   "systemd-coredump",
+   3
   ],
   "systemd-homed": [
    "systemd-homed",
@@ -1449,6 +1585,14 @@
   "usernoted": [
    "usernoted",
    3
+  ],
+  "uucico": [
+   "uucico",
+   7
+  ],
+  "uuxqt": [
+   "uuxqt",
+   5
   ],
   "v2ray": [
    "v2ray",

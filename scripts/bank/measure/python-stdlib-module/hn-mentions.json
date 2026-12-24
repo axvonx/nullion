@@ -1,7 +1,15 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "StringIO": [
+   "stringio",
+   10
+  ],
+  "applesingle": [
+   "applesingle",
+   1
+  ],
   "argparse": [
    "argparse",
    90
@@ -37,6 +45,10 @@
   "binascii": [
    "binascii",
    1
+  ],
+  "binhex": [
+   "binhex",
+   3
   ],
   "builtins": [
    "import builtins",
@@ -129,6 +141,14 @@
   "distutils": [
    "distutils",
    15
+  ],
+  "distutils.command.build_ext": [
+   "build_ext",
+   1
+  ],
+  "distutils.command.build_scripts": [
+   "build_scripts",
+   1
   ],
   "doctest": [
    "doctest",
@@ -274,6 +294,10 @@
    "json.tool",
    8
   ],
+  "lib2to3": [
+   "lib2to3",
+   2
+  ],
   "linecache": [
    "linecache",
    3
@@ -305,6 +329,10 @@
   "mimetypes": [
    "mimetypes",
    8
+  ],
+  "multifile": [
+   "multifile",
+   13
   ],
   "multiprocessing.connection": [
    "multiprocessing.connection",
@@ -365,6 +393,10 @@
   "plistlib": [
    "plistlib",
    2
+  ],
+  "popen2": [
+   "popen2",
+   1
   ],
   "pprint": [
    "pprint",
@@ -522,6 +554,10 @@
    "timeit",
    11
   ],
+  "timing": [
+   "import timing",
+   1
+  ],
   "tkinter": [
    "tkinter",
    121
@@ -585,6 +621,10 @@
   "urllib.robotparser": [
    "urllib.robotparser",
    1
+  ],
+  "user": [
+   "import user",
+   2
   ],
   "uuid": [
    "import uuid",

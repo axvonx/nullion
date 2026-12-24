@@ -1,0 +1,19 @@
+{
+ "since": "dfcdb507",
+ "new": 57,
+ "flags": [
+  {
+   "name": "MPM algorithm",
+   "v": "same",
+   "why": "MPM is the initialism of Malhotra, Pramodh Kumar, Maheshwari",
+   "of": "Malhotra-Kumar-Maheshwari blocking flow algorithm"
+  },
+  {
+   "name": "Tarjan's offline LCA algorithm",
+   "v": "same",
+   "why": "Same algorithm, LCA abbreviated",
+   "of": "Tarjan's off-line lowest common ancestors algorithm"
+  }
+ ],
+ "applied": true
+}

@@ -8530,5 +8530,783 @@
    "rpc sprayd",
    null
   ]
+ ],
+ "vmd": [
+  [
+   "vmd",
+   "openbsd"
+  ]
+ ],
+ "in.rlogind": [
+  [
+   "rlogind",
+   null
+  ],
+  [
+   "in.rlogind",
+   null
+  ]
+ ],
+ "surfaceflinger": [
+  [
+   "surfaceflinger",
+   null
+  ]
+ ],
+ "ktkt_warnd": [
+  [
+   "ktkt_warnd",
+   null
+  ]
+ ],
+ "in.lpd": [
+  [
+   "in.lpd",
+   null
+  ]
+ ],
+ "in.mpathd": [
+  [
+   "in.mpathd",
+   null
+  ],
+  [
+   "mpathd",
+   null
+  ]
+ ],
+ "sensorsd": [
+  [
+   "sensorsd",
+   null
+  ]
+ ],
+ "ldapd": [
+  [
+   "ldapd",
+   null
+  ]
+ ],
+ "rpc.smserverd": [
+  [
+   "rpc.smserverd",
+   null
+  ],
+  [
+   "smserverd",
+   null
+  ]
+ ],
+ "syseventconfd": [
+  [
+   "syseventconfd",
+   null
+  ]
+ ],
+ "keyserv": [
+  [
+   "keyserv",
+   null
+  ]
+ ],
+ "svc.ipfd": [
+  [
+   "svc.ipfd",
+   null
+  ]
+ ],
+ "esound": [
+  [
+   "esound",
+   null
+  ],
+  [
+   "enlightened sound daemon",
+   null
+  ]
+ ],
+ "dlmgmtd": [
+  [
+   "dlmgmtd",
+   null
+  ]
+ ],
+ "vold": [
+  [
+   "vold",
+   "android"
+  ],
+  [
+   "volume daemon",
+   null
+  ]
+ ],
+ "pagedaemon": [
+  [
+   "pagedaemon",
+   null
+  ]
+ ],
+ "fetchmail": [
+  [
+   "fetchmail",
+   null
+  ]
+ ],
+ "intrd": [
+  [
+   "intrd",
+   null
+  ]
+ ],
+ "amd": [
+  [
+   "amd",
+   "automounter"
+  ],
+  [
+   "berkeley automounter",
+   null
+  ]
+ ],
+ "mrouted": [
+  [
+   "mrouted",
+   null
+  ]
+ ],
+ "systemd-coredump": [
+  [
+   "systemd-coredump",
+   null
+  ],
+  [
+   "systemd coredump",
+   null
+  ]
+ ],
+ "nfsmapid": [
+  [
+   "nfsmapid",
+   null
+  ]
+ ],
+ "rtrd": [
+  [
+   "rtrd",
+   null
+  ]
+ ],
+ "rcapd": [
+  [
+   "rcapd",
+   null
+  ]
+ ],
+ "relayd": [
+  [
+   "relayd",
+   null
+  ]
+ ],
+ "fmd": [
+  [
+   "fmd",
+   "solaris"
+  ],
+  [
+   "fault management daemon",
+   null
+  ]
+ ],
+ "dhcrelay6": [
+  [
+   "dhcrelay6",
+   null
+  ]
+ ],
+ "apmd": [
+  [
+   "apmd",
+   null
+  ],
+  [
+   "advanced power management daemon",
+   null
+  ]
+ ],
+ "in.ripngd": [
+  [
+   "in.ripngd",
+   null
+  ]
+ ],
+ "devfsd": [
+  [
+   "devfsd",
+   null
+  ]
+ ],
+ "Kudzu": [
+  [
+   "kudzu",
+   "hardware"
+  ]
+ ],
+ "servicemanager": [
+  [
+   "servicemanager",
+   "android"
+  ]
+ ],
+ "in.ndpd": [
+  [
+   "in.ndpd",
+   null
+  ]
+ ],
+ "dhclient": [
+  [
+   "dhclient",
+   null
+  ]
+ ],
+ "kube-proxy": [
+  [
+   "kube-proxy",
+   null
+  ],
+  [
+   "kubeproxy",
+   null
+  ]
+ ],
+ "Fluentd": [
+  [
+   "fluentd",
+   null
+  ]
+ ],
+ "dvmrpd": [
+  [
+   "dvmrpd",
+   null
+  ]
+ ],
+ "kcfd": [
+  [
+   "kcfd",
+   null
+  ]
+ ],
+ "zonestatd": [
+  [
+   "zonestatd",
+   null
+  ]
+ ],
+ "wsmoused": [
+  [
+   "wsmoused",
+   null
+  ]
+ ],
+ "dhcpleased": [
+  [
+   "dhcpleased",
+   null
+  ]
+ ],
+ "qpsmtpd": [
+  [
+   "qpsmtpd",
+   null
+  ]
+ ],
+ "in.rdisc": [
+  [
+   "in.rdisc",
+   null
+  ],
+  [
+   "rdisc",
+   "router"
+  ]
+ ],
+ "in.chargend": [
+  [
+   "in.chargend",
+   null
+  ]
+ ],
+ "netd": [
+  [
+   "netd",
+   "android"
+  ]
+ ],
+ "bgplgd": [
+  [
+   "bgplgd",
+   null
+  ]
+ ],
+ "giFT": [
+  [
+   "gift",
+   "openft"
+  ]
+ ],
+ "picld": [
+  [
+   "picld",
+   null
+  ]
+ ],
+ "ndmpd": [
+  [
+   "ndmpd",
+   null
+  ]
+ ],
+ "hotplugd": [
+  [
+   "hotplugd",
+   null
+  ]
+ ],
+ "uucico": [
+  [
+   "uucico",
+   null
+  ]
+ ],
+ "automount": [
+  [
+   "automount",
+   null
+  ]
+ ],
+ "identd": [
+  [
+   "identd",
+   null
+  ]
+ ],
+ "flanneld": [
+  [
+   "flanneld",
+   null
+  ]
+ ],
+ "mopd": [
+  [
+   "mopd",
+   null
+  ]
+ ],
+ "kextd": [
+  [
+   "kextd",
+   null
+  ]
+ ],
+ "zygote": [
+  [
+   "zygote",
+   "android"
+  ]
+ ],
+ "OpenOSPFD": [
+  [
+   "openospfd",
+   null
+  ],
+  [
+   "ospfd",
+   "openbsd"
+  ]
+ ],
+ "mrd6": [
+  [
+   "mrd6",
+   null
+  ],
+  [
+   "multicast routing daemon v6",
+   null
+  ]
+ ],
+ "syseventd": [
+  [
+   "syseventd",
+   null
+  ]
+ ],
+ "wpad": [
+  [
+   "wpad",
+   "daemon"
+  ]
+ ],
+ "nwamd": [
+  [
+   "nwamd",
+   null
+  ]
+ ],
+ "UnrealIRCd": [
+  [
+   "unrealircd",
+   null
+  ]
+ ],
+ "devfsadmd": [
+  [
+   "devfsadmd",
+   null
+  ]
+ ],
+ "dhcpagent": [
+  [
+   "dhcpagent",
+   null
+  ]
+ ],
+ "ipmgmtd": [
+  [
+   "ipmgmtd",
+   null
+  ]
+ ],
+ "vscand": [
+  [
+   "vscand",
+   null
+  ]
+ ],
+ "in.timed": [
+  [
+   "in.timed",
+   null
+  ],
+  [
+   "timed",
+   "bsd"
+  ]
+ ],
+ "stratisd": [
+  [
+   "stratisd",
+   null
+  ],
+  [
+   "stratis",
+   "storage"
+  ]
+ ],
+ "spamd": [
+  [
+   "spamd",
+   "spamassassin"
+  ]
+ ],
+ "in.daytimed": [
+  [
+   "in.daytimed",
+   null
+  ]
+ ],
+ "firewalld": [
+  [
+   "firewalld",
+   null
+  ]
+ ],
+ "hald": [
+  [
+   "hald",
+   "linux"
+  ]
+ ],
+ "in.rexecd": [
+  [
+   "in.rexecd",
+   null
+  ],
+  [
+   "rexecd",
+   null
+  ]
+ ],
+ "lmkd": [
+  [
+   "lmkd",
+   null
+  ],
+  [
+   "low memory killer daemon",
+   null
+  ]
+ ],
+ "Traefik": [
+  [
+   "traefik",
+   null
+  ]
+ ],
+ "Envoy": [
+  [
+   "envoy proxy",
+   null
+  ],
+  [
+   "envoy",
+   "istio"
+  ]
+ ],
+ "CRI-O": [
+  [
+   "cri-o",
+   null
+  ],
+  [
+   "crio",
+   "kubernetes"
+  ]
+ ],
+ "zoneadmd": [
+  [
+   "zoneadmd",
+   null
+  ]
+ ],
+ "listen": [
+  [
+   "listen",
+   "nlsadmin"
+  ]
+ ],
+ "sasyncd": [
+  [
+   "sasyncd",
+   null
+  ]
+ ],
+ "poold": [
+  [
+   "poold",
+   null
+  ]
+ ],
+ "ttymon": [
+  [
+   "ttymon",
+   null
+  ]
+ ],
+ "in.discardd": [
+  [
+   "in.discardd",
+   null
+  ]
+ ],
+ "utmpd": [
+  [
+   "utmpd",
+   null
+  ]
+ ],
+ "slaacd": [
+  [
+   "slaacd",
+   null
+  ]
+ ],
+ "nfs4cbd": [
+  [
+   "nfs4cbd",
+   null
+  ]
+ ],
+ "smbiod": [
+  [
+   "smbiod",
+   null
+  ]
+ ],
+ "sac": [
+  [
+   "service access controller",
+   null
+  ],
+  [
+   "sac",
+   "ttymon"
+  ]
+ ],
+ "tnd": [
+  [
+   "tnd",
+   "daemon"
+  ]
+ ],
+ "ipmon": [
+  [
+   "ipmon",
+   "ipfilter"
+  ]
+ ],
+ "uuxqt": [
+  [
+   "uuxqt",
+   null
+  ]
+ ],
+ "biod": [
+  [
+   "biod",
+   "daemon"
+  ]
+ ],
+ "bpflogd": [
+  [
+   "bpflogd",
+   null
+  ]
+ ],
+ "ldomd": [
+  [
+   "ldomd",
+   null
+  ]
+ ],
+ "ifstated": [
+  [
+   "ifstated",
+   null
+  ]
+ ],
+ "influxd": [
+  [
+   "influxd",
+   null
+  ]
+ ],
+ "rad": [
+  [
+   "rad",
+   "solaris"
+  ]
+ ],
+ "idmapd": [
+  [
+   "idmapd",
+   null
+  ],
+  [
+   "rpc.idmapd",
+   null
+  ]
+ ],
+ "dhcrelay": [
+  [
+   "dhcrelay",
+   null
+  ]
+ ],
+ "fail2ban-server": [
+  [
+   "fail2ban",
+   null
+  ],
+  [
+   "fail2ban-server",
+   null
+  ]
+ ],
+ "ldap_cachemgr": [
+  [
+   "ldap_cachemgr",
+   null
+  ]
+ ],
+ "slowcgi": [
+  [
+   "slowcgi",
+   null
+  ]
+ ],
+ "in.rshd": [
+  [
+   "rshd",
+   null
+  ],
+  [
+   "in.rshd",
+   null
+  ]
+ ],
+ "kubelet": [
+  [
+   "kubelet",
+   null
+  ]
+ ],
+ "in.iked": [
+  [
+   "in.iked",
+   null
+  ]
+ ],
+ "fcron": [
+  [
+   "fcron",
+   null
+  ]
+ ],
+ "npppd": [
+  [
+   "npppd",
+   null
+  ]
+ ],
+ "FAM": [
+  [
+   "file alteration monitor",
+   null
+  ],
+  [
+   "fam",
+   "gamin"
+  ]
+ ],
+ "in.echod": [
+  [
+   "in.echod",
+   null
+  ]
+ ],
+ "nfslogd": [
+  [
+   "nfslogd",
+   null
+  ]
+ ],
+ "slpd": [
+  [
+   "slpd",
+   null
+  ],
+  [
+   "service location protocol daemon",
+   null
+  ]
+ ],
+ "rmvolmgr": [
+  [
+   "rmvolmgr",
+   null
+  ]
  ]
 }

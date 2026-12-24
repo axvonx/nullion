@@ -1,0 +1,25 @@
+--- opus call, 39s, exit 0, prompt 11803 chars, stdout 8038 chars
+"]},
+{"name":"sev_snp","aliases":["SEV-SNP","Secure Nested Paging"]},
+{"name":"vmpl","aliases":["VM Permission Levels"]},
+{"name":"sme_coherent","aliases":["coherent SME"]},
+{"name":"debug_swap","aliases":["SEV-ES debug swap"]}],
+"sources":[
+{"kind":"github","ref":"torvalds/linux","path":"arch/x86/include/asm/cpufeatures.h","why":"has a word for the memory encryption leaf"},
+{"kind":"github","ref":"qemu/qemu","path":"target/i386/cpu.c","why":"names the same leaf's bits"}]},
+{"kind":"Recently announced Intel extensions","why":"They were published from about 2022 onward, so older source snapshots and Wikipedia categories lag behind them.","answers":[
+{"name":"AVX10.2","aliases":["avx10_2"]},
+{"name":"APX","aliases":["Advanced Performance Extensions","apx_f"]},
+{"name":"FRED","aliases":["Flexible Return and Event Delivery"]},
+{"name":"LKGS","aliases":["load kernel GS"]},
+{"name":"LASS","aliases":["Linear Address Space Separation"]},
+{"name":"USER_MSR","aliases":["usermsr","user-mode MSR access"]},
+{"name":"MOVRS","aliases":["move read-shared"]},
+{"name":"AMX-TF32","aliases":["amx_tf32"]},
+{"name":"AMX-AVX512","aliases":["amx_avx512"]},
+{"name":"RAO-INT","aliases":["raoint","rao_int"]}],
+"sources":[
+{"kind":"github","ref":"llvm/llvm-project","path":"llvm/lib/Target/X86/X86.td","why":"current upstream list of new ISA features"},
+{"kind":"github","ref":"torvalds/linux","path":"arch/x86/include/asm/cpufeatures.h","why":"covers the system-level ones such as FRED, LKGS and LASS"}]}
+]}
+stderr: usage: 8318 in, 5281 out

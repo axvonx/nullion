@@ -1,10 +1,32 @@
 {
+ "Adaptive cross approximation": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ACA, cross approximation",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Archetypal analysis": [
   {
    "source": "https://en.wikipedia.org/wiki/Archetypal_analysis",
    "text": "Archetypal analysis",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Bloch–Messiah decomposition": [
+  {
+   "source": "github:XanaduAI/thewalrus thewalrus/decompositions.py",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Bloch-Messiah decomposition, Euler decomposition",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Bunch–Kaufman factorization": [
@@ -15,12 +37,72 @@
    "when": "2026-12-07"
   }
  ],
+ "Butterfly factorization": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called butterfly decomposition",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cartan decomposition": [
+  {
+   "source": "wiki:Category:Lie groups",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called KAK decomposition",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Cholesky decomposition": [
   {
    "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
    "text": "Cholesky",
    "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called supernodal Cholesky, supernodal factorization",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Collective matrix factorization": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called CMF",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Factorized sparse approximate inverse": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called FSAI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Generalized QR factorization": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called GQR, generalized QR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Generalized RQ factorization": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GRQ, generalized RQ",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Generalized Schur (QZ)": [
@@ -31,6 +113,30 @@
    "when": "2026-12-07"
   }
  ],
+ "Geometric mean decomposition": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GMD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Graph regularized nonnegative matrix factorization": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GNMF, graph regularized NMF",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "HODLR factorization": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called HODLR, hierarchically off-diagonal low-rank",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Hermite decomposition": [
   {
    "source": "https://reference.wolfram.com/language/guide/MatrixDecompositions",
@@ -39,12 +145,48 @@
    "when": "2026-12-06"
   }
  ],
+ "Hermite normal form": [
+  {
+   "source": "wiki:Category:Matrix normal forms",
+   "text": "Hermite normal form",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Hessenberg reduction (gehrd)": [
   {
    "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
    "text": "LinearAlgebra.LAPACK.gehrd!",
    "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Hierarchically semiseparable factorization": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called HSS, HSS factorization, hierarchically semiseparable matrix",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Iwasawa decomposition": [
+  {
+   "source": "github:XanaduAI/thewalrus thewalrus/decompositions.py",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Lie groups",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called KAN decomposition",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Jordan normal form": [
@@ -133,6 +275,60 @@
    "when": "2026-12-07"
   }
  ],
+ "Logistic matrix factorization": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called LMF, Logistic MF, logistic MF",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Maximum-margin matrix factorization": [
+  {
+   "source": "github:PreferredAI/cornac README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MMMF, maximum margin matrix factorization",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Monarch factorization": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Monarch matrices",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Nonsmooth nonnegative matrix factorization": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called nonsmooth NMF, nsNMF",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Nyström approximation": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Nystrom, Nystrom approximation, Nyström method",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Penalized matrix decomposition": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PMD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Pivoted Cholesky": [
   {
    "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
@@ -147,6 +343,14 @@
    "text": "Polynomial matrix spectral factorization",
    "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
    "when": "2026-12-06"
+  }
+ ],
+ "PureSVD": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Pure SVD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "QL decomposition (geqlf)": [
@@ -245,12 +449,58 @@
    "when": "2026-12-07"
   }
  ],
+ "Separable nonnegative matrix factorization": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Separable NMF",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sinkhorn normal form": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Matrix_decomposition",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Sinkhorn decomposition",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Skeleton decomposition": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called cross approximation, pseudo-skeleton approximation, pseudo-skeleton decomposition, pseudoskeleton decomposition",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Smith normal form": [
   {
    "source": "https://reference.wolfram.com/language/guide/MatrixDecompositions",
    "text": "SmithDecomposition",
    "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
    "when": "2026-12-06"
+  }
+ ],
+ "Symmetric nonnegative matrix factorization": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SymNMF, symmetric NMF",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Symplectic QR decomposition": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SR decomposition, symplectic QR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Symplectic SVD": [
@@ -285,12 +535,56 @@
    "when": "2026-12-21"
   }
  ],
+ "URV decomposition": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Matrix_decomposition",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called URV factorization",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Uniform channel decomposition": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called UCD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Weierstrass canonical form": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Kronecker canonical form, Weierstrass form",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Williamson normal form": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "alternating least squares": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called WALS, iALS, implicit ALS, weighted ALS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called WMF, WRMF, implicit ALS, weighted matrix factorization",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "banded LU (gbtrf)": [
@@ -355,6 +649,40 @@
    "when": "2026-12-07"
   }
  ],
+ "incomplete Cholesky factorization (IC)": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MIC, MIC(0), modified incomplete Cholesky factorization",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "incomplete LU factorization (ILU)": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Incomplete_LU_factorization",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ILU0, zero fill-in ILU",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called incomplete LU with threshold, threshold ILU",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MILU, modified ILU",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "non-negative matrix factorization": [
   {
    "source": "model memory",
@@ -381,6 +709,12 @@
    "text": "LinearAlgebra.QRPivoted",
    "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called HQRRP, RQRCP, randomized QRCP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "recursive QR (geqrt3)": [

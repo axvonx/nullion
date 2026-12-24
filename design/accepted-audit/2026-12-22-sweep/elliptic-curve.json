@@ -1,0 +1,49 @@
+{
+ "since": "dfcdb507",
+ "new": 35,
+ "flags": [
+  {
+   "name": "wap-wsg-idm-ecid-wtls7",
+   "v": "same",
+   "why": "WTLS curve 7 uses the same parameters as secp160r2",
+   "of": "secp160r2"
+  },
+  {
+   "name": "wap-wsg-idm-ecid-wtls12",
+   "v": "same",
+   "why": "WTLS curve 12 is the NIST P-224 curve",
+   "of": "P-224"
+  },
+  {
+   "name": "id-GostR3410-2001-CryptoPro-B-ParamSet",
+   "v": "same",
+   "why": "CryptoPro-B parameter set is the curve GC256C",
+   "of": "GC256C"
+  },
+  {
+   "name": "id-GostR3410-2001-CryptoPro-C-ParamSet",
+   "v": "same",
+   "why": "CryptoPro-C parameter set is the curve GC256D",
+   "of": "GC256D"
+  },
+  {
+   "name": "id-tc26-gost-3410-2012-512-paramSetA",
+   "v": "same",
+   "why": "tc26 512 paramSetA is the curve GC512A",
+   "of": "GC512A"
+  },
+  {
+   "name": "id-tc26-gost-3410-2012-512-paramSetB",
+   "v": "same",
+   "why": "tc26 512 paramSetB is the curve GC512B",
+   "of": "GC512B"
+  },
+  {
+   "name": "id-tc26-gost-3410-2012-512-paramSetC",
+   "v": "same",
+   "why": "tc26 512 paramSetC is the curve GC512C",
+   "of": "GC512C"
+  }
+ ],
+ "applied": true
+}

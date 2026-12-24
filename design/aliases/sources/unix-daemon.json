@@ -876,6 +876,13 @@
    "redirect": true,
    "to": "Adastra Minerals"
   },
+  "Advanced Power Management Daemon": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Apache WWW Server": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -919,6 +926,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Apache HTTP Server"
+  },
+  "Apple Filing Protocol daemon": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Autovacuum": {
    "disambiguation": false,
@@ -1089,6 +1103,13 @@
    "redirect": true,
    "to": "BIND"
   },
+  "DNSCrypt": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "DNSCrypt"
+  },
   "Desktop Bus": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1126,12 +1147,33 @@
    "redirect": false,
    "to": null
   },
+  "Envoy proxy": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Fault Management Daemon": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "FileVault": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": "FileVault"
+  },
+  "Firmware Update Daemon": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "GNU Dico": {
    "disambiguation": false,
@@ -1146,6 +1188,24 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "HAL": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "HAL"
+  },
+  "Hardware Abstraction Layer": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from subtopics",
+    "Redirects mentioned in hatnotes",
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Hardware abstraction"
   },
   "Httpd.conf": {
    "disambiguation": false,
@@ -1190,6 +1250,20 @@
    "rcats": [],
    "redirect": true,
    "to": "Inetd"
+  },
+  "InfluxDB": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "InfluxDB"
+  },
+  "Internet Key Exchange daemon": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "JACK": {
    "disambiguation": true,
@@ -1320,6 +1394,20 @@
    "redirect": true,
    "to": "Line Printer Daemon protocol"
   },
+  "Live Syncing Daemon": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Low Memory Killer Daemon": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Memory Cache Daemon": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1435,6 +1523,13 @@
    "rcats": [],
    "redirect": false,
    "to": "OpenLDAP"
+  },
+  "OpenSLP": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Oracle My Structured Query Language": {
    "disambiguation": false,
@@ -1596,6 +1691,13 @@
    "redirect": true,
    "to": "Portmap"
   },
+  "STONITH block device daemon": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Samba TNG": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1652,6 +1754,16 @@
    "redirect": true,
    "to": "Samba (software)"
   },
+  "SpamAssassin": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from moves",
+    "Redirects from short names"
+   ],
+   "redirect": true,
+   "to": "Apache SpamAssassin"
+  },
   "Stronghold": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1683,12 +1795,26 @@
    "redirect": false,
    "to": null
   },
+  "Thermal Daemon": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Time Machine": {
    "disambiguation": true,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": "Time Machine"
+  },
+  "Transmission": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Transmission"
   },
   "UNIX cron": {
    "disambiguation": false,
@@ -1711,6 +1837,13 @@
    "redirect": false,
    "to": "Varnish"
   },
+  "Volume Daemon": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Vsftp": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1728,6 +1861,13 @@
    "to": "Apache HTTP Server"
   },
   "attrd": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "autofs": {
    "disambiguation": false,
    "fetched": "2026-12-22",
    "rcats": [],
@@ -1762,6 +1902,15 @@
    "redirect": false,
    "to": null
   },
+  "chargen": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Character Generator Protocol"
+  },
   "cib": {
    "disambiguation": true,
    "fetched": "2026-12-22",
@@ -1775,6 +1924,13 @@
    "rcats": [],
    "redirect": true,
    "to": "ClamAV"
+  },
+  "core audio daemon": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "crmd": {
    "disambiguation": false,
@@ -1811,9 +1967,23 @@
    "redirect": false,
    "to": null
   },
+  "fail2ban": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Fail2ban"
+  },
   "file access policy daemon": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "fingerprint daemon": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -1930,6 +2100,13 @@
    "redirect": true,
    "to": "MongoDB"
   },
+  "mpathd": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "multipath TCP daemon": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2016,6 +2193,20 @@
    "redirect": false,
    "to": null
   },
+  "performance metrics inference engine": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "performance metrics logger": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "pmacct": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2067,6 +2258,13 @@
    "redirect": false,
    "to": null
   },
+  "rdisc": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "redis_exporter": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2074,9 +2272,51 @@
    "redirect": false,
    "to": null
   },
+  "rexecd": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "rlogind": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "router advertisement daemon": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "rshd": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Remote Shell"
+  },
+  "security server": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "service access controller": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "service location protocol daemon": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null

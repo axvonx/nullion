@@ -1,0 +1,557 @@
+{
+ "cid": "simd-extension",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "RISC-V vector sub-extensions and vendor SIMD extensions",
+   "why": "The GCC riscv file names and the Wikipedia category expose only the V extension as a whole, not the ratified Zv* names or vendor X* names kept in ISA tables.",
+   "answers": [
+    {
+     "name": "Zve32x",
+     "aliases": [
+      "RISC-V Zve32x"
+     ]
+    },
+    {
+     "name": "Zve64d",
+     "aliases": [
+      "RISC-V Zve64d"
+     ]
+    },
+    {
+     "name": "Zvfh",
+     "aliases": [
+      "vector half-precision floating-point extension"
+     ]
+    },
+    {
+     "name": "Zvfhmin",
+     "aliases": [
+      "minimal vector half-precision extension"
+     ]
+    },
+    {
+     "name": "Zvbb",
+     "aliases": [
+      "vector basic bit-manipulation extension"
+     ]
+    },
+    {
+     "name": "Zvbc",
+     "aliases": [
+      "vector carryless multiplication extension"
+     ]
+    },
+    {
+     "name": "Zvfbfwma",
+     "aliases": [
+      "vector BF16 widening multiply-add extension"
+     ]
+    },
+    {
+     "name": "RISC-V P extension",
+     "aliases": [
+      "P extension",
+      "RVP",
+      "packed SIMD extension"
+     ]
+    },
+    {
+     "name": "XTheadVector",
+     "aliases": [
+      "T-Head vector extension",
+      "XTheadV"
+     ]
+    },
+    {
+     "name": "XCVsimd",
+     "aliases": [
+      "CORE-V SIMD extension",
+      "CORE-V SIMD"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "llvm/lib/Target/RISCV/RISCVFeatures.td",
+     "why": "defines every standard and vendor extension by name"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/git/riscv-opcodes",
+     "path": "",
+     "why": "opcode files named per extension"
+    },
+    {
+     "kind": "github",
+     "ref": "riscv-non-isa/riscv-toolchain-conventions",
+     "path": "",
+     "why": "lists vendor extension prefixes and names"
+    }
+   ]
+  },
+  {
+   "kind": "Arm optional Advanced SIMD and SVE feature extensions",
+   "why": "GCC file listings give only the NEON, SVE and MVE families, while these are named by architecture feature identifiers inside feature tables.",
+   "answers": [
+    {
+     "name": "FEAT_DotProd",
+     "aliases": [
+      "DotProd",
+      "Arm dot product extension",
+      "ASIMDDP"
+     ]
+    },
+    {
+     "name": "FEAT_RDM",
+     "aliases": [
+      "RDMA",
+      "ASIMDRDM",
+      "rounding double multiply accumulate"
+     ]
+    },
+    {
+     "name": "FEAT_FHM",
+     "aliases": [
+      "FP16FML",
+      "ASIMDFHM"
+     ]
+    },
+    {
+     "name": "FEAT_FCMA",
+     "aliases": [
+      "FCMA",
+      "Arm complex number extension"
+     ]
+    },
+    {
+     "name": "FEAT_I8MM",
+     "aliases": [
+      "I8MM",
+      "Int8 matrix multiplication extension"
+     ]
+    },
+    {
+     "name": "SVE2.1",
+     "aliases": [
+      "SVE2p1",
+      "FEAT_SVE2p1"
+     ]
+    },
+    {
+     "name": "SVE2.2",
+     "aliases": [
+      "SVE2p2",
+      "FEAT_SVE2p2"
+     ]
+    },
+    {
+     "name": "FEAT_SVE_BitPerm",
+     "aliases": [
+      "SVE2 BitPerm",
+      "SVE BitPerm"
+     ]
+    },
+    {
+     "name": "FEAT_SVE_AES",
+     "aliases": [
+      "SVE2-AES",
+      "SVE AES"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "llvm/lib/Target/AArch64/AArch64Features.td",
+     "why": "enumerates FEAT_ names with descriptions"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "Documentation/arch/arm64/elf_hwcaps.rst",
+     "why": "lists SIMD and SVE hardware capabilities"
+    }
+   ]
+  },
+  {
+   "kind": "1990s RISC workstation multimedia extensions",
+   "why": "The sources list no PA-RISC or Alpha directories, and the MIPS and SPARC ones favour extensions that compilers still support.",
+   "answers": [
+    {
+     "name": "MAX-1",
+     "aliases": [
+      "Multimedia Acceleration eXtensions",
+      "MAX",
+      "PA-RISC MAX"
+     ]
+    },
+    {
+     "name": "MAX-2",
+     "aliases": [
+      "PA-RISC MAX-2",
+      "Multimedia Acceleration eXtensions 2"
+     ]
+    },
+    {
+     "name": "MVI",
+     "aliases": [
+      "Motion Video Instructions",
+      "Alpha MVI"
+     ]
+    },
+    {
+     "name": "MDMX",
+     "aliases": [
+      "MIPS Digital Media eXtension",
+      "MaDMaX"
+     ]
+    },
+    {
+     "name": "MIPS-3D",
+     "aliases": [
+      "MIPS-3D ASE",
+      "MIPS3D"
+     ]
+    },
+    {
+     "name": "VIS 2",
+     "aliases": [
+      "VIS2",
+      "Visual Instruction Set 2"
+     ]
+    },
+    {
+     "name": "VIS 3",
+     "aliases": [
+      "VIS3",
+      "Visual Instruction Set 3"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Multimedia_Acceleration_eXtensions",
+     "path": "",
+     "why": "covers MAX-1 and MAX-2 and links sibling extensions"
+    },
+    {
+     "kind": "github",
+     "ref": "gcc-mirror/gcc",
+     "path": "gcc/config/alpha/alpha.opt",
+     "why": "Alpha options including MAX/MVI"
+    },
+    {
+     "kind": "github",
+     "ref": "bminor/binutils-gdb",
+     "path": "include/opcode/mips.h",
+     "why": "names MDMX, MIPS-3D and other ASEs"
+    }
+   ]
+  },
+  {
+   "kind": "Supercomputer and console custom SIMD extensions",
+   "why": "These were vendor-specific variants for single machines, so mainstream compiler directories and SIMD libraries rarely carry them.",
+   "answers": [
+    {
+     "name": "QPX",
+     "aliases": [
+      "Quad Processing eXtension",
+      "Blue Gene/Q QPX"
+     ]
+    },
+    {
+     "name": "Double Hummer",
+     "aliases": [
+      "Blue Gene/L double FPU",
+      "PowerPC 440 FP2"
+     ]
+    },
+    {
+     "name": "HPC-ACE",
+     "aliases": [
+      "High Performance Computing - Arithmetic Computational Extensions"
+     ]
+    },
+    {
+     "name": "HPC-ACE2",
+     "aliases": [
+      "HPC-ACE 2"
+     ]
+    },
+    {
+     "name": "VMX128",
+     "aliases": [
+      "VMX-128",
+      "Xenon VMX128"
+     ]
+    },
+    {
+     "name": "Paired singles",
+     "aliases": [
+      "Gekko paired singles",
+      "PowerPC paired single",
+      "Broadway paired singles"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/AltiVec",
+     "path": "",
+     "why": "covers VMX128 and related Power SIMD"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+     "path": "",
+     "why": "surveys SIMD extensions across vendors"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/SPARC64_V",
+     "path": "",
+     "why": "covers the Fujitsu SPARC64 line with HPC-ACE"
+    }
+   ]
+  },
+  {
+   "kind": "x86 extensions that were cancelled, renamed or made by minor vendors",
+   "why": "Compiler and SIMDe headers track shipped, supported intrinsics, so withdrawn proposals and Cyrix, AMD or Larrabee-era names drop out.",
+   "answers": [
+    {
+     "name": "SSE5",
+     "aliases": [
+      "Streaming SIMD Extensions 5",
+      "AMD SSE5"
+     ]
+    },
+    {
+     "name": "LRBni",
+     "aliases": [
+      "Larrabee New Instructions"
+     ]
+    },
+    {
+     "name": "IMCI",
+     "aliases": [
+      "Initial Many Core Instructions",
+      "Knights Corner instructions",
+      "KNCNI"
+     ]
+    },
+    {
+     "name": "EMMI",
+     "aliases": [
+      "Extended MMX",
+      "Cyrix Extended MMX",
+      "Cyrix EMMI"
+     ]
+    },
+    {
+     "name": "Enhanced 3DNow!",
+     "aliases": [
+      "3DNow!+",
+      "Extended 3DNow!",
+      "3DNowExt"
+     ]
+    },
+    {
+     "name": "3DNow! Professional",
+     "aliases": [
+      "3DNow Professional"
+     ]
+    },
+    {
+     "name": "MMXEXT",
+     "aliases": [
+      "MMX+",
+      "AMD MMX extensions",
+      "MmxExt"
+     ]
+    },
+    {
+     "name": "CVT16",
+     "aliases": [
+      "AMD CVT16"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/3DNow!",
+     "path": "",
+     "why": "covers the 3DNow! revisions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+     "path": "",
+     "why": "groups x86 SIMD instructions by extension"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/x86-extensions.tsv",
+     "path": "",
+     "why": "local table of x86 extensions"
+    }
+   ]
+  },
+  {
+   "kind": "Embedded, DSP and Chinese-vendor SIMD extensions",
+   "why": "Hexagon is the only DSP directory listed, so extensions for Xtensa, C-SKY, Ingenic, PULP and embedded Power cores have no source.",
+   "answers": [
+    {
+     "name": "MXU",
+     "aliases": [
+      "Ingenic MXU",
+      "XBurst MXU",
+      "MIPS eXtension/enhanced Unit"
+     ]
+    },
+    {
+     "name": "MXU2",
+     "aliases": [
+      "Ingenic MXU2",
+      "XBurst MXU2"
+     ]
+    },
+    {
+     "name": "SPE",
+     "aliases": [
+      "Signal Processing Engine",
+      "PowerPC SPE",
+      "e500 SPE"
+     ]
+    },
+    {
+     "name": "SPE2",
+     "aliases": [
+      "Signal Processing Engine 2"
+     ]
+    },
+    {
+     "name": "ESP32-S3 PIE",
+     "aliases": [
+      "PIE",
+      "Processor Instruction Extensions",
+      "Xtensa PIE"
+     ]
+    },
+    {
+     "name": "VDSPv2",
+     "aliases": [
+      "C-SKY VDSPv2",
+      "CSKY VDSP2",
+      "VDSP2"
+     ]
+    },
+    {
+     "name": "XpulpV2",
+     "aliases": [
+      "Xpulp",
+      "PULP SIMD extension"
+     ]
+    },
+    {
+     "name": "XpulpNN",
+     "aliases": [
+      "Xpulp NN"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "llvm/lib/Target/CSKY/CSKY.td",
+     "why": "lists C-SKY VDSP features"
+    },
+    {
+     "kind": "github",
+     "ref": "qemu/qemu",
+     "path": "target/mips/tcg/mxu_translate.c",
+     "why": "documents Ingenic MXU"
+    },
+    {
+     "kind": "github",
+     "ref": "bminor/binutils-gdb",
+     "path": "opcodes/ppc-opc.c",
+     "why": "tags embedded Power opcodes with SPE and SPE2"
+    }
+   ]
+  },
+  {
+   "kind": "IBM mainframe vector facilities",
+   "why": "No s390 or z/Architecture directory is in the listings, and IBM calls these facilities rather than extensions.",
+   "answers": [
+    {
+     "name": "Vector Facility for z/Architecture",
+     "aliases": [
+      "z/Architecture vector facility",
+      "z13 vector facility",
+      "s390x vector facility",
+      "VXE0"
+     ]
+    },
+    {
+     "name": "Vector-enhancements facility 1",
+     "aliases": [
+      "vector enhancements facility 1",
+      "VXE"
+     ]
+    },
+    {
+     "name": "Vector-enhancements facility 2",
+     "aliases": [
+      "vector enhancements facility 2",
+      "VXE2"
+     ]
+    },
+    {
+     "name": "Vector-enhancements facility 3",
+     "aliases": [
+      "vector enhancements facility 3",
+      "VXE3"
+     ]
+    },
+    {
+     "name": "Vector packed-decimal facility",
+     "aliases": [
+      "vector packed decimal",
+      "VXD"
+     ]
+    },
+    {
+     "name": "IBM 3090 Vector Facility",
+     "aliases": [
+      "3090 VF",
+      "System/370 Vector Facility",
+      "S/370 vector facility"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "llvm/lib/Target/SystemZ/SystemZFeatures.td",
+     "why": "defines each vector facility by name"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/s390/kernel/processor.c",
+     "why": "lists s390 hardware capability names such as vxe and vxd"
+    }
+   ]
+  }
+ ]
+}

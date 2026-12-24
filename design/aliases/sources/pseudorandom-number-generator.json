@@ -601,12 +601,26 @@
   }
  },
  "names": {
+  "AES-CTR PRNG": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "ALFSR": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Linear-feedback shift register"
+  },
+  "ANSI X9.17": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "ARCFOUR": {
    "disambiguation": false,
@@ -656,6 +670,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Dual EC DRBG"
+  },
+  "EICG": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "HMAC-based DRBG": {
    "disambiguation": false,
@@ -828,6 +849,13 @@
    "redirect": true,
    "to": "RC4"
   },
+  "RSA PRNG": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Rivest Cipher 4": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -907,6 +935,20 @@
    "redirect": false,
    "to": null
   },
+  "X9.17": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "X9.31": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "X931": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -945,6 +987,13 @@
   "xorshift1024+": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "xorshift128++": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null

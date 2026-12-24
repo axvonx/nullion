@@ -1,4 +1,314 @@
 {
+ "ACGAN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Auxiliary Classifier GAN, a named GAN variant"
+  }
+ ],
+ "ALBERT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "ALBERT is a named BERT-family architecture"
+  }
+ ],
+ "ANN": [
+  {
+   "first_why": "ANN is generic artificial neural network, or the Asymmetric Non-local Network in mmseg.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Asymmetric Non-local Neural Network, named segmentation architecture."
+  }
+ ],
+ "APCNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "APCNet: Adaptive Pyramid Context Network, a named segmentation architecture."
+  }
+ ],
+ "APPNP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "APPNP is a named graph neural network"
+  }
+ ],
+ "Aligned Xception": [
+  {
+   "of": "Xception",
+   "outcome": "aliased to Xception",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Aligned Xception is a modified variant of Xception, from DeepLabv3+."
+  }
+ ],
+ "Artificial neural network": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Generic term for the whole field, not a specific architecture."
+  }
+ ],
+ "AutoInt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "AutoInt is a named self-attentive feature-interaction network"
+  }
+ ],
+ "Autoformer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Autoformer is a named time-series transformer"
+  }
+ ],
+ "BART": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "BART is a named seq2seq transformer architecture"
+  }
+ ],
+ "BEGAN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "BEGAN is a named GAN variant"
+  }
+ ],
+ "BEiT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "BEiT is a named vision transformer architecture family."
+  }
+ ],
+ "BYOANet": [
+  {
+   "first_why": "BYOANet is timm's bring-your-own-attention family, a code family rather than a paper name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "timm code framework for composing nets, not a named design."
+  }
+ ],
+ "BYOBNet": [
+  {
+   "first_why": "BYOBNet is timm's bring-your-own-blocks framework, not a paper-named architecture.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "timm bring-your-own-blocks code framework, not a named design."
+  }
+ ],
+ "BiSeNetV1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "BiSeNet is a named bilateral segmentation network; V1 is its own design."
+  }
+ ],
+ "BiSeNetV2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "BiSeNet V2 is a named segmentation architecture."
+  }
+ ],
+ "BigBird": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "BigBird is a named sparse-attention transformer"
+  }
+ ],
+ "BigGAN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "BigGAN is a named GAN architecture"
+  }
+ ],
+ "Brain-State-in-a-Box": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Brain-State-in-a-Box is a classic named neural network"
+  }
+ ],
+ "Branchformer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Branchformer is a named speech encoder architecture"
+  }
+ ],
+ "CCA": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Ambiguous acronym (canonical correlation analysis), not a named architecture."
+  }
+ ],
+ "CCNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "CCNet: Criss-Cross Attention network for semantic segmentation."
+  }
+ ],
+ "CGNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "CGNet: Context Guided Network, a named segmentation architecture."
+  }
+ ],
+ "CPUBone": [
+  {
+   "first_why": "CPUBone is a recent CPU-efficient backbone; obscure, status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Named CPU-efficient vision backbone architecture in timm."
+  }
+ ],
+ "CSATv2": [
+  {
+   "first_why": "CSATv2 is obscure; real architecture status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Named vision backbone architecture implemented in timm."
+  }
+ ],
+ "CSPNeXt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "CSPNeXt is the named backbone introduced in RTMDet."
+  }
+ ],
+ "CSPNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "CSPNet is a named CNN backbone"
+  }
+ ],
+ "CaiT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "CaiT is a named vision transformer variant"
+  }
+ ],
+ "CenterNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "CenterNet is a named object detection network"
+  }
+ ],
+ "ChebNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "ChebNet is a named spectral graph network"
+  }
+ ],
+ "Chronos": [
+  {
+   "first_why": "Chronos is a pretrained model family built on T5; architecture or model unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Amazon's pretrained T5-based forecasting models, trained checkpoints."
+  }
+ ],
+ "Chronos-2": [
+  {
+   "first_why": "Chronos-2 is a pretrained model release; architecture or model unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Pretrained forecasting model release, trained model."
+  }
+ ],
  "CoDi": [
   {
    "first_why": "CoDi is a cellular automaton model for spiking networks; could count as an architecture, owner to judge.",
@@ -11,6 +321,222 @@
    "why": "Named cellular-automaton spiking neural network design, filed under artificial neural networks."
   }
  ],
+ "CoaT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "CoaT: Co-scale conv-attentional image Transformer, named architecture."
+  }
+ ],
+ "Cognitron": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Cognitron is Fukushima's named early network"
+  }
+ ],
+ "ConViT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "ConViT: soft convolutional inductive bias vision transformer."
+  }
+ ],
+ "Conditional GAN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Conditional GAN is a named GAN variant"
+  }
+ ],
+ "Conformer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Conformer is a named speech architecture"
+  }
+ ],
+ "ContextNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "ContextNet is a named CNN speech recognition architecture"
+  }
+ ],
+ "ConvMixer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "ConvMixer is a named architecture from the 'Patches Are All You Need?' paper."
+  }
+ ],
+ "CrossViT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "CrossViT is a named cross-attention multi-scale vision transformer."
+  }
+ ],
+ "Crossformer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Crossformer is a named transformer for time series."
+  }
+ ],
+ "CycleGAN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "CycleGAN is a named GAN architecture"
+  }
+ ],
+ "DANet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "DANet: Dual Attention Network for scene segmentation."
+  }
+ ],
+ "DCGAN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "DCGAN is a named GAN architecture"
+  }
+ ],
+ "DDRNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "DDRNet: Deep Dual-resolution Network for real-time segmentation."
+  }
+ ],
+ "DGCNN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "DGCNN is a named graph/point cloud network"
+  }
+ ],
+ "DLA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "DLA: Deep Layer Aggregation, a named CNN architecture."
+  }
+ ],
+ "DLinear": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "DLinear is a named linear network design for time series."
+  }
+ ],
+ "DMNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "DMNet: Dynamic Multi-scale Network for segmentation."
+  }
+ ],
+ "DNLNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "DNLNet: Disentangled Non-Local Network."
+  }
+ ],
+ "DPN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "DPN: Dual Path Network, a named CNN architecture."
+  }
+ ],
+ "DPT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "DPT: Dense Prediction Transformer, a named architecture."
+  }
+ ],
+ "DSDL": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Dataset description format, not a neural network architecture."
+  }
+ ],
+ "DaViT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "DaViT: Dual Attention Vision Transformer."
+  }
+ ],
+ "DeBERTa": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "DeBERTa is a named BERT-family architecture"
+  }
+ ],
+ "DeepFM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "DeepFM is a named recommendation network"
+  }
+ ],
  "DeepFace": [
   {
    "outcome": "rejected",
@@ -18,6 +544,233 @@
    "verdict": "reject",
    "when": "2026-12-18 01:32 UTC",
    "why": "DeepFace is a facial recognition system, effectively an individual trained model."
+  }
+ ],
+ "DeepLab": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "DeepLab is a named segmentation network family"
+  }
+ ],
+ "DeepLabv3": [
+  {
+   "of": "DeepLab",
+   "outcome": "left: alias of 'DeepLab', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "DeepLabv3 is a version of the DeepLab family"
+  }
+ ],
+ "DeepLabv3+": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "DeepLabv3+ is a named segmentation architecture."
+  }
+ ],
+ "DeepSeek-ViT": [
+  {
+   "first_why": "DeepSeek-ViT is a timm entry; likely a model variant, not a distinct architecture.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Vision encoder of DeepSeek models, ViT variant tied to trained model."
+  }
+ ],
+ "DeiT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "DeiT is a named vision transformer variant"
+  }
+ ],
+ "DimeNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "DimeNet is a named molecular graph network"
+  }
+ ],
+ "DiscoGAN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "DiscoGAN is a named GAN variant"
+  }
+ ],
+ "Dual Path Network": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Dual Path Network is a named CNN architecture"
+  }
+ ],
+ "E-Branchformer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "E-Branchformer is a named speech encoder design"
+  }
+ ],
+ "ELECTRA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "ELECTRA is a named transformer architecture"
+  }
+ ],
+ "EMANet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "EMANet is a real segmentation network using expectation-maximization attention."
+  }
+ ],
+ "ERFNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "ERFNet is a real efficient residual factorized convnet."
+  }
+ ],
+ "ESRGAN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "ESRGAN is a named super-resolution GAN"
+  }
+ ],
+ "ETSformer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "ETSformer is a named transformer variant."
+  }
+ ],
+ "EVA": [
+  {
+   "first_why": "EVA is a vision model family, possibly a trained model rather than an architecture.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "BAAI pretrained ViT model family, trained checkpoints."
+  }
+ ],
+ "EdgeNeXt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "EdgeNeXt is a real hybrid CNN-transformer architecture."
+  }
+ ],
+ "EfficientFormer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "EfficientFormer is a real named vision transformer family."
+  }
+ ],
+ "EfficientFormerV2": [
+  {
+   "of": "EfficientFormer",
+   "outcome": "left: alias of 'EfficientFormer', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Second version of EfficientFormer."
+  }
+ ],
+ "EfficientViT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "EfficientViT is a real named vision transformer family."
+  }
+ ],
+ "EncNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "EncNet is a real context encoding segmentation network."
+  }
+ ],
+ "FCN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Fully convolutional network is a classic named architecture."
+  }
+ ],
+ "FCOS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "FCOS is a named object detection network"
+  }
+ ],
+ "FEDformer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "FEDformer is a named time-series transformer"
+  }
+ ],
+ "FFJORD": [
+  {
+   "first_why": "FFJORD is a continuous normalizing flow model; borderline architecture",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Named continuous normalizing flow architecture (Grathwohl et al., 2018)."
   }
  ],
  "FaceNet": [
@@ -41,6 +794,434 @@
    "why": "A mechanism or concept; the architecture is the fast weight programmer."
   }
  ],
+ "Fast-SCNN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Fast-SCNN is a real fast segmentation CNN."
+  }
+ ],
+ "FastFCN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "FastFCN is a real segmentation network."
+  }
+ ],
+ "FastSpeech": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "FastSpeech is a named TTS transformer architecture"
+  }
+ ],
+ "FastViT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "FastViT is a real hybrid vision transformer."
+  }
+ ],
+ "Faster R-CNN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Faster R-CNN is a named detection architecture"
+  }
+ ],
+ "FasterNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "FasterNet is a real named CNN architecture."
+  }
+ ],
+ "FiLM": [
+  {
+   "first_why": "FiLM is both a time-series model and a conditioning layer; ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Frequency improved Legendre Memory model, a named time-series architecture."
+  }
+ ],
+ "Flow-based deep generative models": [
+  {
+   "first_why": "Descriptive name for normalizing flows; a family, but the name is a phrase.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Normalizing flows family of generative networks."
+  }
+ ],
+ "FocalNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "FocalNet is a real focal modulation network."
+  }
+ ],
+ "FreTS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "FreTS is a named frequency-domain MLP time-series architecture."
+  }
+ ],
+ "Fully convolutional network": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Fully convolutional network is a named architecture family"
+  }
+ ],
+ "Funnel Transformer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Funnel Transformer is a named transformer variant"
+  }
+ ],
+ "Fuzzy": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Fragment, not an architecture name."
+  }
+ ],
+ "Fuzzy ARTMAP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Fuzzy ARTMAP is a named adaptive resonance theory network."
+  }
+ ],
+ "GCNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "GCNet (global context network) is a real named architecture."
+  }
+ ],
+ "GCViT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "GCViT is a real global context vision transformer."
+  }
+ ],
+ "Gated Graph Neural Network": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "GGNN is a named graph neural network family."
+  }
+ ],
+ "GhostNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "GhostNet is a named efficient CNN architecture."
+  }
+ ],
+ "Glow": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Glow is a named flow-based generative architecture."
+  }
+ ],
+ "Glow-TTS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Glow-TTS is a named flow-based TTS architecture."
+  }
+ ],
+ "Graph U-Net": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Graph U-Net is a named graph network design."
+  }
+ ],
+ "Griffin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Griffin is DeepMind's hybrid gated recurrent and local attention architecture."
+  }
+ ],
+ "HGNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "HGNet is a real named CNN backbone (PP-HGNet)."
+  }
+ ],
+ "HRNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "HRNet is a named high-resolution CNN architecture."
+  }
+ ],
+ "HardCoRe-NAS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "HardCoRe-NAS is a real named network family."
+  }
+ ],
+ "Heterogeneous Graph Transformer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "HGT is a named graph transformer architecture."
+  }
+ ],
+ "HiFi-GAN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "HiFi-GAN is a named GAN vocoder architecture."
+  }
+ ],
+ "Hiera": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Hiera is a real hierarchical vision transformer."
+  }
+ ],
+ "Hieradet (SAM 2)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 23:12 UTC",
+   "why": ""
+  }
+ ],
+ "Hierarchical": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Fragment, not an architecture name."
+  }
+ ],
+ "ICNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "ICNet is a real image cascade segmentation network."
+  }
+ ],
+ "ISANet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "ISANet is a real interlaced sparse self-attention segmentation network."
+  }
+ ],
+ "Inception v3": [
+  {
+   "of": "Inception",
+   "outcome": "aliased to Inception",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Version 3 of the Inception architecture."
+  }
+ ],
+ "Inception v4": [
+  {
+   "of": "Inception",
+   "outcome": "aliased to Inception",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Version 4 of the Inception architecture."
+  }
+ ],
+ "InceptionNeXt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "InceptionNeXt is a real named CNN architecture."
+  }
+ ],
+ "InfoGAN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "InfoGAN is a named GAN variant."
+  }
+ ],
+ "Informer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Informer is a named long-sequence transformer architecture."
+  }
+ ],
+ "Inverse autoregressive flow": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Inverse autoregressive flow is a named normalizing-flow architecture."
+  }
+ ],
+ "Jamba": [
+  {
+   "first_why": "Jamba is a hybrid architecture but also a released model family.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "AI21's released model family; hybrid design is the model itself."
+  }
+ ],
+ "Jasper": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Jasper is a named convolutional speech recognition architecture."
+  }
+ ],
+ "K-Net": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "K-Net is a real kernel-based segmentation network."
+  }
+ ],
+ "KANAD": [
+  {
+   "first_why": "KANAD is an obscure KAN-based anomaly detector; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Named KAN-based anomaly detection architecture in Time-Series-Library."
+  }
+ ],
+ "Koopa": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Koopa is a named Koopman-based time-series network."
+  }
+ ],
+ "LeViT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "LeViT is a named hybrid vision transformer."
+  }
+ ],
+ "LightGCN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "LightGCN is a named graph convolution architecture."
+  }
+ ],
+ "LightTS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "LightTS is a named lightweight MLP time-series architecture."
+  }
+ ],
  "Linformer": [
   {
    "outcome": "accepted",
@@ -59,6 +1240,204 @@
    "why": "LipNet is a specific lip-reading model, an individual trained model."
   }
  ],
+ "LowFormer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "LowFormer is a real efficient vision backbone."
+  }
+ ],
+ "MADALINE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "MADALINE is a historical multi-layer ADALINE network."
+  }
+ ],
+ "MAE": [
+  {
+   "first_why": "Masked autoencoder is arguably a pretraining method as much as an architecture.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Masked autoencoder, named asymmetric encoder-decoder autoencoder variant."
+  }
+ ],
+ "MICN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "MICN is a named convolutional time-series architecture."
+  }
+ ],
+ "MLP-Mixer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "MLP-Mixer is a named all-MLP vision architecture."
+  }
+ ],
+ "MSGNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "MSGNet is a named multi-scale graph time-series network."
+  }
+ ],
+ "MViTv2": [
+  {
+   "of": "MViT",
+   "outcome": "left: alias of 'MViT', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Version 2 of Multiscale Vision Transformer."
+  }
+ ],
+ "Mamba-2": [
+  {
+   "first_why": "Mamba-2 is a distinct paper design but may count as a version of Mamba.",
+   "found_n": 3,
+   "judge": "opus",
+   "of": "Mamba",
+   "outcome": "aliased to Mamba",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Second version of the Mamba state-space architecture."
+  }
+ ],
+ "MambaOut": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "MambaOut is a real named vision architecture."
+  }
+ ],
+ "MambaSimple": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Code-level simplified Mamba variant, not a field-named design."
+  }
+ ],
+ "MambaSingleLayer": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Code-level single-layer Mamba config, not a named design."
+  }
+ ],
+ "Mask R-CNN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Mask R-CNN is a named detection and segmentation architecture."
+  }
+ ],
+ "Mask2Former": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Mask2Former is a real named segmentation architecture."
+  }
+ ],
+ "MaskFormer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "MaskFormer is a real named segmentation architecture."
+  }
+ ],
+ "Masked autoregressive flow": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Masked autoregressive flow is a named normalizing-flow architecture."
+  }
+ ],
+ "MelGAN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "MelGAN is a named GAN vocoder architecture."
+  }
+ ],
+ "Memtransistor": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Memtransistor is a hardware device, not an architecture."
+  }
+ ],
+ "MetaFormer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "MetaFormer is a real named general architecture."
+  }
+ ],
+ "MobileNetV5": [
+  {
+   "of": "MobileNet",
+   "outcome": "aliased to MobileNet",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Version 5 of the MobileNet family."
+  }
+ ],
+ "MobileViT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "MobileViT is a real mobile vision transformer."
+  }
+ ],
+ "MultiPatchFormer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "MultiPatchFormer is a named transformer variant."
+  }
+ ],
  "NETtalk": [
   {
    "first_why": "NETtalk is a named ANN system, but it is a specific trained application.",
@@ -69,6 +1448,42 @@
    "verdict": "reject",
    "when": "2026-12-18 01:32 UTC",
    "why": "A specific trained network for pronunciation, so an individual model."
+  }
+ ],
+ "NFNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "NFNet, normalizer-free network, is a named CNN family."
+  }
+ ],
+ "NICE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "NICE is a named normalizing-flow architecture."
+  }
+ ],
+ "NaFlexViT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "NaFlexViT is a named vision transformer variant in timm."
+  }
+ ],
+ "NesT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "NesT, Nested Transformer, is a named vision architecture."
   }
  ],
  "Neural modeling fields": [
@@ -97,6 +1512,106 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:42 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 23:12 UTC",
+   "why": ""
+  }
+ ],
+ "Next-ViT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Next-ViT is a published vision transformer design."
+  }
+ ],
+ "NonLocalNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Non-local Network is a named architecture from the non-local neural networks paper."
+  }
+ ],
+ "Nonstationary Transformer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Nonstationary Transformer is a named transformer variant."
+  }
+ ],
+ "OCRNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "OCRNet is a named segmentation network."
+  }
+ ],
+ "PAttn": [
+  {
+   "first_why": "PAttn is a patch-attention baseline, obscure; unclear if a named design.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Named patch-attention forecasting architecture from published baseline paper."
+  }
+ ],
+ "PIDNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "PIDNet is a named real-time segmentation network."
+  }
+ ],
+ "PNASNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "PNASNet is a named progressive NAS architecture."
+  }
+ ],
+ "PP-LCNetV2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "PP-LCNetV2 is a real lightweight CNN architecture."
+  }
+ ],
+ "PSANet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "PSANet is a named point-wise spatial attention network."
+  }
+ ],
+ "PSPNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "PSPNet is a named segmentation network."
   }
  ],
  "PVLV": [
@@ -111,6 +1626,24 @@
    "why": "Neuroscience learning model of Pavlovian conditioning, not a network architecture."
   }
  ],
+ "PVTv2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "PVTv2, Pyramid Vision Transformer v2, is a named architecture."
+  }
+ ],
+ "PatchTST": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "PatchTST is a named time-series transformer."
+  }
+ ],
  "Performer": [
   {
    "outcome": "accepted",
@@ -118,6 +1651,230 @@
    "verdict": "accept",
    "when": "2026-12-22 05:42 UTC",
    "why": "Performer is a named efficient Transformer architecture using FAVOR+ attention."
+  }
+ ],
+ "Physics-informed neural networks": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Physics-informed neural networks are a named network family (PINN)."
+  }
+ ],
+ "PiT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "PiT, Pooling-based Vision Transformer, is a named architecture."
+  }
+ ],
+ "Pix2pix": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Pix2pix is a named conditional GAN architecture."
+  }
+ ],
+ "Point Transformer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Point Transformer is a named point cloud architecture."
+  }
+ ],
+ "PointCNN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "PointCNN is a named point cloud network."
+  }
+ ],
+ "PointNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "PointNet is a named point cloud network."
+  }
+ ],
+ "PointNet++": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "PointNet++ is a named hierarchical point cloud network."
+  }
+ ],
+ "PointRend": [
+  {
+   "first_why": "PointRend is a segmentation module/method; unclear whether it counts as an architecture.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Segmentation head module added to other networks, a block part."
+  }
+ ],
+ "PoolFormer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "PoolFormer is a named MetaFormer-based architecture."
+  }
+ ],
+ "Principal Neighbourhood Aggregation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "PNA is a named graph neural network."
+  }
+ ],
+ "Pyraformer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Pyraformer is a named transformer variant."
+  }
+ ],
+ "QuartzNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "QuartzNet is a named convolutional ASR architecture."
+  }
+ ],
+ "Qwen3-ViT": [
+  {
+   "first_why": "Qwen3-ViT is the vision encoder of a specific model, not clearly its own design.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Vision encoder of the Qwen3 model, part of a trained model."
+  }
+ ],
+ "RDNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "RDNet, DenseNet-derived architecture, is named in timm."
+  }
+ ],
+ "ReXNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "ReXNet is a named CNN architecture."
+  }
+ ],
+ "RealNVP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "RealNVP is a named normalizing-flow architecture."
+  }
+ ],
+ "Recurrent neural network (LSTM)": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Phrase mixing generic RNN with LSTM; a duplicate phrase."
+  }
+ ],
+ "Relational Graph Convolutional Network": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "R-GCN is a named relational graph network."
+  }
+ ],
+ "RepGhost": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "RepGhost is a named lightweight CNN."
+  }
+ ],
+ "RepViT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "RepViT is a named lightweight vision architecture."
+  }
+ ],
+ "Res2Net": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Res2Net is a named multi-scale ResNet variant."
+  }
+ ],
+ "ResNeSt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "ResNeSt is a named split-attention ResNet variant."
+  }
+ ],
+ "ResNetV2": [
+  {
+   "of": "ResNet",
+   "outcome": "aliased to residual neural network",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "ResNetV2 is a version of ResNet, not counted separately."
+  }
+ ],
+ "Restricted": [
+  {
+   "of": "Restricted Boltzmann machine",
+   "outcome": "aliased to restricted Boltzmann machine",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Truncated fragment of Restricted Boltzmann machine."
   }
  ],
  "RetNet": [
@@ -129,6 +1886,15 @@
    "why": "RetNet (Retentive Network) is a named sequence architecture, a Transformer successor."
   }
  ],
+ "RetinaNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "RetinaNet is a named object detection network."
+  }
+ ],
  "S5": [
   {
    "outcome": "accepted",
@@ -138,6 +1904,165 @@
    "why": "S5 is a named state-space sequence model, a simplified S4 successor."
   }
  ],
+ "SAN": [
+  {
+   "first_why": "SAN here is Side Adapter Network; the bare acronym is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Side Adapter Network, a named open-vocabulary segmentation architecture (CVPR 2023)."
+  }
+ ],
+ "SCINet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "SCINet: sample convolution and interaction network for time series."
+  }
+ ],
+ "SENet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "SENet, Squeeze-and-Excitation Network, is a named CNN."
+  }
+ ],
+ "SETR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "SETR, Segmentation Transformer, is a named architecture."
+  }
+ ],
+ "SHViT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "SHViT is a named single-head vision transformer."
+  }
+ ],
+ "SKNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "SKNet, Selective Kernel Network, is a named CNN."
+  }
+ ],
+ "SRGAN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "SRGAN is a named super-resolution GAN."
+  }
+ ],
+ "SSD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "SSD (Single Shot MultiBox Detector) is a named detection architecture."
+  }
+ ],
+ "STDC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "STDC is a named short-term dense concatenate segmentation network."
+  }
+ ],
+ "SchNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "SchNet is a named continuous-filter convolutional network for molecules."
+  }
+ ],
+ "SegFormer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "SegFormer is a named transformer segmentation architecture."
+  }
+ ],
+ "SegNeXt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "SegNeXt is a named segmentation CNN architecture."
+  }
+ ],
+ "SegRNN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "SegRNN: segment recurrent neural network for time series forecasting."
+  }
+ ],
+ "Segmenter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Segmenter is a named transformer segmentation architecture."
+  }
+ ],
+ "SelecSLS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "SelecSLS is a named CNN architecture."
+  }
+ ],
+ "Semantic FPN": [
+  {
+   "first_why": "Semantic FPN is a segmentation head design; borderline architecture.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Semantic FPN, the named Panoptic FPN segmentation network design."
+  }
+ ],
+ "Sequencer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Sequencer is a named LSTM-based vision architecture."
+  }
+ ],
  "Sparse autoencoder": [
   {
    "outcome": "accepted",
@@ -145,6 +2070,74 @@
    "verdict": "accept",
    "when": "2026-12-22 05:42 UTC",
    "why": "Sparse autoencoder is a named autoencoder variant treated as its own design."
+  }
+ ],
+ "Squeezeformer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Squeezeformer is a named ASR encoder architecture."
+  }
+ ],
+ "StarGAN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "StarGAN is a named GAN variant."
+  }
+ ],
+ "StarNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "StarNet is a named lightweight network from the star operation paper."
+  }
+ ],
+ "Sundial": [
+  {
+   "first_why": "Sundial is a time-series foundation model; architecture vs trained model unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Pretrained time-series foundation model, trained checkpoints."
+  }
+ ],
+ "SwiftFormer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "SwiftFormer is a named efficient vision transformer."
+  }
+ ],
+ "Swin Transformer V2": [
+  {
+   "of": "Swin Transformer",
+   "outcome": "aliased to Swin Transformer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Version 2 of Swin Transformer; not counted separately."
+  }
+ ],
+ "Swin Transformer V2 CR": [
+  {
+   "of": "Swin Transformer",
+   "outcome": "aliased to Swin Transformer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Swin V2 variant implementation; not counted separately."
   }
  ],
  "T5": [
@@ -163,6 +2156,33 @@
    "why": "T5 is a named encoder-decoder Transformer family; the architecture is named in the paper."
   }
  ],
+ "TNT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "TNT, Transformer in Transformer, is a named architecture."
+  }
+ ],
+ "TResNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "TResNet is a named high-performance ResNet variant."
+  }
+ ],
+ "TSMixer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "TSMixer is an MLP-based mixer architecture for time series."
+  }
+ ],
  "TabPFN": [
   {
    "first_why": "TabPFN is a transformer-based foundation model; trained model versus architecture is unclear.",
@@ -173,6 +2193,153 @@
    "verdict": "reject",
    "when": "2026-12-18 01:32 UTC",
    "why": "Individual pretrained foundation model; the architecture family is the PFN."
+  }
+ ],
+ "Tacotron": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Tacotron is a named seq2seq speech synthesis architecture."
+  }
+ ],
+ "Tacotron 2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Tacotron 2 is a distinct redesign of Tacotron."
+  }
+ ],
+ "Temporal Fusion Transformer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Temporal Fusion Transformer is a named attention-based forecasting architecture."
+  }
+ ],
+ "TiDE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "TiDE: time-series dense encoder, an MLP-based architecture."
+  }
+ ],
+ "TiRex": [
+  {
+   "first_why": "TiRex is a pretrained xLSTM forecasting model; model vs architecture unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Pretrained xLSTM forecasting model, trained checkpoint."
+  }
+ ],
+ "Time-MoE": [
+  {
+   "first_why": "Time-MoE is a mixture-of-experts foundation model; architecture vs trained model unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Pretrained mixture-of-experts foundation model family, trained checkpoints."
+  }
+ ],
+ "TimeFilter": [
+  {
+   "first_why": "TimeFilter is a recent time-series model; obscure, architecture status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Named time-series forecasting architecture (ICML 2025)."
+  }
+ ],
+ "TimeMixer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "TimeMixer is a named MLP-based multiscale mixing architecture."
+  }
+ ],
+ "TimeXer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "TimeXer is a named transformer architecture for forecasting with exogenous variables."
+  }
+ ],
+ "TimesFM": [
+  {
+   "first_why": "TimesFM is a pretrained foundation model; likely a trained model, out of scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Google's pretrained forecasting foundation model, trained checkpoint."
+  }
+ ],
+ "TimesNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "TimesNet is a named time-series architecture."
+  }
+ ],
+ "TinyNeXt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "TinyNeXt is a named lightweight architecture."
+  }
+ ],
+ "TinyViT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "TinyViT is a named small vision transformer."
+  }
+ ],
+ "Twins": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Twins is a named vision transformer family."
+  }
+ ],
+ "UPerNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "UPerNet is a named segmentation network architecture (Unified Perceptual Parsing)."
   }
  ],
  "VALL-E": [
@@ -187,6 +2354,138 @@
    "why": "Microsoft's trained speech synthesis model, so an individual model or software."
   }
  ],
+ "VOLO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "VOLO (Vision Outlooker) is a named vision architecture."
+  }
+ ],
+ "VPD": [
+  {
+   "first_why": "VPD is a diffusion-based visual perception method; unclear it counts as architecture.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "VPD, a named diffusion-backbone dense perception network design."
+  }
+ ],
+ "ViT-SAM": [
+  {
+   "first_why": "ViT-SAM here is a timm ViT variant trained with SAM; may not be an architecture.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Vision Transformer",
+   "outcome": "aliased to vision transformer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "timm's Segment Anything ViT image encoder, a ViT variant."
+  }
+ ],
+ "ViTamin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "ViTamin is a named vision-language model architecture from a CVPR 2024 paper."
+  }
+ ],
+ "Visformer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Visformer is a named vision transformer architecture from a paper."
+  }
+ ],
+ "Vision Transformer Hybrid": [
+  {
+   "first_why": "Hybrid ViT is a timm variant name, not clearly its own named design.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Vision Transformer",
+   "outcome": "aliased to vision transformer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "ResNet-ViT hybrid variant from the original ViT paper."
+  }
+ ],
+ "Vision Transformer RelPos": [
+  {
+   "first_why": "Relative-position ViT is a timm variant, not clearly a distinct named architecture.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Vision Transformer",
+   "outcome": "aliased to vision transformer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "ViT with relative position embeddings, a minor variant."
+  }
+ ],
+ "VoVNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "VoVNet is a named CNN backbone."
+  }
+ ],
+ "VoxNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "VoxNet is a named 3D CNN architecture."
+  }
+ ],
+ "WPMixer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "WPMixer is a named wavelet patch mixer architecture for forecasting."
+  }
+ ],
+ "WaveGrad": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "WaveGrad is a named diffusion vocoder architecture."
+  }
+ ],
+ "WaveRNN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "WaveRNN is a named recurrent audio synthesis architecture."
+  }
+ ],
+ "Wide & Deep": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Wide & Deep is a named recommender network architecture."
+  }
+ ],
  "Word2Vec": [
   {
    "outcome": "accepted",
@@ -194,6 +2493,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:32 UTC",
    "why": "Word2Vec is a named shallow neural network architecture family (CBOW, skip-gram)."
+  }
+ ],
+ "XCiT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "XCiT (Cross-Covariance Image Transformer) is a named transformer architecture."
   }
  ],
  "dbr :Neural_field": [
@@ -206,6 +2514,72 @@
    "verdict": "reject",
    "when": "2026-12-18 01:32 UTC",
    "why": "Malformed DBpedia resource string, not a name a player would type."
+  }
+ ],
+ "efficientvim": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "EfficientViM is a real efficient vision Mamba architecture."
+  }
+ ],
+ "emo": [
+  {
+   "first_why": "EMO is a real mobile model, but the name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Efficient MOdel (ICCV 2023), named mobile vision architecture."
+  }
+ ],
+ "gemma4_vit": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Specific model component from a trained model release, not an architecture family."
+  }
+ ],
+ "iFormer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "iFormer is a real named mobile network architecture."
+  }
+ ],
+ "iTransformer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "iTransformer is a named transformer variant for time series."
+  }
+ ],
+ "xDeepFM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "xDeepFM is a named recommender network architecture."
+  }
+ ],
+ "xLSTM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "xLSTM is a named recurrent architecture."
   }
  ]
 }

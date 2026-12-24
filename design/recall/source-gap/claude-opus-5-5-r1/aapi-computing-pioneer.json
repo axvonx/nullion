@@ -1,0 +1,339 @@
+{
+ "cid": "aapi-computing-pioneer",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Big-tech chief executives",
+   "why": "The derived list likely comes from computer-scientist and pioneer pages, so these executives are missed; they are classified as businesspeople rather than as researchers or inventors.",
+   "answers": [
+    {
+     "name": "Sundar Pichai",
+     "aliases": [
+      "Pichai Sundararajan"
+     ]
+    },
+    {
+     "name": "Satya Nadella",
+     "aliases": [
+      "Nadella"
+     ]
+    },
+    {
+     "name": "Shantanu Narayen",
+     "aliases": []
+    },
+    {
+     "name": "Arvind Krishna",
+     "aliases": []
+    },
+    {
+     "name": "Parag Agrawal",
+     "aliases": []
+    },
+    {
+     "name": "Lisa Su",
+     "aliases": [
+      "Su Zifeng"
+     ]
+    },
+    {
+     "name": "Sanjay Mehrotra",
+     "aliases": []
+    },
+    {
+     "name": "Nikesh Arora",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:American technology chief executives",
+     "path": "",
+     "why": "enumerates tech CEOs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Indian emigrants to the United States",
+     "path": "",
+     "why": "Indian-born American executives"
+    }
+   ]
+  },
+  {
+   "kind": "Web and app startup founders since 2000",
+   "why": "Pioneer-style lists are weighted to early eras, so recent consumer-internet founders are absent.",
+   "answers": [
+    {
+     "name": "Steve Chen",
+     "aliases": [
+      "Chen Shih-chun"
+     ]
+    },
+    {
+     "name": "Jawed Karim",
+     "aliases": []
+    },
+    {
+     "name": "Eric Yuan",
+     "aliases": [
+      "Yuan Zheng"
+     ]
+    },
+    {
+     "name": "Tony Hsieh",
+     "aliases": []
+    },
+    {
+     "name": "Kevin Lin",
+     "aliases": []
+    },
+    {
+     "name": "Tony Xu",
+     "aliases": []
+    },
+    {
+     "name": "Apoorva Mehta",
+     "aliases": []
+    },
+    {
+     "name": "Alexandr Wang",
+     "aliases": [
+      "Alexander Wang"
+     ]
+    },
+    {
+     "name": "Sabeer Bhatia",
+     "aliases": []
+    },
+    {
+     "name": "Baiju Bhatt",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:American technology company founders",
+     "path": "",
+     "why": "enumerates founders"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:American computer businesspeople",
+     "path": "",
+     "why": "internet entrepreneurs"
+    }
+   ]
+  },
+  {
+   "kind": "Theoretical computer scientists",
+   "why": "Pioneer lists name builders and founders, not prize-winning theorists in academia.",
+   "answers": [
+    {
+     "name": "Madhu Sudan",
+     "aliases": []
+    },
+    {
+     "name": "Sanjeev Arora",
+     "aliases": []
+    },
+    {
+     "name": "Umesh Vazirani",
+     "aliases": []
+    },
+    {
+     "name": "Vijay Vazirani",
+     "aliases": []
+    },
+    {
+     "name": "Subhash Khot",
+     "aliases": []
+    },
+    {
+     "name": "Rajeev Motwani",
+     "aliases": []
+    },
+    {
+     "name": "Shang-Hua Teng",
+     "aliases": []
+    },
+    {
+     "name": "Ravi Kannan",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Gödel Prize laureates",
+     "path": "",
+     "why": "theory prize winners"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Rolf Nevanlinna Prize laureates",
+     "path": "",
+     "why": "Sudan, Khot"
+    }
+   ]
+  },
+  {
+   "kind": "Chip and semiconductor engineers",
+   "why": "Hardware inventors are filed under electrical engineering rather than computing, so computing-only harvests miss them.",
+   "answers": [
+    {
+     "name": "Ajay Bhatt",
+     "aliases": []
+    },
+    {
+     "name": "Vinod Dham",
+     "aliases": [
+      "father of the Pentium"
+     ]
+    },
+    {
+     "name": "Chenming Hu",
+     "aliases": []
+    },
+    {
+     "name": "Tsu-Jae King Liu",
+     "aliases": []
+    },
+    {
+     "name": "Sehat Sutardja",
+     "aliases": []
+    },
+    {
+     "name": "Weili Dai",
+     "aliases": []
+    },
+    {
+     "name": "Diosdado Banatao",
+     "aliases": [
+      "Dado Banatao"
+     ]
+    },
+    {
+     "name": "Wen-mei Hwu",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:American electrical engineers",
+     "path": "",
+     "why": "hardware engineers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Intel people",
+     "path": "",
+     "why": "Bhatt, Dham"
+    }
+   ]
+  },
+  {
+   "kind": "AI, vision and security researchers",
+   "why": "Academic research leaders beyond a few famous names are filed under topic categories, not pioneer lists.",
+   "answers": [
+    {
+     "name": "Andrew Ng",
+     "aliases": [
+      "Ng"
+     ]
+    },
+    {
+     "name": "Jitendra Malik",
+     "aliases": []
+    },
+    {
+     "name": "Thomas Huang",
+     "aliases": [
+      "Thomas S. Huang"
+     ]
+    },
+    {
+     "name": "Shree Nayar",
+     "aliases": []
+    },
+    {
+     "name": "Percy Liang",
+     "aliases": []
+    },
+    {
+     "name": "Dawn Song",
+     "aliases": []
+    },
+    {
+     "name": "Pradeep Khosla",
+     "aliases": []
+    },
+    {
+     "name": "Tsutomu Shimomura",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer vision researchers",
+     "path": "",
+     "why": "vision researchers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Machine learning researchers",
+     "path": "",
+     "why": "AI researchers"
+    }
+   ]
+  },
+  {
+   "kind": "Bell Labs and telecom-era engineers",
+   "why": "Mid-century industrial-lab researchers in signal processing and networking are rarely tagged as computing pioneers.",
+   "answers": [
+    {
+     "name": "Arun Netravali",
+     "aliases": []
+    },
+    {
+     "name": "Narinder Singh Kapany",
+     "aliases": [
+      "Narinder Kapany"
+     ]
+    },
+    {
+     "name": "Amar Bose",
+     "aliases": []
+    },
+    {
+     "name": "Ching Tang",
+     "aliases": [
+      "Ching W. Tang"
+     ]
+    },
+    {
+     "name": "Kumar Patel",
+     "aliases": [
+      "C. Kumar N. Patel"
+     ]
+    },
+    {
+     "name": "Yasuo Matsuyama",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Scientists at Bell Labs",
+     "path": "",
+     "why": "Bell Labs researchers"
+    }
+   ]
+  }
+ ]
+}

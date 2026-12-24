@@ -45,3 +45,14 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-22, by hand
 
 - Static program analysis (suggested: npe) — The prompt's ✗ chip rules out static analysis.
+
+## 2026-12-23
+
+- Randoop feedback-directed random testing (suggested: race) — Fuses tool name Randoop with technique; technique belongs under its own name
+- Breach and attack simulation (suggested: leak) — Security-control validation product category, not a software testing technique
+- Dynamic partial order reduction (suggested: heisenbug) — State-space reduction algorithm for model checking, not itself a test method
+- Vulnerability scanning (suggested: npe) — Vulnerability scanning is a security assessment activity, not a test-design technique.
+- Cantata++ (suggested: heisenbug) — Cantata++ is a testing tool, out of scope.
+- Cyclomatic complexity (suggested: leak) — Cyclomatic complexity is a metric, not a testing technique.
+- Test coverage (suggested: off-by-one) — Test coverage is a metric, excluded like code coverage.
+- Finite-state machine (suggested: race) — Finite-state machine is a model, not a technique; state transition testing covers it.

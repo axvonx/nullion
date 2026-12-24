@@ -1,0 +1,458 @@
+{
+ "cid": "it-outage",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Pre-2010 outages (ARPANET to 2000s web)",
+   "why": "The wiki categories begin with the 2010s and the postmortem list is mostly modern blog posts, so earlier landmark outages are missing.",
+   "answers": [
+    {
+     "name": "ARPANET collapse (1980)",
+     "aliases": [
+      "1980 ARPANET outage",
+      "ARPANET crash"
+     ]
+    },
+    {
+     "name": "AS7007 incident (1997)",
+     "aliases": [
+      "AS 7007",
+      "AS7007"
+     ]
+    },
+    {
+     "name": "Galaxy IV pager outage (1998)",
+     "aliases": [
+      "Galaxy IV failure",
+      "1998 pager outage"
+     ]
+    },
+    {
+     "name": "YouTube BGP hijack (2008)",
+     "aliases": [
+      "Pakistan Telecom YouTube hijack",
+      "Pakistan YouTube outage"
+     ]
+    },
+    {
+     "name": "Skype outage (2007)",
+     "aliases": [
+      "2007 Skype outage"
+     ]
+    },
+    {
+     "name": "Amazon S3 outage (2008)",
+     "aliases": [
+      "S3 2008"
+     ]
+    },
+    {
+     "name": "Gmail outage (2009)",
+     "aliases": [
+      "2009 Gmail outage"
+     ]
+    },
+    {
+     "name": "Comair crew scheduling crash (2004)",
+     "aliases": [
+      "Comair 2004",
+      "Comair Christmas meltdown"
+     ]
+    },
+    {
+     "name": "eBay outage (1999)",
+     "aliases": [
+      "1999 eBay outage"
+     ]
+    },
+    {
+     "name": "Twitter fail whale (2008)",
+     "aliases": [
+      "fail whale",
+      "Twitter 2008"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet outages",
+     "path": "",
+     "why": "parent category with all decades"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:2000s internet outages",
+     "path": "",
+     "why": "2000s outages"
+    }
+   ]
+  },
+  {
+   "kind": "Airline, bank, exchange and government IT meltdowns",
+   "why": "These are not internet outages and are rarely written up as engineering postmortems, so neither source type lists them.",
+   "answers": [
+    {
+     "name": "Delta outage (2016)",
+     "aliases": [
+      "Delta 2016"
+     ]
+    },
+    {
+     "name": "British Airways IT failure (2017)",
+     "aliases": [
+      "BA outage",
+      "British Airways outage"
+     ]
+    },
+    {
+     "name": "Southwest meltdown (2022)",
+     "aliases": [
+      "Southwest Airlines scheduling crisis"
+     ]
+    },
+    {
+     "name": "RBS outage (2012)",
+     "aliases": [
+      "NatWest outage 2012",
+      "RBS IT failure"
+     ]
+    },
+    {
+     "name": "TSB migration failure (2018)",
+     "aliases": [
+      "TSB outage",
+      "TSB meltdown"
+     ]
+    },
+    {
+     "name": "NYSE halt (2015)",
+     "aliases": [
+      "NYSE outage 2015"
+     ]
+    },
+    {
+     "name": "FAA NOTAM outage (2023)",
+     "aliases": [
+      "NOTAM outage"
+     ]
+    },
+    {
+     "name": "NATS air traffic failure (2023)",
+     "aliases": [
+      "NATS outage",
+      "UK air traffic control failure"
+     ]
+    },
+    {
+     "name": "Visa Europe outage (2018)",
+     "aliases": [
+      "Visa outage"
+     ]
+    },
+    {
+     "name": "Tokyo Stock Exchange outage (2020)",
+     "aliases": [
+      "TSE outage",
+      "Arrowhead outage"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_failed_and_overbudget_custom_software_projects",
+     "path": "",
+     "why": "lists bank and airline IT failures"
+    },
+    {
+     "kind": "github",
+     "ref": "icco/postmortems",
+     "path": "data",
+     "why": "postmortem index with finance and airline entries"
+    }
+   ]
+  },
+  {
+   "kind": "Launch and sale overloads",
+   "why": "Launch-day crushes are filed under video games, ticketing or politics, not under outage or anomaly categories.",
+   "answers": [
+    {
+     "name": "Healthcare.gov launch (2013)",
+     "aliases": [
+      "Healthcare.gov",
+      "Obamacare website launch"
+     ]
+    },
+    {
+     "name": "Diablo III Error 37 (2012)",
+     "aliases": [
+      "Error 37"
+     ]
+    },
+    {
+     "name": "SimCity launch (2013)",
+     "aliases": [
+      "SimCity 2013"
+     ]
+    },
+    {
+     "name": "Pokémon Go launch (2016)",
+     "aliases": [
+      "Pokemon Go outage"
+     ]
+    },
+    {
+     "name": "Ticketmaster Eras Tour presale (2022)",
+     "aliases": [
+      "Taylor Swift Ticketmaster crash",
+      "Eras Tour Ticketmaster"
+     ]
+    },
+    {
+     "name": "GTA Online launch (2013)",
+     "aliases": [
+      "Grand Theft Auto Online launch"
+     ]
+    },
+    {
+     "name": "Target Cyber Monday outage (2015)",
+     "aliases": [
+      "Target 2015"
+     ]
+    },
+    {
+     "name": "Amazon Prime Day outage (2018)",
+     "aliases": [
+      "Prime Day 2018"
+     ]
+    },
+    {
+     "name": "Michael Jackson death traffic (2009)",
+     "aliases": [
+      "Michael Jackson internet slowdown"
+     ]
+    },
+    {
+     "name": "Halo: The Master Chief Collection launch (2014)",
+     "aliases": [
+      "Halo MCC launch"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game controversies",
+     "path": "",
+     "why": "covers broken game launches"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Slashdot_effect",
+     "path": "",
+     "why": "notable hug-of-death examples"
+    }
+   ]
+  },
+  {
+   "kind": "Telecom and mobile network outages",
+   "why": "Phone and carrier failures sit outside the internet-outage categories, and carriers seldom publish postmortems.",
+   "answers": [
+    {
+     "name": "AT&T long-distance crash (1990)",
+     "aliases": [
+      "1990 AT&T outage"
+     ]
+    },
+    {
+     "name": "Rogers outage (2022)",
+     "aliases": [
+      "Rogers Communications outage"
+     ]
+    },
+    {
+     "name": "Optus outage (2023)",
+     "aliases": [
+      "Optus 2023"
+     ]
+    },
+    {
+     "name": "AT&T outage (2024)",
+     "aliases": [
+      "AT&T 2024"
+     ]
+    },
+    {
+     "name": "O2 outage (2018)",
+     "aliases": [
+      "O2 Ericsson certificate outage"
+     ]
+    },
+    {
+     "name": "SoftBank outage (2018)",
+     "aliases": [
+      "SoftBank Ericsson outage"
+     ]
+    },
+    {
+     "name": "BlackBerry outage (2011)",
+     "aliases": [
+      "RIM outage 2011",
+      "BlackBerry 2011"
+     ]
+    },
+    {
+     "name": "KDDI outage (2022)",
+     "aliases": [
+      "au outage 2022"
+     ]
+    },
+    {
+     "name": "CenturyLink 911 outage (2018)",
+     "aliases": [
+      "CenturyLink outage"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Telecommunications outages",
+     "path": "",
+     "why": "carrier outages if the category exists"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/2022_Rogers_Communications_outage",
+     "path": "",
+     "why": "see-also lists peer telecom outages"
+    }
+   ]
+  },
+  {
+   "kind": "Gaming network outages and DDoS takedowns",
+   "why": "Console and game-service outages, especially attack-driven ones, fall under attack or gaming categories that the plan does not harvest.",
+   "answers": [
+    {
+     "name": "PlayStation Network outage (2011)",
+     "aliases": [
+      "PSN outage",
+      "PSN 2011"
+     ]
+    },
+    {
+     "name": "Xbox Live and PSN Christmas DDoS (2014)",
+     "aliases": [
+      "Lizard Squad Christmas attack",
+      "Christmas DDoS 2014"
+     ]
+    },
+    {
+     "name": "Steam Christmas caching incident (2015)",
+     "aliases": [
+      "Steam Christmas 2015"
+     ]
+    },
+    {
+     "name": "Roblox outage (2021)",
+     "aliases": [
+      "Roblox 2021"
+     ]
+    },
+    {
+     "name": "Dyn DDoS (2016)",
+     "aliases": [
+      "Mirai Dyn attack",
+      "Dyn outage"
+     ]
+    },
+    {
+     "name": "Battle.net DDoS (2016)",
+     "aliases": [
+      "Blizzard DDoS 2016"
+     ]
+    },
+    {
+     "name": "Final Fantasy XIV DDoS (2023)",
+     "aliases": [
+      "FFXIV DDoS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Denial-of-service attacks",
+     "path": "",
+     "why": "named DDoS incidents"
+    }
+   ]
+  },
+  {
+   "kind": "Non-English regional outages",
+   "why": "English Wikipedia categories and English engineering blogs underrepresent Asian and European services that went dark.",
+   "answers": [
+    {
+     "name": "Kakao outage (2022)",
+     "aliases": [
+      "KakaoTalk outage",
+      "Kakao data center fire"
+     ]
+    },
+    {
+     "name": "OVHcloud Strasbourg fire (2021)",
+     "aliases": [
+      "OVH fire",
+      "OVHcloud fire"
+     ]
+    },
+    {
+     "name": "Mizuho Bank outages (2021)",
+     "aliases": [
+      "Mizuho outage"
+     ]
+    },
+    {
+     "name": "NTT Docomo outage (2021)",
+     "aliases": [
+      "Docomo outage"
+     ]
+    },
+    {
+     "name": "Alibaba Cloud Hong Kong outage (2022)",
+     "aliases": [
+      "Alibaba Cloud outage"
+     ]
+    },
+    {
+     "name": "Allegro outage (2018)",
+     "aliases": [
+      "Allegro 2018"
+     ]
+    },
+    {
+     "name": "Zengin system outage (2023)",
+     "aliases": [
+      "Zengin-Net outage"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ja.wikipedia.org/wiki/Category:システム障害",
+     "path": "",
+     "why": "Japanese system-failure category"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/2022_SK_C%26C_data_center_fire",
+     "path": "",
+     "why": "Kakao fire article with related incidents"
+    }
+   ]
+  }
+ ]
+}

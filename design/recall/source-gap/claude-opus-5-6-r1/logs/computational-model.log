@@ -1,0 +1,21 @@
+--- opus call, 31s, exit 0, prompt 9426 chars, stdout 10195 chars
+AM", "ZINC machine"]},
+{"name": "CESK machine", "aliases": ["CESK"]},
+{"name": "Three Instruction Machine", "aliases": ["TIM"]}],
+"sources": [
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Abstract_machine", "path": "", "why": "lists abstract machines"},
+{"kind": "wiki", "ref": "Category:Implementation of functional programming languages", "path": "", "why": "functional abstract machines"}]},
+{"kind": "Distributed computing and shared-memory models", "why": "These are named in distributed algorithms papers and textbooks, often as short capitalised labels without their own encyclopedia article.", "answers": [
+{"name": "LOCAL model", "aliases": ["LOCAL"]},
+{"name": "CONGEST model", "aliases": ["CONGEST"]},
+{"name": "Congested clique", "aliases": ["congested clique model"]},
+{"name": "Asynchronous shared memory model", "aliases": ["shared memory model", "asynchronous shared-memory"]},
+{"name": "Message passing model", "aliases": ["asynchronous message-passing model", "message-passing"]},
+{"name": "Beeping model", "aliases": ["beep model"]},
+{"name": "Iterated immediate snapshot model", "aliases": ["IIS model", "iterated immediate snapshot"]},
+{"name": "Heard-Of model", "aliases": ["HO model", "heard of model"]}],
+"sources": [
+{"kind": "wiki", "ref": "Category:Distributed computing", "path": "", "why": "distributed models and problems"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Distributed_computing", "path": "", "why": "theory section names the models"}]}
+]}
+stderr: usage: 6676 in, 4312 out

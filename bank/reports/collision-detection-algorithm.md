@@ -201,3 +201,19 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/collision-detection-algorithm.md: 0.
 - Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 19:03 UTC (Sonnet; its 0 unsure to Opus, which answered 0; precision check 0/1; flagged (stayed in the Inbox): O'Rourke convex polygon intersection (O'Rourke's linear-time convex polygon intersection is a real algorithm (Computational Geometry in C), but it computes the intersection region of two polygons, and it is a single pairwise test rather than a named collision detection method. No source line or article supports it, and the evidence is only a model's memory. The scope also excludes single pair tests.))
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/collision-detection-algorithm.md: 0.
+- Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 22:56 UTC (Sonnet; its 29 unsure to Opus, which answered 29; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (40): O'Rourke convex polygon intersection, Additive CCD, Automatic box pruning, BVTT front tracking, Bernstein sign classification, BoxTree, C2A, CInDeR, DCOL, Growth distance, Guigue-Devillers triangle-triangle test, H-COLLIDE, H-Walk, HPCCD, Image-space collision detection, Inner sphere tree, Interval root finder, Multi box pruning, NBS contact detection, Normal cone culling, OPCODE, PIVOT, Provot's cubic CCD, Q-Collide, Quick-CULLIDE, QuickCD, RECODE, RSS tree, Representative triangles, SOLID, Signed distance field collision, Signed volumes method, TightCCD, gProximity, openGJK, DEFORMCD, Discrete Voronoi Diagrams (DVD), IMMPACT, Self-CCD, SWIFT++.
+- Folded into an existing answer as an alias (7): Enhanced GJK -> GJK, Hierarchical grid -> uniform grid, Incremental sweep and prune -> sweep and prune, gSaP -> sweep and prune, Adaptive k-d tree -> k-d tree, Dynamic BVH -> AABB tree, Implicit k-d tree -> k-d tree.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/collision-detection-algorithm.md: 15.
+- Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

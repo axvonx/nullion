@@ -1,12 +1,35 @@
 {
  "articles": {},
  "names": {
+  "PSP": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "PSP"
+  },
   "SAR": {
    "disambiguation": true,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": "SAR"
+  },
+  "SSAR": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from initialisms"
+   ],
+   "redirect": true,
+   "to": "Society for the Study of Amphibians and Reptiles"
+  },
+  "TPR": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "TPR"
   }
  }
 }

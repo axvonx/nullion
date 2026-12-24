@@ -15,6 +15,22 @@
    "when": "2026-12-06"
   }
  ],
+ "IR-calc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called IR calculus",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "IRM-calc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called IRM calculus",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "LEGO": [
   {
    "source": "https://en.wikipedia.org/wiki/LEGO_%28proof_assistant%29",
@@ -45,6 +61,14 @@
    "text": "Proof assistant program",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "ST type theory": [
+  {
+   "source": "wiki:Category:Type theory",
+   "text": "ST type theory",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Twelf": [

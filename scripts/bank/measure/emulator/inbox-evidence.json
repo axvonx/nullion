@@ -1,4 +1,12 @@
 {
+ "1964": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 1964 emulator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "A-Max": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
@@ -15,6 +23,14 @@
    "when": "2026-12-07"
   }
  ],
+ "A8E": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "A8E",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Aemulor": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
@@ -27,6 +43,14 @@
    "text": "Aemulor",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "AetherSX2": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Aether SX2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Agat Emulator": [
@@ -51,6 +75,14 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Anex86": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Anex 86",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "AppleWin": [
@@ -100,6 +132,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Azahar": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Azahar Emulator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "B-Em": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
@@ -124,6 +164,38 @@
    "when": "2026-12-06"
   }
  ],
+ "BeebInC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "BeebInC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BeebIt": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "BeebIt",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BeebItJ": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "BeebItJ",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Beebdroid": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "Beebdroid",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "BlastEm": [
   {
    "source": "https://packages.debian.org/trixie/games-emulator",
@@ -138,6 +210,14 @@
    "text": "bleemcast!",
    "via": "authority-finds.py (emulator.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "C64S": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "C64S",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "CCS64": [
@@ -164,6 +244,22 @@
    "when": "2026-12-06"
   }
  ],
+ "CPCBox": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "CPCBox",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CPCDroid": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "CPCDroid",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "CPCE": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
@@ -188,12 +284,28 @@
    "when": "2026-12-07"
   }
  ],
- "Ceibo emulator": [
+ "Callus": [
   {
-   "source": "https://en.wikipedia.org/wiki/Ceibo_emulator",
-   "text": "Ceibo emulator",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Catakig": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "Catakig",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Chankast": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Charon": [
@@ -202,6 +314,18 @@
    "text": "CPU architecture emulation software",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "Charon-AXP/SMA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "Charon-SSP/E450",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Charon TB": [
@@ -244,6 +368,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Citron": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Classic99": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
@@ -276,6 +408,30 @@
    "when": "2026-12-21"
   }
  ],
+ "Consolatoric": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "Consolatoric",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ContrAlto": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Contr Alto",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CrocoDS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "CrocoDS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Cxbx-Reloaded": [
   {
    "source": "model memory",
@@ -284,12 +440,74 @@
    "when": "2026-12-06"
   }
  ],
+ "DCMOTO": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "DCMOTO",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "DOSBox": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "jDosbox",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "JsDOSBox",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DPS8M": [
+  {
+   "source": "github:freebsd/freebsd-ports emulators",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DPS-8/M simulator, DPS8/M",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "DPS8M",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DS85": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "DS85",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DSoric": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "DSoric",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Daphne": [
@@ -316,6 +534,38 @@
    "when": "2026-12-21"
   }
  ],
+ "Desktop Cyber": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "Desktop Cyber",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DingusPPC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Dingus PPC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dioscuri": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "Dioscuri",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DraStic": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DraStic DS Emulator, Drastic DS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "DuckStation": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_video_game_console_emulators",
@@ -324,12 +574,28 @@
    "when": "2026-12-06"
   }
  ],
+ "EM400": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "EM400",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "EP128Emu": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
    "text": "EP128Emu",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "EP32": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "EP32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "ES40": [
@@ -345,6 +611,14 @@
    "under": "Repology opensuse_emulators_tumbleweed category System/Emulators/Other (package names)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "EX68": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "EX68",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "EightyOne": [
@@ -387,6 +661,22 @@
    "when": "2026-12-06"
   }
  ],
+ "EstyJs": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "EstyJs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Euphoric": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "Euphoric",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Executor": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
@@ -401,6 +691,14 @@
    "text": "FBZX",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "FC64": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "FC64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "FS-UAE": [
@@ -425,12 +723,52 @@
    "when": "2026-12-06"
   }
  ],
+ "Final Burn Alpha": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called FBA, FinalBurn Alpha",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Firebird Emu": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "Firebird Emu",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Flex-ES": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "FreeAXP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "FreeAXP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Frodo": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "FrodoDS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GBA4iOS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GBA 4 iOS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "GNGB": [
@@ -447,6 +785,14 @@
    "text": "GSPlus",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "GSport": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "GXemul": [
@@ -468,6 +814,22 @@
    "under": "Repology t2 category extra/emulator (package names)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Gemulator": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "Gemulator",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Genecyst": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Genesis Plus GX": [
@@ -500,6 +862,14 @@
    "text": "Hoxs64",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Hyper64": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "Hyper64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Hypseus Singe": [
@@ -574,6 +944,34 @@
    "when": "2026-12-06"
   }
  ],
+ "M88": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "M88",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MSKISS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "MSKISS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "MacWorks XL": [
   {
    "source": "https://en.wikipedia.org/wiki/MacWorks_XL",
@@ -606,6 +1004,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Mocha": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "Mocha",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Model 2 Emulator": [
   {
    "source": "model memory",
@@ -614,12 +1020,52 @@
    "when": "2026-12-21"
   }
  ],
+ "NAAE": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "NAAE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "NLMSX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "NLMSX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "NO$CPC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "NO$CPC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "NO$GBA": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "NO$MSX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "NO$MSX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "NO$ZX81": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "NO$ZX81",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Nanowasp": [
@@ -636,6 +1082,34 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "wiki:Nebula (company)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Neko Project 21": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called NP21, np21/w",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Neko Project 21/W": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Neko Project 21, np21w",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Neko Project II": [
@@ -686,6 +1160,14 @@
    "when": "2026-12-21"
   }
  ],
+ "OpenEmulator": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "OpenEmulator",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Oricutron": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
@@ -709,12 +1191,98 @@
    "when": "2026-12-06"
   }
  ],
+ "Owl": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "Owl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PC64Dos": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "PC64Dos",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PC64Win": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "PC64Win",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PCE": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called PCE emulator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "PCSX-Reloaded": [
   {
    "source": "https://blends.debian.org/games/tasks/emulator",
    "text": "Other screenshots of package pcsxr",
    "via": "authority-finds.py (emulator.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "PCjs": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "PCjs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PDP-1 emulator (Java)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "Java PDP-1 emulator",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PDP-1 emulator (JavaScript)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "JavaScript PDP-1 emulator",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PERQemu": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "PERQemu",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PX68k": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PacifiST": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "PacifiST",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Palm OS Emulator": [
@@ -725,12 +1293,76 @@
    "when": "2026-12-07"
   }
  ],
+ "Panda3DS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PersonalAlpha": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "PersonalAlpha",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pfau Zeh": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "Pfau Zeh",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Phoebe": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "Phoebe",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PocketDOS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "PocketDOS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pom1": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "Pom1",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Power20": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "Power20",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "ProSystem": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Profi": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "Profi",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Q": [
@@ -741,12 +1373,52 @@
    "when": "2026-12-07"
   }
  ],
+ "Q-emuLator": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "Q-emuLator",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "QLay2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "QLay2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "QPC II": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
    "text": "QPC II",
    "via": "authority-finds.py (emulator.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Qaop/JS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "Qaop/JS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Qaop/Java": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "Qaop/Java",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Rainbow": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "Rainbow",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Raine": [
@@ -765,6 +1437,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Red Squirrel": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "Red Squirrel",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Renode": [
+  {
+   "source": "model memory",
+   "under": "a simulated player's guess, called a bank gap: It is an embedded and SoC hardware emulation framework, which fits 'reproduces hardware so unchanged software runs'. The bank's harvest categories missed it.",
+   "via": "gap-finds.py vet",
+   "when": "2026-12-22"
+  }
+ ],
  "Retro Virtual Machine": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
@@ -773,12 +1461,44 @@
    "when": "2026-12-07"
   }
  ],
+ "RuMSX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "RuMSX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "SDLTRS": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
    "text": "SDLTRS",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SIMH (PDP-8/E)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "PDP-8/E Simulator",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SPC/AT": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "SPC/AT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SPC/AT Emulator": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "SPC/AT Emulator",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "STEEm": [
@@ -805,6 +1525,46 @@
    "when": "2026-12-06"
   }
  ],
+ "SZ81": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "sz81",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SainT": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "SainT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sara": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "Sara",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ShapeShifter": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Shape Shifter",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Shoebill": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "Shoebill",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "SimNow": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
@@ -821,6 +1581,68 @@
    "when": "2026-12-07"
   }
  ],
+ "SkyEmu": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Sky Emu",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Skyline": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Skyline Emulator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Snow": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "Snow",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SoftMac": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Soft Mac",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SoftMac XP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "SoftMac XP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Spectacol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "Spectacol",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Spectaculator": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Spectre GCR": [
   {
    "source": "https://en.wikipedia.org/wiki/Spectre_GCR",
@@ -829,12 +1651,84 @@
    "when": "2026-12-07"
   }
  ],
+ "Sudachi": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Supermodel": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Suyu": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "TME": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "TME",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TMSX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "TMSX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TRS32": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "TRS32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Tand-Em": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "Tand-Em",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Teo": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "Teo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ThomDS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "ThomDS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ti994w": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "Ti994w",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "TiEmu": [
@@ -853,12 +1747,46 @@
    "when": "2026-12-06"
   }
  ],
+ "Tsugaru": [
+  {
+   "source": "github:freebsd/freebsd-ports emulators",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called FM Towns Emulator Tsugaru",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "UAE": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
    "text": "E-UAE",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "MyUAE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "UAE4All",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "UnrealSpeccy": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "UnrealSpeccy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "UnrealSpeccy Portable": [
@@ -867,6 +1795,46 @@
    "text": "UnrealSpeccy Portable",
    "via": "authority-finds.py (emulator.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "VARCem": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "VARCem",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "VB81": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "VB81",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "VICE": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "VICE PSP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "VMachine": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "VMachine",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "VVM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "VVM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Virtual Aquarius": [
@@ -885,12 +1853,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Virtual ][": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "VirtualAcorn": [
   {
    "source": "https://en.wikipedia.org/wiki/VirtualAcorn",
    "text": "VirtualAcorn",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "VirtualC64": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "VirtualC64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "VirtualXT": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "VirtualXT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Vita3K": [
@@ -925,6 +1917,38 @@
    "when": "2026-12-06"
   }
  ],
+ "XGS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "XGS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "XGS-DOS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "XGS-DOS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "XGS/32": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "XGS/32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "XM7": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Xbeeb": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
@@ -941,12 +1965,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Xeuphoric": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "Xeuphoric",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "YAPE": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
    "text": "YAPE",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Z.com": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "Z.com",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Z80pack": [
@@ -971,6 +2011,14 @@
    "text": "ZX Spin by Paul Dunn",
    "via": "authority-finds.py (emulator.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Zinc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "blueMSX": [
@@ -1035,12 +2083,28 @@
    "when": "2026-12-21"
   }
  ],
+ "touchHLE": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "touchHLE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "uBee512": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
    "text": "uBee512",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "vAmiga": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called VirtualAmiga",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "vMac": [
@@ -1051,12 +2115,28 @@
    "when": "2026-12-06"
   }
  ],
+ "xAce": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "xAce",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "z81": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
    "text": "z81",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "zPDT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called IBM zPDT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

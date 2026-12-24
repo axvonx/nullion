@@ -928,5 +928,505 @@
    "led",
    "lightweight"
   ]
+ ],
+ "CHAM": [
+  [
+   "cham",
+   "cipher"
+  ],
+  [
+   "cham",
+   "lightweight"
+  ]
+ ],
+ "PIPO": [
+  [
+   "pipo",
+   "cipher"
+  ],
+  [
+   "pipo",
+   "lightweight"
+  ]
+ ],
+ "SPEEDY": [
+  [
+   "speedy",
+   "cipher"
+  ],
+  [
+   "speedy",
+   "low-latency"
+  ]
+ ],
+ "PICARO": [
+  [
+   "picaro",
+   "cipher"
+  ],
+  [
+   "picaro",
+   "sbox"
+  ]
+ ],
+ "Pyjamask": [
+  [
+   "pyjamask",
+   null
+  ],
+  [
+   "pyjamask",
+   "cipher"
+  ]
+ ],
+ "Yoroi": [
+  [
+   "yoroi",
+   "cipher"
+  ],
+  [
+   "yoroi",
+   "block"
+  ]
+ ],
+ "SPARX": [
+  [
+   "sparx",
+   "cipher"
+  ],
+  [
+   "sparx",
+   "arx"
+  ]
+ ],
+ "Ballet": [
+  [
+   "ballet",
+   "cipher"
+  ],
+  [
+   "ballet",
+   "block"
+  ]
+ ],
+ "Fantomas": [
+  [
+   "fantomas",
+   "cipher"
+  ],
+  [
+   "fantomas",
+   "lowmc"
+  ],
+  [
+   "fantomas",
+   "sbox"
+  ]
+ ],
+ "Vision": [
+  [
+   "vision",
+   "marvellous"
+  ],
+  [
+   "vision",
+   "rescue"
+  ],
+  [
+   "vision",
+   "cipher"
+  ]
+ ],
+ "ANT": [
+  [
+   "ant",
+   "cipher"
+  ],
+  [
+   "ant",
+   "lightweight"
+  ]
+ ],
+ "SIMECK": [
+  [
+   "simeck",
+   null
+  ],
+  [
+   "simeck",
+   "cipher"
+  ]
+ ],
+ "mCrypton": [
+  [
+   "mcrypton",
+   null
+  ],
+  [
+   "mcrypton",
+   "cipher"
+  ]
+ ],
+ "SPACE": [
+  [
+   "space",
+   "cipher"
+  ],
+  [
+   "space",
+   "whitebox"
+  ]
+ ],
+ "Kiasu-BC": [
+  [
+   "kiasu-bc",
+   null
+  ],
+  [
+   "kiasu",
+   "tweakable"
+  ]
+ ],
+ "MiMC": [
+  [
+   "mimc",
+   null
+  ],
+  [
+   "mimc",
+   "hash"
+  ]
+ ],
+ "TANGRAM": [
+  [
+   "tangram",
+   "cipher"
+  ],
+  [
+   "tangram",
+   "lightweight"
+  ]
+ ],
+ "Midori": [
+  [
+   "midori",
+   "cipher"
+  ],
+  [
+   "midori",
+   "block"
+  ]
+ ],
+ "S-1 block cipher": [
+  [
+   "s-1 block cipher",
+   null
+  ],
+  [
+   "s-1 cipher",
+   null
+  ]
+ ],
+ "SCARF": [
+  [
+   "scarf",
+   "cipher"
+  ],
+  [
+   "scarf",
+   "cache"
+  ]
+ ],
+ "Chaghri": [
+  [
+   "chaghri",
+   null
+  ],
+  [
+   "chaghri",
+   "cipher"
+  ]
+ ],
+ "Lilliput-TBC": [
+  [
+   "lilliput-tbc",
+   null
+  ],
+  [
+   "lilliput",
+   "tweakable"
+  ]
+ ],
+ "CRAFT": [
+  [
+   "craft",
+   "cipher"
+  ],
+  [
+   "craft",
+   "tweakable"
+  ]
+ ],
+ "Robin": [
+  [
+   "robin",
+   "cipher"
+  ],
+  [
+   "robin",
+   "involutory"
+  ]
+ ],
+ "WEM": [
+  [
+   "wem",
+   "cipher"
+  ],
+  [
+   "wem",
+   "whitebox"
+  ]
+ ],
+ "DST40": [
+  [
+   "dst40",
+   null
+  ],
+  [
+   "dst40",
+   "cipher"
+  ]
+ ],
+ "LowMC": [
+  [
+   "lowmc",
+   null
+  ],
+  [
+   "low-mc",
+   null
+  ]
+ ],
+ "GMiMC": [
+  [
+   "gmimc",
+   null
+  ],
+  [
+   "gmimc",
+   "hash"
+  ]
+ ],
+ "CRAX": [
+  [
+   "crax",
+   "cipher"
+  ],
+  [
+   "crax",
+   "arx"
+  ]
+ ],
+ "Saturnin": [
+  [
+   "saturnin",
+   null
+  ],
+  [
+   "saturnin",
+   "cipher"
+  ]
+ ],
+ "Hierocrypt-L1": [
+  [
+   "hierocrypt-l1",
+   null
+  ],
+  [
+   "hierocrypt",
+   null
+  ]
+ ],
+ "KATAN": [
+  [
+   "katan",
+   "cipher"
+  ],
+  [
+   "katantan",
+   null
+  ],
+  [
+   "katan",
+   "lightweight"
+  ]
+ ],
+ "MANTIS": [
+  [
+   "mantis",
+   "cipher"
+  ],
+  [
+   "mantis",
+   "tweakable"
+  ]
+ ],
+ "Clyde-128": [
+  [
+   "clyde-128",
+   null
+  ],
+  [
+   "clyde",
+   "spook"
+  ]
+ ],
+ "FESH": [
+  [
+   "fesh",
+   "cipher"
+  ],
+  [
+   "fesh",
+   "block"
+  ]
+ ],
+ "Piccolo": [
+  [
+   "piccolo",
+   "cipher"
+  ],
+  [
+   "piccolo",
+   "lightweight"
+  ]
+ ],
+ "Zorro": [
+  [
+   "zorro",
+   "cipher"
+  ],
+  [
+   "zorro",
+   "block"
+  ]
+ ],
+ "BipBip": [
+  [
+   "bipbip",
+   null
+  ],
+  [
+   "bipbip",
+   "cipher"
+  ]
+ ],
+ "Jarvis": [
+  [
+   "jarvis",
+   "cipher"
+  ],
+  [
+   "jarvis",
+   "marvellous"
+  ],
+  [
+   "jarvis",
+   "hash"
+  ]
+ ],
+ "KLEIN": [
+  [
+   "klein",
+   "cipher"
+  ],
+  [
+   "klein",
+   "lightweight"
+  ]
+ ],
+ "RECTANGLE": [
+  [
+   "rectangle",
+   "cipher"
+  ],
+  [
+   "rectangle",
+   "lightweight"
+  ]
+ ],
+ "LBlock": [
+  [
+   "lblock",
+   null
+  ],
+  [
+   "lblock",
+   "cipher"
+  ]
+ ],
+ "Intel Cascade Cipher": [
+  [
+   "intel cascade cipher",
+   null
+  ],
+  [
+   "intel cascaded cipher",
+   null
+  ]
+ ],
+ "BelT": [
+  [
+   "belt",
+   "cipher"
+  ],
+  [
+   "stb 34.101.31",
+   null
+  ],
+  [
+   "belt",
+   "block"
+  ]
+ ],
+ "Iraqi block cipher": [
+  [
+   "iraqi block cipher",
+   null
+  ],
+  [
+   "iraqi cipher",
+   null
+  ]
+ ],
+ "SPNbox": [
+  [
+   "spnbox",
+   null
+  ],
+  [
+   "spnbox",
+   "cipher"
+  ]
+ ],
+ "TWINE": [
+  [
+   "twine",
+   "cipher"
+  ],
+  [
+   "twine",
+   "lightweight"
+  ]
+ ],
+ "Joltik-BC": [
+  [
+   "joltik-bc",
+   null
+  ],
+  [
+   "joltik",
+   "tweakable"
+  ]
  ]
 }

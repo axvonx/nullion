@@ -1,0 +1,29 @@
+--- opus call, 1s, exit 1, prompt 12188 chars, stdout 82 chars
+You've hit your 5-hour limit · resets 1am (America/Chicago) · out of usage credits
+stderr: CLI error {"subtype": "success", "api_error_status": 429, "terminal_reason": "api_error", "result": "You've hit your 5-hour limit · resets 1am (America/Chicago) · out of usage credits"}; usage: 0 in, 0 out
+!!! attempt 1 failed: opus exited 1: CLI error {"subtype": "success", "api_error_status": 429, "terminal_reason": "api_error", "result": "You've hit your 5-hour limit · resets 1am (America/Chicago) · out of usage credits"}; usage: 0 in, 0 out
+--- opus call, 38s, exit 0, prompt 12188 chars, stdout 4754 chars
+I Generator", "aliases": ["asyncapi generator"]}],
+"sources": [
+{"kind": "github", "ref": "terraform-docs/terraform-docs", "path": "README.md", "why": "points to related generators"},
+{"kind": "github", "ref": "pseudomuto/protoc-gen-doc", "path": "README.md", "why": "protobuf doc generation"}]},
+{"kind": "commercial Windows and .NET generators", "why": "These are proprietary, Windows-only tools with no distro packages, no free-software category entry, and no presence in the open source trees.", "answers": [
+{"name": "Doc-O-Matic", "aliases": []},
+{"name": "Document! X", "aliases": ["Document X"]},
+{"name": "VSdocman", "aliases": []},
+{"name": "GhostDoc", "aliases": []},
+{"name": "AutoDuck", "aliases": []},
+{"name": "PasDoc", "aliases": []}],
+"sources": [
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Comparison_of_documentation_generators", "path": "", "why": "includes proprietary generators"}]},
+{"kind": "Apple and mobile platform generators", "why": "These are tied to Xcode or CocoaPods and ship outside Linux repositories and the listed kernel and compiler trees.", "answers": [
+{"name": "DocC", "aliases": ["Swift-DocC"]},
+{"name": "jazzy", "aliases": []},
+{"name": "appledoc", "aliases": []},
+{"name": "HeaderDoc", "aliases": ["headerdoc2html"]},
+{"name": "SourceDocs", "aliases": []},
+{"name": "swift-doc", "aliases": []}],
+"sources": [
+{"kind": "github", "ref": "matteocrippa/awesome-swift", "path": "README.md", "why": "Documentation section lists Swift doc tools"}]}
+]}
+stderr: usage: 8397 in, 3573 out

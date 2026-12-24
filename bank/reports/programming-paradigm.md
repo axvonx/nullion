@@ -231,3 +231,19 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/programming-paradigm.md: 0.
 - Left for you in the Inbox: 4 (4 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 19:19 UTC (Sonnet; its 1 unsure to Opus, which answered 1; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (1): Concurrent -> concurrent programming.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/programming-paradigm.md: 0.
+- Left for you in the Inbox: 4 (4 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 03:51 UTC (Sonnet; its 49 unsure to Opus, which answered 49; precision check 5/10, second sample 10/10; flagged (stayed in the Inbox): Nets within nets (A Petri net formalism variant, a modelling concept in Models of computation, not a recognised programming paradigm; a sub-variant of Petri net.); Quantum circuit model (A computation model for quantum hardware, not a programming paradigm; the paradigm is quantum programming. Alias-like variant of a hardware model.); Markov algorithm (A model of computation (string rewriting) in Wikipedia's Models of computation category, but not a programming paradigm; it is a formalism, not a style used to classify languages. Term rewriting covers the paradigm.); μ-recursive functions (A mathematical computability formalism, not a programming paradigm; the scope's functional entry lists lambda calculus but μ-recursion is not a style of programming.); Distributed computing (A field/system architecture, not a programming paradigm; listed on the parallel programming model page but is not a style of organising a program.))
+
+- Accepted into their suggested tiers as (auto), no source names them (43): Petri net, Quantum computing, Origami programming, Algebra of communicating processes, Bidirectional programming, Data-oriented programming, Datalog, Fork-join model, Interaction nets, MapReduce, SPMD, Task parallelism, Ambient calculus, Block-based programming, Bulk synchronous parallel, Intentional programming, Spreadsheet programming, API Calculus, Applicative computing systems, Associative processing, Bayesian programming, Calculus of broadcasting systems, Coordination programming, Data-oriented design, Data parallelism, Global-view Task parallelism, Grammar-oriented, Interactive programming, Shared memory, Unstructured, Nondeterministic, P system, PEPA, Pattern calculus, Reflective, Relational model, Relativistic programming, SKI combinator calculus, Scientific community metaphor, Scripting, Set-theoretic, Transaction logic, fusion calculus.
+- Folded into an existing answer as an alias (6): String rewriting -> term rewriting, Block-structured -> structured programming, Concurrency -> concurrent programming, Inductive -> inductive programming, Streams -> stream processing, Tabled logic programming -> logic programming.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/programming-paradigm.md: 103.
+- Left for you in the Inbox: 10 (10 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

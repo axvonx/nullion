@@ -1,7 +1,11 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "AoS to SoA conversion": [
+   "aos to soa",
+   11
+  ],
   "CFG flattening": [
    "cfg flattening",
    1
@@ -9,6 +13,70 @@
   "CFG simplification": [
    "simplifycfg",
    3
+  ],
+  "Case-of-case": [
+   "case-of-case",
+   3
+  ],
+  "Contification": [
+   "contification",
+   3
+  ],
+  "Dead stripping": [
+   "dead code stripping",
+   3
+  ],
+  "Eta expansion": [
+   "eta expansion",
+   1
+  ],
+  "Guarded devirtualization": [
+   "guarded devirtualization",
+   3
+  ],
+  "Identical code folding": [
+   "identical code folding",
+   5
+  ],
+  "Implicit null check": [
+   "implicit null checks",
+   1
+  ],
+  "Inline caching": [
+   "inline caching",
+   10
+  ],
+  "Interprocedural constant propagation": [
+   "interprocedural constant propagation",
+   3
+  ],
+  "Lambda lifting": [
+   "lambda lifting",
+   6
+  ],
+  "Live range splitting": [
+   "live range splitting",
+   1
+  ],
+  "Lock elision": [
+   "lock elision",
+   5
+  ],
+  "Loop fission and fusion": [
+   "loop fission and fusion",
+   1
+  ],
+  "Store-to-load forwarding": [
+   "store-to-load forwarding",
+   8
+  ],
+  "Supercompilation": [
+   "supercompilation",
+   8
+  ],
+  "Tail merging": [
+   "tail merging",
+   2
   ],
   "aggressive dead code elimination": [
    "aggressive dead code elimination",
@@ -114,6 +182,10 @@
    "link-time optimization",
    40
   ],
+  "load elimination": [
+   "load elimination",
+   3
+  ],
   "loop distribution": [
    "loop fission",
    2
@@ -132,6 +204,10 @@
   ],
   "loop rotation": [
    "loop inversion",
+   1
+  ],
+  "loop skewing": [
+   "loop skewing",
    1
   ],
   "loop tiling": [
@@ -162,6 +238,18 @@
    "mem2reg",
    6
   ],
+  "named return value optimization": [
+   "nrvo",
+   19
+  ],
+  "niche optimization": [
+   "niche optimization",
+   33
+  ],
+  "on-stack replacement": [
+   "on-stack replacement",
+   8
+  ],
   "partial evaluation": [
    "partial evaluation",
    54
@@ -182,9 +270,17 @@
    "register allocation",
    170
   ],
+  "register coalescing": [
+   "register coalescing",
+   1
+  ],
   "rematerialization": [
    "rematerialization",
    2
+  ],
+  "return value optimization": [
+   "return value optimization",
+   11
   ],
   "scalar replacement of aggregates": [
    "sroa",

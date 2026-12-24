@@ -822,5 +822,1463 @@
    "self-shrinking",
    "keystream"
   ]
+ ],
+ "uni": [
+  [
+   "gsl_rng_uni",
+   null
+  ],
+  [
+   "uni",
+   "marsaglia"
+  ]
+ ],
+ "transputer": [
+  [
+   "gsl_rng_transputer",
+   null
+  ],
+  [
+   "transputer",
+   "generator"
+  ]
+ ],
+ "xoroshiro64**": [
+  [
+   "xoroshiro64stst",
+   null
+  ],
+  [
+   "xoroshiro64**",
+   null
+  ]
+ ],
+ "xoshiro128++": [
+  [
+   "xoshiro128++",
+   null
+  ],
+  [
+   "xoshiro128pp",
+   null
+  ]
+ ],
+ "PCG64 DXSM": [
+  [
+   "pcg64 dxsm",
+   null
+  ],
+  [
+   "pcg64dxsm",
+   null
+  ],
+  [
+   "pcg-dxsm",
+   null
+  ]
+ ],
+ "CMWC4096": [
+  [
+   "cmwc4096",
+   null
+  ]
+ ],
+ "combMRG96": [
+  [
+   "combmrg96",
+   null
+  ]
+ ],
+ "sfc32": [
+  [
+   "sfc32",
+   null
+  ]
+ ],
+ "Knuth ran2": [
+  [
+   "knuthran2",
+   null
+  ],
+  [
+   "gsl_rng_knuthran2",
+   null
+  ]
+ ],
+ "MUGI": [
+  [
+   "mugi",
+   "prng"
+  ]
+ ],
+ "VAX": [
+  [
+   "gsl_rng_vax",
+   null
+  ],
+  [
+   "vax",
+   "random"
+  ]
+ ],
+ "Middle Square Weyl Sequence RNG": [
+  [
+   "middle square weyl sequence",
+   null
+  ],
+  [
+   "middle square weyl",
+   null
+  ]
+ ],
+ "Trivium": [
+  [
+   "trivium",
+   "cipher"
+  ]
+ ],
+ "Complementary multiply-with-carry": [
+  [
+   "cmwc4827",
+   null
+  ],
+  [
+   "cmwc",
+   "random"
+  ],
+  [
+   "complementary multiply-with-carry",
+   null
+  ]
+ ],
+ "Explicit inversive congruential generator": [
+  [
+   "explicit inversive congruential generator",
+   null
+  ],
+  [
+   "eicg",
+   "inversive"
+  ]
+ ],
+ "MCG31m1": [
+  [
+   "mcg31m1",
+   null
+  ]
+ ],
+ "TripleRand": [
+  [
+   "triplerand",
+   null
+  ]
+ ],
+ "Stop-and-go generator": [
+  [
+   "stop-and-go generator",
+   null
+  ],
+  [
+   "stop and go generator",
+   null
+  ]
+ ],
+ "LFSR258": [
+  [
+   "lfsr258",
+   null
+  ]
+ ],
+ "Maximally periodic reciprocals": [
+  [
+   "maximally periodic reciprocals",
+   null
+  ]
+ ],
+ "SOSEMANUK": [
+  [
+   "sosemanuk",
+   null
+  ]
+ ],
+ "chip64": [
+  [
+   "chip64",
+   "random"
+  ]
+ ],
+ "rand48": [
+  [
+   "rand48",
+   null
+  ],
+  [
+   "gsl_rng_rand48",
+   null
+  ]
+ ],
+ "TinyMT64": [
+  [
+   "tinymt64",
+   null
+  ]
+ ],
+ "ANSI X9.31": [
+  [
+   "ansi x9.31",
+   null
+  ],
+  [
+   "x9.31",
+   null
+  ]
+ ],
+ "uni32": [
+  [
+   "uni32",
+   null
+  ],
+  [
+   "gsl_rng_uni32",
+   null
+  ]
+ ],
+ "Gollmann cascade": [
+  [
+   "gollmann cascade",
+   null
+  ]
+ ],
+ "ran2": [
+  [
+   "ran2",
+   "recipes"
+  ]
+ ],
+ "Geffe generator": [
+  [
+   "geffe generator",
+   null
+  ]
+ ],
+ "WELL1024a": [
+  [
+   "well1024a",
+   null
+  ],
+  [
+   "well1024",
+   null
+  ]
+ ],
+ "Add-with-carry": [
+  [
+   "add-with-carry",
+   "marsaglia"
+  ],
+  [
+   "add with carry",
+   "prng"
+  ]
+ ],
+ "Solitaire": [
+  [
+   "solitaire cipher",
+   null
+  ],
+  [
+   "solitaire",
+   "keystream"
+  ]
+ ],
+ "xorrot128": [
+  [
+   "xorrot128",
+   null
+  ],
+  [
+   "xorrot",
+   null
+  ]
+ ],
+ "Twisted GFSR (TGFSR)": [
+  [
+   "twisted gfsr",
+   null
+  ],
+  [
+   "tgfsr",
+   null
+  ],
+  [
+   "twisted generalized feedback shift register",
+   null
+  ]
+ ],
+ "ZUF": [
+  [
+   "gsl_rng_zuf",
+   null
+  ],
+  [
+   "zuf",
+   "random"
+  ]
+ ],
+ "wyrand": [
+  [
+   "wyrand",
+   null
+  ]
+ ],
+ "xorshift64": [
+  [
+   "xorshift64",
+   null
+  ]
+ ],
+ "Fishman2x": [
+  [
+   "fishman2x",
+   null
+  ],
+  [
+   "gsl_rng_fishman2x",
+   null
+  ]
+ ],
+ "ANSI X9.17 PRNG": [
+  [
+   "ansi x9.17",
+   null
+  ],
+  [
+   "x9.17",
+   null
+  ]
+ ],
+ "RANECU": [
+  [
+   "ranecu",
+   null
+  ]
+ ],
+ "ranf": [
+  [
+   "gsl_rng_ranf",
+   null
+  ],
+  [
+   "ranf",
+   "cray"
+  ]
+ ],
+ "ARS-5": [
+  [
+   "ars-5",
+   "philox"
+  ],
+  [
+   "ars5",
+   "philox"
+  ]
+ ],
+ "SHR3": [
+  [
+   "shr3",
+   "kiss"
+  ]
+ ],
+ "RomuDuoJr": [
+  [
+   "romuduojr",
+   null
+  ]
+ ],
+ "Tyche-i": [
+  [
+   "tyche-i",
+   null
+  ]
+ ],
+ "Vector inversion generator": [
+  [
+   "vector inversion generator",
+   null
+  ]
+ ],
+ "FIPS 186 PRNG": [
+  [
+   "fips 186",
+   "prng"
+  ],
+  [
+   "fips 186",
+   "random"
+  ]
+ ],
+ "EFIIX64": [
+  [
+   "efiix64",
+   null
+  ]
+ ],
+ "L'Ecuyer21": [
+  [
+   "lecuyer21",
+   null
+  ],
+  [
+   "l'ecuyer21",
+   null
+  ],
+  [
+   "gsl_rng_lecuyer21",
+   null
+  ]
+ ],
+ "lehmer64": [
+  [
+   "lehmer64",
+   null
+  ]
+ ],
+ "HC-128": [
+  [
+   "hc-128",
+   null
+  ]
+ ],
+ "Marsaglia LCG (69069)": [
+  [
+   "lcg69069",
+   null
+  ],
+  [
+   "lcg 69069",
+   null
+  ],
+  [
+   "69069 multiplier",
+   null
+  ]
+ ],
+ "CryptMT": [
+  [
+   "cryptmt",
+   null
+  ]
+ ],
+ "RANLUX++": [
+  [
+   "ranlux++",
+   null
+  ]
+ ],
+ "aesdec2": [
+  [
+   "aesdec2",
+   null
+  ]
+ ],
+ "xorshiftr+": [
+  [
+   "xorshiftr",
+   null
+  ]
+ ],
+ "Fishman20": [
+  [
+   "fishman20",
+   null
+  ],
+  [
+   "gsl_rng_fishman20",
+   null
+  ]
+ ],
+ "MRG31k3p": [
+  [
+   "mrg31k3p",
+   null
+  ]
+ ],
+ "Waterman14": [
+  [
+   "waterman14",
+   null
+  ],
+  [
+   "gsl_rng_waterman14",
+   null
+  ]
+ ],
+ "JKISS": [
+  [
+   "jkiss",
+   null
+  ]
+ ],
+ "xoshiro512++": [
+  [
+   "xoshiro512++",
+   null
+  ],
+  [
+   "xoshiro512pp",
+   null
+  ]
+ ],
+ "XDRBG": [
+  [
+   "xdrbg",
+   null
+  ]
+ ],
+ "SEAL": [
+  [
+   "seal",
+   "rogaway"
+  ]
+ ],
+ "arxfw8ex": [
+  [
+   "arxfw8ex",
+   null
+  ]
+ ],
+ "Generalized inversive congruential generator": [
+  [
+   "generalized inversive congruential generator",
+   null
+  ],
+  [
+   "generalized inversive congruential pseudorandom numbers",
+   null
+  ]
+ ],
+ "Knuth ran2002": [
+  [
+   "knuthran2002",
+   null
+  ],
+  [
+   "gsl_rng_knuthran2002",
+   null
+  ]
+ ],
+ "biski8": [
+  [
+   "biski8",
+   null
+  ]
+ ],
+ "arx32": [
+  [
+   "arx32",
+   null
+  ]
+ ],
+ "xorshift7": [
+  [
+   "xorshift7",
+   null
+  ]
+ ],
+ "ara32": [
+  [
+   "ara32",
+   null
+  ]
+ ],
+ "Nisan's generator": [
+  [
+   "nisan's generator",
+   null
+  ],
+  [
+   "nisan generator",
+   null
+  ]
+ ],
+ "xoshiro128+": [
+  [
+   "xoshiro128+",
+   null
+  ],
+  [
+   "xoshiro128p",
+   null
+  ]
+ ],
+ "Mitchell-Moore": [
+  [
+   "mitchell-moore",
+   null
+  ],
+  [
+   "mitchell moore",
+   "generator"
+  ]
+ ],
+ "arxfw16": [
+  [
+   "arxfw16",
+   null
+  ]
+ ],
+ "JLKISS64": [
+  [
+   "jlkiss64",
+   null
+  ]
+ ],
+ "MCG59": [
+  [
+   "mcg59",
+   null
+  ]
+ ],
+ "biski32": [
+  [
+   "biski32",
+   null
+  ]
+ ],
+ "RSA generator": [
+  [
+   "rsa generator",
+   "pseudorandom"
+  ],
+  [
+   "rsa prng",
+   null
+  ]
+ ],
+ "biski64": [
+  [
+   "biski64",
+   null
+  ]
+ ],
+ "Coveyou128": [
+  [
+   "coveyou128",
+   null
+  ]
+ ],
+ "xorshift1024+": [
+  [
+   "xorshift1024+",
+   null
+  ],
+  [
+   "xorshift1024",
+   null
+  ]
+ ],
+ "SHISHUA": [
+  [
+   "shishua",
+   null
+  ]
+ ],
+ "Naor–Reingold pseudorandom function": [
+  [
+   "naor-reingold",
+   null
+  ],
+  [
+   "naor reingold",
+   null
+  ]
+ ],
+ "Quadratic congruential generator": [
+  [
+   "quadratic congruential generator",
+   null
+  ],
+  [
+   "quadratic congruential",
+   "random"
+  ]
+ ],
+ "XSadd": [
+  [
+   "xsadd",
+   null
+  ]
+ ],
+ "DualRand": [
+  [
+   "dualrand",
+   null
+  ]
+ ],
+ "Wichmann–Hill generator": [
+  [
+   "wichmann-hill",
+   null
+  ],
+  [
+   "wichmann hill",
+   null
+  ]
+ ],
+ "komirand": [
+  [
+   "komirand",
+   null
+  ]
+ ],
+ "GFSR4": [
+  [
+   "gfsr4",
+   null
+  ],
+  [
+   "gsl_rng_gfsr4",
+   null
+  ]
+ ],
+ "Ranshi": [
+  [
+   "ranshi",
+   null
+  ]
+ ],
+ "Knuth ran": [
+  [
+   "knuthran",
+   null
+  ],
+  [
+   "gsl_rng_knuthran",
+   null
+  ]
+ ],
+ "Summation generator": [
+  [
+   "summation generator",
+   null
+  ]
+ ],
+ "gjrand": [
+  [
+   "gjrand",
+   null
+  ]
+ ],
+ "Rule 30": [
+  [
+   "rule 30",
+   "cellular"
+  ]
+ ],
+ "JKISS32": [
+  [
+   "jkiss32",
+   null
+  ]
+ ],
+ "Alternating step generator": [
+  [
+   "alternating step generator",
+   null
+  ],
+  [
+   "asg",
+   "lfsr"
+  ]
+ ],
+ "Tyche": [
+  [
+   "tyche",
+   "random"
+  ]
+ ],
+ "biski16": [
+  [
+   "biski16",
+   null
+  ]
+ ],
+ "LFIB4": [
+  [
+   "lfib4",
+   null
+  ]
+ ],
+ "Yasmarang": [
+  [
+   "yasmarang",
+   null
+  ]
+ ],
+ "arata": [
+  [
+   "arata",
+   "random"
+  ]
+ ],
+ "TT800": [
+  [
+   "tt800",
+   null
+  ],
+  [
+   "gsl_rng_tt800",
+   null
+  ]
+ ],
+ "Impagliazzo-Nisan-Wigderson generator": [
+  [
+   "impagliazzo-nisan-wigderson",
+   null
+  ]
+ ],
+ "Super-Duper": [
+  [
+   "superduper73",
+   null
+  ],
+  [
+   "super-duper",
+   "marsaglia"
+  ],
+  [
+   "superduper",
+   "random"
+  ]
+ ],
+ "Fishman18": [
+  [
+   "fishman18",
+   null
+  ],
+  [
+   "gsl_rng_fishman18",
+   null
+  ]
+ ],
+ "Coveyou": [
+  [
+   "gsl_rng_coveyou",
+   null
+  ],
+  [
+   "coveyou",
+   "generator"
+  ]
+ ],
+ "Alea": [
+  [
+   "alea",
+   "random"
+  ]
+ ],
+ "RANLUX48": [
+  [
+   "ranlux48",
+   null
+  ]
+ ],
+ "KISS99": [
+  [
+   "kiss99",
+   null
+  ]
+ ],
+ "MTGP": [
+  [
+   "mtgp",
+   null
+  ],
+  [
+   "mtgp32",
+   null
+  ],
+  [
+   "mersenne twister for graphic processors",
+   null
+  ]
+ ],
+ "aesctr": [
+  [
+   "aesctr",
+   null
+  ]
+ ],
+ "CHIP-32": [
+  [
+   "chip-32",
+   "random"
+  ]
+ ],
+ "xoroshiro64*": [
+  [
+   "xoroshiro64st",
+   null
+  ],
+  [
+   "xoroshiro64*",
+   null
+  ]
+ ],
+ "Mother of All": [
+  [
+   "mother of all",
+   "marsaglia"
+  ]
+ ],
+ "Nisan-Wigderson generator": [
+  [
+   "nisan-wigderson generator",
+   null
+  ],
+  [
+   "nisan wigderson generator",
+   null
+  ]
+ ],
+ "MWC1616": [
+  [
+   "mwc1616",
+   null
+  ]
+ ],
+ "LFSR113": [
+  [
+   "lfsr113",
+   null
+  ]
+ ],
+ "SLATEC": [
+  [
+   "gsl_rng_slatec",
+   null
+  ],
+  [
+   "slatec",
+   "random"
+  ]
+ ],
+ "a5rand": [
+  [
+   "a5rand",
+   null
+  ]
+ ],
+ "mulberry32": [
+  [
+   "mulberry32",
+   null
+  ]
+ ],
+ "mwc128": [
+  [
+   "mwc128",
+   null
+  ]
+ ],
+ "Dandelion64": [
+  [
+   "dandelion64",
+   null
+  ]
+ ],
+ "mwc2110_u64": [
+  [
+   "mwc2110_u64",
+   null
+  ]
+ ],
+ "ranlim32": [
+  [
+   "ranlim32",
+   null
+  ]
+ ],
+ "rc4ok": [
+  [
+   "rc4ok",
+   null
+  ]
+ ],
+ "ranq1": [
+  [
+   "ranq1",
+   null
+  ]
+ ],
+ "Ziff98": [
+  [
+   "ziff98",
+   null
+  ]
+ ],
+ "MWC256": [
+  [
+   "mwc256",
+   null
+  ]
+ ],
+ "stormdrop": [
+  [
+   "stormdrop",
+   null
+  ]
+ ],
+ "xabc8": [
+  [
+   "xabc8",
+   null
+  ]
+ ],
+ "L64X128": [
+  [
+   "l64x128mixrandom",
+   null
+  ],
+  [
+   "lxm_64x128",
+   null
+  ],
+  [
+   "l64x128",
+   null
+  ]
+ ],
+ "xoroshiro64++": [
+  [
+   "xoroshiro64++",
+   null
+  ],
+  [
+   "xoroshiro64pp",
+   null
+  ]
+ ],
+ "efiix64x48": [
+  [
+   "efiix64x48",
+   null
+  ]
+ ],
+ "RomuTrio": [
+  [
+   "romutrio",
+   null
+  ]
+ ],
+ "Coveyou64": [
+  [
+   "coveyou64",
+   null
+  ]
+ ],
+ "RomuMono": [
+  [
+   "romumono",
+   null
+  ]
+ ],
+ "ghsc256": [
+  [
+   "ghsc256",
+   null
+  ]
+ ],
+ "xorshift160": [
+  [
+   "xorshift160",
+   null
+  ]
+ ],
+ "mwc128xxa32": [
+  [
+   "mwc128xxa32",
+   null
+  ]
+ ],
+ "MWC64X": [
+  [
+   "mwc64x",
+   null
+  ]
+ ],
+ "xoroshiro1024stst": [
+  [
+   "xoroshiro1024stst",
+   null
+  ],
+  [
+   "xoroshiro1024**",
+   null
+  ]
+ ],
+ "MWC256XXA64": [
+  [
+   "mwc256xxa64",
+   null
+  ]
+ ],
+ "GJrand64": [
+  [
+   "gjrand64",
+   null
+  ]
+ ],
+ "MWC4691": [
+  [
+   "mwc4691",
+   null
+  ]
+ ],
+ "ghsc128": [
+  [
+   "ghsc128",
+   null
+  ]
+ ],
+ "mwc16_32": [
+  [
+   "mwc16_32",
+   null
+  ]
+ ],
+ "CWG64": [
+  [
+   "cwg64",
+   null
+  ]
+ ],
+ "flea32x1": [
+  [
+   "flea32x1",
+   null
+  ]
+ ],
+ "ibaa": [
+  [
+   "ibaa",
+   "random"
+  ],
+  [
+   "ibaa",
+   "isaac"
+  ]
+ ],
+ "MELG607": [
+  [
+   "melg607",
+   null
+  ]
+ ],
+ "MWC8222": [
+  [
+   "mwc8222",
+   null
+  ]
+ ],
+ "mwc1616p": [
+  [
+   "mwc1616p",
+   null
+  ]
+ ],
+ "fwfarx256ctr": [
+  [
+   "fwfarx256ctr",
+   null
+  ]
+ ],
+ "MWC32X": [
+  [
+   "mwc32x",
+   null
+  ]
+ ],
+ "v3b": [
+  [
+   "v3b",
+   "prng"
+  ]
+ ],
+ "Weyl": [
+  [
+   "weyl",
+   "prng"
+  ],
+  [
+   "weyl generator",
+   null
+  ]
+ ],
+ "xormix32": [
+  [
+   "xormix32",
+   null
+  ]
+ ],
+ "tylo64": [
+  [
+   "tylo64",
+   null
+  ]
+ ],
+ "mwc16x6": [
+  [
+   "mwc16x6",
+   null
+  ]
+ ],
+ "ghsc64": [
+  [
+   "ghsc64",
+   null
+  ]
+ ],
+ "seiran128": [
+  [
+   "seiran128",
+   null
+  ]
+ ],
+ "MELG19937": [
+  [
+   "melg19937",
+   null
+  ]
+ ],
+ "Deng-Lin MRG 2": [
+  [
+   "mrg_denglin_2",
+   null
+  ],
+  [
+   "deng-lin",
+   "mrg"
+  ]
+ ],
+ "TinyMT32": [
+  [
+   "tinymt32",
+   null
+  ]
+ ],
+ "w1rand": [
+  [
+   "w1rand",
+   null
+  ]
+ ],
+ "wob2m": [
+  [
+   "wob2m",
+   null
+  ]
+ ],
+ "Deng-Lin MRG 4": [
+  [
+   "mrg_denglin_4",
+   null
+  ],
+  [
+   "deng-lin",
+   "mrg"
+  ]
+ ],
+ "mularx256": [
+  [
+   "mularx256",
+   null
+  ]
+ ],
+ "MWC4159_U64": [
+  [
+   "mwc4159_u64",
+   null
+  ]
+ ],
+ "SFC16": [
+  [
+   "sfc16",
+   null
+  ]
+ ],
+ "ranq2": [
+  [
+   "ranq2",
+   null
+  ]
+ ],
+ "xoroshiro1024st": [
+  [
+   "xoroshiro1024st",
+   null
+  ],
+  [
+   "xoroshiro1024*",
+   null
+  ]
+ ],
+ "mtc8": [
+  [
+   "mtc8",
+   "prng"
+  ]
+ ],
+ "gmwc128": [
+  [
+   "gmwc128",
+   null
+  ]
+ ],
+ "xoroshiro32": [
+  [
+   "xoroshiro32",
+   null
+  ]
+ ],
+ "MZRAN13": [
+  [
+   "mzran13",
+   null
+  ],
+  [
+   "mzran",
+   null
+  ]
+ ],
+ "MWC40XXA8": [
+  [
+   "mwc40xxa8",
+   null
+  ]
+ ],
+ "tt1600mrt": [
+  [
+   "tt1600mrt",
+   null
+  ]
+ ],
+ "fwfarx128ctr": [
+  [
+   "fwfarx128ctr",
+   null
+  ]
+ ],
+ "xoroshiro32++": [
+  [
+   "xoroshiro32++",
+   null
+  ],
+  [
+   "xoroshiro32pp",
+   null
+  ]
+ ],
+ "MELG44497": [
+  [
+   "melg44497",
+   null
+  ]
+ ],
+ "sapparot": [
+  [
+   "sapparot",
+   null
+  ]
+ ],
+ "xorshift128pp": [
+  [
+   "xorshift128++",
+   null
+  ],
+  [
+   "xorshift128pp",
+   null
+  ]
+ ],
+ "xorshift96": [
+  [
+   "xorshift96",
+   null
+  ]
+ ],
+ "mwc1616x": [
+  [
+   "mwc1616x",
+   null
+  ]
+ ],
+ "Dandelion128": [
+  [
+   "dandelion128",
+   null
+  ]
+ ],
+ "MWC3232X": [
+  [
+   "mwc3232x",
+   null
+  ]
+ ],
+ "MWC32XXA8": [
+  [
+   "mwc32xxa8",
+   null
+  ]
+ ],
+ "r1279": [
+  [
+   "r1279",
+   "random"
+  ],
+  [
+   "r1279",
+   "generator"
+  ]
+ ],
+ "mwc192": [
+  [
+   "mwc192",
+   null
+  ]
+ ],
+ "mtc64hi": [
+  [
+   "mtc64hi",
+   null
+  ]
+ ],
+ "mwc128x": [
+  [
+   "mwc128x",
+   null
+  ]
+ ],
+ "ultra": [
+  [
+   "ultra",
+   "prng"
+  ],
+  [
+   "ultra",
+   "marsaglia"
+  ]
+ ],
+ "Dandelion32": [
+  [
+   "dandelion32",
+   null
+  ]
+ ],
+ "konadare192": [
+  [
+   "konadare192",
+   null
+  ]
  ]
 }

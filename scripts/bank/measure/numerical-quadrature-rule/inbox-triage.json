@@ -8,6 +8,15 @@
    "why": "General strategy, not a specific rule with fixed nodes and weights."
   }
  ],
+ "Alpert quadrature": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): unscented transform (A method for propagating mean and covariance through nonlinear maps (Kalman filtering). Related to Gaussian quadrature but not named as an integral rule for definite integrals; the scope is quadrature rules, so it's a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:11 UTC",
+   "why": "Alpert hybrid Gauss-trapezoidal rules are real named quadrature."
+  }
+ ],
  "Bayesian quadrature": [
   {
    "first_why": "Named probabilistic quadrature method; scope doesn't clearly cover it.",
@@ -18,6 +27,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:32 UTC",
    "why": "Named probabilistic quadrature rule; Wikipedia article in Numerical integration category."
+  }
+ ],
+ "Bažant–Oh rules": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): unscented transform (A method for propagating mean and covariance through nonlinear maps (Kalman filtering). Related to Gaussian quadrature but not named as an integral rule for definite integrals; the scope is quadrature rules, so it's a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:11 UTC",
+   "why": "Bažant–Oh rules are named spherical integration cubature formulas."
   }
  ],
  "Chebyshev–Gauss": [
@@ -36,6 +54,14 @@
    "verdict": "alias",
    "when": "2026-12-22 05:44 UTC",
    "why": "Chebyshev–Gauss is the same rule as Gauss–Chebyshev."
+  },
+  {
+   "of": "Gauss–Chebyshev",
+   "outcome": "left: alias of 'Gauss–Chebyshev', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): unscented transform (A method for propagating mean and covariance through nonlinear maps (Kalman filtering). Related to Gaussian quadrature but not named as an integral rule for definite integrals; the scope is quadrature rules, so it's a neighbouring concept.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:11 UTC",
+   "why": "Chebyshev–Gauss is same rule as Gauss–Chebyshev."
   }
  ],
  "Corrected trapezoidal rule": [
@@ -59,6 +85,27 @@
    "why": "Cowper's 1973 Gaussian quadrature rules for triangles are a published, named cubature table."
   }
  ],
+ "Duffy transformation quadrature": [
+  {
+   "first_why": "Duffy is a variable transformation, not strictly a rule with nodes.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): unscented transform (A method for propagating mean and covariance through nonlinear maps (Kalman filtering). Related to Gaussian quadrature but not named as an integral rule for definite integrals; the scope is quadrature rules, so it's a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:11 UTC",
+   "why": "Duffy quadrature: collapsed-coordinate rule for singular simplex integrals, named in BEM literature"
+  }
+ ],
+ "Durand's rule": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): unscented transform (A method for propagating mean and covariance through nonlinear maps (Kalman filtering). Related to Gaussian quadrature but not named as an integral rule for definite integrals; the scope is quadrature rules, so it's a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:11 UTC",
+   "why": "Durand's rule is a listed Newton–Cotes-type rule on MathWorld."
+  }
+ ],
  "Euler–Maclaurin formula": [
   {
    "first_why": "Summation formula underlying quadrature corrections; not itself a node-weight rule.",
@@ -69,6 +116,15 @@
    "verdict": "reject",
    "when": "2026-12-22 05:44 UTC",
    "why": "Summation and error-expansion formula needing derivatives, not a function-sample quadrature rule."
+  }
+ ],
+ "Filon–Clenshaw–Curtis rule": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): unscented transform (A method for propagating mean and covariance through nonlinear maps (Kalman filtering). Related to Gaussian quadrature but not named as an integral rule for definite integrals; the scope is quadrature rules, so it's a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:11 UTC",
+   "why": "Filon–Clenshaw–Curtis is a real named oscillatory quadrature rule."
   }
  ],
  "Gander–Gautschi adaptive Lobatto": [
@@ -96,6 +152,23 @@
    "verdict": "alias",
    "when": "2026-12-22 05:44 UTC",
    "why": "Gauss–Jacobi quadrature, historical name 'mechanical quadrature'; variant of Gauss–Jacobi."
+  },
+  {
+   "of": "Gauss–Jacobi",
+   "outcome": "left: alias of 'Gauss–Jacobi', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): unscented transform (A method for propagating mean and covariance through nonlinear maps (Kalman filtering). Related to Gaussian quadrature but not named as an integral rule for definite integrals; the scope is quadrature rules, so it's a neighbouring concept.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:11 UTC",
+   "why": "Mechanical quadrature is old name for Gauss–Jacobi quadrature."
+  }
+ ],
+ "Gauss–Turán quadrature": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): unscented transform (A method for propagating mean and covariance through nonlinear maps (Kalman filtering). Related to Gaussian quadrature but not named as an integral rule for definite integrals; the scope is quadrature rules, so it's a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:11 UTC",
+   "why": "Gauss–Turán quadrature is a real named rule using derivatives."
   }
  ],
  "Hardy's rule": [
@@ -107,6 +180,27 @@
    "why": "Hardy's rule is a known Newton–Cotes-type closed rule with 7 points."
   }
  ],
+ "Kahaner's rules": [
+  {
+   "first_why": "Kahaner's rules vague; Kahaner is known for QUADPACK/cubature codes.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): unscented transform (A method for propagating mean and covariance through nonlinear maps (Kalman filtering). Related to Gaussian quadrature but not named as an integral rule for definite integrals; the scope is quadrature rules, so it's a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:11 UTC",
+   "why": "No established quadrature rule by this name; Kahaner is known for QUADPACK codes"
+  }
+ ],
+ "Kapur–Rokhlin quadrature": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): unscented transform (A method for propagating mean and covariance through nonlinear maps (Kalman filtering). Related to Gaussian quadrature but not named as an integral rule for definite integrals; the scope is quadrature rules, so it's a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:11 UTC",
+   "why": "Kapur–Rokhlin corrected trapezoidal rules for singular integrands are real."
+  }
+ ],
  "Levin method": [
   {
    "outcome": "accepted",
@@ -114,6 +208,55 @@
    "verdict": "accept",
    "when": "2026-12-22 05:44 UTC",
    "why": "Levin method is a named quadrature for oscillatory integrals, in the Filon-type family."
+  }
+ ],
+ "Longman's method": [
+  {
+   "first_why": "Longman's method is series-acceleration for oscillatory integrals; borderline.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): unscented transform (A method for propagating mean and covariance through nonlinear maps (Kalman filtering). Related to Gaussian quadrature but not named as an integral rule for definite integrals; the scope is quadrature rules, so it's a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:11 UTC",
+   "why": "Longman's method is a named scheme for oscillatory infinite integrals"
+  }
+ ],
+ "McLaren's rule": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): unscented transform (A method for propagating mean and covariance through nonlinear maps (Kalman filtering). Related to Gaussian quadrature but not named as an integral rule for definite integrals; the scope is quadrature rules, so it's a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:11 UTC",
+   "why": "McLaren's rule is a known spherical cubature formula."
+  }
+ ],
+ "Milne's rule": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): unscented transform (A method for propagating mean and covariance through nonlinear maps (Kalman filtering). Related to Gaussian quadrature but not named as an integral rule for definite integrals; the scope is quadrature rules, so it's a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:11 UTC",
+   "why": "Milne's rule is an open Newton–Cotes rule."
+  }
+ ],
+ "Numerical integration": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): unscented transform (A method for propagating mean and covariance through nonlinear maps (Kalman filtering). Related to Gaussian quadrature but not named as an integral rule for definite integrals; the scope is quadrature rules, so it's a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:11 UTC",
+   "why": "General topic name, not a specific rule."
+  }
+ ],
+ "Ooura–Mori method": [
+  {
+   "of": "Ooura–Mori quadrature",
+   "outcome": "left: alias of 'Ooura–Mori quadrature', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): unscented transform (A method for propagating mean and covariance through nonlinear maps (Kalman filtering). Related to Gaussian quadrature but not named as an integral rule for definite integrals; the scope is quadrature rules, so it's a neighbouring concept.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:11 UTC",
+   "why": "Same Ooura–Mori double exponential method."
   }
  ],
  "Ooura–Mori quadrature": [
@@ -124,6 +267,25 @@
    "verdict": "alias",
    "when": "2026-12-22 05:44 UTC",
    "why": "Ooura–Mori is a double exponential quadrature for oscillatory integrals; DE family."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): unscented transform (A method for propagating mean and covariance through nonlinear maps (Kalman filtering). Related to Gaussian quadrature but not named as an integral rule for definite integrals; the scope is quadrature rules, so it's a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:11 UTC",
+   "why": "Ooura–Mori is a real double-exponential quadrature for oscillatory integrals."
+  }
+ ],
+ "Padua points cubature": [
+  {
+   "first_why": "Padua points are used for cubature; named rule borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): unscented transform (A method for propagating mean and covariance through nonlinear maps (Kalman filtering). Related to Gaussian quadrature but not named as an integral rule for definite integrals; the scope is quadrature rules, so it's a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:11 UTC",
+   "why": "Padua points cubature is a named interpolatory cubature on the square"
   }
  ],
  "Recursive Monotone Stable Quadrature": [
@@ -148,6 +310,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:32 UTC",
    "why": "Left/right Riemann sums are standard weighted-sample integral approximation rules."
+  }
+ ],
+ "Shovelton's rule": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): unscented transform (A method for propagating mean and covariance through nonlinear maps (Kalman filtering). Related to Gaussian quadrature but not named as an integral rule for definite integrals; the scope is quadrature rules, so it's a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:11 UTC",
+   "why": "Shovelton's rule is a named Newton–Cotes-type rule."
   }
  ],
  "Smolyak–Gauss–Patterson": [
@@ -176,6 +347,14 @@
    "verdict": "alias",
    "when": "2026-12-22 05:44 UTC",
    "why": "Same as scope's listed Stroud's cube rules."
+  },
+  {
+   "of": "Stroud's cube rules",
+   "outcome": "left: alias of \"Stroud's cube rules\", which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): unscented transform (A method for propagating mean and covariance through nonlinear maps (Kalman filtering). Related to Gaussian quadrature but not named as an integral rule for definite integrals; the scope is quadrature rules, so it's a neighbouring concept.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:11 UTC",
+   "why": "Duplicate of scope's Stroud cube rules; same answer."
   }
  ],
  "T-Integration": [
@@ -198,6 +377,112 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:44 UTC",
    "why": "MathWorld-listed, but I cannot confirm what rule this names."
+  },
+  {
+   "first_why": "MathWorld-listed T-Integration; I can't verify it as a quadrature rule.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): unscented transform (A method for propagating mean and covariance through nonlinear maps (Kalman filtering). Related to Gaussian quadrature but not named as an integral rule for definite integrals; the scope is quadrature rules, so it's a neighbouring concept.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 23:11 UTC",
+   "why": "MathWorld-listed, but I cannot confirm what rule this names."
+  }
+ ],
+ "Telles quadrature": [
+  {
+   "first_why": "Telles is a transformation for singular integrals, not a plain rule.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): unscented transform (A method for propagating mean and covariance through nonlinear maps (Kalman filtering). Related to Gaussian quadrature but not named as an integral rule for definite integrals; the scope is quadrature rules, so it's a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:11 UTC",
+   "why": "Telles quadrature: named transformed Gauss rule for near-singular integrals"
+  }
+ ],
+ "WSABI": [
+  {
+   "first_why": "WSABI is Bayesian quadrature algorithm; may fall outside classical rules.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): unscented transform (A method for propagating mean and covariance through nonlinear maps (Kalman filtering). Related to Gaussian quadrature but not named as an integral rule for definite integrals; the scope is quadrature rules, so it's a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:11 UTC",
+   "why": "WSABI is a named Bayesian quadrature method that estimates integrals from samples"
+  }
+ ],
+ "adaptive Gauss–Hermite quadrature": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): unscented transform (A method for propagating mean and covariance through nonlinear maps (Kalman filtering). Related to Gaussian quadrature but not named as an integral rule for definite integrals; the scope is quadrature rules, so it's a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:11 UTC",
+   "why": "Adaptive Gauss–Hermite quadrature is a recognised named scheme."
+  }
+ ],
+ "kernel herding": [
+  {
+   "first_why": "Kernel herding yields quadrature-like weighted samples; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): unscented transform (A method for propagating mean and covariance through nonlinear maps (Kalman filtering). Related to Gaussian quadrature but not named as an integral rule for definite integrals; the scope is quadrature rules, so it's a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:11 UTC",
+   "why": "Kernel herding yields quadrature nodes and is studied as a quadrature rule"
+  }
+ ],
+ "kernel quadrature": [
+  {
+   "first_why": "Kernel quadrature is a real method family; scope fit unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): unscented transform (A method for propagating mean and covariance through nonlinear maps (Kalman filtering). Related to Gaussian quadrature but not named as an integral rule for definite integrals; the scope is quadrature rules, so it's a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:11 UTC",
+   "why": "Kernel quadrature is a named family giving nodes and weights for integrals"
+  }
+ ],
+ "polynomial lattice rule": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): unscented transform (A method for propagating mean and covariance through nonlinear maps (Kalman filtering). Related to Gaussian quadrature but not named as an integral rule for definite integrals; the scope is quadrature rules, so it's a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:11 UTC",
+   "why": "Polynomial lattice rules are quasi-Monte Carlo quadrature rules."
+  }
+ ],
+ "quadrature by expansion": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): unscented transform (A method for propagating mean and covariance through nonlinear maps (Kalman filtering). Related to Gaussian quadrature but not named as an integral rule for definite integrals; the scope is quadrature rules, so it's a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:11 UTC",
+   "why": "QBX is for layer potential evaluation, not a quadrature rule."
+  }
+ ],
+ "spherical-radial cubature rule": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): unscented transform (A method for propagating mean and covariance through nonlinear maps (Kalman filtering). Related to Gaussian quadrature but not named as an integral rule for definite integrals; the scope is quadrature rules, so it's a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:11 UTC",
+   "why": "Spherical-radial cubature rule is a named cubature (Arasaratnam–Haykin)."
+  }
+ ],
+ "unscented transform": [
+  {
+   "first_why": "Unscented transform is sigma-point moment propagation; arguably cubature.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A method for propagating mean and covariance through nonlinear maps (Kalman filtering). Related to Gaussian quadrature but not named as an integral rule for definite integrals; the scope is quadrature rules, so it's a neighbouring concept.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): unscented transform (A method for propagating mean and covariance through nonlinear maps (Kalman filtering). Related to Gaussian quadrature but not named as an integral rule for definite integrals; the scope is quadrature rules, so it's a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:11 UTC",
+   "why": "Its sigma-point rule is a weighted-node cubature for Gaussian expectations"
   }
  ]
 }

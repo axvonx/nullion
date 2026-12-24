@@ -8,5 +8,10 @@
   "title": "Locality-sensitive_hashing",
   "verdict": "own",
   "about": "locality-sensitive hashing algorithmic technique for nearest neighbors"
+ },
+ "HNSW": {
+  "title": "Hierarchical_navigable_small_world",
+  "verdict": "own",
+  "about": "HNSW approximate nearest neighbor search algorithm"
  }
 }

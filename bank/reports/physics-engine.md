@@ -209,6 +209,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/physics-engine.md: 2.
 - Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-22 23:15 UTC (Sonnet; its 10 unsure to Opus, which answered 10; precision check 9/10; flagged (stayed in the Inbox): Box2DWeb (Box2DWeb is a JavaScript port of Box2D (Box2DFlash port). Box2D ports have their own names (Planck.js), but this is a plain port name, so it is treated as an alias or binding of Box2D. Not a distinct entry.))
+
+- Accepted into their suggested tiers as (auto), no source names them (31): Drake, NVIDIA Warp, APE, ARCSim, Arcade Physics, Bounce, Box2DFlash, Edyn, Fisix, Goblin Physics, JBox2D, JaxSim, JigLibFlash, JigLibJS, Moby, Motor2, MuJoCo Warp, NVIDIA APEX, NVIDIA Blast, NVIDIA Flow, Phys2D, Physaxe, Rubikon, True Axis, Vega FEM, Velcro Physics, WOW-Engine, bevy_xpbd, gradSim, qu3e, verlet-js.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/physics-engine.md: 2.
+- Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Pipeline report
 
 Generated 2026-12-07 02:28 UTC by scripts/bank/pipeline.py (stages built by pipeline v0 (unversioned)). Status stays `approved`: approval is the owner's call.

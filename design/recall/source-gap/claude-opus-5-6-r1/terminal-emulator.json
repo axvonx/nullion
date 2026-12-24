@@ -1,0 +1,635 @@
+{
+ "cid": "terminal-emulator",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Commercial Windows terminal and SSH/telnet clients",
+   "why": "The sources are Linux package repos and open-source trees, and the broad Windows software category rarely files proprietary terminal clients directly.",
+   "answers": [
+    {
+     "name": "SecureCRT",
+     "aliases": [
+      "CRT",
+      "VanDyke SecureCRT"
+     ]
+    },
+    {
+     "name": "Xshell",
+     "aliases": [
+      "NetSarang Xshell"
+     ]
+    },
+    {
+     "name": "MobaXterm",
+     "aliases": [
+      "Moba"
+     ]
+    },
+    {
+     "name": "Tera Term",
+     "aliases": [
+      "TeraTerm",
+      "Tera Term Pro"
+     ]
+    },
+    {
+     "name": "ZOC",
+     "aliases": [
+      "ZOC Terminal"
+     ]
+    },
+    {
+     "name": "KiTTY",
+     "aliases": [
+      "KiTTY PuTTY fork"
+     ]
+    },
+    {
+     "name": "AbsoluteTelnet",
+     "aliases": [
+      "Absolute Telnet"
+     ]
+    },
+    {
+     "name": "HyperTerminal",
+     "aliases": [
+      "Hyper Terminal",
+      "HyperTerminal Private Edition"
+     ]
+    },
+    {
+     "name": "WindTerm",
+     "aliases": []
+    },
+    {
+     "name": "Bitvise SSH Client",
+     "aliases": [
+      "Tunnelier",
+      "Bitvise"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_terminal_emulators",
+     "path": "",
+     "why": "lists emulators by platform, including Windows"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_SSH_clients",
+     "path": "",
+     "why": "table of SSH clients, many with built-in emulators"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Terminal emulators",
+     "path": "",
+     "why": "direct category for the subject"
+    }
+   ]
+  },
+  {
+   "kind": "DOS, Amiga, Atari and classic Mac modem communications programs",
+   "why": "The sources package or document software for current systems, so dial-up and BBS-era programs never appear.",
+   "answers": [
+    {
+     "name": "Telix",
+     "aliases": []
+    },
+    {
+     "name": "ProComm",
+     "aliases": [
+      "Procomm Plus",
+      "ProComm Plus"
+     ]
+    },
+    {
+     "name": "Qmodem",
+     "aliases": [
+      "QmodemPro"
+     ]
+    },
+    {
+     "name": "Telemate",
+     "aliases": []
+    },
+    {
+     "name": "Crosstalk",
+     "aliases": [
+      "Crosstalk XVI",
+      "Crosstalk Mk.4"
+     ]
+    },
+    {
+     "name": "ZTerm",
+     "aliases": []
+    },
+    {
+     "name": "MacTerminal",
+     "aliases": []
+    },
+    {
+     "name": "Red Ryder",
+     "aliases": [
+      "White Knight"
+     ]
+    },
+    {
+     "name": "NComm",
+     "aliases": []
+    },
+    {
+     "name": "Kermit",
+     "aliases": [
+      "MS-DOS Kermit",
+      "MS-Kermit",
+      "C-Kermit",
+      "Kermit 95"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Terminal emulators",
+     "path": "",
+     "why": "includes historical communications programs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Communication software",
+     "path": "",
+     "why": "files dial-up era programs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_terminal_emulators",
+     "path": "",
+     "why": "has historical platform sections"
+    }
+   ]
+  },
+  {
+   "kind": "IBM mainframe and midrange (3270/5250) and enterprise host-access emulators",
+   "why": "The sources cover VT/xterm-style emulators, while block-mode host emulators are mostly proprietary or packaged under networking categories.",
+   "answers": [
+    {
+     "name": "x3270",
+     "aliases": [
+      "c3270",
+      "wx3270"
+     ]
+    },
+    {
+     "name": "tn5250",
+     "aliases": [
+      "tn5250j"
+     ]
+    },
+    {
+     "name": "IBM Personal Communications",
+     "aliases": [
+      "PCOMM",
+      "IBM PCOMM"
+     ]
+    },
+    {
+     "name": "Rumba",
+     "aliases": [
+      "Micro Focus Rumba",
+      "Wall Data Rumba"
+     ]
+    },
+    {
+     "name": "Attachmate Reflection",
+     "aliases": [
+      "Reflection",
+      "WRQ Reflection"
+     ]
+    },
+    {
+     "name": "Attachmate EXTRA!",
+     "aliases": [
+      "EXTRA!",
+      "Extra! X-treme"
+     ]
+    },
+    {
+     "name": "BlueZone",
+     "aliases": [
+      "Rocket BlueZone"
+     ]
+    },
+    {
+     "name": "Mocha TN3270",
+     "aliases": [
+      "Mocha TN5250"
+     ]
+    },
+    {
+     "name": "QWS3270",
+     "aliases": [
+      "QWS3270 Secure"
+     ]
+    },
+    {
+     "name": "HostExplorer",
+     "aliases": [
+      "Hummingbird HostExplorer",
+      "OpenText HostExplorer"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Terminal emulators",
+     "path": "",
+     "why": "includes host-access emulators"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/IBM_3270",
+     "path": "",
+     "why": "article covers 3270 emulator software"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_terminal_emulators",
+     "path": "",
+     "why": "names block-mode emulators"
+    }
+   ]
+  },
+  {
+   "kind": "Android and iOS terminal apps",
+   "why": "Mobile apps ship through app stores and F-Droid, not the desktop Linux repos or the macOS and Windows categories used here.",
+   "answers": [
+    {
+     "name": "Termux",
+     "aliases": []
+    },
+    {
+     "name": "ConnectBot",
+     "aliases": []
+    },
+    {
+     "name": "JuiceSSH",
+     "aliases": [
+      "Juice SSH"
+     ]
+    },
+    {
+     "name": "Blink Shell",
+     "aliases": [
+      "Blink"
+     ]
+    },
+    {
+     "name": "Termius",
+     "aliases": [
+      "Server Auditor"
+     ]
+    },
+    {
+     "name": "Prompt",
+     "aliases": [
+      "Panic Prompt",
+      "Prompt 3"
+     ]
+    },
+    {
+     "name": "iSH",
+     "aliases": [
+      "iSH Shell"
+     ]
+    },
+    {
+     "name": "a-Shell",
+     "aliases": [
+      "aShell"
+     ]
+    },
+    {
+     "name": "Terminal Emulator for Android",
+     "aliases": [
+      "Android Terminal Emulator",
+      "Jack Palevich's Terminal Emulator"
+     ]
+    },
+    {
+     "name": "La Terminal",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/terminal-emulator",
+     "path": "",
+     "why": "topic page includes mobile projects"
+    },
+    {
+     "kind": "url",
+     "ref": "https://search.f-droid.org/?q=terminal",
+     "path": "",
+     "why": "search of open-source Android terminal apps"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_SSH_clients",
+     "path": "",
+     "why": "includes mobile clients"
+    }
+   ]
+  },
+  {
+   "kind": "Recent cross-platform, Electron, Tauri and AI-centred terminals",
+   "why": "They are new, often distributed as direct downloads, and only Hyper's own tree represents this group in the sources.",
+   "answers": [
+    {
+     "name": "Warp",
+     "aliases": [
+      "Warp Terminal"
+     ]
+    },
+    {
+     "name": "Tabby",
+     "aliases": [
+      "Terminus",
+      "Tabby Terminal"
+     ]
+    },
+    {
+     "name": "Wave Terminal",
+     "aliases": [
+      "Wave",
+      "WaveTerm"
+     ]
+    },
+    {
+     "name": "electerm",
+     "aliases": []
+    },
+    {
+     "name": "Extraterm",
+     "aliases": []
+    },
+    {
+     "name": "Black Box",
+     "aliases": [
+      "BlackBox"
+     ]
+    },
+    {
+     "name": "Ptyxis",
+     "aliases": [
+      "GNOME Prompt"
+     ]
+    },
+    {
+     "name": "Fluent Terminal",
+     "aliases": [
+      "FluentTerminal"
+     ]
+    },
+    {
+     "name": "Upterm",
+     "aliases": [
+      "Black Screen"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/terminal-emulator",
+     "path": "",
+     "why": "topic page lists current projects"
+    },
+    {
+     "kind": "github",
+     "ref": "cdleon/awesome-terminals",
+     "path": "README.md",
+     "why": "curated list of terminal emulators"
+    }
+   ]
+  },
+  {
+   "kind": "Terminals bundled with Unix vendors, alternative desktops and hobby operating systems",
+   "why": "They ship inside an operating system or desktop rather than as separate packages in the terminal categories of three Linux repos.",
+   "answers": [
+    {
+     "name": "dtterm",
+     "aliases": [
+      "CDE Terminal"
+     ]
+    },
+    {
+     "name": "cmdtool",
+     "aliases": [
+      "shelltool"
+     ]
+    },
+    {
+     "name": "hpterm",
+     "aliases": []
+    },
+    {
+     "name": "aixterm",
+     "aliases": []
+    },
+    {
+     "name": "winterm",
+     "aliases": [
+      "IRIX winterm",
+      "xwsh"
+     ]
+    },
+    {
+     "name": "DECterm",
+     "aliases": [
+      "dxterm"
+     ]
+    },
+    {
+     "name": "Haiku Terminal",
+     "aliases": [
+      "BeOS Terminal"
+     ]
+    },
+    {
+     "name": "Terminology",
+     "aliases": [
+      "Enlightenment Terminology"
+     ]
+    },
+    {
+     "name": "Deepin Terminal",
+     "aliases": [
+      "deepin-terminal"
+     ]
+    },
+    {
+     "name": "COSMIC Terminal",
+     "aliases": [
+      "cosmic-term"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_terminal_emulators",
+     "path": "",
+     "why": "covers Unix and desktop terminals"
+    },
+    {
+     "kind": "url",
+     "ref": "https://wiki.archlinux.org/title/List_of_applications/Utilities",
+     "path": "",
+     "why": "has a terminal emulators section"
+    },
+    {
+     "kind": "github",
+     "ref": "cdleon/awesome-terminals",
+     "path": "README.md",
+     "why": "curated list across desktops"
+    }
+   ]
+  },
+  {
+   "kind": "Serial-port terminal programs",
+   "why": "Repos file these under communications or electronics categories, not the X11 terminal categories harvested.",
+   "answers": [
+    {
+     "name": "minicom",
+     "aliases": []
+    },
+    {
+     "name": "GTKTerm",
+     "aliases": [
+      "gtkterm"
+     ]
+    },
+    {
+     "name": "CuteCom",
+     "aliases": [
+      "cutecom"
+     ]
+    },
+    {
+     "name": "RealTerm",
+     "aliases": [
+      "Realterm"
+     ]
+    },
+    {
+     "name": "CoolTerm",
+     "aliases": []
+    },
+    {
+     "name": "picocom",
+     "aliases": []
+    },
+    {
+     "name": "Seyon",
+     "aliases": []
+    },
+    {
+     "name": "moserial",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://wiki.archlinux.org/title/Working_with_the_serial_console",
+     "path": "",
+     "why": "lists serial terminal programs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Terminal emulators",
+     "path": "",
+     "why": "includes some serial programs"
+    }
+   ]
+  },
+  {
+   "kind": "Embeddable emulator libraries and web terminal front ends",
+   "why": "Libraries and web services sit in development or language package registries, and only xterm.js, VTE and pyte were harvested as trees.",
+   "answers": [
+    {
+     "name": "SwiftTerm",
+     "aliases": []
+    },
+    {
+     "name": "JediTerm",
+     "aliases": [
+      "jediterm"
+     ]
+    },
+    {
+     "name": "QTermWidget",
+     "aliases": [
+      "qtermwidget"
+     ]
+    },
+    {
+     "name": "libtsm",
+     "aliases": [
+      "Terminal-emulator State Machine"
+     ]
+    },
+    {
+     "name": "libghostty",
+     "aliases": [
+      "libghostty-vt"
+     ]
+    },
+    {
+     "name": "term.js",
+     "aliases": [
+      "tty.js"
+     ]
+    },
+    {
+     "name": "Shell In A Box",
+     "aliases": [
+      "shellinabox"
+     ]
+    },
+    {
+     "name": "AjaxTerm",
+     "aliases": [
+      "Ajaxterm"
+     ]
+    },
+    {
+     "name": "jQuery Terminal",
+     "aliases": [
+      "jquery.terminal"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/terminal-emulator",
+     "path": "",
+     "why": "topic page includes libraries"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Web-based_SSH",
+     "path": "",
+     "why": "names web terminal software"
+    }
+   ]
+  }
+ ]
+}

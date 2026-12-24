@@ -1,0 +1,527 @@
+{
+ "cid": "socket-address-family",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Windows Winsock-only families",
+   "why": "The plan harvests Linux net/ and uapi names; the Windows tree is not a socket header, so families that exist only in ws2def.h are never listed.",
+   "answers": [
+    {
+     "name": "AF_NETBIOS",
+     "aliases": [
+      "PF_NETBIOS",
+      "NetBIOS"
+     ]
+    },
+    {
+     "name": "AF_BTH",
+     "aliases": [
+      "PF_BTH",
+      "Windows Bluetooth"
+     ]
+    },
+    {
+     "name": "AF_HYPERV",
+     "aliases": [
+      "Hyper-V sockets",
+      "hvsocket"
+     ]
+    },
+    {
+     "name": "AF_CLUSTER",
+     "aliases": [
+      "PF_CLUSTER"
+     ]
+    },
+    {
+     "name": "AF_VOICEVIEW",
+     "aliases": [
+      "PF_VOICEVIEW",
+      "VoiceView"
+     ]
+    },
+    {
+     "name": "AF_FIREFOX",
+     "aliases": [
+      "PF_FIREFOX"
+     ]
+    },
+    {
+     "name": "AF_BAN",
+     "aliases": [
+      "PF_BAN",
+      "Banyan"
+     ]
+    },
+    {
+     "name": "AF_12844",
+     "aliases": [
+      "PF_12844",
+      "IEEE 1284.4"
+     ]
+    },
+    {
+     "name": "AF_ICLFXBM",
+     "aliases": [
+      "PF_ICLFXBM"
+     ]
+    },
+    {
+     "name": "AF_TCNPROCESS",
+     "aliases": [
+      "PF_TCNPROCESS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mingw-w64/mingw-w64",
+     "path": "mingw-w64-headers/include/ws2def.h",
+     "why": "full AF_ enum of Winsock"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/sdk-api",
+     "path": "sdk-api-src/content/winsock2/nf-winsock2-socket.md",
+     "why": "documented af values incl. NetBIOS, BTH"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/sdk-api",
+     "path": "",
+     "why": "Win32 API docs mirror"
+    }
+   ]
+  },
+  {
+   "kind": "4.2/4.3BSD-era historical families",
+   "why": "Linux never implemented the early ARPANET, Xerox and OSI families, so a Linux-dir harvest misses them even though BSD headers still define them.",
+   "answers": [
+    {
+     "name": "AF_IMPLINK",
+     "aliases": [
+      "PF_IMPLINK",
+      "IMP link"
+     ]
+    },
+    {
+     "name": "AF_PUP",
+     "aliases": [
+      "PF_PUP",
+      "PARC Universal Packet"
+     ]
+    },
+    {
+     "name": "AF_CHAOS",
+     "aliases": [
+      "PF_CHAOS",
+      "Chaosnet"
+     ]
+    },
+    {
+     "name": "AF_NS",
+     "aliases": [
+      "PF_NS",
+      "XNS",
+      "Xerox NS"
+     ]
+    },
+    {
+     "name": "AF_ISO",
+     "aliases": [
+      "AF_OSI",
+      "PF_ISO",
+      "PF_OSI"
+     ]
+    },
+    {
+     "name": "AF_ECMA",
+     "aliases": [
+      "PF_ECMA"
+     ]
+    },
+    {
+     "name": "AF_DATAKIT",
+     "aliases": [
+      "PF_DATAKIT",
+      "Datakit"
+     ]
+    },
+    {
+     "name": "AF_CCITT",
+     "aliases": [
+      "PF_CCITT"
+     ]
+    },
+    {
+     "name": "AF_DLI",
+     "aliases": [
+      "PF_DLI"
+     ]
+    },
+    {
+     "name": "AF_LAT",
+     "aliases": [
+      "PF_LAT",
+      "LAT"
+     ]
+    },
+    {
+     "name": "AF_HYLINK",
+     "aliases": [
+      "PF_HYLINK",
+      "Hyperchannel"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/freebsd/sys/sys/socket.h",
+     "path": "",
+     "why": "AF_ table keeps every 4.xBSD family"
+    },
+    {
+     "kind": "local",
+     "ref": "src/xnu/bsd/sys/socket.h",
+     "path": "",
+     "why": "Darwin copy of the BSD AF_ table"
+    },
+    {
+     "kind": "github",
+     "ref": "NetBSD/src",
+     "path": "sys/sys/socket.h",
+     "why": "NetBSD AF_ table with legacy entries"
+    }
+   ]
+  },
+  {
+   "kind": "Linux families removed from the tree",
+   "why": "Harvesting net/ directory names and include/uapi misses families whose code was deleted, and the AF_ constants live in include/linux/socket.h, which is not in the plan.",
+   "answers": [
+    {
+     "name": "AF_ECONET",
+     "aliases": [
+      "PF_ECONET",
+      "Econet"
+     ]
+    },
+    {
+     "name": "AF_WANPIPE",
+     "aliases": [
+      "PF_WANPIPE"
+     ]
+    },
+    {
+     "name": "AF_ASH",
+     "aliases": [
+      "PF_ASH"
+     ]
+    },
+    {
+     "name": "AF_NETBEUI",
+     "aliases": [
+      "PF_NETBEUI",
+      "NetBEUI"
+     ]
+    },
+    {
+     "name": "AF_SECURITY",
+     "aliases": [
+      "PF_SECURITY"
+     ]
+    },
+    {
+     "name": "AF_IPX",
+     "aliases": [
+      "PF_IPX",
+      "IPX"
+     ]
+    },
+    {
+     "name": "AF_DECnet",
+     "aliases": [
+      "PF_DECnet",
+      "DECnet"
+     ]
+    },
+    {
+     "name": "AF_IRDA",
+     "aliases": [
+      "PF_IRDA",
+      "IrDA"
+     ]
+    },
+    {
+     "name": "AF_ATMPVC",
+     "aliases": [
+      "PF_ATMPVC"
+     ]
+    },
+    {
+     "name": "AF_ATMSVC",
+     "aliases": [
+      "PF_ATMSVC"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux/include/linux/socket.h",
+     "path": "",
+     "why": "canonical Linux AF_ list incl. dead families"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/git/man-pages/man7/address_families.7",
+     "path": "",
+     "why": "man page describing each Linux family"
+    },
+    {
+     "kind": "github",
+     "ref": "bminor/glibc",
+     "path": "sysdeps/unix/sysv/linux/bits/socket.h",
+     "why": "userland PF_/AF_ list"
+    }
+   ]
+  },
+  {
+   "kind": "Modern BSD-specific families",
+   "why": "FreeBSD, NetBSD and OpenBSD added their own families, and the harvest keys on Linux names and Linux directory layout.",
+   "answers": [
+    {
+     "name": "AF_NETGRAPH",
+     "aliases": [
+      "PF_NETGRAPH",
+      "netgraph"
+     ]
+    },
+    {
+     "name": "AF_ARP",
+     "aliases": [
+      "PF_ARP"
+     ]
+    },
+    {
+     "name": "AF_IEEE80211",
+     "aliases": [
+      "PF_IEEE80211"
+     ]
+    },
+    {
+     "name": "AF_SCLUSTER",
+     "aliases": [
+      "PF_SCLUSTER"
+     ]
+    },
+    {
+     "name": "AF_INET_SDP",
+     "aliases": [
+      "PF_INET_SDP",
+      "SDP"
+     ]
+    },
+    {
+     "name": "AF_DIVERT",
+     "aliases": [
+      "PF_DIVERT",
+      "divert sockets"
+     ]
+    },
+    {
+     "name": "AF_ENCAP",
+     "aliases": [
+      "PF_ENCAP"
+     ]
+    },
+    {
+     "name": "AF_COIP",
+     "aliases": [
+      "PF_COIP"
+     ]
+    },
+    {
+     "name": "AF_CNT",
+     "aliases": [
+      "PF_CNT"
+     ]
+    },
+    {
+     "name": "AF_NATM",
+     "aliases": [
+      "PF_NATM",
+      "native ATM"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/freebsd/sys/sys/socket.h",
+     "path": "",
+     "why": "FreeBSD AF_ definitions"
+    },
+    {
+     "kind": "github",
+     "ref": "openbsd/src",
+     "path": "sys/sys/socket.h",
+     "why": "OpenBSD AF_ list (ENCAP, MPLS)"
+    },
+    {
+     "kind": "github",
+     "ref": "NetBSD/src",
+     "path": "sys/sys/socket.h",
+     "why": "NetBSD AF_ list (ARP, IEEE80211, CAN)"
+    }
+   ]
+  },
+  {
+   "kind": "macOS/XNU-only families",
+   "why": "Apple's private and Darwin-specific domains are absent from Linux and appear only in xnu headers, which the head-word harvest does not reach.",
+   "answers": [
+    {
+     "name": "AF_SYSTEM",
+     "aliases": [
+      "PF_SYSTEM",
+      "system sockets"
+     ]
+    },
+    {
+     "name": "AF_NDRV",
+     "aliases": [
+      "PF_NDRV",
+      "network driver raw"
+     ]
+    },
+    {
+     "name": "AF_PPP",
+     "aliases": [
+      "PF_PPP"
+     ]
+    },
+    {
+     "name": "AF_UTUN",
+     "aliases": [
+      "PF_UTUN"
+     ]
+    },
+    {
+     "name": "AF_MULTIPATH",
+     "aliases": [
+      "PF_MULTIPATH"
+     ]
+    },
+    {
+     "name": "AF_SIP",
+     "aliases": [
+      "PF_SIP"
+     ]
+    },
+    {
+     "name": "AF_E164",
+     "aliases": [
+      "PF_E164"
+     ]
+    },
+    {
+     "name": "AF_RESERVED_36",
+     "aliases": [
+      "PF_RESERVED_36"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/xnu/bsd/sys/socket.h",
+     "path": "",
+     "why": "Darwin AF_ table"
+    },
+    {
+     "kind": "github",
+     "ref": "apple-oss-distributions/xnu",
+     "path": "bsd/sys/socket.h",
+     "why": "upstream xnu header"
+    }
+   ]
+  },
+  {
+   "kind": "Solaris/illumos-specific families",
+   "why": "SunOS-derived families come from a vendor kernel whose header the harvest does not parse for AF_ names.",
+   "answers": [
+    {
+     "name": "AF_NIT",
+     "aliases": [
+      "PF_NIT",
+      "Network Interface Tap"
+     ]
+    },
+    {
+     "name": "AF_802",
+     "aliases": [
+      "PF_802"
+     ]
+    },
+    {
+     "name": "AF_OSINET",
+     "aliases": [
+      "PF_OSINET"
+     ]
+    },
+    {
+     "name": "AF_GOSIP",
+     "aliases": [
+      "PF_GOSIP"
+     ]
+    },
+    {
+     "name": "AF_NBS",
+     "aliases": [
+      "PF_NBS"
+     ]
+    },
+    {
+     "name": "AF_NCA",
+     "aliases": [
+      "PF_NCA"
+     ]
+    },
+    {
+     "name": "AF_POLICY",
+     "aliases": [
+      "PF_POLICY"
+     ]
+    },
+    {
+     "name": "AF_INET_OFFLOAD",
+     "aliases": [
+      "PF_INET_OFFLOAD"
+     ]
+    },
+    {
+     "name": "AF_TRILL",
+     "aliases": [
+      "PF_TRILL"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/illumos-gate/usr/src/uts/common/sys/socket.h",
+     "path": "",
+     "why": "illumos AF_ definitions"
+    },
+    {
+     "kind": "github",
+     "ref": "illumos/illumos-gate",
+     "path": "usr/src/uts/common/sys/socket.h",
+     "why": "upstream illumos header"
+    }
+   ]
+  }
+ ]
+}

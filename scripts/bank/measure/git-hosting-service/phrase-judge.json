@@ -38,5 +38,50 @@
   "title": "repo.or.cz",
   "verdict": "own",
   "about": "repo.or.cz git hosting site"
+ },
+ "kernel.org": {
+  "title": "kernel.org",
+  "verdict": "parent",
+  "about": "Linux kernel source site and mirrors, kernel.org links"
+ },
+ "git.kernel.org": {
+  "title": "git.kernel.org",
+  "verdict": "own",
+  "about": "Linux kernel git repositories, links to commits"
+ },
+ "java.net": {
+  "title": "java.net",
+  "verdict": "own",
+  "about": "Java.net, Java community site, old Java projects"
+ },
+ "Salsa": {
+  "title": "salsa.debian.org",
+  "verdict": "own",
+  "about": "Debian's GitLab instance, links to packaging repos"
+ },
+ "Framagit": {
+  "title": "framagit",
+  "verdict": "own",
+  "about": "Framagit, Framasoft's GitLab instance"
+ },
+ "KDE Invent": {
+  "title": "invent.kde.org",
+  "verdict": "own",
+  "about": "KDE's GitLab instance, links to KDE repos"
+ },
+ "Sourceware": {
+  "title": "sourceware",
+  "verdict": "own",
+  "about": "Sourceware, hosting glibc, binutils, GCC projects"
+ },
+ "GitFlic": {
+  "title": "gitflic",
+  "verdict": "own",
+  "about": "GitFlic, Russian git hosting service"
+ },
+ "Tangled": {
+  "title": "tangled.org",
+  "verdict": "own",
+  "about": "Tangled, decentralized git hosting on AT Protocol"
  }
 }

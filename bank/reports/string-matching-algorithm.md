@@ -200,3 +200,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/string-matching-algorithm.md: 0.
 - Left for you in the Inbox: 3 (3 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 00:48 UTC (Sonnet; its 15 unsure to Opus, which answered 15; precision check 9/10; flagged (stayed in the Inbox): Karp-Miller-Rosenberg (KMR is a substring-naming/labeling technique (1972) used for repeats and indexing, not a pattern search algorithm itself; only memory evidence.))
+
+- Accepted into their suggested tiers as (auto), no source names them (30): ABNDM, Abrahamson's algorithm, Alphabet-Friendly FM-index, Baeza-Yates-Navarro, Bidirectional FM-index, Breslauer-Galil, Chang-Marr, Clifford-Clifford, DFC, EPSM, Extended Backward Oracle Matching, FDR, Fast Average Optimal Shift-Or, Fast Search, Forward SBNDM, Generic SIMD, LZ-index, MultiBDM, Porat-Porat, RLFM-index, SSABS, SSEF, Setwise Boyer-Moore-Horspool, TVSBS, Tarhio-Ukkonen, Two-Way Nondeterministic DAWG Matching, Ukkonen cut-off, Vishkin's algorithm, Vishkin's dueling algorithm, Weak Factor Recognition.
+- Folded into an existing answer as an alias (1): Backward search -> FM-index.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/string-matching-algorithm.md: 2.
+- Left for you in the Inbox: 5 (5 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

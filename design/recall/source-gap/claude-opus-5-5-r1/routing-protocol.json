@@ -1,0 +1,435 @@
+{
+ "cid": "routing-protocol",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Wireless sensor network routing protocols from academic papers",
+   "why": "WSN protocols live in research papers and surveys, not in Wikipedia's routing categories, BIRD or OS kernels, which only implement IP routing.",
+   "answers": [
+    {
+     "name": "PEGASIS",
+     "aliases": [
+      "Power-Efficient Gathering in Sensor Information Systems"
+     ]
+    },
+    {
+     "name": "TEEN",
+     "aliases": [
+      "Threshold sensitive Energy Efficient sensor Network protocol"
+     ]
+    },
+    {
+     "name": "APTEEN",
+     "aliases": [
+      "Adaptive Periodic TEEN"
+     ]
+    },
+    {
+     "name": "HEED",
+     "aliases": [
+      "Hybrid Energy-Efficient Distributed clustering"
+     ]
+    },
+    {
+     "name": "SPIN",
+     "aliases": [
+      "Sensor Protocols for Information via Negotiation"
+     ]
+    },
+    {
+     "name": "Rumor routing",
+     "aliases": [
+      "Rumor Routing"
+     ]
+    },
+    {
+     "name": "GEAR",
+     "aliases": [
+      "Geographical and Energy Aware Routing"
+     ]
+    },
+    {
+     "name": "TTDD",
+     "aliases": [
+      "Two-Tier Data Dissemination"
+     ]
+    },
+    {
+     "name": "SPEED",
+     "aliases": [
+      "SPEED protocol"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_ad_hoc_routing_protocols",
+     "path": "",
+     "why": "lists hierarchical and sensor routing protocols beyond the category"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Wireless sensor network",
+     "path": "",
+     "why": "WSN protocol articles"
+    }
+   ]
+  },
+  {
+   "kind": "Geographic and vehicular (VANET) ad hoc routing",
+   "why": "Position-based and vehicular protocols are mostly research proposals and are rarely tagged in Category:Ad hoc routing protocols.",
+   "answers": [
+    {
+     "name": "GPSR",
+     "aliases": [
+      "Greedy Perimeter Stateless Routing"
+     ]
+    },
+    {
+     "name": "LAR",
+     "aliases": [
+      "Location-Aided Routing"
+     ]
+    },
+    {
+     "name": "DREAM",
+     "aliases": [
+      "Distance Routing Effect Algorithm for Mobility"
+     ]
+    },
+    {
+     "name": "GPCR",
+     "aliases": [
+      "Greedy Perimeter Coordinator Routing"
+     ]
+    },
+    {
+     "name": "GyTAR",
+     "aliases": [
+      "Greedy Traffic Aware Routing"
+     ]
+    },
+    {
+     "name": "GEDIR",
+     "aliases": [
+      "Geographic Distance Routing"
+     ]
+    },
+    {
+     "name": "ZHLS",
+     "aliases": [
+      "Zone-based Hierarchical Link State"
+     ]
+    },
+    {
+     "name": "TORA",
+     "aliases": [
+      "Temporally Ordered Routing Algorithm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Geographic_routing",
+     "path": "",
+     "why": "names position-based protocols"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_ad_hoc_routing_protocols",
+     "path": "",
+     "why": "geographic and hybrid sections"
+    }
+   ]
+  },
+  {
+   "kind": "IETF-specified and recent data-centre routing protocols",
+   "why": "Protocols that exist mainly as RFCs, drafts or hyperscaler papers have no Wikipedia article and no BIRD or kernel module.",
+   "answers": [
+    {
+     "name": "RIFT",
+     "aliases": [
+      "Routing in Fat Trees"
+     ]
+    },
+    {
+     "name": "Open/R",
+     "aliases": [
+      "OpenR"
+     ]
+    },
+    {
+     "name": "OpenFabric",
+     "aliases": [
+      "fabricd"
+     ]
+    },
+    {
+     "name": "BGP-SPF",
+     "aliases": [
+      "LSVR",
+      "BGP Link-State SPF"
+     ]
+    },
+    {
+     "name": "Firepath",
+     "aliases": []
+    },
+    {
+     "name": "OLSRv2",
+     "aliases": [
+      "OLSR version 2"
+     ]
+    },
+    {
+     "name": "DYMO",
+     "aliases": [
+      "AODVv2",
+      "Dynamic MANET On-demand"
+     ]
+    },
+    {
+     "name": "PIM-BIDIR",
+     "aliases": [
+      "Bidirectional PIM",
+      "BIDIR-PIM"
+     ]
+    },
+    {
+     "name": "PIM-SSM",
+     "aliases": [
+      "Source-Specific Multicast PIM"
+     ]
+    },
+    {
+     "name": "CBT",
+     "aliases": [
+      "Core Based Trees"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/rfc-index.xml",
+     "path": "",
+     "why": "titles of RIFT, OLSRv2, PIM-BIDIR, CBT RFCs"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "include/uapi/linux/rtnetlink.h",
+     "why": "RTPROT_OPENR and other routing protocol IDs"
+    }
+   ]
+  },
+  {
+   "kind": "Pre-1990s and non-IP vendor routing protocols",
+   "why": "Early ARPANET and proprietary-stack protocols predate the wiki categories and are absent from modern routing daemons and kernels.",
+   "answers": [
+    {
+     "name": "GGP",
+     "aliases": [
+      "Gateway-to-Gateway Protocol"
+     ]
+    },
+    {
+     "name": "Hello",
+     "aliases": [
+      "DCN Hello",
+      "HELLO protocol"
+     ]
+    },
+    {
+     "name": "VINES RTP",
+     "aliases": [
+      "Banyan VINES Routing Update Protocol"
+     ]
+    },
+    {
+     "name": "AURP",
+     "aliases": [
+      "AppleTalk Update-based Routing Protocol"
+     ]
+    },
+    {
+     "name": "APPN",
+     "aliases": [
+      "Advanced Peer-to-Peer Networking"
+     ]
+    },
+    {
+     "name": "ODR",
+     "aliases": [
+      "Cisco On-Demand Routing"
+     ]
+    },
+    {
+     "name": "DGP",
+     "aliases": [
+      "Dissimilar Gateway Protocol"
+     ]
+    },
+    {
+     "name": "IDPR",
+     "aliases": [
+      "Inter-Domain Policy Routing"
+     ]
+    },
+    {
+     "name": "SDRP",
+     "aliases": [
+      "Source Demand Routing Protocol"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/iana-protocol-numbers.csv",
+     "path": "",
+     "why": "lists GGP, DGP, IDPR, SDRP, VINES, IGRP"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/iana-service-names-port-numbers.csv",
+     "path": "",
+     "why": "lists AURP and routing service names"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "defines legacy protocols"
+    }
+   ]
+  },
+  {
+   "kind": "Delay-tolerant and opportunistic routing",
+   "why": "DTN routing is a research niche with its own literature, outside IP routing categories and daemons.",
+   "answers": [
+    {
+     "name": "Epidemic routing",
+     "aliases": [
+      "Epidemic"
+     ]
+    },
+    {
+     "name": "PRoPHET",
+     "aliases": [
+      "Probabilistic Routing Protocol using History of Encounters and Transitivity"
+     ]
+    },
+    {
+     "name": "Spray and Wait",
+     "aliases": [
+      "Spray-and-Wait"
+     ]
+    },
+    {
+     "name": "MaxProp",
+     "aliases": []
+    },
+    {
+     "name": "RAPID",
+     "aliases": []
+    },
+    {
+     "name": "ExOR",
+     "aliases": [
+      "Extremely Opportunistic Routing"
+     ]
+    },
+    {
+     "name": "BUBBLE Rap",
+     "aliases": [
+      "Bubble Rap"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Routing_in_delay-tolerant_networking",
+     "path": "",
+     "why": "enumerates DTN routing protocols"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/rfc-index.xml",
+     "path": "",
+     "why": "PRoPHET RFC 6693"
+    }
+   ]
+  },
+  {
+   "kind": "Community mesh and link-layer mesh routing",
+   "why": "Community-mesh and layer-2 mesh protocols ship as standalone projects or IEEE amendments, not as BIRD modules or in the wiki categories.",
+   "answers": [
+    {
+     "name": "HWMP",
+     "aliases": [
+      "Hybrid Wireless Mesh Protocol",
+      "802.11s HWMP"
+     ]
+    },
+    {
+     "name": "BMX6",
+     "aliases": [
+      "BatMan-eXperimental 6"
+     ]
+    },
+    {
+     "name": "BMX7",
+     "aliases": []
+    },
+    {
+     "name": "batman-adv",
+     "aliases": [
+      "B.A.T.M.A.N. Advanced",
+      "BATMAN V"
+     ]
+    },
+    {
+     "name": "OSPF-MDR",
+     "aliases": [
+      "OSPF MANET Designated Routers"
+     ]
+    },
+    {
+     "name": "Netsukuku",
+     "aliases": [
+      "QSPN"
+     ]
+    },
+    {
+     "name": "Yggdrasil",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_ad_hoc_routing_protocols",
+     "path": "",
+     "why": "mesh and proactive sections"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "net/batman-adv",
+     "why": "batman-adv routing algorithms"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/rfc-index.xml",
+     "path": "",
+     "why": "OSPF-MDR RFC 5614"
+    }
+   ]
+  }
+ ]
+}

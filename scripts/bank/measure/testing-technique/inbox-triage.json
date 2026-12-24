@@ -1,4 +1,49 @@
 {
+ "A/A testing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "A/A testing is a named experimentation validation practice"
+  }
+ ],
+ "Abuse case testing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "Abuse case testing is a named security testing practice"
+  }
+ ],
+ "All-defs coverage": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "All-defs is a data-flow coverage criterion"
+  }
+ ],
+ "All-du-paths coverage": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "All-du-paths is a data-flow coverage criterion"
+  }
+ ],
+ "All-uses coverage": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "All-uses is a data-flow coverage criterion"
+  }
+ ],
  "Attack patterns": [
   {
    "outcome": "left: the precision guard flagged it (Listed in the Wikipedia Software testing category, but it is a catalogue of security attack patterns (CAPEC-style), not a named testing technique.)",
@@ -15,6 +60,24 @@
    "why": "Wikipedia category page title; attack patterns are security catalogue, not a named technique"
   }
  ],
+ "Authorization testing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "Authorization testing is a named security testing approach"
+  }
+ ],
+ "Base choice testing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "Base choice is a combinatorial coverage criterion"
+  }
+ ],
  "Big bang integration testing": [
   {
    "outcome": "accepted",
@@ -24,6 +87,18 @@
    "why": "Standard integration testing strategy in ISTQB literature"
   }
  ],
+ "Boolean expression testing": [
+  {
+   "first_why": "Boolean expression coverage is a criterion, but the line is a generic term.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.)",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "Boolean expression testing (e.g. Tai's BOR strategy) is a named test-design method"
+  }
+ ],
  "Bottom-up integration testing": [
   {
    "outcome": "accepted",
@@ -31,6 +106,27 @@
    "verdict": "accept",
    "when": "2026-12-22 06:12 UTC",
    "why": "Standard integration testing strategy"
+  }
+ ],
+ "Bounded exhaustive testing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "Bounded exhaustive testing is a named technique (small scope hypothesis)"
+  }
+ ],
+ "Breach and attack simulation": [
+  {
+   "first_why": "Security validation practice; may be a product category, not testing technique",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "Security-control validation product category, not a software testing technique"
   }
  ],
  "Breakpoint testing": [
@@ -43,6 +139,34 @@
    "verdict": "accept",
    "when": "2026-12-22 06:12 UTC",
    "why": "Load-testing type that raises load until the system breaks (k6, Grafana)"
+  },
+  {
+   "first_why": "Ambiguous; could be stress breakpoint testing or debugger use",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "Load-testing type that raises load until the system breaks (k6, Grafana)"
+  }
+ ],
+ "Bug bash": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "Bug bash is a named team testing practice"
+  }
+ ],
+ "Cantata++": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "Cantata++ is a testing tool, out of scope."
   }
  ],
  "Capacity testing": [
@@ -72,6 +196,15 @@
    "why": "Named usability testing approach in software engineering, with its own article."
   }
  ],
+ "Condition/decision coverage": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "Condition/decision coverage is a standard coverage criterion"
+  }
+ ],
  "Configuration testing": [
   {
    "outcome": "accepted",
@@ -79,6 +212,24 @@
    "verdict": "accept",
    "when": "2026-12-22 06:12 UTC",
    "why": "Recognized named testing type in literature"
+  }
+ ],
+ "Context bounding": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "Context bounding is a named concurrency testing technique"
+  }
+ ],
+ "Cyclomatic complexity": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "Cyclomatic complexity is a metric, not a testing technique."
   }
  ],
  "Cyclomatic complexity path testing": [
@@ -108,6 +259,34 @@
    "verdict": "accept",
    "when": "2026-12-22 06:12 UTC",
    "why": "Zeller's automated failure-isolation and test-input minimization technique from the testing literature"
+  },
+  {
+   "first_why": "Debugging/test-case minimization technique; testing technique status borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "Zeller's automated failure-isolation and test-input minimization technique from the testing literature"
+  }
+ ],
+ "Deterministic simulation testing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "Deterministic simulation testing is a named technique (FoundationDB)"
+  }
+ ],
+ "Differential query plans": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "Differential query plans is a named DBMS testing technique"
   }
  ],
  "Directed fuzzing": [
@@ -117,6 +296,36 @@
    "verdict": "accept",
    "when": "2026-12-22 06:12 UTC",
    "why": "Named fuzzing approach in research (AFLGo, directed greybox fuzzing)"
+  }
+ ],
+ "Dynamic partial order reduction": [
+  {
+   "first_why": "Reduction algorithm for model checking; testing technique status borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "State-space reduction algorithm for model checking, not itself a test method"
+  }
+ ],
+ "Each choice testing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "Each choice is a combinatorial coverage criterion"
+  }
+ ],
+ "Equivalence modulo inputs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "EMI is a named compiler testing technique"
   }
  ],
  "Fagan inspection": [
@@ -139,6 +348,16 @@
    "verdict": "accept",
    "when": "2026-12-22 06:12 UTC",
    "why": "Named inspection technique; ISTQB static testing; Wikipedia software testing category."
+  },
+  {
+   "first_why": "Fagan inspection is a review technique, not exercising software; scope borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "Named inspection technique; ISTQB static testing; Wikipedia software testing category."
   }
  ],
  "Fault-based testing": [
@@ -159,6 +378,15 @@
    "why": "Named technique from Pacheco et al. paper; Randoop implements it"
   }
  ],
+ "Finite-state machine": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "Finite-state machine is a model, not a technique; state transition testing covers it."
+  }
+ ],
  "Generation-based fuzzing": [
   {
    "outcome": "accepted",
@@ -177,6 +405,15 @@
    "why": "Established fuzzing variant using grammars"
   }
  ],
+ "Hallway testing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "Hallway testing is a named usability testing method"
+  }
+ ],
  "Higher-order mutation testing": [
   {
    "outcome": "accepted",
@@ -184,6 +421,33 @@
    "verdict": "accept",
    "when": "2026-12-22 06:12 UTC",
    "why": "Named mutation testing variant (Jia and Harman)"
+  }
+ ],
+ "Internationalization testing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "Internationalization testing is a named testing type"
+  }
+ ],
+ "LCSAJ": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "LCSAJ coverage is a named coverage criterion in testing literature."
+  }
+ ],
+ "LCSAJ coverage": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "LCSAJ coverage is a named coverage criterion"
   }
  ],
  "Lightweight software test automation": [
@@ -196,6 +460,24 @@
    "verdict": "accept",
    "when": "2026-12-18 02:55 UTC",
    "why": "Named test automation approach described in the testing literature (McCaffrey)."
+  }
+ ],
+ "Lineage-driven fault injection": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "LDFI is a named fault injection technique"
+  }
+ ],
+ "Linearizability checking": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "Linearizability checking is a named concurrency testing method"
   }
  ],
  "Localization testing": [
@@ -228,6 +510,15 @@
    "why": "Standard coverage criterion in testing literature"
   }
  ],
+ "Multivariate testing": [
+  {
+   "outcome": "left: the precision guard flagged it (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.)",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "Multivariate testing is a named experimentation technique"
+  }
+ ],
  "Mutation coverage": [
   {
    "of": "mutation testing",
@@ -236,6 +527,13 @@
    "verdict": "alias",
    "when": "2026-12-22 06:12 UTC",
    "why": "Scope lists mutation coverage; scope example, but near-duplicate of mutation testing"
+  },
+  {
+   "outcome": "left: proposed as an alias of mutation testing (a confirmed line: the owner applies); not asked again",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 04:00 UTC",
+   "why": ""
   }
  ],
  "Mutation-based fuzzing": [
@@ -245,6 +543,48 @@
    "verdict": "accept",
    "when": "2026-12-22 06:12 UTC",
    "why": "Established fuzzing variant"
+  }
+ ],
+ "Network partition testing": [
+  {
+   "first_why": "Fault-injection style practice; 'partition testing' alias conflicts with equivalence partitioning",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "Named fault-injection practice for distributed systems, e.g. Jepsen-style testing"
+  }
+ ],
+ "Non-optimizing reference engine construction": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "NoREC is a named DBMS testing technique"
+  }
+ ],
+ "Parameter value coverage": [
+  {
+   "first_why": "Coverage criterion name is obscure; may be a metric",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.)",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "Coverage criterion listed in code coverage literature"
+  }
+ ],
+ "Pivoted Query Synthesis": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "Pivoted query synthesis is a named DBMS testing technique"
   }
  ],
  "Pluralistic walkthrough": [
@@ -268,6 +608,15 @@
    "why": "Coverage criterion from Ammann and Offutt"
   }
  ],
+ "Probabilistic concurrency testing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "PCT is a named concurrency testing technique"
+  }
+ ],
  "Pseudo-oracle testing": [
   {
    "outcome": "accepted",
@@ -275,6 +624,15 @@
    "verdict": "accept",
    "when": "2026-12-22 06:12 UTC",
    "why": "Named oracle approach in testing literature (Davis and Weyuker)"
+  }
+ ],
+ "Query Partitioning": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "Query partitioning is a named DBMS testing technique (TLP)"
   }
  ],
  "RITE Method": [
@@ -301,6 +659,37 @@
    "verdict": "alias",
    "when": "2026-12-22 06:12 UTC",
    "why": "Randoop is the tool implementing the technique"
+  },
+  {
+   "first_why": "Randoop is a tool; technique is feedback-directed random testing, naming ambiguous",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "Fuses tool name Randoop with technique; technique belongs under its own name"
+  }
+ ],
+ "Record and replay testing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "Record and replay testing is a named approach"
+  }
+ ],
+ "Red teaming": [
+  {
+   "first_why": "Adversarial security exercise; borderline as software testing technique",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.)",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "Adversarial security testing practice; Wikipedia categorizes it under security testing"
   }
  ],
  "Regression test selection": [
@@ -331,6 +720,25 @@
    "verdict": "accept",
    "when": "2026-12-22 06:12 UTC",
    "why": "Dynamic technique that checks executions against formal specs, a recognised testing approach"
+  },
+  {
+   "first_why": "Verification technique; borderline as testing technique",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "Dynamic technique that checks executions against formal specs, a recognised testing approach"
+  }
+ ],
+ "Schedule fuzzing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "Schedule fuzzing is a named concurrency testing technique"
   }
  ],
  "Search-based software testing": [
@@ -350,6 +758,13 @@
    "verdict": "alias",
    "when": "2026-12-22 06:12 UTC",
    "why": "Same technique under another name"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "Selective regression testing is a named regression strategy in literature"
   }
  ],
  "Self-healing test automation": [
@@ -385,6 +800,24 @@
    "why": "Named exploratory testing process (Bach)"
   }
  ],
+ "Skeletal program enumeration": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "Skeletal program enumeration is a named compiler testing technique"
+  }
+ ],
+ "Soap opera testing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "Soap opera testing is a named scenario testing technique"
+  }
+ ],
  "Software inspection": [
   {
    "first_why": "Peer review, not exercising software; borderline under scope.",
@@ -405,6 +838,16 @@
    "verdict": "accept",
    "when": "2026-12-22 06:12 UTC",
    "why": "ISTQB static testing review technique for finding defects."
+  },
+  {
+   "first_why": "Peer review, not exercising software; borderline under scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "ISTQB static testing review technique for finding defects."
   }
  ],
  "Spiral testing": [
@@ -423,6 +866,15 @@
    "verdict": "accept",
    "when": "2026-12-22 06:12 UTC",
    "why": "Recognized fuzzing variant for stateful protocols"
+  }
+ ],
+ "Stateless model checking": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "Stateless model checking is a named testing method"
   }
  ],
  "Static application security testing": [
@@ -457,6 +909,25 @@
    "verdict": "accept",
    "when": "2026-12-22 06:12 UTC",
    "why": "ISTQB names static analysis as a static testing technique."
+  },
+  {
+   "first_why": "Static analysis is a verification technique but doesn't exercise software; scope says exercising.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "ISTQB names static analysis as a static testing technique."
+  }
+ ],
+ "Swarm testing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "Swarm testing is a named random testing technique"
   }
  ],
  "Syntax testing": [
@@ -468,6 +939,67 @@
    "why": "Named test design technique (Beizer)"
   }
  ],
+ "Synthetic monitoring": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "Synthetic monitoring is a named production testing practice"
+  }
+ ],
+ "Systematic concurrency testing": [
+  {
+   "of": "Stateless model checking",
+   "outcome": "left: alias of 'Stateless model checking', which is no tiered answer",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "Same technique, alternate name systematic concurrency testing"
+  }
+ ],
+ "T-way testing": [
+  {
+   "first_why": "T-way testing is combinatorial testing generalization; pairwise is listed, so possibly alias or separate.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "Combinatorial t-way (t-wise) testing; pairwise is its t=2 case"
+  }
+ ],
+ "Taint analysis": [
+  {
+   "first_why": "Dynamic taint analysis is a program analysis technique, borderline as testing technique.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.)",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "Dynamic taint analysis is an established security testing technique"
+  }
+ ],
+ "Tap compare": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "Tap compare testing is a real named method comparing outputs of old and new systems."
+  }
+ ],
+ "Ternary Logic Partitioning": [
+  {
+   "outcome": "left: the precision guard flagged it (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "Ternary Logic Partitioning is a named DBMS testing technique (Rigger and Su, 2020)."
+  }
+ ],
  "Test case prioritization": [
   {
    "outcome": "accepted",
@@ -475,6 +1007,27 @@
    "verdict": "accept",
    "when": "2026-12-22 06:12 UTC",
    "why": "Named regression testing technique in literature"
+  }
+ ],
+ "Test coverage": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "Test coverage is a metric, excluded like code coverage."
+  }
+ ],
+ "Test suite minimization": [
+  {
+   "first_why": "Test suite minimization is a named research topic, but more test management than technique.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "Named regression testing technique alongside test selection and prioritization"
   }
  ],
  "Tester-driven development": [
@@ -507,6 +1060,15 @@
    "why": "Standard integration testing strategy"
   }
  ],
+ "Tour-based testing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "Tour-based testing is a recognized exploratory testing approach (Whittaker, Bach)."
+  }
+ ],
  "Trace table": [
   {
    "first_why": "Manual dry-run technique for tracing program values; more debugging/education than testing.",
@@ -526,6 +1088,16 @@
    "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Delta debugging (Wikipedia article exists, but it is a debugging method for isolating failure-inducing input, not a testing technique per se; borderline, but it minimizes test cases (debugging, not test design).); Breakpoint testing (No evidence it is a named technique in testing literature; breakpoints are a debugging tool feature.); Runtime verification (A Wikipedia article exists, but it is a formal lightweight verification and monitoring method rather than a test design technique. Not really a testing technique under the scope.)",
    "verdict": "accept",
    "when": "2026-12-22 06:12 UTC",
+   "why": "Desk-check dry-run technique for testing algorithms by hand."
+  },
+  {
+   "first_why": "Manual dry-run technique for tracing program values; more debugging/education than testing.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:00 UTC",
    "why": "Desk-check dry-run technique for testing algorithms by hand."
   }
  ],
@@ -557,6 +1129,15 @@
    "verdict": "accept",
    "when": "2026-12-22 06:12 UTC",
    "why": "Recognized named testing technique comparing screenshots"
+  }
+ ],
+ "Vulnerability scanning": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Red teaming (A security and adversarial exercise, not a software testing technique in the literature in this scope; it is closer to penetration testing, which is a separate entry.); Parameter value coverage (Generic coverage description with no clear established technique name; I can't confirm it as a distinct named method, and the Code coverage article is only a namesake.); Boolean expression testing (Wikipedia's Code coverage list item 'Boolean expression' is a namesake of the generic concept, not a named technique; 'Boolean expression testing' is a descriptive coinage, not an established name, and the criterion is condition/decision coverage.); Taint analysis (Primarily a security/program analysis technique for tracking data flow, not a testing technique; dynamic taint analysis is an analysis method, not a named test method. Memory leak tier also wrong.); Multivariate testing (MVT is a website/UX optimization experiment, a cousin of A/B testing, not a software defect-finding technique. The Wikipedia hit is a namesake (Hotelling's T-squared). Scope lists A/B testing, but this is not clearly a software testing technique, so reject.); Ternary Logic Partitioning (I am not sure it exists under this name. 'Ternary Logic Partitioning' (TLP) is a known DBMS logic-bug testing method (Rigger and Su, 'Finding bugs in database systems via query partitioning'), but the name is not confirmed by evidence. The source line is None and the model memory is unverified. Tier would be a deep one if it were kept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:00 UTC",
+   "why": "Vulnerability scanning is a security assessment activity, not a test-design technique."
   }
  ]
 }

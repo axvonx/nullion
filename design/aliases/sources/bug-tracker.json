@@ -400,6 +400,13 @@
   }
  },
  "names": {
+  "Apple Radar": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Atlassian Bitbucket": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -449,6 +456,13 @@
    "redirect": false,
    "to": null
   },
+  "Cisco Defect Tracking System": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Clubhouse": {
    "disambiguation": true,
    "fetched": "2026-12-20",
@@ -491,6 +505,13 @@
    "redirect": false,
    "to": null
   },
+  "Fossil SCM": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fossil (software)"
+  },
   "GForge Advanced Server": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -512,6 +533,13 @@
    "redirect": true,
    "to": "GNATS"
   },
+  "HP ALM": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "OpenText ALM"
+  },
   "Integrity Lifecycle Manager": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -526,6 +554,13 @@
    "redirect": true,
    "to": "Mantis Bug Tracker"
   },
+  "Micro Focus ALM": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Microsoft Codeplex": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -533,12 +568,26 @@
    "redirect": true,
    "to": "CodePlex"
   },
+  "Nulab Backlog": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Open Ticket Request System": {
    "disambiguation": false,
    "fetched": "2026-12-20",
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "Quality Center": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "OpenText Quality Center"
   },
   "Rtracker": {
    "disambiguation": false,
@@ -589,6 +638,13 @@
    "redirect": true,
    "to": "Azure DevOps Server"
   },
+  "Tencent TAPD": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Visual Studio Team Foundation Server": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -609,6 +665,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Bugzilla"
+  },
+  "rdar": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   }
  }
 }

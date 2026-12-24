@@ -17,6 +17,15 @@
    "why": "Alpha-trimmed mean filter is a classic named image denoising filter."
   }
  ],
+ "Anime4K": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "Named real-time anime upscaling algorithm/shader set."
+  }
+ ],
  "Area averaging": [
   {
    "first_why": "Area averaging is a resampling method but a generic name.",
@@ -38,6 +47,70 @@
    "why": "Area opening is a named morphological operator."
   }
  ],
+ "ArtCNN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "ArtCNN is a named neural-network image upscaling filter, shipped as shader."
+  }
+ ],
+ "Auto-box": [
+  {
+   "first_why": "Auto-box is a libretro shader name; unclear whether a named algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "Shader preset that picks integer box scaling, not a distinct algorithm."
+  }
+ ],
+ "B-spline": [
+  {
+   "first_why": "B-spline is a resampling kernel, but mostly a curve concept; owner decides.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "Cubic B-spline resampling filter (ImageMagick Spline; Mitchell-Netravali B=1,C=0)."
+  }
+ ],
+ "Blackman": [
+  {
+   "first_why": "Blackman window used as resampling kernel; ambiguous with window function.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "Blackman windowed-sinc resampling filter, a named ImageMagick -filter option."
+  }
+ ],
+ "Blackman window": [
+  {
+   "of": "Blackman",
+   "outcome": "left: alias of 'Blackman', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "Same as Blackman; window name variant."
+  }
+ ],
+ "Bloom": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "Bloom is a named glow post-processing effect."
+  }
+ ],
  "CIELAB transform": [
   {
    "outcome": "rejected",
@@ -57,6 +130,13 @@
    "verdict": "accept",
    "when": "2026-12-22 05:33 UTC",
    "why": "Named GIMP artistic filter"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "Generic effect name, no specific named algorithm."
   }
  ],
  "Census transform": [
@@ -83,6 +163,15 @@
    "why": "Named ImageMagick and Photoshop sketch effect"
   }
  ],
+ "Contrast Adaptive Sharpening": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "AMD's named sharpening algorithm (FidelityFX CAS)."
+  }
+ ],
  "Convex hull filter": [
   {
    "first_why": "Convex hull filter is not clearly an established named filter.",
@@ -95,6 +184,33 @@
    "why": "Not an established named filter"
   }
  ],
+ "Crystallize": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "Named Photoshop/GIMP crystallize filter (Voronoi-cell effect)."
+  }
+ ],
+ "Deblocking filter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "Deblocking filter is a named image filter in codecs and image processing."
+  }
+ ],
+ "Durand bilateral tone mapping": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "Durand-Dorsey bilateral tone mapping, a named published operator."
+  }
+ ],
  "Entropy filter": [
   {
    "first_why": "Local entropy filter is real, but listed as API name.",
@@ -105,6 +221,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:30 UTC",
    "why": "Local entropy filter (entropyfilt, skimage rank entropy) is a named filter."
+  }
+ ],
+ "FSR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "AMD FidelityFX Super Resolution is a named spatial upscaling filter."
   }
  ],
  "Farid horizontal": [
@@ -121,6 +246,13 @@
    "verdict": "accept",
    "when": "2026-12-22 05:33 UTC",
    "why": "Farid horizontal derivative kernel, a named edge/derivative filter in scikit-image."
+  },
+  {
+   "outcome": "left: the precision guard flagged it (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "Farid horizontal derivative filter, named in scikit-image; edge detector kernel from literature."
   }
  ],
  "Farid vertical": [
@@ -140,6 +272,42 @@
    "why": "Farid vertical derivative kernel, a named edge/derivative filter in scikit-image."
   }
  ],
+ "Fattal tone mapping": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "Fattal gradient-domain tone mapping, named in literature."
+  }
+ ],
+ "FidelityFX Super Resolution 1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "AMD FSR 1 spatial upscaler with its own name."
+  }
+ ],
+ "Frei-Chen": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "Frei-Chen edge detector, a classic named operator."
+  }
+ ],
+ "Frost filter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "Frost speckle filter, a named SAR image filter."
+  }
+ ],
  "Gaussian high-pass filter": [
   {
    "of": "Gaussian high-pass filter",
@@ -148,6 +316,13 @@
    "verdict": "alias",
    "when": "2026-12-22 05:33 UTC",
    "why": "Alias form, same filter."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "Standard frequency-domain high-pass filter named in textbooks."
   }
  ],
  "Gaussian mixture denoising": [
@@ -160,6 +335,18 @@
    "verdict": "reject",
    "when": "2026-12-22 05:33 UTC",
    "why": "Family of denoising methods, not one named filter"
+  }
+ ],
+ "Hann": [
+  {
+   "first_why": "Hann window as resampling kernel; generic window function name.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "Hann (Hanning) windowed-sinc resampling filter, a named ImageMagick filter."
   }
  ],
  "Harris corner detector": [
@@ -225,6 +412,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:33 UTC",
    "why": "Named thresholding step from Canny, listed in skimage.filters"
+  },
+  {
+   "first_why": "Thresholding technique used with Canny; is it a filter? Borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "Named thresholding step from Canny, listed in skimage.filters"
   }
  ],
  "Ideal low-pass filter": [
@@ -256,6 +453,25 @@
    "verdict": "accept",
    "when": "2026-12-22 05:33 UTC",
    "why": "Jimenez's named dither noise pattern; dithering is an in-scope sub-kind."
+  },
+  {
+   "first_why": "Named noise/dither function by Jimenez; real but is it an image filter? Owner decides.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "Jimenez's named dither noise pattern; dithering is an in-scope sub-kind."
+  }
+ ],
+ "Jinc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "Jinc resampling kernel, used in EWA Lanczos."
   }
  ],
  "Kaiser filter": [
@@ -270,6 +486,42 @@
    "why": "Named resampling filter, e.g. ImageMagick -filter Kaiser"
   }
  ],
+ "Kawase blur": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "Kawase blur is a named blur algorithm."
+  }
+ ],
+ "Kopf-Lischinski": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "Kopf-Lischinski depixelizing pixel-art algorithm, named in paper."
+  }
+ ],
+ "Kuan filter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "Kuan speckle filter, named in SAR literature."
+  }
+ ],
+ "L0 smoothing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "L0 gradient minimization smoothing, named published algorithm."
+  }
+ ],
  "Lanczos-2": [
   {
    "outcome": "accepted",
@@ -277,6 +529,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:33 UTC",
    "why": "Lanczos-2 is a named variant of Lanczos resampling."
+  }
+ ],
+ "Lee filter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "Lee speckle filter, classic named filter."
   }
  ],
  "Lens blur": [
@@ -298,6 +559,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:30 UTC",
    "why": "Line integral convolution is a named image filtering technique."
+  }
+ ],
+ "MLAA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "MLAA is a named morphological antialiasing algorithm."
   }
  ],
  "Maximum filter": [
@@ -322,6 +592,33 @@
    "why": "Mean shift filtering: named edge-preserving smoothing (Comaniciu-Meer)."
   }
  ],
+ "NEDI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "NEDI is New Edge-Directed Interpolation, a published image interpolation algorithm."
+  }
+ ],
+ "NIS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "NVIDIA Image Scaling is a named spatial upscaling algorithm, shipped as shader."
+  }
+ ],
+ "Nevatia-Babu": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "Nevatia-Babu edge detector, named operator."
+  }
+ ],
  "Notch filter": [
   {
    "outcome": "accepted",
@@ -329,6 +626,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:33 UTC",
    "why": "Notch filter is a named frequency-domain filter used in image processing."
+  }
+ ],
+ "Omniscale": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "Omniscale is a named pixel-art scaler shader."
+  }
+ ],
+ "Ostromoukhov dithering": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "Ostromoukhov's named error diffusion dithering."
   }
  ],
  "Percentile filter": [
@@ -364,6 +679,16 @@
    "run": "precision check 5/10, second sample 10/10; flagged (stayed in the Inbox): Hysteresis thresholding (Thresholding step of Canny, a thresholding technique rather than a convolution, edge-preserving or edge-detecting filter; scikit-image lists it as an API function.); Cartoon (Generic effect word with no specific named algorithm; the Wikipedia article is a namesake.); Farid horizontal (farid_h is a scikit-image function name for the horizontal component of the Farid edge filter; the named kind is the Farid filter (alias, API call).); Radial blur (Generic blur description (Photoshop effect), no named algorithm; falls under the generic blur exclusion.); feMorphology (SVG filter primitive for erosion/dilation; the scope names CSS/SVG primitives such as feGaussianBlur, so it counts as a named primitive.)",
    "verdict": "accept",
    "when": "2026-12-22 05:33 UTC",
+   "why": "Named blur filter in Photoshop and GIMP"
+  },
+  {
+   "first_why": "Radial blur is a common effect, but generic with no algorithm named.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
    "why": "Named blur filter in Photoshop and GIMP"
   }
  ],
@@ -417,6 +742,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:33 UTC",
    "why": "Ridge kernel/ridge filters (Frangi, Sato) are named image-processing filters."
+  },
+  {
+   "first_why": "Ridge kernel in Wikipedia kernel table; generic word, ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "Ridge kernel/ridge filters (Frangi, Sato) are named image-processing filters."
   }
  ],
  "Ridge operator": [
@@ -439,6 +774,24 @@
    "why": "Family name covering Frangi, Sato and Meijering, not one filter"
   }
  ],
+ "Robidoux": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "Robidoux is a named ImageMagick resampling filter."
+  }
+ ],
+ "Robidoux Sharp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "Robidoux Sharp is a separately named ImageMagick filter."
+  }
+ ],
  "Rolling guidance filter": [
   {
    "outcome": "accepted",
@@ -446,6 +799,51 @@
    "verdict": "accept",
    "when": "2026-12-22 05:33 UTC",
    "why": "Rolling guidance filter is a named edge-preserving filter from literature (Zhang et al.)."
+  }
+ ],
+ "RotSprite": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "RotSprite is a named pixel-art rotation/scaling algorithm."
+  }
+ ],
+ "SABR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "SABR is a named pixel-art scaling shader."
+  }
+ ],
+ "SMAA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "SMAA is a named antialiasing post-process filter."
+  }
+ ],
+ "ScaleFX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "ScaleFX is a named pixel-art scaling algorithm."
+  }
+ ],
+ "ScaleNx": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "ScaleNx (Scale2x/3x, EPX family) is a named pixel-art scaling algorithm."
   }
  ],
  "Shapiro": [
@@ -466,6 +864,34 @@
    "why": "Shen-Castan is a named edge detector from the literature."
   }
  ],
+ "Sierra Lite": [
+  {
+   "of": "Sierra dithering",
+   "outcome": "left: alias of 'Sierra dithering', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "Sierra Lite is a variant of Sierra dithering."
+  }
+ ],
+ "Sierra dithering": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "Sierra dithering is a named error diffusion method."
+  }
+ ],
+ "Sinc interpolation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "Sinc interpolation is a named resampling method, ideal reconstruction kernel."
+  }
+ ],
  "Sobel (horizontal)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
@@ -479,6 +905,13 @@
    "run": "precision check 5/10, second sample 10/10; flagged (stayed in the Inbox): Hysteresis thresholding (Thresholding step of Canny, a thresholding technique rather than a convolution, edge-preserving or edge-detecting filter; scikit-image lists it as an API function.); Cartoon (Generic effect word with no specific named algorithm; the Wikipedia article is a namesake.); Farid horizontal (farid_h is a scikit-image function name for the horizontal component of the Farid edge filter; the named kind is the Farid filter (alias, API call).); Radial blur (Generic blur description (Photoshop effect), no named algorithm; falls under the generic blur exclusion.); feMorphology (SVG filter primitive for erosion/dilation; the scope names CSS/SVG primitives such as feGaussianBlur, so it counts as a named primitive.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:33 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 23:06 UTC",
    "why": ""
   }
  ],
@@ -496,6 +929,22 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:33 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 23:06 UTC",
+   "why": ""
+  }
+ ],
+ "Spline36": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "Spline36 is a named resampling filter (Avisynth, ImageMagick)."
   }
  ],
  "Structure tensor": [
@@ -508,6 +957,33 @@
    "verdict": "reject",
    "when": "2026-12-18 01:30 UTC",
    "why": "Feature-analysis tensor descriptor, not a pixel-transforming filter."
+  }
+ ],
+ "Super Eagle": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "Super Eagle is a named pixel-art scaler."
+  }
+ ],
+ "Super xBR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "Super xBR is a named scaler variant of xBR."
+  }
+ ],
+ "Symmetric nearest neighbour": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "Symmetric nearest neighbour is a named edge-preserving smoothing filter."
   }
  ],
  "Tilt-shift": [
@@ -549,6 +1025,15 @@
    "why": "Wiener deconvolution is a named image restoration filter."
   }
  ],
+ "XDoG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "XDoG is a named published edge/stylization filter."
+  }
+ ],
  "YCbCr transform": [
   {
    "first_why": "Colour-space transform is in scope sub-kind, but name is generic.",
@@ -570,6 +1055,15 @@
    "why": "Zero-crossing is a criterion, not a named filter."
   }
  ],
+ "cleanEdge": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "cleanEdge is a named pixel-art scaling algorithm and shader."
+  }
+ ],
  "feConvolveMatrix": [
   {
    "outcome": "accepted",
@@ -586,6 +1080,83 @@
    "verdict": "accept",
    "when": "2026-12-22 05:33 UTC",
    "why": "feMorphology is an SVG filter primitive, explicitly in scope."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "SVG filter primitive for erosion/dilation; scope names SVG primitives."
+  }
+ ],
+ "mwsr": [
+  {
+   "first_why": "mwsr is an obscure libretro shader; algorithm identity unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "Named edge-smoothing upscaler shader in libretro, like xBR and hq2x."
+  }
+ ],
+ "nnEDI3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "nnedi3 is a named neural-network edge-directed interpolation filter."
+  }
+ ],
+ "scalehq": [
+  {
+   "of": "hq2x",
+   "outcome": "aliased to hq2x",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "scalehq is the shader port of the hqx family."
+  }
+ ],
+ "vectorscale": [
+  {
+   "first_why": "vectorscale shader is obscure; unclear whether a distinct named algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "Named edge-smoothing scaling shader in libretro's edge-smoothing set."
+  }
+ ],
+ "xBRZ": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "xBRZ is a named pixel-art scaling algorithm, a variant of xBR."
+  }
+ ],
+ "xSAL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "xSAL is a named pixel-art scaling algorithm (Scale and Filter)."
+  }
+ ],
+ "xSoft": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:06 UTC",
+   "why": "xSoft is a named edge-smoothing scaling filter from the xBR-era shaders."
   }
  ]
 }

@@ -1,0 +1,359 @@
+{
+ "cid": "dynamic-programming-problem",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "bioinformatics and string-alignment algorithms named after authors",
+   "why": "TheAlgorithms lists textbook classics under generic names, so author-named algorithms from computational biology and diff papers rarely appear as files.",
+   "answers": [
+    {
+     "name": "Nussinov algorithm",
+     "aliases": [
+      "Nussinov RNA folding"
+     ]
+    },
+    {
+     "name": "Zuker algorithm",
+     "aliases": [
+      "Zuker–Stiegler algorithm",
+      "Mfold algorithm"
+     ]
+    },
+    {
+     "name": "Gotoh algorithm",
+     "aliases": [
+      "affine gap alignment",
+      "Gotoh's algorithm"
+     ]
+    },
+    {
+     "name": "Hirschberg's algorithm",
+     "aliases": [
+      "Hirschberg algorithm"
+     ]
+    },
+    {
+     "name": "Hunt–Szymanski algorithm",
+     "aliases": [
+      "Hunt-Szymanski"
+     ]
+    },
+    {
+     "name": "Hunt–McIlroy algorithm",
+     "aliases": [
+      "Hunt-McIlroy"
+     ]
+    },
+    {
+     "name": "Damerau–Levenshtein distance",
+     "aliases": [
+      "Damerau-Levenshtein",
+      "optimal string alignment distance"
+     ]
+    },
+    {
+     "name": "Sankoff algorithm",
+     "aliases": [
+      "Sankoff's algorithm"
+     ]
+    },
+    {
+     "name": "Felsenstein's pruning algorithm",
+     "aliases": [
+      "Felsenstein's tree-pruning algorithm",
+      "pruning algorithm"
+     ]
+    },
+    {
+     "name": "McCaskill algorithm",
+     "aliases": [
+      "McCaskill's algorithm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Bioinformatics algorithms",
+     "path": "",
+     "why": "lists author-named RNA folding, alignment and phylogeny algorithms"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Sequence alignment algorithms",
+     "path": "",
+     "why": "enumerates the alignment variants"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_algorithms.json",
+     "path": "",
+     "why": "has sections on sequence alignment and string metrics"
+    }
+   ]
+  },
+  {
+   "kind": "parsing, NLP and speech chart algorithms",
+   "why": "The repo directories are organised by data structure and puzzle, so grammar parsing and speech/HMM algorithms sit in other folders or are absent.",
+   "answers": [
+    {
+     "name": "CYK algorithm",
+     "aliases": [
+      "Cocke–Younger–Kasami algorithm",
+      "CKY algorithm",
+      "CKY parsing"
+     ]
+    },
+    {
+     "name": "Earley parser",
+     "aliases": [
+      "Earley algorithm",
+      "Earley parsing"
+     ]
+    },
+    {
+     "name": "inside–outside algorithm",
+     "aliases": [
+      "inside-outside algorithm"
+     ]
+    },
+    {
+     "name": "forward–backward algorithm",
+     "aliases": [
+      "forward-backward algorithm"
+     ]
+    },
+    {
+     "name": "Baum–Welch algorithm",
+     "aliases": [
+      "Baum-Welch"
+     ]
+    },
+    {
+     "name": "dynamic time warping",
+     "aliases": [
+      "DTW"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Parsing algorithms",
+     "path": "",
+     "why": "lists CYK, Earley and other chart parsers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Dynamic programming",
+     "path": "",
+     "why": "includes the HMM, speech and parsing DP algorithms"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_algorithms.json",
+     "path": "",
+     "why": "has sections on parsing and on speech/sequence models"
+    }
+   ]
+  },
+  {
+   "kind": "DP algorithms inside systems: query optimisers, code generators, typesetting",
+   "why": "The source trees name these in comments and papers under phrases the harvest heads do not match, such as join search, code generation and line breaking.",
+   "answers": [
+    {
+     "name": "Selinger join ordering",
+     "aliases": [
+      "System R join enumeration",
+      "System R optimizer",
+      "Selinger optimizer"
+     ]
+    },
+    {
+     "name": "DPccp",
+     "aliases": [
+      "DPccp join enumeration"
+     ]
+    },
+    {
+     "name": "DPhyp",
+     "aliases": [
+      "DPhyp join enumeration"
+     ]
+    },
+    {
+     "name": "DPsize",
+     "aliases": [
+      "DPsize join enumeration"
+     ]
+    },
+    {
+     "name": "Knuth–Plass line-breaking algorithm",
+     "aliases": [
+      "Knuth-Plass algorithm",
+      "TeX line breaking",
+      "minimum raggedness word wrap"
+     ]
+    },
+    {
+     "name": "Aho–Johnson algorithm",
+     "aliases": [
+      "Aho-Johnson dynamic programming code generation",
+      "optimal code generation for expression trees"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/postgres",
+     "path": "src/backend/optimizer/README",
+     "why": "describes the dynamic-programming join search"
+    },
+    {
+     "kind": "local",
+     "ref": "src/postgres",
+     "path": "src/backend/optimizer/path/allpaths.c",
+     "why": "standard_join_search DP levels"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Line_wrap_and_word_wrap",
+     "path": "",
+     "why": "names the Knuth–Plass minimum-raggedness DP"
+    }
+   ]
+  },
+  {
+   "kind": "textbook chapter and exercise problems (CLRS, Kleinberg–Tardos)",
+   "why": "Educational repos implement the headline examples but skip the named chapter problems and end-of-chapter exercises.",
+   "answers": [
+    {
+     "name": "weighted interval scheduling",
+     "aliases": [
+      "weighted job scheduling"
+     ]
+    },
+    {
+     "name": "segmented least squares",
+     "aliases": []
+    },
+    {
+     "name": "bitonic tour",
+     "aliases": [
+      "bitonic euclidean travelling salesman problem",
+      "bitonic TSP"
+     ]
+    },
+    {
+     "name": "seam carving",
+     "aliases": [
+      "content-aware image resizing"
+     ]
+    },
+    {
+     "name": "assembly-line scheduling",
+     "aliases": [
+      "assembly line scheduling"
+     ]
+    },
+    {
+     "name": "printing neatly",
+     "aliases": [
+      "word wrap problem"
+     ]
+    },
+    {
+     "name": "planning a company party",
+     "aliases": [
+      "maximum weight independent set on a tree"
+     ]
+    },
+    {
+     "name": "RNA secondary structure",
+     "aliases": [
+      "RNA secondary structure prediction"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Dynamic programming",
+     "path": "",
+     "why": "includes seam carving, interval scheduling and similar named problems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Bitonic_tour",
+     "path": "",
+     "why": "names the CLRS exercise problem"
+    }
+   ]
+  },
+  {
+   "kind": "operations research, control and graph-theory DP from papers",
+   "why": "The listed sources are programming-exercise repos and system source trees, so OR, control and theory algorithms named in papers fall outside them.",
+   "answers": [
+    {
+     "name": "value iteration",
+     "aliases": [
+      "value iteration algorithm"
+     ]
+    },
+    {
+     "name": "policy iteration",
+     "aliases": [
+      "Howard's policy iteration"
+     ]
+    },
+    {
+     "name": "Wagner–Whitin algorithm",
+     "aliases": [
+      "dynamic lot-size model",
+      "Wagner-Whitin"
+     ]
+    },
+    {
+     "name": "differential dynamic programming",
+     "aliases": [
+      "DDP"
+     ]
+    },
+    {
+     "name": "Dreyfus–Wagner algorithm",
+     "aliases": [
+      "Dreyfus-Wagner Steiner tree algorithm"
+     ]
+    },
+    {
+     "name": "Kleene's algorithm",
+     "aliases": [
+      "McNaughton–Yamada algorithm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Dynamic programming",
+     "path": "",
+     "why": "lists the MDP, lot-sizing and control DP algorithms"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Graph algorithms",
+     "path": "",
+     "why": "includes Dreyfus–Wagner and Kleene's algorithm"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_algorithms.json",
+     "path": "",
+     "why": "has sections on operations research and graph algorithms"
+    }
+   ]
+  }
+ ]
+}

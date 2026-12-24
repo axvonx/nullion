@@ -1,0 +1,21 @@
+--- opus call, 37s, exit 0, prompt 8870 chars, stdout 6278 chars
+kind": "local", "ref": "refs/iana-dns-parameters.csv", "path": "", "why": "Meaning column gives expansions"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/List_of_DNS_record_types", "path": "", "why": "description column gives full names"}
+]},
+{"kind": "Spoken full names of security and key types", "why": "The sources list these by mnemonic or by the wider protocol article, not by the record's own expanded name.", "answers": [
+{"name": "Delegation signer", "aliases": ["DS", "delegation signer record"]},
+{"name": "Certification Authority Authorization", "aliases": ["CAA", "certificate authority authorization"]},
+{"name": "Next Secure record", "aliases": ["NSEC", "next secure"]},
+{"name": "SSH public key fingerprint", "aliases": ["SSHFP", "SSH fingerprint record"]},
+{"name": "DNS public key record", "aliases": ["DNSKEY", "DNS key record"]},
+{"name": "Resource record signature", "aliases": ["RRSIG", "DNSSEC signature"]},
+{"name": "Transaction signature", "aliases": ["TSIG"]},
+{"name": "Transaction key", "aliases": ["TKEY", "transaction key record"]},
+{"name": "DNSSEC lookaside validation", "aliases": ["DLV", "DLV record"]},
+{"name": "Child DS", "aliases": ["CDS", "child delegation signer"]}
+], "sources": [
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/List_of_DNS_record_types", "path": "", "why": "description column names each type in full"},
+{"kind": "local", "ref": "refs/iana-dns-parameters.csv", "path": "", "why": "Meaning column gives some expansions"}
+]}
+]}
+stderr: usage: 6825 in, 4646 out

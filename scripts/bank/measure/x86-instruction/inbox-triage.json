@@ -1,4 +1,70 @@
 {
+ "AADD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "AADD is the Intel atomic add instruction (RAO-INT) in the SDM."
+  }
+ ],
+ "BLCFILL": [
+  {
+   "first_why": "AMD TBM instruction, not in Intel SDM.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Real AMD TBM instruction, but not listed in Intel's SDM"
+  }
+ ],
+ "CL1INVMB": [
+  {
+   "first_why": "Cyrix instruction, not in Intel SDM.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Undocumented instruction, not listed in Intel's SDM"
+  }
+ ],
+ "CLGI": [
+  {
+   "first_why": "AMD SVM instruction, not in Intel SDM.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Real AMD SVM instruction, but not listed in Intel's SDM"
+  }
+ ],
+ "CLMUL": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Name of an instruction set, not a mnemonic (PCLMULQDQ is)."
+  }
+ ],
+ "EXTRQ": [
+  {
+   "first_why": "AMD SSE4a instruction, not in Intel SDM.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Real AMD SSE4a instruction, but not listed in Intel's SDM"
+  }
+ ],
  "IBTS": [
   {
    "first_why": "Early 386 instruction, not in current SDM; scope question.",
@@ -11,6 +77,124 @@
    "why": "Removed early-386 instruction, absent from Intel's SDM; out of scope."
   }
  ],
+ "INSERTQ": [
+  {
+   "first_why": "AMD SSE4a instruction, not in Intel SDM.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Real AMD SSE4a instruction, but not listed in Intel's SDM"
+  }
+ ],
+ "INVLPGA": [
+  {
+   "first_why": "AMD SVM instruction, not in Intel SDM.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Real AMD SVM instruction, but not listed in Intel's SDM"
+  }
+ ],
+ "LOADALLD": [
+  {
+   "first_why": "Undocumented 386 LOADALL variant, not in the SDM.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Undocumented 386 LOADALL, not listed in Intel's SDM"
+  }
+ ],
+ "MONTMUL": [
+  {
+   "first_why": "VIA PadLock instruction, not Intel SDM.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Real VIA PadLock instruction, but not listed in Intel's SDM"
+  }
+ ],
+ "MOVABS": [
+  {
+   "of": "MOV",
+   "outcome": "aliased to MOV",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "GAS mnemonic for 64-bit immediate/moffs MOV."
+  }
+ ],
+ "MOVNTSS": [
+  {
+   "first_why": "AMD SSE4a instruction, not in Intel SDM.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Real AMD SSE4a instruction, but not listed in Intel's SDM"
+  }
+ ],
+ "MWAITX": [
+  {
+   "first_why": "AMD instruction, not in Intel SDM.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Real AMD instruction, but not listed in Intel's SDM"
+  }
+ ],
+ "NOTRACK": [
+  {
+   "first_why": "CET prefix for indirect branches, not a standalone instruction.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "CET prefix (3EH) on indirect branches; no SDM instruction entry, unlike LOCK/REP."
+  }
+ ],
+ "PAVEB": [
+  {
+   "first_why": "Cyrix MMX extension, not in Intel SDM.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Real Cyrix EMMI instruction, but not listed in Intel's SDM"
+  }
+ ],
+ "PDISTIB": [
+  {
+   "first_why": "Cyrix MMX extension, not in Intel SDM.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Real Cyrix EMMI instruction, but not listed in Intel's SDM"
+  }
+ ],
  "PREFETCHI Instruction prefetch": [
   {
    "first_why": "Real Intel feature, but mnemonics are PREFETCHIT0/T1; line is a fragment.",
@@ -21,6 +205,30 @@
    "verdict": "reject",
    "when": "2026-12-18 02:05 UTC",
    "why": "Feature name plus description; mnemonics are PREFETCHIT0/PREFETCHIT1."
+  }
+ ],
+ "PVALIDATE": [
+  {
+   "first_why": "AMD SEV-SNP instruction, not in Intel SDM.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Real AMD SEV-SNP instruction, but not listed in Intel's SDM"
+  }
+ ],
+ "RDSHR": [
+  {
+   "first_why": "Cyrix instruction, not in Intel SDM.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Real Cyrix instruction, but not listed in Intel's SDM"
   }
  ],
  "REP MONTMUL2": [
@@ -47,6 +255,78 @@
    "why": "VIA/Zhaoxin-specific instruction, not listed in Intel's SDM; out of scope."
   }
  ],
+ "RMPADJUST": [
+  {
+   "first_why": "AMD SEV-SNP instruction, not in Intel SDM.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Real AMD SEV-SNP instruction, but not listed in Intel's SDM"
+  }
+ ],
+ "RSDC": [
+  {
+   "first_why": "Cyrix instruction, not in Intel SDM.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Real Cyrix instruction, but not listed in Intel's SDM"
+  }
+ ],
+ "SKINIT": [
+  {
+   "first_why": "AMD SVM instruction, not in Intel SDM.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Real AMD SVM instruction, but not listed in Intel's SDM"
+  }
+ ],
+ "SMINT": [
+  {
+   "first_why": "Cyrix instruction, not in Intel SDM.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Real Cyrix instruction, but not listed in Intel's SDM"
+  }
+ ],
+ "STGI": [
+  {
+   "first_why": "AMD SVM instruction, not in Intel SDM.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Real AMD SVM instruction, but not listed in Intel's SDM"
+  }
+ ],
+ "SVDC": [
+  {
+   "first_why": "Cyrix instruction, not in Intel SDM.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Real Cyrix instruction, but not listed in Intel's SDM"
+  }
+ ],
  "SVTS": [
   {
    "first_why": "Real Cyrix instruction, but not in Intel SDM; scope question.",
@@ -69,6 +349,66 @@
    "verdict": "reject",
    "when": "2026-12-18 02:05 UTC",
    "why": "Undocumented ICE instruction, not listed in Intel's SDM; out of scope."
+  }
+ ],
+ "VFMADDPS": [
+  {
+   "first_why": "AMD FMA4 instruction, not in Intel SDM.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Real AMD FMA4 instruction, but not listed in Intel's SDM"
+  }
+ ],
+ "VMMCALL": [
+  {
+   "first_why": "AMD SVM instruction, not in Intel SDM.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Real AMD SVM instruction, but not listed in Intel's SDM"
+  }
+ ],
+ "VMRUN": [
+  {
+   "first_why": "AMD SVM instruction, not in Intel SDM.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Real AMD SVM instruction, but not listed in Intel's SDM"
+  }
+ ],
+ "VMSAVE": [
+  {
+   "first_why": "AMD SVM instruction, not in Intel SDM.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Real AMD SVM instruction, but not listed in Intel's SDM"
+  }
+ ],
+ "VPCMOV": [
+  {
+   "first_why": "AMD XOP instruction, not in Intel SDM.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Real AMD XOP instruction, but not listed in Intel's SDM"
   }
  ],
  "VPCMPEQUB": [

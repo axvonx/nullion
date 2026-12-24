@@ -1,0 +1,449 @@
+{
+ "cid": "multiplication-algorithm",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Hardware multiplier architectures and partial-product reduction trees",
+   "why": "Category:Multiplication collects mathematical articles, while circuit designs are filed under digital-electronics and computer-arithmetic categories.",
+   "answers": [
+    {
+     "name": "Wallace tree",
+     "aliases": [
+      "Wallace multiplier",
+      "Wallace tree multiplier"
+     ]
+    },
+    {
+     "name": "Dadda multiplier",
+     "aliases": [
+      "Dadda tree"
+     ]
+    },
+    {
+     "name": "Array multiplier",
+     "aliases": [
+      "carry-save array multiplier"
+     ]
+    },
+    {
+     "name": "Braun multiplier",
+     "aliases": [
+      "Braun array multiplier"
+     ]
+    },
+    {
+     "name": "Baugh–Wooley multiplier",
+     "aliases": [
+      "Baugh-Wooley",
+      "Baugh–Wooley algorithm"
+     ]
+    },
+    {
+     "name": "Modified Booth encoding",
+     "aliases": [
+      "radix-4 Booth",
+      "modified Booth algorithm",
+      "Booth radix-4"
+     ]
+    },
+    {
+     "name": "Booth-encoded Wallace tree",
+     "aliases": [
+      "Booth Wallace multiplier"
+     ]
+    },
+    {
+     "name": "Shift-and-add multiplier",
+     "aliases": [
+      "sequential multiplier",
+      "shift and add multiplication"
+     ]
+    },
+    {
+     "name": "Binary multiplier",
+     "aliases": [
+      "hardware multiplier"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer arithmetic",
+     "path": "",
+     "why": "files hardware multiplier designs and recoding methods"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Binary arithmetic",
+     "path": "",
+     "why": "covers binary multiplier and Booth-style articles"
+    }
+   ]
+  },
+  {
+   "kind": "Modular and reduction-based multiplication",
+   "why": "Modular-multiplication methods are filed under modular arithmetic and cryptography rather than under Multiplication.",
+   "answers": [
+    {
+     "name": "Montgomery multiplication",
+     "aliases": [
+      "Montgomery reduction",
+      "Montgomery modular multiplication",
+      "REDC"
+     ]
+    },
+    {
+     "name": "Barrett reduction",
+     "aliases": [
+      "Barrett multiplication"
+     ]
+    },
+    {
+     "name": "Blakley's method",
+     "aliases": [
+      "interleaved modular multiplication",
+      "Blakley multiplication"
+     ]
+    },
+    {
+     "name": "Crandall's Mersenne-prime multiplication",
+     "aliases": [
+      "Mersenne reduction",
+      "pseudo-Mersenne reduction"
+     ]
+    },
+    {
+     "name": "Solinas reduction",
+     "aliases": [
+      "generalized Mersenne reduction",
+      "Solinas prime reduction"
+     ]
+    },
+    {
+     "name": "Shoup's modular multiplication",
+     "aliases": [
+      "Shoup multiplication",
+      "Harvey's NTT butterfly with precomputed quotient"
+     ]
+    },
+    {
+     "name": "Irrational base discrete weighted transform",
+     "aliases": [
+      "IBDWT",
+      "DWT multiplication"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Modular arithmetic",
+     "path": "",
+     "why": "holds Montgomery and Barrett articles"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "lib/crypto/mpi",
+     "why": "kernel MPI bignum multiply and reduction code"
+    }
+   ]
+  },
+  {
+   "kind": "Fast integer and polynomial transform methods, including recent galactic algorithms",
+   "why": "Bignum-library and research-paper methods, especially ones published recently, are named in library manuals and papers rather than in Wikipedia's Multiplication category.",
+   "answers": [
+    {
+     "name": "Toom–Cook multiplication",
+     "aliases": [
+      "Toom-3",
+      "Toom-Cook",
+      "Toom-4",
+      "Toom-Cook 3-way"
+     ]
+    },
+    {
+     "name": "Schönhage–Strassen algorithm",
+     "aliases": [
+      "Schonhage-Strassen",
+      "SSA"
+     ]
+    },
+    {
+     "name": "Fürer's algorithm",
+     "aliases": [
+      "Furer's algorithm"
+     ]
+    },
+    {
+     "name": "Harvey–van der Hoeven algorithm",
+     "aliases": [
+      "Harvey-van der Hoeven",
+      "n log n multiplication"
+     ]
+    },
+    {
+     "name": "Nussbaumer multiplication",
+     "aliases": [
+      "Nussbaumer convolution"
+     ]
+    },
+    {
+     "name": "Kronecker substitution",
+     "aliases": [
+      "Kronecker trick"
+     ]
+    },
+    {
+     "name": "Number-theoretic transform multiplication",
+     "aliases": [
+      "NTT multiplication",
+      "NTT"
+     ]
+    },
+    {
+     "name": "FFT multiplication",
+     "aliases": [
+      "fast Fourier transform multiplication"
+     ]
+    },
+    {
+     "name": "Cantor–Kaltofen algorithm",
+     "aliases": [
+      "Cantor-Kaltofen multiplication"
+     ]
+    },
+    {
+     "name": "Schönhage's modular algorithm",
+     "aliases": [
+      "Schönhage multiplication",
+      "Schonhage's algorithm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://gmplib.org/manual/Multiplication-Algorithms",
+     "path": "",
+     "why": "GMP manual enumerates basecase, Karatsuba, Toom and FFT methods"
+    },
+    {
+     "kind": "local",
+     "ref": "src/golang",
+     "path": "src/math/big",
+     "why": "Go bignum Karatsuba implementation"
+    }
+   ]
+  },
+  {
+   "kind": "Historical, folk and mental-calculation hand methods",
+   "why": "Hand and mental-arithmetic systems are categorised under mental calculation and history of mathematics rather than under Multiplication.",
+   "answers": [
+    {
+     "name": "Egyptian multiplication",
+     "aliases": [
+      "ancient Egyptian multiplication",
+      "mediation and duplation"
+     ]
+    },
+    {
+     "name": "Ethiopian multiplication",
+     "aliases": [
+      "doubling and halving"
+     ]
+    },
+    {
+     "name": "Russian peasant multiplication",
+     "aliases": [
+      "peasant multiplication"
+     ]
+    },
+    {
+     "name": "Lattice multiplication",
+     "aliases": [
+      "gelosia multiplication",
+      "sieve multiplication"
+     ]
+    },
+    {
+     "name": "Napier's bones",
+     "aliases": [
+      "Napier's rods"
+     ]
+    },
+    {
+     "name": "Genaille–Lucas rulers",
+     "aliases": [
+      "Genaille's rods"
+     ]
+    },
+    {
+     "name": "Quarter-square multiplication",
+     "aliases": [
+      "quarter squares"
+     ]
+    },
+    {
+     "name": "Prosthaphaeresis",
+     "aliases": [
+      "prosthaphaeresis multiplication"
+     ]
+    },
+    {
+     "name": "Trachtenberg system",
+     "aliases": [
+      "Trachtenberg speed system"
+     ]
+    },
+    {
+     "name": "Line multiplication",
+     "aliases": [
+      "Japanese multiplication",
+      "stick multiplication",
+      "Chinese stick method"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Mental calculation",
+     "path": "",
+     "why": "lists Trachtenberg and other hand systems"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Egyptian mathematics",
+     "path": "",
+     "why": "ancient multiplication methods"
+    }
+   ]
+  },
+  {
+   "kind": "Finite-field and carry-less multiplication methods",
+   "why": "Multiplication over GF(2^m) is documented in cryptography and coding-theory sources that are filed away from Category:Multiplication.",
+   "answers": [
+    {
+     "name": "Massey–Omura multiplier",
+     "aliases": [
+      "Massey-Omura",
+      "normal basis multiplier"
+     ]
+    },
+    {
+     "name": "Mastrovito multiplier",
+     "aliases": [
+      "Mastrovito"
+     ]
+    },
+    {
+     "name": "Comb method",
+     "aliases": [
+      "López–Dahab comb",
+      "left-to-right comb multiplication"
+     ]
+    },
+    {
+     "name": "Carry-less multiplication",
+     "aliases": [
+      "CLMUL",
+      "polynomial multiplication over GF(2)"
+     ]
+    },
+    {
+     "name": "Bit-serial multiplier",
+     "aliases": [
+      "serial finite field multiplier"
+     ]
+    },
+    {
+     "name": "Digit-serial multiplier",
+     "aliases": [
+      "digit-serial multiplication"
+     ]
+    },
+    {
+     "name": "Karatsuba–Ofman multiplication over GF(2)",
+     "aliases": [
+      "binary Karatsuba"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Finite fields",
+     "path": "",
+     "why": "finite-field arithmetic articles"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "lib/crypto",
+     "why": "gf128mul and GHASH multiplication code"
+    }
+   ]
+  },
+  {
+   "kind": "Vedic and regional named methods",
+   "why": "Methods from non-English and regional traditions are named in pedagogy and history sources that are outside the category tree.",
+   "answers": [
+    {
+     "name": "Urdhva Tiryagbhyam",
+     "aliases": [
+      "vertically and crosswise",
+      "Vedic multiplication"
+     ]
+    },
+    {
+     "name": "Nikhilam sutra",
+     "aliases": [
+      "Nikhilam multiplication",
+      "all from 9 and the last from 10"
+     ]
+    },
+    {
+     "name": "Vedic multiplier",
+     "aliases": [
+      "Urdhva Tiryagbhyam multiplier"
+     ]
+    },
+    {
+     "name": "Finger multiplication",
+     "aliases": [
+      "finger multiplication method"
+     ]
+    },
+    {
+     "name": "Chinese rod multiplication",
+     "aliases": [
+      "counting-rod multiplication"
+     ]
+    },
+    {
+     "name": "Slide rule multiplication",
+     "aliases": [
+      "logarithmic multiplication"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Vedic Mathematics",
+     "path": "",
+     "why": "sutra-based methods"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Chinese mathematics",
+     "path": "",
+     "why": "rod calculus methods"
+    }
+   ]
+  }
+ ]
+}

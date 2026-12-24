@@ -1,4 +1,66 @@
 {
+ "115 Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "115 Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "18+ Privacy Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "18+ Privacy Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "2345 Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "2345 Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "2345 Explorer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 2345 Browser",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "2345 Explorer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "360 AI Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "360 AI Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "360 Extreme Explorer": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "360 Extreme Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "360 Phone Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "360 Phone Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "360 Secure Browser": [
   {
    "source": "https://en.wikipedia.org/wiki/360_Secure_Browser",
@@ -7,12 +69,52 @@
    "when": "2026-12-07"
   }
  ],
+ "360 Speed Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "360 Speed Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "360 Web Browser": [
   {
    "source": "https://en.wikipedia.org/wiki/360_Web_Browser",
    "text": "Mobile Web Browser",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "7654 Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "7654 Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "7Star": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "7Star",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ABrowse": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "ABrowse",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ALVA": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "ALVA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "ALynx": [
@@ -33,6 +135,14 @@
    "text": "ALynx",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "AMP Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "AMP Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "AMSD Ariadna": [
@@ -95,6 +205,14 @@
    "when": "2026-12-06"
   }
  ],
+ "ANTGalio": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "ANTGalio",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "AOL Explorer": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_web_browsers",
@@ -115,12 +233,66 @@
    "when": "2026-12-06"
   }
  ],
+ "AOL Shield": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "AOL Shield",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "AOL Shield Pro": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "AOL Shield Pro",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "APN Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "APN Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "AT&T Pogo": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_web_browsers",
    "text": "AT&T Pogo",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "AVG Secure Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "AVG Secure Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "AVG Secure Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "AXplorer": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "AXplorer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Acoo Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Acoo Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Activate": [
@@ -136,6 +308,22 @@
    "under": "Wikipedia Category:Web browsers (article titles)",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "AdBlock Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "AdBlock Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Adaware Safe Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Adaware Safe Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Agora": [
@@ -156,6 +344,14 @@
    "text": "Agora",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Agregore": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Agregore Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "AirMosaic": [
@@ -198,12 +394,118 @@
    "when": "2026-12-06"
   }
  ],
+ "Airfind Secure Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Airfind Secure Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Airy": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Airy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Alloy Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Alloy Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Aloha Browser": [
+  {
+   "source": "github:matomo-org/device-detector regexes/client/browsers.yml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Aloha",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Aloha Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Aloha Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Aloha Browser Lite": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Aloha Browser Lite",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "AltiBrowser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "AltiBrowser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Amigo": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Amigo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Android Browser": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Aplix": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Aplix",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "AppTec Secure Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "AppTec Secure Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Arc Search": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Arc Search",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Arctic Fox": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Arctic Fox",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Argo": [
@@ -226,12 +528,104 @@
    "when": "2026-12-06"
   }
  ],
+ "Argus": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Argus",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ArtisBrowser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "ArtisBrowser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "ArtisBrowser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Arvin": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Arvin",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Asobi": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Asobi",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Atom Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Atom Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Atomic Web Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Atomic Web Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Avant Browser": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Avira Secure Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Avira Secure Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Avira Secure Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "AwoX": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "AwoX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Axonium": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Axonium",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "B-Line": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "B-Line",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Baidu Browser": [
@@ -250,12 +644,194 @@
    "when": "2026-12-06"
   }
  ],
+ "Baidu Spark": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Baidu Spark",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bangla Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Bangla Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Beacon": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Beacon Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Beam": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Beam",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Beamrise": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Beamrise",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Beaver Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Beaver Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Biscuit": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Biscuit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Biyubi": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Biyubi",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BizBrowser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "BizBrowser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BlackBerry Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "BlackBerry Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BlackHawk": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "BlackHawk",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Blisk": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Blisk",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bloket": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Bloket",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Blue Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Blue Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Blue Hawk": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Blue Hawk",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bluefy": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Bluefy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Board Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Board Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Boat Browser": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Boat",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Bobcat": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "BonBon Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "BonBon Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bonsai": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Bonsai",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Bonsai",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Borealis Navigator": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Borealis Navigator",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Borneo Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Borneo Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Brave": [
@@ -266,12 +842,74 @@
    "when": "2026-12-21"
   }
  ],
+ "BriskBard": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "BriskBard",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "BriskBard",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Bromite": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "BrowseHere": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "BrowseHere",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BrowseX": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "BrowseX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BrowserBox": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "BrowserBox",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BrowserJet": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "BrowserJet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BrowserOS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Browser OS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Browzar": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Browzar",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "BumperCar": [
@@ -282,6 +920,50 @@
    "when": "2026-12-07"
   }
  ],
+ "Bunjalloo": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Bunjalloo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bushido Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Bushido Broswer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Byffox": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Byffox",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CAB": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Comparison_of_web_browsers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_web_browsers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Crystal Atari Browser",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "CCleaner Browser": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Web_browsers",
@@ -290,12 +972,82 @@
    "when": "2026-12-06"
   }
  ],
+ "COS Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "COS Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Carbon": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Carbon",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Carbonyl": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Carbonyl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Catalyst": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Catalyst",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Catalyst",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CatsXP Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Catsxp Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CentBrowser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "CentBrowser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Centaury": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Centaury",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Charm": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Charon": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Charon",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "ChatGPT Atlas": [
@@ -332,6 +1084,156 @@
    "when": "2026-12-06"
   }
  ],
+ "Chawan": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Chawan",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Chedot": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Chedot",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Chedot",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cheetah Browser": [
+  {
+   "source": "github:matomo-org/device-detector regexes/client/browsers.yml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Liebao, Liebao Browser",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Cheetah Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "LieBaoFast",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cheshire": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Cheshire",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Chim Lac": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Chim Lac",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ChromePlus": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "ChromePlus",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "CoolNovo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Chromium": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Raspbian Chromium",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Chromium-GOST": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Chromium GOST",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Click": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Click",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CloakBrowser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Cloak Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Colibri": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Colibri",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Colibri Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Colibri Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Colom Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Colom Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Columbus Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Columbus Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CometBird": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "CometBird",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Comodo Dragon": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_web_browsers",
@@ -360,6 +1262,130 @@
    "when": "2026-12-06"
   }
  ],
+ "Companion": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Companion",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CoolBrowser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "CoolBrowser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Coowon": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Coowon",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Core Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Core Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cornowser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Cornowser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Craving Explorer": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Craving Explorer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Crazy Browser": [
+  {
+   "source": "github:matomo-org/device-detector regexes/client/browsers.yml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CrazyBrowser",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Crazy Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cromite": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Cromite",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Crusta": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Crusta",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cruz": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Cruz",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CryptoTab Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "CryptoTab Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cunaguaro": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Cunaguaro",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CyBrowser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "CyBrowser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CyberGhost Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "CyberGhost Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Cyberfox": [
   {
    "source": "model memory",
@@ -382,6 +1408,30 @@
    "text": "DR-WebSpyder",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Dashob": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Dashob",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Decentr": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Decentr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Decentr Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Decentr Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Deepfish": [
@@ -424,6 +1474,102 @@
    "when": "2026-12-06"
   }
  ],
+ "Deledao": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Deledao",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Delta Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Delta Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Den Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Den Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DeskBrowse": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "DeskBrowse",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Deta Surf": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Surf (Deta)",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dezor": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Dezor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Dezor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dia": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/AI_browser",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Dia (software)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Dia Browser",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Dia",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Diigo Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Diigo Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dissenter Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Dissenter Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "DoD Secure Kiosk": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Web_browsers",
@@ -447,6 +1593,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Donut Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Donut Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dorado": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Dorado",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dot Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Dot Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Dot Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "DuckDuckGo": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_web_browsers",
@@ -467,12 +1643,36 @@
    "when": "2026-12-06"
   }
  ],
+ "DuckDuckGo Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "DuckDuckGo Privacy Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "DuckDuckGo Private Browser": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Web_browsers",
    "text": "DuckDuckGo Private Browser",
    "via": "authority-finds.py (web-browser.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "EUI Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "EUI Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "East Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "East Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Ecosia Browser": [
@@ -508,6 +1708,118 @@
    "under": "memory.json (?)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Edgescape Navigator": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Edgescape Navigator",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Element Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Element Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Elements Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Elements Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Elza Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Elza Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Espial TV Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Espial TV Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "EudoraWeb": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "EudoraWeb",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Fast Internet Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Fast Internet Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Felida Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Felida Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Fellou": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Fellou Browser",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Fennec": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Fennec",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ferny": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Ferny",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Fifo Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Fifo Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FireDragon": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "FireDragon Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FireSend Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "FireSend Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Firefox": [
@@ -560,6 +1872,70 @@
    "text": "Firefox Lite",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Firefox Rocket",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Firefox Reality": [
+  {
+   "source": "github:matomo-org/device-detector regexes/client/browsers.yml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Mozilla Firefox Reality",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Firefox Reality",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Fireweb": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Fireweb",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Fireweb Navigator": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Fireweb Navigator",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FixBrowser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "FixBrowser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Flash Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Flash Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Flash Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Flow": [
@@ -570,12 +1946,60 @@
    "when": "2026-12-07"
   }
  ],
+ "Flow Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Flow Browser (ekioh)",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Fluid": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Fluid",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FreeU": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "FreeU",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Fulldive": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Fulldive",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GBrowser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "GBrowser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "GNU IceCat": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_web_browsers",
    "text": "Gnuzilla",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "GO Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "GO Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Gazelle": [
@@ -598,12 +2022,162 @@
    "when": "2026-12-06"
   }
  ],
+ "Genspark AI Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Genspark AI Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ghost Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Ghost Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ghostery Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Ghostery Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ghostery Privacy Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Ghostery Privacy Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GinxDroid Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "GinxDroid Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Glass Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Glass Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Glide Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Glide Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Glow Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Glow Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Google Chrome": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Chrome Mobile",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Chrome Mobile iOS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Gosub": [
   {
    "source": "model memory",
    "under": "calibration probe (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Guardian Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Guardian Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "HONOR Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "HONOR Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Harman Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Harman Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Harmony 360 Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Harmony 360 Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "HasBrowser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "HasBrowser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hawk Quick Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Hawk Quick Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hawk Turbo Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Hawk Turbo Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hedgehog Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Hedgehog Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Helio": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Helio",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Helium": [
@@ -626,6 +2200,76 @@
    "when": "2026-12-06"
   }
  ],
+ "Hermes Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Hermes Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Herond Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Herond Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "HeyTap Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "HeyTapBrowser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hi Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Hi Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "HighWire": [
+  {
+   "source": "wiki:HighWire",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Highwire",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hola Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Hola Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Horse Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Horse Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "HotBrowser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "HotBrowser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "HotJava": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_web_browsers",
@@ -644,6 +2288,32 @@
    "text": "HotJava",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Huawei Browser": [
+  {
+   "source": "github:matomo-org/device-detector regexes/client/browsers.yml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called HUAWEI Browser, Petal Browser",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Huawei Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Huawei Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Hv3": [
@@ -700,6 +2370,30 @@
    "text": "Iceape",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Impervious Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Impervious Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Inspect Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Inspect Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "InterWeb": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "InterWeb",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Internet Channel": [
@@ -922,6 +2616,22 @@
    "when": "2026-12-06"
   }
  ],
+ "InternetWorks": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BookLink InternetWorks, Internetworks",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Intune Managed Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Intune Managed Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Iris": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_web_browsers",
@@ -942,6 +2652,46 @@
    "when": "2026-12-06"
   }
  ],
+ "Isivioo": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Isivioo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "JUZI Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "JUZI Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Japan Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Japan Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Jig Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Jig Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Jig Browser Plus": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Jig Browser Plus",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "JioPages": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_web_browsers",
@@ -958,6 +2708,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Jupiter Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Jupiter Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "K-Meleon": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_web_browsers",
@@ -970,6 +2728,38 @@
    "text": "K-Ninja",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "K-browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "K-browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "KUN": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "KUN",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kapiko": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Kapiko",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Keepsafe Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Keepsafe Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "KidZui": [
@@ -999,12 +2789,60 @@
    "when": "2026-12-06"
   }
  ],
+ "Kids Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Kids Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kindle Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Kindle Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kindle Experimental Browser": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Kindle browser",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kingpin Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Kingpin Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kinza": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Kinza",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Kirix Strata": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_web_browsers",
    "text": "Kirix Strata",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Kitt": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Kitt",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Kiwi Browser": [
@@ -1015,12 +2853,36 @@
    "when": "2026-12-21"
   }
  ],
+ "Kode Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Kode Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Konform Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Konform Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Konqueror": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_web_browsers",
    "text": "Konqueror Embedded",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Kosmik": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Kosmik",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Kristall": [
@@ -1039,6 +2901,68 @@
    "when": "2026-12-07"
   }
  ],
+ "LG Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "LG Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LT Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "LT Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "LT Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Lagatos Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Lagatos Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LastBrowser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "LastBrowser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Legan Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Legan Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Lenovo Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Lenovo Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Lexi Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Lexi Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "LibreLynx Lite": [
   {
    "source": "batch-00.txt line 43",
@@ -1048,12 +2972,122 @@
    "when": "2026-12-06"
   }
  ],
+ "Light": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Light",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Light Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Light Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Link Bubble": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Link Bubble Browser",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Liri Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Liri Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Liri Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Lobo": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "LoboEvolution": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "LoboEvolution",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Lolifox": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Lolifox",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Lotus": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Lotus",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Lovense Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Lovense Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Luakit": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "LuaKit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Lulumi": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Lulumi",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Lunar Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Lunar Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Lunascape": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Lunascape Lite",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MAUI WAP Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "MAUI WAP Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "MSN Explorer": [
@@ -1132,6 +3166,76 @@
    "when": "2026-12-06"
   }
  ],
+ "Maelstrom": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Maelstrom",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Mandarin": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Mandarin",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Maple": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Maple",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MaxBrowser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "MaxBrowser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Mcent": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "mCent",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Meizu Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Meizu Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Mercury": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Mercury",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Meridian": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Meridian",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Meridian Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Meta Quest Browser": [
   {
    "source": "https://en.wikipedia.org/wiki/Meta_Quest_Browser",
@@ -1167,6 +3271,14 @@
    "when": "2026-12-06"
   }
  ],
+ "MicroWeb": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Micro Web",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Microsoft Edge": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_web_browsers",
@@ -1185,6 +3297,92 @@
    "text": "Edge Legacy",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "MilkShake": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "MilkShake",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Min": [
+  {
+   "source": "github:nerdyslacker/desktop-web-browsers README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Min Browser",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Minichrome Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Minichrome Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Mint Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Mint Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Minum Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Minum Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Mirror": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Mirror",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Mitra Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Mitra Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Mobicip": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Mobicip",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Mogok Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Mogok Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Monument Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Monument Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Moozilla": [
@@ -1209,6 +3407,14 @@
    "text": "Mothra",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Motorola Internet Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Motorola Internet Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Mozilla": [
@@ -1239,6 +3445,30 @@
    "when": "2026-12-07"
   }
  ],
+ "Multizen Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Multizen Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MxNitro": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "MxNitro",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Mypal": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Mypal",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "NCSA Mosaic": [
   {
    "source": "model memory",
@@ -1247,12 +3477,28 @@
    "when": "2026-12-21"
   }
  ],
+ "NTENT Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "NTENT Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Naenara": [
   {
    "source": "https://en.wikipedia.org/wiki/Naenara_%28browser%29",
    "text": "Official web browser of North Korea",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Neo": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Neo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "NeoPlanet": [
@@ -1275,6 +3521,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Neriven": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Neriven",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "NetCaptor": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_web_browsers",
@@ -1293,6 +3547,22 @@
    "text": "NetCaptor",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "NetCruiser": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Netcom NetCruiser",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "NetFront Life": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "NetFront Life",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "NetPositive": [
@@ -1315,12 +3585,58 @@
    "when": "2026-12-06"
   }
  ],
+ "NetSurfer": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "NetSurfer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Netrik": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Nexus Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Nexus Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ninesky": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Ninesky",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ninetails": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Ninetails",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Ninetails",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ninja Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Ninja Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Nintendo DS Browser": [
@@ -1338,6 +3654,30 @@
    "when": "2026-12-06"
   }
  ],
+ "Nintendo DSi Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Nintendo Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Nokia OSS Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Nokia OSS Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Nokia Ovi Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Nokia Ovi Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Nokia Xpress": [
   {
    "source": "https://en.wikipedia.org/wiki/Nokia_Xpress",
@@ -1346,12 +3686,176 @@
    "when": "2026-12-07"
   }
  ],
+ "Nook Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Nook Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Nook Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Norton Private Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Norton Private Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Norton Private Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Nox Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Nox Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Nuanti Meta": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Nuanti Meta",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Nuviu": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Nuviu",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Nyala": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Nyala",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "OJR Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "OJR Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ONE Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "ONE Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Obigo": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Obigo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "OceanHero": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "OceanHero",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Odd Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Odd Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Odin": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Odin",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Odyssey Web Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Odyssey Web Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Off By One": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Off By One",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "OhHai Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "OhHai Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "OnBrowser Lite": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "OnBrowser Lite",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Onion Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Onion Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Openwave Mobile Browser": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Opera Air": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Opera Air",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Opera Crypto Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Opera Crypto Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Opera Neon": [
@@ -1368,6 +3872,14 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Oppo Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Oppo Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Oracle PowerBrowser": [
@@ -1390,12 +3902,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Orbitum Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Orbitum Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Orca Browser": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Ordissimo": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Ordissimo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Origyn": [
@@ -1444,12 +3972,98 @@
    "when": "2026-12-06"
   }
  ],
+ "Ortix Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Ortix Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PICO Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "PICO Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PSI Secure Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "PSI Secure Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Palm WebPro": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Palm WebPro",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Palmscape": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Palmscape",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Peeps dBrowser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Peeps dBrowser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PeerSky Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "PeerSky Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Perfect Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Perfect Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Perk": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Perk",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Phantom Browser": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Phantom Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pi Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Pi Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "PirateBrowser": [
@@ -1472,6 +4086,30 @@
    "when": "2026-12-06"
   }
  ],
+ "PlanetWeb": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PlanetWeb Browser, Planetweb",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PlasmaFox Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "PlasmaFox Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PlayFree Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "PlayFree Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "PlayStation Broadband Navigator": [
   {
    "source": "https://en.wikipedia.org/wiki/PlayStation_Broadband_Navigator",
@@ -1480,12 +4118,144 @@
    "when": "2026-12-07"
   }
  ],
+ "Pocket Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Pocket Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PocketBook Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "PocketBook Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pola Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Pola Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Polaris": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Polaris",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Polarity": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Polarity",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Polarity Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Polarity Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PolyBrowser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "PolyBrowser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "PolyBrowser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Polypane": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Polypane",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Polypane",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "PowerBrowser": [
   {
    "source": "https://en.wikipedia.org/wiki/Timeline_of_web_browsers",
    "text": "PowerBrowser",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "PowerFox Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "PowerFox Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Presearch": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Presearch",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Prism": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Prism",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Privacy Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Privacy Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PrivacyWall": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "PrivacyWall",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Programmer Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Programmer Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ProxyFox": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "ProxyFox",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Puffin": [
@@ -1508,12 +4278,162 @@
    "when": "2026-12-06"
   }
  ],
+ "Pulse Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Pulse Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "QQ Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "QQ Browser Lite",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "QQ Browser Mini",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Qazweb": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Qazweb",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Qiyu": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Qiyu",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "QtWeb": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "QtWeb Internet Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Quark": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Quark",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Quark PC": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "QuarkPC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Quarterdeck Mosaic": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called QMosaic",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Quetta Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Quetta Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Quiche Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Quiche Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Qwant Mobile": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Qwant Mobile",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "RCA Tor Explorer": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "RCA Tor Explorer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Rakuten Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Rakuten Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Rakuten Web Search": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Rakuten Web Search",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Realme Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Realme Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Redcore": [
   {
    "source": "https://en.wikipedia.org/wiki/Redcore",
    "text": "Freeware web browser based on Chromium",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Rekonq": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Rekonq",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Reqwireless WebViewer": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Reqwireless WebViewer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Responsively App": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Responsively",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Retawq": [
@@ -1544,6 +4464,70 @@
    "when": "2026-12-06"
   }
  ],
+ "Roku Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Roku Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SEMC Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "SEMC-Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SEOBrowse": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "SEOBrowse",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SFive": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "SFive",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SP Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "SP Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "START Internet Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "START Internet Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Safe Exam Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Safe Exam Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SafeBrowser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "SafeBrowser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Sailfish Browser": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Web_browsers",
@@ -1572,12 +4556,132 @@
    "when": "2026-12-06"
   }
  ],
+ "Sanbrowser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Sanbrowser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sandcat Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Sandcat Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Santa Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Santa Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SberBrowser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "SberBrowser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SeaLion": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "SeaLion",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Secure Private Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Secure Private Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Seekee": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Seekee",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Seewo Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Seewo Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Seznam Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Seznam Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SharpBrowser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "SharpBrowser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Shift": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Shift",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Shurupov": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Shurupov",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Sidekick": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Sielo Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Sielo Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sigma AI Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Sigma AI Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SigmaOS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Sigma OS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Silk": [
@@ -1598,6 +4702,44 @@
    "text": "Silk",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SimpleBrowser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "SimpleBrowser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Singlebox": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Singlebox",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SiteKiosk": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "SiteKiosk",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sizzy": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Sizzy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Sizzy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Skweezer": [
@@ -1625,6 +4767,28 @@
    "under": "Wikipedia Category:Discontinued mobile web browsers (article titles)",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "SkyLeap": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "SkyLeap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Skye": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Skye",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Skye",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "SlimBrowser": [
@@ -1675,12 +4839,126 @@
    "when": "2026-12-06"
   }
  ],
+ "Smart Lenovo Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Smart Lenovo Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Smooz": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Smooz",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Snowshoe": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Snowshoe",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Social Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Social Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sogou Browser": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Sogou Explorer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sogou Explorer": [
+  {
+   "source": "github:matomo-org/device-detector regexes/client/browsers.yml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Sogou Browser, Sogou High-Speed Browser",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Sogou Explorer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Sogou Explorer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sogou Mobile Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Sogou Mobile Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Soul Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Soul Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "SpaceTime": [
   {
    "source": "https://en.wikipedia.org/wiki/SpaceTime_%28software%29",
    "text": "3D web browser",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Spectre Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Spectre Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sphere Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Sphere Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Split Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Split Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sputnik Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Sputnik",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Spyglass": [
@@ -1695,6 +4973,100 @@
    "text": "Spyglass",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Stack Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Stack Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Stadium": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Stadium",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Stampy Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Stampy Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Stargon": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Stargon",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Station": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Station",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Stedding": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Stedding",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Steel": [
+  {
+   "source": "wiki:Category:Mobile web browsers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Steel browser",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Streamy": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Streamy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sunrise": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Sunrise",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Super Fast Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Super Fast Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SuperBird": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "SuperBird",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Supermium": [
@@ -1715,6 +5087,30 @@
    "text": "Supermium",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Suprow": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Suprow",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Surfy Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Surfy Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sushi Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Sushi Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Swiftfox": [
@@ -1744,6 +5140,122 @@
    "when": "2026-12-06"
   }
  ],
+ "Swiftweasel": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Swiftweasel",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Synth": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Synth",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "T+Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "T+Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "T-Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "T-Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "T-Online Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "t-online.de Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TQ Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "TQ Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TUSK": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "TUSK",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TV Bro": [
+  {
+   "source": "github:matomo-org/device-detector regexes/client/browsers.yml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called TVBro",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "TV Bro",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Taktak": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Taktak",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Tao Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Tao Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Tarn": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Tarn",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Teak Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Teak Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Tempest Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Tempest Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "TenFourFox": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_web_browsers",
@@ -1762,6 +5274,72 @@
    "text": "TenFourFox",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Tenta Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Tenta Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Tesla Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Tesla Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Tesla Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "The Classic Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "The Classic Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Thorium": [
+  {
+   "source": "github:nerdyslacker/desktop-web-browsers README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Thorium Browser",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Thorium Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Tizen Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Tizen Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ToGate": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "ToGate",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Torch": [
@@ -1792,12 +5370,86 @@
    "when": "2026-12-06"
   }
  ],
+ "TrueLocation Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "TrueLocation Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Tuber": [
   {
    "source": "https://en.wikipedia.org/wiki/Tuber_%28app%29",
    "text": "Web browser mobile app",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Tusk Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Tusk Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Twinkstar Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Twinkstar Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "U Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "U Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "UC Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "UC Browser HD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "UC Browser Mini",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "UC Browser Turbo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "UPhone Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "UPhone Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "UR Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "UR Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "UR Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "UdiWWW": [
@@ -1820,6 +5472,30 @@
    "when": "2026-12-06"
   }
  ],
+ "Undetectable Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Undetectable Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Unstoppable Blockchain Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Unstoppable Blockchain Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "VD Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "VD Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "VMS Mosaic": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_web_browsers",
@@ -1840,6 +5516,38 @@
    "when": "2026-12-06"
   }
  ],
+ "Vast Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Vast Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Veera": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Veera",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Venus Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Venus Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Vertex Surf": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Vertex Surf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Via Browser": [
   {
    "source": "model memory",
@@ -1848,12 +5556,70 @@
    "when": "2026-12-21"
   }
  ],
+ "Viasat Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Viasat Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Viasat Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "VibeMate": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "VibeMate",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Vieb": [
+  {
+   "source": "github:nerdyslacker/desktop-web-browsers README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Vim Inspired Electron Browser",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Vieb",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Visurf": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "visurf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Voyager": [
   {
    "source": "https://en.wikipedia.org/wiki/Voyager_%28web_browser%29",
    "text": "Discontinued web browser for Amiga computers",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "WannaBe": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Wannabe",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Waterfox": [
@@ -1876,6 +5642,70 @@
    "when": "2026-12-06"
   }
  ],
+ "Wave Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Wave Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Wavebox": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Wavebox Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "WeTab": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "WeTab Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Wear Internet Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Wear Internet Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "WebAura": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "WebAura",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "WebBuddy": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "WebBuddy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "WebDiscover": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "WebDiscover",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "WebNet Official": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "WebNet Official",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "WebPositive": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_web_browsers",
@@ -1896,12 +5726,50 @@
    "when": "2026-12-06"
   }
  ],
+ "WebSM": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "WebSM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "WebTV": [
   {
    "source": "https://www.the-art-of-web.com/system/agents/103/",
    "text": "www.webtv.com/",
    "via": "authority-finds.py (web-browser.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Webian Shell": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Webian Shell",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Webian Shell",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Weltweitimnetz Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Weltweitimnetz Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Wexond": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Wexond",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Whale": [
@@ -1932,6 +5800,50 @@
    "when": "2026-12-07"
   }
  ],
+ "WinWeb": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called EINet WinWeb",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Wolvic": [
+  {
+   "source": "github:matomo-org/device-detector regexes/client/browsers.yml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Wolvic Browser",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Wolvic",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Wukong Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Wukong Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Wyzo": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Wyzo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "XB Browser": [
   {
    "source": "https://en.wikipedia.org/wiki/XB_Browser",
@@ -1946,6 +5858,28 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Mi Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Xiino": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Xiino",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "XnBrowse": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "XnBrowse",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Xombrero": [
@@ -1954,6 +5888,62 @@
    "text": "xxxterm",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Xvast": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Xvast",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "YAGI": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "YAGI",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Yaani Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Yaani Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Yaeb Browser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Yaeb Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Yahoo! Japan Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Yahoo! Japan Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Yalqen": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Yalqen",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Yandex Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Yandex Browser Lite",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "YapBrowser": [
@@ -1969,6 +5959,30 @@
    "under": "Wikipedia Category:Web browsers (article titles)",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Yolo Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Yolo Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "YouBrowser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "YouBrowser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "YouCare": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "YouCare",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "ZAC": [
@@ -1999,6 +6013,46 @@
    "when": "2026-12-06"
   }
  ],
+ "ZTE Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "ZTE Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Zervo": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "Zervo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Zetakey": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Zetakey",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Zvu": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "Zvu",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "dBrowser": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "dBrowser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "eWorld Web Browser": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_web_browsers",
@@ -2017,6 +6071,110 @@
    "text": "eWorld Web Browser",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "eZ Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "eZ Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "iBrowser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "iBrowser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "iBrowser Mini": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "iBrowser Mini",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "iCab": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "iCab Mobile",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "iNet Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "iNet Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "iTop Private Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "iTop Private Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "slashB": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "slashB",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tararia": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "tararia",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "theWeb": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "theWeb",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "vivo Browser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "vivo Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "wOSBrowser": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "wOSBrowser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xStand": [
+  {
+   "source": "https://github.com/matomo-org/device-detector/regexes/client/browsers.yml",
+   "text": "xStand",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ōryōki": [
+  {
+   "source": "https://github.com/nerdyslacker/desktop-web-browsers/README.md",
+   "text": "ōryōki",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ]
 }

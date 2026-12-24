@@ -15,6 +15,7 @@ id: unix-shell · domain: os-systems · status: approved
 - csh | 44bsd-csh | C shell (auto)
 - nushell | Nu (auto)
 - PowerShell | PowerShell on Linux | pwsh | PowerShell Core | MSH | Monad shell | Microsoft PowerShell (auto)
+- xs (auto)
 
 ## Memory leak
 - elvish | elvish shell (auto)
@@ -38,8 +39,10 @@ id: unix-shell · domain: os-systems · status: approved
 - Crush | liljencrantz/crush (auto)
 - execline (auto)
 - Mash | Another Mash Shell (auto)
-- Inferno shell (auto)
+- Inferno shell | Inferno sh (auto)
 - rash (auto)
+- Qshell (auto)
+- Cicada (auto)
 
 ## Heisenbug
 - ksh93 | ast-ksh | Korn shell 93 | ksh93u+m (auto)
@@ -88,7 +91,14 @@ id: unix-shell · domain: os-systems · status: approved
 - Shell++ | https://github.com/alexst07/shell-plus-plus (auto)
 - shed | https://github.com/km-clay/shed (auto)
 - Neugram | https://github.com/neugram/ng/blob/master/docs/shell.md (auto)
-- dtksh (auto)
+- dtksh | Desktop Korn shell (auto)
+- SHCL (auto)
+- Zoidberg (auto)
+- ksh86 (auto)
+- tksh (auto)
+- wksh (auto)
+- ksh2020 (auto)
+- lash (auto)
 
 ## Bit Flip
 - Thompson shell | v6shell | https://github.com/JNeitzel/v6shell
@@ -99,3 +109,9 @@ id: unix-shell · domain: os-systems · status: approved
 - YSH (Oil shell) | Gradually Upgrading Shell to YSH (suggested: race)
 - mash (Inferno shell) | Inferno mash shell (suggested: heisenbug)
 - dgsh (Directed Graph Shell) | https://www.spinellis.gr/sw/dgsh/ (suggested: heisenbug)
+- Adventure Shell (suggested: heisenbug)
+- Akanga (suggested: heisenbug)
+- Android shell (mksh) | Android's shell and utilities (suggested: leak)
+- KornShell 93 (ksh93) | github .com /ksh93 /ksh (suggested: leak)
+- KornShell (ksh) | kornshell .com (suggested: npe)
+- KornShell 88 (ksh88) | ksh88 man page (suggested: leak)

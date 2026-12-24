@@ -1,4 +1,43 @@
 {
+ "Anisotropic shading": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Anisotropic shading is a real reflectance shading technique."
+  }
+ ],
+ "BSDF": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "BSDF is a function, not a shading technique."
+  }
+ ],
+ "BSSRDF": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "BSSRDF is a function/model class, not a named technique."
+  }
+ ],
+ "Beer shadow maps": [
+  {
+   "first_why": "Beer shadow maps is obscure; unsure it is real or named so.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Not sure this exists as a named technique; the name seems to be from the model's memory with no source. Beer's law is used in deep shadow maps and volume shadows, but 'Beer shadow maps' is not an established name.)",
+   "run": "precision check 7/10, second sample 4/4; flagged (stayed in the Inbox): Beer shadow maps (Not sure this exists as a named technique; the name seems to be from the model's memory with no source. Beer's law is used in deep shadow maps and volume shadows, but 'Beer shadow maps' is not an established name.); Henyey-Greenstein phase function (A phase function (a scattering model component) rather than a shading technique; it is a function/model component used within volumetric rendering. Borderline, but closer to a function than a technique.); Hardware shadow mapping (Listed on the Shadow mapping article, but it is an implementation of shadow mapping on GPU hardware, not a separate technique; an alias of shadow mapping.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:03 UTC",
+   "why": "Real volumetric shadow method using Beer-Lambert transmittance; shadowing technique in scope."
+  }
+ ],
  "Bidirectional texture function": [
   {
    "first_why": "BTF is a surface appearance representation/model, not clearly a shading technique; owner decides.",
@@ -11,6 +50,23 @@
    "why": "Measured, data-driven reflectance model used to shade surfaces; sits beside analytic reflectance models"
   }
  ],
+ "Blinn–Phong model": [
+  {
+   "of": "Blinn-Phong",
+   "outcome": "left: proposed as an alias of Blinn-Phong (a confirmed line: the owner applies)",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Same as Blinn-Phong."
+  },
+  {
+   "outcome": "left: proposed as an alias of Blinn-Phong (a confirmed line: the owner applies); not asked again",
+   "run": "precision check 7/10, second sample 4/4; flagged (stayed in the Inbox): Beer shadow maps (Not sure this exists as a named technique; the name seems to be from the model's memory with no source. Beer's law is used in deep shadow maps and volume shadows, but 'Beer shadow maps' is not an established name.); Henyey-Greenstein phase function (A phase function (a scattering model component) rather than a shading technique; it is a function/model component used within volumetric rendering. Borderline, but closer to a function than a technique.); Hardware shadow mapping (Listed on the Shadow mapping article, but it is an implementation of shadow mapping on GPU hardware, not a separate technique; an alias of shadow mapping.)",
+   "verdict": "not asked",
+   "when": "2026-12-24 18:03 UTC",
+   "why": ""
+  }
+ ],
  "Cascaded shadow maps": [
   {
    "outcome": "accepted",
@@ -18,6 +74,179 @@
    "verdict": "accept",
    "when": "2026-12-22 05:54 UTC",
    "why": "Cascaded shadow maps is a well-known real shadow technique."
+  }
+ ],
+ "Christensen-Burley": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Christensen-Burley is a real subsurface scattering shading model (normalized diffusion)."
+  }
+ ],
+ "Contact shadows": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Contact shadows are a real screen-space shadowing technique."
+  }
+ ],
+ "Cook–Torrance model": [
+  {
+   "of": "Cook-Torrance",
+   "outcome": "left: proposed as an alias of Cook-Torrance (a confirmed line: the owner applies)",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Same as Cook-Torrance reflectance model."
+  },
+  {
+   "outcome": "left: proposed as an alias of Cook-Torrance (a confirmed line: the owner applies); not asked again",
+   "run": "precision check 7/10, second sample 4/4; flagged (stayed in the Inbox): Beer shadow maps (Not sure this exists as a named technique; the name seems to be from the model's memory with no source. Beer's law is used in deep shadow maps and volume shadows, but 'Beer shadow maps' is not an established name.); Henyey-Greenstein phase function (A phase function (a scattering model component) rather than a shading technique; it is a function/model component used within volumetric rendering. Borderline, but closer to a function than a technique.); Hardware shadow mapping (Listed on the Shadow mapping article, but it is an implementation of shadow mapping on GPU hardware, not a separate technique; an alias of shadow mapping.)",
+   "verdict": "not asked",
+   "when": "2026-12-24 18:03 UTC",
+   "why": ""
+  }
+ ],
+ "Decoupled shading": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Decoupled shading is a real shading-rate technique (decoupled sampling)."
+  }
+ ],
+ "Deep Adaptive Shadow Maps": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Deep adaptive shadow maps are a real shadow technique."
+  }
+ ],
+ "Deep shadow maps": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 4/4; flagged (stayed in the Inbox): Beer shadow maps (Not sure this exists as a named technique; the name seems to be from the model's memory with no source. Beer's law is used in deep shadow maps and volume shadows, but 'Beer shadow maps' is not an established name.); Henyey-Greenstein phase function (A phase function (a scattering model component) rather than a shading technique; it is a function/model component used within volumetric rendering. Borderline, but closer to a function than a technique.); Hardware shadow mapping (Listed on the Shadow mapping article, but it is an implementation of shadow mapping on GPU hardware, not a separate technique; an alias of shadow mapping.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:03 UTC",
+   "why": "Deep shadow maps is a real Pixar shadow technique."
+  }
+ ],
+ "Deferred texturing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Deferred texturing is a real pipeline scheme for shading."
+  }
+ ],
+ "Delta tracking": [
+  {
+   "first_why": "Volume light transport sampling method; borderline as a shading technique.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 4/4; flagged (stayed in the Inbox): Beer shadow maps (Not sure this exists as a named technique; the name seems to be from the model's memory with no source. Beer's law is used in deep shadow maps and volume shadows, but 'Beer shadow maps' is not an established name.); Henyey-Greenstein phase function (A phase function (a scattering model component) rather than a shading technique; it is a function/model component used within volumetric rendering. Borderline, but closer to a function than a technique.); Hardware shadow mapping (Listed on the Shadow mapping article, but it is an implementation of shadow mapping on GPU hardware, not a separate technique; an alias of shadow mapping.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:03 UTC",
+   "why": "Woodcock/delta tracking: named volumetric light transport sampling method in rendering."
+  }
+ ],
+ "Dipole approximation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Dipole approximation is the Jensen subsurface scattering model."
+  }
+ ],
+ "Dipole diffusion": [
+  {
+   "of": "Dipole approximation",
+   "outcome": "left: alias of 'Dipole approximation', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Same Jensen dipole subsurface model under another name."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 4/4; flagged (stayed in the Inbox): Beer shadow maps (Not sure this exists as a named technique; the name seems to be from the model's memory with no source. Beer's law is used in deep shadow maps and volume shadows, but 'Beer shadow maps' is not an established name.); Henyey-Greenstein phase function (A phase function (a scattering model component) rather than a shading technique; it is a function/model component used within volumetric rendering. Borderline, but closer to a function than a technique.); Hardware shadow mapping (Listed on the Shadow mapping article, but it is an implementation of shadow mapping on GPU hardware, not a separate technique; an alias of shadow mapping.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:03 UTC",
+   "why": "Jensen dipole diffusion is a named subsurface scattering technique."
+  }
+ ],
+ "Dipole diffusion approximation": [
+  {
+   "of": "Dipole diffusion",
+   "outcome": "left: alias of 'Dipole diffusion', which is no tiered answer",
+   "run": "precision check 7/10, second sample 4/4; flagged (stayed in the Inbox): Beer shadow maps (Not sure this exists as a named technique; the name seems to be from the model's memory with no source. Beer's law is used in deep shadow maps and volume shadows, but 'Beer shadow maps' is not an established name.); Henyey-Greenstein phase function (A phase function (a scattering model component) rather than a shading technique; it is a function/model component used within volumetric rendering. Borderline, but closer to a function than a technique.); Hardware shadow mapping (Listed on the Shadow mapping article, but it is an implementation of shadow mapping on GPU hardware, not a separate technique; an alias of shadow mapping.)",
+   "verdict": "alias",
+   "when": "2026-12-24 18:03 UTC",
+   "why": "Same Jensen dipole method under a longer name."
+  }
+ ],
+ "Distance field ambient occlusion": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Distance field ambient occlusion is a real AO technique."
+  }
+ ],
+ "Dual scattering": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Dual scattering is a real hair shading approximation."
+  }
+ ],
+ "Dynamic diffuse global illumination": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "DDGI is a real global illumination method, listed on Wikipedia."
+  }
+ ],
+ "Energy redistribution path tracing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "ERPT is a real light transport algorithm."
+  }
+ ],
+ "Exponential shadow maps": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Exponential shadow maps are a real shadow technique."
+  }
+ ],
+ "Exponential variance shadow maps": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "EVSM is a real shadow mapping technique."
   }
  ],
  "Fast Phong shading": [
@@ -31,6 +260,174 @@
    "verdict": "alias",
    "when": "2026-12-22 05:54 UTC",
    "why": "Bishop-Weimer Taylor-series approximation of Phong shading; a variant."
+  },
+  {
+   "outcome": "left: proposed as an alias of Phong shading (a confirmed line: the owner applies); not asked again",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:25 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: proposed as an alias of Phong shading (a confirmed line: the owner applies); not asked again",
+   "run": "precision check 7/10, second sample 4/4; flagged (stayed in the Inbox): Beer shadow maps (Not sure this exists as a named technique; the name seems to be from the model's memory with no source. Beer's law is used in deep shadow maps and volume shadows, but 'Beer shadow maps' is not an established name.); Henyey-Greenstein phase function (A phase function (a scattering model component) rather than a shading technique; it is a function/model component used within volumetric rendering. Borderline, but closer to a function than a technique.); Hardware shadow mapping (Listed on the Shadow mapping article, but it is an implementation of shadow mapping on GPU hardware, not a separate technique; an alias of shadow mapping.)",
+   "verdict": "not asked",
+   "when": "2026-12-24 18:03 UTC",
+   "why": ""
+  }
+ ],
+ "Forward shadow mapping": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Forward shadow mapping is a named shadow mapping variant."
+  }
+ ],
+ "Fresnel effect": [
+  {
+   "first_why": "Physical phenomenon, used within shading; not clearly a technique.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Optical phenomenon; the technique is Schlick's approximation"
+  }
+ ],
+ "G-buffer": [
+  {
+   "first_why": "G-buffer is a data structure underlying deferred shading, not a technique itself.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "A buffer used by deferred shading, not a technique itself"
+  }
+ ],
+ "GL_ARB_shadow": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "OpenGL extension name, API-level."
+  }
+ ],
+ "GL_ARB_shadow_ambient": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "OpenGL extension name, API-level."
+  }
+ ],
+ "Global Illumination Based on Surfels": [
+  {
+   "of": "Surfel global illumination",
+   "outcome": "left: alias of 'Surfel global illumination', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Same technique, GIBS spelled out."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 4/4; flagged (stayed in the Inbox): Beer shadow maps (Not sure this exists as a named technique; the name seems to be from the model's memory with no source. Beer's law is used in deep shadow maps and volume shadows, but 'Beer shadow maps' is not an established name.); Henyey-Greenstein phase function (A phase function (a scattering model component) rather than a shading technique; it is a function/model component used within volumetric rendering. Borderline, but closer to a function than a technique.); Hardware shadow mapping (Listed on the Shadow mapping article, but it is an implementation of shadow mapping on GPU hardware, not a separate technique; an alias of shadow mapping.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:03 UTC",
+   "why": "Listed on Global illumination page as a GI method."
+  }
+ ],
+ "Gradient-domain path tracing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Gradient-domain path tracing is a real light transport method."
+  }
+ ],
+ "Ground-truth ambient occlusion": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "GTAO is a real ambient occlusion technique."
+  }
+ ],
+ "Hapke scattering model": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Hapke model is a named reflectance model."
+  }
+ ],
+ "Hardware shadow mapping": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Hardware shadow mapping is a named shadow technique."
+  },
+  {
+   "outcome": "left: the precision guard flagged it (Listed on the Shadow mapping article, but it is an implementation of shadow mapping on GPU hardware, not a separate technique; an alias of shadow mapping.)",
+   "run": "precision check 7/10, second sample 4/4; flagged (stayed in the Inbox): Beer shadow maps (Not sure this exists as a named technique; the name seems to be from the model's memory with no source. Beer's law is used in deep shadow maps and volume shadows, but 'Beer shadow maps' is not an established name.); Henyey-Greenstein phase function (A phase function (a scattering model component) rather than a shading technique; it is a function/model component used within volumetric rendering. Borderline, but closer to a function than a technique.); Hardware shadow mapping (Listed on the Shadow mapping article, but it is an implementation of shadow mapping on GPU hardware, not a separate technique; an alias of shadow mapping.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:03 UTC",
+   "why": "Named shadow mapping technique listed on Wikipedia."
+  }
+ ],
+ "Henyey-Greenstein": [
+  {
+   "first_why": "Phase function model, not clearly a shading technique itself.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Henyey-Greenstein phase function",
+   "outcome": "left: alias of 'Henyey-Greenstein phase function', which is no tiered answer",
+   "run": "precision check 7/10, second sample 4/4; flagged (stayed in the Inbox): Beer shadow maps (Not sure this exists as a named technique; the name seems to be from the model's memory with no source. Beer's law is used in deep shadow maps and volume shadows, but 'Beer shadow maps' is not an established name.); Henyey-Greenstein phase function (A phase function (a scattering model component) rather than a shading technique; it is a function/model component used within volumetric rendering. Borderline, but closer to a function than a technique.); Hardware shadow mapping (Listed on the Shadow mapping article, but it is an implementation of shadow mapping on GPU hardware, not a separate technique; an alias of shadow mapping.)",
+   "verdict": "alias",
+   "when": "2026-12-24 18:03 UTC",
+   "why": "Short name of the Henyey-Greenstein phase function."
+  }
+ ],
+ "Henyey-Greenstein phase function": [
+  {
+   "first_why": "Phase function model, not clearly a shading technique itself.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A phase function (a scattering model component) rather than a shading technique; it is a function/model component used within volumetric rendering. Borderline, but closer to a function than a technique.)",
+   "run": "precision check 7/10, second sample 4/4; flagged (stayed in the Inbox): Beer shadow maps (Not sure this exists as a named technique; the name seems to be from the model's memory with no source. Beer's law is used in deep shadow maps and volume shadows, but 'Beer shadow maps' is not an established name.); Henyey-Greenstein phase function (A phase function (a scattering model component) rather than a shading technique; it is a function/model component used within volumetric rendering. Borderline, but closer to a function than a technique.); Hardware shadow mapping (Listed on the Shadow mapping article, but it is an implementation of shadow mapping on GPU hardware, not a separate technique; an alias of shadow mapping.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:03 UTC",
+   "why": "Standard analytic scattering model for shading participating media."
+  }
+ ],
+ "High definition ambient occlusion": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 4/4; flagged (stayed in the Inbox): Beer shadow maps (Not sure this exists as a named technique; the name seems to be from the model's memory with no source. Beer's law is used in deep shadow maps and volume shadows, but 'Beer shadow maps' is not an established name.); Henyey-Greenstein phase function (A phase function (a scattering model component) rather than a shading technique; it is a function/model component used within volumetric rendering. Borderline, but closer to a function than a technique.); Hardware shadow mapping (Listed on the Shadow mapping article, but it is an implementation of shadow mapping on GPU hardware, not a separate technique; an alias of shadow mapping.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:03 UTC",
+   "why": "HDAO is a named ambient occlusion technique."
+  }
+ ],
+ "Importance sampling": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Sampling method for Monte Carlo integration, not itself a shading technique."
   }
  ],
  "Inferred lighting": [
@@ -42,6 +439,18 @@
    "why": "Inferred lighting is a real deferred-style lighting technique (Kircher, Lawrance)."
   }
  ],
+ "Iridescence": [
+  {
+   "first_why": "Iridescence is an optical effect modeled in shading; not clearly a named technique.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Optical phenomenon, not a technique"
+  }
+ ],
  "Irradiance caching": [
   {
    "outcome": "accepted",
@@ -49,6 +458,218 @@
    "verdict": "accept",
    "when": "2026-12-22 05:54 UTC",
    "why": "Irradiance caching is a real global illumination method (Ward)."
+  }
+ ],
+ "Irradiance environment mapping": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 4/4; flagged (stayed in the Inbox): Beer shadow maps (Not sure this exists as a named technique; the name seems to be from the model's memory with no source. Beer's law is used in deep shadow maps and volume shadows, but 'Beer shadow maps' is not an established name.); Henyey-Greenstein phase function (A phase function (a scattering model component) rather than a shading technique; it is a function/model component used within volumetric rendering. Borderline, but closer to a function than a technique.); Hardware shadow mapping (Listed on the Shadow mapping article, but it is an implementation of shadow mapping on GPU hardware, not a separate technique; an alias of shadow mapping.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:03 UTC",
+   "why": "Ramamoorthi-Hanrahan irradiance environment maps are a named lighting technique."
+  }
+ ],
+ "Irradiance volumes": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Irradiance volumes are a real lighting technique, listed on Wikipedia."
+  }
+ ],
+ "K-correlation": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "K-correlation is a surface roughness statistical model, not shading technique."
+  }
+ ],
+ "Light probes": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 4/4; flagged (stayed in the Inbox): Beer shadow maps (Not sure this exists as a named technique; the name seems to be from the model's memory with no source. Beer's law is used in deep shadow maps and volume shadows, but 'Beer shadow maps' is not an established name.); Henyey-Greenstein phase function (A phase function (a scattering model component) rather than a shading technique; it is a function/model component used within volumetric rendering. Borderline, but closer to a function than a technique.); Hardware shadow mapping (Listed on the Shadow mapping article, but it is an implementation of shadow mapping on GPU hardware, not a separate technique; an alias of shadow mapping.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:03 UTC",
+   "why": "Light probes are a named environment lighting technique."
+  }
+ ],
+ "Light space perspective shadow maps": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "LiSPSM is a real shadow mapping technique, listed on Wikipedia."
+  }
+ ],
+ "Lightcuts": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Lightcuts is a real many-light rendering algorithm."
+  }
+ ],
+ "Line-sweep ambient obscurance": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Line-sweep ambient obscurance is a real AO technique."
+  }
+ ],
+ "Logarithmic Perspective Shadow Maps": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Logarithmic perspective shadow maps is a real shadow technique."
+  }
+ ],
+ "Lumen": [
+  {
+   "first_why": "Unreal's GI system; engine feature, scope excludes engines but it is a GI technique.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Named real-time global illumination technique in Unreal Engine 5"
+  }
+ ],
+ "Manifold exploration": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Manifold exploration is a real light transport technique."
+  }
+ ],
+ "Marschner hair model": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Marschner hair model is a real hair shading/reflectance model."
+  }
+ ],
+ "Metropolis-Hastings algorithm": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "General sampling algorithm, not a shading technique."
+  }
+ ],
+ "Microfacet BRDF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Microfacet BRDF models underpin Cook-Torrance and PBR; real analytic reflectance model family."
+  }
+ ],
+ "Moment shadow mapping": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Moment shadow mapping is a real shadow technique."
+  }
+ ],
+ "Monte Carlo methods": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "General mathematical method, too broad."
+  }
+ ],
+ "Multi-resolution screen-space ambient occlusion": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Multi-resolution SSAO is a real ambient occlusion technique."
+  }
+ ],
+ "Multi-scale volumetric obscurance": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Multi-scale volumetric obscurance is a real AO technique."
+  }
+ ],
+ "OPTOS formalism": [
+  {
+   "first_why": "Real formalism for light in textured solar cells; borderline shading.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Solar-cell optics formalism, not rendering"
+  }
+ ],
+ "Opposition spike": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Optical phenomenon, not a technique."
+  }
+ ],
+ "Oren–Nayar model": [
+  {
+   "of": "Oren-Nayar",
+   "outcome": "left: proposed as an alias of Oren-Nayar (a confirmed line: the owner applies)",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Same as Oren-Nayar model."
+  },
+  {
+   "outcome": "left: proposed as an alias of Oren-Nayar (a confirmed line: the owner applies); not asked again",
+   "run": "precision check 7/10, second sample 4/4; flagged (stayed in the Inbox): Beer shadow maps (Not sure this exists as a named technique; the name seems to be from the model's memory with no source. Beer's law is used in deep shadow maps and volume shadows, but 'Beer shadow maps' is not an established name.); Henyey-Greenstein phase function (A phase function (a scattering model component) rather than a shading technique; it is a function/model component used within volumetric rendering. Borderline, but closer to a function than a technique.); Hardware shadow mapping (Listed on the Shadow mapping article, but it is an implementation of shadow mapping on GPU hardware, not a separate technique; an alias of shadow mapping.)",
+   "verdict": "not asked",
+   "when": "2026-12-24 18:03 UTC",
+   "why": ""
+  }
+ ],
+ "Parallel-split shadow maps": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 4/4; flagged (stayed in the Inbox): Beer shadow maps (Not sure this exists as a named technique; the name seems to be from the model's memory with no source. Beer's law is used in deep shadow maps and volume shadows, but 'Beer shadow maps' is not an established name.); Henyey-Greenstein phase function (A phase function (a scattering model component) rather than a shading technique; it is a function/model component used within volumetric rendering. Borderline, but closer to a function than a technique.); Hardware shadow mapping (Listed on the Shadow mapping article, but it is an implementation of shadow mapping on GPU hardware, not a separate technique; an alias of shadow mapping.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:03 UTC",
+   "why": "PSSM is a real named shadow mapping method."
+  }
+ ],
+ "Path": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Fragment; bare word Path from disambiguation."
   }
  ],
  "Per-vertex lighting": [
@@ -62,6 +683,20 @@
    "verdict": "alias",
    "when": "2026-12-22 05:54 UTC",
    "why": "Generic name for per-vertex lighting, i.e. Gouraud-style shading."
+  },
+  {
+   "outcome": "left: proposed as an alias of Gouraud shading (a confirmed line: the owner applies); not asked again",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:25 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: proposed as an alias of Gouraud shading (a confirmed line: the owner applies); not asked again",
+   "run": "precision check 7/10, second sample 4/4; flagged (stayed in the Inbox): Beer shadow maps (Not sure this exists as a named technique; the name seems to be from the model's memory with no source. Beer's law is used in deep shadow maps and volume shadows, but 'Beer shadow maps' is not an established name.); Henyey-Greenstein phase function (A phase function (a scattering model component) rather than a shading technique; it is a function/model component used within volumetric rendering. Borderline, but closer to a function than a technique.); Hardware shadow mapping (Listed on the Shadow mapping article, but it is an implementation of shadow mapping on GPU hardware, not a separate technique; an alias of shadow mapping.)",
+   "verdict": "not asked",
+   "when": "2026-12-24 18:03 UTC",
+   "why": ""
   }
  ],
  "Percentage-closer filtering": [
@@ -82,6 +717,140 @@
    "why": "Percentage-closer soft shadows is a named soft shadow technique (Fernando)."
   }
  ],
+ "Perspective shadow maps": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Perspective shadow maps are a real shadow technique, listed on Wikipedia."
+  }
+ ],
+ "Phong reflectance model": [
+  {
+   "of": "Phong shading",
+   "outcome": "left: proposed as an alias of Phong shading (a confirmed line: the owner applies)",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Phong reflectance model is the Phong illumination model."
+  },
+  {
+   "outcome": "left: proposed as an alias of Phong shading (a confirmed line: the owner applies); not asked again",
+   "run": "precision check 7/10, second sample 4/4; flagged (stayed in the Inbox): Beer shadow maps (Not sure this exists as a named technique; the name seems to be from the model's memory with no source. Beer's law is used in deep shadow maps and volume shadows, but 'Beer shadow maps' is not an established name.); Henyey-Greenstein phase function (A phase function (a scattering model component) rather than a shading technique; it is a function/model component used within volumetric rendering. Borderline, but closer to a function than a technique.); Hardware shadow mapping (Listed on the Shadow mapping article, but it is an implementation of shadow mapping on GPU hardware, not a separate technique; an alias of shadow mapping.)",
+   "verdict": "not asked",
+   "when": "2026-12-24 18:03 UTC",
+   "why": ""
+  }
+ ],
+ "Photon beam diffusion": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Photon beam diffusion is a real subsurface scattering model."
+  }
+ ],
+ "Point-based global illumination": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Point-based global illumination is a real technique."
+  }
+ ],
+ "Pre-integrated skin shading": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Pre-integrated skin shading is a real skin shading technique."
+  }
+ ],
+ "Precomputed probe solutions": [
+  {
+   "first_why": "Generic phrase; precomputed radiance transfer/probes, name is descriptive.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Descriptive phrase, not a named technique"
+  }
+ ],
+ "Primary sample space Metropolis light transport": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "PSSMLT is a real Metropolis light transport variant."
+  }
+ ],
+ "Progressive photon mapping": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Progressive photon mapping is a real global illumination method."
+  }
+ ],
+ "Radiance cascades": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Radiance cascades is a real real-time global illumination technique."
+  }
+ ],
+ "Ramp shading": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Ramp shading is a real toon shading technique."
+  }
+ ],
+ "Random walk subsurface scattering": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Random walk subsurface scattering is a real SSS technique."
+  }
+ ],
+ "Ratio tracking": [
+  {
+   "first_why": "Volumetric transmittance estimator; borderline as a shading technique.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 4/4; flagged (stayed in the Inbox): Beer shadow maps (Not sure this exists as a named technique; the name seems to be from the model's memory with no source. Beer's law is used in deep shadow maps and volume shadows, but 'Beer shadow maps' is not an established name.); Henyey-Greenstein phase function (A phase function (a scattering model component) rather than a shading technique; it is a function/model component used within volumetric rendering. Borderline, but closer to a function than a technique.); Hardware shadow mapping (Listed on the Shadow mapping article, but it is an implementation of shadow mapping on GPU hardware, not a separate technique; an alias of shadow mapping.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:03 UTC",
+   "why": "Novák et al. transmittance estimator; named volumetric light transport technique."
+  }
+ ],
+ "Ray casting": [
+  {
+   "first_why": "Ray casting is a visibility/rendering method, borderline shading.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Named rendering algorithm that computes visibility and shading per ray"
+  }
+ ],
  "Ray marching": [
   {
    "first_why": "Ray marching is a rendering method; whether it counts as shading or lighting is unclear.",
@@ -94,6 +863,194 @@
    "why": "Named rendering/light-transport technique (sphere tracing, volumetric lighting); fits light transport sub-kind."
   }
  ],
+ "Ray-traced shadows": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Ray-traced shadows are a real shadowing technique."
+  }
+ ],
+ "ReSTIR GI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "ReSTIR GI is a real global illumination technique."
+  }
+ ],
+ "SSM": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Ambiguous abbreviation fragment from list."
+  }
+ ],
+ "Scalable ambient obscurance": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Scalable ambient obscurance is a real AO technique."
+  }
+ ],
+ "Scanline rendering": [
+  {
+   "first_why": "Scanline rendering is visibility algorithm, not shading per se.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Classic visibility and shading pipeline scheme"
+  }
+ ],
+ "Screen-space subsurface scattering": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Screen-space subsurface scattering is a real SSS technique."
+  }
+ ],
+ "Shader": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Shader is a program type, out of scope per shading languages and shader programs."
+  }
+ ],
+ "Signed distance field global illumination": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "SDFGI is a real global illumination technique."
+  }
+ ],
+ "Smooth Penumbra Transitions with Shadow Maps": [
+  {
+   "first_why": "Paper title on soft shadows; real but a paper, not a technique name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Long paper title a player would not type as a name"
+  }
+ ],
+ "Soft shadows": [
+  {
+   "first_why": "Soft shadows is an effect category; techniques like PCSS are named, this is generic.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Generic effect; named methods like PCSS are the techniques"
+  }
+ ],
+ "Specular highlight": [
+  {
+   "first_why": "Specular highlight is an effect, not a technique name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Visual effect, not a technique"
+  }
+ ],
+ "Specular reflection": [
+  {
+   "first_why": "Physical phenomenon, not clearly a named technique; borderline with specular shading.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Physical phenomenon, not a named technique"
+  }
+ ],
+ "Spherical harmonics": [
+  {
+   "of": "spherical harmonic lighting",
+   "outcome": "left: proposed as an alias of spherical harmonic lighting (a confirmed line: the owner applies)",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Spherical harmonics is the math; the technique is spherical harmonic lighting."
+  },
+  {
+   "outcome": "left: proposed as an alias of spherical harmonic lighting (a confirmed line: the owner applies); not asked again",
+   "run": "precision check 7/10, second sample 4/4; flagged (stayed in the Inbox): Beer shadow maps (Not sure this exists as a named technique; the name seems to be from the model's memory with no source. Beer's law is used in deep shadow maps and volume shadows, but 'Beer shadow maps' is not an established name.); Henyey-Greenstein phase function (A phase function (a scattering model component) rather than a shading technique; it is a function/model component used within volumetric rendering. Borderline, but closer to a function than a technique.); Hardware shadow mapping (Listed on the Shadow mapping article, but it is an implementation of shadow mapping on GPU hardware, not a separate technique; an alias of shadow mapping.)",
+   "verdict": "not asked",
+   "when": "2026-12-24 18:03 UTC",
+   "why": ""
+  }
+ ],
+ "Split-sum approximation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 4/4; flagged (stayed in the Inbox): Beer shadow maps (Not sure this exists as a named technique; the name seems to be from the model's memory with no source. Beer's law is used in deep shadow maps and volume shadows, but 'Beer shadow maps' is not an established name.); Henyey-Greenstein phase function (A phase function (a scattering model component) rather than a shading technique; it is a function/model component used within volumetric rendering. Borderline, but closer to a function than a technique.); Hardware shadow mapping (Listed on the Shadow mapping article, but it is an implementation of shadow mapping on GPU hardware, not a separate technique; an alias of shadow mapping.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:03 UTC",
+   "why": "Karis split-sum approximation is a named PBR image-based lighting technique."
+  }
+ ],
+ "Stippling": [
+  {
+   "first_why": "Stippling is a non-photorealistic rendering/art technique; shading scope unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Stipple rendering is a real stylised NPR technique for depicting shading"
+  }
+ ],
+ "Stochastic progressive photon mapping": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Stochastic progressive photon mapping is a real global illumination method."
+  }
+ ],
+ "Surfel global illumination": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Surfel GI is a real global illumination technique (GIBS)."
+  }
+ ],
+ "Surfels": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Surfels are used for surfel-based global illumination, a real lighting technique."
+  }
+ ],
  "Texture mapping": [
   {
    "outcome": "rejected",
@@ -103,6 +1060,62 @@
    "why": "Texture mapping is a texture/sampling method, excluded by scope; not a shading technique itself."
   }
  ],
+ "Texture-space diffusion": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Texture-space diffusion is a real subsurface scattering shading technique."
+  }
+ ],
+ "Torrance-Sparrow model": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Torrance-Sparrow is a classic analytic reflectance model."
+  }
+ ],
+ "Trapezoid shadow maps": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Trapezoid shadow maps is a real shadow technique."
+  }
+ ],
+ "Trapezoidal shadow maps": [
+  {
+   "of": "Trapezoid shadow maps",
+   "outcome": "left: alias of 'Trapezoid shadow maps', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Variant spelling of Trapezoidal/Trapezoid shadow maps (TSM)."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 4/4; flagged (stayed in the Inbox): Beer shadow maps (Not sure this exists as a named technique; the name seems to be from the model's memory with no source. Beer's law is used in deep shadow maps and volume shadows, but 'Beer shadow maps' is not an established name.); Henyey-Greenstein phase function (A phase function (a scattering model component) rather than a shading technique; it is a function/model component used within volumetric rendering. Borderline, but closer to a function than a technique.); Hardware shadow mapping (Listed on the Shadow mapping article, but it is an implementation of shadow mapping on GPU hardware, not a separate technique; an alias of shadow mapping.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:03 UTC",
+   "why": "Trapezoidal shadow maps is a real named shadow technique."
+  }
+ ],
+ "Unbiased rendering": [
+  {
+   "first_why": "Category of renderers, not a specific technique.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Class of renderers, not a specific technique"
+  }
+ ],
  "Variance shadow maps": [
   {
    "outcome": "accepted",
@@ -110,6 +1123,64 @@
    "verdict": "accept",
    "when": "2026-12-22 05:54 UTC",
    "why": "Variance shadow maps is a named shadowing technique (Donnelly, Lauritzen)."
+  }
+ ],
+ "Vertex connection and merging": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "VCM is a real light transport algorithm."
+  }
+ ],
+ "Volume rendering": [
+  {
+   "first_why": "Volume rendering is a rendering technique, borderline for shading.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Named rendering and light-transport technique for volumes"
+  }
+ ],
+ "Voxel ambient occlusion": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "VXAO is a real ambient occlusion technique."
+  }
+ ],
+ "Ward model": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "Ward model is a real analytic anisotropic reflectance model."
+  }
+ ],
+ "Whitted ray tracing": [
+  {
+   "of": "ray tracing",
+   "outcome": "aliased to ray tracing",
+   "run": "precision check 7/10, second sample 4/4; flagged (stayed in the Inbox): Beer shadow maps (Not sure this exists as a named technique; the name seems to be from the model's memory with no source. Beer's law is used in deep shadow maps and volume shadows, but 'Beer shadow maps' is not an established name.); Henyey-Greenstein phase function (A phase function (a scattering model component) rather than a shading technique; it is a function/model component used within volumetric rendering. Borderline, but closer to a function than a technique.); Hardware shadow mapping (Listed on the Shadow mapping article, but it is an implementation of shadow mapping on GPU hardware, not a separate technique; an alias of shadow mapping.)",
+   "verdict": "alias",
+   "when": "2026-12-24 18:03 UTC",
+   "why": "Whitted-style is the classic ray tracing variant."
+  }
+ ],
+ "X-Toon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:25 UTC",
+   "why": "X-Toon is a real extended toon shading technique."
   }
  ]
 }

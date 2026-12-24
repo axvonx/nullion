@@ -1,0 +1,509 @@
+{
+ "cid": "unix-shell",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Modern hobby and startup-era shells published only on GitHub",
+   "why": "Distro shell sections list only packaged shells, and several of these snapshots are old or narrow, so recent Rust, Go and C projects never appear.",
+   "answers": [
+    {
+     "name": "Ion",
+     "aliases": [
+      "ion shell",
+      "ion-shell"
+     ]
+    },
+    {
+     "name": "murex",
+     "aliases": [
+      "murex shell"
+     ]
+    },
+    {
+     "name": "brush",
+     "aliases": [
+      "brush shell",
+      "Bo(u)rn(e) RUsty SHell"
+     ]
+    },
+    {
+     "name": "cicada",
+     "aliases": [
+      "cicada shell"
+     ]
+    },
+    {
+     "name": "Hilbish",
+     "aliases": [
+      "hilbish shell"
+     ]
+    },
+    {
+     "name": "Next Generation Shell",
+     "aliases": [
+      "NGS"
+     ]
+    },
+    {
+     "name": "mrsh",
+     "aliases": []
+    },
+    {
+     "name": "Crush",
+     "aliases": [
+      "crush shell"
+     ]
+    },
+    {
+     "name": "gsh",
+     "aliases": [
+      "generative shell"
+     ]
+    },
+    {
+     "name": "nsh",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+     "path": "",
+     "why": "curated list of alternative shells"
+    },
+    {
+     "kind": "github",
+     "ref": "alebcay/awesome-shell",
+     "path": "README.md",
+     "why": "has a shells section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/unix-shell",
+     "path": "",
+     "why": "repos tagged as Unix shells"
+    }
+   ]
+  },
+  {
+   "kind": "Historical Unix shells from the 1970s and 1980s",
+   "why": "Package repositories list only software that is installable today, and FreeBSD and Linux trees do not carry early AT&T shells.",
+   "answers": [
+    {
+     "name": "Thompson shell",
+     "aliases": [
+      "V6 shell",
+      "sh v1",
+      "osh"
+     ]
+    },
+    {
+     "name": "Mashey shell",
+     "aliases": [
+      "PWB shell",
+      "Programmer's Workbench shell"
+     ]
+    },
+    {
+     "name": "Bourne shell",
+     "aliases": [
+      "V7 shell",
+      "Version 7 sh"
+     ]
+    },
+    {
+     "name": "jsh",
+     "aliases": [
+      "job control shell"
+     ]
+    },
+    {
+     "name": "ksh86",
+     "aliases": [
+      "ksh-86"
+     ]
+    },
+    {
+     "name": "ksh88",
+     "aliases": [
+      "ksh-88",
+      "KornShell 88"
+     ]
+    },
+    {
+     "name": "Heirloom Bourne shell",
+     "aliases": [
+      "heirloom-sh",
+      "Heirloom sh"
+     ]
+    },
+    {
+     "name": "etsh",
+     "aliases": [
+      "enhanced Thompson shell",
+      "v6shell"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.in-ulm.de/~mascheck/bourne/",
+     "path": "",
+     "why": "history of Bourne shell versions"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Unix shells",
+     "path": "",
+     "why": "includes historical shells"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Unix_shell",
+     "path": "",
+     "why": "history section by shell family"
+    }
+   ]
+  },
+  {
+   "kind": "Shells built on or inside another programming language",
+   "why": "They ship through language package managers, editors or source repos, so distro shell sections file them elsewhere or omit them.",
+   "answers": [
+    {
+     "name": "Eshell",
+     "aliases": [
+      "Emacs shell"
+     ]
+    },
+    {
+     "name": "scsh",
+     "aliases": [
+      "Scheme shell"
+     ]
+    },
+    {
+     "name": "Rash",
+     "aliases": [
+      "Racket shell",
+      "rash shell"
+     ]
+    },
+    {
+     "name": "closh",
+     "aliases": [
+      "Clojure shell"
+     ]
+    },
+    {
+     "name": "Perl Shell",
+     "aliases": [
+      "psh"
+     ]
+    },
+    {
+     "name": "Zoidberg",
+     "aliases": [
+      "zoid"
+     ]
+    },
+    {
+     "name": "marcel",
+     "aliases": [
+      "marcel shell"
+     ]
+    },
+    {
+     "name": "SHCL",
+     "aliases": [
+      "Shell Common Lisp"
+     ]
+    },
+    {
+     "name": "schemesh",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+     "path": "",
+     "why": "covers shells hosted in other languages"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Unix shells",
+     "path": "",
+     "why": "has articles on language-based shells"
+    }
+   ]
+  },
+  {
+   "kind": "Applet and rescue shells for embedded or minimal systems",
+   "why": "They live inside multi-call binaries or small OS trees, so package lists show only the parent package.",
+   "answers": [
+    {
+     "name": "hush",
+     "aliases": [
+      "BusyBox hush"
+     ]
+    },
+    {
+     "name": "lash",
+     "aliases": [
+      "BusyBox lash"
+     ]
+    },
+    {
+     "name": "msh",
+     "aliases": [
+      "BusyBox msh",
+      "Minix shell"
+     ]
+    },
+    {
+     "name": "toysh",
+     "aliases": [
+      "toybox sh",
+      "toybox shell"
+     ]
+    },
+    {
+     "name": "sash",
+     "aliases": [
+      "stand-alone shell"
+     ]
+    },
+    {
+     "name": "NuttShell",
+     "aliases": [
+      "NSH",
+      "NuttX shell"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mirror/busybox",
+     "path": "shell",
+     "why": "BusyBox shell applets"
+    },
+    {
+     "kind": "github",
+     "ref": "landley/toybox",
+     "path": "toys/pending",
+     "why": "holds toybox sh"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+     "path": "",
+     "why": "table of command shells"
+    }
+   ]
+  },
+  {
+   "kind": "Vendor and version-level Korn shell variants",
+   "why": "Repositories collapse these into one ksh package, and the commercial Unix and CDE builds were never in free package trees.",
+   "answers": [
+    {
+     "name": "ksh93",
+     "aliases": [
+      "ksh-93",
+      "KornShell 93"
+     ]
+    },
+    {
+     "name": "dtksh",
+     "aliases": [
+      "Desktop KornShell",
+      "CDE Desktop Korn shell"
+     ]
+    },
+    {
+     "name": "wksh",
+     "aliases": [
+      "Windowing KornShell"
+     ]
+    },
+    {
+     "name": "tksh",
+     "aliases": [
+      "Tk KornShell"
+     ]
+    },
+    {
+     "name": "ksh93u+m",
+     "aliases": [
+      "ksh 93u+m"
+     ]
+    },
+    {
+     "name": "ksh2020",
+     "aliases": [
+      "ksh 2020"
+     ]
+    },
+    {
+     "name": "MKS Korn shell",
+     "aliases": [
+      "MKS ksh"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/KornShell",
+     "path": "",
+     "why": "variants section"
+    },
+    {
+     "kind": "github",
+     "ref": "ksh93/ksh",
+     "path": "README.md",
+     "why": "ksh93u+m and its lineage"
+    },
+    {
+     "kind": "local",
+     "ref": "src/illumos-gate/usr/src/cmd",
+     "path": "",
+     "why": "commercial Unix lineage commands"
+    }
+   ]
+  },
+  {
+   "kind": "Research and experimental shells",
+   "why": "They were released with papers or as academic prototypes, which general package repositories rarely pick up.",
+   "answers": [
+    {
+     "name": "dgsh",
+     "aliases": [
+      "directed graph shell"
+     ]
+    },
+    {
+     "name": "Smoosh",
+     "aliases": [
+      "Symbolic Mechanized Observable Operational Shell"
+     ]
+    },
+    {
+     "name": "Shill",
+     "aliases": [
+      "Shill shell"
+     ]
+    },
+    {
+     "name": "es",
+     "aliases": [
+      "extensible shell"
+     ]
+    },
+    {
+     "name": "Adventure Shell",
+     "aliases": [
+      "advsh"
+     ]
+    },
+    {
+     "name": "oh",
+     "aliases": [
+      "oh shell"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+     "path": "",
+     "why": "includes research shells"
+    },
+    {
+     "kind": "github",
+     "ref": "dspinellis/dgsh",
+     "path": "README.md",
+     "why": "dgsh project and related work"
+    },
+    {
+     "kind": "github",
+     "ref": "mgree/smoosh",
+     "path": "README.md",
+     "why": "Smoosh project page"
+    }
+   ]
+  },
+  {
+   "kind": "Purpose-built restricted and audited shells",
+   "why": "Packagers file these under admin, security, mail or version control rather than shells.",
+   "answers": [
+    {
+     "name": "lshell",
+     "aliases": [
+      "limited shell"
+     ]
+    },
+    {
+     "name": "git-shell",
+     "aliases": [
+      "git shell"
+     ]
+    },
+    {
+     "name": "GNU Rush",
+     "aliases": [
+      "rush",
+      "Restricted User Shell"
+     ]
+    },
+    {
+     "name": "smrsh",
+     "aliases": [
+      "sendmail restricted shell"
+     ]
+    },
+    {
+     "name": "rssh",
+     "aliases": [
+      "restricted secure shell"
+     ]
+    },
+    {
+     "name": "scponly",
+     "aliases": []
+    },
+    {
+     "name": "sudosh",
+     "aliases": [
+      "sudosh2"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Restricted_shell",
+     "path": "",
+     "why": "discusses restricted shells"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.gnu.org/software/rush/",
+     "path": "",
+     "why": "GNU Rush project page"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/man-pages-names.txt",
+     "path": "",
+     "why": "may list these as manual pages"
+    }
+   ]
+  }
+ ]
+}

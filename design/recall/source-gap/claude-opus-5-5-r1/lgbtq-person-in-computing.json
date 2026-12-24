@@ -1,0 +1,229 @@
+{
+ "cid": "lgbtq-person-in-computing",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Tech founders, executives and investors",
+   "why": "A list built around computer scientists and engineers misses people notable for building or running tech companies rather than for technical work.",
+   "answers": [
+    {
+     "name": "Peter Thiel",
+     "aliases": []
+    },
+    {
+     "name": "Chris Hughes",
+     "aliases": []
+    },
+    {
+     "name": "Sam Altman",
+     "aliases": []
+    },
+    {
+     "name": "Megan Smith",
+     "aliases": []
+    },
+    {
+     "name": "David Bohnett",
+     "aliases": []
+    },
+    {
+     "name": "Tim Gill",
+     "aliases": []
+    },
+    {
+     "name": "Arlan Hamilton",
+     "aliases": []
+    },
+    {
+     "name": "Joel Simkhai",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:LGBTQ businesspeople from the United States",
+     "path": "",
+     "why": "enumerates LGBTQ business figures, many in tech"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:LGBTQ businesspeople",
+     "path": "",
+     "why": "parent category covering non-US founders"
+    }
+   ]
+  },
+  {
+   "kind": "Video game developers and designers",
+   "why": "Game programming and design are usually filed under the games industry, not computing, so computing-focused lists skip them.",
+   "answers": [
+    {
+     "name": "Danielle Bunten Berry",
+     "aliases": [
+      "Dani Bunten",
+      "Dan Bunten"
+     ]
+    },
+    {
+     "name": "Rebecca Heineman",
+     "aliases": [
+      "Burger Becky",
+      "Bill Heineman"
+     ]
+    },
+    {
+     "name": "Anna Anthropy",
+     "aliases": []
+    },
+    {
+     "name": "Zoë Quinn",
+     "aliases": [
+      "Zoe Quinn"
+     ]
+    },
+    {
+     "name": "Maddy Thorson",
+     "aliases": [
+      "Matt Thorson"
+     ]
+    },
+    {
+     "name": "Merritt Kopas",
+     "aliases": []
+    },
+    {
+     "name": "Robert Yang",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:LGBTQ video game developers",
+     "path": "",
+     "why": "enumerates LGBTQ game developers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Transgender women",
+     "path": "",
+     "why": "covers trans game developers missing from the game category"
+    }
+   ]
+  },
+  {
+   "kind": "Open-source, Unix and internet-community developers",
+   "why": "These people are known through community projects and online culture rather than academic or corporate roles, so curated pioneer lists rarely include them.",
+   "answers": [
+    {
+     "name": "Audrey Tang",
+     "aliases": [
+      "Autrijus Tang",
+      "唐鳳"
+     ]
+    },
+    {
+     "name": "Sage Sharp",
+     "aliases": [
+      "Sarah Sharp"
+     ]
+    },
+    {
+     "name": "Jon Hall",
+     "aliases": [
+      "maddog",
+      "Jon 'maddog' Hall"
+     ]
+    },
+    {
+     "name": "Mary Ann Horton",
+     "aliases": []
+    },
+    {
+     "name": "Coraline Ada Ehmke",
+     "aliases": [
+      "Coraline Ehmke"
+     ]
+    },
+    {
+     "name": "Christine Lemmer-Webber",
+     "aliases": [
+      "Christine Webber"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Free software programmers",
+     "path": "",
+     "why": "enumerates FOSS developers to intersect with LGBTQ categories"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_transgender_people",
+     "path": "",
+     "why": "lists many trans open-source figures"
+    }
+   ]
+  },
+  {
+   "kind": "Lesser-known researchers, early programmers and trans engineer-entrepreneurs",
+   "why": "Short headline lists favour famous names such as Turing and Conway, and skip mid-century programmers, PL theorists and engineers who are notable mainly outside computing headlines.",
+   "answers": [
+    {
+     "name": "Peter Landin",
+     "aliases": [
+      "Peter J. Landin"
+     ]
+    },
+    {
+     "name": "Ric Weiland",
+     "aliases": [
+      "Richard Weiland"
+     ]
+    },
+    {
+     "name": "Edith Windsor",
+     "aliases": [
+      "Edie Windsor"
+     ]
+    },
+    {
+     "name": "Vivienne Ming",
+     "aliases": []
+    },
+    {
+     "name": "Martine Rothblatt",
+     "aliases": []
+    },
+    {
+     "name": "Kate Craig-Wood",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:LGBTQ scientists",
+     "path": "",
+     "why": "enumerates LGBTQ scientists, including computing researchers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:LGBTQ engineers",
+     "path": "",
+     "why": "enumerates LGBTQ engineers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:LGBTQ mathematicians",
+     "path": "",
+     "why": "covers theorists such as Landin"
+    }
+   ]
+  }
+ ]
+}

@@ -12,6 +12,7 @@ id: bug · domain: languages-tools · status: approved
 - Syntax error | Parse error (auto)
 - Logic error | logic bug (auto)
 - Typo | typographical error (auto)
+- Infinite recursion (auto)
 
 ## Works on my machine
 - heisenbug
@@ -54,7 +55,13 @@ id: bug · domain: languages-tools · status: approved
 - wild pointer (auto)
 - Server-side request forgery | SSRF | XSPA (auto)
 - Dangling else (auto)
-- Fall-through bug (auto)
+- Fall-through bug | implicit fallthrough (auto)
+- Signed integer overflow (auto)
+- Runtime error (auto)
+- Alloc-dealloc mismatch (auto)
+- Endianness bug (auto)
+- Reference count leak | refcount leak (auto)
+- Stale closure (auto)
 
 ## Memory leak
 - use-after-free | uaf
@@ -68,11 +75,12 @@ id: bug · domain: languages-tools · status: approved
 - Insecure direct object reference | IDOR | CWE-639 (auto)
 - bit flip | cosmic ray | cosmic ray bit flip (auto)
 - Stack underflow (auto)
-- Aging-related bug (auto)
+- Aging-related bug | software aging (auto)
 - Integer truncation (auto)
 - Invalid free (auto)
 - Reference counting bug (auto)
 - Unreachable code (auto)
+- Dirty read (auto)
 
 ## Race condition
 - TOCTOU | time-of-check to time-of-use
@@ -116,6 +124,7 @@ id: bug · domain: languages-tools · status: approved
 - Starvation (auto)
 - use-after-return (auto)
 - use-after-scope (auto)
+- Misaligned access | unaligned access (auto)
 
 ## Heisenbug
 - Mandelbug
@@ -170,8 +179,23 @@ id: bug · domain: languages-tools · status: approved
 - Year 2100 problem (auto)
 - Lock convoy (auto)
 - Memory ordering bug (auto)
-- Sleeping in atomic context (auto)
+- Sleeping in atomic context | Sleep in atomic context (auto)
 - Stack clash (auto)
+- Missing memory barrier | missing memory fence (auto)
+- Operator precedence error (auto)
+- Y2K22 (auto)
+- Double encoding (auto)
+- Goroutine leak (auto)
+- Stuck-at fault (auto)
+- Year 2036 problem (auto)
+- Cache stampede | dogpile effect (auto)
+- Leap second bug (auto)
+- Lock inversion (auto)
+- Soft error (auto)
+- Static initialization order fiasco | SIOF (auto)
+- Strict aliasing violation (auto)
+- Write hole (auto)
+- Write skew (auto)
 
 ## Bit Flip
 - moth | the moth
@@ -180,3 +204,20 @@ id: bug · domain: languages-tools · status: approved
 ## Inbox
 - Copy-paste bug (suggested: npe)
 - Lock order inversion (suggested: race)
+- Clipping (suggested: npe)
+- core leak (suggested: leak)
+- Desync (suggested: race)
+- memory smash (suggested: leak)
+- Metastability (suggested: heisenbug)
+- Misaligned pointer (suggested: leak)
+- Missing break statement (suggested: off-by-one)
+- Missing unlock (suggested: leak)
+- obi-wan error (suggested: leak)
+- Overrun screw (suggested: race)
+- Phantom read (suggested: race)
+- Precedence lossage (suggested: race)
+- Rowhammer (suggested: race)
+- secondary damage (suggested: heisenbug)
+- Split brain (suggested: leak)
+- Stack exhaustion (suggested: leak)
+- truncation error (suggested: npe)

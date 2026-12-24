@@ -1,0 +1,422 @@
+{
+ "cid": "debugger",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "scripting-language runtime debuggers (Python, Ruby, PHP, Node packages)",
+   "why": "Distro debugger categories and the wiki category list only a few of these; language package managers such as PyPI, RubyGems and npm, where most of them live, are not harvested.",
+   "answers": [
+    {
+     "name": "ipdb",
+     "aliases": []
+    },
+    {
+     "name": "pudb",
+     "aliases": [
+      "PuDB"
+     ]
+    },
+    {
+     "name": "pdb++",
+     "aliases": [
+      "pdbpp"
+     ]
+    },
+    {
+     "name": "debugpy",
+     "aliases": []
+    },
+    {
+     "name": "byebug",
+     "aliases": []
+    },
+    {
+     "name": "pry-byebug",
+     "aliases": []
+    },
+    {
+     "name": "Zend Debugger",
+     "aliases": []
+    },
+    {
+     "name": "node-inspector",
+     "aliases": [
+      "Node Inspector"
+     ]
+    },
+    {
+     "name": "ndb",
+     "aliases": []
+    },
+    {
+     "name": "wdb",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "vinta/awesome-python",
+     "path": "README.md",
+     "why": "Debugging tools section"
+    },
+    {
+     "kind": "github",
+     "ref": "markets/awesome-ruby",
+     "path": "README.md",
+     "why": "Debugging tools section"
+    },
+    {
+     "kind": "github",
+     "ref": "sindresorhus/awesome-nodejs",
+     "path": "readme.md",
+     "why": "Debugging / profiling section"
+    }
+   ]
+  },
+  {
+   "kind": "reverse-engineering debuggers and gdb extensions",
+   "why": "Security-community tools are mostly Windows freeware or GitHub-only projects that distro repos and kernel or compiler trees do not package or mention.",
+   "answers": [
+    {
+     "name": "edb",
+     "aliases": [
+      "edb-debugger",
+      "Evan's Debugger"
+     ]
+    },
+    {
+     "name": "HyperDbg",
+     "aliases": []
+    },
+    {
+     "name": "Cheat Engine",
+     "aliases": []
+    },
+    {
+     "name": "radare2",
+     "aliases": [
+      "r2"
+     ]
+    },
+    {
+     "name": "Syser",
+     "aliases": [
+      "Syser Debugger"
+     ]
+    },
+    {
+     "name": "WinAppDbg",
+     "aliases": []
+    },
+    {
+     "name": "PyDbg",
+     "aliases": []
+    },
+    {
+     "name": "pwndbg",
+     "aliases": []
+    },
+    {
+     "name": "GEF",
+     "aliases": [
+      "gdb-gef"
+     ]
+    },
+    {
+     "name": "PEDA",
+     "aliases": [
+      "gdb-peda"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "wtsxDev/reverse-engineering",
+     "path": "README.md",
+     "why": "Debuggers section"
+    }
+   ]
+  },
+  {
+   "kind": "embedded and JTAG on-chip debugger software",
+   "why": "Vendor and probe tools are often proprietary or Windows-hosted, so general distro categories and OS source trees rarely list them.",
+   "answers": [
+    {
+     "name": "OpenOCD",
+     "aliases": [
+      "Open On-Chip Debugger"
+     ]
+    },
+    {
+     "name": "pyOCD",
+     "aliases": []
+    },
+    {
+     "name": "probe-rs",
+     "aliases": []
+    },
+    {
+     "name": "Ozone",
+     "aliases": [
+      "SEGGER Ozone"
+     ]
+    },
+    {
+     "name": "C-SPY",
+     "aliases": [
+      "IAR C-SPY"
+     ]
+    },
+    {
+     "name": "Black Magic Probe",
+     "aliases": [
+      "BMP"
+     ]
+    },
+    {
+     "name": "J-Link GDB Server",
+     "aliases": [
+      "JLinkGDBServer"
+     ]
+    },
+    {
+     "name": "Cortex-Debug",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "nhivp/Awesome-Embedded",
+     "path": "README.md",
+     "why": "debugging tools list"
+    },
+    {
+     "kind": "github",
+     "ref": "rust-embedded/awesome-embedded-rust",
+     "path": "README.md",
+     "why": "Tools section (probe-rs etc.)"
+    }
+   ]
+  },
+  {
+   "kind": "DOS and CP/M era debuggers",
+   "why": "They are discontinued commercial or OS-bundled tools that modern distro repos never carry and modern source trees never mention.",
+   "answers": [
+    {
+     "name": "DEBUG",
+     "aliases": [
+      "debug.com",
+      "debug.exe"
+     ]
+    },
+    {
+     "name": "SYMDEB",
+     "aliases": []
+    },
+    {
+     "name": "CodeView",
+     "aliases": []
+    },
+    {
+     "name": "Periscope",
+     "aliases": []
+    },
+    {
+     "name": "AFD",
+     "aliases": [
+      "Advanced Fullscreen Debugger"
+     ]
+    },
+    {
+     "name": "SID",
+     "aliases": [
+      "Symbolic Instruction Debugger"
+     ]
+    },
+    {
+     "name": "ZSID",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "historical tool entries"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/jargon",
+     "path": "",
+     "why": "hacker-era tool names"
+    }
+   ]
+  },
+  {
+   "kind": "minicomputer and vendor-Unix debuggers (DEC, HP, early Unix)",
+   "why": "These pre-Linux and proprietary-Unix tools survive only in historical references, not in packaged software or current source trees.",
+   "answers": [
+    {
+     "name": "DDT",
+     "aliases": [
+      "Dynamic Debugging Technique"
+     ]
+    },
+    {
+     "name": "ODT",
+     "aliases": [
+      "Octal Debugging Technique"
+     ]
+    },
+    {
+     "name": "RAID",
+     "aliases": []
+    },
+    {
+     "name": "FLIT",
+     "aliases": []
+    },
+    {
+     "name": "sdb",
+     "aliases": []
+    },
+    {
+     "name": "adb",
+     "aliases": []
+    },
+    {
+     "name": "xdb",
+     "aliases": []
+    },
+    {
+     "name": "Ladebug",
+     "aliases": []
+    },
+    {
+     "name": "OpenVMS Debugger",
+     "aliases": [
+      "VMS Debugger"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "entries for ddt, adb, sdb, odt"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/jargon",
+     "path": "",
+     "why": "DDT and PDP-era tool entries"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Dynamic_debugging_technique",
+     "path": "",
+     "why": "lists the DDT family"
+    }
+   ]
+  },
+  {
+   "kind": "IBM mainframe debuggers",
+   "why": "z/OS commercial tools fall outside every Linux, BSD or Windows source and distro repo that was harvested.",
+   "answers": [
+    {
+     "name": "z/OS Debugger",
+     "aliases": [
+      "IBM Debug Tool",
+      "Debug Tool"
+     ]
+    },
+    {
+     "name": "Xpediter",
+     "aliases": [
+      "Compuware Xpediter"
+     ]
+    },
+    {
+     "name": "CA InterTest",
+     "aliases": [
+      "InterTest"
+     ]
+    },
+    {
+     "name": "TSO TEST",
+     "aliases": []
+    },
+    {
+     "name": "IBM Debug for z/OS",
+     "aliases": []
+    },
+    {
+     "name": "Topaz for Program Analysis",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:IBM mainframe software",
+     "path": "",
+     "why": "mainframe tool articles"
+    }
+   ]
+  },
+  {
+   "kind": ".NET managed-code debuggers",
+   "why": "The .NET ecosystem is shipped through NuGet, GitHub releases and the Windows SDK rather than Linux distro debugger categories.",
+   "answers": [
+    {
+     "name": "dnSpy",
+     "aliases": [
+      "dnSpyEx"
+     ]
+    },
+    {
+     "name": "MDbg",
+     "aliases": []
+    },
+    {
+     "name": "Cordbg",
+     "aliases": []
+    },
+    {
+     "name": "netcoredbg",
+     "aliases": []
+    },
+    {
+     "name": "SOS",
+     "aliases": [
+      "SOS debugging extension"
+     ]
+    },
+    {
+     "name": "SOSEX",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "quozd/awesome-dotnet",
+     "path": "README.md",
+     "why": "Debugging section"
+    },
+    {
+     "kind": "github",
+     "ref": "dotnet/diagnostics",
+     "path": "documentation",
+     "why": "SOS and dotnet debugging docs"
+    }
+   ]
+  }
+ ]
+}

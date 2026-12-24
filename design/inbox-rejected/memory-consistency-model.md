@@ -39,3 +39,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Quiescent consistency (suggested: heisenbug) — Concurrent-object correctness condition, not a memory ordering model.
 - Regular register (suggested: heisenbug) — Lamport register semantics level, not a memory consistency model.
 - x86-CC (suggested: heisenbug) — x86-CC is not an established model name; x86-TSO is the real one.
+
+## 2026-12-22
+
+- PTSO (suggested: heisenbug) — Persistency model for NVM ordering; its consistency part is plain x86-TSO.

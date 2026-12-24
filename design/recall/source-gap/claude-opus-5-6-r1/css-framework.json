@@ -1,0 +1,610 @@
+{
+ "cid": "css-framework",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Corporate design-system CSS",
+   "why": "Companies ship these through npm and their own documentation sites, so cdnjs rarely carries them and the Wikipedia category has few articles on them.",
+   "answers": [
+    {
+     "name": "Salesforce Lightning Design System",
+     "aliases": [
+      "SLDS",
+      "Lightning Design System"
+     ]
+    },
+    {
+     "name": "PatternFly",
+     "aliases": [
+      "Red Hat PatternFly"
+     ]
+    },
+    {
+     "name": "Vanilla Framework",
+     "aliases": [
+      "Canonical Vanilla",
+      "Vanilla"
+     ]
+    },
+    {
+     "name": "Stacks",
+     "aliases": [
+      "Stack Overflow Stacks",
+      "Stacks CSS"
+     ]
+    },
+    {
+     "name": "Fabric Core",
+     "aliases": [
+      "Office UI Fabric",
+      "Office UI Fabric Core"
+     ]
+    },
+    {
+     "name": "Clarity Design System",
+     "aliases": [
+      "Clarity",
+      "Clarity UI",
+      "VMware Clarity"
+     ]
+    },
+    {
+     "name": "Mozilla Protocol",
+     "aliases": [
+      "Protocol",
+      "Protocol Design System"
+     ]
+    },
+    {
+     "name": "Solid",
+     "aliases": [
+      "BuzzFeed Solid",
+      "Solid CSS"
+     ]
+    },
+    {
+     "name": "AUI",
+     "aliases": [
+      "Atlassian User Interface",
+      "Atlassian AUI"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "alexpate/awesome-design-systems",
+     "path": "README.md",
+     "why": "large list of company design systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://component.gallery/design-systems/",
+     "path": "",
+     "why": "index of design systems by organisation"
+    }
+   ]
+  },
+  {
+   "kind": "Tailwind-based component kits",
+   "why": "They are recent plugins and copy-in kits installed from npm on top of Tailwind, not standalone CDN libraries or Wikipedia subjects.",
+   "answers": [
+    {
+     "name": "daisyUI",
+     "aliases": [
+      "daisy ui",
+      "daisy"
+     ]
+    },
+    {
+     "name": "Flowbite",
+     "aliases": [
+      "Flowbite CSS"
+     ]
+    },
+    {
+     "name": "Preline UI",
+     "aliases": [
+      "Preline"
+     ]
+    },
+    {
+     "name": "FlyonUI",
+     "aliases": [
+      "Flyon UI",
+      "Flyon"
+     ]
+    },
+    {
+     "name": "Franken UI",
+     "aliases": [
+      "Franken-UI"
+     ]
+    },
+    {
+     "name": "Basecoat",
+     "aliases": [
+      "Basecoat UI",
+      "Basecoat CSS"
+     ]
+    },
+    {
+     "name": "HyperUI",
+     "aliases": [
+      "Hyper UI"
+     ]
+    },
+    {
+     "name": "Meraki UI",
+     "aliases": [
+      "Meraki"
+     ]
+    },
+    {
+     "name": "Tailwind Elements",
+     "aliases": [
+      "TW Elements"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "aniftyco/awesome-tailwindcss",
+     "path": "README.md",
+     "why": "lists Tailwind UI kits and plugins"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/tailwindcss-plugin",
+     "path": "",
+     "why": "repositories tagged as Tailwind plugins"
+    }
+   ]
+  },
+  {
+   "kind": "Pre-CDN grids and frameworks (about 2006-2012)",
+   "why": "They were distributed as zip downloads from project sites and mostly faded before cdnjs grew, and few have Wikipedia articles.",
+   "answers": [
+    {
+     "name": "Blueprint CSS",
+     "aliases": [
+      "Blueprint"
+     ]
+    },
+    {
+     "name": "960 Grid System",
+     "aliases": [
+      "960.gs",
+      "960 grid",
+      "960gs"
+     ]
+    },
+    {
+     "name": "YAML",
+     "aliases": [
+      "Yet Another Multicolumn Layout",
+      "YAML CSS Framework"
+     ]
+    },
+    {
+     "name": "BlueTrip",
+     "aliases": [
+      "BlueTrip CSS"
+     ]
+    },
+    {
+     "name": "Less Framework",
+     "aliases": [
+      "Less Framework 4"
+     ]
+    },
+    {
+     "name": "320 and Up",
+     "aliases": [
+      "320andup"
+     ]
+    },
+    {
+     "name": "Golden Grid System",
+     "aliases": [
+      "GGS"
+     ]
+    },
+    {
+     "name": "1140 CSS Grid",
+     "aliases": [
+      "1140 Grid",
+      "cssgrid.net"
+     ]
+    },
+    {
+     "name": "Emastic",
+     "aliases": [
+      "Emastic CSS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/CSS_framework",
+     "path": "",
+     "why": "article naming notable and older frameworks"
+    },
+    {
+     "kind": "github",
+     "ref": "usablica/front-end-frameworks",
+     "path": "README.md",
+     "why": "older comparison list of front-end frameworks"
+    }
+   ]
+  },
+  {
+   "kind": "Government and public-sector design systems",
+   "why": "They are published by state agencies for their own sites, so they are seldom on a public CDN or filed under CSS frameworks on Wikipedia.",
+   "answers": [
+    {
+     "name": "USWDS",
+     "aliases": [
+      "U.S. Web Design System",
+      "US Web Design System",
+      "United States Web Design System"
+     ]
+    },
+    {
+     "name": "GOV.UK Frontend",
+     "aliases": [
+      "GOV.UK Design System",
+      "govuk-frontend"
+     ]
+    },
+    {
+     "name": "NHS.UK frontend",
+     "aliases": [
+      "NHS design system",
+      "nhsuk-frontend"
+     ]
+    },
+    {
+     "name": "Bootstrap Italia",
+     "aliases": [
+      "bootstrap-italia"
+     ]
+    },
+    {
+     "name": "DSFR",
+     "aliases": [
+      "Système de Design de l'État",
+      "French State Design System"
+     ]
+    },
+    {
+     "name": "WET-BOEW",
+     "aliases": [
+      "Web Experience Toolkit",
+      "WET"
+     ]
+    },
+    {
+     "name": "GOV.UK Elements",
+     "aliases": [
+      "govuk-elements"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "alexpate/awesome-design-systems",
+     "path": "README.md",
+     "why": "includes government systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://component.gallery/design-systems/",
+     "path": "",
+     "why": "includes public-sector systems"
+    }
+   ]
+  },
+  {
+   "kind": "Retro and novelty-look frameworks",
+   "why": "They are hobby projects served from npm or unpkg, too small for Wikipedia and mostly never submitted to cdnjs.",
+   "answers": [
+    {
+     "name": "NES.css",
+     "aliases": [
+      "NES CSS"
+     ]
+    },
+    {
+     "name": "98.css",
+     "aliases": [
+      "98 CSS",
+      "Windows 98 CSS"
+     ]
+    },
+    {
+     "name": "XP.css",
+     "aliases": [
+      "XP CSS",
+      "Windows XP CSS"
+     ]
+    },
+    {
+     "name": "7.css",
+     "aliases": [
+      "7 CSS",
+      "Windows 7 CSS"
+     ]
+    },
+    {
+     "name": "system.css",
+     "aliases": [
+      "System CSS"
+     ]
+    },
+    {
+     "name": "PaperCSS",
+     "aliases": [
+      "Paper CSS"
+     ]
+    },
+    {
+     "name": "TuiCss",
+     "aliases": [
+      "TUI CSS"
+     ]
+    },
+    {
+     "name": "Terminal.css",
+     "aliases": [
+      "Terminal CSS"
+     ]
+    },
+    {
+     "name": "BOOTSTRA.386",
+     "aliases": [
+      "Bootstra386",
+      "Bootstrap 386"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "troxler/awesome-css-frameworks",
+     "path": "readme.md",
+     "why": "has a section for specialised frameworks"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/css-framework",
+     "path": "",
+     "why": "repositories tagged css-framework"
+    }
+   ]
+  },
+  {
+   "kind": "Classless and drop-in stylesheets",
+   "why": "Many are single-file personal projects linked straight from GitHub or npm, so a CDN directory lists only some of them.",
+   "answers": [
+    {
+     "name": "Simple.css",
+     "aliases": [
+      "Simple CSS"
+     ]
+    },
+    {
+     "name": "new.css",
+     "aliases": [
+      "New CSS"
+     ]
+    },
+    {
+     "name": "awsm.css",
+     "aliases": [
+      "awsm"
+     ]
+    },
+    {
+     "name": "LaTeX.css",
+     "aliases": [
+      "LaTeX CSS"
+     ]
+    },
+    {
+     "name": "Bamboo CSS",
+     "aliases": [
+      "Bamboo",
+      "bamboo.css"
+     ]
+    },
+    {
+     "name": "holiday.css",
+     "aliases": [
+      "Holiday CSS"
+     ]
+    },
+    {
+     "name": "missing.css",
+     "aliases": [
+      "Missing CSS"
+     ]
+    },
+    {
+     "name": "Marx",
+     "aliases": [
+      "Marx CSS"
+     ]
+    },
+    {
+     "name": "Tufte CSS",
+     "aliases": [
+      "tufte.css"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "dbohdan/classless-css",
+     "path": "README.md",
+     "why": "dedicated list of classless stylesheets"
+    },
+    {
+     "kind": "github",
+     "ref": "dohliam/dropin-minimal-css",
+     "path": "README.md",
+     "why": "switcher listing drop-in minimal frameworks"
+    },
+    {
+     "kind": "github",
+     "ref": "troxler/awesome-css-frameworks",
+     "path": "readme.md",
+     "why": "has a class-less section"
+    }
+   ]
+  },
+  {
+   "kind": "Sass-distributed grids and toolkits",
+   "why": "They ship as Ruby gems or npm source to be compiled, with little or no prebuilt CSS for a CDN to host.",
+   "answers": [
+    {
+     "name": "Susy",
+     "aliases": [
+      "Susy grid"
+     ]
+    },
+    {
+     "name": "Bourbon Neat",
+     "aliases": [
+      "Neat"
+     ]
+    },
+    {
+     "name": "Compass",
+     "aliases": [
+      "Compass CSS"
+     ]
+    },
+    {
+     "name": "inuitcss",
+     "aliases": [
+      "inuit.css",
+      "inuit css"
+     ]
+    },
+    {
+     "name": "Jeet",
+     "aliases": [
+      "Jeet Grid System",
+      "Jeet grid"
+     ]
+    },
+    {
+     "name": "Singularity",
+     "aliases": [
+      "SingularityGS",
+      "Singularity Grid System"
+     ]
+    },
+    {
+     "name": "Zen Grids",
+     "aliases": [
+      "zen-grids"
+     ]
+    },
+    {
+     "name": "Gumby",
+     "aliases": [
+      "Gumby Framework"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Famolus/awesome-sass",
+     "path": "README.md",
+     "why": "lists Sass frameworks and grid systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/grid-system",
+     "path": "",
+     "why": "repositories tagged grid-system"
+    }
+   ]
+  },
+  {
+   "kind": "On-demand atomic and utility engines",
+   "why": "They generate CSS at build time or at runtime from npm packages, so there is often no fixed stylesheet for cdnjs to list.",
+   "answers": [
+    {
+     "name": "UnoCSS",
+     "aliases": [
+      "Uno CSS",
+      "Uno"
+     ]
+    },
+    {
+     "name": "Windi CSS",
+     "aliases": [
+      "WindiCSS",
+      "Windi"
+     ]
+    },
+    {
+     "name": "Twind",
+     "aliases": [
+      "twind.js"
+     ]
+    },
+    {
+     "name": "Master CSS",
+     "aliases": [
+      "MasterCSS"
+     ]
+    },
+    {
+     "name": "Atomizer",
+     "aliases": [
+      "ACSS",
+      "Atomic CSS",
+      "Yahoo Atomizer"
+     ]
+    },
+    {
+     "name": "Tailwind CSS",
+     "aliases": [
+      "Tailwind",
+      "TailwindCSS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/atomic-css",
+     "path": "",
+     "why": "repositories tagged atomic-css"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/utility-first",
+     "path": "",
+     "why": "repositories tagged utility-first"
+    },
+    {
+     "kind": "github",
+     "ref": "troxler/awesome-css-frameworks",
+     "path": "readme.md",
+     "why": "has a utility-first section"
+    }
+   ]
+  }
+ ]
+}

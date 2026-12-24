@@ -246,5 +246,157 @@
  "AF_QIPCRTR": {
   "score": 0.14,
   "confidence": 0.93
+ },
+ "AF_BRIDGE": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "AF_RAW": {
+  "score": 1.15,
+  "confidence": 0.67
+ },
+ "AF_DATAKIT": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "AF_DIVERT": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "AF_ENCAP": {
+  "score": 0.34,
+  "confidence": 0.82
+ },
+ "AF_GOSIP": {
+  "score": 0.3,
+  "confidence": 0.85
+ },
+ "AF_IEEE80211": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "AF_INET_SDP": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "AF_POLICY": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "AF_PPP": {
+  "score": 0.27,
+  "confidence": 0.87
+ },
+ "AF_RIF": {
+  "score": 0.62,
+  "confidence": 0.71
+ },
+ "AF_TELEPHONY": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "AF_MPLS": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "AF_SECURITY": {
+  "score": 0.3,
+  "confidence": 0.84
+ },
+ "AF_COIP": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "AF_SIP": {
+  "score": 0.62,
+  "confidence": 0.71
+ },
+ "AF_TRUSTED": {
+  "score": 0.32,
+  "confidence": 0.88
+ },
+ "AF_12844": {
+  "score": 0.62,
+  "confidence": 0.72
+ },
+ "AF_802": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "AF_BAN": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "AF_CLUSTER": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "AF_CNT": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "AF_ICLFXBM": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "AF_INET6_SDP": {
+  "score": 0.16,
+  "confidence": 0.92
+ },
+ "AF_INET_OFFLOAD": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "AF_INTF": {
+  "score": 0.85,
+  "confidence": 0.58
+ },
+ "AF_MULTIPATH": {
+  "score": 0.27,
+  "confidence": 0.87
+ },
+ "AF_NBS": {
+  "score": 0.22,
+  "confidence": 0.89
+ },
+ "AF_NCA": {
+  "score": 0.5,
+  "confidence": 0.75
+ },
+ "AF_NDD": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "AF_NETDES": {
+  "score": 0.67,
+  "confidence": 0.67
+ },
+ "AF_NIT": {
+  "score": 0.21,
+  "confidence": 0.92
+ },
+ "AF_OROUTE": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "AF_OSINET": {
+  "score": 0.65,
+  "confidence": 0.7
+ },
+ "AF_SCLUSTER": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "AF_SLOW": {
+  "score": 0.41,
+  "confidence": 0.78
+ },
+ "AF_TCNPROCESS": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "AF_TRILL": {
+  "score": 0.34,
+  "confidence": 0.86
  }
 }

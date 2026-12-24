@@ -98,3 +98,30 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-22
 
 - Sholes and Glidden (suggested: leak) — Typewriter model, not a layout name; keyboard models are out of scope
+
+## 2026-12-23
+
+- Plover steno layout (suggested: race) — Steno is a chorded system, not a named key arrangement; Plover is software.
+- Thumb-Key (suggested: race) — Thumb-Key is a mobile keyboard app, not a layout name
+- 101/102 key layout (suggested: npe) — Describes physical key count, not a named arrangement.
+- Baybayin (suggested: race) — Script name, not a layout's own name
+- Brahmi (suggested: heisenbug) — Script name, not a layout's own name
+- Canadian Aboriginal syllabics (suggested: race) — Script name, not a layout's own name
+- Chinese National Standard (suggested: race) — Name of a standards series, not a layout name
+- DreymaR's Big Bag of Keyboard Tricks (suggested: heisenbug) — A collection of tricks and layouts, not a single layout.
+- English (suggested: npe) — Generic language name, not a layout.
+- Inuktitut (suggested: leak) — Language name, not a layout name
+- LetterWise (suggested: race) — LetterWise is a predictive text input method, not a layout.
+- Livonian (suggested: race) — Language name, not a layout name
+- Sucheng (suggested: leak) — Chinese input method, out of scope
+- Telephone keypad letter mapping (suggested: race) — Telephone keypad mapping is not a keyboard layout name.
+- VIQR (suggested: race) — VIQR is an encoding/input convention, not a layout.
+- bialphabetic (suggested: heisenbug) — Bialphabetic is a descriptive term, not a layout name.
+- Commodity (suggested: race) — Wikipedia namesake, not a keyboard layout
+- Grapheme (suggested: race) — Linguistics term harvested from article text, not a layout name
+- hexagon (suggested: heisenbug) — Key or grid shape word from article text, not a layout
+- Hook (suggested: race) — Generic word from article text, not a layout
+- phoneme (suggested: heisenbug) — Phoneme is a linguistics term, not a layout.
+- Phonetic (suggested: race) — Generic layout type, not one named layout
+- Phonetic keyboard layout (suggested: race) — Generic class of transliteration-based layouts, not a single layout
+- pinyin (suggested: leak) — Pinyin is a conversion input method, explicitly out of scope.

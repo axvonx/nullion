@@ -1,4 +1,31 @@
 {
+ "ata_sff": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "ata_sff workqueue rescuer thread shows in ps"
+  }
+ ],
+ "bcache_allocator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "bcache allocator kthread, real"
+  }
+ ],
+ "bcache_gc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "bcache garbage collection kthread, real"
+  }
+ ],
  "bdi-default": [
   {
    "outcome": "accepted",
@@ -20,6 +47,60 @@
    "why": "CD-ROM driver or workqueue user, not a named kernel thread."
   }
  ],
+ "cifsd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "CIFS client cifsd kernel thread, real"
+  }
+ ],
+ "dmcrypt_write": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "dm-crypt write thread dmcrypt_write, real"
+  }
+ ],
+ "edac-poller": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "EDAC polling workqueue thread, real"
+  }
+ ],
+ "f2fs_discard": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "f2fs discard kthread, real"
+  }
+ ],
+ "f2fs_gc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "f2fs garbage collection kthread, real"
+  }
+ ],
+ "hwlatd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "hwlat tracer kthread hwlatd, real"
+  }
+ ],
  "hwrng": [
   {
    "outcome": "accepted",
@@ -27,6 +108,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:36 UTC",
    "why": "hwrng is the hw_random kernel thread in ps output."
+  }
+ ],
+ "ipv6_addrconf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "IPv6 address configuration workqueue thread, real"
+  }
+ ],
+ "jffs2_gcd_mtd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "JFFS2 garbage collector thread, real"
   }
  ],
  "jfsSync": [
@@ -38,6 +137,33 @@
    "why": "jfsSync is a real JFS kernel thread (alongside jfsIO, jfsCommit)."
   }
  ],
+ "kacpi_hotplug": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "ACPI hotplug workqueue thread, real"
+  }
+ ],
+ "kacpi_notify": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "ACPI notify workqueue thread, real"
+  }
+ ],
+ "kaluad": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "SCSI ALUA device handler workqueue thread, real"
+  }
+ ],
  "kapmd": [
   {
    "outcome": "accepted",
@@ -45,6 +171,51 @@
    "verdict": "accept",
    "when": "2026-12-22 05:36 UTC",
    "why": "kapmd was the real APM BIOS kernel thread in 2.4/2.6."
+  }
+ ],
+ "kbnepd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Bluetooth BNEP kernel thread, real"
+  }
+ ],
+ "kflushd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Historic 2.2/2.4 buffer flush daemon, real"
+  }
+ ],
+ "khidpd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Bluetooth HIDP kernel thread, real"
+  }
+ ],
+ "khpsbpkt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "IEEE 1394 packet kernel thread, real"
+  }
+ ],
+ "khvcd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Hypervisor console kthread, real"
   }
  ],
  "kipmi": [
@@ -56,6 +227,15 @@
    "why": "kipmi is the IPMI system interface kernel thread (kipmi0)."
   }
  ],
+ "kirqd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Historic x86 IRQ balancing kernel thread, real"
+  }
+ ],
  "kmmpd": [
   {
    "outcome": "accepted",
@@ -65,6 +245,15 @@
    "why": "kmmpd is the ext4 multi-mount protection kernel thread."
   }
  ],
+ "kmpath_handlerd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Multipath handler workqueue thread, real"
+  }
+ ],
  "knodemgrd": [
   {
    "outcome": "accepted",
@@ -72,6 +261,42 @@
    "verdict": "accept",
    "when": "2026-12-22 05:36 UTC",
    "why": "knodemgrd is the real FireWire (ieee1394) node manager kernel thread."
+  }
+ ],
+ "kondemand": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "cpufreq ondemand governor workqueue thread, real"
+  }
+ ],
+ "kpktgend": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "pktgen per-CPU kernel thread, real"
+  }
+ ],
+ "krdsd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "RDS workqueue thread, real"
+  }
+ ],
+ "kreclaimd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Historic 2.4 page reclaim daemon, real"
   }
  ],
  "krfcommd": [
@@ -92,6 +317,24 @@
    "why": "kseriod was the real serio port kernel thread in 2.6."
   }
  ],
+ "kslowd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Slow-work kernel thread, historic, real"
+  }
+ ],
+ "ksnapd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Device-mapper snapshot workqueue thread, real"
+  }
+ ],
  "kstopmachine": [
   {
    "first_why": "kstopmachine was a 2.6 thread name, but later replaced by stop_machine/migration.",
@@ -104,6 +347,15 @@
    "why": "Historical 2.6 stop_machine kthread, created by kthread_create as \"kstopmachine\"."
   }
  ],
+ "kstrp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Stream parser workqueue thread, real"
+  }
+ ],
  "ktimersoftd": [
   {
    "outcome": "accepted",
@@ -111,6 +363,90 @@
    "verdict": "accept",
    "when": "2026-12-22 05:36 UTC",
    "why": "ktimersoftd is the PREEMPT_RT timer softirq kernel thread."
+  }
+ ],
+ "kvm-irqfd-cleanup": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "KVM irqfd cleanup workqueue thread, real"
+  }
+ ],
+ "kvm-nx-lpage-recovery": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "KVM NX huge page recovery kthread, real"
+  }
+ ],
+ "kvm-pit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "KVM PIT kernel thread, real"
+  }
+ ],
+ "mmcqd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "MMC block queue kernel thread, real"
+  }
+ ],
+ "napi": [
+  {
+   "first_why": "Threaded NAPI threads are napi/dev-N; family name ambiguous",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Threaded NAPI kthreads are named napi/<dev>-<id>; napi names the family"
+  }
+ ],
+ "nfsiod": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "NFS async I/O workqueue thread, real"
+  }
+ ],
+ "nvme-wq": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "NVMe workqueue thread, real"
+  }
+ ],
+ "pccardd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "PCMCIA card kernel thread, real"
+  }
+ ],
+ "psimon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "PSI monitor kernel thread, real"
   }
  ],
  "rcub": [
@@ -147,6 +483,81 @@
    "verdict": "accept",
    "when": "2026-12-22 05:36 UTC",
    "why": "scsi_eh is the SCSI error handler kernel thread (scsi_eh_N)."
+  }
+ ],
+ "sugov": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "schedutil governor kthread sugov, real"
+  }
+ ],
+ "sync_supers": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Historic sync_supers writeback kthread, real"
+  }
+ ],
+ "ubi_bgt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "UBI background thread, real"
+  }
+ ],
+ "usb-storage": [
+  {
+   "first_why": "Old usb-storage control thread; newer kernels use usb-stor-scan, so membership is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "usb_stor_control_thread is created by kthread with the name \"usb-storage\"; shows in ps"
+  }
+ ],
+ "vhost": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "vhost worker kthread (vhost-<pid>) appears in ps; vhost_task is in the source."
+  }
+ ],
+ "xen-balloon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "drivers/xen/balloon.c starts a kthread named xen-balloon."
+  }
+ ],
+ "xenbus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "xenbus_comms.c starts a kthread named xenbus."
+  }
+ ],
+ "xenwatch": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "xenbus starts a kthread named xenwatch, visible in ps."
   }
  ]
 }

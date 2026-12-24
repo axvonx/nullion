@@ -973,6 +973,27 @@
    "redirect": false,
    "to": null
   },
+  "BitMap Queue": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Burst-Oriented Response Enhancer": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "C-EDF": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "C-SCAN scheduling": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1045,6 +1066,13 @@
    "redirect": true,
    "to": "Completely fair queueing"
   },
+  "Cycle-conserving EDF": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "DPP": {
    "disambiguation": true,
    "fetched": "2026-12-21",
@@ -1059,9 +1087,32 @@
    "redirect": false,
    "to": null
   },
+  "EASY": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Easy"
+  },
   "EDF scheduling": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "EDF with virtual deadlines": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "EDF with zero laxity": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -1072,6 +1123,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Earliest deadline first scheduling"
+  },
+  "Earliest pseudo-deadline first": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Egalitarian processor sharing": {
    "disambiguation": false,
@@ -1103,12 +1161,33 @@
    "redirect": true,
    "to": "Elevator algorithm"
   },
+  "Extensible Argonne Scheduling System": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "FCFS scheduling": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "FPP": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "FPP"
+  },
+  "FSS": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "FSS"
   },
   "Fair Queueing": {
    "disambiguation": false,
@@ -1138,12 +1217,47 @@
    "redirect": true,
    "to": "Fixed-priority pre-emptive scheduling"
   },
+  "GR3": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GSS": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "GSS"
+  },
+  "Global fair lateness": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "In-flight batching": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Intel Cilk Plus": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Cilk"
+  },
+  "Iteration-level scheduling": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "LAS": {
    "disambiguation": true,
@@ -1158,6 +1272,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Longest-processing-time-first scheduling"
+  },
+  "Largest local remaining execution first": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Leaky bucket counter": {
    "disambiguation": false,
@@ -1201,6 +1322,13 @@
    "redirect": true,
    "to": "Max-min fairness"
   },
+  "Modified least laxity first": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Multi-level queueing": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1215,12 +1343,33 @@
    "redirect": true,
    "to": "N-Step-SCAN"
   },
+  "Omega scheduler": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "OpenCilk": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Cilk"
+  },
+  "PDF scheduling": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PIM": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "PIM"
   },
   "Proportional fair": {
    "disambiguation": false,
@@ -1283,6 +1432,13 @@
    "redirect": true,
    "to": "Top-nodes algorithm"
   },
+  "Real-Time Deferrable Server": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Round-robin schedule": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1317,6 +1473,13 @@
    "rcats": [],
    "redirect": false,
    "to": "SPN"
+  },
+  "SPTF": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "SRPT": {
    "disambiguation": false,
@@ -1353,6 +1516,20 @@
    "redirect": true,
    "to": "Shortest remaining time"
   },
+  "Simple EDF": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Simple Earliest Deadline First": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Sparrow scheduler": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1367,6 +1544,13 @@
    "redirect": true,
    "to": "Rate-monotonic scheduling"
   },
+  "TBS": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "TBS"
+  },
   "TDS": {
    "disambiguation": true,
    "fetched": "2026-12-21",
@@ -1374,12 +1558,40 @@
    "redirect": false,
    "to": "TDS"
   },
+  "TSS": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "TSS"
+  },
   "Task stealing": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Cilk"
+  },
+  "Time-triggered scheduler": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Tokio": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Tokio"
+  },
+  "VTC": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "VTC"
   },
   "Virtual scheduling algorithm": {
    "disambiguation": false,
@@ -1419,6 +1631,13 @@
   "Xen Credit2 scheduler": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "YARN Capacity Scheduler": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null

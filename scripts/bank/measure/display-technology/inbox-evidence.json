@@ -67,6 +67,34 @@
    "when": "2026-12-07"
   }
  ],
+ "Additron": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cathode-ray_tube",
+   "text": "Additron",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Additron tube": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Quantum_dot_display",
+   "text": "Additron tube",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Cathode-ray_tube",
+   "text": "Additron tube",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/OLED",
+   "text": "Additron tube",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Alternate Lighting of Surfaces": [
   {
    "source": "https://en.wikipedia.org/wiki/Alternate_lighting_of_surfaces",
@@ -142,6 +170,14 @@
    "when": "2026-12-21"
   }
  ],
+ "CRT (cathode ray tube)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cathode-ray_tube",
+   "text": "A cathode ray tube from a small television",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "CRT projector": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_display_technology",
@@ -198,6 +234,32 @@
    "text": "Computer-generated holography",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Quantum_dot_display",
+   "text": "Holographic display Computer-generated",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/OLED",
+   "text": "Holographic display Computer-generated",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CromaClear": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Cathode-ray_tube",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called NEC CromaClear, slot mask",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Diamond Vision": [
@@ -206,6 +268,20 @@
    "text": "Large-scale video walls",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Diamondtron": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Cathode-ray_tube",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Mitsubishi Diamondtron",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Digital Microshutter Display": [
@@ -240,6 +316,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Dual-cell LCD": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called dual layer LCD, dual-panel LCD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "E Ink": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Display_technology",
@@ -253,6 +337,106 @@
    "under": "Wikipedia Category:Display technology (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/E_Ink",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Carta",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ACeP, Advanced Color ePaper, Gallery 3",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Kaleido, Kaleido 3",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Pearl",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Spectra 6",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Triton",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Electronic_paper",
+   "text": "Electric paper",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/E_Ink",
+   "text": "Ink",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Eight-segment display": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Electronic_paper",
+   "text": "Eight-segment display",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Quantum_dot_display",
+   "text": "Eight-segment display",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Cathode-ray_tube",
+   "text": "Eight-segment display",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/OLED",
+   "text": "Eight-segment display",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/E_Ink",
+   "text": "Eight-segment display",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Electrofluidic display": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Electronic_paper",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Electroluminescence": [
@@ -350,6 +534,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Geer tube": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cathode-ray_tube",
+   "text": "Geer tube",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "HR3D": [
   {
    "source": "https://en.wikipedia.org/wiki/HR3D",
@@ -391,6 +583,38 @@
    "under": "Wikipedia Category:Display technology (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "IMOD (interferometric modulator display)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Electronic_paper",
+   "text": "MEMS display IMoD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Quantum_dot_display",
+   "text": "MEMS display IMoD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Cathode-ray_tube",
+   "text": "MEMS display IMoD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/OLED",
+   "text": "MEMS display IMoD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/E_Ink",
+   "text": "MEMS display IMoD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "IZ3D": [
@@ -470,6 +694,26 @@
    "when": "2026-12-07"
   }
  ],
+ "LTPO": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/OLED",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called LTPO OLED, low-temperature polycrystalline oxide",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/OLED",
+   "text": "LTPO",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Laser Phosphor Display": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_display_technology",
@@ -503,6 +747,14 @@
    "under": "Wikipedia Category:Display technology (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Laser beam scanning": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called LBS, MEMS laser scanning",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Laser projection": [
@@ -595,6 +847,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Lixie display": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Lixie, edge-lit display",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Low-temperature polycrystalline silicon": [
   {
    "source": "https://en.wikipedia.org/wiki/Low-temperature_polycrystalline_silicon",
@@ -640,6 +900,28 @@
    "when": "2026-12-07"
   }
  ],
+ "Memory LCD": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Electronic_paper",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MIP LCD, MIP display, Sharp Memory LCD, memory-in-pixel",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Micro-OLED": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called OLED-on-silicon, OLEDoS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "MicroTiles": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Display_technology",
@@ -653,6 +935,14 @@
    "under": "Wikipedia Category:Display technology (article titles)",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Mini-LED": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Quantum_dot_display",
+   "text": "LCD displays with mini LED backlighting",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Multi-primary color display": [
@@ -669,6 +959,66 @@
    "text": "Display technology",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "NanoCell": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called LG NanoCell, Nano Cell",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Neon lamp": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Quantum_dot_display",
+   "text": "Neon lamp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Cathode-ray_tube",
+   "text": "Neon lamp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/OLED",
+   "text": "Neon lamp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Nine-segment display": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Electronic_paper",
+   "text": "Nine-segment display",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Quantum_dot_display",
+   "text": "Nine-segment display",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Cathode-ray_tube",
+   "text": "Nine-segment display",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/OLED",
+   "text": "Nine-segment display",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/E_Ink",
+   "text": "Nine-segment display",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Nipkow disk": [
@@ -706,6 +1056,44 @@
    "under": "claude-haiku-5-5",
    "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/AMOLED",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Dynamic AMOLED 2X",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/OLED",
+   "text": "flexible organic light-emitting diodes",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called META OLED, micro lens array OLED",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called pOLED, plastic OLED",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "OLEDoS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called OLED on silicon, micro-OLED",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Organic light-emitting transistor": [
@@ -768,12 +1156,50 @@
    "when": "2026-12-07"
   }
  ],
+ "Pepper's ghost": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Pepper's ghost display",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Perovskite light-emitting diode": [
   {
    "source": "https://en.wikipedia.org/wiki/Perovskite_light-emitting_diode",
    "text": "Postulated lighting technology",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Persistence of vision display": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Persistence_of_vision_display",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called POV display, spinning LED display",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Photonic crystal display": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called P-Ink",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Plasmonic display": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Electronic_paper",
+   "text": "Plasmonic",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Polarized 3D system": [
@@ -790,6 +1216,46 @@
    "text": "QDLED",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Quantum_dot_display",
+   "text": "Quantum-dot-based LEDs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "QLED": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Samsung Neo QLED",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Cathode-ray_tube",
+   "text": "quantum dot LCDs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "QNED": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Quantum_dot_display",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called LG QNED",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Quantum_dot_display",
+   "text": "QNED",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Quantum dot": [
@@ -820,12 +1286,78 @@
    "when": "2026-12-07"
   }
  ],
+ "Quick Response Liquid Powder Display": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Electronic_paper",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called QR-LPD, liquid powder display",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "RealD 3D": [
   {
    "source": "https://en.wikipedia.org/wiki/RealD_3D",
    "text": "Digital stereoscopic 3D projection technology",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Rear-projection": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Quantum_dot_display",
+   "text": "Rear-projection",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Cathode-ray_tube",
+   "text": "Rear-projection",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/OLED",
+   "text": "Rear-projection",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Rear-projection display": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Electronic_paper",
+   "text": "Rear-projection display",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Quantum_dot_display",
+   "text": "Rear-projection display",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Cathode-ray_tube",
+   "text": "Rear-projection display",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/OLED",
+   "text": "Rear-projection display",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/E_Ink",
+   "text": "Rear-projection display",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Reflective LCD": [
@@ -842,6 +1374,26 @@
    "text": "retinal projection",
    "via": "authority-finds.py (display-technology.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "STN display": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Liquid-crystal_display",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called color super-twisted nematic, colour STN",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called film compensated STN, film super-twisted nematic, film-compensated STN",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "SXRD": [
@@ -866,6 +1418,20 @@
    "under": "claude-haiku-5-5",
    "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "SiPix": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Electronic_paper",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Microcup",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Sixteen-segment display": [
@@ -982,12 +1548,68 @@
    "when": "2026-12-07"
   }
  ],
+ "Talaria": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Video_projector",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GE Talaria, General Electric light valve",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Talaria projector": [
+  {
+   "source": "wiki:Talaria projector",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Talaria",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Cathode-ray_tube",
+   "text": "Talaria projector",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Tandem OLED": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/OLED",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called stacked OLED, two-stack OLED",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Telechrome": [
   {
    "source": "https://en.wikipedia.org/wiki/Telechrome",
    "text": "Color television system",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Telescopic pixel display": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called telescopic pixel",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Thick-film dielectric electroluminescent": [
@@ -1008,6 +1630,18 @@
    "text": "Thick-film dielectric electroluminescent technology",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Quantum_dot_display",
+   "text": "TDEL",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/OLED",
+   "text": "TDEL",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Time-multiplexed optical shutter": [
@@ -1033,12 +1667,34 @@
    "when": "2026-12-06"
   }
  ],
+ "Triluminos": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Quantum_dot_display",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Sony Triluminos",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Triniscope": [
   {
    "source": "https://en.wikipedia.org/wiki/Triniscope",
    "text": "Color television system",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Trivision": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called rotating prism display, tri-face sign",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Vane display": [
@@ -1057,12 +1713,26 @@
    "when": "2026-12-07"
   }
  ],
+ "Waveguide display": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called holographic waveguide, optical waveguide display",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "cathode ray tube": [
   {
    "source": "https://en.wikipedia.org/wiki/FD_Trinitron/WEGA",
    "text": "Flat version of the Trinitron picture tube",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Cathode-ray_tube",
+   "text": "Radar CRTs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "electroluminescent display": [
@@ -1077,6 +1747,56 @@
    "under": "claude-haiku-5-5",
    "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Quantum_dot_display",
+   "text": "Light emitting capacitor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Cathode-ray_tube",
+   "text": "Light emitting capacitor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/OLED",
+   "text": "Light emitting capacitor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "flip-disc display": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Electronic_paper",
+   "text": "Electromechanical Flip-dot",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Quantum_dot_display",
+   "text": "Electromechanical Flip-dot",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Cathode-ray_tube",
+   "text": "Electromechanical Flip-dot",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/OLED",
+   "text": "Electromechanical Flip-dot",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/E_Ink",
+   "text": "Electromechanical Flip-dot",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "in-plane switching": [
@@ -1124,6 +1844,36 @@
    "text": "Liquid crystal",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Electronic_paper",
+   "text": "Blue Phase",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Quantum_dot_display",
+   "text": "Blue Phase",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Cathode-ray_tube",
+   "text": "Blue Phase",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/OLED",
+   "text": "Blue Phase",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/E_Ink",
+   "text": "Blue Phase",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "volumetric display": [

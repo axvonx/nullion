@@ -1,4 +1,102 @@
 {
+ "ACGAN": [
+  {
+   "source": "github:eriklindernoren/PyTorch-GAN implementations",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AC-GAN, Auxiliary Classifier GAN",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ALBERT": [
+  {
+   "source": "github:huggingface/transformers src/transformers/models",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called A Lite BERT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "APCNet": [
+  {
+   "source": "https://github.com/open-mmlab/mmsegmentation/configs",
+   "text": "apcnet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "APPNP": [
+  {
+   "source": "github:pyg-team/pytorch_geometric torch_geometric/nn/conv",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AutoInt": [
+  {
+   "source": "github:RUCAIBox/RecBole recbole/model/context_aware_recommender",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Autoformer": [
+  {
+   "source": "github:thuml/Time-Series-Library models",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/thuml/Time-Series-Library/models",
+   "text": "Autoformer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BART": [
+  {
+   "source": "github:huggingface/transformers src/transformers/models",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "BCPNN": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Artificial_neural_networks",
@@ -14,12 +112,212 @@
    "when": "2026-12-06"
   }
  ],
+ "BEGAN": [
+  {
+   "source": "github:eriklindernoren/PyTorch-GAN implementations",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Boundary Equilibrium GAN",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BEiT": [
+  {
+   "source": "https://github.com/open-mmlab/mmsegmentation/configs",
+   "text": "beit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "beit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BiSeNetV1": [
+  {
+   "source": "https://github.com/open-mmlab/mmsegmentation/configs",
+   "text": "bisenetv1",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BiSeNetV2": [
+  {
+   "source": "https://github.com/open-mmlab/mmsegmentation/configs",
+   "text": "bisenetv2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BigBird": [
+  {
+   "source": "github:huggingface/transformers src/transformers/models",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Big Bird",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BigGAN": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Brain-State-in-a-Box": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BSB, Brain state in a box",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Branchformer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CCNet": [
+  {
+   "source": "https://github.com/open-mmlab/mmsegmentation/configs",
+   "text": "ccnet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CGNet": [
+  {
+   "source": "https://github.com/open-mmlab/mmsegmentation/configs",
+   "text": "cgnet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CPUBone": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "cpubone",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CSATv2": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "csatv2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CSPNeXt": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "cspnext",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CSPNet": [
+  {
+   "source": "github:huggingface/pytorch-image-models timm/models",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Cross Stage Partial Network",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "cspnet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CaiT": [
+  {
+   "source": "github:huggingface/pytorch-image-models timm/models",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Class-Attention in Image Transformers",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "cait",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CenterNet": [
+  {
+   "source": "github:open-mmlab/mmdetection configs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ChebNet": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ChebConv, Chebyshev graph convolution",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "CoDi": [
   {
    "source": "https://en.wikipedia.org/wiki/CoDi",
    "text": "Cellular automaton model for spiking neural networks",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "CoaT": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "coat",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cognitron": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Committee machine": [
@@ -41,6 +339,182 @@
    "under": "Wikipedia Category:Artificial neural networks (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ConViT": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "convit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Conditional GAN": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called cGAN",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Conformer": [
+  {
+   "source": "github:pytorch/audio src/torchaudio/models",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Convolution-augmented Transformer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ContextNet": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ConvMixer": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "convmixer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CrossViT": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "crossvit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Crossformer": [
+  {
+   "source": "https://github.com/thuml/Time-Series-Library/models",
+   "text": "Crossformer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CycleGAN": [
+  {
+   "source": "github:eriklindernoren/PyTorch-GAN implementations",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Cycle-consistent GAN",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DANet": [
+  {
+   "source": "https://github.com/open-mmlab/mmsegmentation/configs",
+   "text": "danet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DCGAN": [
+  {
+   "source": "github:eriklindernoren/PyTorch-GAN implementations",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Deep Convolutional GAN, Deep convolutional GAN",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DDRNet": [
+  {
+   "source": "https://github.com/open-mmlab/mmsegmentation/configs",
+   "text": "ddrnet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DGCNN": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Dynamic Graph CNN",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DLA": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "dla",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DLinear": [
+  {
+   "source": "https://github.com/thuml/Time-Series-Library/models",
+   "text": "DLinear",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DMNet": [
+  {
+   "source": "https://github.com/open-mmlab/mmsegmentation/configs",
+   "text": "dmnet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DNLNet": [
+  {
+   "source": "https://github.com/open-mmlab/mmsegmentation/configs",
+   "text": "dnlnet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DPT": [
+  {
+   "source": "https://github.com/open-mmlab/mmsegmentation/configs",
+   "text": "dpt",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DaViT": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "davit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DeBERTa": [
+  {
+   "source": "github:huggingface/transformers src/transformers/models",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Deep Lambertian Networks": [
@@ -66,6 +540,56 @@
    "when": "2026-12-06"
   }
  ],
+ "DeepFM": [
+  {
+   "source": "github:RUCAIBox/RecBole recbole/model/context_aware_recommender",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DeepLab": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called DeepLabV3",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DeepLabv3": [
+  {
+   "source": "github:open-mmlab/mmsegmentation configs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DeepLab, DeepLab v3",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/open-mmlab/mmsegmentation/configs",
+   "text": "deeplabv3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DeepLabv3+": [
+  {
+   "source": "https://github.com/open-mmlab/mmsegmentation/configs",
+   "text": "deeplabv3plus",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Dehaene–Changeux model": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Artificial_neural_networks",
@@ -79,6 +603,26 @@
    "under": "Wikipedia Category:Artificial neural networks (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "DeiT": [
+  {
+   "source": "github:huggingface/pytorch-image-models timm/models",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Data-efficient Image Transformer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "deit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Detection Transformer (DETR)": [
@@ -97,6 +641,148 @@
    "when": "2026-12-07"
   }
  ],
+ "DimeNet": [
+  {
+   "source": "github:pyg-team/pytorch_geometric torch_geometric/nn/models",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Directional Message Passing Neural Network",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DiscoGAN": [
+  {
+   "source": "github:eriklindernoren/PyTorch-GAN implementations",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dual Path Network": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DPN",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "dpn",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "E-Branchformer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ELECTRA": [
+  {
+   "source": "github:huggingface/transformers src/transformers/models",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "EMANet": [
+  {
+   "source": "https://github.com/open-mmlab/mmsegmentation/configs",
+   "text": "emanet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ERFNet": [
+  {
+   "source": "https://github.com/open-mmlab/mmsegmentation/configs",
+   "text": "erfnet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ESRGAN": [
+  {
+   "source": "github:eriklindernoren/PyTorch-GAN implementations",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Enhanced SRGAN",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ETSformer": [
+  {
+   "source": "https://github.com/thuml/Time-Series-Library/models",
+   "text": "ETSformer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "EdgeNeXt": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "edgenext",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "EfficientFormer": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "efficientformer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "EfficientFormerV2": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "efficientformer_v2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "EfficientViT": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "efficientvit_mit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "EncNet": [
+  {
+   "source": "https://github.com/open-mmlab/mmsegmentation/configs",
+   "text": "encnet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Extension neural network": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Artificial_neural_networks",
@@ -112,12 +798,210 @@
    "when": "2026-12-06"
   }
  ],
+ "FCOS": [
+  {
+   "source": "github:open-mmlab/mmdetection configs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:pytorch/vision torchvision/models/detection",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Fully Convolutional One-Stage Object Detection",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FEDformer": [
+  {
+   "source": "github:thuml/Time-Series-Library models",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/thuml/Time-Series-Library/models",
+   "text": "FEDformer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FFJORD": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Flow-based_generative_model",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Fast-SCNN": [
+  {
+   "source": "https://github.com/open-mmlab/mmsegmentation/configs",
+   "text": "fastscnn",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FastFCN": [
+  {
+   "source": "https://github.com/open-mmlab/mmsegmentation/configs",
+   "text": "fastfcn",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FastSpeech": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FastViT": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "fastvit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Faster R-CNN": [
+  {
+   "source": "github:open-mmlab/mmdetection configs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:pytorch/vision torchvision/models/detection",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Faster RCNN, FasterRCNN",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FasterNet": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "fasternet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FiLM": [
+  {
+   "source": "https://github.com/thuml/Time-Series-Library/models",
+   "text": "FiLM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Flow-based generative model": [
   {
    "source": "https://en.wikipedia.org/wiki/Flow-based_generative_model",
    "text": "Statistical model used in machine learning",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Flow-based_generative_model",
+   "text": "Flow-based Deep Generative Models",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FocalNet": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "focalnet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FreTS": [
+  {
+   "source": "https://github.com/thuml/Time-Series-Library/models",
+   "text": "FreTS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Fully convolutional network": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called FCN",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/open-mmlab/mmsegmentation/configs",
+   "text": "fcn",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Funnel Transformer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Funnel-Transformer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Fuzzy ARTMAP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ARTMAP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "GCNet": [
+  {
+   "source": "https://github.com/open-mmlab/mmsegmentation/configs",
+   "text": "gcnet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GCViT": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "gcvit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gated Graph Neural Network": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called GGNN, Gated Graph Sequence Neural Network, GatedGraphConv",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Generative topographic map": [
@@ -135,6 +1019,82 @@
    "when": "2026-12-06"
   }
  ],
+ "GhostNet": [
+  {
+   "source": "github:huggingface/pytorch-image-models timm/models",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:GhostNet",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "ghostnet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Glow": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Flow-based_generative_model",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Glow-TTS": [
+  {
+   "source": "github:coqui-ai/TTS TTS/tts/models",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GlowTTS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Graph U-Net": [
+  {
+   "source": "github:pyg-team/pytorch_geometric torch_geometric/nn/models",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Graph U-Nets",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Griffin": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called RecurrentGemma",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Growing self-organizing map": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Artificial_neural_networks",
@@ -148,6 +1108,80 @@
    "under": "Wikipedia Category:Artificial neural networks (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "HGNet": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "hgnet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "HRNet": [
+  {
+   "source": "github:huggingface/pytorch-image-models timm/models",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called High-Resolution Network",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/open-mmlab/mmsegmentation/configs",
+   "text": "hrnet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "hrnet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "HardCoRe-NAS": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "hardcorenas",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Heterogeneous Graph Transformer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called HGT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "HiFi-GAN": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called HiFiGAN",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hiera": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "hiera",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hieradet (SAM 2)": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "hieradet_sam2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Holographic associative memory": [
@@ -171,6 +1205,78 @@
    "under": "Wikipedia Category:Artificial neural networks (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ICNet": [
+  {
+   "source": "https://github.com/open-mmlab/mmsegmentation/configs",
+   "text": "icnet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ISANet": [
+  {
+   "source": "https://github.com/open-mmlab/mmsegmentation/configs",
+   "text": "isanet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Inception": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "inception_v3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "inception_v4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "InceptionNeXt": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "inception_next",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "InfoGAN": [
+  {
+   "source": "github:eriklindernoren/PyTorch-GAN implementations",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Informer": [
+  {
+   "source": "github:thuml/Time-Series-Library models",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/thuml/Time-Series-Library/models",
+   "text": "Informer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Instantaneously trained neural networks": [
@@ -202,6 +1308,52 @@
    "when": "2026-12-06"
   }
  ],
+ "Inverse autoregressive flow": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Flow-based_generative_model",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called IAF",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Jasper": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "K-Net": [
+  {
+   "source": "https://github.com/open-mmlab/mmsegmentation/configs",
+   "text": "knet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "KANAD": [
+  {
+   "source": "https://github.com/thuml/Time-Series-Library/models",
+   "text": "KANAD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Koopa": [
+  {
+   "source": "https://github.com/thuml/Time-Series-Library/models",
+   "text": "Koopa",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "LAMSTAR": [
   {
    "source": "https://en.wikipedia.org/wiki/Types_of_artificial_neural_networks",
@@ -216,6 +1368,26 @@
    "text": "Diffusion model over latent embedding space",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "LeViT": [
+  {
+   "source": "github:huggingface/pytorch-image-models timm/models",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "levit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Leabra": [
@@ -248,6 +1420,28 @@
    "when": "2026-12-06"
   }
  ],
+ "LightGCN": [
+  {
+   "source": "github:pyg-team/pytorch_geometric torch_geometric/nn/models",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LightTS": [
+  {
+   "source": "https://github.com/thuml/Time-Series-Library/models",
+   "text": "LightTS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Linformer": [
   {
    "source": "model memory",
@@ -264,6 +1458,146 @@
    "when": "2026-12-06"
   }
  ],
+ "LowFormer": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "lowformer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MADALINE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Many ADALINE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MAE": [
+  {
+   "source": "https://github.com/open-mmlab/mmsegmentation/configs",
+   "text": "mae",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MICN": [
+  {
+   "source": "https://github.com/thuml/Time-Series-Library/models",
+   "text": "MICN",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MLP-Mixer": [
+  {
+   "source": "github:huggingface/pytorch-image-models timm/models",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MLP Mixer, Mixer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MSGNet": [
+  {
+   "source": "https://github.com/thuml/Time-Series-Library/models",
+   "text": "MSGNet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MViTv2": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "mvitv2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Mamba": [
+  {
+   "source": "github:huggingface/transformers src/transformers/models",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:state-spaces/mamba mamba_ssm/modules",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Mamba2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MambaOut": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "mambaout",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Mask R-CNN": [
+  {
+   "source": "github:open-mmlab/mmdetection configs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:pytorch/vision torchvision/models/detection",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Mask RCNN, MaskRCNN",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Mask2Former": [
+  {
+   "source": "https://github.com/open-mmlab/mmsegmentation/configs",
+   "text": "mask2former",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MaskFormer": [
+  {
+   "source": "https://github.com/open-mmlab/mmsegmentation/configs",
+   "text": "maskformer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Masked autoregressive flow": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Flow-based_generative_model",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called MAF",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "McCulloch–Pitts neural network": [
   {
    "source": "https://en.wikipedia.org/wiki/Types_of_artificial_neural_networks",
@@ -272,12 +1606,90 @@
    "when": "2026-12-06"
   }
  ],
+ "MelGAN": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MetaFormer": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "metaformer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Mixture of experts": [
   {
    "source": "https://en.wikipedia.org/wiki/Mixture_of_experts",
    "text": "Machine learning technique",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "MobileNet": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "mobilenetv5",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MobileViT": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "mobilevit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MultiPatchFormer": [
+  {
+   "source": "https://github.com/thuml/Time-Series-Library/models",
+   "text": "MultiPatchFormer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "NFNet": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "nfnet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "NICE": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Flow-based_generative_model",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Non-linear Independent Components Estimation",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "NaFlexViT": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "naflexvit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "NesT": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "nest",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Neural field": [
@@ -310,6 +1722,24 @@
    "text": "3D reconstruction technique",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "wiki:Neural radiance field",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called NeRF",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Flow-based_generative_model",
+   "text": "Neural radiance field",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Neuro-fuzzy": [
@@ -318,6 +1748,38 @@
    "text": "Neuro-fuzzy",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Next-ViT": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "nextvit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "NonLocalNet": [
+  {
+   "source": "https://github.com/open-mmlab/mmsegmentation/configs",
+   "text": "nonlocal_net",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Nonstationary Transformer": [
+  {
+   "source": "https://github.com/thuml/Time-Series-Library/models",
+   "text": "Nonstationary_Transformer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "OCRNet": [
+  {
+   "source": "https://github.com/open-mmlab/mmsegmentation/configs",
+   "text": "ocrnet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Optical neural network": [
@@ -356,12 +1818,170 @@
    "when": "2026-12-06"
   }
  ],
+ "PAttn": [
+  {
+   "source": "https://github.com/thuml/Time-Series-Library/models",
+   "text": "PAttn",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PIDNet": [
+  {
+   "source": "https://github.com/open-mmlab/mmsegmentation/configs",
+   "text": "pidnet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PNASNet": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "pnasnet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PP-LCNetV2": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "lcnetv2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PSANet": [
+  {
+   "source": "https://github.com/open-mmlab/mmsegmentation/configs",
+   "text": "psanet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PSPNet": [
+  {
+   "source": "github:open-mmlab/mmsegmentation configs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Pyramid Scene Parsing Network",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/open-mmlab/mmsegmentation/configs",
+   "text": "pspnet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PVTv2": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "pvt_v2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PatchTST": [
+  {
+   "source": "github:thuml/Time-Series-Library models",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/thuml/Time-Series-Library/models",
+   "text": "PatchTST",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Performer": [
   {
    "source": "model memory",
    "under": "claude-haiku-5-5",
    "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "PiT": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "pit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pix2pix": [
+  {
+   "source": "github:eriklindernoren/PyTorch-GAN implementations",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Point Transformer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PointCNN": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PointNet": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PointNet++": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called PointNet2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PoolFormer": [
+  {
+   "source": "https://github.com/open-mmlab/mmsegmentation/configs",
+   "text": "poolformer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Principal Neighbourhood Aggregation": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PNA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Pulse-coupled neural network": [
@@ -379,6 +1999,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Pyraformer": [
+  {
+   "source": "https://github.com/thuml/Time-Series-Library/models",
+   "text": "Pyraformer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Quantum neural network": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Artificial_neural_networks",
@@ -394,12 +2022,108 @@
    "when": "2026-12-06"
   }
  ],
+ "QuartzNet": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "RAMnets": [
   {
    "source": "https://en.wikipedia.org/wiki/RAMnets",
    "text": "RAMnets",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "RDNet": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "rdnet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ReXNet": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "rexnet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "RealNVP": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Flow-based_generative_model",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Real NVP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Relational Graph Convolutional Network": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called R-GCN, RGCN",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "RepGhost": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "repghost",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "RepViT": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "repvit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Res2Net": [
+  {
+   "source": "github:huggingface/pytorch-image-models timm/models",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "res2net",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ResNeSt": [
+  {
+   "source": "https://github.com/open-mmlab/mmsegmentation/configs",
+   "text": "resnest",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "resnest",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Reservoir computing": [
@@ -437,12 +2161,80 @@
    "when": "2026-12-21"
   }
  ],
+ "RetinaNet": [
+  {
+   "source": "github:open-mmlab/mmdetection configs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:pytorch/vision torchvision/models/detection",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "S5": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "SAN": [
+  {
+   "source": "https://github.com/open-mmlab/mmsegmentation/configs",
+   "text": "san",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SCINet": [
+  {
+   "source": "https://github.com/thuml/Time-Series-Library/models",
+   "text": "SCINet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SENet": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "senet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SETR": [
+  {
+   "source": "https://github.com/open-mmlab/mmsegmentation/configs",
+   "text": "setr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SHViT": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "shvit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SKNet": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "sknet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "SNARC": [
@@ -460,6 +2252,122 @@
    "when": "2026-12-06"
   }
  ],
+ "SRGAN": [
+  {
+   "source": "github:eriklindernoren/PyTorch-GAN implementations",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Super-Resolution GAN",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SSD": [
+  {
+   "source": "github:open-mmlab/mmdetection configs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:pytorch/vision torchvision/models/detection",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Single Shot Detector, Single Shot MultiBox Detector",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "STDC": [
+  {
+   "source": "https://github.com/open-mmlab/mmsegmentation/configs",
+   "text": "stdc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SchNet": [
+  {
+   "source": "github:pyg-team/pytorch_geometric torch_geometric/nn/models",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SegFormer": [
+  {
+   "source": "github:open-mmlab/mmsegmentation configs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/open-mmlab/mmsegmentation/configs",
+   "text": "segformer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SegNeXt": [
+  {
+   "source": "https://github.com/open-mmlab/mmsegmentation/configs",
+   "text": "segnext",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SegRNN": [
+  {
+   "source": "https://github.com/thuml/Time-Series-Library/models",
+   "text": "SegRNN",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Segmenter": [
+  {
+   "source": "https://github.com/open-mmlab/mmsegmentation/configs",
+   "text": "segmenter",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SelecSLS": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "selecsls",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Semantic FPN": [
+  {
+   "source": "https://github.com/open-mmlab/mmsegmentation/configs",
+   "text": "sem_fpn",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Seq2seq": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Artificial_neural_networks",
@@ -473,6 +2381,14 @@
    "under": "Wikipedia Category:Artificial neural networks (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Sequencer": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "sequencer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Sparse Distributed Memory": [
@@ -499,6 +2415,36 @@
    "when": "2026-12-07"
   }
  ],
+ "Squeezeformer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "StarGAN": [
+  {
+   "source": "github:eriklindernoren/PyTorch-GAN implementations",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "StarNet": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "starnet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "State space model": [
   {
    "source": "https://en.wikipedia.org/wiki/State_space_model_%28deep_learning%29",
@@ -515,12 +2461,100 @@
    "when": "2026-12-07"
   }
  ],
+ "SwiftFormer": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "swiftformer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Swin Transformer": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "swin_transformer_v2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "swin_transformer_v2_cr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "T5": [
   {
    "source": "https://en.wikipedia.org/wiki/T5_%28language_model%29",
    "text": "Series of large language models developed by Google AI",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "TNT": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "tnt",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TResNet": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "tresnet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TSMixer": [
+  {
+   "source": "https://github.com/thuml/Time-Series-Library/models",
+   "text": "TSMixer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Tacotron": [
+  {
+   "source": "github:coqui-ai/TTS TTS/tts/models",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Tacotron 2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:pytorch/audio src/torchaudio/models",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Tacotron2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Temporal Fusion Transformer": [
+  {
+   "source": "https://github.com/thuml/Time-Series-Library/models",
+   "text": "TemporalFusionTransformer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TiDE": [
+  {
+   "source": "https://github.com/thuml/Time-Series-Library/models",
+   "text": "TiDE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Time-aware LSTM": [
@@ -538,6 +2572,66 @@
    "when": "2026-12-06"
   }
  ],
+ "TimeFilter": [
+  {
+   "source": "https://github.com/thuml/Time-Series-Library/models",
+   "text": "TimeFilter",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TimeMixer": [
+  {
+   "source": "https://github.com/thuml/Time-Series-Library/models",
+   "text": "TimeMixer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TimeXer": [
+  {
+   "source": "https://github.com/thuml/Time-Series-Library/models",
+   "text": "TimeXer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TimesNet": [
+  {
+   "source": "github:thuml/Time-Series-Library models",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/thuml/Time-Series-Library/models",
+   "text": "TimesNet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TinyNeXt": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "tinynext",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TinyViT": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "tiny_vit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Transformer": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Artificial_neural_networks",
@@ -553,12 +2647,150 @@
    "when": "2026-12-06"
   }
  ],
+ "Twins": [
+  {
+   "source": "https://github.com/open-mmlab/mmsegmentation/configs",
+   "text": "twins",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "twins",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "UPerNet": [
+  {
+   "source": "https://github.com/open-mmlab/mmsegmentation/configs",
+   "text": "upernet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Unorganised machine": [
   {
    "source": "https://en.wikipedia.org/wiki/Unorganized_machine",
    "text": "Unorganized machine",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "VOLO": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "volo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "VPD": [
+  {
+   "source": "https://github.com/open-mmlab/mmsegmentation/configs",
+   "text": "vpd",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ViTamin": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "vitamin",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Visformer": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "visformer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "VoVNet": [
+  {
+   "source": "github:huggingface/pytorch-image-models timm/models",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "vovnet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "VoxNet": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "WPMixer": [
+  {
+   "source": "https://github.com/thuml/Time-Series-Library/models",
+   "text": "WPMixer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "WaveGrad": [
+  {
+   "source": "github:coqui-ai/TTS TTS/vocoder/models",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "WaveRNN": [
+  {
+   "source": "github:coqui-ai/TTS TTS/vocoder/models",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:pytorch/audio src/torchaudio/models",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Wide & Deep": [
+  {
+   "source": "github:RUCAIBox/RecBole recbole/model/context_aware_recommender",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Wide and Deep, WideDeep",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Word2Vec": [
@@ -569,12 +2801,28 @@
    "when": "2026-12-07"
   }
  ],
+ "XCiT": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "xcit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "XLNet": [
   {
    "source": "https://en.wikipedia.org/wiki/XLNet",
    "text": "Large language model developed by Google AI",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Xception": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "xception_aligned",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "YOLO": [
@@ -593,12 +2841,118 @@
    "when": "2026-12-06"
   }
  ],
+ "efficientvim": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "efficientvim",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "emo": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "emo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "iFormer": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "iformer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "iTransformer": [
+  {
+   "source": "github:thuml/Time-Series-Library models",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Inverted Transformer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/thuml/Time-Series-Library/models",
+   "text": "iTransformer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "residual neural network": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "resnetv2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "restricted Boltzmann machine": [
   {
    "source": "https://en.wikipedia.org/wiki/Types_of_artificial_neural_networks",
    "text": "ssRBMs",
    "via": "authority-finds.py (neural-network-architecture.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Flow-based_generative_model",
+   "text": "Restricted",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "vision transformer": [
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "vision_transformer_sam",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "vision_transformer_hybrid",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
+   "text": "vision_transformer_relpos",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xDeepFM": [
+  {
+   "source": "github:RUCAIBox/RecBole recbole/model/context_aware_recommender",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "xLSTM": [
+  {
+   "source": "github:huggingface/transformers src/transformers/models",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

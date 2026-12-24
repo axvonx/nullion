@@ -1,4 +1,31 @@
 {
+ "BPFS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "BPFS is a real research persistent-memory file system (Microsoft, SOSP 2009)."
+  }
+ ],
+ "BetrFS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "BetrFS is a real write-optimized research file system (Bε-trees)."
+  }
+ ],
+ "BlobFS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "BlobFS is a real SPDK/Fuchsia blob file system, local on-disk."
+  }
+ ],
  "Blue Whale Clustered file system": [
   {
    "first_why": "Blue Whale is a clustered filesystem; scope borderline",
@@ -19,6 +46,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:26 UTC",
    "why": "Shared-disk filesystem implementation with Wikipedia article"
+  },
+  {
+   "first_why": "Blue Whale is a clustered filesystem; scope borderline",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "Shared-disk filesystem implementation with Wikipedia article"
   }
  ],
  "Captive NTFS": [
@@ -30,6 +67,24 @@
    "why": "Captive NTFS is a driver wrapper running Windows NTFS driver, not own filesystem"
   }
  ],
+ "Coffee": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "Coffee is a real Contiki flash file system."
+  }
+ ],
+ "Commodore DOS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "Commodore DOS is a historic disk filesystem format used by CBM drives."
+  }
+ ],
  "CrossDOS": [
   {
    "outcome": "accepted",
@@ -39,6 +94,15 @@
    "why": "CrossDOS is a real Amiga filesystem handler for FAT media"
   }
  ],
+ "FUSE": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "FUSE is a userspace filesystem interface layer, explicitly Out of scope."
+  }
+ ],
  "FatFs": [
   {
    "outcome": "rejected",
@@ -46,6 +110,24 @@
    "verdict": "reject",
    "when": "2026-12-18 02:58 UTC",
    "why": "FatFs is a FAT driver library, an implementation of FAT, not separate filesystem"
+  }
+ ],
+ "FileX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "FileX is a real embedded FAT-compatible file system from ThreadX."
+  }
+ ],
+ "Fxfs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "Fxfs is Fuchsia's real log-structured local file system."
   }
  ],
  "GFS": [
@@ -68,6 +150,58 @@
    "verdict": "accept",
    "when": "2026-12-22 05:26 UTC",
    "why": "Red Hat Global File System; shared-disk filesystem in Linux kernel (gfs2)"
+  },
+  {
+   "first_why": "GFS ambiguous: Global File System (shared-disk cluster) or Google FS; scope unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "Red Hat Global File System; shared-disk filesystem in Linux kernel (gfs2)"
+  }
+ ],
+ "HFS0": [
+  {
+   "first_why": "HFS0 is a Nintendo Switch partition format; filesystem status doubtful.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "Switch Hashed FS; Horizon fs mounts gamecard partitions as a filesystem"
+  }
+ ],
+ "HP LIF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "HP LIF is a real historic disk file format."
+  }
+ ],
+ "HRFS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "HRFS is VxWorks' real Highly Reliable File System."
+  }
+ ],
+ "ISIS-II": [
+  {
+   "first_why": "ISIS-II is an OS; its disk format is a filesystem, borderline naming.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "Intel operating system name, not a filesystem implementation name"
   }
  ],
  "JXFS": [
@@ -100,6 +234,66 @@
    "why": "ClearCase MVFS serves views from networked VOB servers; network-backed, out of scope"
   }
  ],
+ "MinFS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "MinFS is a real Fuchsia local filesystem."
+  }
+ ],
+ "NXFFS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "NXFFS is NuttX's real flash file system."
+  }
+ ],
+ "NitroFS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "NitroFS is the real Nintendo DS ROM file system."
+  }
+ ],
+ "Oric Jasmin": [
+  {
+   "first_why": "Oric Jasmin is a disk controller/DOS; filesystem naming uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "Oric disk drive and controller with DOS, not a named filesystem"
+  }
+ ],
+ "PFS0": [
+  {
+   "first_why": "PFS0 is a Switch container format; filesystem status doubtful.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "Switch PartitionFS; Horizon mounts it as a filesystem, for example ExeFS"
+  }
+ ],
+ "PMFS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "PMFS is a real Intel persistent-memory file system for Linux."
+  }
+ ],
  "PolyServe File System": [
   {
    "first_why": "PolyServe is a clustered shared-disk fs; cluster scope unclear",
@@ -119,6 +313,16 @@
    "run": "precision check 9/9",
    "verdict": "accept",
    "when": "2026-12-22 05:26 UTC",
+   "why": "Shared-disk cluster filesystem implementation on comparison list; not a network filesystem"
+  },
+  {
+   "first_why": "PolyServe is a clustered shared-disk fs; cluster scope unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
    "why": "Shared-disk cluster filesystem implementation on comparison list; not a network filesystem"
   }
  ],
@@ -151,6 +355,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:26 UTC",
    "why": "QNX filesystem (qnx4/qnx6), in Linux kernel and Wikipedia list"
+  },
+  {
+   "first_why": "QNX is an OS; its filesystem is QNX4 fs, name ambiguous",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "QNX filesystem (qnx4/qnx6), in Linux kernel and Wikipedia list"
   }
  ],
  "RFS": [
@@ -173,6 +387,46 @@
    "verdict": "accept",
    "when": "2026-12-22 05:26 UTC",
    "why": "Samsung Robust File System, a FAT-compatible flash filesystem used on phones"
+  },
+  {
+   "first_why": "RFS is ambiguous: Remote File Sharing (network, out) vs Reliance/other; no clear local fs",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "Samsung Robust File System, a FAT-compatible flash filesystem used on phones"
+  }
+ ],
+ "RPMsgFS": [
+  {
+   "first_why": "Remote filesystem over RPMsg between cores; may count as network-like, Out.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "Remote filesystem served across cores over RPMsg; network-like, out"
+  }
+ ],
+ "RS-DOS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "RS-DOS is the real TRS-80 CoCo Disk BASIC filesystem."
+  }
+ ],
+ "RedoxFS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "RedoxFS is the real Redox OS default filesystem."
   }
  ],
  "SFS (Self-certifying File System)": [
@@ -189,6 +443,40 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:26 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 04:34 UTC",
+   "why": ""
+  }
+ ],
+ "SSDFS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "SSDFS is a real Linux flash-friendly filesystem."
+  }
+ ],
+ "STFS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "STFS is the real Xbox 360 secure transacted file system."
+  }
+ ],
+ "ScaleFS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "ScaleFS is a real MIT multicore-scalable file system."
   }
  ],
  "ScoutFS": [
@@ -215,6 +503,24 @@
    "why": "Concept/category of filesystems, not one named implementation"
   }
  ],
+ "SmartFS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "SmartFS is a real NuttX flash file system."
+  }
+ ],
+ "SplitFS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "SplitFS is a real persistent-memory file system (SOSP 2019)."
+  }
+ ],
  "StorNext File System": [
   {
    "first_why": "StorNext is a shared SAN clustered filesystem; scope borderline",
@@ -235,6 +541,28 @@
    "verdict": "accept",
    "when": "2026-12-22 05:26 UTC",
    "why": "Quantum's shared-disk SAN filesystem; listed implementation, not network protocol"
+  },
+  {
+   "first_why": "StorNext is a shared SAN clustered filesystem; scope borderline",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "Quantum's shared-disk SAN filesystem; listed implementation, not network protocol"
+  }
+ ],
+ "Strata": [
+  {
+   "first_why": "Strata is a research file system, but name ambiguous; unverified.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "Strata: SOSP 2017 cross-media research file system, real implementation"
   }
  ],
  "Swiss Vault": [
@@ -257,6 +585,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:26 UTC",
    "why": "Appears to be vendor name; cannot confirm it names a filesystem"
+  },
+  {
+   "first_why": "Swiss Vault is a vendor storage product, not clearly a filesystem name",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "Appears to be vendor name; cannot confirm it names a filesystem"
   }
  ],
  "SysV fs": [
@@ -266,6 +604,45 @@
    "verdict": "accept",
    "when": "2026-12-22 05:26 UTC",
    "why": "SysV fs (System V file system) is a real Linux kernel filesystem, historic Unix."
+  }
+ ],
+ "TR-DOS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "TR-DOS is the real ZX Spectrum Beta Disk filesystem/DOS."
+  }
+ ],
+ "TRSDOS": [
+  {
+   "outcome": "left: the precision guard flagged it (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "TRSDOS is the real TRS-80 disk operating system filesystem."
+  }
+ ],
+ "UCSD p-System filesystem": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "UCSD p-System filesystem is a real historic disk format."
+  }
+ ],
+ "UFFS": [
+  {
+   "first_why": "UFFS is a real embedded NAND file system, but obscure; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "Ultra-low-cost Flash File System, a real embedded NAND filesystem"
   }
  ],
  "UniFS": [
@@ -287,6 +664,16 @@
    "run": "precision check 9/9",
    "verdict": "unsure",
    "when": "2026-12-22 05:26 UTC",
+   "why": "Comparison-list entry; cannot verify what UniFS is or its scope"
+  },
+  {
+   "first_why": "UniFS listed in comparison; obscure, unclear if local fs",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 04:34 UTC",
    "why": "Comparison-list entry; cannot verify what UniFS is or its scope"
   }
  ],
@@ -314,6 +701,24 @@
    "why": "Named filesystem implementation on Wikipedia comparison list"
   }
  ],
+ "WineFS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "WineFS is a real persistent-memory file system (SOSP 2021)."
+  }
+ ],
+ "XDVDFS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "XDVDFS is the real Xbox DVD filesystem."
+  }
+ ],
  "Xenix fs": [
   {
    "outcome": "accepted",
@@ -321,6 +726,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:26 UTC",
    "why": "Xenix fs is listed in scope as a historic example."
+  }
+ ],
+ "binderfs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "binderfs is a real Linux pseudo filesystem."
   }
  ],
  "binfmt_misc": [
@@ -332,6 +746,15 @@
    "why": "binfmt_misc is mounted as a pseudo filesystem; Wikipedia lists it among special-purpose file systems."
   }
  ],
+ "binfs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "NuttX pseudo filesystem exposing built-in binaries as a file tree."
+  }
+ ],
  "bpffs": [
   {
    "outcome": "accepted",
@@ -341,6 +764,33 @@
    "why": "bpffs is the BPF pseudo filesystem mounted by the kernel as a file tree."
   }
  ],
+ "cgroup2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "cgroup2 is a real Linux pseudo filesystem type."
+  }
+ ],
+ "cromfs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "Compressed read-only filesystem (CROMFS in NuttX; also standalone cromfs)."
+  }
+ ],
+ "cwfs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "cwfs is the real Plan 9 cached WORM file system."
+  }
+ ],
  "devtmpfs": [
   {
    "outcome": "accepted",
@@ -348,6 +798,51 @@
    "verdict": "accept",
    "when": "2026-12-22 05:26 UTC",
    "why": "devtmpfs is explicitly listed in scope as an in-memory pseudo filesystem."
+  }
+ ],
+ "dosFs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "dosFs is VxWorks' real FAT-based file system."
+  }
+ ],
+ "echfs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "echfs is a real hobby OS filesystem."
+  }
+ ],
+ "emFile": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "emFile is SEGGER's real embedded file system."
+  }
+ ],
+ "gefs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "gefs is the real Plan 9 (9front) Good Enough File System."
+  }
+ ],
+ "hjfs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "hjfs is the real 9front journaling file system."
   }
  ],
  "initramfs": [
@@ -383,6 +878,24 @@
    "why": "Misparsed config token, not a filesystem"
   }
  ],
+ "linprocfs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "linprocfs is a real FreeBSD Linux-compatible procfs."
+  }
+ ],
+ "linsysfs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "FreeBSD Linux-compat sysfs pseudo filesystem; real in-memory fs."
+  }
+ ],
  "lncntp": [
   {
    "first_why": "NetBSD config entry; unclear if a real filesystem or a misparse",
@@ -393,6 +906,19 @@
    "verdict": "reject",
    "when": "2026-12-18 02:58 UTC",
    "why": "Misparsed config token, not a filesystem"
+  }
+ ],
+ "lwext4": [
+  {
+   "first_why": "Embedded ext2/3/4 library; separate implementation or ext4 variant, unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "ext4",
+   "outcome": "aliased to ext4",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "Embedded library implementing the ext2/3/4 format, a variant of ext4"
   }
  ],
  "maxino": [
@@ -407,6 +933,15 @@
    "why": "Misparsed token (max inode variable), not a filesystem"
   }
  ],
+ "mnemofs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "NuttX NAND flash filesystem implementation."
+  }
+ ],
  "mqueue": [
   {
    "outcome": "accepted",
@@ -414,6 +949,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:26 UTC",
    "why": "mqueue is the Linux POSIX message queue pseudo filesystem."
+  }
+ ],
+ "mqueuefs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "POSIX message queue filesystem in FreeBSD and Linux (mqueue); pseudo fs."
   }
  ],
  "securityfs": [
@@ -441,6 +985,36 @@
    "verdict": "accept",
    "when": "2026-12-18 02:58 UTC",
    "why": "specfs is the real Unix SVR4 device special filesystem"
+  }
+ ],
+ "userfs": [
+  {
+   "first_why": "NuttX userspace-delegated filesystem hook, FUSE-like; may be Out as an interface.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "FUSE-like userspace delegation interface, out as a stacking or interface layer"
+  }
+ ],
+ "xipfs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "Execute-in-place flash filesystem for embedded systems."
+  }
+ ],
+ "zipfs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "Read-only filesystem mounting zip archives as a file tree."
   }
  ]
 }

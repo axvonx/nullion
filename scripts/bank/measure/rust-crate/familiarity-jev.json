@@ -3514,5 +3514,4169 @@
  "dlv-list": {
   "score": 0.55,
   "confidence": 0.74
+ },
+ "deno": {
+  "score": 1.34,
+  "confidence": 0.61
+ },
+ "dotenv": {
+  "score": 3.55,
+  "confidence": 0.21
+ },
+ "registry": {
+  "score": 1.84,
+  "confidence": 0.36
+ },
+ "reorder": {
+  "score": 0.89,
+  "confidence": 0.53
+ },
+ "egui": {
+  "score": 1.85,
+  "confidence": 0.7
+ },
+ "mongodb": {
+  "score": 2.82,
+  "confidence": 0.47
+ },
+ "arrow": {
+  "score": 2.91,
+  "confidence": 0.69
+ },
+ "containers": {
+  "score": 2.36,
+  "confidence": 0.2
+ },
+ "cookie": {
+  "score": 1.98,
+  "confidence": 0.4
+ },
+ "decompress": {
+  "score": 1.76,
+  "confidence": 0.48
+ },
+ "domain": {
+  "score": 2.02,
+  "confidence": 0.31
+ },
+ "encoding": {
+  "score": 2.09,
+  "confidence": 0.4
+ },
+ "gtk": {
+  "score": 1.93,
+  "confidence": 0.68
+ },
+ "json": {
+  "score": 3.73,
+  "confidence": 0.13
+ },
+ "jwt": {
+  "score": 2.41,
+  "confidence": 0.57
+ },
+ "liquid": {
+  "score": 1.9,
+  "confidence": 0.38
+ },
+ "markdown": {
+  "score": 3.13,
+  "confidence": 0.25
+ },
+ "matrix-sdk": {
+  "score": 1.04,
+  "confidence": 0.81
+ },
+ "ncurses": {
+  "score": 1.83,
+  "confidence": 0.42
+ },
+ "rgb": {
+  "score": 2.11,
+  "confidence": 0.56
+ },
+ "rust-crypto": {
+  "score": 1.42,
+  "confidence": 0.62
+ },
+ "rust-embed": {
+  "score": 1.54,
+  "confidence": 0.7
+ },
+ "stack": {
+  "score": 2.0,
+  "confidence": 0.27
+ },
+ "stderr": {
+  "score": 2.14,
+  "confidence": 0.23
+ },
+ "telemetry": {
+  "score": 1.72,
+  "confidence": 0.5
+ },
+ "piston": {
+  "score": 2.53,
+  "confidence": 0.57
+ },
+ "Slint": {
+  "score": 1.53,
+  "confidence": 0.68
+ },
+ "solana-program": {
+  "score": 0.94,
+  "confidence": 0.76
+ },
+ "solana-sdk": {
+  "score": 1.18,
+  "confidence": 0.81
+ },
+ "Tauri": {
+  "score": 2.88,
+  "confidence": 0.48
+ },
+ "windows": {
+  "score": 2.54,
+  "confidence": 0.61
+ },
+ "Yew": {
+  "score": 2.28,
+  "confidence": 0.6
+ },
+ "Seed": {
+  "score": 1.85,
+  "confidence": 0.44
+ },
+ "Thruster": {
+  "score": 1.11,
+  "confidence": 0.6
+ },
+ "actix-codec": {
+  "score": 1.48,
+  "confidence": 0.66
+ },
+ "actix-service": {
+  "score": 1.12,
+  "confidence": 0.75
+ },
+ "actix-utils": {
+  "score": 1.3,
+  "confidence": 0.74
+ },
+ "age": {
+  "score": 3.57,
+  "confidence": 0.0
+ },
+ "ansi_term": {
+  "score": 2.06,
+  "confidence": 0.64
+ },
+ "anymap": {
+  "score": 1.06,
+  "confidence": 0.74
+ },
+ "arrayfire": {
+  "score": 0.47,
+  "confidence": 0.77
+ },
+ "arrayref": {
+  "score": 0.93,
+  "confidence": 0.74
+ },
+ "arrow2": {
+  "score": 1.97,
+  "confidence": 0.62
+ },
+ "ascii": {
+  "score": 2.34,
+  "confidence": 0.29
+ },
+ "ash": {
+  "score": 2.22,
+  "confidence": 0.26
+ },
+ "async-graphql": {
+  "score": 1.64,
+  "confidence": 0.64
+ },
+ "atty": {
+  "score": 2.01,
+  "confidence": 0.63
+ },
+ "backoff": {
+  "score": 2.16,
+  "confidence": 0.37
+ },
+ "bare-metal": {
+  "score": 1.58,
+  "confidence": 0.42
+ },
+ "basic-toml": {
+  "score": 1.83,
+  "confidence": 0.55
+ },
+ "Tera": {
+  "score": 1.99,
+  "confidence": 0.66
+ },
+ "tokio-fs": {
+  "score": 1.01,
+  "confidence": 0.5
+ },
+ "tokio-io": {
+  "score": 1.78,
+  "confidence": 0.38
+ },
+ "tokio-signal": {
+  "score": 1.61,
+  "confidence": 0.55
+ },
+ "tokio-tcp": {
+  "score": 1.76,
+  "confidence": 0.45
+ },
+ "tokio-timer": {
+  "score": 1.82,
+  "confidence": 0.46
+ },
+ "tokio-udp": {
+  "score": 1.27,
+  "confidence": 0.6
+ },
+ "Polars": {
+  "score": 2.45,
+  "confidence": 0.62
+ },
+ "Borsh": {
+  "score": 1.87,
+  "confidence": 0.64
+ },
+ "failure": {
+  "score": 2.7,
+  "confidence": 0.34
+ },
+ "Tide": {
+  "score": 2.62,
+  "confidence": 0.6
+ },
+ "cortex-m": {
+  "score": 1.68,
+  "confidence": 0.57
+ },
+ "alloy": {
+  "score": 1.59,
+  "confidence": 0.59
+ },
+ "amethyst": {
+  "score": 2.15,
+  "confidence": 0.65
+ },
+ "aws-config": {
+  "score": 2.33,
+  "confidence": 0.64
+ },
+ "aws-sdk-s3": {
+  "score": 2.57,
+  "confidence": 0.58
+ },
+ "bitcoin": {
+  "score": 1.99,
+  "confidence": 0.64
+ },
+ "dioxus": {
+  "score": 1.78,
+  "confidence": 0.7
+ },
+ "ethers": {
+  "score": 1.57,
+  "confidence": 0.68
+ },
+ "google-cloud-storage": {
+  "score": 1.7,
+  "confidence": 0.56
+ },
+ "Iced": {
+  "score": 2.36,
+  "confidence": 0.6
+ },
+ "Leptos": {
+  "score": 1.87,
+  "confidence": 0.7
+ },
+ "libp2p": {
+  "score": 2.16,
+  "confidence": 0.64
+ },
+ "metal": {
+  "score": 1.54,
+  "confidence": 0.6
+ },
+ "nickel": {
+  "score": 1.58,
+  "confidence": 0.64
+ },
+ "bat": {
+  "score": 2.43,
+  "confidence": 0.22
+ },
+ "boa_engine": {
+  "score": 0.75,
+  "confidence": 0.76
+ },
+ "clipboard": {
+  "score": 2.63,
+  "confidence": 0.44
+ },
+ "cmov": {
+  "score": 0.44,
+  "confidence": 0.81
+ },
+ "conduit": {
+  "score": 2.0,
+  "confidence": 0.57
+ },
+ "cpython": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "cranelift-codegen": {
+  "score": 1.3,
+  "confidence": 0.64
+ },
+ "daemonize": {
+  "score": 1.44,
+  "confidence": 0.66
+ },
+ "diesel-async": {
+  "score": 1.08,
+  "confidence": 0.76
+ },
+ "difference": {
+  "score": 2.24,
+  "confidence": 0.18
+ },
+ "error-stack": {
+  "score": 1.1,
+  "confidence": 0.75
+ },
+ "evm": {
+  "score": 0.83,
+  "confidence": 0.74
+ },
+ "ferris-says": {
+  "score": 1.62,
+  "confidence": 0.58
+ },
+ "flatbuffers": {
+  "score": 2.54,
+  "confidence": 0.62
+ },
+ "futures-task": {
+  "score": 1.04,
+  "confidence": 0.48
+ },
+ "gcc": {
+  "score": 1.46,
+  "confidence": 0.55
+ },
+ "generator": {
+  "score": 1.79,
+  "confidence": 0.46
+ },
+ "get-size": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ "gettext-rs": {
+  "score": 0.92,
+  "confidence": 0.8
+ },
+ "git-delta": {
+  "score": 2.67,
+  "confidence": 0.46
+ },
+ "grcov": {
+  "score": 1.21,
+  "confidence": 0.75
+ },
+ "hyper-staticfile": {
+  "score": 1.0,
+  "confidence": 0.74
+ },
+ "ic-cdk": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "ic-stable-structures": {
+  "score": 1.01,
+  "confidence": 0.68
+ },
+ "idna": {
+  "score": 1.71,
+  "confidence": 0.6
+ },
+ "imageproc": {
+  "score": 1.47,
+  "confidence": 0.7
+ },
+ "js-sandbox": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "jsonrpc": {
+  "score": 1.63,
+  "confidence": 0.6
+ },
+ "keccak": {
+  "score": 1.67,
+  "confidence": 0.62
+ },
+ "kube-client": {
+  "score": 1.44,
+  "confidence": 0.68
+ },
+ "lettre": {
+  "score": 1.49,
+  "confidence": 0.46
+ },
+ "libafl": {
+  "score": 1.48,
+  "confidence": 0.62
+ },
+ "libp2p-core": {
+  "score": 1.12,
+  "confidence": 0.72
+ },
+ "libsqlite3-sys": {
+  "score": 1.43,
+  "confidence": 0.69
+ },
+ "libusb": {
+  "score": 1.83,
+  "confidence": 0.53
+ },
+ "linked_list_allocator": {
+  "score": 0.82,
+  "confidence": 0.68
+ },
+ "lmdb": {
+  "score": 2.07,
+  "confidence": 0.62
+ },
+ "loco": {
+  "score": 1.31,
+  "confidence": 0.68
+ },
+ "logflux": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "logprinter": {
+  "score": 0.68,
+  "confidence": 0.7
+ },
+ "logtrace": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "lopdf": {
+  "score": 1.16,
+  "confidence": 0.78
+ },
+ "lz4-compress": {
+  "score": 1.69,
+  "confidence": 0.59
+ },
+ "lz4-sys": {
+  "score": 1.42,
+  "confidence": 0.68
+ },
+ "lzw": {
+  "score": 1.16,
+  "confidence": 0.74
+ },
+ "mach": {
+  "score": 1.67,
+  "confidence": 0.43
+ },
+ "magic-crypt": {
+  "score": 0.98,
+  "confidence": 0.5
+ },
+ "magnetic": {
+  "score": 0.86,
+  "confidence": 0.55
+ },
+ "markup": {
+  "score": 1.37,
+  "confidence": 0.48
+ },
+ "matrix-sdk-base": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "memoffset": {
+  "score": 1.61,
+  "confidence": 0.59
+ },
+ "metrics-util": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "mmap": {
+  "score": 2.04,
+  "confidence": 0.4
+ },
+ "mustache": {
+  "score": 2.07,
+  "confidence": 0.36
+ },
+ "nats": {
+  "score": 2.06,
+  "confidence": 0.41
+ },
+ "net2": {
+  "score": 1.83,
+  "confidence": 0.52
+ },
+ "nostr": {
+  "score": 1.18,
+  "confidence": 0.76
+ },
+ "ntex": {
+  "score": 3.42,
+  "confidence": 0.26
+ },
+ "obstack": {
+  "score": 0.3,
+  "confidence": 0.87
+ },
+ "oneshot": {
+  "score": 2.19,
+  "confidence": 0.53
+ },
+ "openssl-src": {
+  "score": 1.79,
+  "confidence": 0.54
+ },
+ "ouroboros": {
+  "score": 1.5,
+  "confidence": 0.6
+ },
+ "pnet": {
+  "score": 1.69,
+  "confidence": 0.62
+ },
+ "portaudio": {
+  "score": 1.51,
+  "confidence": 0.66
+ },
+ "prost-types": {
+  "score": 1.06,
+  "confidence": 0.75
+ },
+ "pulldown-cmark": {
+  "score": 1.85,
+  "confidence": 0.55
+ },
+ "PyO3": {
+  "score": 2.34,
+  "confidence": 0.62
+ },
+ "Quinn": {
+  "score": 2.56,
+  "confidence": 0.4
+ },
+ "resolve": {
+  "score": 2.69,
+  "confidence": 0.04
+ },
+ "routing": {
+  "score": 2.35,
+  "confidence": 0.26
+ },
+ "salsa": {
+  "score": 1.85,
+  "confidence": 0.43
+ },
+ "serial": {
+  "score": 2.95,
+  "confidence": 0.38
+ },
+ "snow": {
+  "score": 1.85,
+  "confidence": 0.36
+ },
+ "sodiumoxide": {
+  "score": 2.14,
+  "confidence": 0.53
+ },
+ "stdweb": {
+  "score": 1.36,
+  "confidence": 0.68
+ },
+ "sudo-rs": {
+  "score": 1.64,
+  "confidence": 0.58
+ },
+ "trailer": {
+  "score": 1.0,
+  "confidence": 0.5
+ },
+ "truetype": {
+  "score": 1.06,
+  "confidence": 0.67
+ },
+ "typemap": {
+  "score": 1.23,
+  "confidence": 0.63
+ },
+ "unic-common": {
+  "score": 0.87,
+  "confidence": 0.74
+ },
+ "unic-ucd": {
+  "score": 0.96,
+  "confidence": 0.74
+ },
+ "websocket": {
+  "score": 2.15,
+  "confidence": 0.64
+ },
+ "ordered-hash-map": {
+  "score": 1.66,
+  "confidence": 0.57
+ },
+ "async-openai": {
+  "score": 1.26,
+  "confidence": 0.78
+ },
+ "embedded-graphics": {
+  "score": 1.33,
+  "confidence": 0.73
+ },
+ "rust-bert": {
+  "score": 1.4,
+  "confidence": 0.71
+ },
+ "gitignore": {
+  "score": 1.98,
+  "confidence": 0.27
+ },
+ "fxhash": {
+  "score": 1.72,
+  "confidence": 0.6
+ },
+ "im": {
+  "score": 1.37,
+  "confidence": 0.63
+ },
+ "Poem": {
+  "score": 1.21,
+  "confidence": 0.4
+ },
+ "rmp-serde": {
+  "score": 1.36,
+  "confidence": 0.74
+ },
+ "ureq": {
+  "score": 2.41,
+  "confidence": 0.63
+ },
+ "embedded-hal": {
+  "score": 2.08,
+  "confidence": 0.52
+ },
+ "anchor-lang": {
+  "score": 1.33,
+  "confidence": 0.74
+ },
+ "aws-sdk-dynamodb": {
+  "score": 1.77,
+  "confidence": 0.58
+ },
+ "aws-sdk-lambda": {
+  "score": 1.71,
+  "confidence": 0.58
+ },
+ "bevy_ecs": {
+  "score": 1.96,
+  "confidence": 0.68
+ },
+ "bevy_render": {
+  "score": 1.15,
+  "confidence": 0.78
+ },
+ "burn": {
+  "score": 2.15,
+  "confidence": 0.34
+ },
+ "candle-core": {
+  "score": 0.89,
+  "confidence": 0.55
+ },
+ "cortex-m-rt": {
+  "score": 1.39,
+  "confidence": 0.66
+ },
+ "cosmwasm-std": {
+  "score": 1.05,
+  "confidence": 0.79
+ },
+ "datafusion": {
+  "score": 1.98,
+  "confidence": 0.67
+ },
+ "defmt": {
+  "score": 2.03,
+  "confidence": 0.5
+ },
+ "Druid": {
+  "score": 1.46,
+  "confidence": 0.66
+ },
+ "eframe": {
+  "score": 1.79,
+  "confidence": 0.69
+ },
+ "embassy-executor": {
+  "score": 0.93,
+  "confidence": 0.66
+ },
+ "esp-hal": {
+  "score": 1.35,
+  "confidence": 0.69
+ },
+ "Fyrox": {
+  "score": 1.06,
+  "confidence": 0.82
+ },
+ "gloo": {
+  "score": 1.18,
+  "confidence": 0.79
+ },
+ "Gotham": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "ink!": {
+  "score": 1.8,
+  "confidence": 0.52
+ },
+ "Iron": {
+  "score": 2.26,
+  "confidence": 0.2
+ },
+ "kube": {
+  "score": 1.89,
+  "confidence": 0.52
+ },
+ "lambda_runtime": {
+  "score": 1.01,
+  "confidence": 0.76
+ },
+ "Legion": {
+  "score": 1.49,
+  "confidence": 0.5
+ },
+ "macroquad": {
+  "score": 1.26,
+  "confidence": 0.8
+ },
+ "miniquad": {
+  "score": 0.95,
+  "confidence": 0.82
+ },
+ "near-sdk": {
+  "score": 1.0,
+  "confidence": 0.8
+ },
+ "probe-rs": {
+  "score": 1.14,
+  "confidence": 0.72
+ },
+ "quick-error": {
+  "score": 1.06,
+  "confidence": 0.76
+ },
+ "rapier3d": {
+  "score": 1.48,
+  "confidence": 0.74
+ },
+ "rdkafka": {
+  "score": 2.02,
+  "confidence": 0.64
+ },
+ "rtic": {
+  "score": 1.69,
+  "confidence": 0.53
+ },
+ "rusoto_core": {
+  "score": 1.0,
+  "confidence": 0.76
+ },
+ "safetensors": {
+  "score": 1.14,
+  "confidence": 0.76
+ },
+ "salvo": {
+  "score": 1.11,
+  "confidence": 0.64
+ },
+ "SeaORM": {
+  "score": 1.82,
+  "confidence": 0.68
+ },
+ "serenity": {
+  "score": 1.81,
+  "confidence": 0.43
+ },
+ "smartcore": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "sp-core": {
+  "score": 1.06,
+  "confidence": 0.6
+ },
+ "specs": {
+  "score": 2.74,
+  "confidence": 0.26
+ },
+ "stm32f4xx-hal": {
+  "score": 1.08,
+  "confidence": 0.73
+ },
+ "Sycamore": {
+  "score": 1.75,
+  "confidence": 0.55
+ },
+ "tempdir": {
+  "score": 2.61,
+  "confidence": 0.58
+ },
+ "tokenizers": {
+  "score": 1.58,
+  "confidence": 0.49
+ },
+ "windows-service": {
+  "score": 1.57,
+  "confidence": 0.64
+ },
+ "Kobold": {
+  "score": 1.03,
+  "confidence": 0.49
+ },
+ "MoonZoon": {
+  "score": 0.92,
+  "confidence": 0.55
+ },
+ "Ohkami": {
+  "score": 0.77,
+  "confidence": 0.62
+ },
+ "Viz": {
+  "score": 1.51,
+  "confidence": 0.48
+ },
+ "Vizia": {
+  "score": 0.79,
+  "confidence": 0.78
+ },
+ "abi_stable": {
+  "score": 0.9,
+  "confidence": 0.72
+ },
+ "accessor": {
+  "score": 1.45,
+  "confidence": 0.54
+ },
+ "actix-ws": {
+  "score": 1.75,
+  "confidence": 0.68
+ },
+ "adler": {
+  "score": 1.77,
+  "confidence": 0.5
+ },
+ "aes-ctr": {
+  "score": 1.56,
+  "confidence": 0.66
+ },
+ "aes-soft": {
+  "score": 1.08,
+  "confidence": 0.76
+ },
+ "aesni": {
+  "score": 1.13,
+  "confidence": 0.72
+ },
+ "aliyun-oss-client": {
+  "score": 0.61,
+  "confidence": 0.71
+ },
+ "alloc-cortex-m": {
+  "score": 0.83,
+  "confidence": 0.72
+ },
+ "alloy-dyn-abi": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "alloy-json-abi": {
+  "score": 0.67,
+  "confidence": 0.75
+ },
+ "anstream": {
+  "score": 1.28,
+  "confidence": 0.7
+ },
+ "array-macro": {
+  "score": 1.08,
+  "confidence": 0.66
+ },
+ "array-queue": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "arrow-data": {
+  "score": 1.45,
+  "confidence": 0.64
+ },
+ "async-nats": {
+  "score": 1.24,
+  "confidence": 0.74
+ },
+ "atk": {
+  "score": 0.8,
+  "confidence": 0.61
+ },
+ "atom": {
+  "score": 2.53,
+  "confidence": 0.14
+ },
+ "awc": {
+  "score": 1.72,
+  "confidence": 0.58
+ },
+ "aws-sigv4": {
+  "score": 1.43,
+  "confidence": 0.72
+ },
+ "axum-core": {
+  "score": 1.02,
+  "confidence": 0.74
+ },
+ "bam": {
+  "score": 1.6,
+  "confidence": 0.54
+ },
+ "bcrypt": {
+  "score": 3.12,
+  "confidence": 0.34
+ },
+ "bigint": {
+  "score": 1.93,
+  "confidence": 0.44
+ },
+ "blurhash": {
+  "score": 1.05,
+  "confidence": 0.82
+ },
+ "boxlite": {
+  "score": 0.77,
+  "confidence": 0.65
+ },
+ "branca": {
+  "score": 1.08,
+  "confidence": 0.45
+ },
+ "buffered-reader": {
+  "score": 1.57,
+  "confidence": 0.42
+ },
+ "byte_struct": {
+  "score": 0.95,
+  "confidence": 0.72
+ },
+ "bzip2": {
+  "score": 2.97,
+  "confidence": 0.42
+ },
+ "candid": {
+  "score": 1.57,
+  "confidence": 0.53
+ },
+ "cassandra": {
+  "score": 1.24,
+  "confidence": 0.56
+ },
+ "cassandra-cpp": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "cdr": {
+  "score": 0.96,
+  "confidence": 0.53
+ },
+ "chan": {
+  "score": 2.27,
+  "confidence": 0.21
+ },
+ "chunky": {
+  "score": 1.06,
+  "confidence": 0.46
+ },
+ "circular-buffer": {
+  "score": 1.7,
+  "confidence": 0.55
+ },
+ "cocoon": {
+  "score": 0.94,
+  "confidence": 0.68
+ },
+ "columnar": {
+  "score": 0.93,
+  "confidence": 0.68
+ },
+ "compress-tools": {
+  "score": 1.11,
+  "confidence": 0.64
+ },
+ "core2": {
+  "score": 1.45,
+  "confidence": 0.51
+ },
+ "coreos-installer": {
+  "score": 0.9,
+  "confidence": 0.72
+ },
+ "cosmwasm": {
+  "score": 1.31,
+  "confidence": 0.76
+ },
+ "cpuid-bool": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "crate-seal": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "crayon": {
+  "score": 0.88,
+  "confidence": 0.54
+ },
+ "crust": {
+  "score": 1.75,
+  "confidence": 0.35
+ },
+ "crypto-hash": {
+  "score": 1.71,
+  "confidence": 0.59
+ },
+ "crypto2": {
+  "score": 1.22,
+  "confidence": 0.57
+ },
+ "cryptoki": {
+  "score": 0.75,
+  "confidence": 0.74
+ },
+ "csv-sniffer": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "ctutils": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "custom_derive": {
+  "score": 0.9,
+  "confidence": 0.55
+ },
+ "cyfs-base": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "datadog-opentelemetry": {
+  "score": 0.93,
+  "confidence": 0.75
+ },
+ "dbn": {
+  "score": 0.87,
+  "confidence": 0.56
+ },
+ "dlopen_derive": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "dominator": {
+  "score": 1.23,
+  "confidence": 0.55
+ },
+ "dotenv_codegen": {
+  "score": 1.4,
+  "confidence": 0.71
+ },
+ "Dynoxide": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "elf_rs": {
+  "score": 1.35,
+  "confidence": 0.6
+ },
+ "endian_trait": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "enum-map": {
+  "score": 0.94,
+  "confidence": 0.73
+ },
+ "etherparse": {
+  "score": 0.86,
+  "confidence": 0.75
+ },
+ "evm-core": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "fake_clock": {
+  "score": 1.14,
+  "confidence": 0.74
+ },
+ "fast-float": {
+  "score": 0.95,
+  "confidence": 0.74
+ },
+ "faster-hex": {
+  "score": 0.79,
+  "confidence": 0.72
+ },
+ "fltk": {
+  "score": 1.16,
+  "confidence": 0.82
+ },
+ "ftp": {
+  "score": 1.23,
+  "confidence": 0.55
+ },
+ "fuser": {
+  "score": 1.26,
+  "confidence": 0.64
+ },
+ "gdk": {
+  "score": 1.25,
+  "confidence": 0.68
+ },
+ "generational-arena": {
+  "score": 1.63,
+  "confidence": 0.61
+ },
+ "get-size-derive": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "gfx-auxil": {
+  "score": 0.49,
+  "confidence": 0.78
+ },
+ "git-hash": {
+  "score": 1.17,
+  "confidence": 0.6
+ },
+ "gitoxide-core": {
+  "score": 0.83,
+  "confidence": 0.74
+ },
+ "gix-ref": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "glsl-layout": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "google-apis-common": {
+  "score": 0.78,
+  "confidence": 0.71
+ },
+ "grep-cli": {
+  "score": 1.49,
+  "confidence": 0.62
+ },
+ "gtk-layer-shell": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "hashconsing": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "minitrace": {
+  "score": 1.16,
+  "confidence": 0.74
+ },
+ "ml-dsa": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "model": {
+  "score": 1.72,
+  "confidence": 0.36
+ },
+ "mogwai": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "mozjpeg": {
+  "score": 1.42,
+  "confidence": 0.63
+ },
+ "mp3-metadata": {
+  "score": 0.81,
+  "confidence": 0.78
+ },
+ "multihash": {
+  "score": 1.2,
+  "confidence": 0.73
+ },
+ "multipart": {
+  "score": 1.97,
+  "confidence": 0.48
+ },
+ "nano-id": {
+  "score": 1.67,
+  "confidence": 0.52
+ },
+ "natrix": {
+  "score": 0.9,
+  "confidence": 0.57
+ },
+ "ncollide2d": {
+  "score": 0.81,
+  "confidence": 0.82
+ },
+ "ncollide3d": {
+  "score": 0.59,
+  "confidence": 0.74
+ },
+ "negentropy": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ "neon": {
+  "score": 2.41,
+  "confidence": 0.49
+ },
+ "nphysics2d": {
+  "score": 0.91,
+  "confidence": 0.78
+ },
+ "nphysics3d": {
+  "score": 0.9,
+  "confidence": 0.68
+ },
+ "ntru": {
+  "score": 0.81,
+  "confidence": 0.69
+ },
+ "number_prefix": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "odbc": {
+  "score": 1.49,
+  "confidence": 0.66
+ },
+ "office": {
+  "score": 1.39,
+  "confidence": 0.29
+ },
+ "opentelemetry-jaeger": {
+  "score": 1.43,
+  "confidence": 0.68
+ },
+ "oqs": {
+  "score": 0.83,
+  "confidence": 0.72
+ },
+ "orion": {
+  "score": 1.5,
+  "confidence": 0.57
+ },
+ "os_str_bytes": {
+  "score": 0.84,
+  "confidence": 0.74
+ },
+ "ouch": {
+  "score": 2.47,
+  "confidence": 0.36
+ },
+ "hickory-proto": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "hpack": {
+  "score": 1.83,
+  "confidence": 0.5
+ },
+ "http-types": {
+  "score": 1.65,
+  "confidence": 0.62
+ },
+ "hwloc": {
+  "score": 0.82,
+  "confidence": 0.6
+ },
+ "iana-time-zone": {
+  "score": 1.66,
+  "confidence": 0.62
+ },
+ "iced-x86": {
+  "score": 1.19,
+  "confidence": 0.64
+ },
+ "id-map": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "im-rc": {
+  "score": 0.92,
+  "confidence": 0.69
+ },
+ "instant": {
+  "score": 2.06,
+  "confidence": 0.36
+ },
+ "internment": {
+  "score": 1.32,
+  "confidence": 0.67
+ },
+ "inventory": {
+  "score": 1.83,
+  "confidence": 0.36
+ },
+ "juniper_warp": {
+  "score": 1.01,
+  "confidence": 0.51
+ },
+ "lazy-init": {
+  "score": 1.52,
+  "confidence": 0.53
+ },
+ "libflate": {
+  "score": 1.69,
+  "confidence": 0.6
+ },
+ "libpulse-binding": {
+  "score": 0.99,
+  "confidence": 0.77
+ },
+ "librsvg": {
+  "score": 1.76,
+  "confidence": 0.58
+ },
+ "libsecp256k1": {
+  "score": 1.51,
+  "confidence": 0.66
+ },
+ "linea": {
+  "score": 1.37,
+  "confidence": 0.55
+ },
+ "lockfree": {
+  "score": 1.68,
+  "confidence": 0.52
+ },
+ "mail-internals": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "marc": {
+  "score": 1.85,
+  "confidence": 0.08
+ },
+ "martin-mbtiles": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "matrix-sdk-crypto": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "matrix-sdk-sqlite": {
+  "score": 0.6,
+  "confidence": 0.76
+ },
+ "matrix-sdk-ui": {
+  "score": 0.6,
+  "confidence": 0.75
+ },
+ "owning_ref": {
+  "score": 1.03,
+  "confidence": 0.74
+ },
+ "pancurses": {
+  "score": 2.39,
+  "confidence": 0.17
+ },
+ "parity-wasm": {
+  "score": 0.92,
+  "confidence": 0.71
+ },
+ "parquet": {
+  "score": 2.61,
+  "confidence": 0.66
+ },
+ "parse_duration": {
+  "score": 1.27,
+  "confidence": 0.68
+ },
+ "partial_sort": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "pathfold": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "percy": {
+  "score": 0.98,
+  "confidence": 0.53
+ },
+ "personnummer": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "pest_grammars": {
+  "score": 1.14,
+  "confidence": 0.73
+ },
+ "pgp": {
+  "score": 2.24,
+  "confidence": 0.35
+ },
+ "phonenumber": {
+  "score": 1.0,
+  "confidence": 0.76
+ },
+ "pin-utils": {
+  "score": 1.18,
+  "confidence": 0.7
+ },
+ "pingora-core": {
+  "score": 0.76,
+  "confidence": 0.72
+ },
+ "pingora-proxy": {
+  "score": 0.98,
+  "confidence": 0.74
+ },
+ "pkcs11": {
+  "score": 1.28,
+  "confidence": 0.72
+ },
+ "pleaser": {
+  "score": 1.01,
+  "confidence": 0.49
+ },
+ "plutonium": {
+  "score": 1.49,
+  "confidence": 0.46
+ },
+ "polymarkets-rs-clob-client": {
+  "score": 0.16,
+  "confidence": 0.93
+ },
+ "portaudio-rs": {
+  "score": 1.03,
+  "confidence": 0.8
+ },
+ "postgres-protocol": {
+  "score": 0.98,
+  "confidence": 0.72
+ },
+ "postscript": {
+  "score": 0.75,
+  "confidence": 0.65
+ },
+ "pprof": {
+  "score": 1.71,
+  "confidence": 0.49
+ },
+ "pqcrypto": {
+  "score": 1.01,
+  "confidence": 0.73
+ },
+ "prettytable-rs": {
+  "score": 1.72,
+  "confidence": 0.63
+ },
+ "protobuf": {
+  "score": 2.37,
+  "confidence": 0.62
+ },
+ "pty": {
+  "score": 1.51,
+  "confidence": 0.62
+ },
+ "quinn-proto": {
+  "score": 1.12,
+  "confidence": 0.72
+ },
+ "rage": {
+  "score": 2.42,
+  "confidence": 0.17
+ },
+ "rdiff": {
+  "score": 0.9,
+  "confidence": 0.54
+ },
+ "ref-swap": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "rio": {
+  "score": 1.86,
+  "confidence": 0.47
+ },
+ "rkyv": {
+  "score": 1.55,
+  "confidence": 0.67
+ },
+ "rmcp": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "rojo": {
+  "score": 1.22,
+  "confidence": 0.36
+ },
+ "rulinalg": {
+  "score": 0.88,
+  "confidence": 0.59
+ },
+ "rusb": {
+  "score": 1.21,
+  "confidence": 0.64
+ },
+ "rusoto_credential": {
+  "score": 0.74,
+  "confidence": 0.76
+ },
+ "rust_sodium": {
+  "score": 1.68,
+  "confidence": 0.57
+ },
+ "rustdecimal": {
+  "score": 1.55,
+  "confidence": 0.68
+ },
+ "rustls-ffi": {
+  "score": 1.08,
+  "confidence": 0.76
+ },
+ "rustsec": {
+  "score": 2.12,
+  "confidence": 0.58
+ },
+ "rusttype": {
+  "score": 1.54,
+  "confidence": 0.68
+ },
+ "rustybuzz": {
+  "score": 0.9,
+  "confidence": 0.73
+ },
+ "s2n-quic": {
+  "score": 1.51,
+  "confidence": 0.64
+ },
+ "safemem": {
+  "score": 1.09,
+  "confidence": 0.66
+ },
+ "sailfish": {
+  "score": 0.89,
+  "confidence": 0.58
+ },
+ "sass-rs": {
+  "score": 1.17,
+  "confidence": 0.8
+ },
+ "sauron": {
+  "score": 1.42,
+  "confidence": 0.51
+ },
+ "scanner": {
+  "score": 2.16,
+  "confidence": 0.32
+ },
+ "scratchpad": {
+  "score": 1.25,
+  "confidence": 0.53
+ },
+ "secure-gate": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "security-framework": {
+  "score": 1.61,
+  "confidence": 0.19
+ },
+ "serde-json-wasm": {
+  "score": 0.92,
+  "confidence": 0.78
+ },
+ "serde_bencode": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "serde_yml": {
+  "score": 1.48,
+  "confidence": 0.68
+ },
+ "servo-fontconfig": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "shaman": {
+  "score": 1.25,
+  "confidence": 0.4
+ },
+ "shamir": {
+  "score": 0.8,
+  "confidence": 0.6
+ },
+ "simple_asn1": {
+  "score": 0.85,
+  "confidence": 0.74
+ },
+ "skiplist": {
+  "score": 1.11,
+  "confidence": 0.7
+ },
+ "smithy": {
+  "score": 2.06,
+  "confidence": 0.57
+ },
+ "stackvector": {
+  "score": 1.25,
+  "confidence": 0.7
+ },
+ "static_cell": {
+  "score": 1.26,
+  "confidence": 0.74
+ },
+ "stb_image": {
+  "score": 2.17,
+  "confidence": 0.26
+ },
+ "steamworks": {
+  "score": 1.41,
+  "confidence": 0.74
+ },
+ "surf": {
+  "score": 2.22,
+  "confidence": 0.32
+ },
+ "SurrealDB": {
+  "score": 1.28,
+  "confidence": 0.76
+ },
+ "temporary": {
+  "score": 1.66,
+  "confidence": 0.42
+ },
+ "thrift": {
+  "score": 1.85,
+  "confidence": 0.51
+ },
+ "Tiberius": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "time-sync": {
+  "score": 0.87,
+  "confidence": 0.53
+ },
+ "tiny-server": {
+  "score": 1.07,
+  "confidence": 0.7
+ },
+ "tls-listener": {
+  "score": 0.74,
+  "confidence": 0.7
+ },
+ "tokio-codec": {
+  "score": 1.29,
+  "confidence": 0.62
+ },
+ "unic-idna": {
+  "score": 1.18,
+  "confidence": 0.75
+ },
+ "unic-normal": {
+  "score": 0.96,
+  "confidence": 0.76
+ },
+ "unic-segment": {
+  "score": 1.3,
+  "confidence": 0.66
+ },
+ "willow": {
+  "score": 1.0,
+  "confidence": 0.52
+ },
+ "ws-rs": {
+  "score": 2.22,
+  "confidence": 0.64
+ },
+ "wtx": {
+  "score": 1.0,
+  "confidence": 0.52
+ },
+ "zino": {
+  "score": 1.15,
+  "confidence": 0.56
+ },
+ "OrbTK": {
+  "score": 0.88,
+  "confidence": 0.8
+ },
+ "bevy_rapier3d": {
+  "score": 1.0,
+  "confidence": 0.8
+ },
+ "deno_core": {
+  "score": 0.97,
+  "confidence": 0.73
+ },
+ "dfdx": {
+  "score": 0.96,
+  "confidence": 0.77
+ },
+ "floem": {
+  "score": 0.69,
+  "confidence": 0.76
+ },
+ "kira": {
+  "score": 1.82,
+  "confidence": 0.32
+ },
+ "leptos_router": {
+  "score": 1.12,
+  "confidence": 0.82
+ },
+ "lightningcss": {
+  "score": 1.5,
+  "confidence": 0.68
+ },
+ "napi-derive": {
+  "score": 1.17,
+  "confidence": 0.78
+ },
+ "oxc_parser": {
+  "score": 0.96,
+  "confidence": 0.76
+ },
+ "perseus": {
+  "score": 1.33,
+  "confidence": 0.66
+ },
+ "relm4": {
+  "score": 1.49,
+  "confidence": 0.68
+ },
+ "riscv-rt": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "stylist": {
+  "score": 1.88,
+  "confidence": 0.32
+ },
+ "subxt": {
+  "score": 0.69,
+  "confidence": 0.76
+ },
+ "swc_common": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ "worker": {
+  "score": 2.12,
+  "confidence": 0.36
+ },
+ "xilem": {
+  "score": 1.06,
+  "confidence": 0.69
+ },
+ "tokio-compat": {
+  "score": 1.13,
+  "confidence": 0.7
+ },
+ "tokio-executor": {
+  "score": 1.23,
+  "confidence": 0.4
+ },
+ "tokio-process": {
+  "score": 0.94,
+  "confidence": 0.57
+ },
+ "tokio-reactor": {
+  "score": 0.98,
+  "confidence": 0.54
+ },
+ "tokio-sync": {
+  "score": 1.96,
+  "confidence": 0.43
+ },
+ "tokio-tar": {
+  "score": 1.14,
+  "confidence": 0.73
+ },
+ "tokio-threadpool": {
+  "score": 1.48,
+  "confidence": 0.53
+ },
+ "tokio-tls": {
+  "score": 1.43,
+  "confidence": 0.57
+ },
+ "totp-rs": {
+  "score": 1.05,
+  "confidence": 0.78
+ },
+ "tower-web": {
+  "score": 1.46,
+  "confidence": 0.68
+ },
+ "tracing-check": {
+  "score": 0.65,
+  "confidence": 0.7
+ },
+ "tract-nnef": {
+  "score": 0.88,
+  "confidence": 0.56
+ },
+ "transpose": {
+  "score": 1.49,
+  "confidence": 0.57
+ },
+ "tree-sitter-pkl": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "trillium": {
+  "score": 1.25,
+  "confidence": 0.62
+ },
+ "trust-dns-proto": {
+  "score": 1.36,
+  "confidence": 0.71
+ },
+ "trust-dns-server": {
+  "score": 1.38,
+  "confidence": 0.7
+ },
+ "tui": {
+  "score": 2.33,
+  "confidence": 0.62
+ },
+ "twoway": {
+  "score": 0.99,
+  "confidence": 0.66
+ },
+ "typed-html": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "unic-bidi": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "unic-char": {
+  "score": 1.27,
+  "confidence": 0.67
+ },
+ "unic-char-property": {
+  "score": 0.99,
+  "confidence": 0.74
+ },
+ "unic-char-range": {
+  "score": 0.76,
+  "confidence": 0.75
+ },
+ "unic-emoji": {
+  "score": 0.95,
+  "confidence": 0.78
+ },
+ "yew-router": {
+  "score": 1.05,
+  "confidence": 0.82
+ },
+ "ar": {
+  "score": 2.09,
+  "confidence": 0.22
+ },
+ "bv": {
+  "score": 1.29,
+  "confidence": 0.36
+ },
+ "bw": {
+  "score": 1.26,
+  "confidence": 0.38
+ },
+ "bx": {
+  "score": 2.05,
+  "confidence": 0.34
+ },
+ "by": {
+  "score": 3.06,
+  "confidence": 0.0
+ },
+ "bz": {
+  "score": 1.96,
+  "confidence": 0.35
+ },
+ "c0": {
+  "score": 1.66,
+  "confidence": 0.2
+ },
+ "c1": {
+  "score": 2.12,
+  "confidence": 0.0
+ },
+ "c2": {
+  "score": 1.54,
+  "confidence": 0.43
+ },
+ "c3": {
+  "score": 1.74,
+  "confidence": 0.34
+ },
+ "c4": {
+  "score": 1.32,
+  "confidence": 0.51
+ },
+ "db-dump": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "concat": {
+  "score": 1.33,
+  "confidence": 0.36
+ },
+ "a0": {
+  "score": 1.36,
+  "confidence": 0.32
+ },
+ "a3": {
+  "score": 2.12,
+  "confidence": 0.26
+ },
+ "a4": {
+  "score": 1.48,
+  "confidence": 0.28
+ },
+ "a6": {
+  "score": 1.27,
+  "confidence": 0.34
+ },
+ "a7": {
+  "score": 1.47,
+  "confidence": 0.45
+ },
+ "a8": {
+  "score": 1.55,
+  "confidence": 0.48
+ },
+ "a9": {
+  "score": 1.44,
+  "confidence": 0.26
+ },
+ "a_": {
+  "score": 1.78,
+  "confidence": 0.07
+ },
+ "aa": {
+  "score": 1.31,
+  "confidence": 0.35
+ },
+ "ab": {
+  "score": 1.92,
+  "confidence": 0.26
+ },
+ "ac": {
+  "score": 1.73,
+  "confidence": 0.13
+ },
+ "ad": {
+  "score": 2.69,
+  "confidence": 0.03
+ },
+ "ae": {
+  "score": 1.6,
+  "confidence": 0.42
+ },
+ "af": {
+  "score": 2.03,
+  "confidence": 0.31
+ },
+ "ag": {
+  "score": 1.73,
+  "confidence": 0.12
+ },
+ "ah": {
+  "score": 2.85,
+  "confidence": 0.0
+ },
+ "ai": {
+  "score": 2.28,
+  "confidence": 0.2
+ },
+ "aj": {
+  "score": 1.95,
+  "confidence": 0.26
+ },
+ "ak": {
+  "score": 2.33,
+  "confidence": 0.12
+ },
+ "al": {
+  "score": 2.26,
+  "confidence": 0.15
+ },
+ "am": {
+  "score": 2.2,
+  "confidence": 0.0
+ },
+ "an": {
+  "score": 3.24,
+  "confidence": 0.0
+ },
+ "ao": {
+  "score": 1.36,
+  "confidence": 0.31
+ },
+ "ap": {
+  "score": 2.09,
+  "confidence": 0.23
+ },
+ "aq": {
+  "score": 1.42,
+  "confidence": 0.27
+ },
+ "Glommio": {
+  "score": 1.23,
+  "confidence": 0.7
+ },
+ "Monoio": {
+  "score": 2.83,
+  "confidence": 0.38
+ },
+ "pico-args": {
+  "score": 1.21,
+  "confidence": 0.75
+ },
+ "ggez": {
+  "score": 1.32,
+  "confidence": 0.76
+ },
+ "alloy-primitives": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "async-stripe": {
+  "score": 0.86,
+  "confidence": 0.7
+ },
+ "aws_lambda_events": {
+  "score": 1.02,
+  "confidence": 0.79
+ },
+ "azure_core": {
+  "score": 1.17,
+  "confidence": 0.74
+ },
+ "azure_storage_blobs": {
+  "score": 1.2,
+  "confidence": 0.74
+ },
+ "cocoa": {
+  "score": 1.3,
+  "confidence": 0.34
+ },
+ "conrod": {
+  "score": 1.12,
+  "confidence": 0.8
+ },
+ "async-coap": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "async-h1": {
+  "score": 0.89,
+  "confidence": 0.74
+ },
+ "atk-sys": {
+  "score": 0.92,
+  "confidence": 0.72
+ },
+ "atomic-option": {
+  "score": 0.89,
+  "confidence": 0.58
+ },
+ "audiopus_sys": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "auto_vec": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "autorand": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "av-data": {
+  "score": 1.09,
+  "confidence": 0.47
+ },
+ "aws-lc-fips-sys": {
+  "score": 0.68,
+  "confidence": 0.72
+ },
+ "aws-smithy-json": {
+  "score": 0.93,
+  "confidence": 0.77
+ },
+ "azure_security_keyvault_certificates": {
+  "score": 0.79,
+  "confidence": 0.72
+ },
+ "azure_security_keyvault_keys": {
+  "score": 0.78,
+  "confidence": 0.75
+ },
+ "azure_security_keyvault_secrets": {
+  "score": 1.01,
+  "confidence": 0.74
+ },
+ "badge": {
+  "score": 1.46,
+  "confidence": 0.48
+ },
+ "basek": {
+  "score": 1.22,
+  "confidence": 0.38
+ },
+ "basic_dsp_matrix": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "bcc": {
+  "score": 1.32,
+  "confidence": 0.5
+ },
+ "bcder": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "beef": {
+  "score": 2.18,
+  "confidence": 0.35
+ },
+ "below": {
+  "score": 2.19,
+  "confidence": 0.23
+ },
+ "better-macro": {
+  "score": 0.81,
+  "confidence": 0.6
+ },
+ "binary_vec_io": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "binjs_io": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "bip322": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "bitchomp": {
+  "score": 0.75,
+  "confidence": 0.6
+ },
+ "cortex-m-rtic": {
+  "score": 1.18,
+  "confidence": 0.68
+ },
+ "frame-support": {
+  "score": 0.9,
+  "confidence": 0.69
+ },
+ "halo2_proofs": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "hecs": {
+  "score": 1.74,
+  "confidence": 0.58
+ },
+ "lapin": {
+  "score": 1.42,
+  "confidence": 0.64
+ },
+ "linfa": {
+  "score": 1.21,
+  "confidence": 0.76
+ },
+ "loco-rs": {
+  "score": 1.1,
+  "confidence": 0.8
+ },
+ "nrf52840-hal": {
+  "score": 0.82,
+  "confidence": 0.74
+ },
+ "objc2": {
+  "score": 0.67,
+  "confidence": 0.76
+ },
+ "ort": {
+  "score": 1.71,
+  "confidence": 0.38
+ },
+ "panic-halt": {
+  "score": 0.98,
+  "confidence": 0.67
+ },
+ "parity-scale-codec": {
+  "score": 0.99,
+  "confidence": 0.72
+ },
+ "revm": {
+  "score": 1.01,
+  "confidence": 0.76
+ },
+ "rig-core": {
+  "score": 0.89,
+  "confidence": 0.56
+ },
+ "rp2040-hal": {
+  "score": 0.9,
+  "confidence": 0.76
+ },
+ "rustc-serialize": {
+  "score": 1.59,
+  "confidence": 0.6
+ },
+ "tch": {
+  "score": 1.15,
+  "confidence": 0.61
+ },
+ "teloxide": {
+  "score": 1.22,
+  "confidence": 0.79
+ },
+ "tokio-core": {
+  "score": 1.31,
+  "confidence": 0.6
+ },
+ "windows-core": {
+  "score": 1.48,
+  "confidence": 0.64
+ },
+ "wmi": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ "Silkenweb": {
+  "score": 0.95,
+  "confidence": 0.52
+ },
+ "UIBeam": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "Xilem Web": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "abomonation": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "abox": {
+  "score": 1.46,
+  "confidence": 0.51
+ },
+ "acc_reader": {
+  "score": 0.76,
+  "confidence": 0.64
+ },
+ "adtensor": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "alg_ds": {
+  "score": 1.09,
+  "confidence": 0.45
+ },
+ "algorithmica": {
+  "score": 0.71,
+  "confidence": 0.65
+ },
+ "aligned_box": {
+  "score": 0.7,
+  "confidence": 0.64
+ },
+ "alpm-rs": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "anon-vec": {
+  "score": 0.71,
+  "confidence": 0.65
+ },
+ "ant-releases": {
+  "score": 0.96,
+  "confidence": 0.5
+ },
+ "anymap2": {
+  "score": 0.83,
+  "confidence": 0.75
+ },
+ "aovec": {
+  "score": 1.15,
+  "confidence": 0.43
+ },
+ "apimock": {
+  "score": 0.81,
+  "confidence": 0.76
+ },
+ "apimock-server": {
+  "score": 0.65,
+  "confidence": 0.7
+ },
+ "append-only-vec": {
+  "score": 0.95,
+  "confidence": 0.72
+ },
+ "appendix": {
+  "score": 1.82,
+  "confidence": 0.09
+ },
+ "arenavec": {
+  "score": 2.21,
+  "confidence": 0.24
+ },
+ "ark-crypto-primitives": {
+  "score": 1.02,
+  "confidence": 0.74
+ },
+ "ark-r1cs-std": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "arone": {
+  "score": 1.6,
+  "confidence": 0.2
+ },
+ "arr": {
+  "score": 2.43,
+  "confidence": 0.1
+ },
+ "array-init-cursor": {
+  "score": 0.34,
+  "confidence": 0.83
+ },
+ "array-tools": {
+  "score": 0.76,
+  "confidence": 0.62
+ },
+ "asn1_der": {
+  "score": 1.05,
+  "confidence": 0.74
+ },
+ "astral-tl": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "astral-tokio-tar": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "cggmp21-keygen": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "cggmp24": {
+  "score": 0.39,
+  "confidence": 0.84
+ },
+ "chrono-english": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "chrono-tz-build": {
+  "score": 0.7,
+  "confidence": 0.77
+ },
+ "chrono_anchor": {
+  "score": 0.58,
+  "confidence": 0.73
+ },
+ "chttp": {
+  "score": 0.96,
+  "confidence": 0.55
+ },
+ "civet": {
+  "score": 1.26,
+  "confidence": 0.65
+ },
+ "ckb": {
+  "score": 0.84,
+  "confidence": 0.6
+ },
+ "claim": {
+  "score": 2.4,
+  "confidence": 0.12
+ },
+ "claxon": {
+  "score": 0.76,
+  "confidence": 0.63
+ },
+ "clear_on_drop": {
+  "score": 0.82,
+  "confidence": 0.72
+ },
+ "clob-sdk": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "codeq": {
+  "score": 0.61,
+  "confidence": 0.72
+ },
+ "compact_arena": {
+  "score": 1.29,
+  "confidence": 0.7
+ },
+ "compu-brotli-sys": {
+  "score": 0.38,
+  "confidence": 0.83
+ },
+ "concread": {
+  "score": 0.97,
+  "confidence": 0.68
+ },
+ "conduit-hyper": {
+  "score": 0.91,
+  "confidence": 0.67
+ },
+ "connectrpc": {
+  "score": 1.02,
+  "confidence": 0.76
+ },
+ "conquer-once": {
+  "score": 1.07,
+  "confidence": 0.44
+ },
+ "conqueue": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "conrod_core": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "const-cstr": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "convec": {
+  "score": 0.97,
+  "confidence": 0.52
+ },
+ "cosmian_kyber": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "cosmwasm-vm": {
+  "score": 0.74,
+  "confidence": 0.78
+ },
+ "cot": {
+  "score": 1.04,
+  "confidence": 0.48
+ },
+ "cve-rs": {
+  "score": 0.9,
+  "confidence": 0.74
+ },
+ "cw0": {
+  "score": 0.72,
+  "confidence": 0.66
+ },
+ "dahl-salso": {
+  "score": 0.64,
+  "confidence": 0.67
+ },
+ "dces": {
+  "score": 0.78,
+  "confidence": 0.6
+ },
+ "dcrypt-algorithms": {
+  "score": 1.11,
+  "confidence": 0.42
+ },
+ "dcrypt-api": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "dcrypt-sign": {
+  "score": 0.49,
+  "confidence": 0.78
+ },
+ "dcrypt-symmetric": {
+  "score": 0.57,
+  "confidence": 0.74
+ },
+ "derive-com-impl": {
+  "score": 0.47,
+  "confidence": 0.8
+ },
+ "direct_ring_buffer": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "disrustor": {
+  "score": 1.03,
+  "confidence": 0.49
+ },
+ "dodrio": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "double-checked-cell": {
+  "score": 0.78,
+  "confidence": 0.61
+ },
+ "draco": {
+  "score": 1.09,
+  "confidence": 0.48
+ },
+ "dryoc": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "dumle": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ "dyn-future": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "dync": {
+  "score": 0.78,
+  "confidence": 0.61
+ },
+ "ease": {
+  "score": 1.51,
+  "confidence": 0.46
+ },
+ "eazip": {
+  "score": 1.21,
+  "confidence": 0.52
+ },
+ "electrumd": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "emap": {
+  "score": 1.4,
+  "confidence": 0.32
+ },
+ "env-test-guard": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "eventio": {
+  "score": 1.24,
+  "confidence": 0.57
+ },
+ "bite": {
+  "score": 1.94,
+  "confidence": 0.34
+ },
+ "bitmaps": {
+  "score": 1.52,
+  "confidence": 0.52
+ },
+ "block-cipher": {
+  "score": 1.36,
+  "confidence": 0.62
+ },
+ "block-cipher-trait": {
+  "score": 0.79,
+  "confidence": 0.7
+ },
+ "boxfnonce": {
+  "score": 1.36,
+  "confidence": 0.48
+ },
+ "bra": {
+  "score": 2.02,
+  "confidence": 0.0
+ },
+ "bronzedb-protocol": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "brotli-sys": {
+  "score": 1.16,
+  "confidence": 0.76
+ },
+ "bsr58": {
+  "score": 1.04,
+  "confidence": 0.72
+ },
+ "bsv-rs": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "buf_redux": {
+  "score": 0.94,
+  "confidence": 0.53
+ },
+ "buffoon": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "build_dep": {
+  "score": 0.67,
+  "confidence": 0.7
+ },
+ "bun_collections": {
+  "score": 0.62,
+  "confidence": 0.69
+ },
+ "bunch": {
+  "score": 1.65,
+  "confidence": 0.34
+ },
+ "buttplug": {
+  "score": 2.69,
+  "confidence": 0.27
+ },
+ "cache": {
+  "score": 2.56,
+  "confidence": 0.14
+ },
+ "caja": {
+  "score": 1.1,
+  "confidence": 0.44
+ },
+ "cap-async-std": {
+  "score": 0.92,
+  "confidence": 0.52
+ },
+ "cap-primitives": {
+  "score": 0.93,
+  "confidence": 0.53
+ },
+ "cbox": {
+  "score": 0.92,
+  "confidence": 0.55
+ },
+ "cdshealpix": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "cell-project": {
+  "score": 1.22,
+  "confidence": 0.4
+ },
+ "cgc": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "cggmp21": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "evm-units": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "evtx": {
+  "score": 0.98,
+  "confidence": 0.7
+ },
+ "exploration": {
+  "score": 1.65,
+  "confidence": 0.17
+ },
+ "fake-static": {
+  "score": 0.47,
+  "confidence": 0.77
+ },
+ "fast-able": {
+  "score": 1.19,
+  "confidence": 0.4
+ },
+ "fast-float2": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "fast_id_map": {
+  "score": 0.57,
+  "confidence": 0.74
+ },
+ "fehler": {
+  "score": 1.13,
+  "confidence": 0.44
+ },
+ "ffi_utils": {
+  "score": 0.54,
+  "confidence": 0.76
+ },
+ "fil-ocl": {
+  "score": 0.82,
+  "confidence": 0.6
+ },
+ "filesystem": {
+  "score": 2.28,
+  "confidence": 0.24
+ },
+ "finch-rust": {
+  "score": 0.79,
+  "confidence": 0.64
+ },
+ "fips204": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "flumedb": {
+  "score": 0.54,
+  "confidence": 0.75
+ },
+ "frender": {
+  "score": 1.17,
+  "confidence": 0.4
+ },
+ "fruity": {
+  "score": 2.54,
+  "confidence": 0.06
+ },
+ "ftd2xx-embedded-hal": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "fulgur": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ "fyrox-core": {
+  "score": 0.63,
+  "confidence": 0.76
+ },
+ "gabby-types-sec": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "gdk-sys": {
+  "score": 0.69,
+  "confidence": 0.76
+ },
+ "gdkwayland": {
+  "score": 0.66,
+  "confidence": 0.74
+ },
+ "gdkwayland-sys": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "gdkx11": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "gdkx11-sys": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "lexer": {
+  "score": 1.88,
+  "confidence": 0.43
+ },
+ "lfest-main": {
+  "score": 1.08,
+  "confidence": 0.44
+ },
+ "libcrux-aesgcm": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "libcrux-chacha20poly1305": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "libcrux-ecdh": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "libcrux-ecdsa": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "libcrux-ed25519": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "libcrux-hmac-drbg": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "libcrux-intrinsics": {
+  "score": 0.27,
+  "confidence": 0.86
+ },
+ "libcrux-kem": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "libcrux-ml-dsa": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "libcrux-poly1305": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "libcrux-psq": {
+  "score": 0.23,
+  "confidence": 0.89
+ },
+ "libcrux-secrets": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "libcrux-sha3": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "libdav1d-sys": {
+  "score": 0.79,
+  "confidence": 0.75
+ },
+ "libp2p-deflate": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "libp2p-gossipsub": {
+  "score": 0.87,
+  "confidence": 0.76
+ },
+ "libp2p-quic": {
+  "score": 0.99,
+  "confidence": 0.76
+ },
+ "libp2p-rendezvous": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "libp2p-tokio-socks5": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "libsbc": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "libsecp256k1-rs": {
+  "score": 1.31,
+  "confidence": 0.72
+ },
+ "libwebp-sys": {
+  "score": 1.15,
+  "confidence": 0.8
+ },
+ "libwebp-sys2": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "libyml": {
+  "score": 1.18,
+  "confidence": 0.43
+ },
+ "littest": {
+  "score": 2.54,
+  "confidence": 0.13
+ },
+ "lmdb-rs": {
+  "score": 1.24,
+  "confidence": 0.72
+ },
+ "loopdev": {
+  "score": 0.85,
+  "confidence": 0.62
+ },
+ "lucet-runtime": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "lucet-runtime-internals": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "lwd-uri-util": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "lzf": {
+  "score": 1.06,
+  "confidence": 0.71
+ },
+ "maligned": {
+  "score": 0.94,
+  "confidence": 0.51
+ },
+ "manzana": {
+  "score": 1.16,
+  "confidence": 0.44
+ },
+ "mapr": {
+  "score": 0.98,
+  "confidence": 0.51
+ },
+ "max7301": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "may_queue": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "messagepack-rs": {
+  "score": 1.86,
+  "confidence": 0.66
+ },
+ "metacall": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "mews": {
+  "score": 0.89,
+  "confidence": 0.53
+ },
+ "mika": {
+  "score": 1.11,
+  "confidence": 0.45
+ },
+ "miow": {
+  "score": 1.0,
+  "confidence": 0.48
+ },
+ "miscreant": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ "mnl": {
+  "score": 0.74,
+  "confidence": 0.61
+ },
+ "mod3d-base": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "molecule": {
+  "score": 1.88,
+  "confidence": 0.41
+ },
+ "monero-api": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "monero-rpc-rs": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "mopa": {
+  "score": 0.87,
+  "confidence": 0.53
+ },
+ "gfwx": {
+  "score": 0.62,
+  "confidence": 0.73
+ },
+ "gix-attributes": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "gix-date": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "gix-features": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "gix-fs": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "gix-index": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "gix-path": {
+  "score": 0.62,
+  "confidence": 0.71
+ },
+ "gix-transport": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "gix-worktree": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "gix-worktree-state": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "gotatun": {
+  "score": 1.49,
+  "confidence": 0.26
+ },
+ "graphul": {
+  "score": 0.71,
+  "confidence": 0.68
+ },
+ "greentic-setup": {
+  "score": 1.06,
+  "confidence": 0.46
+ },
+ "greentic-setup-dev": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "gtk-layer-shell-sys": {
+  "score": 0.35,
+  "confidence": 0.83
+ },
+ "gtk-sys": {
+  "score": 1.09,
+  "confidence": 0.78
+ },
+ "gtk3-macros": {
+  "score": 0.62,
+  "confidence": 0.76
+ },
+ "hann-rs-service": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "heifer-hevc-dec": {
+  "score": 0.23,
+  "confidence": 0.89
+ },
+ "heifer-isobmff": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "hesk": {
+  "score": 0.92,
+  "confidence": 0.55
+ },
+ "hickory-recursor": {
+  "score": 1.23,
+  "confidence": 0.7
+ },
+ "hipstr": {
+  "score": 0.97,
+  "confidence": 0.53
+ },
+ "hivex": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "horrorshow": {
+  "score": 1.53,
+  "confidence": 0.52
+ },
+ "hpke-rs": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "hpke-rs-rust-crypto": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "hugepage-rs": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ "hydrogen": {
+  "score": 1.25,
+  "confidence": 0.36
+ },
+ "i_tree": {
+  "score": 0.57,
+  "confidence": 0.74
+ },
+ "i_triangle": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "ic-cipher": {
+  "score": 1.01,
+  "confidence": 0.64
+ },
+ "iceoryx2-bb-container": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "if-cfg": {
+  "score": 1.0,
+  "confidence": 0.48
+ },
+ "imbl-sized-chunks": {
+  "score": 1.51,
+  "confidence": 0.52
+ },
+ "inconceivable": {
+  "score": 1.28,
+  "confidence": 0.34
+ },
+ "insert_many": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "intaglio": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "interfaces2": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "interledger-packet": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "jsonrpc-quic": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "juniper_hyper": {
+  "score": 1.25,
+  "confidence": 0.64
+ },
+ "jxl-grid": {
+  "score": 0.3,
+  "confidence": 0.87
+ },
+ "kamadak-exif": {
+  "score": 0.82,
+  "confidence": 0.75
+ },
+ "kekbit": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "kinglet": {
+  "score": 0.76,
+  "confidence": 0.63
+ },
+ "kuchiki": {
+  "score": 1.44,
+  "confidence": 0.64
+ },
+ "kuva": {
+  "score": 2.42,
+  "confidence": 0.21
+ },
+ "latex-rust": {
+  "score": 0.42,
+  "confidence": 0.81
+ },
+ "lever": {
+  "score": 1.89,
+  "confidence": 0.36
+ },
+ "pingora-cache": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "pnet_packet": {
+  "score": 1.39,
+  "confidence": 0.68
+ },
+ "pqc_kyber": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "pqcrypto-classicmceliece": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "pqcrypto-dilithium": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "pqcrypto-falcon": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "pqcrypto-hqc": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "pqcrypto-internals": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "pqcrypto-kyber": {
+  "score": 0.54,
+  "confidence": 0.72
+ },
+ "pqcrypto-mldsa": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "pqcrypto-mlkem": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "pqcrypto-sphincsplus": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "pqcrypto-traits": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "pretty-changelog-logger": {
+  "score": 0.82,
+  "confidence": 0.62
+ },
+ "proc-macro-en": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "proc-macro-error2": {
+  "score": 0.85,
+  "confidence": 0.8
+ },
+ "puccinier": {
+  "score": 0.57,
+  "confidence": 0.71
+ },
+ "qcell": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "quic-p2p": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "quickersort": {
+  "score": 0.6,
+  "confidence": 0.73
+ },
+ "quinn-udp": {
+  "score": 1.28,
+  "confidence": 0.68
+ },
+ "qwutils": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "r2d2_odbc": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "rand_os": {
+  "score": 1.03,
+  "confidence": 0.73
+ },
+ "raw-cpuid": {
+  "score": 1.11,
+  "confidence": 0.68
+ },
+ "ocipkg": {
+  "score": 1.27,
+  "confidence": 0.36
+ },
+ "odoh-rs": {
+  "score": 1.35,
+  "confidence": 0.31
+ },
+ "olm-sys": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "onering": {
+  "score": 2.31,
+  "confidence": 0.15
+ },
+ "oneringbuf": {
+  "score": 2.05,
+  "confidence": 0.29
+ },
+ "openh264-sys2": {
+  "score": 0.75,
+  "confidence": 0.74
+ },
+ "openpgp-card-sequoia": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "openpgp-cert-d": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "openslide": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "openvpn-plugin-rs": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "ordnung": {
+  "score": 1.26,
+  "confidence": 0.36
+ },
+ "orx-pinned-vec": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "orx-split-vec": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "os_socketaddr": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "out-reference": {
+  "score": 0.49,
+  "confidence": 0.74
+ },
+ "outer_cgi": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "owned-alloc": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ "oxml": {
+  "score": 0.77,
+  "confidence": 0.62
+ },
+ "ozone": {
+  "score": 1.65,
+  "confidence": 0.47
+ },
+ "p521": {
+  "score": 1.01,
+  "confidence": 0.5
+ },
+ "paillier-zk": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "pam-bindings": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "parc": {
+  "score": 2.02,
+  "confidence": 0.34
+ },
+ "pared": {
+  "score": 1.54,
+  "confidence": 0.46
+ },
+ "parity-util-mem": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "mozwire": {
+  "score": 1.13,
+  "confidence": 0.42
+ },
+ "ms3d": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "multi_mut": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "multiqueue": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "multiqueue2": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "mutringbuf": {
+  "score": 1.58,
+  "confidence": 0.22
+ },
+ "mykey": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ "mysten-metrics": {
+  "score": 1.59,
+  "confidence": 0.42
+ },
+ "mz-avro": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "nano_arena": {
+  "score": 1.33,
+  "confidence": 0.66
+ },
+ "nb-connect": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "nftnl": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "nix-nar": {
+  "score": 0.73,
+  "confidence": 0.66
+ },
+ "noise_search": {
+  "score": 0.95,
+  "confidence": 0.52
+ },
+ "nostr-keyring": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "nostr-relay-builder": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "nostr-relay-pool": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "noyalib": {
+  "score": 0.72,
+  "confidence": 0.62
+ },
+ "numkeys": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "numkeys-cli": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "numkeys-client": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "numkeys-core": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "numkeys-crypto": {
+  "score": 0.43,
+  "confidence": 0.82
+ },
+ "numkeys-node": {
+  "score": 0.18,
+  "confidence": 0.94
+ },
+ "numkeys-types": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "rcu_cell": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "redox_uefi_std": {
+  "score": 0.26,
+  "confidence": 0.86
+ },
+ "reffers": {
+  "score": 1.49,
+  "confidence": 0.43
+ },
+ "registry-win": {
+  "score": 0.58,
+  "confidence": 0.71
+ },
+ "remove_dir_all": {
+  "score": 0.93,
+  "confidence": 0.55
+ },
+ "renderdoc": {
+  "score": 1.13,
+  "confidence": 0.69
+ },
+ "rental": {
+  "score": 1.53,
+  "confidence": 0.46
+ },
+ "replit_ruspty": {
+  "score": 0.22,
+  "confidence": 0.92
+ },
+ "rio-vt": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "rmpv": {
+  "score": 1.07,
+  "confidence": 0.73
+ },
+ "rosenpass": {
+  "score": 0.89,
+  "confidence": 0.58
+ },
+ "rpc-check": {
+  "score": 0.43,
+  "confidence": 0.81
+ },
+ "rquickjs-sys": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "rsa-export": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "rshtml": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "rssn": {
+  "score": 0.71,
+  "confidence": 0.68
+ },
+ "rtrb": {
+  "score": 1.06,
+  "confidence": 0.65
+ },
+ "rtvm-interpreter": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "ructe": {
+  "score": 1.28,
+  "confidence": 0.38
+ },
+ "ruint": {
+  "score": 1.0,
+  "confidence": 0.5
+ },
+ "rulex": {
+  "score": 0.81,
+  "confidence": 0.62
+ },
+ "ruma-identifiers-validation": {
+  "score": 0.29,
+  "confidence": 0.87
+ },
+ "ruspiro-singleton": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "russh-cryptovec": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "rust-i18n-support": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "rustdx": {
+  "score": 0.78,
+  "confidence": 0.63
+ },
+ "rustful": {
+  "score": 0.92,
+  "confidence": 0.57
+ },
+ "rustless": {
+  "score": 0.84,
+  "confidence": 0.59
+ },
+ "rustpython-vm": {
+  "score": 0.87,
+  "confidence": 0.74
+ },
+ "rustsec-example-crate": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "rusty_paseto": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "rustyscript": {
+  "score": 1.0,
+  "confidence": 0.67
+ },
+ "rutie": {
+  "score": 0.94,
+  "confidence": 0.54
+ },
+ "ruukh": {
+  "score": 0.95,
+  "confidence": 0.5
+ },
+ "sad-rsa": {
+  "score": 1.34,
+  "confidence": 0.48
+ },
+ "safe-agent-rs": {
+  "score": 0.47,
+  "confidence": 0.79
+ },
+ "safe-api": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "safe-nd": {
+  "score": 0.75,
+  "confidence": 0.66
+ },
+ "safe_app": {
+  "score": 0.77,
+  "confidence": 0.64
+ },
+ "safe_authenticator": {
+  "score": 0.46,
+  "confidence": 0.76
+ },
+ "safe_bindgen": {
+  "score": 0.82,
+  "confidence": 0.59
+ },
+ "safe_core": {
+  "score": 0.53,
+  "confidence": 0.73
+ },
+ "safe_vault": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "sappers": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "scaly": {
+  "score": 0.81,
+  "confidence": 0.56
+ },
+ "scottqueue": {
+  "score": 0.58,
+  "confidence": 0.69
+ },
+ "sec-gemini": {
+  "score": 0.54,
+  "confidence": 0.76
+ },
+ "secmem-proc": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "sequoia-git": {
+  "score": 0.98,
+  "confidence": 0.71
+ },
+ "sequoia-net": {
+  "score": 0.91,
+  "confidence": 0.68
+ },
+ "serd": {
+  "score": 4.11,
+  "confidence": 0.32
+ },
+ "sevenz-rust": {
+  "score": 0.89,
+  "confidence": 0.79
+ },
+ "sevenz-rust2": {
+  "score": 0.6,
+  "confidence": 0.71
+ },
+ "sha-rst": {
+  "score": 2.52,
+  "confidence": 0.13
+ },
+ "sha-rust": {
+  "score": 1.69,
+  "confidence": 0.53
+ },
+ "sharks": {
+  "score": 1.1,
+  "confidence": 0.44
+ },
+ "sheets-diff": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "shinchina": {
+  "score": 0.83,
+  "confidence": 0.62
+ },
+ "shinchina-test": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "shio": {
+  "score": 2.23,
+  "confidence": 0.28
+ },
+ "signal-simple": {
+  "score": 1.2,
+  "confidence": 0.64
+ },
+ "simd-json-derive": {
+  "score": 0.6,
+  "confidence": 0.74
+ },
+ "simple-slab": {
+  "score": 0.89,
+  "confidence": 0.57
+ },
+ "slack-morphism": {
+  "score": 0.94,
+  "confidence": 0.77
+ },
+ "slice-deque": {
+  "score": 0.86,
+  "confidence": 0.6
+ },
+ "slice-ring-buffer": {
+  "score": 0.75,
+  "confidence": 0.63
+ },
+ "slock": {
+  "score": 2.09,
+  "confidence": 0.24
+ },
+ "smallstr": {
+  "score": 1.23,
+  "confidence": 0.74
+ },
+ "sn-releases": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "solana_rbpf": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "solicit": {
+  "score": 1.1,
+  "confidence": 0.43
+ },
+ "sp-sized-chunks": {
+  "score": 0.57,
+  "confidence": 0.74
+ },
+ "spair": {
+  "score": 1.12,
+  "confidence": 0.44
+ },
+ "spirv_headers": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "spl-token-swap": {
+  "score": 0.59,
+  "confidence": 0.73
+ },
+ "tandem": {
+  "score": 1.07,
+  "confidence": 0.62
+ },
+ "tandem_garble_interop": {
+  "score": 0.16,
+  "confidence": 0.96
+ },
+ "tandem_http_client": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "tandem_http_server": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ "tanton_engine": {
+  "score": 0.38,
+  "confidence": 0.84
+ },
+ "tauri-winrt-notifications": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "tdx-guest": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "tdx_workload_attestation": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "tectonic_xdv": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "tessera-tool": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "thex": {
+  "score": 1.67,
+  "confidence": 0.19
+ },
+ "threadalone": {
+  "score": 0.86,
+  "confidence": 0.56
+ },
+ "ticketed_lock": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "time_calibrator": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "time_calibrators": {
+  "score": 0.31,
+  "confidence": 0.82
+ },
+ "tiny_future": {
+  "score": 1.22,
+  "confidence": 0.58
+ },
+ "tinymember": {
+  "score": 0.58,
+  "confidence": 0.71
+ },
+ "tk-http": {
+  "score": 0.68,
+  "confidence": 0.7
+ },
+ "tokio-current-thread": {
+  "score": 1.48,
+  "confidence": 0.58
+ },
+ "tokio-proto": {
+  "score": 0.94,
+  "confidence": 0.68
+ },
+ "tokio-rate-limit": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ "tokio-uds": {
+  "score": 1.18,
+  "confidence": 0.7
+ },
+ "toodee": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "toolshed": {
+  "score": 0.96,
+  "confidence": 0.48
+ },
+ "tor-circmgr": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "totally-safe-transmute": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "tough": {
+  "score": 1.98,
+  "confidence": 0.0
+ },
+ "toxid": {
+  "score": 1.03,
+  "confidence": 0.52
+ },
+ "tracing-ethers": {
+  "score": 0.47,
+  "confidence": 0.77
+ },
+ "tracing_checks": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "traitobject": {
+  "score": 0.46,
+  "confidence": 0.76
+ },
+ "tree-sitter-perl-next": {
+  "score": 0.25,
+  "confidence": 0.89
+ },
+ "tree_magic": {
+  "score": 0.77,
+  "confidence": 0.64
+ },
+ "tremor-script": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "trillium-client": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "trillium-http": {
+  "score": 1.33,
+  "confidence": 0.65
+ },
+ "triton-vm": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "try-mutex": {
+  "score": 0.87,
+  "confidence": 0.58
+ },
+ "tsify-next": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "uncbv": {
+  "score": 1.06,
+  "confidence": 0.49
+ },
+ "unic-char-basics": {
+  "score": 0.79,
+  "confidence": 0.72
+ },
+ "unic-cli": {
+  "score": 1.2,
+  "confidence": 0.7
+ },
+ "unic-emoji-char": {
+  "score": 0.76,
+  "confidence": 0.78
+ },
+ "unic-idna-mapping": {
+  "score": 0.57,
+  "confidence": 0.71
+ },
+ "unic-idna-punycode": {
+  "score": 1.04,
+  "confidence": 0.7
+ },
+ "unic-ucd-age": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "unic-ucd-bidi": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "unic-ucd-block": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "unic-ucd-case": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "unic-ucd-category": {
+  "score": 0.68,
+  "confidence": 0.75
+ },
+ "sqlcipher-src": {
+  "score": 0.66,
+  "confidence": 0.73
+ },
+ "squark": {
+  "score": 0.87,
+  "confidence": 0.55
+ },
+ "sqz": {
+  "score": 1.01,
+  "confidence": 0.62
+ },
+ "srtemplate": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "ssdeep": {
+  "score": 0.58,
+  "confidence": 0.73
+ },
+ "stable_vec": {
+  "score": 0.7,
+  "confidence": 0.62
+ },
+ "stack-graphs": {
+  "score": 0.76,
+  "confidence": 0.72
+ },
+ "stack_collections": {
+  "score": 0.83,
+  "confidence": 0.72
+ },
+ "stack_dst": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "stainless_ffmpeg": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "static-alloc": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "static_type_map": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "statsrelay-protobuf": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "stb_truetype": {
+  "score": 1.17,
+  "confidence": 0.61
+ },
+ "stpl": {
+  "score": 0.71,
+  "confidence": 0.62
+ },
+ "strason": {
+  "score": 1.81,
+  "confidence": 0.08
+ },
+ "stream-cipher": {
+  "score": 0.97,
+  "confidence": 0.7
+ },
+ "streebog": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "sui-execution-cut": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "suppaftp": {
+  "score": 1.33,
+  "confidence": 0.62
+ },
+ "surrealdb-core": {
+  "score": 0.91,
+  "confidence": 0.78
+ },
+ "surrealkv": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "svix": {
+  "score": 1.33,
+  "confidence": 0.72
+ },
+ "syncpool": {
+  "score": 1.16,
+  "confidence": 0.44
+ },
+ "tako": {
+  "score": 1.41,
+  "confidence": 0.5
+ },
+ "unic-ucd-common": {
+  "score": 0.77,
+  "confidence": 0.71
+ },
+ "unic-ucd-core": {
+  "score": 0.77,
+  "confidence": 0.71
+ },
+ "unic-ucd-hangul": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "unic-ucd-ident": {
+  "score": 0.66,
+  "confidence": 0.73
+ },
+ "unic-ucd-name": {
+  "score": 0.65,
+  "confidence": 0.74
+ },
+ "unic-ucd-name_aliases": {
+  "score": 0.27,
+  "confidence": 0.87
+ },
+ "unic-ucd-normal": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "unic-ucd-segment": {
+  "score": 0.79,
+  "confidence": 0.76
+ },
+ "unic-ucd-version": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "unic-utils": {
+  "score": 1.06,
+  "confidence": 0.72
+ },
+ "xitca-web": {
+  "score": 2.17,
+  "confidence": 0.36
+ },
+ "AcceptXMR": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "oxc_allocator": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "swc_ecma_ast": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "swc_ecma_parser": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "tract-onnx": {
+  "score": 0.53,
+  "confidence": 0.75
  }
 }

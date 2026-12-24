@@ -38,5 +38,40 @@
   "title": "dataflow programming",
   "verdict": "own",
   "about": "dataflow programming paradigm, node-based visual programming"
+ },
+ "Point-free style": {
+  "title": "point-free style",
+  "verdict": "own",
+  "about": "tacit functional style, composing functions without naming arguments"
+ },
+ "Structured concurrency": {
+  "title": "structured concurrency",
+  "verdict": "own",
+  "about": "concurrency scoping tasks to lexical blocks (Trio, Swift, Kotlin)"
+ },
+ "Natural language programming": {
+  "title": "natural-language programming",
+  "verdict": "own",
+  "about": "using plain English or LLM prompts to program"
+ },
+ "Data-oriented programming": {
+  "title": "data-oriented programming",
+  "verdict": "own",
+  "about": "data-oriented design: structuring code around data layout"
+ },
+ "Data parallelism": {
+  "title": "data parallel",
+  "verdict": "own",
+  "about": "parallelism applying operations across data (GPU, SIMD)"
+ },
+ "Interactive programming": {
+  "title": "interactive programming",
+  "verdict": "own",
+  "about": "REPL-style live coding, or interactive coding with LLMs"
+ },
+ "Interaction nets": {
+  "title": "interaction nets",
+  "verdict": "own",
+  "about": "Lafont's graph-rewriting model of computation, HVM/Bend"
  }
 }

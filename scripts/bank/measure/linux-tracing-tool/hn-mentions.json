@@ -1,7 +1,11 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "Branch Trace Store": [
+   "branch trace store",
+   2
+  ],
   "CTF": [
    "common trace format",
    1
@@ -14,25 +18,73 @@
    "dtrace",
    166
   ],
+  "FunctionTrace": [
+   "functiontrace",
+   5
+  ],
+  "GPUVis": [
+   "gpuvis",
+   4
+  ],
+  "Inspektor Gadget": [
+   "inspektor gadget",
+   1
+  ],
   "Intel PT": [
    "intel processor trace",
    6
+  ],
+  "Java Flight Recorder": [
+   "java flight recorder",
+   8
+  ],
+  "LLVM XRay": [
+   "llvm xray",
+   1
   ],
   "LTTng": [
    "lttng",
    4
   ],
+  "NVIDIA Nsight Systems": [
+   "nsight systems",
+   9
+  ],
   "Perfetto": [
    "perfetto",
    37
+  ],
+  "Perfetto trace processor": [
+   "perfetto trace processor",
+   1
+  ],
+  "Pernosco": [
+   "pernosco",
+   8
+  ],
+  "ROCProfiler": [
+   "rocprofiler",
+   1
+  ],
+  "Score-P": [
+   "score-p",
+   3
   ],
   "SystemTap": [
    "systemtap",
    7
   ],
+  "Tracy": [
+   "tracy profiler",
+   4
+  ],
   "Valgrind": [
    "valgrind",
    270
+  ],
+  "VizTracer": [
+   "viztracer",
+   1
   ],
   "apitrace": [
    "apitrace",
@@ -62,6 +114,10 @@
    "dirtop",
    1
   ],
+  "dotnet-trace": [
+   "dotnet-trace",
+   2
+  ],
   "eBPF": [
    "ebpf",
    722
@@ -73,6 +129,10 @@
   "execsnoop": [
    "execsnoop",
    2
+  ],
+  "fatrace": [
+   "fatrace",
+   1
   ],
   "filetop": [
    "filetop",
@@ -94,6 +154,14 @@
    "hardirqs",
    1
   ],
+  "heaptrack": [
+   "heaptrack",
+   7
+  ],
+  "ipftrace2": [
+   "ipftrace2",
+   1
+  ],
   "javaflow": [
    "javaflow",
    1
@@ -106,6 +174,14 @@
    "ltrace",
    3
   ],
+  "magic-trace": [
+   "magic-trace",
+   7
+  ],
+  "memray": [
+   "memray",
+   8
+  ],
   "naptime": [
    "naptime",
    16
@@ -117,6 +193,10 @@
   "perf": [
    "perf_events",
    4
+  ],
+  "perf trace": [
+   "perf trace",
+   2
   ],
   "perf-tools": [
    "perf-tools",

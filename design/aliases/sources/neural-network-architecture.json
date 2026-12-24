@@ -1540,12 +1540,26 @@
   }
  },
  "names": {
+  "A Lite BERT": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Adaptive Linear Element": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "ADALINE"
+  },
+  "Adaptive Pyramid Context Network": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Adversarial networks": {
    "disambiguation": false,
@@ -1561,6 +1575,27 @@
    "redirect": true,
    "to": "Probabilistic neural network"
   },
+  "Approximate Personalized Propagation of Neural Predictions": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Automatic Feature Interaction Learning": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Auxiliary Classifier GAN": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "BRNN": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1568,9 +1603,58 @@
    "redirect": false,
    "to": null
   },
+  "BSB": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "BSB"
+  },
+  "Bidirectional Encoder representation from Image Transformers": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Bidirectional and Auto-Regressive Transformers": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Boundary Equilibrium GAN": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Cellular Nonlinear Networks": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Chebyshev graph convolutional network": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Class-Attention in Image Transformers": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Co-scale conv-attentional image Transformer": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -1603,6 +1687,20 @@
    "redirect": true,
    "to": "Restricted Boltzmann machine"
   },
+  "Context Encoding Network": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Context Guided Network": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Contrastive divergence": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1613,6 +1711,13 @@
   "Convolution Neural Network": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Convolution-augmented Transformer": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -1647,6 +1752,27 @@
    "redirect": true,
    "to": "Hierarchical temporal memory"
   },
+  "Criss-Cross Network": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Cross Stage Partial Network": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Cross-Covariance Image Transformer": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "DAE": {
    "disambiguation": true,
    "fetched": "2026-12-21",
@@ -1680,12 +1806,40 @@
    "redirect": true,
    "to": "Convolutional neural network"
   },
+  "Data-efficient image Transformer": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Decoding-enhanced BERT with disentangled attention": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Deconvolutional neural network": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Convolutional neural network"
+  },
+  "Deep Dual-Resolution Network": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Deep Layer Aggregation": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Deep belief net": {
    "disambiguation": false,
@@ -1695,6 +1849,13 @@
    ],
    "redirect": true,
    "to": "Deep belief network"
+  },
+  "Deep convolutional generative adversarial network": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Deep convolutional neural network": {
    "disambiguation": false,
@@ -1733,6 +1894,27 @@
    "redirect": true,
    "to": "Modern Hopfield network"
   },
+  "Dense Prediction Transformer": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Directional Message Passing Neural Network": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Disentangled Non-Local Network": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Doc2Vec": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1747,12 +1929,40 @@
    "redirect": true,
    "to": "Convolutional neural network"
   },
+  "Dual Attention Network": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Dual Attention Vision Transformer": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Dynamic Graph CNN": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "ENN": {
    "disambiguation": true,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": "ENN"
+  },
+  "Efficient Residual Factorized ConvNet": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Efficiently updateable neural network": {
    "disambiguation": false,
@@ -1775,12 +1985,61 @@
    "redirect": true,
    "to": "Transformer (deep learning)"
   },
+  "Enhanced Branchformer": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Enhanced Super-Resolution GAN": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Expectation-Maximization Attention Network": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Exponential Smoothing Transformer": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Extended LSTM": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Extreme Deep Factorization Machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "FFN": {
    "disambiguation": true,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": "FFN"
+  },
+  "Fast Segmentation Convolutional Neural Network": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "FlashAttention": {
    "disambiguation": false,
@@ -1789,12 +2048,40 @@
    "redirect": true,
    "to": "Transformer (deep learning)"
   },
+  "Focal Modulation Network": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Free-form Jacobian of Reversible Dynamics": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Frequency Enhanced Decomposed Transformer": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Fukushima Kunihiko": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Neocognitron"
+  },
+  "Fully Convolutional One-Stage": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Fuzzy neural network": {
    "disambiguation": false,
@@ -1812,6 +2099,13 @@
    ],
    "redirect": true,
    "to": "Gab"
+  },
+  "GGNN": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "GIN": {
    "disambiguation": true,
@@ -1873,9 +2167,30 @@
    "redirect": true,
    "to": "Generative adversarial network"
   },
+  "Global Context Network": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Global Context Vision Transformer": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Google WaveNet": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Graph Sample and Aggregate": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -1886,6 +2201,16 @@
    "rcats": [],
    "redirect": true,
    "to": "Transformer (deep learning)"
+  },
+  "HGT": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from initialisms",
+    "Redirects mentioned in hatnotes"
+   ],
+   "redirect": true,
+   "to": "Horizontal gene transfer"
   },
   "Half-twin network": {
    "disambiguation": false,
@@ -1902,6 +2227,13 @@
    ],
    "redirect": true,
    "to": "Pump organ"
+  },
+  "High-Resolution Network": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "HighwayNet": {
    "disambiguation": false,
@@ -1924,12 +2256,33 @@
    "redirect": true,
    "to": "Hybrid Kohonen self-organizing map"
   },
+  "IAF": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "IAF"
+  },
   "INR": {
    "disambiguation": true,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": "INR"
+  },
+  "Image Cascade Network": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Inception Transformer": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Instantaneously trained neural networks": {
    "disambiguation": false,
@@ -1958,6 +2311,20 @@
    "rcats": [],
    "redirect": true,
    "to": "Interactive activation and competition networks"
+  },
+  "Interlaced Sparse Self-Attention Network": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Inverted Transformer": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Jordan RNN": {
    "disambiguation": false,
@@ -2022,6 +2389,22 @@
    "redirect": true,
    "to": "Perceptron"
   },
+  "MAF": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "MAF"
+  },
+  "Masked autoencoder": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Vision transformer"
+  },
   "Max norm constraint": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2043,6 +2426,13 @@
    "redirect": false,
    "to": null
   },
+  "Multi-scale Isometric Convolution Network": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Multiclass perceptron": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2050,12 +2440,61 @@
    "redirect": true,
    "to": "Perceptron"
   },
+  "Multiple Adaptive Linear Neuron": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Nested Transformer": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Neural Network Updated Efficiently": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Efficiently updatable neural network"
+  },
+  "Non-linear Independent Components Estimation": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Non-local Neural Network": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Normalizer-Free Network": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PINN": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "PINN"
+  },
+  "PNA": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "PNA"
   },
   "PagedAttention": {
    "disambiguation": false,
@@ -2065,6 +2504,13 @@
    ],
    "redirect": true,
    "to": "Transformer (deep learning)"
+  },
+  "Patch Time Series Transformer": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Perceptron learning algorithm": {
    "disambiguation": false,
@@ -2087,12 +2533,54 @@
    "redirect": true,
    "to": "Perceptron"
   },
+  "Point-wise Spatial Attention Network": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PointNet2": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Polynomial neural network": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Group method of data handling"
+  },
+  "Pooling-based Vision Transformer": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Proportional-Integral-Derivative Network": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Pyramid Scene Parsing Network": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "R-GCN": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "RBF net": {
    "disambiguation": false,
@@ -2114,6 +2602,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Radial basis function network"
+  },
+  "Real-valued Non-Volume Preserving": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Resonance Network": {
    "disambiguation": false,
@@ -2150,6 +2645,27 @@
    "redirect": false,
    "to": "SSM"
   },
+  "Sample Convolution and Interaction Network": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Segmentation Transformer": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Selective Kernel Network": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Self-organising map": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2180,12 +2696,35 @@
    "redirect": true,
    "to": "Seq2seq"
   },
+  "Short-Term Dense Concatenate": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Simplified State Space Layers for Sequence Modeling": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "Single Shot Detector": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Single Shot MultiBox Detector": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Object detection"
   },
   "Sparse distributed representation": {
    "disambiguation": false,
@@ -2210,12 +2749,33 @@
    "redirect": true,
    "to": "Spiking neural network"
   },
+  "Split-Attention Network": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Squeeze-and-Excitation Network": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Residual neural network"
+  },
   "Stochastic pooling": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Convolutional neural network"
+  },
+  "Super-Resolution GAN": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "T-LSTM": {
    "disambiguation": false,
@@ -2225,6 +2785,13 @@
    ],
    "redirect": true,
    "to": "Time-aware long short-term memory"
+  },
+  "TFT": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "TFT"
   },
   "Text-to-Text Transfer Transformer": {
    "disambiguation": false,
@@ -2247,12 +2814,26 @@
    "redirect": true,
    "to": "Perceptron"
   },
+  "Time-series Dense Encoder": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Top2vec": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Word2Vec"
+  },
+  "Transformer in Transformer": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Vanilla neural network": {
    "disambiguation": false,
@@ -2268,6 +2849,20 @@
    "redirect": true,
    "to": "Variational autoencoder"
   },
+  "Vision Outlooker": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Vision-friendly Transformer": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Wasserstein Generative Adversarial Network": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2277,6 +2872,13 @@
    "redirect": true,
    "to": "Wasserstein GAN"
   },
+  "Wide and Deep": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "adaptive network-based fuzzy inference system": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2284,12 +2886,28 @@
    "redirect": true,
    "to": "Adaptive neuro fuzzy inference system"
   },
+  "artificial neural network": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Neural network (machine learning)"
+  },
   "associative memory": {
    "disambiguation": true,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": "Associative memory"
+  },
+  "cGAN": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "cellular nonlinear network": {
    "disambiguation": false,

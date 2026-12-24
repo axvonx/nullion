@@ -49,3 +49,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - UncalibratedLangevin (suggested: race) — TFP API class name; scope excludes API calls, like EnsembleSampler
 - adjusted_mclmc_dynamic (suggested: heisenbug) — Blackjax file name, not a name a player would type
+
+## 2026-12-22
+
+- Forward filtering backward sampling (suggested: leak) — Exact block sampler, not itself a Markov chain; only a Gibbs step

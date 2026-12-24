@@ -266,5 +266,41 @@
  "plip": {
   "score": 0.45,
   "confidence": 0.79
+ },
+ "IEEE 1394": {
+  "score": 0.9,
+  "confidence": 0.72
+ },
+ "6pack": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "AP/VLAN": {
+  "score": 1.5,
+  "confidence": 0.55
+ },
+ "Cisco HDLC": {
+  "score": 0.5,
+  "confidence": 0.74
+ },
+ "P2P-device": {
+  "score": 1.11,
+  "confidence": 0.46
+ },
+ "bnep": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "IrDA": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "bpqether": {
+  "score": 0.15,
+  "confidence": 0.92
+ },
+ "HIPPI": {
+  "score": 0.29,
+  "confidence": 0.86
  }
 }

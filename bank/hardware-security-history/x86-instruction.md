@@ -4,7 +4,7 @@ id: x86-instruction · domain: hardware-security-history · status: approved
 
 ## Off-by-one
 - ADD | addition (auto)
-- MOV | move | MOV CR8 | MOV CR8,reg</code>"}},"i":0}}]}'> MOV CR8,reg (auto)
+- MOV | move | MOV CR8 | MOV CR8,reg</code>"}},"i":0}}]}'> MOV CR8,reg | MOVABS | MOVABSQ (auto)
 - NOT | bitwise not (auto)
 - PUSH | push onto stack | PUSH FS | PUSH GS (auto)
 - XOR | bitwise xor | exclusive or (auto)
@@ -131,8 +131,8 @@ id: x86-instruction · domain: hardware-security-history · status: approved
 - BTR | bit test and reset (auto)
 - BTS | bit test and set (auto)
 - BZHI (auto)
-- CBW | CDQE | CWDE | convert byte to word (auto)
-- CWD | CDQ | CQO | convert word to doubleword (auto)
+- CBW | CDQE | CWDE | convert byte to word | CBTW | CWTL | CLTQ (auto)
+- CWD | CDQ | CQO | convert word to doubleword | CLTD | CQTO | CWTD (auto)
 - CLAC (auto)
 - CLC (auto)
 - CLD (auto)
@@ -1089,6 +1089,7 @@ id: x86-instruction · domain: hardware-security-history · status: approved
 - PMULHRWA | A.188 PMULHRWA (auto)
 - PSWAPD | A.204 PSWAPD (auto)
 - INVLPGB | INVLPGB Invalidate TLB Entries with broadcast (auto)
+- AADD (auto)
 
 ## Bit Flip
 - XSUSLDTRK

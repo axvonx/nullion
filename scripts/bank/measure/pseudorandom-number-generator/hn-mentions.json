@@ -1,5 +1,5 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "Blum Blum Shub": [
@@ -34,9 +34,17 @@
    "mixmax",
    1
   ],
+  "MWC1616": [
+   "mwc1616",
+   3
+  ],
   "Mersenne Twister": [
    "mersenne twister",
    24
+  ],
+  "Middle Square Weyl Sequence RNG": [
+   "middle square weyl sequence",
+   2
   ],
   "PCG": [
    "pcg64",
@@ -62,9 +70,21 @@
    "romuduojr",
    2
   ],
+  "RomuDuoJr": [
+   "romuduojr",
+   2
+  ],
   "SFMT": [
    "sfmt",
    1
+  ],
+  "SHISHUA": [
+   "shishua",
+   1
+  ],
+  "Solitaire": [
+   "solitaire cipher",
+   5
   ],
   "SplitMix": [
    "splitmix64",
@@ -78,8 +98,28 @@
    "xorshift*",
    34
   ],
+  "Yasmarang": [
+   "yasmarang",
+   2
+  ],
+  "aesctr": [
+   "aesctr",
+   1
+  ],
+  "biski64": [
+   "biski64",
+   2
+  ],
+  "gjrand": [
+   "gjrand",
+   1
+  ],
   "lagged Fibonacci generator": [
    "lagged fibonacci",
+   1
+  ],
+  "lehmer64": [
+   "lehmer64",
    1
   ],
   "linear congruential generator": [
@@ -98,9 +138,17 @@
    "middle-square method",
    1
   ],
+  "mulberry32": [
+   "mulberry32",
+   9
+  ],
   "multiply-with-carry": [
    "multiply-with-carry",
    2
+  ],
+  "sfc32": [
+   "sfc32",
+   1
   ],
   "sfc64": [
    "sfc64",
@@ -109,6 +157,18 @@
   "subtract with carry": [
    "subtract-with-carry",
    6
+  ],
+  "tylo64": [
+   "tylo64",
+   1
+  ],
+  "w1rand": [
+   "w1rand",
+   1
+  ],
+  "wyrand": [
+   "wyrand",
+   1
   ],
   "xoroshiro": [
    "xoroshiro",
@@ -125,6 +185,10 @@
   "xorshift128+": [
    "xorshift128+",
    12
+  ],
+  "xoshiro128++": [
+   "xoshiro128++",
+   1
   ],
   "xoshiro256**": [
    "xoshiro",

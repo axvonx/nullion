@@ -1,6 +1,6 @@
 # Recency: elf-section (Name an ELF section)
 
-70 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
+217 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
 
 ## 1. Lifted one tier by a confirmed rise (0; 0 would move in the bank)
 
@@ -17,7 +17,7 @@
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 
 
-## 6. Answers no query can find (3)
+## 6. Answers no query can find (5)
 
-.stack_sizes, .eh_frame, __param
+.orc_unwind, .stack_sizes, .eh_frame, __param, __bug_table
 

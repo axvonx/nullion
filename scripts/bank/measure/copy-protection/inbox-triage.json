@@ -1,4 +1,251 @@
 {
+ "ActControl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "ActControl is a named DRM; phrase is listing wrapper."
+  }
+ ],
+ "ActiveMARK": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "ActiveMARK is Trymedia's software and media DRM."
+  }
+ ],
+ "Adobe Primetime DRM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Adobe Primetime DRM (formerly Adobe Access) is a real streaming DRM."
+  }
+ ],
+ "AegiSoft": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "AegiSoft License Manager is a software licensing protection."
+  }
+ ],
+ "Alkatraz": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Alkatraz is a real floppy-era copy protection system for Amiga/Atari."
+  }
+ ],
+ "Alpha-ROM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Alpha-ROM is a real copy-protection dongle-like scheme for Amiga/Atari software."
+  }
+ ],
+ "AlphaAudio": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Alpha-Audio is an audio CD copy protection."
+  }
+ ],
+ "AlphaDVD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Alpha-DVD is a DVD copy protection."
+  }
+ ],
+ "Arxan Anti-Tamper": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Arxan anti-tamper is a named software protection product."
+  }
+ ],
+ "Battle.net": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Battle.net is a launcher DRM and in Wikipedia DRM category."
+  }
+ ],
+ "Betacrypt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Betacrypt is a real conditional access system used by Premiere/Kirch."
+  }
+ ],
+ "Bitpool": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Bitpool is a named CD copy protection."
+  }
+ ],
+ "ByteShield": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "ByteShield is a named software protection."
+  }
+ ],
+ "CDCheck": [
+  {
+   "first_why": "CDCheck may be a generic disc check rather than a named scheme.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Scanner label for a generic CD-presence check, not a named scheme."
+  }
+ ],
+ "CDDVDCops": [
+  {
+   "first_why": "Scanner label for CD-Cops/DVD-Cops; unclear which answer it matches.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "CD-Cops",
+   "outcome": "aliased to CD-Cops",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Scanner label for Link Data's CD-Cops/DVD-Cops."
+  }
+ ],
+ "CDGuard": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "CD-Guard is a named CD copy protection."
+  }
+ ],
+ "CDLock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "CD-Lock is a named CD copy protection."
+  }
+ ],
+ "CDProtector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "CD-Protector is a named CD copy protection."
+  }
+ ],
+ "CDSHiELD SE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "CDSHiELD SE is a named CD copy protection."
+  }
+ ],
+ "CDX": [
+  {
+   "first_why": "CDX is ambiguous; the scheme is obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Ambiguous scanner label; cannot confirm which protection it is."
+  }
+ ],
+ "CEG (Custom Executable Generation)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:52 UTC",
+   "why": ""
+  }
+ ],
+ "Cenega ProtectDVD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Cenega ProtectDVD is a named DVD copy protection."
+  }
+ ],
+ "Channelware": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Channelware is a software licensing and protection system."
+  }
+ ],
+ "ChinaDRM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "ChinaDRM is a real Chinese DRM standard for video."
+  }
+ ],
+ "ChosenBytesCodeLock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Chosen Bytes Code-Lock is a named software protection."
+  }
+ ],
+ "Code Virtualizer": [
+  {
+   "first_why": "Oreans code virtualizer is an obfuscator; borderline vs Themida, which is in scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Oreans software protector, sibling of Themida; in the software anti-piracy sub-kind."
+  }
+ ],
  "Content ID": [
   {
    "first_why": "YouTube's Content ID is copyright matching, not copy prevention; borderline for DRM scope.",
@@ -9,6 +256,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:39 UTC",
    "why": "YouTube's named fingerprint system for enforcing rights; listed under Wikipedia's DRM category."
+  },
+  {
+   "first_why": "YouTube's Content ID is copyright matching, not copy prevention; borderline for DRM scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "YouTube's named fingerprint system for enforcing rights; listed under Wikipedia's DRM category."
   }
  ],
  "Copy Control Information": [
@@ -18,6 +275,301 @@
    "verdict": "reject",
    "when": "2026-12-18 01:39 UTC",
    "why": "Generic field/concept of copy control metadata, not a named scheme."
+  }
+ ],
+ "CopyLok": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "CopyLok is Codemasters' copy protection."
+  }
+ ],
+ "CopyX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "CopyX is a named CD copy protection."
+  }
+ ],
+ "CrypKey": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "CrypKey is a well-known software licensing and copy protection."
+  }
+ ],
+ "Cryptlex": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Cryptlex is a real software licensing and activation system."
+  }
+ ],
+ "Cucko": [
+  {
+   "first_why": "Cucko is obscure; its nature and naming are unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "EA's custom disc protection used across titles, named Cucko."
+  }
+ ],
+ "DVDCrypt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "DVD-Crypt is a named DVD copy protection."
+  }
+ ],
+ "DVDMoviePROTECT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "DVD-Movie-PROTECT is a named DVD copy protection."
+  }
+ ],
+ "DigiGuard": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "DigiGuard is a named copy protection."
+  }
+ ],
+ "DiscAudit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "DiscAudit is a Macrovision disc protection."
+  }
+ ],
+ "DiscGuard": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "DiscGuard is a real CD copy protection scheme."
+  }
+ ],
+ "DivX DRM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "DivX DRM is a real named video DRM."
+  }
+ ],
+ "DocLoc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "DocLoc is a named document and disc protection."
+  }
+ ],
+ "EA Cucko": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "EA Cucko is EA's named DRM scheme."
+  }
+ ],
+ "EA Games Authorization Management": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "EA's authorization management DRM for its PC games."
+  }
+ ],
+ "EA app": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "EA app is a launcher DRM, in Wikipedia DRM category."
+  }
+ ],
+ "EXECryptor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "EXECryptor is a real software protection and licensing product."
+  }
+ ],
+ "Engine32": [
+  {
+   "first_why": "Engine32 is obscure; unclear whether it is a named DRM.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Obscure scanner label; cannot confirm it is a named scheme."
+  }
+ ],
+ "Enigma Protector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Enigma Protector is a real software licensing and protection system."
+  }
+ ],
+ "Epic Games Launcher": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Epic Games Launcher counts as game launcher DRM."
+  }
+ ],
+ "FADE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "FADE is Macrovision's disc protection."
+  }
+ ],
+ "FD1089": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "FD1089 is Sega's real encrypted arcade CPU protection."
+  }
+ ],
+ "FD1094": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "FD1094 is Sega's real encrypted arcade CPU protection."
+  }
+ ],
+ "FreeLock": [
+  {
+   "first_why": "FreeLock is obscure; identity unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "FreeLock is a CD copy protection known to disc-preservation databases."
+  }
+ ],
+ "GameShield IronWrap": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "GameShield IronWrap is a named DRM product."
+  }
+ ],
+ "Games for Windows": [
+  {
+   "first_why": "Brand for Games for Windows – Live DRM; may be an alias.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Games for Windows – Live",
+   "outcome": "left: alias of 'Games for Windows – Live', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Brand name for the GFWL DRM platform."
+  }
+ ],
+ "Games for Windows – Live": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Games for Windows Live is in Wikipedia's DRM systems category."
+  }
+ ],
+ "Gefest": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Gefest Protection System is a named software protection."
+  }
+ ],
+ "Guardant": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Guardant is a real hardware dongle product line."
+  }
+ ],
+ "HexalockAutoLock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Hexalock AutoLock is a named software protection."
+  }
+ ],
+ "IBM License Use Management": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "IBM License Use Management is a real software licensing system."
+  }
+ ],
+ "IndyVCD": [
+  {
+   "first_why": "IndyVCD is obscure; may be a VCD tool or protection.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Obscure VCD-related label; nature unclear."
   }
  ],
  "Information Rights Management": [
@@ -32,6 +584,264 @@
    "why": "Generic term for a class of document DRM, not one named scheme."
   }
  ],
+ "Intenium": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Intenium is a named copy protection vendor and product."
+  }
+ ],
+ "InterLok": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "PACE InterLok is a named software protection."
+  }
+ ],
+ "KEYLOK": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "KEYLOK is a real hardware dongle product."
+  }
+ ],
+ "Kabuki": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Capcom's Kabuki is a real encrypted Z80 arcade protection scheme."
+  }
+ ],
+ "KeyLock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Keylok is a named hardware dongle and protection."
+  }
+ ],
+ "LM-X License Manager": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "LM-X License Manager is a real software licensing system, listed with FlexNet."
+  }
+ ],
+ "LibCrypt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "LibCrypt is a real PlayStation copy protection scheme, used by many games."
+  }
+ ],
+ "LicenseSpring": [
+  {
+   "first_why": "Licensing platform, not clearly a DRM scheme.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Commercial software licensing and enforcement platform, like FlexNet."
+  }
+ ],
+ "MGIRegistration": [
+  {
+   "first_why": "MGI Registration is a software registration check; unclear if a named scheme.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "MGI vendor registration check; unclear whether it is a scheme or vendor-only."
+  }
+ ],
+ "Macrovision.CDilla": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "CD-Dilla is Macrovision's software copy protection for CD-ROMs."
+  }
+ ],
+ "Macrovision.SafeCast": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "SafeCast is Macrovision's software licensing/copy protection product."
+  }
+ ],
+ "Macrovision.SafeWrap": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "SafeWrap is Macrovision's software wrapper copy protection."
+  }
+ ],
+ "Marx CrypToken": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Marx CrypToken is a real hardware dongle product."
+  }
+ ],
+ "MediaCloQ": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "MediaCloQ is a CD copy protection scheme."
+  }
+ ],
+ "Microsoft Store": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Microsoft Store DRM is a named platform licence enforcement."
+  }
+ ],
+ "MusicGuard": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "MusicGuard is a named audio CD copy protection."
+  }
+ ],
+ "NEAC Protect": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "NEAC Protect is a named software protector/anti-piracy scheme."
+  }
+ ],
+ "Nagra PRM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Nagra PRM (MediaAccess PRM) is a real DRM/conditional access system."
+  }
+ ],
+ "Nalpeiron": [
+  {
+   "first_why": "Nalpeiron is a company; its Zentitle licensing product is the scheme.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Nalpeiron licensing service; the company name is used for its licensing DRM."
+  }
+ ],
+ "Obsidium": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Obsidium is a real software protection and licensing system."
+  }
+ ],
+ "OpenLM": [
+  {
+   "first_why": "OpenLM is license management/monitoring software, not clearly DRM.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Licence usage monitoring, not copy or usage protection."
+  }
+ ],
+ "PACE Anti-Piracy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "PACE Anti-Piracy is a named software protection vendor and product family."
+  }
+ ],
+ "PACE InterLok": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "PACE InterLok is a named software protection scheme."
+  }
+ ],
+ "PCjr cartridge": [
+  {
+   "first_why": "PCjr cartridge protection is a hardware medium lock; borderline named scheme.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Cartridge medium, not a named copy-protection scheme."
+  }
+ ],
+ "PELock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "PELock is a real software protection and licensing product."
+  }
+ ],
+ "PSXAntiModchip": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Anti-modchip protection for PlayStation is console lockout protection."
+  }
+ ],
+ "PhenoProtect": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "PhenoProtect is a named copy protection scheme."
+  }
+ ],
  "Pirate Pay": [
   {
    "first_why": "Anti-piracy torrent disruption service, not a copy-protection scheme; borderline.",
@@ -42,6 +852,42 @@
    "verdict": "reject",
    "when": "2026-12-18 01:39 UTC",
    "why": "Disrupts torrent swarms; it does not restrict copying or use to licence holders."
+  }
+ ],
+ "Pirate Slayer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Pirate Slayer is a real Amiga/Atari-era copy protection."
+  }
+ ],
+ "PlayJ": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "PlayJ is a music format/player with DRM, though mainly a player; named scheme."
+  }
+ ],
+ "ProtectCD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "VOB ProtectCD is a real CD copy protection scheme."
+  }
+ ],
+ "ProtectDVDVideo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "ProtectDVD-Video is a named DVD copy protection."
   }
  ],
  "Protected Streaming": [
@@ -56,6 +902,106 @@
    "why": "Adobe's named Flash Media Server stream protection (RTMPE, SWF verification)."
   }
  ],
+ "Rainbow Sentinel": [
+  {
+   "of": "Sentinel",
+   "outcome": "aliased to Sentinel HASP",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Rainbow Sentinel is the Rainbow Technologies Sentinel dongle."
+  }
+ ],
+ "RapidLok": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "RapidLok is a real floppy-era copy protection by Rapid Technologies."
+  }
+ ],
+ "Reprise License Manager": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Reprise License Manager is a real software licensing system with Wikipedia article."
+  }
+ ],
+ "Ring PROTECH": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Ring PROTECH (ProRing) is a real CD copy protection scheme."
+  }
+ ],
+ "RipGuard": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "RipGuard is Macrovision's DVD anti-ripping protection."
+  }
+ ],
+ "Roxxe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Roxxe is a named CD copy protection scheme."
+  }
+ ],
+ "SVKProtector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "SVKProtector is a named executable protector for anti-piracy."
+  }
+ ],
+ "SafeAudio": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "SafeAudio is Macrovision's audio CD copy protection."
+  }
+ ],
+ "SafeLock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "SafeLock is a named copy protection (SafeDisc-related family)."
+  }
+ ],
+ "Safengine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Safengine is a real software protection product."
+  }
+ ],
+ "SecureMedia": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "SecureMedia (Encryptonite) is a real video DRM system."
+  }
+ ],
  "Semantic Copyright": [
   {
    "first_why": "Semantic Copyright is a DRM tool concept; obscure, unclear if named scheme.",
@@ -66,6 +1012,147 @@
    "verdict": "accept",
    "when": "2026-12-18 01:39 UTC",
    "why": "A named DRM tool with its own Wikipedia article; obscure but real."
+  },
+  {
+   "first_why": "Semantic Copyright is a DRM tool concept; obscure, unclear if named scheme.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "A named DRM tool with its own Wikipedia article; obscure but real."
+  }
+ ],
+ "SenseLock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "SenseLock is a real hardware dongle product."
+  }
+ ],
+ "Sentinel RMS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Sentinel RMS is a real software license management system."
+  }
+ ],
+ "SmartE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "SmartE is a real CD copy protection scheme."
+  }
+ ],
+ "SmartKey": [
+  {
+   "first_why": "Wikipedia SmartKey is likely a namesake; Eutron SmartKey dongle is real but unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Eutron SmartKey is a real dongle; the Wikipedia DOS article is a namesake."
+  }
+ ],
+ "SoftGuard": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "SoftGuard is a real software copy protection product."
+  }
+ ],
+ "SoftLock": [
+  {
+   "first_why": "SoftLock is a generic name; several products share it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Softlock was a 1990s software and e-book DRM unlocking technology."
+  }
+ ],
+ "Solidshield": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "SolidShield is a real disc copy protection scheme."
+  }
+ ],
+ "StarForce ProActive": [
+  {
+   "of": "StarForce",
+   "outcome": "aliased to StarForce",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "ProActive is a StarForce product line."
+  }
+ ],
+ "Steamworks": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Steamworks DRM is a named platform copy protection."
+  }
+ ],
+ "SuperLok": [
+  {
+   "of": "SoftGuard",
+   "outcome": "left: alias of 'SoftGuard', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "SuperLok is the SoftGuard protection product's name."
+  }
+ ],
+ "TZCopyProtection": [
+  {
+   "first_why": "TZCopyProtection may be a single-title protection; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Obscure scanner label; could be a single-title protection."
+  }
+ ],
+ "TheBongle": [
+  {
+   "first_why": "TheBongle is obscure; may be a one-off protection.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Obscure scanner label; identity unknown."
+  }
+ ],
+ "ThreePLock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "3PLock is a named copy protection scheme."
   }
  ],
  "TraceMark": [
@@ -78,6 +1165,102 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:39 UTC",
    "why": "No source, and I cannot verify a DRM or watermark product by this name."
+  },
+  {
+   "first_why": "No source; TraceMark could be a watermark system but unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "No source, and I cannot verify a DRM or watermark product by this name."
+  }
+ ],
+ "Ubisoft Orbit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Ubisoft Orbit was Ubisoft's launcher DRM."
+  }
+ ],
+ "Uniloc SoftAnchor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Uniloc SoftAnchor is a named software licensing/anti-piracy product."
+  }
+ ],
+ "WMDS": [
+  {
+   "first_why": "WMDS meaning unclear; possibly Windows Media Data Session protection.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Windows Media Data Session, DRM used on protected audio CDs."
+  }
+ ],
+ "WTMCDProtect": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "WTM CD Protect is a named CD copy protection."
+  }
+ ],
+ "WibuKey": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "WibuKey is a real Wibu hardware dongle product."
+  }
+ ],
+ "WisePlay": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Huawei's Widevine-like DRM for Huawei devices."
+  }
+ ],
+ "eLicenser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Steinberg/Syncrosoft eLicenser dongle licensing system."
+  }
+ ],
+ "games using SmarteSECURE DRM": [
+  {
+   "of": "SmarteSECURE",
+   "outcome": "left: alias of 'SmarteSECURE', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Line is a listing phrase for SmarteSECURE DRM."
+  }
+ ],
+ "games using SoftAnchor DRM": [
+  {
+   "of": "Uniloc SoftAnchor",
+   "outcome": "left: alias of 'Uniloc SoftAnchor', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Listing phrase for SoftAnchor DRM."
   }
  ]
 }

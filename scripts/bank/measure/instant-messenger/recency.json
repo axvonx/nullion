@@ -1,10 +1,19 @@
 {
  "measured": "2026-12-01",
  "since": "2024-12-01",
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "tide": {
-  "wiki": 0.587,
-  "hn": 0.84
+  "wiki": 0.582,
+  "hn": 0.831
  },
- "rises": {}
+ "rises": {
+  "Stoat": {
+   "how": "both",
+   "signals": "hn \"stoat + chat\": 0 in the two years to 2024-12, 31 since (29 of them in the last 12 months), by 0 people before and 30 since in 18 threads; wiki Stoat_(software): no recorded readers in 2024-11 under this or a former title, 2,720 a month now"
+  },
+  "Bitchat": {
+   "how": "solo",
+   "signals": "hn \"bitchat\": 0 in the two years to 2024-12, 270 since (177 of them in the last 12 months), by 0 people before and 206 since in 139 threads"
+  }
+ }
 }

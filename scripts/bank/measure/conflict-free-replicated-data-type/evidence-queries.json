@@ -378,5 +378,307 @@
    "lseq",
    "collaborative"
   ]
+ ],
+ "WOOTO": [
+  [
+   "wooto",
+   null
+  ]
+ ],
+ "RGASplit": [
+  [
+   "rgasplit",
+   null
+  ]
+ ],
+ "Recursive resets map": [
+  [
+   "recursive resets map",
+   null
+  ]
+ ],
+ "C-Set": [
+  [
+   "c-set",
+   "crdt"
+  ]
+ ],
+ "Max-register": [
+  [
+   "max-register",
+   "crdt"
+  ],
+  [
+   "crdt.cv.max",
+   null
+  ]
+ ],
+ "Causal length set": [
+  [
+   "causal length set",
+   null
+  ]
+ ],
+ "G-Map": [
+  [
+   "g-map",
+   "crdt"
+  ]
+ ],
+ "FugueMax": [
+  [
+   "fuguemax",
+   null
+  ]
+ ],
+ "G-Flag": [
+  [
+   "g-flag",
+   "crdt"
+  ]
+ ],
+ "Sync9": [
+  [
+   "sync9",
+   null
+  ]
+ ],
+ "Remove-wins map": [
+  [
+   "remove-wins map",
+   "crdt"
+  ]
+ ],
+ "Riak EMCNTR": [
+  [
+   "riak emcntr",
+   null
+  ],
+  [
+   "emcntr",
+   "riak"
+  ]
+ ],
+ "WOOTH": [
+  [
+   "wooth",
+   null
+  ]
+ ],
+ "Flag": [
+  [
+   "flag",
+   "crdt"
+  ]
+ ],
+ "Computational CRDT": [
+  [
+   "computational crdt",
+   null
+  ]
+ ],
+ "Causal CRDT": [
+  [
+   "causal crdt",
+   null
+  ]
+ ],
+ "Add-only monotonic DAG": [
+  [
+   "add-only monotonic dag",
+   "crdt"
+  ],
+  [
+   "add-only monotonic dag",
+   null
+  ]
+ ],
+ "Disable-wins flag": [
+  [
+   "disable-wins flag",
+   null
+  ],
+  [
+   "dw-flag",
+   "crdt"
+  ]
+ ],
+ "Optimized OR-Set": [
+  [
+   "optimized or-set",
+   null
+  ],
+  [
+   "optimised or-set",
+   null
+  ]
+ ],
+ "OR-Map": [
+  [
+   "or-map",
+   "crdt"
+  ],
+  [
+   "observed-remove map",
+   null
+  ]
+ ],
+ "Add-Remove Partial Order": [
+  [
+   "add-remove partial order",
+   null
+  ]
+ ],
+ "U-Set": [
+  [
+   "u-set",
+   "crdt"
+  ]
+ ],
+ "Eg-walker": [
+  [
+   "eg-walker",
+   null
+  ],
+  [
+   "event graph walker",
+   null
+  ]
+ ],
+ "Causal counter": [
+  [
+   "causal counter",
+   "crdt"
+  ]
+ ],
+ "Replicated Fixed-Size Array": [
+  [
+   "replicated fixed-size array",
+   null
+  ]
+ ],
+ "Handoff counter": [
+  [
+   "handoff counter",
+   null
+  ]
+ ],
+ "OD-Flag": [
+  [
+   "od-flag",
+   "crdt"
+  ]
+ ],
+ "Resettable counter": [
+  [
+   "resettable counter",
+   "crdt"
+  ]
+ ],
+ "OE-Flag": [
+  [
+   "oe-flag",
+   "crdt"
+  ]
+ ],
+ "Riak flag": [
+  [
+   "riak flag",
+   "crdt"
+  ]
+ ],
+ "Replayable Event Graph": [
+  [
+   "replayable event graph",
+   null
+  ]
+ ],
+ "Merkle-CRDT": [
+  [
+   "merkle-crdt",
+   null
+  ],
+  [
+   "merkle crdt",
+   null
+  ]
+ ],
+ "Pure op-based CRDT": [
+  [
+   "pure op-based crdt",
+   null
+  ]
+ ],
+ "Op-based counter": [
+  [
+   "op-based counter",
+   "crdt"
+  ],
+  [
+   "crdt.cm.counter",
+   null
+  ]
+ ],
+ "Add-wins map": [
+  [
+   "add-wins map",
+   "crdt"
+  ]
+ ],
+ "LWW-Map": [
+  [
+   "lww-map",
+   null
+  ],
+  [
+   "last-writer-wins map",
+   null
+  ]
+ ],
+ "Enable-wins flag": [
+  [
+   "enable-wins flag",
+   null
+  ],
+  [
+   "ew-flag",
+   "crdt"
+  ]
+ ],
+ "Lexicographic counter": [
+  [
+   "lexicographic counter",
+   "crdt"
+  ]
+ ],
+ "RGATreeSplit": [
+  [
+   "rgatreesplit",
+   null
+  ],
+  [
+   "rga tree split",
+   null
+  ]
+ ],
+ "IVar": [
+  [
+   "ivar",
+   "crdt"
+  ],
+  [
+   "ivar",
+   "replicas"
+  ]
+ ],
+ "AWLWWMap": [
+  [
+   "awlwwmap",
+   null
+  ],
+  [
+   "add-wins last-write-wins map",
+   null
+  ]
  ]
 }

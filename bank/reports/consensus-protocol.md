@@ -197,3 +197,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/consensus-protocol.md: 2.
 - Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 23:01 UTC (Sonnet; its 10 unsure to Opus, which answered 10; precision check 9/10; flagged (stayed in the Inbox): Atlas (No source line; Atlas is not a known consensus protocol (Atlas is a leaderless EPaxos-like SMR protocol, but evidence here only shows a namesake and a 'None' line). Unsure it is the named protocol; reject.))
+
+- Accepted into their suggested tiers as (auto), no source names them (33): EIG, ABCAST, Accord, Alpenglow, BABE, Bracha's randomized consensus, CRaft, Cachin-Kursawe-Shoup, Clique, Damysus, Dumbo-NG, FaB Paxos, Fast-HotStuff, FruitChains, GRANDPA, HotStuff-2, HovercRaft, Mahi-Mahi, MonadBFT, Mostefaoui-Moumen-Raynal, PaLa, Prime, Prism, Rabin's randomized Byzantine agreement, S-Paxos, Sailfish, Shoal, Shoal++, Speeding Dumbo, Totem, Trans/Total, VABA, Narwhal and Tusk.
+- Folded into an existing answer as an alias (1): KRaft -> Raft.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/consensus-protocol.md: 5.
+- Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

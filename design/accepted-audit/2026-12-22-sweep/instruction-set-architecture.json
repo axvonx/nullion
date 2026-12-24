@@ -1,0 +1,31 @@
+{
+ "since": "dfcdb507",
+ "new": 120,
+ "flags": [
+  {
+   "name": "Data General Nova",
+   "v": "same",
+   "why": "Data General Nova is the same ISA as Nova",
+   "of": "Nova"
+  },
+  {
+   "name": "Interdata 7/32 and 8/32",
+   "v": "same",
+   "why": "Combined listing of the same Interdata 32-bit ISA",
+   "of": "Interdata 7/32"
+  },
+  {
+   "name": "ST62xx",
+   "v": "same",
+   "why": "ST62xx is the ST6 family under its part-number form",
+   "of": "ST6"
+  },
+  {
+   "name": "COPS",
+   "v": "same",
+   "why": "COPS is National's name for the COP400 family",
+   "of": "COP400"
+  }
+ ],
+ "applied": true
+}

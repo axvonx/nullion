@@ -438,5 +438,105 @@
   "title": "rpath",
   "verdict": "own",
   "about": "rPath, Linux distro and software company"
+ },
+ "Debian GNU/Hurd": {
+  "title": "debian",
+  "verdict": "parent",
+  "about": "Debian Linux distribution"
+ },
+ "2BSD": {
+  "title": "2bsd",
+  "verdict": "own",
+  "about": "2BSD Berkeley Unix release"
+ },
+ "3BSD": {
+  "title": "3bsd",
+  "verdict": "own",
+  "about": "3BSD Berkeley Unix release"
+ },
+ "4BSD": {
+  "title": "4bsd",
+  "verdict": "own",
+  "about": "4BSD Berkeley Unix release"
+ },
+ "PebbleOS": {
+  "title": "pebbleos",
+  "verdict": "own",
+  "about": "Pebble smartwatch operating system"
+ },
+ "Exokernel": {
+  "title": "exokernel",
+  "verdict": "own",
+  "about": "exokernel OS architecture research concept"
+ },
+ "Junos OS": {
+  "title": "junos",
+  "verdict": "own",
+  "about": "Juniper's router operating system"
+ },
+ "Unraid": {
+  "title": "unraid",
+  "verdict": "own",
+  "about": "Unraid NAS operating system"
+ },
+ "IodeOS": {
+  "title": "iodeos",
+  "verdict": "own",
+  "about": "iodéOS privacy Android ROM"
+ },
+ "Urbit": {
+  "title": "urbit",
+  "verdict": "own",
+  "about": "Urbit decentralized personal server OS"
+ },
+ "VM/IS": {
+  "title": "vm/is",
+  "verdict": "namesake",
+  "about": "the 'vm/is' slash phrase, e.g. VM vs IS"
+ },
+ "colorForth": {
+  "title": "colorforth",
+  "verdict": "own",
+  "about": "Chuck Moore-style colorForth language"
+ },
+ "Unikraft": {
+  "title": "unikraft",
+  "verdict": "own",
+  "about": "Unikraft unikernel framework"
+ },
+ "Rump kernel": {
+  "title": "rump kernel",
+  "verdict": "own",
+  "about": "NetBSD rump kernel anykernel framework"
+ },
+ "Asterinas": {
+  "title": "asterinas",
+  "verdict": "own",
+  "about": "Asterinas Rust Linux-compatible kernel"
+ },
+ "MicroVMS": {
+  "title": "microvms",
+  "verdict": "namesake",
+  "about": "plural 'micro VMs' lightweight virtual machines"
+ },
+ "OPUS5": {
+  "title": "opus5",
+  "verdict": "namesake",
+  "about": "Opus 5 AI model version"
+ },
+ "PotatOS": {
+  "title": "potatos",
+  "verdict": "own",
+  "about": "ComputerCraft PotatOS joke OS"
+ },
+ "Tribblix": {
+  "title": "tribblix",
+  "verdict": "own",
+  "about": "Tribblix illumos distribution"
+ },
+ "VMS/As": {
+  "title": "vms/as",
+  "verdict": "namesake",
+  "about": "'VMs as' phrase, e.g. VMs as a service"
  }
 }

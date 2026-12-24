@@ -199,3 +199,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/time-series-database.md: 4.
 - Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 21:46 UTC (Sonnet; its 4 unsure to Opus, which answered 4; precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (5 more, 0 more flagged); flagged (stayed in the Inbox): Heracles (I can't confirm a time-series database called Heracles. The Wikipedia hit is the mythological hero. Unsure it exists as a TSDB.); TimeUnion (TimeUnion is a research paper design (LSM-based time-series store for cloud), but I'm not sure it's cited as a named store; unsure it exists as a distinct named system.); Hosted Graphite (Hosted Graphite is a commercial hosting service for Graphite, not a distinct store. Graphite already covers it, so it is an alias or variant.); ArcticDB (ArcticDB (Man Group) is a DataFrame store, often used for time series, but it is not primarily a time-series database; unsure it counts. Rejected.))
+
+- Accepted into their suggested tiers as (auto), no source names them (21): Alibaba Cloud TSDB, ByteSeries, CnosDB, Exaquantum, FactoryTalk Historian, FlashDB, GaussDB(for Influx), InfoPlus.21, KWDB, LittleTable, MarketStore, Netdata dbengine, OneTick, Oracle TimeSeries, Peregreen, Shakti, TempoDB, Tencent CTSDB, Vhayu Velocity, eDNA, tstorage.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/time-series-database.md: 0.
+- Left for you in the Inbox: 6 (6 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

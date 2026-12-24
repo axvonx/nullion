@@ -1,0 +1,21 @@
+--- opus call, 40s, exit 0, prompt 11908 chars, stdout 9194 chars
+nce", "gnu function"]},
+{"name": "Meandric numbers", "aliases": ["meander numbers"]},
+{"name": "Diagonal Ramsey numbers", "aliases": ["Ramsey numbers"]}],
+"sources": [
+{"kind": "wiki", "ref": "Category:Enumerative combinatorics", "path": "", "why": "covers counted object families"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/List_of_integer_sequences", "path": "", "why": "table of named sequences with OEIS links"}]},
+{"kind": "Pseudoprime sequences", "why": "Pseudoprimes sit in their own Wikipedia category, and primality-testing code names the tests rather than the composites that pass them.", "answers": [
+{"name": "Fermat pseudoprimes", "aliases": ["Poulet numbers", "Sarrus numbers"]},
+{"name": "Euler pseudoprimes", "aliases": ["Euler pseudoprime sequence"]},
+{"name": "Euler-Jacobi pseudoprimes", "aliases": ["Euler–Jacobi pseudoprimes"]},
+{"name": "Strong pseudoprimes", "aliases": ["strong pseudoprime sequence"]},
+{"name": "Lucas pseudoprimes", "aliases": ["Lucas pseudoprime sequence"]},
+{"name": "Fibonacci pseudoprimes", "aliases": ["Fibonacci pseudoprime sequence"]},
+{"name": "Perrin pseudoprimes", "aliases": ["Perrin pseudoprime sequence"]},
+{"name": "Frobenius pseudoprimes", "aliases": ["Frobenius pseudoprime sequence"]}],
+"sources": [
+{"kind": "wiki", "ref": "Category:Pseudoprimes", "path": "", "why": "enumerates pseudoprime types"},
+{"kind": "url", "ref": "https://mathworld.wolfram.com/Pseudoprime.html", "path": "", "why": "links the pseudoprime types"}]}
+]}
+stderr: usage: 7744 in, 5607 out

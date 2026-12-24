@@ -1,0 +1,466 @@
+{
+ "cid": "removable-storage",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Removable cartridge hard disks and superfloppies",
+   "why": "The heads and wiki categories cover optical, magneto-optical and floppy media, so magnetic cartridge disks from Iomega, SyQuest, Castlewood and others fall between them.",
+   "answers": [
+    {
+     "name": "SyQuest SyJet",
+     "aliases": [
+      "SyJet"
+     ]
+    },
+    {
+     "name": "SyQuest SparQ",
+     "aliases": [
+      "SparQ"
+     ]
+    },
+    {
+     "name": "SyQuest EZFlyer",
+     "aliases": [
+      "EZFlyer",
+      "EZ Flyer"
+     ]
+    },
+    {
+     "name": "Castlewood Orb",
+     "aliases": [
+      "Orb drive",
+      "Orb"
+     ]
+    },
+    {
+     "name": "Iomega REV",
+     "aliases": [
+      "REV",
+      "Rev disk"
+     ]
+    },
+    {
+     "name": "Iomega PocketZip",
+     "aliases": [
+      "PocketZip",
+      "Pocket Zip"
+     ]
+    },
+    {
+     "name": "Iomega Peerless",
+     "aliases": [
+      "Peerless"
+     ]
+    },
+    {
+     "name": "Sony HiFD",
+     "aliases": [
+      "HiFD"
+     ]
+    },
+    {
+     "name": "Caleb UHD144",
+     "aliases": [
+      "UHD144",
+      "it"
+     ]
+    },
+    {
+     "name": "SyQuest cartridge",
+     "aliases": [
+      "SyQuest",
+      "SyQuest 44MB"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Rotating disc computer storage media",
+     "path": "",
+     "why": "lists cartridge disk formats"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Removable_media",
+     "path": "",
+     "why": "enumerates removable disk products"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Floppy_disk_variants",
+     "path": "",
+     "why": "high-capacity superfloppies"
+    }
+   ]
+  },
+  {
+   "kind": "Consumer audio and video disc formats",
+   "why": "The sources are computer-storage categories and OS source trees, so entertainment-industry disc formats, especially analog and hybrid ones, are not listed there.",
+   "answers": [
+    {
+     "name": "Capacitance Electronic Disc",
+     "aliases": [
+      "CED",
+      "SelectaVision"
+     ]
+    },
+    {
+     "name": "VHD",
+     "aliases": [
+      "Video High Density"
+     ]
+    },
+    {
+     "name": "DVD-Audio",
+     "aliases": [
+      "DVD-A"
+     ]
+    },
+    {
+     "name": "DualDisc",
+     "aliases": [
+      "Dual Disc"
+     ]
+    },
+    {
+     "name": "CD Video",
+     "aliases": [
+      "CD-V",
+      "CDV"
+     ]
+    },
+    {
+     "name": "Mini CD",
+     "aliases": [
+      "mini-CD",
+      "8 cm CD"
+     ]
+    },
+    {
+     "name": "DataPlay",
+     "aliases": []
+    },
+    {
+     "name": "Super Video CD",
+     "aliases": [
+      "SVCD"
+     ]
+    },
+    {
+     "name": "CD+G",
+     "aliases": [
+      "CD+Graphics",
+      "CD-G"
+     ]
+    },
+    {
+     "name": "Enhanced CD",
+     "aliases": [
+      "CD Extra",
+      "CD Plus"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Audio storage",
+     "path": "",
+     "why": "audio disc formats"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Video storage",
+     "path": "",
+     "why": "video disc formats"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Discontinued media formats",
+     "path": "",
+     "why": "defunct consumer discs"
+    }
+   ]
+  },
+  {
+   "kind": "Regional and rival high-definition optical formats",
+   "why": "Formats from China, Taiwan and smaller vendors that competed with Blu-ray and HD DVD have thin English coverage, and no source enumerates them.",
+   "answers": [
+    {
+     "name": "Enhanced Versatile Disc",
+     "aliases": [
+      "EVD"
+     ]
+    },
+    {
+     "name": "China Blue High-definition Disc",
+     "aliases": [
+      "CBHD",
+      "CH-DVD"
+     ]
+    },
+    {
+     "name": "Forward Versatile Disc",
+     "aliases": [
+      "FVD"
+     ]
+    },
+    {
+     "name": "Versatile Multilayer Disc",
+     "aliases": [
+      "VMD",
+      "HD VMD"
+     ]
+    },
+    {
+     "name": "Holographic Versatile Disc",
+     "aliases": [
+      "HVD"
+     ]
+    },
+    {
+     "name": "Fluorescent Multilayer Disc",
+     "aliases": [
+      "FMD"
+     ]
+    },
+    {
+     "name": "Professional Disc",
+     "aliases": [
+      "XDCAM disc",
+      "Sony Professional Disc"
+     ]
+    },
+    {
+     "name": "Ultra HD Blu-ray",
+     "aliases": [
+      "UHD Blu-ray",
+      "4K Blu-ray"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_high-definition_optical_disc_formats",
+     "path": "",
+     "why": "enumerates HD rival formats"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Optical_disc",
+     "path": "",
+     "why": "generations table lists formats"
+    }
+   ]
+  },
+  {
+   "kind": "Archival and enterprise optical and MO media",
+   "why": "Professional archive products are recent or sold to data centres, so they postdate or lie outside the consumer-era categories and kernel driver names.",
+   "answers": [
+    {
+     "name": "Archival Disc",
+     "aliases": [
+      "AD"
+     ]
+    },
+    {
+     "name": "Optical Disc Archive",
+     "aliases": [
+      "ODA",
+      "Sony ODA"
+     ]
+    },
+    {
+     "name": "M-DISC",
+     "aliases": [
+      "M-Disc",
+      "Millenniata"
+     ]
+    },
+    {
+     "name": "BDXL",
+     "aliases": []
+    },
+    {
+     "name": "Ultra Density Optical",
+     "aliases": [
+      "UDO",
+      "Plasmon UDO"
+     ]
+    },
+    {
+     "name": "GIGAMO",
+     "aliases": []
+    },
+    {
+     "name": "Hi-MD",
+     "aliases": []
+    },
+    {
+     "name": "Blu-ray Disc recordable",
+     "aliases": [
+      "BD-R",
+      "BD-RE"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Magneto-optical_drive",
+     "path": "",
+     "why": "MO product lines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Optical_disc",
+     "path": "",
+     "why": "archival formats listed"
+    }
+   ]
+  },
+  {
+   "kind": "Proprietary game-console disc media",
+   "why": "Console makers' own discs and disks are platform-specific products that are rarely in generic optical or floppy categories or in PC kernel trees.",
+   "answers": [
+    {
+     "name": "GD-ROM",
+     "aliases": [
+      "Gigabyte Disc"
+     ]
+    },
+    {
+     "name": "Nintendo GameCube Game Disc",
+     "aliases": [
+      "GameCube disc",
+      "GOD"
+     ]
+    },
+    {
+     "name": "Wii Optical Disc",
+     "aliases": [
+      "Wii disc"
+     ]
+    },
+    {
+     "name": "Wii U Optical Disc",
+     "aliases": [
+      "Wii U disc"
+     ]
+    },
+    {
+     "name": "Famicom Disk System disk",
+     "aliases": [
+      "Disk Card",
+      "FDS disk"
+     ]
+    },
+    {
+     "name": "64DD disk",
+     "aliases": [
+      "Nintendo 64DD disk"
+     ]
+    },
+    {
+     "name": "Quick Disk",
+     "aliases": [
+      "Mitsumi Quick Disk"
+     ]
+    },
+    {
+     "name": "PlayStation CD",
+     "aliases": [
+      "PS1 disc",
+      "black disc"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Nintendo_optical_discs",
+     "path": "",
+     "why": "Nintendo disc formats"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/GD-ROM",
+     "path": "",
+     "why": "Sega disc format"
+    }
+   ]
+  },
+  {
+   "kind": "Proprietary and odd-size floppy formats",
+   "why": "Vendor-specific floppies named after a product rather than a size are under-linked in the floppy categories and absent from Linux and FreeBSD trees.",
+   "answers": [
+    {
+     "name": "Compact Floppy",
+     "aliases": [
+      "3-inch floppy",
+      "CF2"
+     ]
+    },
+    {
+     "name": "Apple FileWare",
+     "aliases": [
+      "Twiggy"
+     ]
+    },
+    {
+     "name": "Video Floppy",
+     "aliases": [
+      "Still Video Floppy",
+      "VF disk"
+     ]
+    },
+    {
+     "name": "Zip-100",
+     "aliases": [
+      "Zip 100"
+     ]
+    },
+    {
+     "name": "LS-240",
+     "aliases": [
+      "SuperDisk 240"
+     ]
+    },
+    {
+     "name": "2-inch floppy",
+     "aliases": [
+      "LT-1",
+      "Zenith minifloppy"
+     ]
+    },
+    {
+     "name": "Amdisk",
+     "aliases": [
+      "3-inch Amdisk"
+     ]
+    },
+    {
+     "name": "Floppy tape",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_floppy_disk_formats",
+     "path": "",
+     "why": "enumerates floppy variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Floppy_disk_variants",
+     "path": "",
+     "why": "odd-size floppies"
+    }
+   ]
+  }
+ ]
+}

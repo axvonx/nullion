@@ -37,6 +37,68 @@
    "when": "2026-12-06"
   }
  ],
+ "Blazor-State": [
+  {
+   "source": "github:AdrienTorris/awesome-blazor README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Blazor State, TimeWarp.State",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bounce": [
+  {
+   "source": "github:jetli/awesome-yew README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called yew bounce",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:jetli/awesome-yew README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called yew bounce",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CanJS": [
+  {
+   "source": "github:tastejs/todomvc learn.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called can-define, can-observe, can.js",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Citrus": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Scrum, clj-commons citrus, clj-commons/citrus",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Controllerim": [
   {
    "source": "https://github.com/prodo-dev/state-management",
@@ -89,6 +151,26 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called @ngneat/elf, ngneat elf",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Elmish": [
+  {
+   "source": "github:AdrienTorris/awesome-blazor README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Fable Elmish, Fable.Elmish",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Eventrix": [
@@ -99,12 +181,104 @@
    "when": "2026-12-06"
   }
  ],
+ "Exome": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Falcor": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Netflix Falcor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Netflix Falcor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Finity": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Fish Redux": [
   {
    "source": "https://github.com/tnfe/awesome-state",
    "text": "fish-redux",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Fluxette": [
+  {
+   "source": "github:voronianski/flux-comparison README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Fluxor": [
+  {
+   "source": "github:AdrienTorris/awesome-blazor README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Blazor Fluxor, Fluxor.Blazor.Web",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:AdrienTorris/awesome-blazor README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh, claude-opus-5-6-r1; also called Blazor Fluxor, Fluxor.Blazor.Web",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Fluxy": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Flyd": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called flyd.js",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Freactal": [
@@ -147,6 +321,44 @@
    "when": "2026-12-06"
   }
  ],
+ "GetX": [
+  {
+   "source": "github:Solido/awesome-flutter README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://api.github.com/search/repositories?q=topic:state-management+language:dart&per_page=100",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Get, get",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:Solido/awesome-flutter README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://api.github.com/search/repositories?q=topic:state-management+language:dart&per_page=100",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-5-r1, claude-opus-5-6-fresh, claude-opus-5-6-r1; also called Get, get",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Hox": [
   {
    "source": "https://github.com/tnfe/awesome-state",
@@ -163,12 +375,56 @@
    "when": "2026-12-07"
   }
  ],
+ "JSData": [
+  {
+   "source": "url:https://registry.npmjs.org/-/v1/search?text=keywords:backbone&size=250",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called angular-data, js-data",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Javelin": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called hoplon/javelin",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Jumpsuit": [
   {
    "source": "https://github.com/prodo-dev/state-management",
    "text": "jumpsuit",
    "via": "authority-finds.py (state-management-library.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Katana": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called katana-swift",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called katana-swift",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Keechma": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Koota": [
@@ -185,6 +441,88 @@
    "text": "LiveStore",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Lux.js": [
+  {
+   "source": "github:voronianski/flux-comparison README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called lux",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MVIKotlin": [
+  {
+   "source": "url:https://api.github.com/search/repositories?q=topic:mvi+language:kotlin&per_page=100",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MVI Kotlin",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://api.github.com/search/repositories?q=topic:mvi+language:kotlin&per_page=100",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://github.com/topics/mvi",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-5-r1, claude-opus-5-6-fresh, claude-opus-5-6-r1; also called MVI Kotlin, mvikotlin",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Machina.js": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-5-r1; also called machina",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Maverick Signals": [
+  {
+   "source": "github:transitive-bullshit/js-reactivity-benchmark README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called @maverick-js/signals",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Mavericks": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Airbnb Mavericks, MvRx",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-5-r1, claude-opus-5-6-fresh, claude-opus-5-6-r1; also called Airbnb Mavericks, MvRx",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "McFly": [
@@ -211,6 +549,26 @@
    "when": "2026-12-06"
   }
  ],
+ "MiniRx": [
+  {
+   "source": "github:PatrickJS/awesome-angular README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://api.github.com/search/repositories?q=topic:state-management+topic:angular&per_page=100",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MiniRx Store, mini-rx-store",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "MobX.dart": [
   {
    "source": "https://github.com/tnfe/awesome-state",
@@ -219,12 +577,122 @@
    "when": "2026-12-06"
   }
  ],
- "NgRx SignalStore": [
+ "Mobius": [
+  {
+   "source": "url:https://api.github.com/search/repositories?q=topic:mvi+language:kotlin&per_page=100",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Mobius.swift, Spotify Mobius",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "NgRx": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called @ngrx/component-store, ComponentStore",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "NuclearJS": [
+  {
+   "source": "github:voronianski/flux-comparison README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://registry.npmjs.org/-/v1/search?text=keywords:flux&size=250",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Nuclear, Nuclear.js, nuclear-js",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Om": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called om.core",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Om Next": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called om.next",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-5-r1; also called om.next",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Orbit MVI": [
+  {
+   "source": "url:https://api.github.com/search/repositories?q=topic:mvi+language:kotlin&per_page=100",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Orbit, orbit-mvi",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://api.github.com/search/repositories?q=topic:mvi+language:kotlin&per_page=100",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://github.com/topics/mvi",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-5-r1, claude-opus-5-6-fresh, claude-opus-5-6-r1; also called Orbit, orbit-mvi",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Orbit.js": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh, claude-opus-5-6-r1; also called Orbit, orbitjs",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Pinia Colada": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called @pinia/colada",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Prodo": [
@@ -233,6 +701,112 @@
    "text": "https://github.com/prodo-dev/prodo",
    "via": "authority-finds.py (state-management-library.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Provider": [
+  {
+   "source": "github:Solido/awesome-flutter README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://api.github.com/search/repositories?q=topic:state-management+language:dart&per_page=100",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://docs.flutter.dev/data-and-backend/state-mgmt/options",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Flutter Provider, provider (Flutter), provider package",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:Solido/awesome-flutter README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:matteocrippa/awesome-swift README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://api.github.com/search/repositories?q=topic:state-management+language:dart&per_page=100",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://docs.flutter.dev/data-and-backend/state-mgmt/options",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-5-r1, claude-opus-5-6-fresh, claude-opus-5-6-r1; also called Flutter Provider, provider, provider (Flutter), provider package",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ReSwift": [
+  {
+   "source": "github:matteocrippa/awesome-swift README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:vsouza/awesome-ios README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://api.github.com/search/repositories?q=topic:unidirectional-data-flow+language:swift&per_page=100",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Swift Redux",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:matteocrippa/awesome-swift README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:vsouza/awesome-ios README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://api.github.com/search/repositories?q=topic:unidirectional-data-flow+language:swift&per_page=100",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-5-r1, claude-opus-5-6-fresh, claude-opus-5-6-r1; also called Swift Redux, reswift",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "React Easy State": [
@@ -249,6 +823,46 @@
    "text": "react-tracked",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Reactively": [
+  {
+   "source": "github:transitive-bullshit/js-reactivity-benchmark README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called @reactively/core",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ReactorKit": [
+  {
+   "source": "github:matteocrippa/awesome-swift README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Reactor Kit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:matteocrippa/awesome-swift README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-fresh, claude-opus-5-6-r1; also called Reactor Kit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Redux": [
@@ -269,6 +883,36 @@
    "text": "react-redux",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ReduxKotlin, redux-kotlin",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Redux .NET",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:Solido/awesome-flutter README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://api.github.com/search/repositories?q=topic:state-management+language:dart&per_page=100",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Flutter Redux, redux.dart",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Redux ORM": [
@@ -299,6 +943,96 @@
    "when": "2026-12-06"
   }
  ],
+ "RxAngular State": [
+  {
+   "source": "url:https://api.github.com/search/repositories?q=topic:state-management+topic:angular&per_page=100",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called @rx-angular/state, RxState, rx-angular",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Scoped Model": [
+  {
+   "source": "url:https://api.github.com/search/repositories?q=topic:state-management+language:dart&per_page=100",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called scoped_model",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Signalium": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Signia": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called signia-react",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Spine.js": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Spine",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Starbeam": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "StateAdapt": [
+  {
+   "source": "github:PatrickJS/awesome-angular README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called @state-adapt/angular, state-adapt",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Statery": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Stent": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Stockroom": [
   {
    "source": "https://github.com/prodo-dev/state-management",
@@ -313,6 +1047,14 @@
    "under": "probe.json",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "TanStack DB": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called @tanstack/db",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "TanStack Store": [
@@ -389,12 +1131,46 @@
    "when": "2026-12-06"
   }
  ],
+ "XState": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called xstate fsm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "XState Store": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Yewdux": [
+  {
+   "source": "github:jetli/awesome-yew README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called yew redux",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:jetli/awesome-yew README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh, claude-opus-5-6-r1; also called yew redux",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Zedux": [
@@ -433,6 +1209,20 @@
    "text": "angular-model",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "angular-redux": [
+  {
+   "source": "url:https://api.github.com/search/repositories?q=topic:state-management+topic:angular&per_page=100",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called @angular-redux/store, ng2-redux",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "clearx": [
@@ -527,12 +1317,34 @@
    "when": "2026-12-07"
   }
  ],
+ "javascript-state-machine": [
+  {
+   "source": "url:https://github.com/topics/state-machine?l=javascript",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-5-r1; also called JS state machine",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "laco": [
   {
    "source": "https://github.com/prodo-dev/state-management",
    "text": "https://github.com/deamme/laco",
    "via": "authority-finds.py (state-management-library.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "little-state-machine": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called @cassiozen/usestatemachine",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "minii": [
@@ -581,6 +1393,26 @@
    "text": "https://github.com/gunn/pure-store",
    "via": "authority-finds.py (state-management-library.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "re-frame": [
+  {
+   "source": "github:razum2um/awesome-clojure README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://api.github.com/search/repositories?q=topic:re-frame+language:clojure&per_page=100",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called re frame, reframe",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "react-3ducks": [
@@ -841,12 +1673,28 @@
    "when": "2026-12-06"
   }
  ],
+ "redux-bundler": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Redux Bundler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "redux-lightweight": [
   {
    "source": "https://github.com/prodo-dev/state-management",
    "text": "redux-lightweight",
    "via": "authority-finds.py (state-management-library.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "redux-query": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "refnux": [
@@ -881,12 +1729,54 @@
    "when": "2026-12-07"
   }
  ],
+ "signal-polyfill": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called TC39 Signals polyfill",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "signals.dart": [
+  {
+   "source": "github:Solido/awesome-flutter README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://api.github.com/search/repositories?q=topic:state-management+language:dart&per_page=100",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Dart Signals, signals (Dart), signals_flutter",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "stamen": [
   {
    "source": "https://github.com/tnfe/awesome-state",
    "text": "stamen A React state management library based on Hooks",
    "via": "authority-finds.py (state-management-library.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "states_rebuilder": [
+  {
+   "source": "url:https://api.github.com/search/repositories?q=topic:state-management+language:dart&per_page=100",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called states rebuilder",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "stator": [
@@ -919,6 +1809,26 @@
    "text": "use-between",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "usignal": [
+  {
+   "source": "github:transitive-bullshit/js-reactivity-benchmark README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://registry.npmjs.org/-/v1/search?text=keywords:signals&size=250",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called µsignal",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "vue-reactive-store": [

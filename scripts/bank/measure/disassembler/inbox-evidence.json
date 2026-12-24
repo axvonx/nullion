@@ -21,6 +21,14 @@
    "when": "2026-12-06"
   }
  ],
+ "BIEW": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Beye",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Bastard": [
   {
    "source": "https://en.wikibooks.org/wiki/X86_Disassembly/Disassemblers_and_Decompilers",
@@ -35,6 +43,28 @@
    "text": "https://github.com/BeaEngine/beaengine",
    "via": "authority-finds.py (disassembler.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "BeebDis": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Borg Disassembler": [
+  {
+   "source": "url:https://en.wikibooks.org/wiki/X86_Disassembly/Disassemblers_and_Decompilers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Borg",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Bytecode Viewer": [
@@ -61,12 +91,54 @@
    "when": "2026-12-07"
   }
  ],
+ "Champollion": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Papyrus decompiler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ChunkSpy": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DCC": [
+  {
+   "source": "url:https://en.wikibooks.org/wiki/X86_Disassembly/Disassemblers_and_Decompilers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called dcc decompiler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "DREAM": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "wiki:DREAM (software)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called DREAM decompiler, DREAM++",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Dare": [
@@ -77,12 +149,106 @@
    "when": "2026-12-21"
   }
  ],
+ "Ddisasm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Datalog Disassembly",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DeDe": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Delphi Decompiler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dedaub Decompiler": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called Dedaub",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DiztinGUIsh": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Diz, Diztinguish",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "EDB (Evan's Debugger)": [
   {
    "source": "https://en.wikibooks.org/wiki/X86_Disassembly/Disassemblers_and_Decompilers",
    "text": "https://github.com/eteran/edb-debugger",
    "via": "authority-finds.py (disassembler.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikibooks.org/wiki/X86_Disassembly/Disassemblers_and_Decompilers",
+   "text": "https://github.com/eteran/edb-debugger",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Flasm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "GDA": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called GJoy Dex Analyzer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gigahorse": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Gigahorse decompiler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Godot RE Tools": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called GDRE Tools, gdsdecomp",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "HT Editor": [
+  {
+   "source": "https://en.wikibooks.org/wiki/X86_Disassembly/Disassemblers_and_Decompilers",
+   "text": "http://hte.sourceforge.net/",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hacker Disassembler Engine": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called HDE, hde64",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Heimdall": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called heimdall-rs",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Hex-Rays": [
@@ -115,6 +281,22 @@
    "when": "2026-12-07"
   }
  ],
+ "IRA": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Interactive ReAssembler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Interactive Delphi Reconstructor": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called IDR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "JPEXS Free Flash Decompiler": [
   {
    "source": "https://github.com/wtsxDev/reverse-engineering",
@@ -145,6 +327,28 @@
    "text": "http://www.tucows.com/preview/59983/LDasm",
    "via": "authority-finds.py (disassembler.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "LJD": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called LuaJIT Raw-Bytecode Decompiler, LuaJIT decompiler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LLM4Decompile": [
+  {
+   "source": "github:albertan017/LLM4Decompile README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called LLM 4 Decompile",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Lida": [
@@ -200,6 +404,12 @@
    "text": "http://www.onlinedisassembler.com",
    "via": "authority-finds.py (disassembler.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikibooks.org/wiki/X86_Disassembly/Disassemblers_and_Decompilers",
+   "text": "http://www.onlinedisassembler.com",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "PE Explorer": [
@@ -210,12 +420,86 @@
    "when": "2026-12-07"
   }
  ],
+ "PEBrowse Professional": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PE Browse, PEBrowse",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Panoramix": [
+  {
+   "source": "github:crytic/awesome-ethereum-security README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Panoramix decompiler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Phoenix": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Phoenix decompiler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Porosity": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "PyLingual": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "REC Studio": [
   {
    "source": "https://en.wikibooks.org/wiki/X86_Disassembly/Disassemblers_and_Decompilers",
    "text": "http://www.backerstreet.com/rec/rec.htm",
    "via": "authority-finds.py (disassembler.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "ReSource": [
+  {
+   "source": "github:gbdev/awesome-gbdev README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://www.nesdev.org/wiki/Tools",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Amiga ReSource",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Regenerator": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called C64 Regenerator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Relyze": [
@@ -234,6 +518,14 @@
    "when": "2026-12-07"
   }
  ],
+ "SkoolKit": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called sna2skool",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "SmartDec": [
   {
    "source": "https://github.com/nforest/awesome-decompilation",
@@ -242,12 +534,58 @@
    "when": "2026-12-06"
   }
  ],
+ "Sothink SWF Decompiler": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Sothink",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SourceGen": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 6502bench, 6502bench SourceGen",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "UE Explorer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Unreal Explorer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "UQBT": [
   {
    "source": "https://en.wikibooks.org/wiki/X86_Disassembly/Disassemblers_and_Decompilers",
    "text": "University of Queensland Binary Translator",
    "via": "authority-finds.py (disassembler.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "UndertaleModTool": [
+  {
+   "source": "url:https://github.com/topics/decompiler",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called UTMT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "VB Decompiler": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called VB Decompiler Pro",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "W32Dasm": [
@@ -264,6 +602,60 @@
    "text": "angr",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "github:tylerha97/awesome-reversing README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:wtsxDev/reverse-engineering README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://dogbolt.org/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called angr decompiler, angr management",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "cuobjdump": [
+  {
+   "source": "url:https://docs.nvidia.com/cuda/cuda-binary-utilities/index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "d52": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "dcc6502": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "ded": [
@@ -290,12 +682,128 @@
    "when": "2026-12-21"
   }
  ],
+ "dis": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Solaris dis, illumos dis",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "dnSpy": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "dumpbin": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called dumpbin /disasm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "dxa": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "dz80": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called dz80",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "envydis": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called envytools",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "f9dasm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "libdisasm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called bastard libdisasm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "libopcodes": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "luadec": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called LuaDec",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "m2c": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called mips2c, mips_to_c",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "mgbdis": [
+  {
+   "source": "github:gbdev/awesome-gbdev README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "nvdisasm": [
+  {
+   "source": "url:https://docs.nvidia.com/cuda/cuda-binary-utilities/index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called NVIDIA disassembler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "oatdump": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "obj2asm": [
@@ -314,12 +822,154 @@
    "when": "2026-12-07"
   }
  ],
+ "objdump": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called go objdump",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "rev.ng": [
   {
    "source": "https://github.com/nforest/awesome-decompilation",
    "text": "rev.ng-c",
    "via": "authority-finds.py (disassembler.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "spirv-cross": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called SPIRV-Cross",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "spirv-dis": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SPIR-V disassembler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "unidasm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MAME unidasm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "unluac": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "unpyc3": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called unpyc37",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "unrpyc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Ren'Py decompiler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "wasm-decompile": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "wasm-dis": [
+  {
+   "source": "github:WebAssembly/binaryen README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "wasm-objdump": [
+  {
+   "source": "github:WebAssembly/wabt README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:WebAssembly/wabt src/tools",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "wasm2wat": [
+  {
+   "source": "github:WebAssembly/wabt README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:WebAssembly/wabt src/tools",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called wasm2wast",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "wdis": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Open Watcom disassembler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "yaxpeax": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called yaxpeax-x86",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "z80dasm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

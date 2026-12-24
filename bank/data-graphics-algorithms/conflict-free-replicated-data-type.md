@@ -14,14 +14,18 @@ id: conflict-free-replicated-data-type · domain: data-graphics-algorithms · st
 - LWW-Element-Set | last-writer-wins element set (auto)
 - G-Counter | grow-only counter | GCounter design (auto)
 - PN-Counter | positive-negative counter (auto)
-- OR-Set | Observed-remove set | CmRDT OR-Set | CRDT.Cm.ORSet | CvRDT OR-Set | CRDT.Cv.ORSet | Add-wins set (auto)
+- OR-Set | Observed-remove set | CmRDT OR-Set | CRDT.Cm.ORSet | CvRDT OR-Set | CRDT.Cv.ORSet | Add-wins set | AWORSet | RWORSet (auto)
 - counter (auto)
 - RW-Set | Remove-wins set (auto)
+- Add-wins map (auto)
+- LWW-Map | Last-Writer-Wins Map (auto)
+- Flag (auto)
 
 ## Memory leak
 - Op-based counter | CRDT.Cm.Counter (auto)
-- OR-Map (auto)
+- OR-Map | Observed-Remove Map (auto)
 - Resettable counter (auto)
+- IVar (auto)
 
 ## Race condition
 - Max-register | CRDT.Cv.Max (auto)
@@ -38,7 +42,7 @@ id: conflict-free-replicated-data-type · domain: data-graphics-algorithms · st
 - Logoot-Undo (auto)
 - 2P2P-Graph (auto)
 - MV-Register | Multi-value register | Multi-valued register (auto)
-- RGA | Replicated Growable Array | CmRDT RGA | CRDT.Cm.RGA | CvRDT RGA | CRDT.Cv.RGA (auto)
+- RGA | Replicated Growable Array | CmRDT RGA | CRDT.Cm.RGA | CvRDT RGA | CRDT.Cv.RGA | Replicated Growable Array tree (auto)
 - Treedoc (auto)
 - Causal Tree (auto)
 - LSEQ (auto)
@@ -62,6 +66,25 @@ id: conflict-free-replicated-data-type · domain: data-graphics-algorithms · st
 - Riak flag (auto)
 - WOOTH (auto)
 - WOOTO (auto)
+- Causal counter (auto)
+- Computational CRDT (auto)
+- FugueMax (auto)
+- G-Flag | Grow-only flag (auto)
+- Handoff counter (auto)
+- Lexicographic counter (auto)
+- OD-Flag (auto)
+- OE-Flag (auto)
+- Pure op-based CRDT | Pure operation-based CRDT (auto)
+- Riak EMCNTR | EMCounter (auto)
+- Sync9 (auto)
+- AWLWWMap (auto)
+- RGATreeSplit (auto)
+- Causal CRDT (auto)
+- Eg-walker | Event Graph Walker (auto)
+- G-Map (auto)
+- Merkle-CRDT (auto)
+- Recursive resets map (auto)
+- Remove-wins map (auto)
 
 ## Bit Flip
 - Kleppmann's replicated tree
@@ -69,3 +92,12 @@ id: conflict-free-replicated-data-type · domain: data-graphics-algorithms · st
 
 ## Inbox
 - Continuous Sequence (suggested: leak)
+- G-Graph (suggested: race)
+- Grow-only map (suggested: race)
+- MV-Map (suggested: heisenbug)
+- Replicated tree with move (suggested: heisenbug)
+- Grow-only boolean (suggested: leak)
+- HyperLogLog CRDT (suggested: heisenbug)
+- Lexicographic pair (suggested: race)
+- Min-Register (suggested: race)
+- Remove-resets map (suggested: heisenbug)

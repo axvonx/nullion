@@ -1,0 +1,24 @@
+--- opus call, 48s, exit 0, prompt 11085 chars, stdout 8110 chars
+", "Jens Monig"]},
+{"name": "Graham Nelson", "aliases": []},
+{"name": "Mark Overmars", "aliases": ["Overmars"]},
+{"name": "Tim Sweeney", "aliases": []}],
+"sources": [
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/List_of_educational_programming_languages", "path": "", "why": "enumerates teaching languages"},
+{"kind": "local", "ref": "refs/pldb.json", "path": "", "why": "creators field for teaching and game languages"}]},
+{"kind": "Hardware, GPU and smart-contract language designers", "why": "They are filed under electrical engineering, graphics or cryptocurrency, or have no biography at all.", "answers": [
+{"name": "Phil Moorby", "aliases": ["Philip Moorby", "Moorby"]},
+{"name": "Prabhu Goel", "aliases": []},
+{"name": "Jonathan Bachrach", "aliases": ["Bachrach"]},
+{"name": "Ian Buck", "aliases": []},
+{"name": "Jonathan Ragan-Kelley", "aliases": ["Ragan-Kelley"]},
+{"name": "Gavin Wood", "aliases": []},
+{"name": "Christian Reitwiessner", "aliases": ["Christian Reitwießner", "Reitwiessner"]},
+{"name": "Vitalik Buterin", "aliases": ["Buterin"]},
+{"name": "Sam Blackshear", "aliases": ["Blackshear"]}],
+"sources": [
+{"kind": "local", "ref": "refs/pldb.json", "path": "", "why": "creators field for HDL, GPU and contract languages"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Hardware_description_language", "path": "", "why": "HDL history and list"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Solidity", "path": "", "why": "names Solidity's designers"}]}
+]}
+stderr: usage: 7557 in, 6623 out

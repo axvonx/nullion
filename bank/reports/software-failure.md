@@ -167,6 +167,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/software-failure.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-23 01:03 UTC (Sonnet; its 6 unsure to Opus, which answered 6; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (33): 2015 Seville Airbus A400M crash, AMD Phenom TLB bug, BATS IPO failure, Bitcoin March 2013 chain fork, Boeing 787 248-day bug, Boeing Starliner Orbital Flight Test, Cloudflare leap second bug, Cougar Point SATA bug, Donkey Kong kill screen, EVE Online boot.ini bug, F-22 International Date Line bug, Facebook IPO Nasdaq glitch, Far Lands, Hakuto-R Mission 1, Intel Atom C2000 clock failure, Intel Raptor Lake instability, Mars Global Surveyor loss, Microsoft Exchange Y2K22 bug, Novopay, Pac-Man kill screen, Panama radiotherapy accident, Parity multisig wallet freeze, Phoenix pay system, PlayStation 3 leap year bug, ROCA vulnerability, Schiaparelli EDM lander, Spirit rover flash memory anomaly, Titan IV B-32 Milstar failure, Vancouver Stock Exchange index error, Virtual Case File, Zenbleed, Zune 30 leap year bug, iPhone 1 January 1970 bug.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/software-failure.md: 2.
+- Left for you in the Inbox: 3 (3 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## software-failure
 _Name a software failure_
 

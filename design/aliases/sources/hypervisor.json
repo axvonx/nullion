@@ -792,6 +792,13 @@
    "redirect": false,
    "to": "Coherence"
   },
+  "Control Program/Cambridge Monitor System": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "CP/CMS"
+  },
   "Devil": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -819,6 +826,13 @@
    "rcats": [],
    "redirect": true,
    "to": "VMware ESX"
+  },
+  "FusionCompute": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Guest Additions": {
    "disambiguation": false,
@@ -854,6 +868,16 @@
    "rcats": [],
    "redirect": true,
    "to": "Kernel-based Virtual Machine"
+  },
+  "MOL": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Mol"
   },
   "MUMPS/VM": {
    "disambiguation": false,
@@ -913,6 +937,13 @@
    "redirect": true,
    "to": "VirtualBox"
   },
+  "Power Hypervisor": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Protected KVM": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -940,6 +971,13 @@
    "rcats": [],
    "redirect": true,
    "to": "QEMU"
+  },
+  "Real-time Kernel Protection": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Seamless Desktop Mode": {
    "disambiguation": false,
@@ -1057,6 +1095,13 @@
    "redirect": true,
    "to": "VMware Workstation"
   },
+  "Veertu": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Virtual Iron Software": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1168,6 +1213,20 @@
    "rcats": [],
    "redirect": true,
    "to": "Xen"
+  },
+  "aSV": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "ASV"
+  },
+  "eXtensible Modular Hypervisor Framework": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   }
  }
 }

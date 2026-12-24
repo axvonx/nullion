@@ -316,3 +316,35 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/window-manager.md: 0.
 - Left for you in the Inbox: 7 (7 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 19:26 UTC (Sonnet; its 0 unsure to Opus, which answered 0; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/window-manager.md: 0.
+- Left for you in the Inbox: 7 (7 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 21:51 UTC (Sonnet; its 0 unsure to Opus, which answered 0; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/window-manager.md: 0.
+- Left for you in the Inbox: 7 (7 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 04:43 UTC (Sonnet; its 6 unsure to Opus, which answered 6; precision check 7/10; flagged (stayed in the Inbox): Vivarium (Source line is just 'None'; Wikipedia article is a namesake (enclosure for animals). Can't confirm a window manager.); HashTWM (No source line and I can't confirm a window manager by this name exists; unsure, so reject.); Lipstick (Lipstick is a Sailfish/Nemo UI homescreen framework built on a Qt Wayland compositor; it is more shell than a named window manager, and the Wikipedia article is a namesake.))
+
+- Accepted into their suggested tiers as (auto), no source names them (7): Mahogany, catwm, deepin-wm, dminiwm, Hildon Desktop, howm, ukwm.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/window-manager.md: 1.
+- Left for you in the Inbox: 11 (11 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-24 18:07 UTC (Sonnet; its 6 unsure to Opus, which answered 6; precision check 6/10; flagged (stayed in the Inbox): Lipstick (The Wikipedia article is about cosmetics. Lipstick is a Sailfish/Nemo UI framework, not a window manager.); hpwm (No source, and I am unsure it exists as a named window manager. HP's window manager was called vuewm/hpwm-like Motif variants, so it is unverifiable.); HashTWM (No source, and I cannot recall a window manager by this name; unsure it exists.); Vivarium (Source lines read 'None'; the Wikipedia article is about the enclosure, not a window manager. Not a known WM.))
+
+- Accepted into their suggested tiers as (auto), no source names them (6): CLFSWM, FancyWM, Guile WM, katriawm, mcwm, windowchef.
+- Folded into an existing answer as an alias (3): Deepin KWin -> KWin, sxmo-dwm -> dwm, ukui-kwin -> KWin.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/window-manager.md: 0.
+- Left for you in the Inbox: 11 (11 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

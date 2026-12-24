@@ -1,5 +1,5 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "8BPS": [
@@ -14,6 +14,18 @@
    "cavs",
    8
   ],
+  "Apple Pixlet": [
+   "pixlet",
+   1
+  ],
+  "Apple Video": [
+   "road pizza",
+   2
+  ],
+  "Avid DNx": [
+   "dnxhd",
+   1
+  ],
   "BRender Pixel": [
    "brender",
    2
@@ -22,9 +34,17 @@
    "bink video",
    2
   ],
+  "Blackmagic RAW": [
+   "blackmagic raw",
+   6
+  ],
   "CDXL": [
    "cdxl",
    1
+  ],
+  "CU-SeeMe": [
+   "cu-seeme",
+   13
   ],
   "CineForm": [
    "cineform",
@@ -34,12 +54,24 @@
    "cinepak",
    4
   ],
+  "CoreAVC": [
+   "coreavc",
+   3
+  ],
   "DNxHD": [
    "dnxhd",
    1
   ],
+  "DNxHR": [
+   "dnxhr",
+   2
+  ],
   "DV": [
    "dv25",
+   1
+  ],
+  "DVI": [
+   "digital video interactive",
    1
   ],
   "DXV": [
@@ -50,6 +82,22 @@
    "daala",
    12
   ],
+  "Deep Render": [
+   "deep render",
+   1
+  ],
+  "Digital Betacam": [
+   "digibeta",
+   2
+  ],
+  "Digital Video Interactive": [
+   "digital video interactive",
+   1
+  ],
+  "Display Stream Compression (DSC)": [
+   "display stream compression",
+   12
+  ],
   "DivX": [
    "divx",
    64
@@ -58,12 +106,20 @@
    "mpeg-5 evc",
    1
   ],
+  "Enhanced Compression Model (ECM)": [
+   "h.267",
+   3
+  ],
   "FFV1": [
    "ffv1",
    14
   ],
   "Fraps": [
    "fraps",
+   2
+  ],
+  "Game Boy Advance Video": [
+   "game boy advance video",
    2
   ],
   "H.261": [
@@ -77,6 +133,22 @@
   "H.264": [
    "h.264",
    348
+  ],
+  "H.264/AVC": [
+   "h.264",
+   348
+  ],
+  "H.265/HEVC": [
+   "hevc",
+   229
+  ],
+  "H.266/VVC": [
+   "h.266",
+   20
+  ],
+  "HDCAM": [
+   "hdcam",
+   4
   ],
   "HEVC": [
    "hevc",
@@ -98,6 +170,18 @@
    "intel indeo",
    1
   ],
+  "Indeo Video": [
+   "intel indeo",
+   1
+  ],
+  "JPEG 2000": [
+   "jpeg2000",
+   40
+  ],
+  "JPEG XS": [
+   "jpeg-xs",
+   15
+  ],
   "LCEVC": [
    "lcevc",
    6
@@ -114,9 +198,29 @@
    "mpeg-2",
    52
   ],
+  "MPEG-2 Part 2 (H.262)": [
+   "mpeg-2",
+   52
+  ],
+  "MPEG-4": [
+   "mpeg-4",
+   42
+  ],
   "MPEG-4 Part 2": [
    "mpeg-4 part 2",
    4
+  ],
+  "MPEG-4 Part 2 (ASP)": [
+   "mpeg-4 asp",
+   5
+  ],
+  "MPEG-4 SStP": [
+   "mpeg-4 sstp",
+   1
+  ],
+  "MV-HEVC": [
+   "mv-hevc",
+   1
   ],
   "MagicYUV": [
    "magicyuv",
@@ -126,21 +230,85 @@
    "mjpeg",
    39
   ],
+  "NETVC": [
+   "netvc",
+   1
+  ],
+  "Nikon N-RAW": [
+   "nikon n-raw",
+   1
+  ],
+  "Pixlet": [
+   "pixlet",
+   1
+  ],
   "ProRes": [
    "prores",
    88
+  ],
+  "PyroWave": [
+   "pyrowave",
+   19
+  ],
+  "REDCODE": [
+   "redcode",
+   7
+  ],
+  "RPZA": [
+   "rpza",
+   1
   ],
   "RealVideo": [
    "realvideo",
    14
   ],
+  "RealVideo 4.0": [
+   "rv40",
+   1
+  ],
+  "RealVideo 6.0": [
+   "rv60",
+   1
+  ],
+  "RemoteFX": [
+   "remotefx",
+   11
+  ],
+  "SANM": [
+   "lucasarts smush",
+   7
+  ],
+  "SMPTE VC-1": [
+   "vc-1",
+   9
+  ],
+  "Sorenson Spark (FLV1)": [
+   "sorenson spark",
+   1
+  ],
   "Theora": [
    "theora",
    11
   ],
+  "TrueMotion": [
+   "truemotion",
+   2
+  ],
   "VC-1": [
    "vc-1",
    9
+  ],
+  "VC-6": [
+   "vc-6",
+   1
+  ],
+  "VESA Display Stream Compression (DSC)": [
+   "display stream compression",
+   12
+  ],
+  "VP6": [
+   "on2 vp6",
+   1
   ],
   "VP9": [
    "libvpx-vp9",
@@ -154,9 +322,21 @@
    "windows media video",
    3
   ],
+  "XAVC": [
+   "xavc",
+   1
+  ],
+  "XDCAM": [
+   "xdcam",
+   1
+  ],
   "Xvid": [
    "xvid",
    30
+  ],
+  "Y41P": [
+   "y41p",
+   1
   ]
  },
  "since": "2024-12-01"

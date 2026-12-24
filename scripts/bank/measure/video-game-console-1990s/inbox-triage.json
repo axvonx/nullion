@@ -1,4 +1,23 @@
 {
+ "CPS Changer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 21:50 UTC",
+   "why": "Capcom's 1994 home console that ran CPS-1 arcade boards."
+  }
+ ],
+ "Capcom Power System Changer": [
+  {
+   "of": "CPS Changer",
+   "outcome": "left: alias of 'CPS Changer', which is no tiered answer",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-22 21:50 UTC",
+   "why": "Full name of the CPS Changer."
+  }
+ ],
  "Children's Discovery System": [
   {
    "first_why": "Mattel educational handheld; release date unverified and may duplicate line 4.",
@@ -31,6 +50,49 @@
    "verdict": "accept",
    "when": "2026-12-22 06:07 UTC",
    "why": "Russian Famiclone console sold under its own name from 1992."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 21:50 UTC",
+   "why": "Russian Famicom clone console, launched 1992, with its own name."
+  }
+ ],
+ "Golden China": [
+  {
+   "first_why": "Obscure Famiclone, with no clear console identity or release date.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/4",
+   "verdict": "reject",
+   "when": "2026-12-22 21:50 UTC",
+   "why": "Taiwanese Famiclone maker or brand with many models, not one console"
+  }
+ ],
+ "Koei PasoGo": [
+  {
+   "first_why": "Koei PasoGo is possibly a 1990s Japanese console; date and kind unverified.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 21:50 UTC",
+   "why": "Koei's 1996 Japanese cartridge console for Go software"
+  }
+ ],
+ "Konami Picno": [
+  {
+   "first_why": "Konami Picno is a Japanese educational device; console status and date unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/4",
+   "verdict": "reject",
+   "when": "2026-12-22 21:50 UTC",
+   "why": "Konami's educational console released in Japan in 2000, outside the decade"
   }
  ],
  "Mattel Children's Discovery System": [
@@ -89,6 +151,13 @@
    "verdict": "accept",
    "when": "2026-12-22 06:07 UTC",
    "why": "Polish Famiclone home console of the 1990s under its own name."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 21:50 UTC",
+   "why": "Polish Famicom clone console sold in the 1990s under its own name."
   }
  ],
  "PocketStation": [
@@ -111,6 +180,28 @@
    "verdict": "accept",
    "when": "2026-12-22 06:07 UTC",
    "why": "1998 handheld that runs its own games; listed among handheld consoles."
+  },
+  {
+   "first_why": "1998 PlayStation peripheral with its own games; add-on versus console is unclear.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-22 21:50 UTC",
+   "why": "1998 handheld that runs its own games; listed among handheld consoles."
+  }
+ ],
+ "PolyStation": [
+  {
+   "first_why": "PlayStation-styled Famiclone; its release date, possibly 2000s, is unverified.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 4/4",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:50 UTC",
+   "why": "Counterfeit Famiclone line; first release date and console status unclear"
   }
  ],
  "Sega Mega Jet": [
@@ -121,6 +212,28 @@
    "verdict": "alias",
    "when": "2026-12-22 06:07 UTC",
    "why": "Mega Jet is a 1993 Mega Drive hardware variant for in-flight use, not its own console."
+  }
+ ],
+ "Sega Multi-Mega": [
+  {
+   "of": "Sega Genesis",
+   "outcome": "aliased to Sega Genesis",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-22 21:50 UTC",
+   "why": "Genesis CDX is a Genesis/Mega Drive plus Sega CD combo, a hardware variant."
+  }
+ ],
+ "Subor": [
+  {
+   "first_why": "Subor Famiclone and computer line; release date and console status unclear.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/4",
+   "verdict": "reject",
+   "when": "2026-12-22 21:50 UTC",
+   "why": "Chinese company or brand, not a single named console"
   }
  ],
  "TeraDrive": [
@@ -157,6 +270,32 @@
    "verdict": "reject",
    "when": "2026-12-18 02:02 UTC",
    "why": "Soviet Pong console from 1978; outside the decade."
+  }
+ ],
+ "Wondermega": [
+  {
+   "first_why": "JVC Genesis/Mega-CD combo unit; variant or separate console is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Sega Genesis",
+   "outcome": "aliased to Sega Genesis",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-22 21:50 UTC",
+   "why": "JVC combo hardware variant of the Mega Drive with Mega-CD"
+  }
+ ],
+ "Yamaha Copera": [
+  {
+   "first_why": "Yamaha Copera is a Pico-compatible unit; variant or separate console is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Sega Pico",
+   "outcome": "aliased to Sega Pico",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-22 21:50 UTC",
+   "why": "Yamaha's Pico-compatible hardware variant"
   }
  ],
  "Zemmix": [

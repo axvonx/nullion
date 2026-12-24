@@ -710,5 +710,657 @@
    "learning cache replacement",
    null
   ]
+ ],
+ "WOW": [
+  [
+   "wow",
+   "write"
+  ],
+  [
+   "wow",
+   "cache"
+  ],
+  [
+   "wow",
+   "ordering"
+  ]
+ ],
+ "FRD": [
+  [
+   "frd",
+   "cache"
+  ],
+  [
+   "frd",
+   "replacement"
+  ],
+  [
+   "frd",
+   "reuse"
+  ]
+ ],
+ "AD-LRU": [
+  [
+   "ad-lru",
+   null
+  ]
+ ],
+ "RLR": [
+  [
+   "rlr",
+   "cache"
+  ],
+  [
+   "rlr",
+   "replacement"
+  ],
+  [
+   "reinforcement learned replacement",
+   null
+  ]
+ ],
+ "FAB": [
+  [
+   "fab",
+   "flash"
+  ],
+  [
+   "fab",
+   "buffer"
+  ],
+  [
+   "fab",
+   "cache"
+  ]
+ ],
+ "CFDC": [
+  [
+   "cfdc",
+   "cache"
+  ],
+  [
+   "cfdc",
+   "flash"
+  ]
+ ],
+ "WSClock": [
+  [
+   "wsclock",
+   null
+  ],
+  [
+   "working set clock",
+   null
+  ]
+ ],
+ "LRU-WSR": [
+  [
+   "lru-wsr",
+   null
+  ]
+ ],
+ "QD-LP": [
+  [
+   "qd-lp",
+   null
+  ]
+ ],
+ "ULC": [
+  [
+   "ulc",
+   "cache"
+  ],
+  [
+   "ulc",
+   "replacement"
+  ],
+  [
+   "ulc",
+   "hierarchy"
+  ]
+ ],
+ "Round-robin": [
+  [
+   "round-robin",
+   "cache"
+  ],
+  [
+   "round robin",
+   "eviction"
+  ]
+ ],
+ "Flush When Full": [
+  [
+   "flush when full",
+   null
+  ]
+ ],
+ "CCF-LRU": [
+  [
+   "ccf-lru",
+   null
+  ]
+ ],
+ "DBMIN": [
+  [
+   "dbmin",
+   null
+  ]
+ ],
+ "LB-CLOCK": [
+  [
+   "lb-clock",
+   null
+  ]
+ ],
+ "CART": [
+  [
+   "cart",
+   "clock"
+  ],
+  [
+   "cart",
+   "replacement"
+  ],
+  [
+   "cart",
+   "cache"
+  ]
+ ],
+ "H2O": [
+  [
+   "h2o",
+   "kv"
+  ],
+  [
+   "heavy-hitter oracle",
+   null
+  ],
+  [
+   "h2o",
+   "cache"
+  ]
+ ],
+ "q-LRU": [
+  [
+   "q-lru",
+   null
+  ],
+  [
+   "qlru",
+   "cache"
+  ],
+  [
+   "q-lru",
+   "cache"
+  ]
+ ],
+ "LRV": [
+  [
+   "lrv",
+   "cache"
+  ],
+  [
+   "lrv",
+   "replacement"
+  ],
+  [
+   "least relative value",
+   "cache"
+  ]
+ ],
+ "Raven": [
+  [
+   "raven",
+   "cache"
+  ],
+  [
+   "raven",
+   "eviction"
+  ],
+  [
+   "raven",
+   "belady"
+  ]
+ ],
+ "HALP": [
+  [
+   "halp",
+   "cache"
+  ],
+  [
+   "halp",
+   "eviction"
+  ],
+  [
+   "halp",
+   "learned"
+  ]
+ ],
+ "LUV": [
+  [
+   "luv",
+   "cache"
+  ],
+  [
+   "luv",
+   "replacement"
+  ]
+ ],
+ "S4LRU": [
+  [
+   "s4lru",
+   null
+  ]
+ ],
+ "Enhanced second chance": [
+  [
+   "enhanced second chance",
+   null
+  ],
+  [
+   "enhanced second-chance",
+   null
+  ]
+ ],
+ "Aging": [
+  [
+   "aging",
+   "page"
+  ],
+  [
+   "aging",
+   "replacement"
+  ],
+  [
+   "aging",
+   "eviction"
+  ]
+ ],
+ "LFO": [
+  [
+   "lfo",
+   "cache"
+  ],
+  [
+   "lfo",
+   "caching"
+  ],
+  [
+   "lfo",
+   "eviction"
+  ]
+ ],
+ "Leeway": [
+  [
+   "leeway",
+   "cache"
+  ],
+  [
+   "leeway",
+   "reuse"
+  ],
+  [
+   "leeway",
+   "replacement"
+  ]
+ ],
+ "SnapKV": [
+  [
+   "snapkv",
+   null
+  ]
+ ],
+ "VMIN": [
+  [
+   "vmin",
+   "working"
+  ],
+  [
+   "vmin",
+   "page"
+  ],
+  [
+   "vmin",
+   "replacement"
+  ]
+ ],
+ "S4-FIFO": [
+  [
+   "s4-fifo",
+   null
+  ],
+  [
+   "s4fifo",
+   null
+  ]
+ ],
+ "SEQ": [
+  [
+   "seq",
+   "replacement"
+  ],
+  [
+   "seq",
+   "page"
+  ],
+  [
+   "seq",
+   "lru"
+  ]
+ ],
+ "Parrot": [
+  [
+   "parrot",
+   "cache"
+  ],
+  [
+   "parrot",
+   "imitation"
+  ],
+  [
+   "parrot",
+   "eviction"
+  ]
+ ],
+ "Belady's MIN": [
+  [
+   "belady's min",
+   null
+  ],
+  [
+   "belady's algorithm",
+   "cache"
+  ],
+  [
+   "bélády's algorithm",
+   null
+  ]
+ ],
+ "GLCache": [
+  [
+   "glcache",
+   null
+  ],
+  [
+   "gl-cache",
+   null
+  ]
+ ],
+ "SARC": [
+  [
+   "sarc",
+   "cache"
+  ],
+  [
+   "sarc",
+   "arc"
+  ],
+  [
+   "sequential prefetching in adaptive replacement cache",
+   null
+  ]
+ ],
+ "EAF": [
+  [
+   "evicted-address filter",
+   null
+  ],
+  [
+   "eaf",
+   "cache"
+  ]
+ ],
+ "CLIMB": [
+  [
+   "climb",
+   "cache"
+  ],
+  [
+   "climb",
+   "replacement"
+  ],
+  [
+   "climb",
+   "lru"
+  ]
+ ],
+ "Working Set": [
+  [
+   "working set",
+   "replacement"
+  ],
+  [
+   "working set",
+   "eviction"
+  ],
+  [
+   "working set",
+   "page"
+  ]
+ ],
+ "Randomized marking": [
+  [
+   "randomized marking",
+   null
+  ],
+  [
+   "randomised marking",
+   null
+  ]
+ ],
+ "Clock2Q+": [
+  [
+   "clock2q+",
+   null
+  ],
+  [
+   "clock2q",
+   null
+  ]
+ ],
+ "Scissorhands": [
+  [
+   "scissorhands",
+   "kv"
+  ],
+  [
+   "scissorhands",
+   "cache"
+  ],
+  [
+   "scissorhands",
+   "eviction"
+  ]
+ ],
+ "Log2-SIZE": [
+  [
+   "log2-size",
+   null
+  ],
+  [
+   "log2 size",
+   "cache"
+  ]
+ ],
+ "UBM": [
+  [
+   "ubm",
+   "cache"
+  ],
+  [
+   "ubm",
+   "buffer"
+  ],
+  [
+   "ubm",
+   "replacement"
+  ]
+ ],
+ "3LCache": [
+  [
+   "3lcache",
+   null
+  ]
+ ],
+ "Lowest Latency First": [
+  [
+   "lowest latency first",
+   null
+  ],
+  [
+   "lowest latency first",
+   "cache"
+  ]
+ ],
+ "FIFO-Merge": [
+  [
+   "fifo-merge",
+   null
+  ],
+  [
+   "fifo merge",
+   "cache"
+  ]
+ ],
+ "Pitkow/Recker": [
+  [
+   "pitkow/recker",
+   null
+  ],
+  [
+   "pitkow recker",
+   null
+  ]
+ ],
+ "LIFO": [
+  [
+   "lifo",
+   "cache"
+  ],
+  [
+   "lifo",
+   "eviction"
+  ],
+  [
+   "last in first out",
+   "cache"
+  ]
+ ],
+ "LNC-R-W3": [
+  [
+   "lnc-r-w3",
+   null
+  ]
+ ],
+ "BPLRU": [
+  [
+   "bplru",
+   null
+  ],
+  [
+   "block padding lru",
+   null
+  ]
+ ],
+ "LFU with dynamic aging": [
+  [
+   "lfu with dynamic aging",
+   null
+  ],
+  [
+   "lfuda",
+   null
+  ],
+  [
+   "lfu-da",
+   null
+  ]
+ ],
+ "LRU-Threshold": [
+  [
+   "lru-threshold",
+   null
+  ]
+ ],
+ "NFU": [
+  [
+   "nfu",
+   "page"
+  ],
+  [
+   "nfu",
+   "cache"
+  ],
+  [
+   "not frequently used",
+   "page"
+  ]
+ ],
+ "Marking algorithm": [
+  [
+   "marking algorithm",
+   "paging"
+  ],
+  [
+   "marking algorithm",
+   "cache"
+  ],
+  [
+   "marking algorithm",
+   "eviction"
+  ]
+ ],
+ "DULO": [
+  [
+   "dulo",
+   "cache"
+  ],
+  [
+   "dulo",
+   "lru"
+  ],
+  [
+   "dulo",
+   "replacement"
+  ]
+ ],
+ "PBM": [
+  [
+   "pbm",
+   "buffer"
+  ],
+  [
+   "pbm",
+   "eviction"
+  ],
+  [
+   "pbm",
+   "replacement"
+  ]
+ ],
+ "CFLRU": [
+  [
+   "cflru",
+   null
+  ],
+  [
+   "clean-first lru",
+   null
+  ]
+ ],
+ "EVA": [
+  [
+   "eva",
+   "cache"
+  ],
+  [
+   "eva",
+   "eviction"
+  ],
+  [
+   "economic value added",
+   "cache"
+  ]
  ]
 }

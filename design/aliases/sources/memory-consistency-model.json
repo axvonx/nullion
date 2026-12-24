@@ -190,12 +190,26 @@
    "redirect": false,
    "to": "Atomicity"
   },
+  "CLR memory model": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "ERC": {
    "disambiguation": true,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": "ERC"
+  },
+  "HP-PA memory model": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "IBM z/Architecture memory model": {
    "disambiguation": false,
@@ -234,6 +248,13 @@
    "redirect": false,
    "to": null
   },
+  "LDRF": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Linearisable": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -242,6 +263,20 @@
    ],
    "redirect": true,
    "to": "Linearizability"
+  },
+  "MRD": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "MRD"
+  },
+  "MSL memory model": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Midway entry consistency": {
    "disambiguation": false,
@@ -260,6 +295,13 @@
   "Promising memory model": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Promising model": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -285,12 +327,26 @@
    "redirect": false,
    "to": null
   },
+  "SHMEM memory model": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "SPARC Total Store Order": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "SRA": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "SRA"
   },
   "Sequentially consistent": {
    "disambiguation": false,
@@ -299,9 +355,23 @@
    "redirect": true,
    "to": "Sequential consistency"
   },
+  "System/370 memory model": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Uninterruptibility": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "WGSL memory model": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null

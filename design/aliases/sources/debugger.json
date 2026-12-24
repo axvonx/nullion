@@ -698,12 +698,40 @@
    "redirect": false,
    "to": "BMP"
   },
+  "Chrome Developer Tools": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CrossView": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "DEC Debugging Tape": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "DEC Ladebug": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "DevTools": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Web development tools"
   },
   "Distributed Debugging Tool": {
    "disambiguation": false,
@@ -781,6 +809,13 @@
    "redirect": true,
    "to": "Dr. Watson (debugger)"
   },
+  "Firefox DevTools": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "FlashFirebug": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -809,6 +844,13 @@
    "redirect": true,
    "to": "GNU Debugger"
   },
+  "Green Hills MULTI": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "HACTRN": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -816,9 +858,23 @@
    "redirect": true,
    "to": "Dynamic Debugging Technique"
   },
+  "IAR C-SPY": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Intel GDB": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "InterTest": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -895,6 +951,13 @@
    "redirect": false,
    "to": null
   },
+  "NoCash GBA": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "NuMega SoftICE": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -920,6 +983,13 @@
    "redirect": false,
    "to": null
   },
+  "PIX for Windows": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "PWORD": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -934,12 +1004,26 @@
    "redirect": false,
    "to": null
   },
+  "RR0": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Radare": {
    "disambiguation": false,
    "fetched": "2026-12-19",
    "rcats": [],
    "redirect": true,
    "to": "Radare2"
+  },
+  "Son of Strike": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Streamline Distributed Debugging Tool": {
    "disambiguation": false,
@@ -969,6 +1053,13 @@
    "redirect": false,
    "to": null
   },
+  "Symbolic Interactive Debugger": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "The Debugger": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -992,6 +1083,13 @@
    "redirect": true,
    "to": "Borland Turbo Debugger"
   },
+  "VMS Debugger": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Wind River Simics": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1006,12 +1104,33 @@
    "redirect": true,
    "to": "WinDbg"
   },
+  "pdbpp": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "ptkdb": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "radare": {
    "disambiguation": false,
    "fetched": "2026-12-20",
    "rcats": [],
    "redirect": true,
    "to": "Radare2"
+  },
+  "raddbg": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   }
  }
 }

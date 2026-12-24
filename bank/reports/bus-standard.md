@@ -197,3 +197,19 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/bus-standard.md: 14.
 - Left for you in the Inbox: 21 (12 unsure, 0 proposed aliases, 9 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 19:00 UTC (Sonnet; its 2 unsure to Opus, which answered 2; precision check 2/3; flagged (stayed in the Inbox): RSGMII-PLUS (Listed on a bit-rates table; it is an Ethernet media-independent interface variant (reduced SGMII), not a computer bus or peripheral interface standard. Obscure, but off-category and a variant of SGMII.))
+
+- Accepted into their suggested tiers as (auto), no source names them (2): Synchronous Serial Interface, Bluetooth.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/bus-standard.md: 1.
+- Left for you in the Inbox: 19 (10 unsure, 0 proposed aliases, 9 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 02:00 UTC (Sonnet; its 22 unsure to Opus, which answered 19; precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (13 more, 1 more flagged); flagged (stayed in the Inbox): AMBA AXI4 (Version of AXI (AMBA Advanced eXtensible Interface); a version variant of another answer, not a separate entry.); Apple II bus (Generic description of Apple II expansion slots, not a distinct named standard; no source.); Advanced Interface Bus (No source line gives it; not sure it exists as a named standard (AIB is ambiguous). Unsure it exists, so reject.); IPBus by IDT (Listed on the Wikipedia AMBA page only as a vendor-attributed bus in a list; the entry is a prose-like qualified label, not a clean standard name, and is unclear as a distinct standard.); AMBA AXI5 (A version of AXI (Advanced eXtensible Interface) within AMBA; version variant of another answer, not a new entry.); MSX cartridge slot (A slot or connector on one machine family, not a named bus standard; 'MSX bus' would be the name, and this is a descriptive form.))
+
+- Accepted into their suggested tiers as (auto), no source names them (27): 1 MHz bus, ACSI, Acorn Tube, Avalon, C-bus, CCIX, Commodore user port, ECB bus, FICON, Game port, Gen-Z, Omnibus, Open Core Protocol, Parallel Bus Interface, Processor Local Bus, SASI, Shugart bus, TileLink, XMI, mSATA, AMBA Low Power Interface, Advanced System Bus (ASB), Advanced Trace Bus (ATB), Coherent Hub Interface, Distributed Translation Interface, Generic Flash Bus, Standard Disk Interconnect.
+- Folded into an existing answer as an alias (15): Bluetooth 1.1 -> Bluetooth, Bluetooth 2.0+EDR -> Bluetooth, Bluetooth 3.0 -> Bluetooth, Bluetooth 4.0 -> Bluetooth, Bluetooth 5.0 -> Bluetooth, AXI4-Lite -> AXI, AXI4-Stream -> AXI, AHB-Lite -> AHB, EIDE -> ATA, Fibre Channel Arbitrated Loop -> Fibre Channel, IDB-1394 -> FireWire, ST-412 -> ST-506, UDMA -> ATA, HVD SCSI -> SCSI, LVD SCSI -> SCSI.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/bus-standard.md: 53.
+- Left for you in the Inbox: 27 (18 unsure, 0 proposed aliases, 9 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

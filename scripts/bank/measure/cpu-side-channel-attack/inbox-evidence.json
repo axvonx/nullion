@@ -1,4 +1,58 @@
 {
+ "AEPIC Leak": [
+  {
+   "source": "url:https://github.com/jovanbulck/sgx-step",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://sgx.fail/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ÆPIC Leak",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ARMageddon": [
+  {
+   "source": "github:MattPD/cpplinks comparch.micro.channels.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ARMageddon cache attacks",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/codexlynx/hardware-attacks-state-of-the-art/README.md",
+   "text": "ARMageddon",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "AfterImage": [
+  {
+   "source": "github:MattPD/cpplinks comparch.micro.channels.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called After Image",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "AnC": [
   {
    "source": "model memory",
@@ -13,6 +67,40 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Binoculars": [
+  {
+   "source": "github:MattPD/cpplinks comparch.micro.channels.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Binoculars attack",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BlindSide": [
+  {
+   "source": "github:MattPD/cpplinks comparch.micro.channels.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Blind Side",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/codexlynx/hardware-attacks-state-of-the-art/README.md",
+   "text": "Speculative Probing: Hacking Blind in the Spectre Era",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Bounds Check Bypass Store (CVE-2018-3693)": [
@@ -39,6 +127,22 @@
    "when": "2026-12-07"
   }
  ],
+ "CIPHERLEAKS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Cipher Leaks",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cache Games": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Cache Games attack",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Cache Template Attacks": [
   {
    "source": "model memory",
@@ -55,12 +159,56 @@
    "when": "2026-12-21"
   }
  ],
+ "CacheQuote": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Cache Quote",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CacheZoom": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Cache Zoom",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Collide+Probe": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Controlled-channel attack": [
+  {
+   "source": "url:https://github.com/jovanbulck/sgx-step",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Controlled channel, Page-fault side channel, controlled channel, page-fault side channel",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CopyCat": [
+  {
+   "source": "url:https://github.com/jovanbulck/sgx-step",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Copy Cat",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Correlation power analysis": [
@@ -79,12 +227,92 @@
    "when": "2026-12-21"
   }
  ],
+ "DROWN of TLB": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Data Bounce": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Data Bounce attack",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Dedup Est Machina": [
   {
    "source": "https://arxiv.org/html/2505.04896v1",
    "text": "Bosman et al",
    "via": "authority-finds.py (cpu-side-channel-attack.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Double Page Fault attack": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-6-fresh; also called Double page fault",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DrK": [
+  {
+   "source": "github:MattPD/cpplinks comparch.micro.channels.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-6-fresh; also called Breaking KASLR with Intel TSX, De-randomizing Kernel ASLR, DrK attack",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "EchoLoad": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Echo Load",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "EntryBleed": [
+  {
+   "source": "github:MattPD/cpplinks comparch.micro.channels.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Entry Bleed",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FLOP": [
+  {
+   "source": "github:MattPD/cpplinks comparch.micro.channels.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://predictors.fail/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called False Load Output Predictions",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Fallout": [
@@ -95,6 +323,50 @@
    "when": "2026-12-07"
   }
  ],
+ "Flush+Prefetch": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Flush and Prefetch",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-5-r1; also called Flush and Prefetch",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Flushgeist": [
+  {
+   "source": "https://github.com/codexlynx/hardware-attacks-state-of-the-art/README.md",
+   "text": "Flushgeist: Cache Leaks from Beyond the Flush",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Frontal attack": [
+  {
+   "source": "url:https://github.com/jovanbulck/sgx-step",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Frontal",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hacky Racers": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Half&Half": [
   {
    "source": "model memory",
@@ -103,12 +375,34 @@
    "when": "2026-12-21"
   }
  ],
+ "Haruspex": [
+  {
+   "source": "https://github.com/codexlynx/hardware-attacks-state-of-the-art/README.md",
+   "text": "haruspex",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Hot Pixels": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "I See Dead µops": [
+  {
+   "source": "github:MattPD/cpplinks comparch.micro.channels.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called I See Dead Micro-ops, I See Dead uops, Micro-op cache attack, micro-op cache attack",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Jump Over ASLR": [
@@ -127,6 +421,14 @@
    "when": "2026-12-07"
   }
  ],
+ "KyberSlash": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Kyber Slash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "L1 Terminal Fault": [
   {
    "source": "https://access.redhat.com/articles/CPUSideChannelAttackIndex",
@@ -141,12 +443,50 @@
    "when": "2026-12-07"
   }
  ],
+ "LadderLeak": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Ladder Leak",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "LazyFP (CVE-2018-3665)": [
   {
    "source": "https://access.redhat.com/articles/CPUSideChannelAttackIndex",
    "text": "CVE-2018-3665",
    "via": "authority-finds.py (cpu-side-channel-attack.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Leaky Frontends": [
+  {
+   "source": "github:MattPD/cpplinks comparch.micro.channels.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Leaky Frontend",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Leaky Way": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Leaky.page": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Load+Reload": [
@@ -162,6 +502,20 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Lord of the Ring(s)": [
+  {
+   "source": "github:MattPD/cpplinks comparch.micro.channels.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Lord of the Rings, Ring interconnect attack, ring interconnect side channel",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "MDS attacks": [
@@ -180,12 +534,50 @@
    "when": "2026-12-07"
   }
  ],
+ "Medusa": [
+  {
+   "source": "github:MattPD/cpplinks comparch.micro.channels.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Medusa attack",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Meltdown": [
   {
    "source": "https://access.redhat.com/articles/CPUSideChannelAttackIndex",
    "text": "CVE-2017-5754",
    "via": "authority-finds.py (cpu-side-channel-attack.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Meltdown BR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Meltdown PK",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Meltdown RW",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Meltdown US",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "MemJam": [
@@ -204,6 +596,46 @@
    "when": "2026-12-07"
   }
  ],
+ "Nemesis": [
+  {
+   "source": "github:codexlynx/hardware-attacks-state-of-the-art README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://github.com/jovanbulck/sgx-step",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Nemesis attack, interrupt latency side channel",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/codexlynx/hardware-attacks-state-of-the-art/README.md",
+   "text": "Nemesis",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "NetCAT": [
+  {
+   "source": "github:MattPD/cpplinks comparch.micro.channels.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Network Cache Attack",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Pathfinder": [
   {
    "source": "model memory",
@@ -212,12 +644,58 @@
    "when": "2026-12-21"
   }
  ],
+ "Percival's hyper-threading cache attack": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called Cache Missing for Fun and Profit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "PortSmash": [
   {
    "source": "https://access.redhat.com/articles/CPUSideChannelAttackIndex",
    "text": "CVE-2018-5407",
    "via": "authority-finds.py (cpu-side-channel-attack.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Post-Barrier Spectre": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Post Barrier Spectre, Post-barrier Inception",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Prefetch+Prefetch": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called Prefetch and Prefetch",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Prefetch+Reload": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called Prefetch and Reload",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Prime+Prune+Probe": [
+  {
+   "source": "github:MattPD/cpplinks comparch.micro.channels.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Prime Prune Probe",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Prime+Scope": [
@@ -257,6 +735,54 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SLAP": [
+  {
+   "source": "github:MattPD/cpplinks comparch.micro.channels.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://predictors.fail/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Speculation Attacks via Load Address Prediction, Speculation on Load Address Prediction",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SgxPectre": [
+  {
+   "source": "github:codexlynx/hardware-attacks-state-of-the-art README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SGX Spectre, SgxSpectre",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/codexlynx/hardware-attacks-state-of-the-art/README.md",
+   "text": "SGXPectre",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Simple Branch Prediction Analysis": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called Branch Prediction Analysis, SBPA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Software Grand Exposure": [
@@ -299,6 +825,30 @@
    "when": "2026-12-07"
   }
  ],
+ "Spectre v3a": [
+  {
+   "source": "https://github.com/codexlynx/hardware-attacks-state-of-the-art/README.md",
+   "text": "__[CVE-2018-3640",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Spectre v4": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Spectre STL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Spectre-BTB": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Spectre BTB",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Spectre-LAM": [
   {
    "source": "unknown",
@@ -338,6 +888,50 @@
    "when": "2026-12-07"
   }
  ],
+ "Speculative interference attack": [
+  {
+   "source": "github:MattPD/cpplinks comparch.micro.channels.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Speculative interference",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Spook.js": [
+  {
+   "source": "url:https://www.spookjs.com/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Spook JS, Spookjs",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SysBumps": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Sys Bumps",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "TDXdown": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called TDX down",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "TSX Asynchronous Abort (TAA)": [
   {
    "source": "https://access.redhat.com/articles/CPUSideChannelAttackIndex",
@@ -354,12 +948,114 @@
    "when": "2026-12-21"
   }
  ],
+ "Take A Way": [
+  {
+   "source": "url:https://www.amd.com/en/resources/product-security.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Take a Way",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Template attack": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Template attacks",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "The Spy in the Sandbox": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called JavaScript cache attack",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ThermalBleed": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Thermal Bleed",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "TruSpy": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Tru Spy",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Xlate": [
+  {
+   "source": "github:MattPD/cpplinks comparch.micro.channels.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called XLATE attack",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "ZombieLoad": [
   {
    "source": "https://access.redhat.com/articles/CPUSideChannelAttackIndex",
    "text": "CVE-2018-12130",
    "via": "authority-finds.py (cpu-side-channel-attack.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "iLeakage": [
+  {
+   "source": "github:MattPD/cpplinks comparch.micro.channels.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://predictors.fail/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called i Leakage",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "power analysis": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Power_analysis",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called HO-DPA, Higher-order DPA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ÆPIC Leak": [
+  {
+   "source": "https://github.com/codexlynx/hardware-attacks-state-of-the-art/README.md",
+   "text": "__[ÆPIC Leak",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ]
 }

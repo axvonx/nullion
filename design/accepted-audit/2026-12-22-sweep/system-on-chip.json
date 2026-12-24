@@ -1,0 +1,186 @@
+{
+ "since": "dfcdb507",
+ "new": 275,
+ "flags": [
+  {
+   "name": "Motorola 68HC08",
+   "v": "same",
+   "why": "Same family with the maker's name prefixed",
+   "of": "68HC08"
+  },
+  {
+   "name": "Motorola 68HC12",
+   "v": "same",
+   "why": "Same family with the maker's name prefixed",
+   "of": "68HC12"
+  },
+  {
+   "name": "Motorola 68HC16",
+   "v": "same",
+   "why": "Same family with the maker's name prefixed",
+   "of": "68HC16"
+  },
+  {
+   "name": "National Semiconductor COP400",
+   "v": "same",
+   "why": "Same family with the maker's name prefixed",
+   "of": "COP400"
+  },
+  {
+   "name": "National Semiconductor COP8",
+   "v": "same",
+   "why": "Same family with the maker's name prefixed",
+   "of": "COP8"
+  },
+  {
+   "name": "National Semiconductor CR16",
+   "v": "same",
+   "why": "Same family with the maker's name prefixed",
+   "of": "CR16"
+  },
+  {
+   "name": "Microchip dsPIC",
+   "v": "same",
+   "why": "Same family with the maker's name prefixed",
+   "of": "dsPIC"
+  },
+  {
+   "name": "Motorola S08",
+   "v": "same",
+   "why": "Same family with the maker's name prefixed",
+   "of": "S08"
+  },
+  {
+   "name": "Freescale S08",
+   "v": "same",
+   "why": "Same family with the maker's name prefixed",
+   "of": "S08"
+  },
+  {
+   "name": "Freescale RS08",
+   "v": "same",
+   "why": "Same family with the maker's name prefixed",
+   "of": "RS08"
+  },
+  {
+   "name": "8-bit LPC700",
+   "v": "same",
+   "why": "Same family with an 8-bit qualifier added",
+   "of": "LPC700"
+  },
+  {
+   "name": "Parallax Propeller",
+   "v": "same",
+   "why": "Same chip with the maker's name prefixed",
+   "of": "Propeller"
+  },
+  {
+   "name": "PowerPC MPC5xx",
+   "v": "same",
+   "why": "Same family with PowerPC prefixed",
+   "of": "MPC5xx"
+  },
+  {
+   "name": "Infineon TriCore",
+   "v": "same",
+   "why": "Same Infineon family with the maker's name prefixed",
+   "of": "TriCore"
+  },
+  {
+   "name": "Infineon XMC",
+   "v": "same",
+   "why": "Same Infineon family with the maker's name prefixed",
+   "of": "XMC"
+  },
+  {
+   "name": "FM3",
+   "v": "same",
+   "why": "Same family without the maker's name",
+   "of": "Fujitsu FM3"
+  },
+  {
+   "name": "Nordic nRF91 Series",
+   "v": "same",
+   "why": "Same family with Series appended",
+   "of": "Nordic nRF91"
+  },
+  {
+   "name": "MSPM0 series",
+   "v": "same",
+   "why": "Same family with series appended",
+   "of": "TI MSPM0"
+  },
+  {
+   "name": "S1C6x",
+   "v": "same",
+   "why": "Same family without the maker's name",
+   "of": "Seiko Epson S1C6x"
+  },
+  {
+   "name": "Oberon",
+   "v": "same",
+   "why": "Same PS5 SoC codename",
+   "of": "PS5 Oberon"
+  },
+  {
+   "name": "AMD Liverpool",
+   "v": "same",
+   "why": "Same PS4 SoC under the vendor's name",
+   "of": "PS4 Liverpool"
+  },
+  {
+   "name": "C8051",
+   "v": "same",
+   "why": "Same Silicon Labs MCU family",
+   "of": "C8051F"
+  },
+  {
+   "name": "Freescale HCS12",
+   "v": "same",
+   "why": "HCS12 was renamed S12 by Freescale",
+   "of": "Freescale S12"
+  },
+  {
+   "name": "ELM327",
+   "v": "out",
+   "why": "OBD interpreter product: firmware on a PIC, not its own SoC"
+  },
+  {
+   "name": "STMicroelectronics ST6",
+   "v": "same",
+   "why": "Same ST6 family with the vendor prefix",
+   "of": "ST6"
+  },
+  {
+   "name": "STMicroelectronics ST7",
+   "v": "same",
+   "why": "Same ST7 family with the vendor prefix",
+   "of": "ST7"
+  },
+  {
+   "name": "Texas Instruments TMS1000",
+   "v": "same",
+   "why": "Same chip with the full vendor name",
+   "of": "TMS1000"
+  },
+  {
+   "name": "TI TMS1000",
+   "v": "same",
+   "why": "Same chip with an abbreviated vendor prefix",
+   "of": "TMS1000"
+  },
+  {
+   "name": "TI TMS370",
+   "v": "same",
+   "why": "Same family with the vendor prefix",
+   "of": "TMS370"
+  },
+  {
+   "name": "Seiko Epson S1C6x",
+   "v": "same",
+   "why": "Same family with the vendor prefix",
+   "of": "S1C6x"
+  }
+ ],
+ "applied": true
+}

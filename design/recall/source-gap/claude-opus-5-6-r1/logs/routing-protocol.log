@@ -1,0 +1,24 @@
+--- opus call, 41s, exit 0, prompt 9350 chars, stdout 8414 chars
+},
+{"name": "BGP EVPN", "aliases": ["EVPN", "Ethernet VPN"]},
+{"name": "SRv6", "aliases": ["Segment Routing over IPv6"]}
+], "sources": [
+{"kind": "github", "ref": "FRRouting/frr", "path": "doc/user", "why": "one manual file per protocol, includes OpenFabric"},
+{"kind": "url", "ref": "https://datatracker.ietf.org/wg/rift/documents/", "path": "", "why": "RIFT working group documents"},
+{"kind": "url", "ref": "https://datatracker.ietf.org/wg/lsvr/documents/", "path": "", "why": "BGP-SPF working group documents"}
+]},
+{"kind": "Community mesh and overlay-mesh protocols", "why": "They ship as userspace daemons in router firmware packages, outside the kernel trees and BIRD.", "answers": [
+{"name": "BMX6", "aliases": ["BatMan-eXperimental 6"]},
+{"name": "BMX7", "aliases": ["BatMan-eXperimental 7"]},
+{"name": "OLSRv2", "aliases": ["Optimized Link State Routing Protocol version 2"]},
+{"name": "HWMP", "aliases": ["Hybrid Wireless Mesh Protocol"]},
+{"name": "DYMO", "aliases": ["Dynamic MANET On-demand", "AODVv2"]},
+{"name": "cjdns", "aliases": ["Caleb James DeLisle's Network Suite"]},
+{"name": "Yggdrasil", "aliases": ["Yggdrasil Network"]}
+], "sources": [
+{"kind": "github", "ref": "openwrt/routing", "path": "", "why": "OpenWrt feed with one directory per routing package"},
+{"kind": "wiki", "ref": "Category:Mesh networking", "path": "", "why": "mesh protocols and projects"},
+{"kind": "local", "ref": "kernel/linux/net/mac80211", "path": "", "why": "802.11s mesh code, including HWMP"}
+]}
+]}
+stderr: usage: 6974 in, 5407 out

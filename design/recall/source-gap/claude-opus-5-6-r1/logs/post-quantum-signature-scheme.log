@@ -1,0 +1,24 @@
+--- opus call, 40s, exit 0, prompt 8259 chars, stdout 7777 chars
+]},
+{"name": "SQIsign2D-West", "aliases": ["SQIsign2D West", "SQIsign2D"]},
+{"name": "SQIsign2D-East", "aliases": ["SQIsign2D East"]},
+{"name": "SQIPrime", "aliases": []},
+{"name": "PRISM", "aliases": []},
+{"name": "CSI-SharK", "aliases": ["CSI-Shark"]},
+{"name": "GPS signature", "aliases": ["GPS", "Galbraith-Petit-Silva"]},
+{"name": "Calamari", "aliases": []}],
+"sources": [
+{"kind": "url", "ref": "https://issikebrokenyet.github.io/", "path": "", "why": "table of isogeny schemes and their security status"},
+{"kind": "url", "ref": "https://sqisign.org/", "path": "", "why": "links SQIsign papers and variants"}]},
+{"kind": "Academic code-based signatures outside competitions", "why": "They exist only as papers, often named after their authors, so neither a code library nor a Wikipedia category lists them.", "answers": [
+{"name": "KKS", "aliases": ["Kabatianskii-Krouk-Smeets"]},
+{"name": "Stern signature", "aliases": ["Stern", "Stern's scheme"]},
+{"name": "Véron signature", "aliases": ["Veron", "Véron"]},
+{"name": "CVE signature", "aliases": ["CVE", "Cayrel-Véron-El Yousfi Alaoui"]},
+{"name": "Durandal", "aliases": []},
+{"name": "Parallel-CFS", "aliases": ["Parallel CFS"]}],
+"sources": [
+{"kind": "url", "ref": "https://bench.cr.yp.to/primitives-sign.html", "path": "", "why": "eBATS signature list, may include code-based entries"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Code-based_cryptography", "path": "", "why": "overview that may name code-based signatures"}]}
+]}
+stderr: usage: 6504 in, 5447 out

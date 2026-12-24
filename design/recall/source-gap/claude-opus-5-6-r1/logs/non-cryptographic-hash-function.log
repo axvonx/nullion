@@ -1,0 +1,23 @@
+--- opus call, 50s, exit 0, prompt 9147 chars, stdout 8956 chars
+liases": ["r5", "ReiserFS r5"]},
+{"name": "Rupasov hash", "aliases": ["rupasov", "yura hash"]},
+{"name": "xfs_da_hashname", "aliases": ["XFS directory hash", "XFS name hash"]}
+], "sources": [
+{"kind": "local", "ref": "src/linux/fs/ext4/hash.c", "path": "", "why": "ext4 directory hash variants"},
+{"kind": "local", "ref": "src/linux/include/linux/jhash.h", "path": "", "why": "kernel Jenkins hash functions"},
+{"kind": "url", "ref": "https://man7.org/linux/man-pages/man8/mkfs.reiserfs.8.html", "path": "", "why": "lists the rupasov, tea and r5 hash options"}
+]},
+{"kind": "universal and almost-universal string hash families", "why": "They are named in theory papers and research code, so general hash lists cover the topic without naming the individual constructions.", "answers": [
+{"name": "CLHASH", "aliases": ["clhash", "carry-less hash"]},
+{"name": "UMASH", "aliases": ["umash"]},
+{"name": "HalftimeHash", "aliases": ["halftime hash"]},
+{"name": "VHASH", "aliases": ["vhash"]},
+{"name": "NH", "aliases": ["NH hash", "UMAC NH"]},
+{"name": "Multilinear hashing", "aliases": ["multilinear", "multilinear hash"]},
+{"name": "Tabulation hashing", "aliases": ["simple tabulation", "tabulation hash"]}
+], "sources": [
+{"kind": "github", "ref": "lemire/StronglyUniversalStringHashing", "path": "README.md", "why": "research benchmark of universal string hashes"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Universal_hashing", "path": "", "why": "surveys universal hash constructions"}
+]}
+]}
+stderr: usage: 6812 in, 6490 out

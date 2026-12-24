@@ -1,0 +1,675 @@
+{
+ "cid": "data-structure",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Operating-system kernel and hardware-defined tables and queues",
+   "why": "Wikipedia's data-structure categories file these under operating systems or CPU architecture, so the harvest never reaches them.",
+   "answers": [
+    {
+     "name": "Interrupt descriptor table",
+     "aliases": [
+      "IDT"
+     ]
+    },
+    {
+     "name": "Global descriptor table",
+     "aliases": [
+      "GDT"
+     ]
+    },
+    {
+     "name": "Local descriptor table",
+     "aliases": [
+      "LDT"
+     ]
+    },
+    {
+     "name": "Inverted page table",
+     "aliases": [
+      "IPT",
+      "hashed page table"
+     ]
+    },
+    {
+     "name": "Extended page table",
+     "aliases": [
+      "EPT",
+      "nested page table"
+     ]
+    },
+    {
+     "name": "Process control block",
+     "aliases": [
+      "PCB",
+      "task control block"
+     ]
+    },
+    {
+     "name": "Task state segment",
+     "aliases": [
+      "TSS"
+     ]
+    },
+    {
+     "name": "File descriptor table",
+     "aliases": [
+      "fd table"
+     ]
+    },
+    {
+     "name": "Run queue",
+     "aliases": [
+      "runqueue"
+     ]
+    },
+    {
+     "name": "Scatter-gather list",
+     "aliases": [
+      "scatterlist",
+      "SG list",
+      "SGL"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:X86 architecture",
+     "path": "",
+     "why": "lists x86 descriptor tables and TSS"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Virtual memory",
+     "path": "",
+     "why": "page table articles"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/x86-sdm-index.tsv",
+     "path": "",
+     "why": "Intel manual index names the hardware tables"
+    }
+   ]
+  },
+  {
+   "kind": "Linux kernel library and subsystem structures",
+   "why": "These are named in kernel documentation and headers and mostly have no Wikipedia article of their own.",
+   "answers": [
+    {
+     "name": "Maple tree",
+     "aliases": [
+      "maple_tree"
+     ]
+    },
+    {
+     "name": "XArray",
+     "aliases": [
+      "eXtensible array"
+     ]
+    },
+    {
+     "name": "kfifo",
+     "aliases": [
+      "kernel FIFO"
+     ]
+    },
+    {
+     "name": "rhashtable",
+     "aliases": [
+      "resizable hash table",
+      "relativistic hash table"
+     ]
+    },
+    {
+     "name": "hlist",
+     "aliases": [
+      "hash list head list"
+     ]
+    },
+    {
+     "name": "llist",
+     "aliases": [
+      "lock-less list",
+      "lockless list"
+     ]
+    },
+    {
+     "name": "plist",
+     "aliases": [
+      "priority list",
+      "priority-sorted list"
+     ]
+    },
+    {
+     "name": "klist",
+     "aliases": []
+    },
+    {
+     "name": "Flexible array",
+     "aliases": [
+      "flex_array"
+     ]
+    },
+    {
+     "name": "sk_buff",
+     "aliases": [
+      "skb",
+      "socket buffer"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/linux/include/linux",
+     "path": "",
+     "why": "one header per kernel structure"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "Documentation/core-api",
+     "why": "docs for XArray, maple tree, rbtree and others"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "lib",
+     "why": "implementations of the generic structures"
+    }
+   ]
+  },
+  {
+   "kind": "Compiler, linker and language-runtime structures",
+   "why": "The sources cover general algorithmic structures, while these are categorised under compiler construction or object formats.",
+   "answers": [
+    {
+     "name": "Global offset table",
+     "aliases": [
+      "GOT"
+     ]
+    },
+    {
+     "name": "Procedure linkage table",
+     "aliases": [
+      "PLT"
+     ]
+    },
+    {
+     "name": "Virtual method table",
+     "aliases": [
+      "vtable",
+      "virtual function table",
+      "dispatch table"
+     ]
+    },
+    {
+     "name": "Jump table",
+     "aliases": [
+      "branch table"
+     ]
+    },
+    {
+     "name": "Dominator tree",
+     "aliases": [
+      "dom tree"
+     ]
+    },
+    {
+     "name": "Interference graph",
+     "aliases": [
+      "register interference graph"
+     ]
+    },
+    {
+     "name": "Program dependence graph",
+     "aliases": [
+      "PDG"
+     ]
+    },
+    {
+     "name": "Sea of nodes",
+     "aliases": [
+      "sea-of-nodes graph"
+     ]
+    },
+    {
+     "name": "Activation record",
+     "aliases": [
+      "stack frame",
+      "call frame"
+     ]
+    },
+    {
+     "name": "Constant pool",
+     "aliases": [
+      "literal pool"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Compiler construction",
+     "path": "",
+     "why": "compiler structures and graphs"
+    },
+    {
+     "kind": "local",
+     "ref": "src/llvm/llvm/include/llvm/Analysis",
+     "path": "",
+     "why": "headers for compiler graphs and trees"
+    }
+   ]
+  },
+  {
+   "kind": "Standard-library and vendor-library concrete containers",
+   "why": "Encyclopedia lists stop at the abstract design and skip recognised concrete variants named only in library docs.",
+   "answers": [
+    {
+     "name": "LinkedHashMap",
+     "aliases": [
+      "linked hash map"
+     ]
+    },
+    {
+     "name": "ConcurrentSkipListMap",
+     "aliases": [
+      "concurrent skip list map"
+     ]
+    },
+    {
+     "name": "ArrayDeque",
+     "aliases": [
+      "array deque"
+     ]
+    },
+    {
+     "name": "EnumMap",
+     "aliases": [
+      "enum map"
+     ]
+    },
+    {
+     "name": "IdentityHashMap",
+     "aliases": [
+      "identity hash map"
+     ]
+    },
+    {
+     "name": "WeakHashMap",
+     "aliases": [
+      "weak hash map"
+     ]
+    },
+    {
+     "name": "CopyOnWriteArrayList",
+     "aliases": [
+      "copy-on-write array list"
+     ]
+    },
+    {
+     "name": "Swiss table",
+     "aliases": [
+      "SwissTable",
+      "flat_hash_map"
+     ]
+    },
+    {
+     "name": "F14 hash table",
+     "aliases": [
+      "F14",
+      "F14 map"
+     ]
+    },
+    {
+     "name": "SmallVector",
+     "aliases": [
+      "small vector"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/openjdk/src/java.base/share/classes/java/util",
+     "path": "",
+     "why": "Java collections, one file each"
+    },
+    {
+     "kind": "local",
+     "ref": "src/llvm/llvm/include/llvm/ADT",
+     "path": "",
+     "why": "LLVM's container headers"
+    },
+    {
+     "kind": "local",
+     "ref": "src/folly/folly/container",
+     "path": "",
+     "why": "Folly containers including F14"
+    }
+   ]
+  },
+  {
+   "kind": "Database and storage-engine indexes and in-memory structures",
+   "why": "They are named in database papers and project docs, which the general Wikipedia categories barely cover.",
+   "answers": [
+    {
+     "name": "Bw-tree",
+     "aliases": [
+      "Buzzword tree"
+     ]
+    },
+    {
+     "name": "Adaptive radix tree",
+     "aliases": [
+      "ART"
+     ]
+    },
+    {
+     "name": "Masstree",
+     "aliases": [
+      "mass tree"
+     ]
+    },
+    {
+     "name": "GIN index",
+     "aliases": [
+      "GIN",
+      "generalized inverted index"
+     ]
+    },
+    {
+     "name": "BRIN index",
+     "aliases": [
+      "BRIN",
+      "block range index"
+     ]
+    },
+    {
+     "name": "SP-GiST",
+     "aliases": [
+      "space-partitioned GiST"
+     ]
+    },
+    {
+     "name": "Memtable",
+     "aliases": [
+      "mem table"
+     ]
+    },
+    {
+     "name": "Listpack",
+     "aliases": [
+      "list pack"
+     ]
+    },
+    {
+     "name": "Quicklist",
+     "aliases": [
+      "quick list"
+     ]
+    },
+    {
+     "name": "Visibility map",
+     "aliases": [
+      "VM fork"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/postgres/src/backend/access",
+     "path": "",
+     "why": "one directory per Postgres index type"
+    },
+    {
+     "kind": "local",
+     "ref": "src/redis/src",
+     "path": "",
+     "why": "listpack, quicklist, rax and other encodings"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Database index techniques",
+     "path": "",
+     "why": "database index articles"
+    }
+   ]
+  },
+  {
+   "kind": "Concurrent, lock-free and replicated structures",
+   "why": "These are named by author or paper in the concurrency and distributed-systems literature, not by the shape-based categories harvested.",
+   "answers": [
+    {
+     "name": "Michael-Scott queue",
+     "aliases": [
+      "Michael and Scott queue",
+      "MS queue"
+     ]
+    },
+    {
+     "name": "Treiber stack",
+     "aliases": [
+      "lock-free stack"
+     ]
+    },
+    {
+     "name": "Chase-Lev deque",
+     "aliases": [
+      "work-stealing deque",
+      "Chase-Lev work-stealing deque"
+     ]
+    },
+    {
+     "name": "Harris linked list",
+     "aliases": [
+      "Harris list",
+      "lock-free linked list"
+     ]
+    },
+    {
+     "name": "LMAX Disruptor",
+     "aliases": [
+      "Disruptor"
+     ]
+    },
+    {
+     "name": "Ctrie",
+     "aliases": [
+      "concurrent hash trie"
+     ]
+    },
+    {
+     "name": "G-Counter",
+     "aliases": [
+      "grow-only counter"
+     ]
+    },
+    {
+     "name": "PN-Counter",
+     "aliases": [
+      "positive-negative counter"
+     ]
+    },
+    {
+     "name": "OR-Set",
+     "aliases": [
+      "observed-remove set"
+     ]
+    },
+    {
+     "name": "LWW-Element-Set",
+     "aliases": [
+      "last-write-wins set",
+      "LWW set"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Conflict-free_replicated_data_type",
+     "path": "",
+     "why": "enumerates known CRDTs"
+    },
+    {
+     "kind": "github",
+     "ref": "khizmax/libcds",
+     "path": "cds/container",
+     "why": "lock-free containers named by algorithm"
+    }
+   ]
+  },
+  {
+   "kind": "Succinct, compressed and text-index structures from research",
+   "why": "Research-literature structures often lack a Wikipedia article or sit in string-algorithm and compression categories.",
+   "answers": [
+    {
+     "name": "Wavelet matrix",
+     "aliases": []
+    },
+    {
+     "name": "FM-index",
+     "aliases": [
+      "FM index"
+     ]
+    },
+    {
+     "name": "Compressed suffix array",
+     "aliases": [
+      "CSA"
+     ]
+    },
+    {
+     "name": "LCP array",
+     "aliases": [
+      "longest common prefix array"
+     ]
+    },
+    {
+     "name": "Elias-Fano",
+     "aliases": [
+      "Elias-Fano list",
+      "Elias-Fano encoded sequence"
+     ]
+    },
+    {
+     "name": "Suffix automaton",
+     "aliases": [
+      "directed acyclic word graph"
+     ]
+    },
+    {
+     "name": "Palindromic tree",
+     "aliases": [
+      "eertree"
+     ]
+    },
+    {
+     "name": "r-index",
+     "aliases": [
+      "r index"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "simongog/sdsl-lite",
+     "path": "include/sdsl",
+     "why": "one header per succinct structure"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:String data structures",
+     "path": "",
+     "why": "text-index structures"
+    }
+   ]
+  },
+  {
+   "kind": "Recent probabilistic filters and streaming sketches",
+   "why": "Many appeared in papers and libraries within the last decade or so and have no article in the small Wikipedia category.",
+   "answers": [
+    {
+     "name": "Xor filter",
+     "aliases": [
+      "xor8"
+     ]
+    },
+    {
+     "name": "Binary fuse filter",
+     "aliases": [
+      "fuse filter"
+     ]
+    },
+    {
+     "name": "Ribbon filter",
+     "aliases": []
+    },
+    {
+     "name": "Blocked Bloom filter",
+     "aliases": [
+      "block Bloom filter",
+      "split block Bloom filter"
+     ]
+    },
+    {
+     "name": "t-digest",
+     "aliases": [
+      "tdigest"
+     ]
+    },
+    {
+     "name": "KLL sketch",
+     "aliases": [
+      "KLL"
+     ]
+    },
+    {
+     "name": "DDSketch",
+     "aliases": [
+      "DD sketch"
+     ]
+    },
+    {
+     "name": "Theta sketch",
+     "aliases": [
+      "theta-sketch"
+     ]
+    },
+    {
+     "name": "Count sketch",
+     "aliases": [
+      "CountSketch"
+     ]
+    },
+    {
+     "name": "SuRF",
+     "aliases": [
+      "succinct range filter"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "apache/datasketches-java",
+     "path": "src/main/java/org/apache/datasketches",
+     "why": "one package per sketch family"
+    },
+    {
+     "kind": "github",
+     "ref": "FastFilter/fastfilter_cpp",
+     "path": "src",
+     "why": "implements many modern filters"
+    }
+   ]
+  }
+ ]
+}

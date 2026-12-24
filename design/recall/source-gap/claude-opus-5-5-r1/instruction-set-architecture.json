@@ -1,0 +1,578 @@
+{
+ "cid": "instruction-set-architecture",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "1950s–1970s mainframe and minicomputer instruction sets",
+   "why": "The comparison list and LLVM cover modern or surviving ISAs, and the category tags few of the pre-microprocessor machine architectures, whose instruction sets are usually known by the machine family name.",
+   "answers": [
+    {
+     "name": "PDP-8",
+     "aliases": [
+      "DEC PDP-8"
+     ]
+    },
+    {
+     "name": "PDP-10",
+     "aliases": [
+      "DECsystem-10",
+      "DEC-10"
+     ]
+    },
+    {
+     "name": "CDC 6600",
+     "aliases": [
+      "CDC 6000 series"
+     ]
+    },
+    {
+     "name": "UNIVAC 1100",
+     "aliases": [
+      "UNIVAC 1108",
+      "1100/2200 series"
+     ]
+    },
+    {
+     "name": "Burroughs B5000",
+     "aliases": [
+      "B5000",
+      "Burroughs large systems"
+     ]
+    },
+    {
+     "name": "GE-600",
+     "aliases": [
+      "Honeywell 6000",
+      "GE-635"
+     ]
+    },
+    {
+     "name": "ICL 1900",
+     "aliases": [
+      "ICT 1900"
+     ]
+    },
+    {
+     "name": "Data General Nova",
+     "aliases": [
+      "Nova"
+     ]
+    },
+    {
+     "name": "IBM 1401",
+     "aliases": []
+    },
+    {
+     "name": "HP 2100",
+     "aliases": [
+      "HP 1000"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Minicomputers",
+     "path": "",
+     "why": "enumerates minicomputer families"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Mainframe computers",
+     "path": "",
+     "why": "enumerates mainframe families"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "has entries for many historic machine architectures"
+    }
+   ]
+  },
+  {
+   "kind": "Early 4/8/16-bit microprocessor ISAs from minor vendors",
+   "why": "The comparison list and LLVM favour ISAs with living toolchains, so 1970s–80s microprocessor families that only emulators still implement are missing.",
+   "answers": [
+    {
+     "name": "Motorola 6809",
+     "aliases": [
+      "6809",
+      "MC6809"
+     ]
+    },
+    {
+     "name": "RCA 1802",
+     "aliases": [
+      "COSMAC",
+      "CDP1802"
+     ]
+    },
+    {
+     "name": "TMS9900",
+     "aliases": [
+      "TI TMS9900"
+     ]
+    },
+    {
+     "name": "Fairchild F8",
+     "aliases": [
+      "F8"
+     ]
+    },
+    {
+     "name": "National SC/MP",
+     "aliases": [
+      "SC/MP",
+      "INS8060"
+     ]
+    },
+    {
+     "name": "Intel 8008",
+     "aliases": [
+      "8008"
+     ]
+    },
+    {
+     "name": "Intel 4004",
+     "aliases": [
+      "4004",
+      "MCS-4"
+     ]
+    },
+    {
+     "name": "Intel 8080",
+     "aliases": [
+      "8080"
+     ]
+    },
+    {
+     "name": "Motorola 6800",
+     "aliases": [
+      "6800",
+      "MC6800"
+     ]
+    },
+    {
+     "name": "Intel 8048",
+     "aliases": [
+      "MCS-48",
+      "8048"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/devices/cpu",
+     "why": "one directory per emulated CPU instruction set"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:8-bit microprocessors",
+     "path": "",
+     "why": "enumerates 8-bit CPU families"
+    }
+   ]
+  },
+  {
+   "kind": "DSP instruction sets",
+   "why": "DSP ISAs ship with vendor-proprietary compilers, so LLVM and the general comparison list rarely include them.",
+   "answers": [
+    {
+     "name": "TMS320C2000",
+     "aliases": [
+      "C2000",
+      "C28x"
+     ]
+    },
+    {
+     "name": "TMS320C55x",
+     "aliases": [
+      "C55x"
+     ]
+    },
+    {
+     "name": "TMS320C54x",
+     "aliases": [
+      "C54x"
+     ]
+    },
+    {
+     "name": "SHARC",
+     "aliases": [
+      "ADSP-21xxx",
+      "Super Harvard Architecture"
+     ]
+    },
+    {
+     "name": "ADSP-2100",
+     "aliases": [
+      "ADSP-21xx"
+     ]
+    },
+    {
+     "name": "Motorola 56000",
+     "aliases": [
+      "DSP56000",
+      "DSP56K"
+     ]
+    },
+    {
+     "name": "StarCore",
+     "aliases": [
+      "SC140"
+     ]
+    },
+    {
+     "name": "ZSP",
+     "aliases": [
+      "LSI ZSP"
+     ]
+    },
+    {
+     "name": "CEVA-TeakLite",
+     "aliases": [
+      "TeakLite"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Digital signal processors",
+     "path": "",
+     "why": "enumerates DSP families"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/devices/cpu",
+     "why": "emulates several DSP cores (dsp56000, adsp2100, tms32025)"
+    }
+   ]
+  },
+  {
+   "kind": "Japanese vendor microcontroller and embedded ISAs",
+   "why": "These ISAs are supported by GCC and binutils but not LLVM, and English Wikipedia lists cover them thinly.",
+   "answers": [
+    {
+     "name": "Renesas RX",
+     "aliases": [
+      "RX"
+     ]
+    },
+    {
+     "name": "RL78",
+     "aliases": [
+      "Renesas RL78"
+     ]
+    },
+    {
+     "name": "H8",
+     "aliases": [
+      "H8/300",
+      "Hitachi H8"
+     ]
+    },
+    {
+     "name": "M32R",
+     "aliases": [
+      "Mitsubishi M32R"
+     ]
+    },
+    {
+     "name": "V850",
+     "aliases": [
+      "NEC V850",
+      "RH850"
+     ]
+    },
+    {
+     "name": "78K",
+     "aliases": [
+      "NEC 78K0"
+     ]
+    },
+    {
+     "name": "FR-V",
+     "aliases": [
+      "Fujitsu FR-V"
+     ]
+    },
+    {
+     "name": "Fujitsu FR",
+     "aliases": [
+      "FR30"
+     ]
+    },
+    {
+     "name": "TLCS-900",
+     "aliases": [
+      "Toshiba TLCS-900"
+     ]
+    },
+    {
+     "name": "M16C",
+     "aliases": [
+      "Renesas M16C"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "gcc-mirror/gcc",
+     "path": "gcc/config",
+     "why": "one directory per GCC target ISA (rx, rl78, h8300, m32r, v850, frv, fr30, m32c)"
+    },
+    {
+     "kind": "github",
+     "ref": "bminor/binutils-gdb",
+     "path": "opcodes",
+     "why": "per-ISA disassembler and opcode files"
+    }
+   ]
+  },
+  {
+   "kind": "Soviet and Eastern Bloc ISAs",
+   "why": "English Wikipedia lists and Western toolchains omit most native USSR and Comecon architectures.",
+   "answers": [
+    {
+     "name": "Elbrus 2000",
+     "aliases": [
+      "E2K",
+      "Elbrus"
+     ]
+    },
+    {
+     "name": "BESM-6",
+     "aliases": []
+    },
+    {
+     "name": "Setun",
+     "aliases": []
+    },
+    {
+     "name": "MESM",
+     "aliases": []
+    },
+    {
+     "name": "M-20",
+     "aliases": []
+    },
+    {
+     "name": "Minsk-32",
+     "aliases": [
+      "Minsk"
+     ]
+    },
+    {
+     "name": "Ural",
+     "aliases": [
+      "Ural-1"
+     ]
+    },
+    {
+     "name": "Elbrus-1",
+     "aliases": [
+      "Elbrus-2"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Soviet computer systems",
+     "path": "",
+     "why": "enumerates Soviet machine families"
+    },
+    {
+     "kind": "url",
+     "ref": "https://ru.wikipedia.org/wiki/Категория:Компьютеры_СССР",
+     "path": "",
+     "why": "Russian list of USSR computers"
+    }
+   ]
+  },
+  {
+   "kind": "Chinese and Taiwanese domestic ISAs",
+   "why": "These ISAs are recent and regionally developed, mostly upstreamed only to Linux or GCC, and absent from the older comparison list.",
+   "answers": [
+    {
+     "name": "LoongArch",
+     "aliases": [
+      "LoongArch64"
+     ]
+    },
+    {
+     "name": "Sunway",
+     "aliases": [
+      "SW64",
+      "SW_64"
+     ]
+    },
+    {
+     "name": "C-SKY",
+     "aliases": [
+      "CSKY",
+      "CK810"
+     ]
+    },
+    {
+     "name": "NDS32",
+     "aliases": [
+      "AndeStar",
+      "Andes"
+     ]
+    },
+    {
+     "name": "UniCore32",
+     "aliases": [
+      "UniCore"
+     ]
+    },
+    {
+     "name": "LoongArch32",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src",
+     "path": "arch",
+     "why": "one directory per kernel-supported ISA (loongarch, csky)"
+    },
+    {
+     "kind": "github",
+     "ref": "gcc-mirror/gcc",
+     "path": "gcc/config",
+     "why": "has csky, nds32, loongarch directories"
+    }
+   ]
+  },
+  {
+   "kind": "FPGA soft-core and open hobby ISAs",
+   "why": "Soft-core ISAs live in FPGA vendor tools and hobby projects rather than encyclopedic ISA lists or LLVM.",
+   "answers": [
+    {
+     "name": "MicroBlaze",
+     "aliases": [
+      "Xilinx MicroBlaze"
+     ]
+    },
+    {
+     "name": "PicoBlaze",
+     "aliases": [
+      "KCPSM"
+     ]
+    },
+    {
+     "name": "OpenRISC 1000",
+     "aliases": [
+      "OpenRISC",
+      "or1k"
+     ]
+    },
+    {
+     "name": "ZPU",
+     "aliases": []
+    },
+    {
+     "name": "LatticeMico8",
+     "aliases": [
+      "Mico8"
+     ]
+    },
+    {
+     "name": "ZipCPU",
+     "aliases": []
+    },
+    {
+     "name": "Nios",
+     "aliases": [
+      "Nios I"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Soft microprocessors",
+     "path": "",
+     "why": "enumerates soft-core CPUs"
+    },
+    {
+     "kind": "github",
+     "ref": "gcc-mirror/gcc",
+     "path": "gcc/config",
+     "why": "has microblaze, or1k directories"
+    }
+   ]
+  },
+  {
+   "kind": "Stack-machine and Forth-processor ISAs",
+   "why": "Stack-machine and Forth-processor ISAs are niche hardware with no mainstream compiler target, so lists built from toolchains or popular comparisons omit them.",
+   "answers": [
+    {
+     "name": "Novix NC4016",
+     "aliases": [
+      "NC4016"
+     ]
+    },
+    {
+     "name": "Harris RTX2000",
+     "aliases": [
+      "RTX2000"
+     ]
+    },
+    {
+     "name": "F18A",
+     "aliases": [
+      "GreenArrays F18"
+     ]
+    },
+    {
+     "name": "ShBoom",
+     "aliases": [
+      "PSC1000",
+      "IGNITE"
+     ]
+    },
+    {
+     "name": "J1",
+     "aliases": [
+      "J1 Forth CPU"
+     ]
+    },
+    {
+     "name": "Transputer",
+     "aliases": [
+      "INMOS Transputer"
+     ]
+    },
+    {
+     "name": "MuP21",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Stack machines",
+     "path": "",
+     "why": "enumerates stack-architecture processors"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "has entries for Forth chips"
+    }
+   ]
+  }
+ ]
+}

@@ -23,5 +23,50 @@
   "title": "sccs",
   "verdict": "own",
   "about": "Source Code Control System, early version control"
+ },
+ "rlogin": {
+  "title": "rlogin",
+  "verdict": "own",
+  "about": "the remote login command rlogin"
+ },
+ "caffeinate": {
+  "title": "caffeinate",
+  "verdict": "own",
+  "about": "macOS command preventing sleep"
+ },
+ "diskutil": {
+  "title": "diskutil",
+  "verdict": "own",
+  "about": "macOS disk management command-line utility"
+ },
+ "pbpaste": {
+  "title": "pbpaste",
+  "verdict": "own",
+  "about": "macOS clipboard paste command"
+ },
+ "sntp": {
+  "title": "sntp",
+  "verdict": "own",
+  "about": "simple network time protocol client command"
+ },
+ "zpool": {
+  "title": "zpool",
+  "verdict": "own",
+  "about": "ZFS storage pool management command"
+ },
+ "nroff": {
+  "title": "nroff",
+  "verdict": "own",
+  "about": "Unix text formatter nroff"
+ },
+ "bhyve": {
+  "title": "bhyve",
+  "verdict": "own",
+  "about": "FreeBSD hypervisor bhyve"
+ },
+ "pmset": {
+  "title": "pmset",
+  "verdict": "own",
+  "about": "macOS power management settings command"
  }
 }

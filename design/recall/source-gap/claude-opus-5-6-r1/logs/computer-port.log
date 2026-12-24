@@ -1,0 +1,20 @@
+--- opus call, 50s, exit 0, prompt 8625 chars, stdout 10723 chars
+ack","path":"","why":"table of RJ designations"},
+{"kind":"url","ref":"https://en.wikipedia.org/wiki/Modified_Modular_Jack","path":"","why":"DEC terminal connector"}]},
+{"kind":"Maker board, debug and embedded connectors","why":"These recent or board-level connectors are defined by hobbyist vendors and chip makers, so encyclopedia categories and general kernel comments seldom list them.","answers":[
+{"name":"Qwiic","aliases":["SparkFun Qwiic","Qwiic connector"]},
+{"name":"STEMMA QT","aliases":["Adafruit STEMMA QT","STEMMA"]},
+{"name":"Grove","aliases":["Grove connector","Seeed Grove"]},
+{"name":"Pmod","aliases":["Pmod connector","Digilent Pmod","Peripheral Module interface"]},
+{"name":"UEXT","aliases":["Olimex UEXT","Universal EXTension"]},
+{"name":"Tag-Connect","aliases":["TagConnect","TC2030"]},
+{"name":"ARM 20-pin JTAG","aliases":["20-pin JTAG","JTAG header","JTAG connector"]},
+{"name":"Cortex Debug connector","aliases":["10-pin Cortex Debug","SWD header","SWD connector"]},
+{"name":"FMC","aliases":["FPGA Mezzanine Card connector","VITA 57"]},
+{"name":"JST SH","aliases":["JST-SH","JST connector","JST"]}],
+"sources":[
+{"kind":"url","ref":"https://en.wikipedia.org/wiki/JST_connector","path":"","why":"JST series, including those used by Qwiic, STEMMA QT"},
+{"kind":"url","ref":"https://en.wikipedia.org/wiki/Pmod_Interface","path":"","why":"Pmod connector standard"},
+{"kind":"url","ref":"https://en.wikipedia.org/wiki/JTAG","path":"","why":"section on JTAG debug connectors"}]}
+]}
+stderr: usage: 6663 in, 6470 out

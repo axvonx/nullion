@@ -1,0 +1,27 @@
+--- opus call, 30s, exit 0, prompt 9358 chars, stdout 8566 chars
+ame": "SubC", "aliases": []},
+{"name": "OTCC", "aliases": ["Obfuscated Tiny C Compiler"]},
+{"name": "M2-Planet", "aliases": ["M2 Planet"]},
+{"name": "shecc", "aliases": []},
+{"name": "kefir", "aliases": ["kefir C compiler"]}
+], "sources": [
+{"kind": "github", "ref": "aalhour/awesome-compilers", "path": "README.md", "why": "lists small and educational compilers"},
+{"kind": "url", "ref": "https://bootstrappable.org/projects.html", "path": "", "why": "bootstrap compiler projects"}
+]},
+{"kind": "Python, Lua, PHP and other scripting-language ahead-of-time compilers", "why": "They are distributed through each language's own package index and are described as tools for an interpreted language, not listed as compilers.", "answers": [
+{"name": "mypyc", "aliases": []},
+{"name": "Codon", "aliases": ["Exaloop Codon"]},
+{"name": "Pythran", "aliases": []},
+{"name": "Shed Skin", "aliases": ["shedskin"]},
+{"name": "luac", "aliases": ["Lua compiler"]},
+{"name": "HipHop for PHP", "aliases": ["HPHPc", "HipHop"]},
+{"name": "TypeScriptToLua", "aliases": ["tstl"]},
+{"name": "MoonScript", "aliases": ["moonc"]},
+{"name": "Fennel", "aliases": ["fennel compiler"]},
+{"name": "Crystal", "aliases": ["crystal compiler"]}
+], "sources": [
+{"kind": "github", "ref": "hengestone/lua-languages", "path": "README.md", "why": "enumerates languages that compile to Lua"},
+{"kind": "wiki", "ref": "Category:Python (programming language) implementations", "path": "", "why": "Python compilers and implementations"}
+]}
+]}
+stderr: usage: 6936 in, 4100 out

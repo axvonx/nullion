@@ -17,3 +17,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - TEMPEST (suggested: leak) — NSA emanation-security standard codename, not an attack method
 - SigSpoof (suggested: heisenbug) — SigSpoof is a GnuPG signature-spoofing bug, a vulnerability not a cryptanalytic method.
+
+## 2026-12-23
+
+- BKZ (suggested: race) — Lattice reduction algorithm; a building block used inside attacks, not an attack.

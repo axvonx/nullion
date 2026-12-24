@@ -57,3 +57,67 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - MediaTek MT7992 (suggested: heisenbug) — Wi-Fi 7 radio companion chip paired with a host SoC
 - MediaTek MT7995 (suggested: heisenbug) — Wi-Fi radio companion chip paired with a host SoC
 - MediaTek MT7996 (suggested: race) — Wi-Fi 7 radio companion chip for the MT7988 host
+
+## 2026-12-23
+
+- 32-bit V60 (suggested: race) — NEC V60 is a standalone microprocessor without on-chip system peripherals.
+- 4-bit microcontrollers 720 (suggested: race) — Generic list heading fragment, not a named chip.
+- 8051 | 8-bit 8051 MCUs (suggested: npe) — 8051 is ruled out until the redirect exists.
+- 8000 Plus (suggested: heisenbug) — This is a UK computer magazine, not a chip.
+- AES 90 (suggested: heisenbug) — AES-90 is a word-processing computer system, not a chip.
+- AMD AM1 | AM1 (suggested: leak) — Socket/platform name, not a chip
+- AMD Dragon (suggested: heisenbug) — AMD platform brand, not a chip
+- AMD K12 (suggested: race) — Cancelled ARM core design, not an SoC
+- AMD Spider (suggested: heisenbug) — AMD platform brand, not a chip
+- AMULET (suggested: heisenbug) — Family of asynchronous ARM cores, not a specific SoC.
+- Acer Gemstone (suggested: heisenbug) — This is an Acer gaming laptop, a device.
+- CP 300 (suggested: heisenbug) — Prológica CP 300 is a home computer, not a chip.
+- CRX (suggested: heisenbug) — This is a CompactRISC core variant, and the name is ambiguous.
+- CY8C2xxxx (suggested: race) — Part-number pattern placeholder, not a typeable name.
+- CY8C3xxxx (suggested: race) — Part-number pattern placeholder, not a typeable name.
+- CY8C4xxxx (suggested: race) — Part-number pattern placeholder, not a typeable name.
+- CY8C5xxxx (suggested: race) — Part-number pattern placeholder, not a typeable name.
+- Canon V 20 (suggested: heisenbug) — Canon V-20 is an MSX computer, a device.
+- Capricorn (suggested: heisenbug) — HP Capricorn is a CPU for HP-85 computers, not an SoC.
+- Ceres (suggested: heisenbug) — Ceres is an ETH Zurich workstation, not a chip.
+- CompactRISC (suggested: race) — This is a processor architecture or core; the CR16 MCUs would be the answer.
+- Cylinder 1024 (suggested: heisenbug) — Hard-disk addressing limit for IBM PC compatibles, not a chip
+- D8000 (suggested: heisenbug) — Brazilian Z80 TRS-80-clone home computer, a device not a chip
+- Durango F 85 (suggested: heisenbug) — Durango F85 is a computer, a device.
+- EDUC 8 (suggested: heisenbug) — EDUC-8 is a homebuilt microcomputer, a device.
+- EXL 100 (suggested: heisenbug) — EXL 100 is a computer, a device.
+- FR-V (suggested: race) — VLIW processor architecture/core family, not one SoC
+- FR-V Family (suggested: race) — Same VLIW processor family as FR-V, not one SoC
+- Fujitsu Micro 16s (suggested: heisenbug) — Fujitsu personal computer, a device not a chip
+- Hewlett Packard Nanoprocessor (suggested: heisenbug) — Controller CPU without on-chip memory or system blocks
+- ISEPIC (suggested: heisenbug) — PIC emulator tool, not a chip
+- Intel 8051 (suggested: leak) — 8051 is ruled out until the redirect exists
+- Intel MCS-51 (suggested: leak) — MCS-51 is the 8051 family, ruled out
+- Intel i960 (suggested: race) — CPU family with varying integration, like StrongARM; not one SoC
+- LatticeMico8 (suggested: race) — Soft CPU core, not an SoC
+- Loki (suggested: heisenbug) — Lookup is the Norse god; no chip identified
+- Lynnfield (suggested: race) — Intel desktop CPU codename, not an SoC
+- MCS-51 (suggested: npe) — Intel's name for the 8051 family; 8051 is out pending redirect.
+- MLF (suggested: heisenbug) — A package type, not a chip.
+- Motorola 6800 family (suggested: leak) — Umbrella CPU family; single-chip members like 6805 and 68HC11 are separate answers.
+- Motorola G5 project (suggested: heisenbug) — A PowerPC development project, not a chip.
+- Mycron (suggested: heisenbug) — Norwegian computer company, not a chip.
+- PMI-80 (suggested: heisenbug) — PMI-80 is a single-board computer, not a chip.
+- PearC (suggested: heisenbug) — German Macintosh clone maker, not a chip.
+- Rascal (suggested: heisenbug) — Likely the Rascal Micro board, a product rather than a chip.
+- Regency Systems R2C (suggested: heisenbug) — Early microcomputer product or company, not a chip.
+- S1 Core (suggested: heisenbug) — S1 Core is a SPARC CPU core, not a full SoC.
+- SPC700 (suggested: leak) — SPC700 is the CPU core; the S-SMP is the chip around it.
+- ST20 (suggested: race) — ST20 is a transputer-derived core family; name the specific chips.
+- ST6 and ST7 (suggested: leak) — Combined title of two families, not one answer.
+- ST6/ST7 (suggested: leak) — Combined ST6/ST7 entry, not one answer.
+- Secure Micros Family (suggested: heisenbug) — Generic descriptive label, not a name a player would type.
+- Slotket (suggested: heisenbug) — Slotket is a CPU socket adapter, not a chip.
+- Stealey (suggested: race) — Intel A100 CPU paired with a separate Poulsbo chipset, not an SoC.
+- System Manager (suggested: heisenbug) — System Manager is a generic term, not a chip.
+- VIA APC (suggested: race) — VIA APC is a board/device, not a chip.
+- Zilog Z80000 (suggested: heisenbug) — Z80000 is a standalone 32-bit CPU, not a system on chip
+
+## 2026-12-23, taken out of play by accepted-audit.py
+
+- ELM327 — OBD interpreter product: firmware on a PIC, not its own SoC

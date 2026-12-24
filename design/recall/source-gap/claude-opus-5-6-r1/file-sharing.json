@@ -1,0 +1,498 @@
+{
+ "cid": "file-sharing",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Windows and Mac freeware/shareware Gnutella, eDonkey and FastTrack clients of the 2000s",
+   "why": "The repology sections list only open-source Linux packages, and the wiki categories cover networks and services rather than the many defunct proprietary clients.",
+   "answers": [
+    {
+     "name": "BearShare",
+     "aliases": [
+      "Bear Share"
+     ]
+    },
+    {
+     "name": "Kazaa Lite",
+     "aliases": [
+      "K-Lite",
+      "Kazaa Lite K++",
+      "KaZaA Lite Resurrection"
+     ]
+    },
+    {
+     "name": "Grokster",
+     "aliases": []
+    },
+    {
+     "name": "XoloX",
+     "aliases": [
+      "Xolox"
+     ]
+    },
+    {
+     "name": "Phex",
+     "aliases": []
+    },
+    {
+     "name": "Gnucleus",
+     "aliases": []
+    },
+    {
+     "name": "Acquisition",
+     "aliases": [
+      "Acquisition for Mac"
+     ]
+    },
+    {
+     "name": "FrostWire",
+     "aliases": [
+      "Frost Wire"
+     ]
+    },
+    {
+     "name": "Cabos",
+     "aliases": []
+    },
+    {
+     "name": "Poisoned",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Gnutella clients",
+     "path": "",
+     "why": "lists Gnutella clients by name"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:File sharing software",
+     "path": "",
+     "why": "parent category of client programs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Gnutella",
+     "path": "",
+     "why": "has a table of Gnutella clients"
+    }
+   ]
+  },
+  {
+   "kind": "Proprietary, mobile and discontinued BitTorrent clients",
+   "why": "Distribution repositories carry only free Linux clients, and none of the wiki categories used is the BitTorrent client category.",
+   "answers": [
+    {
+     "name": "BitComet",
+     "aliases": [
+      "Bit Comet"
+     ]
+    },
+    {
+     "name": "BitLord",
+     "aliases": [
+      "Bit Lord"
+     ]
+    },
+    {
+     "name": "Tixati",
+     "aliases": []
+    },
+    {
+     "name": "BitTornado",
+     "aliases": [
+      "Bit Tornado"
+     ]
+    },
+    {
+     "name": "Xunlei",
+     "aliases": [
+      "Thunder",
+      "Xunlei Thunder"
+     ]
+    },
+    {
+     "name": "Halite",
+     "aliases": []
+    },
+    {
+     "name": "Flud",
+     "aliases": []
+    },
+    {
+     "name": "LibreTorrent",
+     "aliases": [
+      "Libre Torrent"
+     ]
+    },
+    {
+     "name": "Xtorrent",
+     "aliases": []
+    },
+    {
+     "name": "BitSpirit",
+     "aliases": [
+      "Bit Spirit"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_BitTorrent_clients",
+     "path": "",
+     "why": "table of clients across platforms and licences"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:BitTorrent clients",
+     "path": "",
+     "why": "enumerates client articles"
+    }
+   ]
+  },
+  {
+   "kind": "Direct Connect hub-and-client family",
+   "why": "Direct Connect clients are mostly Windows forks of DC++ filed under their own category, so only the network name and a Linux port or two are likely to be harvested.",
+   "answers": [
+    {
+     "name": "DC++",
+     "aliases": [
+      "DCPlusPlus",
+      "DC Plus Plus"
+     ]
+    },
+    {
+     "name": "ApexDC++",
+     "aliases": [
+      "ApexDC"
+     ]
+    },
+    {
+     "name": "StrongDC++",
+     "aliases": [
+      "StrongDC"
+     ]
+    },
+    {
+     "name": "AirDC++",
+     "aliases": [
+      "AirDC"
+     ]
+    },
+    {
+     "name": "FlylinkDC++",
+     "aliases": [
+      "FlylinkDC"
+     ]
+    },
+    {
+     "name": "EiskaltDC++",
+     "aliases": [
+      "EiskaltDC"
+     ]
+    },
+    {
+     "name": "LinuxDC++",
+     "aliases": [
+      "LinuxDC"
+     ]
+    },
+    {
+     "name": "ncdc",
+     "aliases": []
+    },
+    {
+     "name": "Advanced Direct Connect",
+     "aliases": [
+      "ADC",
+      "ADC protocol"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_Direct_Connect_software",
+     "path": "",
+     "why": "tables of DC clients and hubs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Direct Connect network",
+     "path": "",
+     "why": "groups DC articles"
+    }
+   ]
+  },
+  {
+   "kind": "Japanese and Korean P2P programs",
+   "why": "The sources are English-language categories and Western Linux distributions, which seldom carry closed Windows programs popular in East Asia.",
+   "answers": [
+    {
+     "name": "Winny",
+     "aliases": []
+    },
+    {
+     "name": "Share",
+     "aliases": [
+      "Share (P2P)"
+     ]
+    },
+    {
+     "name": "Perfect Dark",
+     "aliases": []
+    },
+    {
+     "name": "Soribada",
+     "aliases": []
+    },
+    {
+     "name": "Cabos",
+     "aliases": []
+    },
+    {
+     "name": "Kuro",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ja.wikipedia.org/wiki/ファイル共有ソフト",
+     "path": "",
+     "why": "Japanese article on file-sharing software"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_file-sharing_applications",
+     "path": "",
+     "why": "cross-network application comparison"
+    }
+   ]
+  },
+  {
+   "kind": "Modern browser-based and command-line direct peer-to-peer transfer tools",
+   "why": "These are recent GitHub or web projects, often without Wikipedia articles and newer than the frozen openSUSE and EPEL package sets.",
+   "answers": [
+    {
+     "name": "WebTorrent",
+     "aliases": [
+      "WebTorrent Desktop"
+     ]
+    },
+    {
+     "name": "Magic Wormhole",
+     "aliases": [
+      "magic-wormhole",
+      "wormhole"
+     ]
+    },
+    {
+     "name": "croc",
+     "aliases": []
+    },
+    {
+     "name": "LocalSend",
+     "aliases": [
+      "Local Send"
+     ]
+    },
+    {
+     "name": "PairDrop",
+     "aliases": [
+      "Pair Drop"
+     ]
+    },
+    {
+     "name": "Snapdrop",
+     "aliases": [
+      "Snap Drop"
+     ]
+    },
+    {
+     "name": "FilePizza",
+     "aliases": [
+      "File Pizza"
+     ]
+    },
+    {
+     "name": "ShareDrop",
+     "aliases": [
+      "Share Drop"
+     ]
+    },
+    {
+     "name": "OnionShare",
+     "aliases": [
+      "Onion Share"
+     ]
+    },
+    {
+     "name": "sendme",
+     "aliases": [
+      "iroh sendme"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/file-sharing",
+     "path": "",
+     "why": "topic listing of current projects"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/p2p",
+     "path": "",
+     "why": "topic listing of current P2P projects"
+    }
+   ]
+  },
+  {
+   "kind": "Decentralized storage and content-addressed data networks",
+   "why": "They are classed as distributed storage, blockchain or data-sync projects, not under the file-sharing categories harvested.",
+   "answers": [
+    {
+     "name": "Hypercore",
+     "aliases": [
+      "Hypercore Protocol",
+      "Hyperdrive"
+     ]
+    },
+    {
+     "name": "Dat",
+     "aliases": [
+      "Dat protocol",
+      "Dat Project"
+     ]
+    },
+    {
+     "name": "Filecoin",
+     "aliases": []
+    },
+    {
+     "name": "Storj",
+     "aliases": []
+    },
+    {
+     "name": "Sia",
+     "aliases": [
+      "Siacoin"
+     ]
+    },
+    {
+     "name": "Arweave",
+     "aliases": []
+    },
+    {
+     "name": "Ethereum Swarm",
+     "aliases": [
+      "Swarm"
+     ]
+    },
+    {
+     "name": "ZeroNet",
+     "aliases": [
+      "Zero Net"
+     ]
+    },
+    {
+     "name": "LBRY",
+     "aliases": [
+      "Library"
+     ]
+    },
+    {
+     "name": "Tahoe-LAFS",
+     "aliases": [
+      "Tahoe"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Distributed data storage",
+     "path": "",
+     "why": "groups distributed storage systems"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Peer-to-peer computing",
+     "path": "",
+     "why": "covers P2P systems beyond file sharing"
+    }
+   ]
+  },
+  {
+   "kind": "Private friend-to-friend and folder-sharing programs",
+   "why": "They were marketed as private sharing, messaging or sync software, so file-sharing network categories and distro file-sharing sections often omit them.",
+   "answers": [
+    {
+     "name": "WASTE",
+     "aliases": []
+    },
+    {
+     "name": "Resilio Sync",
+     "aliases": [
+      "BitTorrent Sync",
+      "BTSync"
+     ]
+    },
+    {
+     "name": "Syncthing",
+     "aliases": [
+      "Sync thing"
+     ]
+    },
+    {
+     "name": "OneSwarm",
+     "aliases": [
+      "One Swarm"
+     ]
+    },
+    {
+     "name": "GigaTribe",
+     "aliases": [
+      "Giga Tribe"
+     ]
+    },
+    {
+     "name": "Grouper",
+     "aliases": []
+    },
+    {
+     "name": "Alliance",
+     "aliases": [
+      "AllianceP2P"
+     ]
+    },
+    {
+     "name": "Turtle F2F",
+     "aliases": [
+      "Turtle"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Friend-to-friend",
+     "path": "",
+     "why": "names friend-to-friend software"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Private_peer-to-peer",
+     "path": "",
+     "why": "names private P2P programs"
+    }
+   ]
+  }
+ ]
+}

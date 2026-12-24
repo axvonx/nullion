@@ -40,3 +40,12 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Trilulilu (suggested: heisenbug) — Video hosting site, not a social graph service
 - TwitCasting (suggested: race) — Livestreaming service, not a social network
 - Vokle (suggested: heisenbug) — Live video broadcasting platform, not a profile-and-connection social network
+
+## 2026-12-23
+
+- Lens (suggested: race) — Lens Protocol is a protocol; the scope excludes protocols.
+- Kbin (suggested: race) — Link aggregator, forum-like; forum software is out.
+- Prismo (suggested: race) — Federated link aggregator, forum-like; forum software is out.
+- Pubgate (suggested: heisenbug) — ActivityPub federator/blog framework, server tooling rather than a social network.
+- WeDistribute (suggested: heisenbug) — Fediverse news site, not a network.
+- Zot (suggested: heisenbug) — Protocol, excluded by scope.

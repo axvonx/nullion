@@ -1,0 +1,30 @@
+{
+ "since": "dfcdb507",
+ "new": 99,
+ "flags": [
+  {
+   "name": "in.rarpd",
+   "v": "same",
+   "why": "Solaris in.-prefixed name of the BSD rarpd daemon",
+   "of": "rarpd"
+  },
+  {
+   "name": "in.routed",
+   "v": "same",
+   "why": "Solaris in.-prefixed name of the BSD routed daemon",
+   "of": "routed"
+  },
+  {
+   "name": "in.rwhod",
+   "v": "same",
+   "why": "Solaris in.-prefixed name of the BSD rwhod daemon",
+   "of": "rwhod"
+  },
+  {
+   "name": "iSNS",
+   "v": "out",
+   "why": "Protocol name, not a daemon program name"
+  }
+ ],
+ "applied": true
+}

@@ -1,0 +1,539 @@
+{
+ "cid": "computing-benchmark",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "AI agent, coding and frontier-model benchmarks",
+   "why": "The only ML source is lm-evaluation-harness task dirs, which hold text-prompt LLM tasks; it lacks agentic, multimodal and post-2023 evals run in their own harnesses.",
+   "answers": [
+    {
+     "name": "SWE-bench",
+     "aliases": [
+      "SWE-bench Verified",
+      "swebench"
+     ]
+    },
+    {
+     "name": "WebArena",
+     "aliases": []
+    },
+    {
+     "name": "OSWorld",
+     "aliases": []
+    },
+    {
+     "name": "GAIA",
+     "aliases": []
+    },
+    {
+     "name": "ARC-AGI",
+     "aliases": [
+      "ARC Prize",
+      "Abstraction and Reasoning Corpus"
+     ]
+    },
+    {
+     "name": "Humanity's Last Exam",
+     "aliases": [
+      "HLE"
+     ]
+    },
+    {
+     "name": "FrontierMath",
+     "aliases": []
+    },
+    {
+     "name": "LiveCodeBench",
+     "aliases": []
+    },
+    {
+     "name": "MMMU",
+     "aliases": []
+    },
+    {
+     "name": "Terminal-Bench",
+     "aliases": [
+      "terminal bench"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Language_model_benchmark",
+     "path": "",
+     "why": "article enumerating named LLM benchmarks by type"
+    },
+    {
+     "kind": "url",
+     "ref": "https://epoch.ai/data/ai-benchmarking-dashboard",
+     "path": "",
+     "why": "tracks current frontier benchmarks"
+    }
+   ]
+  },
+  {
+   "kind": "Developer benchmark harness libraries and load-testing tools",
+   "why": "Repology benchmark categories list packaged system utilities, not language-level libraries (crates, Maven, PyPI, NuGet) or SaaS-era load testers.",
+   "answers": [
+    {
+     "name": "JMH",
+     "aliases": [
+      "Java Microbenchmark Harness"
+     ]
+    },
+    {
+     "name": "BenchmarkDotNet",
+     "aliases": []
+    },
+    {
+     "name": "Google Benchmark",
+     "aliases": [
+      "benchmark (google)"
+     ]
+    },
+    {
+     "name": "criterion",
+     "aliases": [
+      "criterion.rs"
+     ]
+    },
+    {
+     "name": "pytest-benchmark",
+     "aliases": []
+    },
+    {
+     "name": "hyperfine",
+     "aliases": []
+    },
+    {
+     "name": "k6",
+     "aliases": [
+      "Grafana k6"
+     ]
+    },
+    {
+     "name": "Locust",
+     "aliases": []
+    },
+    {
+     "name": "Gatling",
+     "aliases": []
+    },
+    {
+     "name": "Vegeta",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "denji/awesome-http-benchmark",
+     "path": "README.md",
+     "why": "list of HTTP benchmark and load tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Load_testing",
+     "path": "",
+     "why": "tools section lists load-testing tools"
+    }
+   ]
+  },
+  {
+   "kind": "Browser and JavaScript benchmarks",
+   "why": "These run as web pages, not packages, so the repology categories never list them, and the C/systems source trees do not mention them.",
+   "answers": [
+    {
+     "name": "Speedometer",
+     "aliases": [
+      "Speedometer 3"
+     ]
+    },
+    {
+     "name": "JetStream",
+     "aliases": [
+      "JetStream 2"
+     ]
+    },
+    {
+     "name": "MotionMark",
+     "aliases": []
+    },
+    {
+     "name": "SunSpider",
+     "aliases": []
+    },
+    {
+     "name": "Kraken",
+     "aliases": [
+      "Kraken JavaScript Benchmark"
+     ]
+    },
+    {
+     "name": "Octane",
+     "aliases": [
+      "Octane 2.0"
+     ]
+    },
+    {
+     "name": "Dromaeo",
+     "aliases": []
+    },
+    {
+     "name": "ARES-6",
+     "aliases": []
+    },
+    {
+     "name": "WebXPRT",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "WebKit/WebKit",
+     "path": "PerformanceTests",
+     "why": "dirs for Speedometer, JetStream, MotionMark, SunSpider, Dromaeo, ARES-6"
+    },
+    {
+     "kind": "url",
+     "ref": "https://browserbench.org",
+     "path": "",
+     "why": "official home of current browser suites"
+    }
+   ]
+  },
+  {
+   "kind": "Proprietary Windows and mobile consumer benchmarks",
+   "why": "Closed-source GUI apps for Windows, Android and iOS are absent from open-source package repos and source trees.",
+   "answers": [
+    {
+     "name": "CrystalDiskMark",
+     "aliases": []
+    },
+    {
+     "name": "PassMark PerformanceTest",
+     "aliases": [
+      "PassMark"
+     ]
+    },
+    {
+     "name": "PCMark",
+     "aliases": [
+      "PCMark 10"
+     ]
+    },
+    {
+     "name": "AIDA64",
+     "aliases": [
+      "Everest"
+     ]
+    },
+    {
+     "name": "SiSoftware Sandra",
+     "aliases": [
+      "Sandra"
+     ]
+    },
+    {
+     "name": "ATTO Disk Benchmark",
+     "aliases": []
+    },
+    {
+     "name": "AS SSD Benchmark",
+     "aliases": [
+      "AS SSD"
+     ]
+    },
+    {
+     "name": "UserBenchmark",
+     "aliases": []
+    },
+    {
+     "name": "Vellamo",
+     "aliases": []
+    },
+    {
+     "name": "Quadrant",
+     "aliases": [
+      "Quadrant Standard"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://benchmarks.ul.com",
+     "path": "",
+     "why": "UL lists the PCMark and 3DMark families"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Benchmark_(computing)",
+     "path": "",
+     "why": "lists proprietary benchmarks"
+    }
+   ]
+  },
+  {
+   "kind": "Academic architecture and research benchmark suites",
+   "why": "Paper-born suites that are distributed as tarballs or GitHub repos are rarely packaged, and the Wikipedia categories have few articles on them.",
+   "answers": [
+    {
+     "name": "PARSEC",
+     "aliases": [
+      "PARSEC benchmark suite"
+     ]
+    },
+    {
+     "name": "SPLASH-2",
+     "aliases": [
+      "SPLASH"
+     ]
+    },
+    {
+     "name": "Rodinia",
+     "aliases": []
+    },
+    {
+     "name": "PolyBench",
+     "aliases": []
+    },
+    {
+     "name": "MiBench",
+     "aliases": []
+    },
+    {
+     "name": "Embench",
+     "aliases": []
+    },
+    {
+     "name": "CloudSuite",
+     "aliases": []
+    },
+    {
+     "name": "DeathStarBench",
+     "aliases": []
+    },
+    {
+     "name": "TailBench",
+     "aliases": []
+    },
+    {
+     "name": "Livermore loops",
+     "aliases": [
+      "Livermore Fortran Kernels"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Benchmark_(computing)",
+     "path": "",
+     "why": "open-source benchmark list section"
+    },
+    {
+     "kind": "github",
+     "ref": "embench/embench-iot",
+     "path": "README.md",
+     "why": "cites related embedded suites"
+    }
+   ]
+  },
+  {
+   "kind": "Database, OLTP and analytics benchmarks beyond TPC",
+   "why": "Research and vendor database benchmarks live in GitHub harnesses and papers, not in packaging categories or the Postgres and Redis trees.",
+   "answers": [
+    {
+     "name": "TATP",
+     "aliases": [
+      "Telecom Application Transaction Processing"
+     ]
+    },
+    {
+     "name": "SmallBank",
+     "aliases": []
+    },
+    {
+     "name": "SEATS",
+     "aliases": []
+    },
+    {
+     "name": "AuctionMark",
+     "aliases": []
+    },
+    {
+     "name": "CH-benCHmark",
+     "aliases": [
+      "CH-bench"
+     ]
+    },
+    {
+     "name": "BenchBase",
+     "aliases": [
+      "OLTPBench",
+      "OLTP-Bench"
+     ]
+    },
+    {
+     "name": "ClickBench",
+     "aliases": []
+    },
+    {
+     "name": "Join Order Benchmark",
+     "aliases": [
+      "JOB"
+     ]
+    },
+    {
+     "name": "LDBC SNB",
+     "aliases": [
+      "LDBC Social Network Benchmark"
+     ]
+    },
+    {
+     "name": "Star Schema Benchmark",
+     "aliases": [
+      "SSB"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "cmu-db/benchbase",
+     "path": "src/main/java/com/oltpbenchmark/benchmarks",
+     "why": "one dir per OLTP benchmark"
+    },
+    {
+     "kind": "github",
+     "ref": "ClickHouse/ClickBench",
+     "path": "README.md",
+     "why": "ClickBench and related analytics benchmarks"
+    }
+   ]
+  },
+  {
+   "kind": "Language-runtime and VM benchmark suites",
+   "why": "Runtime suites ship with JVMs and interpreters outside the listed trees (CPython's pyperformance is a separate repo) and are rarely in benchmark package categories.",
+   "answers": [
+    {
+     "name": "DaCapo",
+     "aliases": [
+      "DaCapo benchmark suite"
+     ]
+    },
+    {
+     "name": "Renaissance",
+     "aliases": [
+      "Renaissance Suite"
+     ]
+    },
+    {
+     "name": "pyperformance",
+     "aliases": [
+      "Python Performance Benchmark Suite"
+     ]
+    },
+    {
+     "name": "SPECjvm2008",
+     "aliases": [
+      "SPECjvm"
+     ]
+    },
+    {
+     "name": "SciMark",
+     "aliases": [
+      "SciMark 2.0"
+     ]
+    },
+    {
+     "name": "The Computer Language Benchmarks Game",
+     "aliases": [
+      "Benchmarks Game",
+      "Great Computer Language Shootout"
+     ]
+    },
+    {
+     "name": "yjit-bench",
+     "aliases": []
+    },
+    {
+     "name": "Java Grande",
+     "aliases": [
+      "Java Grande Forum Benchmark Suite"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "python/pyperformance",
+     "path": "pyperformance/data-files/benchmarks",
+     "why": "pyperformance suite"
+    },
+    {
+     "kind": "url",
+     "ref": "https://renaissance.dev",
+     "path": "",
+     "why": "JVM suite, cites DaCapo and SPECjvm"
+    }
+   ]
+  },
+  {
+   "kind": "Cross-platform test-profile benchmarks (OpenBenchmarking)",
+   "why": "Phoronix wraps hundreds of named app and game benchmarks as test profiles, but only the suite itself appears in package categories.",
+   "answers": [
+    {
+     "name": "Blender Benchmark",
+     "aliases": [
+      "Blender Open Data"
+     ]
+    },
+    {
+     "name": "Unigine Heaven",
+     "aliases": [
+      "Heaven"
+     ]
+    },
+    {
+     "name": "Unigine Valley",
+     "aliases": [
+      "Valley"
+     ]
+    },
+    {
+     "name": "x264 benchmark",
+     "aliases": []
+    },
+    {
+     "name": "c-ray",
+     "aliases": []
+    },
+    {
+     "name": "SmallPT",
+     "aliases": []
+    },
+    {
+     "name": "glmark2",
+     "aliases": []
+    },
+    {
+     "name": "vkmark",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "phoronix-test-suite/test-profiles",
+     "path": "pts",
+     "why": "one dir per test profile"
+    }
+   ]
+  }
+ ]
+}

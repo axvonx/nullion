@@ -44,3 +44,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - Replay (suggested: race) — Generic term for record and replay debugging, not a named program.
 - Time Travel Debugging (suggested: race) — Generic technique name; though WinDbg feature, not a distinct debugger.
+
+## 2026-12-23
+
+- J-Link GDB Server (suggested: race) — Probe gdb server, not a debugger itself.
+- Topaz for Program Analysis (suggested: race) — Program analysis tool; the debugger is Xpediter.

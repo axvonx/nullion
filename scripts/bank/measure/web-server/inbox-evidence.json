@@ -1,10 +1,62 @@
 {
+ "Adobe JRun": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called JRun, Macromedia JRun",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Algernon": [
+  {
+   "source": "github:awesome-selfhosted/awesome-selfhosted README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Algernon web server",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Apache TomEE": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Bandit": [
+  {
+   "source": "github:awesome-selfhosted/awesome-selfhosted README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Elixir Bandit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Barracuda Web Server": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Barracuda Application Server, Barracuda Embedded Web Server",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bjoern": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "BusyBox httpd": [
@@ -31,12 +83,88 @@
    "when": "2026-12-07"
   }
  ],
+ "ESPAsyncWebServer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ESP Async WebServer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Eclipse Grizzly": [
   {
    "source": "https://en.wikipedia.org/wiki/Eclipse_Grizzly",
    "text": "Eclipse Grizzly",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Falcon": [
+  {
+   "source": "github:rack/rack README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://asgi.readthedocs.io/en/latest/implementations.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Falcon Ruby, falcon (Ruby)",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ferron": [
+  {
+   "source": "github:awesome-selfhosted/awesome-selfhosted README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:rust-unofficial/awesome-rust README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://github.com/topics/web-server",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FrankenPHP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Franken PHP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "GN": [
+  {
+   "source": "url:https://www.w3.org/Servers.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GN Gopher/HTTP server",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "GlassFish": [
@@ -66,6 +194,20 @@
    "under": "Wikipedia Category:Web server software programmed in Java (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "GoServe": [
+  {
+   "source": "url:https://www.w3.org/Servers.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GoServe for OS/2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Granian": [
@@ -181,6 +323,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Inets httpd": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called inets",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "JEUS": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_web_server_software",
@@ -218,6 +368,20 @@
    "when": "2026-12-06"
   }
  ],
+ "Kangle": [
+  {
+   "source": "url:https://w3techs.com/technologies/overview/web_server",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called kangle web server",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Kore": [
   {
    "source": "https://packages.gentoo.org/categories/www-servers",
@@ -231,6 +395,22 @@
    "under": "NetBSD/pkgsrc/www (dir names)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Lotus Domino": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Domino, IBM Domino",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Lotus Domino Go Webserver": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Domino Go, IBM Internet Connection Server",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Merecat": [
@@ -247,6 +427,14 @@
    "text": "Software for smartphones to host web servers",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "MochiWeb": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called mochiweb",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Navisoft": [
@@ -293,6 +481,14 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "OSU DECthreads HTTP server": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called OSU HTTP server, OSU httpd",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "OmniHTTPd": [
@@ -403,12 +599,34 @@
    "when": "2026-12-07"
   }
  ],
+ "RWS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Rust Web Server",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "RoadRunner": [
   {
    "source": "https://en.wikipedia.org/wiki/RoadRunner_%28application_server%29",
    "text": "Open-source application server, load-balancer, and process manager",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "RomPager": [
+  {
+   "source": "github:nmap/nmap nmap-service-probes",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Allegro RomPager",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "SAP NetWeaver": [
@@ -448,6 +666,40 @@
    "when": "2026-12-06"
   }
  ],
+ "Static Web Server": [
+  {
+   "source": "github:awesome-selfhosted/awesome-selfhosted README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:rust-unofficial/awesome-rust README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://github.com/topics/web-server",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SWS, static-web-server",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "TclHttpd": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Tcl Web Server",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "TinyWeb": [
   {
    "source": "model memory",
@@ -480,12 +732,34 @@
    "when": "2026-12-07"
   }
  ],
+ "Virata-EmWeb": [
+  {
+   "source": "github:nmap/nmap nmap-service-probes",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Agranat EmWeb, EmWeb",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Virtuoso Universal Server": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Free_web_server_software",
    "text": "Virtuoso Universal Server",
    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "WASD": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called WASD HTTPd, WASD VMS Web Services",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "WN": [
@@ -580,6 +854,14 @@
    "when": "2026-12-06"
   }
  ],
+ "lwIP httpd": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called httpd (lwIP)",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "nginx": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_web_server_software",
@@ -610,6 +892,26 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "uhttpd": [
+  {
+   "source": "github:nmap/nmap nmap-service-probes",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:openwrt/openwrt package/network/services",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called OpenWrt uhttpd, uHTTPd",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

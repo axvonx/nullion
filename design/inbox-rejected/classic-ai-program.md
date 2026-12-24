@@ -27,3 +27,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - TBS MMOTBS (suggested: heisenbug) — Genre abbreviation fragment, not a named AI program.
 - Coupled pattern learner (suggested: heisenbug) — Algorithm component inside NELL, not a standalone named system.
 - Rules extraction system family (suggested: heisenbug) — Rules extraction system family is a category of methods, not one named system.
+
+## 2026-12-23
+
+- Viola-Jones face detector (suggested: npe) — Detection algorithm/framework known as a technique, not a named system.
+- IBM alignment models (suggested: race) — IBM alignment models are a family of techniques, not a named program.

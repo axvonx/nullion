@@ -618,5 +618,730 @@
    "bosco",
    "asynchronous"
   ]
+ ],
+ "Speculative Paxos": [
+  [
+   "speculative paxos",
+   null
+  ]
+ ],
+ "MonadBFT": [
+  [
+   "monadbft",
+   null
+  ],
+  [
+   "monad bft",
+   null
+  ]
+ ],
+ "GHOSTDAG": [
+  [
+   "ghostdag",
+   null
+  ]
+ ],
+ "Stoppable Paxos": [
+  [
+   "stoppable paxos",
+   null
+  ]
+ ],
+ "RBFT": [
+  [
+   "rbft",
+   "byzantine"
+  ],
+  [
+   "redundant byzantine fault tolerance",
+   null
+  ]
+ ],
+ "WPaxos": [
+  [
+   "wpaxos",
+   null
+  ],
+  [
+   "wide-area paxos",
+   null
+  ]
+ ],
+ "BEAT2": [
+  [
+   "beat2",
+   null
+  ],
+  [
+   "beat2",
+   "bft"
+  ]
+ ],
+ "Q/U": [
+  [
+   "query/update",
+   "byzantine"
+  ]
+ ],
+ "Dumbo-NG": [
+  [
+   "dumbo-ng",
+   null
+  ],
+  [
+   "dumbo ng",
+   "bft"
+  ]
+ ],
+ "Speeding Dumbo": [
+  [
+   "speeding dumbo",
+   null
+  ]
+ ],
+ "Prime": [
+  [
+   "prime",
+   "byzantine"
+  ],
+  [
+   "prime",
+   "bft"
+  ]
+ ],
+ "Totem": [
+  [
+   "totem",
+   "ordering"
+  ],
+  [
+   "totem",
+   "multicast"
+  ],
+  [
+   "totem single-ring",
+   null
+  ]
+ ],
+ "King-Saia": [
+  [
+   "king-saia",
+   null
+  ],
+  [
+   "king and saia",
+   null
+  ]
+ ],
+ "Accord": [
+  [
+   "accord",
+   "consensus"
+  ],
+  [
+   "accord",
+   "cassandra"
+  ]
+ ],
+ "Thunderella": [
+  [
+   "thunderella",
+   null
+  ]
+ ],
+ "DAG-Rider": [
+  [
+   "dag-rider",
+   null
+  ]
+ ],
+ "Lachesis": [
+  [
+   "lachesis",
+   "consensus"
+  ],
+  [
+   "lachesis",
+   "fantom"
+  ]
+ ],
+ "Rabia": [
+  [
+   "rabia",
+   "consensus"
+  ],
+  [
+   "rabia",
+   "smr"
+  ]
+ ],
+ "VABA": [
+  [
+   "vaba",
+   "byzantine"
+  ],
+  [
+   "validated asynchronous byzantine agreement",
+   null
+  ]
+ ],
+ "Mostefaoui-Moumen-Raynal": [
+  [
+   "mostefaoui-moumen-raynal",
+   null
+  ],
+  [
+   "moumen",
+   "consensus"
+  ]
+ ],
+ "Katz-Koo": [
+  [
+   "katz-koo",
+   null
+  ],
+  [
+   "katz and koo",
+   "consensus"
+  ]
+ ],
+ "Sailfish": [
+  [
+   "sailfish",
+   "bft"
+  ],
+  [
+   "sailfish",
+   "consensus"
+  ]
+ ],
+ "PaLa": [
+  [
+   "pala",
+   "bft"
+  ],
+  [
+   "pala",
+   "consensus"
+  ]
+ ],
+ "Tempo": [
+  [
+   "tempo",
+   "smr"
+  ],
+  [
+   "tempo",
+   "consensus"
+  ]
+ ],
+ "FruitChains": [
+  [
+   "fruitchains",
+   null
+  ],
+  [
+   "fruitchain",
+   null
+  ]
+ ],
+ "MinBFT": [
+  [
+   "minbft",
+   null
+  ]
+ ],
+ "HQ Replication": [
+  [
+   "hq replication",
+   null
+  ],
+  [
+   "kotla and dahlin",
+   "byzantine"
+  ]
+ ],
+ "GRANDPA": [
+  [
+   "grandpa",
+   "finality"
+  ],
+  [
+   "grandpa",
+   "polkadot"
+  ],
+  [
+   "ghost-based recursive ancestor deriving prefix agreement",
+   null
+  ]
+ ],
+ "Clock-RSM": [
+  [
+   "clock-rsm",
+   null
+  ]
+ ],
+ "Bracha's randomized consensus": [
+  [
+   "bracha's randomized consensus",
+   null
+  ]
+ ],
+ "HQ": [],
+ "NOPaxos": [
+  [
+   "nopaxos",
+   null
+  ],
+  [
+   "network-ordered paxos",
+   null
+  ]
+ ],
+ "FaB Paxos": [
+  [
+   "fab paxos",
+   null
+  ],
+  [
+   "fast byzantine paxos",
+   null
+  ]
+ ],
+ "Shoal++": [
+  [
+   "shoal++",
+   null
+  ],
+  [
+   "shoal++",
+   "bft"
+  ]
+ ],
+ "HovercRaft": [
+  [
+   "hovercraft",
+   "raft"
+  ],
+  [
+   "hovercraft",
+   "consensus"
+  ]
+ ],
+ "EZBFT": [
+  [
+   "ezbft",
+   null
+  ]
+ ],
+ "Prism": [
+  [
+   "prism",
+   "blockchain"
+  ],
+  [
+   "prism",
+   "consensus"
+  ]
+ ],
+ "Shoal": [
+  [
+   "shoal",
+   "aptos"
+  ],
+  [
+   "shoal",
+   "bft"
+  ]
+ ],
+ "Quantum Byzantine agreement": [
+  [
+   "quantum byzantine agreement",
+   null
+  ]
+ ],
+ "Casper CBC": [
+  [
+   "casper cbc",
+   null
+  ],
+  [
+   "cbc casper",
+   null
+  ],
+  [
+   "correct-by-construction casper",
+   null
+  ]
+ ],
+ "GBCAST": [
+  [
+   "gbcast",
+   null
+  ],
+  [
+   "gbcast",
+   "isis"
+  ]
+ ],
+ "Rabin's randomized consensus": [
+  [
+   "rabin's randomized consensus",
+   null
+  ],
+  [
+   "rabin's algorithm",
+   "byzantine"
+  ],
+  [
+   "rabin's randomized byzantine agreement",
+   null
+  ]
+ ],
+ "Trans/Total": [
+  [
+   "trans/total",
+   null
+  ],
+  [
+   "trans total",
+   "broadcast"
+  ]
+ ],
+ "QBFT": [
+  [
+   "qbft",
+   null
+  ],
+  [
+   "quorum byzantine fault tolerance",
+   null
+  ]
+ ],
+ "GHOST": [
+  [
+   "ghost",
+   "blockchain"
+  ],
+  [
+   "greedy heaviest observed subtree",
+   null
+  ],
+  [
+   "ghost protocol",
+   "bitcoin"
+  ]
+ ],
+ "CheapBFT": [
+  [
+   "cheapbft",
+   null
+  ]
+ ],
+ "Garay-Moses": [
+  [
+   "garay-moses",
+   null
+  ],
+  [
+   "garay and moses",
+   "consensus"
+  ]
+ ],
+ "BEAT4": [
+  [
+   "beat4",
+   null
+  ],
+  [
+   "beat4",
+   "bft"
+  ]
+ ],
+ "BFT-SMaRt": [
+  [
+   "bft-smart",
+   null
+  ],
+  [
+   "bftsmart",
+   null
+  ]
+ ],
+ "Blockmania": [
+  [
+   "blockmania",
+   null
+  ]
+ ],
+ "CRaft": [
+  [
+   "craft",
+   "raft"
+  ],
+  [
+   "craft",
+   "consensus"
+  ]
+ ],
+ "S-Paxos": [
+  [
+   "s-paxos",
+   null
+  ],
+  [
+   "spaxos",
+   "paxos"
+  ]
+ ],
+ "ByzCoin": [
+  [
+   "byzcoin",
+   null
+  ]
+ ],
+ "Ben-Or Randomized Consensus": [
+  [
+   "ben-or",
+   "consensus"
+  ],
+  [
+   "ben-or randomized consensus",
+   null
+  ]
+ ],
+ "Feldman-Micali": [
+  [
+   "feldman-micali",
+   null
+  ],
+  [
+   "feldman and micali",
+   "agreement"
+  ]
+ ],
+ "Canetti-Rabin": [
+  [
+   "canetti-rabin",
+   null
+  ],
+  [
+   "canetti and rabin",
+   "agreement"
+  ]
+ ],
+ "Ring Paxos": [
+  [
+   "ring paxos",
+   null
+  ]
+ ],
+ "BEAT3": [
+  [
+   "beat3",
+   null
+  ],
+  [
+   "beat3",
+   "bft"
+  ]
+ ],
+ "Mahi-Mahi": [
+  [
+   "mahi-mahi",
+   null
+  ],
+  [
+   "mahi mahi",
+   "dag"
+  ]
+ ],
+ "SPECTRE": [
+  [
+   "spectre",
+   "blockdag"
+  ],
+  [
+   "spectre",
+   "dag"
+  ]
+ ],
+ "Alpenglow": [
+  [
+   "alpenglow",
+   "solana"
+  ],
+  [
+   "alpenglow",
+   "consensus"
+  ]
+ ],
+ "Clique": [
+  [
+   "clique",
+   "proof-of-authority"
+  ],
+  [
+   "clique poa",
+   null
+  ]
+ ],
+ "Snow White": [
+  [
+   "snow white",
+   "proof-of-stake"
+  ],
+  [
+   "snow white",
+   "consensus"
+  ]
+ ],
+ "FloodSet": [
+  [
+   "floodset",
+   null
+  ]
+ ],
+ "Mostefaoui-Raynal": [
+  [
+   "mostefaoui-raynal",
+   null
+  ],
+  [
+   "mostefaoui and raynal",
+   "consensus"
+  ]
+ ],
+ "TowerBFT": [
+  [
+   "towerbft",
+   null
+  ],
+  [
+   "tower bft",
+   null
+  ]
+ ],
+ "HotStuff-2": [
+  [
+   "hotstuff-2",
+   null
+  ],
+  [
+   "hotstuff 2",
+   "bft"
+  ]
+ ],
+ "Fast-HotStuff": [
+  [
+   "fast-hotstuff",
+   null
+  ],
+  [
+   "fast hotstuff",
+   null
+  ]
+ ],
+ "ABCAST": [
+  [
+   "abcast",
+   "isis"
+  ],
+  [
+   "abcast",
+   "broadcast"
+  ]
+ ],
+ "PHANTOM": [
+  [
+   "phantom",
+   "blockdag"
+  ],
+  [
+   "phantom",
+   "blockchain"
+  ]
+ ],
+ "SecureRing": [
+  [
+   "securering",
+   null
+  ],
+  [
+   "kihlstrom",
+   "securering"
+  ]
+ ],
+ "Exponential Information Gathering": [
+  [
+   "exponential information gathering",
+   null
+  ],
+  [
+   "eig",
+   "byzantine"
+  ]
+ ],
+ "BABE": [
+  [
+   "babe",
+   "polkadot"
+  ],
+  [
+   "blind assignment for blockchain extension",
+   null
+  ]
+ ],
+ "Hurfin-Raynal": [
+  [
+   "hurfin-raynal",
+   null
+  ],
+  [
+   "hurfin and raynal",
+   "consensus"
+  ]
+ ],
+ "BEAT0": [
+  [
+   "beat0",
+   null
+  ],
+  [
+   "beat0",
+   "bft"
+  ]
+ ],
+ "BEAT1": [
+  [
+   "beat1",
+   null
+  ],
+  [
+   "beat1",
+   "bft"
+  ]
+ ],
+ "Cachin-Kursawe-Shoup": [
+  [
+   "cachin-kursawe-shoup",
+   null
+  ]
+ ],
+ "Turpin-Coan": [
+  [
+   "turpin-coan",
+   null
+  ],
+  [
+   "turpin and coan",
+   "consensus"
+  ]
+ ],
+ "Damysus": [
+  [
+   "damysus",
+   null
+  ]
  ]
 }

@@ -1,0 +1,22 @@
+--- opus call, 40s, exit 0, prompt 9628 chars, stdout 9058 chars
+ markup", "Fountain screenplay format"]},
+{"name": "EBU-TT", "aliases": ["EBU Timed Text", "EBU-TT-D"]}
+], "sources": [
+{"kind": "wiki", "ref": "Category:Subtitle file formats", "path": "", "why": "enumerates caption formats"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Subtitles", "path": "", "why": "table of subtitle formats"},
+{"kind": "url", "ref": "https://fountain.io/syntax", "path": "", "why": "Fountain language specification"}
+]},
+{"kind": "app, toolkit and game rich-text markup", "why": "Small inline markups are documented only in a product's or library's own docs, so encyclopedic categories and Pandoc skip them.", "answers": [
+{"name": "Pango markup", "aliases": ["Pango Text Attribute Markup", "GTK Pango markup"]},
+{"name": "MiniMessage", "aliases": ["Adventure MiniMessage"]},
+{"name": "mrkdwn", "aliases": ["Slack mrkdwn", "Slack markup"]},
+{"name": "Unity rich text", "aliases": ["TextMeshPro rich text", "TMP rich text tags"]},
+{"name": "Rich console markup", "aliases": ["Rich markup", "Textual markup"]},
+{"name": "Spectre.Console markup", "aliases": ["Spectre markup"]}
+], "sources": [
+{"kind": "url", "ref": "https://docs.gtk.org/Pango/pango_markup.html", "path": "", "why": "Pango markup reference"},
+{"kind": "url", "ref": "https://rich.readthedocs.io/en/stable/markup.html", "path": "", "why": "Rich console markup reference"},
+{"kind": "url", "ref": "https://docs.advntr.dev/minimessage/format.html", "path": "", "why": "MiniMessage format reference"}
+]}
+]}
+stderr: usage: 6976 in, 5280 out

@@ -1,4 +1,82 @@
 {
+ "@prettier/plugin-php": [
+  {
+   "source": "github:prettier/prettier docs/plugins.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called plugin-php, prettier-plugin-php",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:prettier/prettier docs/plugins.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called plugin-php, prettier-plugin-php",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "@prettier/plugin-ruby": [
+  {
+   "source": "github:prettier/prettier docs/plugins.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called prettier-plugin-ruby",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "@prettier/plugin-xml": [
+  {
+   "source": "github:prettier/prettier docs/plugins.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called prettier-plugin-xml",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ABAP Pretty Printer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SAP Pretty Printer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ABAP cleaner": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called abap-cleaner",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ApexSQL Refactor": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ApexSQL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Atom Beautify": [
   {
    "source": "https://github.com/rishirdua/awesome-code-formatters",
@@ -66,12 +144,72 @@
    "when": "2026-12-06"
   }
  ],
+ "CockroachDB sqlfmt": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called cockroach sqlfmt",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CodeMaid": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Code Maid",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DelForEx": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called DelFor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called Delphi Formatter Expert",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Floskell": [
   {
    "source": "https://github.com/hougesen/mdsf",
    "text": "floskell",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "GNATformat": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called gnatformat",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "GRINDEF": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Pretty-printing",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Lisp grindef, grind",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "GreatCode": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GC GreatCode",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "HTML Tidy": [
@@ -88,12 +226,44 @@
    "when": "2026-12-06"
   }
  ],
+ "HTML-CSS-JS Prettify": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called html css js prettify, htmlprettify",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Instant SQL Formatter": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called dpriver",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "JEDI Code Format": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called JCF, Jedi Code Formatter, jcf",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "JSPPP": [
   {
    "source": "https://github.com/rishirdua/awesome-code-formatters",
    "text": "JSPPP",
    "via": "authority-finds.py (code-formatter.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Jacobe": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-6-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Jalopy": [
@@ -112,12 +282,42 @@
    "when": "2026-12-07"
   }
  ],
+ "JsFormat": [
+  {
+   "source": "url:https://packagecontrol.io/search/format",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called js format",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "JuliaFormatter.jl": [
   {
    "source": "https://github.com/hougesen/mdsf",
    "text": "juliaformatter.jl",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "JxBeauty": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "MBeautifier": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MATLAB beautifier",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Mago": [
@@ -140,6 +340,20 @@
    "text": "NArrange",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "NEATER2": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Pretty-printing",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Neater 2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "OpenTofu fmt": [
@@ -165,6 +379,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Polystyle": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Poor Man's T-SQL Formatter": [
   {
    "source": "https://github.com/rishirdua/awesome-code-formatters",
@@ -173,12 +395,28 @@
    "when": "2026-12-07"
   }
  ],
+ "PowerShell-Beautifier": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called powershell beautifier",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Pretty Diff": [
   {
    "source": "https://en.wikipedia.org/wiki/Pretty_Diff",
    "text": "Pretty Diff",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "PythonTidy": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Python Tidy",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Rome": [
@@ -214,6 +452,68 @@
    "under": "stevearc/conform.nvim/lua/conform/formatters (file names)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SPAG": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called plusFORT SPAG",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SQL Pretty Printer": [
+  {
+   "source": "url:https://github.com/topics/sql-formatter",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called sqlpp",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "SQL Prompt": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Redgate SQL Prompt",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SQLinForm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SQL in Form",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Smart Indenter": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SmartIndenter, VBA Smart Indenter",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SourceFormatX": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called source format x",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "SublimeAStyleFormatter": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called sublime astyle formatter",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "SuperHTML": [
@@ -270,12 +570,36 @@
    "when": "2026-12-06"
   }
  ],
+ "UniversalIndentGUI": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called universal indent gui",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "VBSBeautifier": [
   {
    "source": "https://github.com/rishirdua/awesome-code-formatters",
    "text": "VBSBeautifier",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "VHDLFormatter": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "XAML Styler": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called XamlStyler, xamlstyler, xstyler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "XML Indent": [
@@ -496,12 +820,28 @@
    "when": "2026-12-06"
   }
  ],
+ "dotnet format": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called dotnet format",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "erb-formatter": [
   {
    "source": "https://github.com/hougesen/mdsf",
    "text": "erb-formatter",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "esformatter": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "format-all": [
@@ -518,6 +858,14 @@
    "text": "r-formatr",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "formatter-maven-plugin": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Maven formatter plugin",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "gci": [
@@ -639,6 +987,14 @@
    "text": "beautifier.io",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "jsfmt": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "json5format": [
@@ -765,12 +1121,132 @@
    "when": "2026-12-06"
   }
  ],
+ "phpfmt": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called php fmt",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "phptidy": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PHP Tidy",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "pindent": [
   {
    "source": "https://github.com/rishirdua/awesome-code-formatters",
    "text": "pindent",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "prettier-java": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called prettier-plugin-java",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "prettier-plugin-apex": [
+  {
+   "source": "github:prettier/prettier docs/plugins.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "prettier-plugin-java": [
+  {
+   "source": "github:prettier/prettier docs/plugins.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called prettier-java",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "prettier-plugin-sh": [
+  {
+   "source": "github:prettier/prettier docs/plugins.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "prettier-plugin-solidity": [
+  {
+   "source": "github:prettier/prettier docs/plugins.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:prettier/prettier docs/plugins.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "prettier-plugin-svelte": [
+  {
+   "source": "github:prettier/prettier docs/plugins.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "prettier-plugin-toml": [
+  {
+   "source": "github:prettier/prettier docs/plugins.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "pug-beautify": [
@@ -793,6 +1269,14 @@
    "text": "purty",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "pxp": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Berkeley Pascal pretty-printer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "pydocstringformatter": [
@@ -834,6 +1318,20 @@
    "when": "2026-12-06"
   }
  ],
+ "ruby-beautify": [
+  {
+   "source": "github:Glavin001/atom-beautify src/beautifiers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called rbeautify, ruby beautify",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "rumdl": [
   {
    "source": "https://github.com/hougesen/mdsf",
@@ -855,6 +1353,14 @@
    "text": "shed",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "spring-javaformat": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Spring Java Format",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "sqlformat": [
@@ -924,6 +1430,20 @@
    "under": "stevearc/conform.nvim/lua/conform/formatters (file names)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "verilog-format": [
+  {
+   "source": "github:chipsalliance/verible README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "verusfmt": [

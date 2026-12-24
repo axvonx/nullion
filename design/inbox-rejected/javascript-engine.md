@@ -32,3 +32,18 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-18
 
 - QJSEngine | https://doc.qt.io/qt-6/qjsengine.html (suggested: race) — Qt API class for embedding; the engine underneath is Qt's V4.
+
+## 2026-12-23
+
+- LambdaJS (suggested: race) — λJS is a core calculus and desugaring semantics, not a named engine.
+- Adobe Flash Player 9 (suggested: leak) — A product, not an engine; the engine is Tamarin.
+- Deno (suggested: leak) — Deno is a runtime built on V8.
+- GraalVM (suggested: leak) — GraalVM is a platform; its JS engine is GraalJS.
+- KHTML (suggested: race) — KHTML is a layout engine; its JS engine is KJS.
+- Kinoma (suggested: heisenbug) — Kinoma is a company/platform; its engine XS is already listed.
+- Node.js (suggested: off-by-one) — Node.js is a runtime, not an engine.
+- V (suggested: race) — V is a fragment, probably of V8.
+
+## 2026-12-24
+
+- ESMeta (suggested: race) — ESMeta extracts and analyzes the spec; it is a tool, not an engine.

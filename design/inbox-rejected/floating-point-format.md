@@ -40,3 +40,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - DPD encoding (suggested: heisenbug) — DPD is a decimal digit encoding for IEEE decimal significands, not a format itself.
 - decNumber (suggested: heisenbug) — decNumber is a C library implementing decimal arithmetic, not a format.
+
+## 2026-12-23
+
+- DECFLOAT (suggested: race) — SQL data type mapping to IEEE decimal64/decimal128; data types are out.
+- NormalFloat 4 (NF4) | NF4 (suggested: leak) — Quantile codebook quantization type with no exponent or mantissa; not floating point.
+- Pixar PXR24 (suggested: heisenbug) — OpenEXR lossy compression scheme, not a named float format.
+- Tapered floating point (suggested: race) — Generic family concept, not one named format.

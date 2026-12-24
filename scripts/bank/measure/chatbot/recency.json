@@ -1,10 +1,10 @@
 {
  "measured": "2026-12-01",
  "since": "2024-12-01",
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "tide": {
-  "wiki": 0.587,
-  "hn": 0.84
+  "wiki": 0.582,
+  "hn": 0.831
  },
  "rises": {
   "Claude": {
@@ -26,6 +26,62 @@
   "Kimi": {
    "how": "both",
    "signals": "hn \"kimi + moonshot\": 2 in the two years to 2024-12, 415 since (327 of them in the last 12 months), by 2 people before and 311 since in 247 threads; wiki Kimi_(AI): no recorded readers in 2024-11 under this or a former title, 26,098 a month now"
+  },
+  "Qwen": {
+   "how": "solo",
+   "signals": "hn \"qwen\": 254 in the two years to 2024-12, 9,152 since (7,312 of them in the last 12 months), by 188 people before and 4,189 since in 3,476 threads"
+  },
+  "ChatGLM": {
+   "how": "solo",
+   "signals": "hn \"glm-4\": 5 in the two years to 2024-12, 742 since (478 of them in the last 12 months), by 5 people before and 457 since in 379 threads; wiki GLM_(AI): no recorded readers in 2024-11 under this or a former title, 15,923 a month now"
+  },
+  "Kagi Assistant": {
+   "how": "solo",
+   "signals": "hn \"kagi assistant\": 34 in the two years to 2024-12, 201 since (83 of them in the last 12 months), by 29 people before and 137 since in 125 threads"
+  },
+  "Lumo": {
+   "how": "both",
+   "signals": "hn \"lumo + proton\": 0 in the two years to 2024-12, 86 since (44 of them in the last 12 months), by 0 people before and 71 since in 60 threads; wiki Lumo_(AI_assistant): no recorded readers in 2024-11 under this or a former title, 6,509 a month now"
+  },
+  "Apertus": {
+   "how": "solo",
+   "signals": "hn \"apertus\": 8 in the two years to 2024-12, 96 since (56 of them in the last 12 months), by 8 people before and 71 since in 60 threads"
+  },
+  "OpenAI Codex": {
+   "how": "solo",
+   "signals": "hn \"codex cli\": 0 in the two years to 2024-12, 1,151 since (767 of them in the last 12 months), by 0 people before and 781 since in 771 threads"
+  },
+  "OpenClaw": {
+   "how": "solo",
+   "signals": "hn \"openclaw\": 0 in the two years to 2024-12, 6,715 since (6,715 of them in the last 12 months), by 0 people before and 4,214 since in 3,275 threads; wiki OpenClaw: no recorded readers in 2024-11 under this or a former title, 21,648 a month now"
+  },
+  "Mistral Vibe": {
+   "how": "solo",
+   "signals": "hn \"mistral vibe\": 0 in the two years to 2024-12, 96 since (96 of them in the last 12 months), by 0 people before and 65 since in 66 threads; wiki Mistral_Vibe: no recorded readers in 2024-11 under this or a former title, 3,947 a month now"
+  },
+  "Muse Spark": {
+   "how": "solo",
+   "signals": "hn \"muse spark\": 0 in the two years to 2024-12, 336 since (336 of them in the last 12 months), by 0 people before and 255 since in 173 threads; wiki Muse_Spark: no recorded readers in 2024-11 under this or a former title, 9,455 a month now"
+  },
+  "Agentforce": {
+   "how": "solo",
+   "signals": "hn \"agentforce\": 6 in the two years to 2024-12, 78 since (32 of them in the last 12 months), by 6 people before and 64 since in 52 threads"
+  },
+  "Genspark": {
+   "how": "both",
+   "signals": "hn \"genspark\": 0 in the two years to 2024-12, 34 since (12 of them in the last 12 months), by 0 people before and 26 since in 32 threads; wiki Genspark: no recorded readers in 2024-11 under this or a former title, 306 a month now"
+  },
+  "Claude Cowork": {
+   "how": "solo",
+   "signals": "hn \"claude cowork\": 0 in the two years to 2024-12, 469 since (469 of them in the last 12 months), by 0 people before and 386 since in 330 threads"
+  },
+  "Duck.ai": {
+   "how": "solo",
+   "signals": "hn \"duck.ai\": 3 in the two years to 2024-12, 99 since (65 of them in the last 12 months), by 3 people before and 80 since in 80 threads"
+  },
+  "Gemini Code Assist": {
+   "how": "solo",
+   "signals": "hn \"gemini code assist\": 8 in the two years to 2024-12, 138 since (42 of them in the last 12 months), by 7 people before and 113 since in 93 threads"
   }
  }
 }

@@ -1,0 +1,460 @@
+{
+ "cid": "image-file-format",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "8-bit/16-bit home computer native picture formats (incl. Japanese PCs)",
+   "why": "ImageMagick's coders and the Linux/FreeBSD trees cover Unix and PC formats, not the paint-program formats of Atari, Commodore, Sinclair or Japanese PCs.",
+   "answers": [
+    {
+     "name": "Degas",
+     "aliases": [
+      "PI1",
+      "Degas Elite",
+      "PC1"
+     ]
+    },
+    {
+     "name": "NEOchrome",
+     "aliases": [
+      "NEO"
+     ]
+    },
+    {
+     "name": "Koala Painter",
+     "aliases": [
+      "Koala",
+      "KOA"
+     ]
+    },
+    {
+     "name": "Spectrum 512",
+     "aliases": [
+      "SPU",
+      "SPC"
+     ]
+    },
+    {
+     "name": "ZX Spectrum SCR",
+     "aliases": [
+      "SCR",
+      "Spectrum screen"
+     ]
+    },
+    {
+     "name": "Tiny Stuff",
+     "aliases": [
+      "TNY",
+      "Tiny"
+     ]
+    },
+    {
+     "name": "MAG",
+     "aliases": [
+      "MAKIchan Graphics",
+      "MAKI2"
+     ]
+    },
+    {
+     "name": "MAKI",
+     "aliases": [
+      "MAKIchan v1"
+     ]
+    },
+    {
+     "name": "Pi",
+     "aliases": [
+      "PI (PC-98)"
+     ]
+    },
+    {
+     "name": "RISC OS Sprite",
+     "aliases": [
+      "Acorn Sprite",
+      "Sprite file"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://recoil.sourceforge.net/formats.html",
+     "path": "",
+     "why": "RECOIL enumerates hundreds of retro platform picture formats"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/DROID_SignatureFile_V125.xml",
+     "path": "",
+     "why": "PRONOM format names include Atari/Amiga/C64 image formats"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/git/libmagic",
+     "path": "magic/Magdir/images",
+     "why": "file(1) magic lists many legacy picture formats"
+    }
+   ]
+  },
+  {
+   "kind": "digital camera raw formats",
+   "why": "ImageMagick reads raw files through one delegate coder (dng), so the per-vendor raw formats never appear as separate listings.",
+   "answers": [
+    {
+     "name": "CR2",
+     "aliases": [
+      "Canon Raw 2",
+      "Canon CR2"
+     ]
+    },
+    {
+     "name": "CR3",
+     "aliases": [
+      "Canon Raw 3"
+     ]
+    },
+    {
+     "name": "NEF",
+     "aliases": [
+      "Nikon Electronic Format",
+      "Nikon raw"
+     ]
+    },
+    {
+     "name": "ARW",
+     "aliases": [
+      "Sony Alpha Raw",
+      "Sony raw"
+     ]
+    },
+    {
+     "name": "ORF",
+     "aliases": [
+      "Olympus Raw Format"
+     ]
+    },
+    {
+     "name": "RAF",
+     "aliases": [
+      "Fujifilm raw"
+     ]
+    },
+    {
+     "name": "RW2",
+     "aliases": [
+      "Panasonic raw"
+     ]
+    },
+    {
+     "name": "PEF",
+     "aliases": [
+      "Pentax Electronic File"
+     ]
+    },
+    {
+     "name": "SRW",
+     "aliases": [
+      "Samsung raw"
+     ]
+    },
+    {
+     "name": "X3F",
+     "aliases": [
+      "Sigma raw",
+      "Foveon X3F"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Raw_image_format",
+     "path": "",
+     "why": "table of raw extensions by camera vendor"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/DROID_SignatureFile_V125.xml",
+     "path": "",
+     "why": "PRONOM has entries for vendor raw formats"
+    }
+   ]
+  },
+  {
+   "kind": "GPU texture and game-engine image formats",
+   "why": "General image tools and OS trees skip formats that belong to graphics APIs and game vendors.",
+   "answers": [
+    {
+     "name": "KTX",
+     "aliases": [
+      "Khronos Texture",
+      "KTX2"
+     ]
+    },
+    {
+     "name": "VTF",
+     "aliases": [
+      "Valve Texture Format"
+     ]
+    },
+    {
+     "name": "BLP",
+     "aliases": [
+      "Blizzard texture"
+     ]
+    },
+    {
+     "name": "PVR",
+     "aliases": [
+      "PowerVR texture",
+      "PVRTC"
+     ]
+    },
+    {
+     "name": "Basis Universal",
+     "aliases": [
+      "basis",
+      ".basis"
+     ]
+    },
+    {
+     "name": "ASTC",
+     "aliases": [
+      ".astc"
+     ]
+    },
+    {
+     "name": "XPR",
+     "aliases": [
+      "Xbox Packed Resource"
+     ]
+    },
+    {
+     "name": "WAL",
+     "aliases": [
+      "Quake 2 texture",
+      "WAL texture"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Graphics file formats",
+     "path": "",
+     "why": "includes texture formats as articles"
+    },
+    {
+     "kind": "local",
+     "ref": "src/quake2",
+     "path": "",
+     "why": "defines the WAL and PCX texture loaders"
+    }
+   ]
+  },
+  {
+   "kind": "scientific, medical and geospatial raster formats",
+   "why": "ImageMagick has FITS and DICOM, but domain formats live in GDAL and neuroimaging tools, and the GIS wiki category takes only vector formats.",
+   "answers": [
+    {
+     "name": "NIfTI",
+     "aliases": [
+      "NIfTI-1",
+      "nii"
+     ]
+    },
+    {
+     "name": "Analyze",
+     "aliases": [
+      "Analyze 7.5"
+     ]
+    },
+    {
+     "name": "NRRD",
+     "aliases": [
+      "Nearly Raw Raster Data"
+     ]
+    },
+    {
+     "name": "MINC",
+     "aliases": [
+      "Medical Image NetCDF"
+     ]
+    },
+    {
+     "name": "GeoTIFF",
+     "aliases": [
+      "Geo TIFF"
+     ]
+    },
+    {
+     "name": "ECW",
+     "aliases": [
+      "Enhanced Compression Wavelet"
+     ]
+    },
+    {
+     "name": "MrSID",
+     "aliases": [
+      "SID",
+      "Multiresolution Seamless Image Database"
+     ]
+    },
+    {
+     "name": "ERDAS IMAGINE",
+     "aliases": [
+      "IMG (ERDAS)",
+      "HFA"
+     ]
+    },
+    {
+     "name": "ENVI",
+     "aliases": [
+      "ENVI raster"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "OSGeo/gdal",
+     "path": "doc/source/drivers/raster",
+     "why": "one doc page per raster format driver"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:GIS raster file formats",
+     "path": "",
+     "why": "raster counterpart of the existing GIS vector category"
+    }
+   ]
+  },
+  {
+   "kind": "proprietary vector authoring formats",
+   "why": "ImageMagick is raster-centred and passes vectors to delegates, so native vector formats of drawing apps are not listed.",
+   "answers": [
+    {
+     "name": "Adobe Illustrator Artwork",
+     "aliases": [
+      "AI",
+      "Illustrator"
+     ]
+    },
+    {
+     "name": "CDR",
+     "aliases": [
+      "CorelDRAW"
+     ]
+    },
+    {
+     "name": "Xfig",
+     "aliases": [
+      "FIG"
+     ]
+    },
+    {
+     "name": "HPGL",
+     "aliases": [
+      "HP-GL",
+      "HP-GL/2"
+     ]
+    },
+    {
+     "name": "Xara",
+     "aliases": [
+      "XAR"
+     ]
+    },
+    {
+     "name": "VML",
+     "aliases": [
+      "Vector Markup Language"
+     ]
+    },
+    {
+     "name": "GEM metafile",
+     "aliases": [
+      "GEM",
+      ".gem"
+     ]
+    },
+    {
+     "name": "Micrografx Designer",
+     "aliases": [
+      "DRW"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Vector graphics",
+     "path": "",
+     "why": "category tree contains vector format articles"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/DROID_SignatureFile_V125.xml",
+     "path": "",
+     "why": "PRONOM lists CorelDRAW, Illustrator and other vector formats"
+    }
+   ]
+  },
+  {
+   "kind": "recent and experimental codec formats",
+   "why": "Newer formats often reach ImageMagick under another coder's name (AVIF via heic) or never reach it.",
+   "answers": [
+    {
+     "name": "AVIF",
+     "aliases": [
+      "AV1 Image File Format"
+     ]
+    },
+    {
+     "name": "BPG",
+     "aliases": [
+      "Better Portable Graphics"
+     ]
+    },
+    {
+     "name": "FLIF",
+     "aliases": [
+      "Free Lossless Image Format"
+     ]
+    },
+    {
+     "name": "JPEG XS",
+     "aliases": [
+      "JXS"
+     ]
+    },
+    {
+     "name": "JPEG XT",
+     "aliases": []
+    },
+    {
+     "name": "Ultra HDR",
+     "aliases": [
+      "UltraHDR",
+      "JPEG_R"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Graphics file formats",
+     "path": "",
+     "why": "has articles for new image codecs"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/git/libmagic",
+     "path": "magic/Magdir/images",
+     "why": "magic entries for AVIF, BPG and FLIF"
+    }
+   ]
+  }
+ ]
+}

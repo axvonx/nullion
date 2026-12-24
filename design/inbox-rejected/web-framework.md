@@ -9,3 +9,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-18
 
 - CGI.pm (suggested: heisenbug) — A Perl CGI module or library, not a web framework.
+
+## 2026-12-23
+
+- H2O mruby (suggested: leak) — mruby scripting handler inside the H2O web server; a server feature, not a framework.
+- rack-sequel (suggested: heisenbug) — TechEmpower benchmark variant combining Rack with Sequel ORM, not a framework itself.
+- rage-sequel (suggested: heisenbug) — TechEmpower benchmark variant of Rage with Sequel ORM, not a separate framework.

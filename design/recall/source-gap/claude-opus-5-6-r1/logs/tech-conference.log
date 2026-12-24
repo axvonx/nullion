@@ -1,0 +1,21 @@
+--- opus call, 31s, exit 0, prompt 11267 chars, stdout 9405 chars
+", "ref": "https://lwn.net/Calendar/", "path": "", "why": "community calendar of free-software events"},
+{"kind": "url", "ref": "https://www.freebsd.org/events/", "path": "", "why": "BSD conference listings"},
+{"kind": "url", "ref": "https://lwn.net/Archives/ConferenceByYear/", "path": "", "why": "conference coverage index by event"}
+]},
+{"kind": "Recent AI industry and practitioner events", "why": "The AI category and dblp are dominated by peer-reviewed venues and lag behind industry events launched in recent years.", "answers": [
+{"name": "AI Engineer World's Fair", "aliases": ["AI Engineer Summit", "AI Engineer"]},
+{"name": "OpenAI DevDay", "aliases": ["DevDay"]},
+{"name": "Data + AI Summit", "aliases": ["Databricks Data + AI Summit", "Spark Summit", "Spark + AI Summit"]},
+{"name": "Ai4", "aliases": ["Ai4 Conference"]},
+{"name": "World Artificial Intelligence Conference", "aliases": ["WAIC"]},
+{"name": "ODSC", "aliases": ["Open Data Science Conference"]},
+{"name": "PyTorch Conference", "aliases": ["PyTorch Conf"]},
+{"name": "The AI Summit", "aliases": ["AI Summit London", "AI Summit New York"]}
+], "sources": [
+{"kind": "github", "ref": "tech-conferences/conference-data", "path": "conferences", "why": "recent years include data and AI events"},
+{"kind": "url", "ref": "https://www.ai.engineer/", "path": "", "why": "AI Engineer event series"},
+{"kind": "url", "ref": "https://events.linuxfoundation.org/", "path": "", "why": "lists PyTorch Conference and other AI events"}
+]}
+]}
+stderr: usage: 7620 in, 4318 out

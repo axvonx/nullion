@@ -1,4 +1,36 @@
 {
+ "Adventure Shell": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called advsh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Akanga": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Android shell (mksh)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/KornShell",
+   "text": "Android's shell and utilities",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cicada": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called cicada shell",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Closh": [
   {
    "source": "https://wiki.archlinux.org/title/Command-line_shell",
@@ -65,6 +97,18 @@
    "text": "GSH",
    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "url:https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called generative shell",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Inferno shell": [
@@ -73,6 +117,12 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Janet Shell": [
@@ -81,6 +131,30 @@
    "text": "Janet Shell",
    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "KornShell (ksh)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/KornShell",
+   "text": "kornshell .com",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "KornShell 88 (ksh88)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/KornShell",
+   "text": "ksh88 man page",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "KornShell 93 (ksh93)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/KornShell",
+   "text": "github .com /ksh93 /ksh",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Marcel": [
@@ -173,6 +247,22 @@
    "when": "2026-12-07"
   }
  ],
+ "Qshell": [
+  {
+   "source": "https://en.wikipedia.org/wiki/KornShell",
+   "text": "Qshell",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SHCL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Shell Common Lisp",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Shell++": [
   {
    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
@@ -219,6 +309,14 @@
    "text": "Gradually Upgrading Shell to YSH",
    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Zoidberg": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called zoid",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Zrc": [
@@ -291,12 +389,54 @@
    "when": "2026-12-06"
   }
  ],
+ "ksh2020": [
+  {
+   "source": "github:ksh93/ksh README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/KornShell",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ksh 2020",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/KornShell",
+   "text": "ksh2020",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ksh86": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ksh-86",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "ksh93": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "lash": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called BusyBox lash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "mash (Inferno shell)": [
@@ -331,12 +471,42 @@
    "when": "2026-12-07"
   }
  ],
+ "tksh": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/KornShell",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Tk KornShell",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "toysh": [
   {
    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
    "text": "toysh",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "wksh": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Windowing Korn shell, Windowing KornShell",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "xs": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

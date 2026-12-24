@@ -29,3 +29,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - Latency (suggested: off-by-one) — A performance reading, which the subtitle turns away ("FPS or ping").
 - Response time (suggested: off-by-one) — A performance reading, which the subtitle turns away ("FPS or ping").
+
+## 2026-12-22
+
+- Memory usage (suggested: npe) — Generic runtime word, not a specifically named metric.
+- Misra and Bhavsar (suggested: heisenbug) — Author names cited on the MOOD page, not a metric.
+- includeProcessedEventEntries (suggested: heisenbug) — A web-vitals config option, not a metric.

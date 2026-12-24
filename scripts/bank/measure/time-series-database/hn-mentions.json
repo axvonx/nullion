@@ -1,7 +1,11 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "Amazon Managed Service for Prometheus": [
+   "amazon managed prometheus",
+   2
+  ],
   "Amazon Timestream": [
    "timestream",
    13
@@ -50,6 +54,10 @@
    "phd historian",
    2
   ],
+  "Peregreen": [
+   "peregreen",
+   2
+  ],
   "QuestDB": [
    "questdb",
    39
@@ -58,6 +66,10 @@
    "rrdtool",
    17
   ],
+  "RedisTimeSeries": [
+   "redistimeseries",
+   1
+  ],
   "SiriDB": [
    "siridb",
    1
@@ -65,6 +77,10 @@
   "TDengine": [
    "tdengine",
    4
+  ],
+  "TempoIQ": [
+   "tempoiq",
+   1
   ],
   "TimescaleDB": [
    "timescaledb",

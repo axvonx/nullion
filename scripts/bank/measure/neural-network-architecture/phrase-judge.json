@@ -3,5 +3,15 @@
   "title": "rwkv",
   "verdict": "own",
   "about": "RWKV, the RNN-transformer hybrid language model architecture"
+ },
+ "Sparse autoencoder": {
+  "title": "sparse autoencoders",
+  "verdict": "own",
+  "about": "interpretability technique: sparse autoencoders on LLM activations"
+ },
+ "DeBERTa": {
+  "title": "deberta",
+  "verdict": "own",
+  "about": "Microsoft's BERT variant language model"
  }
 }

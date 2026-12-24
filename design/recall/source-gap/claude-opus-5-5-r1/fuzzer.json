@@ -1,0 +1,396 @@
+{
+ "cid": "fuzzer",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Browser and JavaScript engine fuzzers",
+   "why": "FuzzBench only benchmarks general coverage-guided engines on C/C++ targets, and Pentoo's app-fuzz packages network and pentest tools, so the fuzzers that browser vendors and their researchers keep in their own repositories never appear.",
+   "answers": [
+    {
+     "name": "Fuzzilli",
+     "aliases": [
+      "fuzzilli"
+     ]
+    },
+    {
+     "name": "domato",
+     "aliases": [
+      "Domato"
+     ]
+    },
+    {
+     "name": "jsfunfuzz",
+     "aliases": [
+      "funfuzz"
+     ]
+    },
+    {
+     "name": "Dharma",
+     "aliases": [
+      "dharma"
+     ]
+    },
+    {
+     "name": "Grizzly",
+     "aliases": [
+      "grizzly"
+     ]
+    },
+    {
+     "name": "CodeAlchemist",
+     "aliases": []
+    },
+    {
+     "name": "DIE",
+     "aliases": [
+      "DIE fuzzer"
+     ]
+    },
+    {
+     "name": "FreeDom",
+     "aliases": []
+    },
+    {
+     "name": "cross_fuzz",
+     "aliases": [
+      "cross-fuzz"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "secfigo/Awesome-Fuzzing",
+     "path": "README.md",
+     "why": "lists tools including browser fuzzers"
+    },
+    {
+     "kind": "github",
+     "ref": "wcventure/FuzzingPaper",
+     "path": "README.md",
+     "why": "research fuzzers with tool names"
+    }
+   ]
+  },
+  {
+   "kind": "Compiler, shader and program generators",
+   "why": "The source trees were harvested for the word fuzz, and these generators sit outside those trees in standalone repositories that usually call themselves generators or smiths.",
+   "answers": [
+    {
+     "name": "YARPGen",
+     "aliases": [
+      "yarpgen"
+     ]
+    },
+    {
+     "name": "CLsmith",
+     "aliases": []
+    },
+    {
+     "name": "GraphicsFuzz",
+     "aliases": [
+      "glsl-fuzz"
+     ]
+    },
+    {
+     "name": "spirv-fuzz",
+     "aliases": []
+    },
+    {
+     "name": "wasm-smith",
+     "aliases": []
+    },
+    {
+     "name": "Verismith",
+     "aliases": []
+    },
+    {
+     "name": "RustSmith",
+     "aliases": []
+    },
+    {
+     "name": "Fuzz4All",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "wcventure/FuzzingPaper",
+     "path": "README.md",
+     "why": "compiler fuzzing papers with tools"
+    },
+    {
+     "kind": "github",
+     "ref": "secfigo/Awesome-Fuzzing",
+     "path": "README.md",
+     "why": "tool list"
+    }
+   ]
+  },
+  {
+   "kind": "Smart contract and blockchain fuzzers",
+   "why": "This medium is newer than the listed sources and is absent from both FuzzBench's C/C++ benchmarks and Pentoo's packages.",
+   "answers": [
+    {
+     "name": "Echidna",
+     "aliases": [
+      "echidna"
+     ]
+    },
+    {
+     "name": "Medusa",
+     "aliases": [
+      "medusa"
+     ]
+    },
+    {
+     "name": "ItyFuzz",
+     "aliases": [
+      "ityfuzz"
+     ]
+    },
+    {
+     "name": "ContractFuzzer",
+     "aliases": []
+    },
+    {
+     "name": "ConFuzzius",
+     "aliases": []
+    },
+    {
+     "name": "Harvey",
+     "aliases": []
+    },
+    {
+     "name": "ILF",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "wcventure/FuzzingPaper",
+     "path": "README.md",
+     "why": "has a smart contract fuzzing section"
+    },
+    {
+     "kind": "github",
+     "ref": "secfigo/Awesome-Fuzzing",
+     "path": "README.md",
+     "why": "tool list"
+    }
+   ]
+  },
+  {
+   "kind": "Commercial and proprietary fuzzers",
+   "why": "Repology and GitHub only list free software, so vendor products and closed tools have no package or directory entry.",
+   "answers": [
+    {
+     "name": "Defensics",
+     "aliases": [
+      "Codenomicon Defensics",
+      "Synopsys Defensics"
+     ]
+    },
+    {
+     "name": "beSTORM",
+     "aliases": []
+    },
+    {
+     "name": "Mayhem",
+     "aliases": [
+      "ForAllSecure Mayhem"
+     ]
+    },
+    {
+     "name": "CI Fuzz",
+     "aliases": [
+      "cifuzz"
+     ]
+    },
+    {
+     "name": "SDL MiniFuzz",
+     "aliases": [
+      "MiniFuzz"
+     ]
+    },
+    {
+     "name": "Peach Fuzzer Professional",
+     "aliases": [
+      "Peach Pro"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Fuzzing",
+     "path": "",
+     "why": "names commercial fuzzers"
+    },
+    {
+     "kind": "github",
+     "ref": "secfigo/Awesome-Fuzzing",
+     "path": "README.md",
+     "why": "includes commercial tools"
+    }
+   ]
+  },
+  {
+   "kind": "Windows and closed-binary fuzzers",
+   "why": "The local trees are Linux, BSD and toolchain sources, and Pentoo is a Linux distribution, so Windows and closed-binary instrumentation fuzzers fall outside them.",
+   "answers": [
+    {
+     "name": "WinAFL",
+     "aliases": [
+      "winafl"
+     ]
+    },
+    {
+     "name": "Jackalope",
+     "aliases": []
+    },
+    {
+     "name": "wtf",
+     "aliases": [
+      "what the fuzz"
+     ]
+    },
+    {
+     "name": "CERT BFF",
+     "aliases": [
+      "Basic Fuzzing Framework",
+      "BFF"
+     ]
+    },
+    {
+     "name": "CERT FOE",
+     "aliases": [
+      "Failure Observation Engine",
+      "FOE"
+     ]
+    },
+    {
+     "name": "COMRaider",
+     "aliases": []
+    },
+    {
+     "name": "AxMan",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "secfigo/Awesome-Fuzzing",
+     "path": "README.md",
+     "why": "lists Windows fuzzers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Fuzzing",
+     "path": "",
+     "why": "history and tools"
+    }
+   ]
+  },
+  {
+   "kind": "CPU, hardware and hypervisor fuzzers",
+   "why": "These are research artifacts on hardware or virtualization targets, outside FuzzBench's software benchmarks and outside distro packaging.",
+   "answers": [
+    {
+     "name": "Revizor",
+     "aliases": []
+    },
+    {
+     "name": "DifuzzRTL",
+     "aliases": []
+    },
+    {
+     "name": "TheHuzz",
+     "aliases": []
+    },
+    {
+     "name": "Transynther",
+     "aliases": []
+    },
+    {
+     "name": "Nyx",
+     "aliases": [
+      "Nyx-Net"
+     ]
+    },
+    {
+     "name": "HyperCube",
+     "aliases": [
+      "Hyper-Cube"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "wcventure/FuzzingPaper",
+     "path": "README.md",
+     "why": "hardware and hypervisor fuzzing sections"
+    }
+   ]
+  },
+  {
+   "kind": "Early historical fuzzers (1990s–2000s)",
+   "why": "These predate GitHub and current packaging, so few of them survive in FuzzBench or Pentoo.",
+   "answers": [
+    {
+     "name": "crashme",
+     "aliases": []
+    },
+    {
+     "name": "mangleme",
+     "aliases": []
+    },
+    {
+     "name": "ISIC",
+     "aliases": [
+      "IP Stack Integrity Checker"
+     ]
+    },
+    {
+     "name": "Bunny the Fuzzer",
+     "aliases": [
+      "bunny"
+     ]
+    },
+    {
+     "name": "Sharefuzz",
+     "aliases": []
+    },
+    {
+     "name": "SPIKE",
+     "aliases": [
+      "Spike"
+     ]
+    },
+    {
+     "name": "ref_fuzz",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Fuzzing",
+     "path": "",
+     "why": "history section"
+    },
+    {
+     "kind": "github",
+     "ref": "secfigo/Awesome-Fuzzing",
+     "path": "README.md",
+     "why": "older tools list"
+    }
+   ]
+  }
+ ]
+}

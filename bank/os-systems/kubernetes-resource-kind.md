@@ -9,9 +9,9 @@ id: kubernetes-resource-kind · domain: os-systems · status: approved
 ## Null pointer exception
 - DaemonSet | daemon-set-v1 | ds (auto)
 - ReplicaSet | replica-set-v1 | rs (auto)
-- StatefulSet | stateful-set-v1 | sts (auto)
+- StatefulSet | stateful-set-v1 | sts | PetSet (auto)
 - HorizontalPodAutoscaler | HPA | horizontal-pod-autoscaler-v2 (auto)
-- CronJob | cron-job-v1 | cj (auto)
+- CronJob | cron-job-v1 | cj | ScheduledJob (auto)
 - Node | node-v1 | no (auto)
 - PersistentVolumeClaim | PVC | persistent-volume-claim-v1 (auto)
 - PersistentVolume | persistent-volume-v1 | pv (auto)
@@ -31,13 +31,14 @@ id: kubernetes-resource-kind · domain: os-systems · status: approved
 ## Memory leak
 - IPAddress | ip-address-v1 (auto)
 - SelfSubjectAccessReview (auto)
-- SubjectAccessReview (auto)
+- SubjectAccessReview | SAR (auto)
 - TokenReview (auto)
 
 ## Race condition
 - CSIDriver | csi-driver-v1 (auto)
 - CertificateSigningRequest | CSR | certificate-signing-request-v1 (auto)
 - SelfSubjectReview (auto)
+- PodSecurityPolicy | PSP (auto)
 
 ## Heisenbug
 - MutatingAdmissionPolicyBinding | mutating-admission-policy-binding-v1 (auto)
@@ -89,7 +90,22 @@ id: kubernetes-resource-kind · domain: os-systems · status: approved
 - LocalSubjectAccessReview | Authorization Resources LocalSubjectAccessReview (auto)
 - SelfSubjectRulesReview (auto)
 - EvictionRequest (auto)
+- InitializerConfiguration (auto)
+- AuditSink (auto)
+- ClusterCIDR (auto)
+- PodSchedulingContext (auto)
+- ResourceClaimParameters (auto)
+- ResourceClassParameters (auto)
+- ThirdPartyResource | TPR (auto)
 
 ## Bit Flip
 - ComponentStatus | component-status-v1
   note: ComponentStatus (kubectl get cs) has been deprecated since v1.19 because its health checks assumed the scheduler and controller-manager were reachable on localhost insecure ports. Many healthy clusters therefore reported them as Unhealthy.
+
+## Inbox
+- ExternalAdmissionHookConfiguration (suggested: heisenbug)
+- NodeMetrics (suggested: leak)
+- PodMetrics (suggested: leak)
+- PodPreset (suggested: race)
+- PodScheduling (suggested: race)
+- ResourceClass (suggested: race)

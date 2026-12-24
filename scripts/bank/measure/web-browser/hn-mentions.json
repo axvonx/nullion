@@ -1,7 +1,35 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "AOL Explorer": [
+   "aol browser",
+   3
+  ],
+  "AOL Shield": [
+   "aol shield",
+   2
+  ],
+  "AVG Secure Browser": [
+   "avg browser",
+   1
+  ],
+  "AdBlock Browser": [
+   "adblock browser",
+   1
+  ],
+  "Agregore": [
+   "agregore",
+   1
+  ],
+  "Aloha Browser": [
+   "aloha browser",
+   1
+  ],
+  "Android Browser": [
+   "android browser",
+   45
+  ],
   "Arc": [
    "arc browser",
    94
@@ -10,9 +38,25 @@
    "avast secure browser",
    1
   ],
+  "Beam": [
+   "beam browser",
+   2
+  ],
   "Beonex Communicator": [
    "beonex",
    1
+  ],
+  "Biyubi": [
+   "biyubi",
+   6
+  ],
+  "BlackBerry Browser": [
+   "blackberry browser",
+   1
+  ],
+  "Bluefy": [
+   "bluefy",
+   2
   ],
   "Bolt": [
    "fulguris",
@@ -22,6 +66,22 @@
    "brave browser",
    296
   ],
+  "BriskBard": [
+   "briskbard",
+   2
+  ],
+  "BrowseHere": [
+   "browsehere",
+   2
+  ],
+  "BrowseX": [
+   "browsex",
+   1
+  ],
+  "BrowserOS": [
+   "browseros",
+   25
+  ],
   "Browsh": [
    "browsh",
    27
@@ -29,6 +89,10 @@
   "Ceno Browser": [
    "ceno browser",
    3
+  ],
+  "ChatGPT Atlas": [
+   "chatgpt atlas",
+   84
   ],
   "Classilla": [
    "classilla",
@@ -38,12 +102,68 @@
    "cliqz",
    12
   ],
+  "CloakBrowser": [
+   "cloakbrowser",
+   9
+  ],
+  "Comodo IceDragon": [
+   "icedragon",
+   1
+  ],
+  "CoolBrowser": [
+   "cool browser",
+   9
+  ],
+  "Core Browser": [
+   "core browser",
+   53
+  ],
+  "Crazy Browser": [
+   "crazy browser",
+   3
+  ],
+  "Cromite": [
+   "cromite",
+   29
+  ],
+  "Cyberfox": [
+   "cyberfox",
+   1
+  ],
+  "DR-WebSpyder": [
+   "webspyder",
+   1
+  ],
+  "Decentr": [
+   "decentr",
+   2
+  ],
+  "Deledao": [
+   "deledao",
+   1
+  ],
+  "Delta Browser": [
+   "delta browser",
+   1
+  ],
+  "DeskBrowse": [
+   "desk browse",
+   1
+  ],
+  "Deta Surf": [
+   "deta surf",
+   8
+  ],
   "Dillo": [
    "dillo",
    151
   ],
   "Dolphin": [
    "dolphin browser",
+   2
+  ],
+  "Donut Browser": [
+   "donut browser",
    2
   ],
   "Dooble": [
@@ -62,9 +182,17 @@
    "emacs web wowser",
    3
   ],
+  "Edbrowse": [
+   "edbrowse",
+   9
+  ],
   "EinkBro": [
    "einkbro",
    8
+  ],
+  "Elements Browser": [
+   "elements browser",
+   2
   ],
   "Emacs/W3": [
    "emacs/w3",
@@ -74,6 +202,10 @@
    "falkon",
    43
   ],
+  "Fellou": [
+   "fellou",
+   10
+  ],
   "Firefox": [
    "firefox",
    10280
@@ -82,9 +214,33 @@
    "firefox focus",
    104
   ],
+  "Firefox Lite": [
+   "firefox lite",
+   4
+  ],
+  "Firefox Reality": [
+   "firefox reality",
+   1
+  ],
+  "FixBrowser": [
+   "fixbrowser",
+   9
+  ],
+  "Flash Browser": [
+   "flash browser",
+   5
+  ],
   "Floorp": [
    "floorp",
    77
+  ],
+  "Flow": [
+   "flow browser",
+   3
+  ],
+  "Flow Browser": [
+   "flow browser",
+   3
   ],
   "GNOME Web": [
    "gnome web",
@@ -94,25 +250,77 @@
    "icecat",
    44
   ],
+  "GO Browser": [
+   "go browser",
+   3
+  ],
   "Galeon": [
    "galeon",
    4
+  ],
+  "Genspark AI Browser": [
+   "genspark browser",
+   1
+  ],
+  "Ghost Browser": [
+   "ghost browser",
+   2
+  ],
+  "Ghostery Browser": [
+   "ghostery browser",
+   1
   ],
   "Ghostzilla": [
    "ghostzilla",
    1
   ],
+  "Glide Browser": [
+   "glide browser",
+   6
+  ],
   "Google Chrome": [
    "google chrome",
    924
+  ],
+  "Guardian Browser": [
+   "guardian browser",
+   2
+  ],
+  "HONOR Browser": [
+   "honor browser",
+   3
+  ],
+  "Hola Browser": [
+   "hola browser",
+   1
+  ],
+  "Horse Browser": [
+   "horse browser",
+   3
+  ],
+  "HotJava": [
+   "hotjava",
+   10
+  ],
+  "Huawei Browser": [
+   "huawei browser",
+   1
   ],
   "IBM WebExplorer": [
    "webexplorer",
    2
   ],
+  "IceDragon": [
+   "icedragon",
+   1
+  ],
   "Iceweasel": [
    "iceweasel",
    42
+  ],
+  "Inspect Browser": [
+   "inspect browser",
+   2
   ],
   "Internet Explorer": [
    "internet explorer",
@@ -122,29 +330,93 @@
    "ie mobile",
    7
   ],
+  "Internet Explorer for Mac": [
+   "ie for mac",
+   3
+  ],
+  "Japan Browser": [
+   "japan browser",
+   1
+  ],
   "K-Meleon": [
    "k-meleon",
    8
+  ],
+  "Kids Browser": [
+   "kids browser",
+   1
+  ],
+  "Kindle Browser": [
+   "kindle browser",
+   13
+  ],
+  "Kindle Experimental Browser": [
+   "kindle experimental browser",
+   2
+  ],
+  "Kiwi Browser": [
+   "kiwi browser",
+   30
+  ],
+  "Konform Browser": [
+   "konform browser",
+   4
   ],
   "Konqueror": [
    "konqueror",
    87
   ],
+  "Kosmik": [
+   "kosmik",
+   1
+  ],
   "LibreWolf": [
    "librewolf",
    488
+  ],
+  "Light Browser": [
+   "light browser",
+   3
   ],
   "Line Mode Browser": [
    "line mode browser",
    6
   ],
+  "Luakit": [
+   "luakit",
+   10
+  ],
+  "MSN Explorer": [
+   "msn explorer",
+   4
+  ],
+  "MSN TV": [
+   "msn tv",
+   1
+  ],
   "Maxthon": [
    "maxthon",
    6
   ],
+  "Meta Quest Browser": [
+   "quest browser",
+   6
+  ],
+  "MicroB": [
+   "microb",
+   3
+  ],
   "Microsoft Edge": [
    "microsoft edge",
    278
+  ],
+  "Moozilla": [
+   "moozilla",
+   2
+  ],
+  "Mosaic-CK": [
+   "mosaic-ck",
+   1
   ],
   "Mozilla Application Suite": [
    "mozilla suite",
@@ -154,13 +426,33 @@
    "mullvad browser",
    77
   ],
+  "Mypal": [
+   "mypal",
+   1
+  ],
   "NCSA Mosaic": [
    "ncsa mosaic",
    40
   ],
+  "Naenara": [
+   "naenara",
+   2
+  ],
+  "NeoPlanet": [
+   "neoplanet",
+   4
+  ],
+  "NetCaptor": [
+   "netcaptor",
+   4
+  ],
   "NetFront": [
    "netfront",
    6
+  ],
+  "NetPositive": [
+   "netpositive",
+   3
   ],
   "NetSurf": [
    "netsurf",
@@ -174,17 +466,57 @@
    "netscape",
    925
   ],
+  "Nintendo DS Browser": [
+   "nintendo ds browser",
+   2
+  ],
+  "Nintendo DSi Browser": [
+   "dsi browser",
+   1
+  ],
   "Nokia Browser for Symbian": [
    "nokia browser",
+   1
+  ],
+  "Nokia Ovi Browser": [
+   "nokia browser",
+   1
+  ],
+  "Nokia Xpress": [
+   "nokia xpress",
+   2
+  ],
+  "Nook Browser": [
+   "nook browser",
+   4
+  ],
+  "ONE Browser": [
+   "one browser",
+   222
+  ],
+  "Odd Browser": [
+   "odd browser",
+   3
+  ],
+  "OhHai Browser": [
+   "ohhai",
    1
   ],
   "OmniWeb": [
    "omniweb",
    8
   ],
+  "Onion Browser": [
+   "onion browser",
+   3
+  ],
   "Opera": [
    "opera browser",
    39
+  ],
+  "Opera Air": [
+   "opera air",
+   4
   ],
   "Opera GX": [
    "opera gx",
@@ -198,6 +530,18 @@
    "opera mobile",
    9
   ],
+  "Opera Neon": [
+   "opera neon",
+   7
+  ],
+  "Oracle PowerBrowser": [
+   "powerbrowser",
+   1
+  ],
+  "Orion": [
+   "orion browser",
+   119
+  ],
   "Otter Browser": [
    "otter browser",
    5
@@ -206,13 +550,81 @@
    "palemoon",
    59
   ],
+  "PeerSky Browser": [
+   "peersky",
+   1
+  ],
+  "Perfect Browser": [
+   "perfect browser",
+   6
+  ],
+  "PlanetWeb": [
+   "planetweb",
+   4
+  ],
+  "Pocket Browser": [
+   "pocket browser",
+   1
+  ],
+  "Pola Browser": [
+   "pola browser",
+   1
+  ],
+  "Polypane": [
+   "polypane",
+   23
+  ],
+  "PowerBrowser": [
+   "powerbrowser",
+   1
+  ],
+  "PowerFox Browser": [
+   "powerfox",
+   7
+  ],
+  "Pulse Browser": [
+   "pulse browser",
+   2
+  ],
   "QtWeb": [
    "qtweb",
+   1
+  ],
+  "Quetta Browser": [
+   "quetta browser",
+   2
+  ],
+  "Quiche Browser": [
+   "quiche browser",
+   4
+  ],
+  "Rekonq": [
+   "rekonq",
+   2
+  ],
+  "Reqwireless WebViewer": [
+   "reqwireless",
+   1
+  ],
+  "Responsively App": [
+   "responsively app",
+   1
+  ],
+  "RockMelt": [
+   "rockmelt",
    1
   ],
   "Safari": [
    "apple safari",
    40
+  ],
+  "Safe Exam Browser": [
+   "safe exam browser",
+   2
+  ],
+  "Sailfish Browser": [
+   "sailfish browser",
+   4
   ],
   "Samsung Browser": [
    "samsung internet",
@@ -222,9 +634,57 @@
    "seamonkey",
    57
   ],
+  "SigmaOS": [
+   "sigmaos",
+   5
+  ],
+  "SiteKiosk": [
+   "sitekiosk",
+   2
+  ],
+  "Sizzy": [
+   "sizzy",
+   5
+  ],
+  "SlimBrowser": [
+   "slimbrowser",
+   2
+  ],
+  "Social Browser": [
+   "social browser",
+   5
+  ],
   "Spyglass Mosaic": [
    "spyglass mosaic",
    6
+  ],
+  "Supermium": [
+   "supermium",
+   15
+  ],
+  "Swiftfox": [
+   "swiftfox",
+   1
+  ],
+  "Tao Browser": [
+   "tao browser",
+   1
+  ],
+  "TenFourFox": [
+   "tenfourfox",
+   13
+  ],
+  "Tesla Browser": [
+   "tesla browser",
+   2
+  ],
+  "The Classic Browser": [
+   "the classic browser",
+   1
+  ],
+  "Tizen Browser": [
+   "tizen browser",
+   1
   ],
   "Tor Browser": [
    "tor browser",
@@ -234,6 +694,14 @@
    "uc browser",
    2
   ],
+  "UR Browser": [
+   "ur browser",
+   3
+  ],
+  "Undetectable Browser": [
+   "undetectable browser",
+   5
+  ],
   "Ungoogled Chromium": [
    "ungoogled-chromium",
    145
@@ -241,6 +709,14 @@
   "Uzbl": [
    "uzbl",
    5
+  ],
+  "VMS Mosaic": [
+   "vms mosaic",
+   1
+  ],
+  "Via Browser": [
+   "via browser",
+   164
   ],
   "Vimb": [
    "vimb",
@@ -250,6 +726,10 @@
    "violawww",
    4
   ],
+  "Visurf": [
+   "visurf",
+   1
+  ],
   "Vivaldi": [
    "vivaldi",
    541
@@ -258,9 +738,33 @@
    "waterfox",
    285
   ],
+  "Wave Browser": [
+   "wave browser",
+   3
+  ],
+  "Wavebox": [
+   "wavebox",
+   1
+  ],
+  "WeTab": [
+   "wetab",
+   1
+  ],
+  "WebPositive": [
+   "webpositive",
+   2
+  ],
+  "Wii Internet Channel": [
+   "wii internet channel",
+   1
+  ],
   "WorldWideWeb": [
    "worldwideweb",
    28
+  ],
+  "XB Browser": [
+   "xb browser",
+   1
   ],
   "Yandex Browser": [
    "yandex browser",

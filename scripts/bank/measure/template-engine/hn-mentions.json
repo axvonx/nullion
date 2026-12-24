@@ -1,13 +1,21 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "Askama": [
    "askama",
    23
   ],
+  "CTPP": [
+   "ctpp",
+   1
+  ],
   "Cheetah": [
    "cheetahtemplate",
+   1
+  ],
+  "ClearSilver": [
+   "clearsilver",
    1
   ],
   "Closure Templates": [
@@ -17,6 +25,10 @@
   "Django templates": [
    "django templates",
    35
+  ],
+  "Djula": [
+   "djula",
+   2
   ],
   "EEx": [
    "embedded elixir",
@@ -46,6 +58,14 @@
    "go templates",
    55
   ],
+  "HEEx": [
+   "heex",
+   15
+  ],
+  "HTML::Mason": [
+   "html::mason",
+   3
+  ],
   "HTML::Template": [
    "html::template",
    102
@@ -57,6 +77,10 @@
   "Handlebars": [
    "handlebars",
    213
+  ],
+  "JStachio": [
+   "jstachio",
+   1
   ],
   "JTE": [
    "java template engine",
@@ -70,12 +94,20 @@
    "jinja2",
    107
   ],
+  "JsRender": [
+   "jsviews",
+   5
+  ],
   "Liquid": [
    "shopify liquid",
    18
   ],
   "Lustache": [
    "lustache",
+   1
+  ],
+  "Markaby": [
+   "markaby",
    1
   ],
   "MiniJinja": [
@@ -94,6 +126,14 @@
    "razor syntax",
    6
   ],
+  "Scalate": [
+   "scalate",
+   1
+  ],
+  "Scriban": [
+   "scriban",
+   3
+  ],
   "Squirrelly": [
    "squirrelly",
    16
@@ -105,6 +145,14 @@
   "Thymeleaf": [
    "thymeleaf",
    18
+  ],
+  "Underscore.js templates": [
+   "underscore templates",
+   1
+  ],
+  "art-template": [
+   "art-template",
+   1
   ],
   "eRuby": [
    "embedded ruby",

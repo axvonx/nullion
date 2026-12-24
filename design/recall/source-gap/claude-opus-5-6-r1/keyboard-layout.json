@@ -1,0 +1,626 @@
+{
+ "cid": "keyboard-layout",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Modern community-optimised English layouts (about 2019 onward)",
+   "why": "They are published in personal GitHub repos and analyser tools, and most are too new or not notable enough for a Wikipedia article or a kernel keymap.",
+   "answers": [
+    {
+     "name": "Graphite",
+     "aliases": [
+      "Graphite layout"
+     ]
+    },
+    {
+     "name": "Gallium",
+     "aliases": [
+      "Gallium layout"
+     ]
+    },
+    {
+     "name": "Canary",
+     "aliases": [
+      "Canary layout"
+     ]
+    },
+    {
+     "name": "Sturdy",
+     "aliases": [
+      "Sturdy layout"
+     ]
+    },
+    {
+     "name": "Semimak",
+     "aliases": [
+      "Semimak JQ"
+     ]
+    },
+    {
+     "name": "Engram",
+     "aliases": [
+      "Engram layout"
+     ]
+    },
+    {
+     "name": "Hands Down",
+     "aliases": [
+      "Hands Down Neu",
+      "Hands Down layout"
+     ]
+    },
+    {
+     "name": "APTv3",
+     "aliases": [
+      "APT",
+      "APT v3"
+     ]
+    },
+    {
+     "name": "Recurva",
+     "aliases": [
+      "Recurva layout"
+     ]
+    },
+    {
+     "name": "Nerps",
+     "aliases": [
+      "Nerps layout"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "monkeytypegame/monkeytype",
+     "path": "frontend/static/layouts",
+     "why": "one file per layout, hundreds listed"
+    },
+    {
+     "kind": "github",
+     "ref": "semilin/genkey",
+     "path": "layouts",
+     "why": "analyser's bundled layout files"
+    },
+    {
+     "kind": "github",
+     "ref": "o-x-e-y/oxeylyzer",
+     "path": "static",
+     "why": "analyser's bundled layouts"
+    }
+   ]
+  },
+  {
+   "kind": "Non-Latin national and script layouts",
+   "why": "The Latin-script category excludes them, and the console keymaps in the kernel and FreeBSD trees barely cover complex scripts.",
+   "answers": [
+    {
+     "name": "Kedmanee",
+     "aliases": [
+      "Thai Kedmanee",
+      "Ketmanee"
+     ]
+    },
+    {
+     "name": "Pattachote",
+     "aliases": [
+      "Thai Pattachote",
+      "Pattajoti"
+     ]
+    },
+    {
+     "name": "Tamil 99",
+     "aliases": [
+      "Tamil99"
+     ]
+    },
+    {
+     "name": "Wijesekara",
+     "aliases": [
+      "Wijesekera",
+      "Sinhala Wijesekara"
+     ]
+    },
+    {
+     "name": "Probhat",
+     "aliases": [
+      "Bengali Probhat"
+     ]
+    },
+    {
+     "name": "Bijoy",
+     "aliases": [
+      "Bijoy keyboard",
+      "Bangla Bijoy"
+     ]
+    },
+    {
+     "name": "Khmer NiDA",
+     "aliases": [
+      "NiDA"
+     ]
+    },
+    {
+     "name": "Arabic 101",
+     "aliases": [
+      "Arabic (101)"
+     ]
+    },
+    {
+     "name": "SI-1452",
+     "aliases": [
+      "SI 1452",
+      "Hebrew standard layout"
+     ]
+    },
+    {
+     "name": "Bulgarian phonetic",
+     "aliases": [
+      "Bulgarian traditional phonetic"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/globalization/windows-keyboard-layouts",
+     "path": "",
+     "why": "lists Windows layouts for many scripts"
+    },
+    {
+     "kind": "url",
+     "ref": "https://gitlab.freedesktop.org/xkeyboard-config/xkeyboard-config/-/raw/master/rules/base.xml",
+     "path": "",
+     "why": "descriptive names of X11 layouts and variants"
+    }
+   ]
+  },
+  {
+   "kind": "Japanese kana and romaji arrangements",
+   "why": "They are documented mainly in Japanese, while the sources are English Wikipedia categories and Western console keymaps.",
+   "answers": [
+    {
+     "name": "Thumb-shift",
+     "aliases": [
+      "Oyayubi shift",
+      "親指シフト"
+     ]
+    },
+    {
+     "name": "NICOLA",
+     "aliases": [
+      "NICOLA layout",
+      "NICOLA配列"
+     ]
+    },
+    {
+     "name": "Tsuki layout",
+     "aliases": [
+      "Tsuki",
+      "月配列"
+     ]
+    },
+    {
+     "name": "Shingeta",
+     "aliases": [
+      "Shin-geta",
+      "新下駄配列"
+     ]
+    },
+    {
+     "name": "Asuka layout",
+     "aliases": [
+      "Asuka",
+      "飛鳥配列"
+     ]
+    },
+    {
+     "name": "Naginata-style",
+     "aliases": [
+      "Naginata",
+      "Naginata-shiki",
+      "薙刀式"
+     ]
+    },
+    {
+     "name": "TRON layout",
+     "aliases": [
+      "TRON kana layout",
+      "TRON配列"
+     ]
+    },
+    {
+     "name": "Onishi layout",
+     "aliases": [
+      "Onishi",
+      "Ōnishi",
+      "大西配列"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ja.wikipedia.org/wiki/Category:キー配列",
+     "path": "",
+     "why": "Japanese category of key arrangements"
+    },
+    {
+     "kind": "url",
+     "ref": "https://ja.wikipedia.org/wiki/キー配列",
+     "path": "",
+     "why": "overview article naming kana and Latin layouts"
+    }
+   ]
+  },
+  {
+   "kind": "Older hobbyist and algorithm-designed English layouts",
+   "why": "They live on personal sites and in layout comparison pages from the 2000s and 2010s, with at most a passing mention in Wikipedia.",
+   "answers": [
+    {
+     "name": "Norman",
+     "aliases": [
+      "Norman layout"
+     ]
+    },
+    {
+     "name": "Arensito",
+     "aliases": [
+      "Arensito layout"
+     ]
+    },
+    {
+     "name": "Capewell",
+     "aliases": [
+      "Capewell layout"
+     ]
+    },
+    {
+     "name": "Asset",
+     "aliases": [
+      "Asset layout"
+     ]
+    },
+    {
+     "name": "QGMLWY",
+     "aliases": [
+      "Carpalx",
+      "Carpalx QGMLWY"
+     ]
+    },
+    {
+     "name": "MTGAP",
+     "aliases": [
+      "MTGAP layout"
+     ]
+    },
+    {
+     "name": "Minimak",
+     "aliases": [
+      "Minimak layout"
+     ]
+    },
+    {
+     "name": "QWPR",
+     "aliases": [
+      "qwpr layout"
+     ]
+    },
+    {
+     "name": "Halmak",
+     "aliases": [
+      "Halmak layout"
+     ]
+    },
+    {
+     "name": "BEAKL",
+     "aliases": [
+      "BEAKL 15"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "http://mkweb.bcgsc.ca/carpalx/?popular_alternatives",
+     "path": "",
+     "why": "compares alternative layouts"
+    },
+    {
+     "kind": "github",
+     "ref": "monkeytypegame/monkeytype",
+     "path": "frontend/static/layouts",
+     "why": "includes older alternatives too"
+    }
+   ]
+  },
+  {
+   "kind": "Ergonomic layouts for languages other than English",
+   "why": "They come from small national communities with their own sites, so English Wikipedia categories hold only the best known, such as BÉPO and Neo.",
+   "answers": [
+    {
+     "name": "Bone",
+     "aliases": [
+      "Bone layout"
+     ]
+    },
+    {
+     "name": "AdNW",
+     "aliases": [
+      "Aus der Neo-Welt"
+     ]
+    },
+    {
+     "name": "KOY",
+     "aliases": [
+      "KOY layout"
+     ]
+    },
+    {
+     "name": "Ergo-L",
+     "aliases": [
+      "Ergol",
+      "Ergo‑L"
+     ]
+    },
+    {
+     "name": "Optimot",
+     "aliases": [
+      "Optimot layout"
+     ]
+    },
+    {
+     "name": "Qwerty-Lafayette",
+     "aliases": [
+      "Lafayette"
+     ]
+    },
+    {
+     "name": "Svorak",
+     "aliases": [
+      "Swedish Dvorak"
+     ]
+    },
+    {
+     "name": "Turkish F",
+     "aliases": [
+      "F-keyboard",
+      "Turkish F-keyboard"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://gitlab.freedesktop.org/xkeyboard-config/xkeyboard-config/-/raw/master/rules/base.xml",
+     "path": "",
+     "why": "lists German, French, Swedish and Turkish variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://neo-layout.org/Layouts/",
+     "path": "",
+     "why": "Neo family and related German layouts"
+    },
+    {
+     "kind": "github",
+     "ref": "monkeytypegame/monkeytype",
+     "path": "frontend/static/layouts",
+     "why": "includes many non-English layouts"
+    }
+   ]
+  },
+  {
+   "kind": "Hangul and Bopomofo layout variants",
+   "why": "Input-method libraries define them, and Wikipedia covers them inside broader articles instead of giving each its own category entry.",
+   "answers": [
+    {
+     "name": "Sebeolsik 390",
+     "aliases": [
+      "3-set 390",
+      "세벌식 390"
+     ]
+    },
+    {
+     "name": "Sebeolsik Final",
+     "aliases": [
+      "3-set Final",
+      "Sebeolsik 391",
+      "세벌식 최종"
+     ]
+    },
+    {
+     "name": "Sebeolsik Noshift",
+     "aliases": [
+      "3-set Noshift",
+      "세벌식 순아래"
+     ]
+    },
+    {
+     "name": "Ahnmatae",
+     "aliases": [
+      "Ahn Matae",
+      "안마태"
+     ]
+    },
+    {
+     "name": "Dachen",
+     "aliases": [
+      "Daqian",
+      "Standard Zhuyin layout",
+      "大千"
+     ]
+    },
+    {
+     "name": "Hsu",
+     "aliases": [
+      "Hsu's layout",
+      "許氏"
+     ]
+    },
+    {
+     "name": "ETen",
+     "aliases": [
+      "Eten 41",
+      "倚天"
+     ]
+    },
+    {
+     "name": "Gin-Yieh",
+     "aliases": [
+      "Ginyieh",
+      "精業"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "libhangul/libhangul",
+     "path": "data/keyboards",
+     "why": "Hangul keyboard definitions"
+    },
+    {
+     "kind": "github",
+     "ref": "chewing/libchewing",
+     "path": "src",
+     "why": "names the supported Bopomofo layouts"
+    }
+   ]
+  },
+  {
+   "kind": "Touchscreen, stylus and one-handed layouts",
+   "why": "They come from HCI papers and mobile apps, not from the desktop and console keymaps the source trees contain.",
+   "answers": [
+    {
+     "name": "FITALY",
+     "aliases": [
+      "Fitaly keyboard"
+     ]
+    },
+    {
+     "name": "OPTI",
+     "aliases": [
+      "OPTI layout"
+     ]
+    },
+    {
+     "name": "ATOMIK",
+     "aliases": [
+      "ATOMIK layout"
+     ]
+    },
+    {
+     "name": "Metropolis",
+     "aliases": [
+      "Metropolis keyboard"
+     ]
+    },
+    {
+     "name": "KALQ",
+     "aliases": [
+      "KALQ keyboard"
+     ]
+    },
+    {
+     "name": "MessagEase",
+     "aliases": [
+      "MessagEase layout"
+     ]
+    },
+    {
+     "name": "Half-QWERTY",
+     "aliases": [
+      "Half QWERTY"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Keyboard_layout",
+     "path": "",
+     "why": "overview article covering less common layouts"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.yorku.ca/mack/hci3.html",
+     "path": "",
+     "why": "MacKenzie and Soukoreff survey of mobile text entry"
+    }
+   ]
+  },
+  {
+   "kind": "Multilingual and vendor-named Latin variants",
+   "why": "Operating system vendors name these in their settings lists, while kernel keymaps use short file codes and Wikipedia folds them into the QWERTY article.",
+   "answers": [
+    {
+     "name": "US International",
+     "aliases": [
+      "US-International",
+      "United States-International"
+     ]
+    },
+    {
+     "name": "EurKEY",
+     "aliases": [
+      "EurKey"
+     ]
+    },
+    {
+     "name": "Canadian Multilingual Standard",
+     "aliases": [
+      "Canadian Multilingual",
+      "CSA keyboard"
+     ]
+    },
+    {
+     "name": "United Kingdom Extended",
+     "aliases": [
+      "UK Extended"
+     ]
+    },
+    {
+     "name": "Polish Programmers",
+     "aliases": [
+      "Polish (Programmers)"
+     ]
+    },
+    {
+     "name": "ABC Extended",
+     "aliases": [
+      "US Extended"
+     ]
+    },
+    {
+     "name": "Brazilian ABNT2",
+     "aliases": [
+      "ABNT2",
+      "Portuguese (Brazil ABNT2)"
+     ]
+    },
+    {
+     "name": "Programmer Dvorak",
+     "aliases": [
+      "Dvorak Programmer"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/windows-language-pack-default-values",
+     "path": "",
+     "why": "table of Windows keyboard layout names"
+    },
+    {
+     "kind": "url",
+     "ref": "https://gitlab.freedesktop.org/xkeyboard-config/xkeyboard-config/-/raw/master/rules/base.xml",
+     "path": "",
+     "why": "names EurKEY, international and programmer variants"
+    }
+   ]
+  }
+ ]
+}

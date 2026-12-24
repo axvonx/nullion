@@ -1,4 +1,77 @@
 {
+ "AGC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Radeon Rays (Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:05 UTC",
+   "why": "Sony's PS5 Advanced Graphics Command API (AGC), real console GPU API."
+  }
+ ],
+ "ANARI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Radeon Rays (Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:05 UTC",
+   "why": "Khronos ANARI, real rendering API for scientific visualization."
+  }
+ ],
+ "ATI 3D CIF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Radeon Rays (Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:05 UTC",
+   "why": "ATI 3D CIF, real ATI 3D graphics API (ATI3DCIF)."
+  }
+ ],
+ "ATI CIF": [
+  {
+   "of": "ATI 3D CIF",
+   "outcome": "left: alias of 'ATI 3D CIF', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Radeon Rays (Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:05 UTC",
+   "why": "ATI CIF is the same ATI C Interface 3D API."
+  }
+ ],
+ "BrookGPU": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Radeon Rays (Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:05 UTC",
+   "why": "BrookGPU, Stanford GPGPU streaming language/API."
+  }
+ ],
+ "Computer Graphics Interface": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Radeon Rays (Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:05 UTC",
+   "why": "Computer Graphics Interface, ISO graphics device API; real."
+  }
+ ],
+ "Dawn": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Radeon Rays (Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:05 UTC",
+   "why": "Google Dawn, WebGPU native implementation and API."
+  }
+ ],
+ "Diligent Engine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Radeon Rays (Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:05 UTC",
+   "why": "Diligent Engine, cross-platform graphics abstraction API."
+  }
+ ],
  "Direct Graphics Access": [
   {
    "first_why": "DGA is an X11 extension for direct framebuffer access; borderline graphics API.",
@@ -9,6 +82,250 @@
    "verdict": "accept",
    "when": "2026-12-18 01:29 UTC",
    "why": "X11 extension API for direct graphics framebuffer access, like DirectDraw."
+  },
+  {
+   "first_why": "DGA is an X11 extension for direct framebuffer access; borderline graphics API.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Radeon Rays (Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:05 UTC",
+   "why": "X11 extension API for direct graphics framebuffer access, like DirectDraw."
+  }
+ ],
+ "GDI+": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Radeon Rays (Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:05 UTC",
+   "why": "GDI+ is Windows 2D graphics API; fits like Direct2D."
+  }
+ ],
+ "GKS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Radeon Rays (Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:05 UTC",
+   "why": "Graphical Kernel System, ISO standard graphics API."
+  }
+ ],
+ "GKS-3D": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Radeon Rays (Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:05 UTC",
+   "why": "GKS-3D, ISO 3D extension of GKS; distinct standard."
+  }
+ ],
+ "HIP RT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Radeon Rays (Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:05 UTC",
+   "why": "AMD HIP RT, ray tracing API for GPU compute."
+  }
+ ],
+ "IGL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Radeon Rays (Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:05 UTC",
+   "why": "Meta's Intermediate Graphics Library, cross-API rendering abstraction."
+  }
+ ],
+ "Intel 3DR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Radeon Rays (Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:05 UTC",
+   "why": "Intel 3DR, real 1990s 3D rendering API."
+  }
+ ],
+ "Kamaros": [
+  {
+   "first_why": "Khronos-listed, but I can't confirm it is a GPU rendering or compute API.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Radeon Rays (Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:05 UTC",
+   "why": "Khronos camera-control API effort, not graphics rendering or compute"
+  }
+ ],
+ "LLGL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Radeon Rays (Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:05 UTC",
+   "why": "LLGL, low level graphics abstraction library."
+  }
+ ],
+ "Level Zero": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Radeon Rays (Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:05 UTC",
+   "why": "oneAPI Level Zero, low-level GPU compute API."
+  }
+ ],
+ "Mascot Capsule": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Radeon Rays (Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:05 UTC",
+   "why": "Mascot Capsule, mobile 3D graphics API."
+  }
+ ],
+ "MoltenVK": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Radeon Rays (Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:05 UTC",
+   "why": "MoltenVK, Vulkan implementation layer over Metal; named API."
+  }
+ ],
+ "NVRHI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Radeon Rays (Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:05 UTC",
+   "why": "NVRHI, NVIDIA rendering hardware interface abstraction."
+  }
+ ],
+ "NanoVG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Radeon Rays (Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:05 UTC",
+   "why": "NanoVG, 2D vector drawing library over OpenGL; like Skia."
+  }
+ ],
+ "OpenML": [
+  {
+   "first_why": "Khronos media API for audio and video; GPU rendering or compute role doubtful.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Radeon Rays (Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:05 UTC",
+   "why": "Khronos digital media capture/playback API, not GPU rendering"
+  }
+ ],
+ "OpenRT": [
+  {
+   "first_why": "OpenRT real-time ray tracing API; GPU use unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Radeon Rays (Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:05 UTC",
+   "why": "OpenGL-like real-time ray tracing rendering API; rendering libraries in scope like Cairo"
+  }
+ ],
+ "OpenVX": [
+  {
+   "first_why": "Vision acceleration compute graph API; borderline for GPU compute commands.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Radeon Rays (Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:05 UTC",
+   "why": "Computer vision acceleration API, not a graphics API"
+  }
+ ],
+ "OpenXR": [
+  {
+   "first_why": "XR runtime API layered over graphics APIs; not clearly a GPU command interface.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Radeon Rays (Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:05 UTC",
+   "why": "XR device/runtime API; rendering goes through other graphics APIs"
+  }
+ ],
+ "PEX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Radeon Rays (Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:05 UTC",
+   "why": "PEX, PHIGS Extension to X, 3D graphics API."
+  }
+ ],
+ "Pathfinder": [
+  {
+   "first_why": "Pathfinder is a GPU vector rasterizer; API status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Radeon Rays (Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:05 UTC",
+   "why": "Mozilla's GPU vector graphics library with canvas-like API, like Skia"
+  }
+ ],
+ "PowerVR SGL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Radeon Rays (Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:05 UTC",
+   "why": "PowerVR SGL, real API for PowerVR GPUs."
+  }
+ ],
+ "QuickDraw": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Radeon Rays (Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:05 UTC",
+   "why": "Apple QuickDraw, classic Mac graphics API."
+  }
+ ],
+ "QuickDraw 3D RAVE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Radeon Rays (Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:05 UTC",
+   "why": "QuickDraw 3D RAVE, Apple 3D acceleration API."
+  }
+ ],
+ "Radeon Rays": [
+  {
+   "outcome": "left: the precision guard flagged it (Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Radeon Rays (Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:05 UTC",
+   "why": "Radeon Rays, AMD GPU ray tracing library/API."
+  }
+ ],
+ "Redline": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Radeon Rays (Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:05 UTC",
+   "why": "Rendition Redline, real low-level 3D API."
   }
  ],
  "Renesis Player": [
@@ -21,6 +338,55 @@
    "verdict": "reject",
    "when": "2026-12-18 01:29 UTC",
    "why": "Freeware SVG player application, not a programming interface for rendering."
+  }
+ ],
+ "SYCL SC": [
+  {
+   "first_why": "Safety-critical SYCL compute variant; may be alias of SYCL or separate.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "SYCL",
+   "outcome": "aliased to SYCL",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Radeon Rays (Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:05 UTC",
+   "why": "Safety-critical variant of SYCL"
+  }
+ ],
+ "Speedy3D": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Radeon Rays (Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:05 UTC",
+   "why": "Speedy3D, Rendition 3D API."
+  }
+ ],
+ "Starbase": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Radeon Rays (Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:05 UTC",
+   "why": "HP Starbase, HP graphics API."
+  }
+ ],
+ "The Forge": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Radeon Rays (Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:05 UTC",
+   "why": "The Forge, cross-platform rendering framework over graphics APIs."
+  }
+ ],
+ "ThorVG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Radeon Rays (Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:05 UTC",
+   "why": "ThorVG, vector graphics library with GPU backends; like Cairo."
   }
  ],
  "VDPAU": [
@@ -47,6 +413,52 @@
    "why": "Listed 3D graphics library with a rendering API; fits the Cairo library precedent."
   }
  ],
+ "Veldrid": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Radeon Rays (Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:05 UTC",
+   "why": "Veldrid, .NET low-level graphics library."
+  }
+ ],
+ "Vello": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Radeon Rays (Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:05 UTC",
+   "why": "Vello, GPU compute 2D renderer library."
+  }
+ ],
+ "Vulkan Ray Tracing": [
+  {
+   "of": "Vulkan",
+   "outcome": "aliased to Vulkan",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Radeon Rays (Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:05 UTC",
+   "why": "Vulkan extension, not separate API."
+  }
+ ],
+ "Vulkan SC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Radeon Rays (Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:05 UTC",
+   "why": "Vulkan SC, Khronos safety-critical API, distinct standard."
+  }
+ ],
+ "Win2D": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Radeon Rays (Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:05 UTC",
+   "why": "Win2D, Windows Runtime 2D graphics API over Direct2D."
+  }
+ ],
  "X11": [
   {
    "outcome": "rejected",
@@ -54,6 +466,54 @@
    "verdict": "reject",
    "when": "2026-12-18 01:29 UTC",
    "why": "X11 is a windowing system protocol, not a GPU rendering API."
+  }
+ ],
+ "XGL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Radeon Rays (Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:05 UTC",
+   "why": "Sun XGL, Solaris graphics API."
+  }
+ ],
+ "XNA Framework": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Radeon Rays (Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:05 UTC",
+   "why": "Microsoft XNA Framework, game API over Direct3D."
+  }
+ ],
+ "Zink": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Radeon Rays (Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:05 UTC",
+   "why": "Zink, Mesa OpenGL-on-Vulkan driver; named graphics implementation."
+  }
+ ],
+ "gsKit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Radeon Rays (Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:05 UTC",
+   "why": "Real PS2 homebrew library for issuing Graphics Synthesizer drawing commands; console-specific."
+  }
+ ],
+ "libultra": [
+  {
+   "first_why": "N64 SDK library covering OS and graphics (GBI); broader than a graphics API.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Radeon Rays (Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:05 UTC",
+   "why": "N64 SDK library; its GBI display-list calls are the console's graphics API"
   }
  ]
 }

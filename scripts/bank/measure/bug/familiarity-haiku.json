@@ -136,5 +136,44 @@
  },
  "Storage violation": {
   "score": 2.0
+ },
+ "Dangling else": {
+  "score": 2.0
+ },
+ "Infinite recursion": {
+  "score": 5.0
+ },
+ "Signed integer overflow": {
+  "score": 3.0
+ },
+ "Runtime error": {
+  "score": 4.0
+ },
+ "Stack underflow": {
+  "score": 2.0
+ },
+ "Integer truncation": {
+  "score": 2.0
+ },
+ "Invalid free": {
+  "score": 2.0
+ },
+ "Unreachable code": {
+  "score": 2.0
+ },
+ "Lost update": {
+  "score": 2.0
+ },
+ "Starvation": {
+  "score": 2.0
+ },
+ "use-after-return": {
+  "score": 1.0
+ },
+ "Year 2100 problem": {
+  "score": 1.0
+ },
+ "Sleeping in atomic context": {
+  "score": 0.0
  }
 }

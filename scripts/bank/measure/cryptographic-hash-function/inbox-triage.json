@@ -1,4 +1,216 @@
 {
+ "ARIRANG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "ARIRANG is a Korean SHA-3 competition candidate hash with a published design."
+  }
+ ],
+ "AURORA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "AURORA is a SHA-3 competition submission (Sony/Nagoya), published design."
+  }
+ ],
+ "Abacus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Abacus was a SHA-3 competition submission; citation markers are noise."
+  }
+ ],
+ "Anemoi": [
+  {
+   "first_why": "Anemoi is an arithmetization-oriented compression function/hash; not a standard-style general hash.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Anemoi: published arithmetization-oriented hash family (CRYPTO 2023)."
+  }
+ ],
+ "Ascon-XOF128": [
+  {
+   "first_why": "Ascon-XOF128 is an XOF in NIST SP 800-232; variable output, borderline fixed-output.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "NIST SP 800-232 XOF; XOFs count, as SHAKE128 does."
+  }
+ ],
+ "BLAKE2bp": [
+  {
+   "of": "BLAKE2",
+   "outcome": "aliased to BLAKE2b",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "BLAKE2bp is a parallel variant defined in the BLAKE2 spec."
+  }
+ ],
+ "BLAKE2sp": [
+  {
+   "of": "BLAKE2",
+   "outcome": "aliased to BLAKE2b",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "BLAKE2sp is a parallel variant defined in the BLAKE2 spec."
+  }
+ ],
+ "Belt-Hash": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Belt-Hash is the Belarusian standard STB 34.101.31 hash."
+  }
+ ],
+ "Blender": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Blender was a SHA-3 competition submission."
+  }
+ ],
+ "Boole": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Boole was a SHA-3 competition submission."
+  }
+ ],
+ "CHI": [
+  {
+   "first_why": "CHI was a SHA-3 round-one candidate, but identification is uncertain.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "CHI was a real SHA-3 round-one submission (Hawkes, Paddon, McDonald)."
+  }
+ ],
+ "CRUNCH": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "CRUNCH was a SHA-3 competition submission with a published design."
+  }
+ ],
+ "CellHash": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "CellHash is a published cellular-automata hash design by Daemen et al."
+  }
+ ],
+ "Charles–Goren–Lauter hash": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Charles–Goren–Lauter hash is a published expander-graph hash design."
+  }
+ ],
+ "Chaum–van Heijst–Pfitzmann hash": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Chaum–van Heijst–Pfitzmann hash is a published provably collision-resistant design."
+  }
+ ],
+ "Cheetah": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Cheetah was a SHA-3 competition submission with a published design."
+  }
+ ],
+ "DCH": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "DCH was a SHA-3 competition submission."
+  }
+ ],
+ "DHA-256": [
+  {
+   "first_why": "DHA-256 is a Korean-related design, but I'm unsure of its specification.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "DHA-256: published Korean SHA-256-style design, presented at NIST workshop."
+  }
+ ],
+ "Dynamic SHA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Dynamic SHA was a SHA-3 competition submission with a published design."
+  }
+ ],
+ "Dynamic SHA2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Dynamic SHA2 was a SHA-3 competition submission."
+  }
+ ],
+ "ESCH256": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Esch256 is the SPARKLE-based hash in the NIST lightweight finalist Schwaemm/Esch family."
+  }
+ ],
+ "ESSENCE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "ESSENCE was a SHA-3 competition submission with a published design."
+  }
+ ],
  "Edon-R": [
   {
    "outcome": "accepted",
@@ -8,6 +220,165 @@
    "why": "Edon-R is a real SHA-3 competition candidate hash with published design."
   }
  ],
+ "EnRUPT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "EnRUPT was a SHA-3 competition submission."
+  }
+ ],
+ "FFT-Hash": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "FFT-Hash is a published hash design by Schnorr."
+  }
+ ],
+ "GLUON": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Gluon is a published lightweight hash design based on a sponge-like construction."
+  }
+ ],
+ "Griffin": [
+  {
+   "first_why": "Griffin is an arithmetization-oriented permutation/hash, not clearly a standalone standard hash.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Griffin: published arithmetization-oriented hash design (CRYPTO 2023)."
+  }
+ ],
+ "Grindahl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Grindahl is a published hash design by Knudsen, Rechberger and Thomsen."
+  }
+ ],
+ "HASH 2X": [
+  {
+   "first_why": "Listed with citation needed; submission status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.)",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Named submission to the SHA-3 competition."
+  }
+ ],
+ "Haraka": [
+  {
+   "first_why": "Haraka is a short-input hash for hash-based signatures, with a published design.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Haraka: published short-input cryptographic hash design."
+  }
+ ],
+ "KNOT-Hash": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "KNOT-Hash is the hash of the NIST lightweight finalist KNOT, a published design."
+  }
+ ],
+ "Khichidi-1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Khichidi-1 was a SHA-3 competition submission."
+  }
+ ],
+ "Knudsen": [
+  {
+   "first_why": "Name 'Knudsen' is ambiguous; unclear which design it refers to.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Designer surname from the submissions table, not a hash name."
+  }
+ ],
+ "Kupyna-256": [
+  {
+   "of": "Kupyna",
+   "outcome": "aliased to Kupyna",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Kupyna-256 is a named variant of Kupyna (DSTU 7564)."
+  }
+ ],
+ "LAKE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "LAKE is a published hash family by Aumasson et al."
+  }
+ ],
+ "LASH": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "LASH is a published hash design by Bentahar et al., which was submitted to the NIST competition."
+  }
+ ],
+ "LPS hash": [
+  {
+   "of": "Charles–Goren–Lauter hash",
+   "outcome": "left: alias of 'Charles–Goren–Lauter hash', which is no tiered answer",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "LPS hash is the Lubotzky-Phillips-Sarnak hash that CGL builds on; related but separate."
+  }
+ ],
+ "LSH-512": [
+  {
+   "of": "LSH",
+   "outcome": "aliased to LSH",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "LSH-512 is a variant of the Korean LSH standard."
+  }
+ ],
+ "LUX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "LUX was a SHA-3 competition submission."
+  }
+ ],
  "Lesamnta": [
   {
    "outcome": "accepted",
@@ -15,6 +386,310 @@
    "verdict": "accept",
    "when": "2026-12-22 05:19 UTC",
    "why": "Lesamnta is a published hash design, SHA-3 competition submission."
+  }
+ ],
+ "Lesamnta-LW": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Lesamnta-LW is a published lightweight hash design, an ISO standard."
+  }
+ ],
+ "MCSSHA-3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "MCSSHA-3 was a SHA-3 competition submission."
+  }
+ ],
+ "MDC-4": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "MDC-4 is a published block-cipher-based hash construction, with the name used as a hash."
+  }
+ ],
+ "MIXIT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "MIXIT was a SHA-3 competition submission."
+  }
+ ],
+ "Maraca": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Maraca was a SHA-3 competition submission."
+  }
+ ],
+ "MeshHash": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "MeshHash was a SHA-3 competition submission."
+  }
+ ],
+ "MiMC": [
+  {
+   "first_why": "MiMC is a cipher/hash primitive for SNARKs; not clearly a standard hash.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "MiMC paper defines MiMCHash, a published hash design."
+  }
+ ],
+ "Monolith": [
+  {
+   "first_why": "Monolith is an arithmetization-oriented hash with a published paper; scope is unclear.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Monolith: published arithmetization-oriented hash, implemented in Plonky3."
+  }
+ ],
+ "MuHash": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "MuHash is a published provably secure hash design."
+  }
+ ],
+ "PHOTON": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "PHOTON is a published lightweight hash family, which is an ISO standard."
+  }
+ ],
+ "ParallelHash": [
+  {
+   "of": "ParallelHash128",
+   "outcome": "left: alias of 'ParallelHash128', which is no tiered answer",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "ParallelHash is the NIST SP 800-185 function; the variant is ParallelHash128."
+  }
+ ],
+ "ParallelHash128": [
+  {
+   "first_why": "ParallelHash128 is a SP 800-185 variant with variable output length.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Named function defined by NIST SP 800-185."
+  }
+ ],
+ "Pedersen hash": [
+  {
+   "first_why": "Pedersen hash is a published algebraic hash, but it's not a conventional design.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Pedersen hash: published collision-resistant algebraic hash."
+  }
+ ],
+ "Poseidon": [
+  {
+   "first_why": "Poseidon is an arithmetization-oriented hash, with a published paper; scope is unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Poseidon: published hash design, widely used in ZK systems."
+  }
+ ],
+ "Poseidon2": [
+  {
+   "first_why": "Poseidon2 is a variant of Poseidon, with a published paper; scope is unclear.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Poseidon2: distinct published design with its own paper."
+  }
+ ],
+ "Reinforced Concrete": [
+  {
+   "first_why": "Reinforced Concrete is an arithmetization-oriented hash, with a published paper; scope is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Reinforced Concrete: published ZK-friendly hash design."
+  }
+ ],
+ "Rescue": [
+  {
+   "first_why": "Rescue is an arithmetization-oriented hash, with a published paper; scope is unclear.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Rescue: published arithmetization-oriented hash design."
+  }
+ ],
+ "Rescue-Prime": [
+  {
+   "first_why": "Rescue-Prime is an arithmetization-oriented hash, with a published paper; scope is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Rescue-Prime: separately published, specified hash design."
+  }
+ ],
+ "SHAMATA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "SHAMATA was a SHA-3 competition submission."
+  }
+ ],
+ "SL 2": [
+  {
+   "first_why": "SL2 hash is a published Tillich–Zémor-type design but naming is unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Names the matrix group SL2, not a hash function."
+  }
+ ],
+ "SPONGENT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "SPONGENT is a published lightweight sponge hash design."
+  }
+ ],
+ "SWIFFTX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "SWIFFTX was a SHA-3 competition submission with a published design."
+  }
+ ],
+ "Sarmal [ 26 ]": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Sarmal was a SHA-3 competition submission; the citation marker is noise."
+  }
+ ],
+ "Secure Hash Standard": [
+  {
+   "first_why": "Standard title for FIPS 180, not a function name; could alias SHA-2.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "FIPS 180 document title covering several functions, not one function."
+  }
+ ],
+ "Sgàil [ 48 ] [ 49 ]": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Sgàil was a SHA-3 competition submission; the citation markers are noise."
+  }
+ ],
+ "Sponge function": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Construction method, not a specific function; scope excludes sponge construction."
+  }
+ ],
+ "StreamHash [ 4 ] [ 62 ]": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "StreamHash is a real NIST SHA-3 competition candidate with published design."
+  }
+ ],
+ "Subterranean 2.0": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Subterranean 2.0 is a published Daemen et al. design with a hash mode."
+  }
+ ],
+ "TIB3 [ 27 ]": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "TIB3 was a SHA-3 competition submission with published design."
+  }
+ ],
+ "Tangle [ 4 ] [ 63 ]": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Tangle was a SHA-3 competition submission with published design."
   }
  ],
  "Tiger2": [
@@ -28,6 +703,225 @@
    "verdict": "alias",
    "when": "2026-12-22 05:19 UTC",
    "why": "Tiger2 is Tiger with changed padding, a variant of one answer."
+  }
+ ],
+ "Tip5": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Tip5 is a published algebraic hash design (Triton VM)."
+  }
+ ],
+ "TupleHash": [
+  {
+   "first_why": "NIST SP 800-185 construction derived from cSHAKE; unclear if a standalone hash function.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "TupleHash: hash function defined in NIST SP 800-185."
+  }
+ ],
+ "TupleHash128": [
+  {
+   "first_why": "TupleHash128 is a variant of TupleHash, whose own membership is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "TupleHash",
+   "outcome": "left: alias of 'TupleHash', which is no tiered answer",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Security-level variant of TupleHash."
+  }
+ ],
+ "TurboSHAKE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "TurboSHAKE is a published Keccak-based XOF standardized in an RFC."
+  }
+ ],
+ "TurboSHAKE128": [
+  {
+   "of": "TurboSHAKE",
+   "outcome": "left: alias of 'TurboSHAKE', which is no tiered answer",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Named parameter variant of TurboSHAKE."
+  }
+ ],
+ "TurboSHAKE256": [
+  {
+   "of": "TurboSHAKE",
+   "outcome": "left: alias of 'TurboSHAKE', which is no tiered answer",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Named parameter variant of TurboSHAKE."
+  }
+ ],
+ "Twister": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Twister was a SHA-3 first-round candidate hash."
+  }
+ ],
+ "Twister [ 50 ] [ 51 ]": [
+  {
+   "outcome": "left: the precision guard flagged it (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.)",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Twister was a SHA-3 competition submission with published design."
+  }
+ ],
+ "Whirlpool-0": [
+  {
+   "of": "Whirlpool",
+   "outcome": "aliased to Whirlpool",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Original version of Whirlpool."
+  }
+ ],
+ "Whirlpool-T": [
+  {
+   "of": "Whirlpool",
+   "outcome": "aliased to Whirlpool",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Intermediate version of Whirlpool."
+  }
+ ],
+ "Zémor-Tillich hash function": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Zémor-Tillich is a published provably secure hash design."
+  }
+ ],
+ "Zémor–Tillich hash": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Zémor–Tillich is a published provable hash design."
+  }
+ ],
+ "bash-hash": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "bash is the Belarusian hash standard STB 34.101.77."
+  }
+ ],
+ "bash256": [
+  {
+   "of": "bash-hash",
+   "outcome": "left: alias of 'bash-hash', which is no tiered answer",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Fixed-size variant of the bash standard."
+  }
+ ],
+ "bash384": [
+  {
+   "of": "bash-hash",
+   "outcome": "left: alias of 'bash-hash', which is no tiered answer",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Fixed-size variant of the bash standard."
+  }
+ ],
+ "bash512": [
+  {
+   "of": "bash-hash",
+   "outcome": "left: alias of 'bash-hash', which is no tiered answer",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Fixed-size variant of the bash standard."
+  }
+ ],
+ "bcrypt": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Password hashing, explicitly out of scope."
+  }
+ ],
+ "bitz": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Not a hash function; a Plonky3 repo fragment, likely bit utility."
+  }
+ ],
+ "cSHAKE": [
+  {
+   "first_why": "cSHAKE is customizable XOF from SP 800-185; scope fit unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "cSHAKE: customizable XOF defined in NIST SP 800-185."
+  }
+ ],
+ "cSHAKE128": [
+  {
+   "first_why": "cSHAKE128 is a variant of cSHAKE, whose membership is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "cSHAKE",
+   "outcome": "left: alias of 'cSHAKE', which is no tiered answer",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "128-bit variant of cSHAKE."
+  }
+ ],
+ "scrypt": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Password hashing/key derivation, explicitly out of scope."
+  }
+ ],
+ "yescrypt": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:04 UTC",
+   "why": "Password hashing/key derivation scheme, out of scope like scrypt."
   }
  ]
 }

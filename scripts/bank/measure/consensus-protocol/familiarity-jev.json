@@ -270,5 +270,321 @@
  "Bosco": {
   "score": 0.84,
   "confidence": 0.59
+ },
+ "Shoal++": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Speeding Dumbo": {
+  "score": 0.79,
+  "confidence": 0.58
+ },
+ "Trans/Total": {
+  "score": 1.74,
+  "confidence": 0.13
+ },
+ "VABA": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "Ben-Or Randomized Consensus": {
+  "score": 1.06,
+  "confidence": 0.66
+ },
+ "ABCAST": {
+  "score": 1.46,
+  "confidence": 0.27
+ },
+ "MinBFT": {
+  "score": 0.82,
+  "confidence": 0.69
+ },
+ "RBFT": {
+  "score": 1.54,
+  "confidence": 0.57
+ },
+ "BFT-SMaRt": {
+  "score": 1.05,
+  "confidence": 0.72
+ },
+ "King-Saia": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "ByzCoin": {
+  "score": 0.86,
+  "confidence": 0.74
+ },
+ "GHOST": {
+  "score": 1.05,
+  "confidence": 0.75
+ },
+ "Canetti-Rabin": {
+  "score": 0.97,
+  "confidence": 0.68
+ },
+ "Casper CBC": {
+  "score": 0.88,
+  "confidence": 0.73
+ },
+ "Exponential Information Gathering": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "GHOSTDAG": {
+  "score": 0.86,
+  "confidence": 0.78
+ },
+ "Lachesis": {
+  "score": 1.03,
+  "confidence": 0.75
+ },
+ "PHANTOM": {
+  "score": 1.23,
+  "confidence": 0.6
+ },
+ "QBFT": {
+  "score": 1.22,
+  "confidence": 0.71
+ },
+ "Rabin's randomized consensus": {
+  "score": 0.9,
+  "confidence": 0.72
+ },
+ "SPECTRE": {
+  "score": 1.73,
+  "confidence": 0.56
+ },
+ "TowerBFT": {
+  "score": 0.82,
+  "confidence": 0.68
+ },
+ "WPaxos": {
+  "score": 1.51,
+  "confidence": 0.62
+ },
+ "Accord": {
+  "score": 1.29,
+  "confidence": 0.34
+ },
+ "Alpenglow": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "BABE": {
+  "score": 0.69,
+  "confidence": 0.74
+ },
+ "Clique": {
+  "score": 1.36,
+  "confidence": 0.73
+ },
+ "FaB Paxos": {
+  "score": 0.83,
+  "confidence": 0.7
+ },
+ "GRANDPA": {
+  "score": 0.9,
+  "confidence": 0.7
+ },
+ "S-Paxos": {
+  "score": 2.11,
+  "confidence": 0.35
+ },
+ "Shoal": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "Totem": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "CheapBFT": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "DAG-Rider": {
+  "score": 0.74,
+  "confidence": 0.62
+ },
+ "EZBFT": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "HQ": {
+  "score": 1.0,
+  "confidence": 0.54
+ },
+ "Q/U": {
+  "score": 0.87,
+  "confidence": 0.57
+ },
+ "Katz-Koo": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "BEAT0": {
+  "score": 1.22,
+  "confidence": 0.38
+ },
+ "BEAT1": {
+  "score": 0.92,
+  "confidence": 0.52
+ },
+ "BEAT2": {
+  "score": 0.74,
+  "confidence": 0.62
+ },
+ "BEAT3": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "BEAT4": {
+  "score": 0.75,
+  "confidence": 0.66
+ },
+ "Feldman-Micali": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "HQ Replication": {
+  "score": 0.61,
+  "confidence": 0.68
+ },
+ "Quantum Byzantine agreement": {
+  "score": 0.34,
+  "confidence": 0.82
+ },
+ "GBCAST": {
+  "score": 0.97,
+  "confidence": 0.52
+ },
+ "SecureRing": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Blockmania": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "Clock-RSM": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "FloodSet": {
+  "score": 0.72,
+  "confidence": 0.63
+ },
+ "Garay-Moses": {
+  "score": 0.49,
+  "confidence": 0.78
+ },
+ "Hurfin-Raynal": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ "Mostefaoui-Raynal": {
+  "score": 0.33,
+  "confidence": 0.82
+ },
+ "NOPaxos": {
+  "score": 0.91,
+  "confidence": 0.66
+ },
+ "Rabia": {
+  "score": 0.92,
+  "confidence": 0.58
+ },
+ "Ring Paxos": {
+  "score": 0.98,
+  "confidence": 0.67
+ },
+ "Snow White": {
+  "score": 0.94,
+  "confidence": 0.53
+ },
+ "Speculative Paxos": {
+  "score": 0.93,
+  "confidence": 0.67
+ },
+ "Stoppable Paxos": {
+  "score": 0.8,
+  "confidence": 0.62
+ },
+ "Tempo": {
+  "score": 1.49,
+  "confidence": 0.23
+ },
+ "Thunderella": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "Turpin-Coan": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Bracha's randomized consensus": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "CRaft": {
+  "score": 3.0,
+  "confidence": 0.62
+ },
+ "Cachin-Kursawe-Shoup": {
+  "score": 0.48,
+  "confidence": 0.75
+ },
+ "Damysus": {
+  "score": 0.82,
+  "confidence": 0.57
+ },
+ "Dumbo-NG": {
+  "score": 0.74,
+  "confidence": 0.6
+ },
+ "Fast-HotStuff": {
+  "score": 0.72,
+  "confidence": 0.66
+ },
+ "FruitChains": {
+  "score": 0.47,
+  "confidence": 0.77
+ },
+ "HotStuff-2": {
+  "score": 0.81,
+  "confidence": 0.6
+ },
+ "HovercRaft": {
+  "score": 1.24,
+  "confidence": 0.38
+ },
+ "Mahi-Mahi": {
+  "score": 0.88,
+  "confidence": 0.6
+ },
+ "MonadBFT": {
+  "score": 0.8,
+  "confidence": 0.7
+ },
+ "Mostefaoui-Moumen-Raynal": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "PaLa": {
+  "score": 2.45,
+  "confidence": 0.21
+ },
+ "Prime": {
+  "score": 1.46,
+  "confidence": 0.5
+ },
+ "Prism": {
+  "score": 0.82,
+  "confidence": 0.68
+ },
+ "Sailfish": {
+  "score": 0.66,
+  "confidence": 0.68
  }
 }

@@ -1,0 +1,41 @@
+{
+ "since": "dfcdb507",
+ "new": 211,
+ "flags": [
+  {
+   "name": "ANN",
+   "v": "out",
+   "why": "Generic term for neural networks overall, not a named architecture"
+  },
+  {
+   "name": "DPN",
+   "v": "same",
+   "why": "Acronym of Dual Path Network",
+   "of": "Dual Path Network"
+  },
+  {
+   "name": "FCN",
+   "v": "same",
+   "why": "Acronym of Fully convolutional network",
+   "of": "Fully convolutional network"
+  },
+  {
+   "name": "Flow-based deep generative models",
+   "v": "same",
+   "why": "Plural or variant wording of Flow-based generative model",
+   "of": "Flow-based generative model"
+  },
+  {
+   "name": "Physics-informed neural networks",
+   "v": "out",
+   "why": "Training approach using a PDE-residual loss, not an architecture"
+  },
+  {
+   "name": "Tacotron 2",
+   "v": "same",
+   "why": "Tacotron with its version number",
+   "of": "Tacotron"
+  }
+ ],
+ "applied": true
+}

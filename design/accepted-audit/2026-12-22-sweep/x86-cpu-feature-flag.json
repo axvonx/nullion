@@ -1,0 +1,19 @@
+{
+ "since": "dfcdb507",
+ "new": 70,
+ "flags": [
+  {
+   "name": "VIA/Zhaoxin PadLock",
+   "v": "same",
+   "why": "Same VIA PadLock feature family, with vendor names prefixed",
+   "of": "PadLock"
+  },
+  {
+   "name": "user_shstk",
+   "v": "same",
+   "why": "Linux cpuinfo name for CET shadow stack support",
+   "of": "shadow stack"
+  }
+ ],
+ "applied": true
+}

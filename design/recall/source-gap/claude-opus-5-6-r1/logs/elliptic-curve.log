@@ -1,0 +1,24 @@
+--- opus call, 39s, exit 0, prompt 8842 chars, stdout 7312 chars
+d vendor family from an expired IETF draft was never added to OpenJDK or Linux.", "answers": [
+{"name": "numsp256d1", "aliases": []},
+{"name": "numsp384d1", "aliases": []},
+{"name": "numsp512d1", "aliases": []},
+{"name": "numsp256t1", "aliases": []},
+{"name": "numsp384t1", "aliases": []},
+{"name": "numsp512t1", "aliases": []}],
+"sources": [
+{"kind": "github", "ref": "J08nY/std-curves", "path": "nums/curves.json", "why": "full NUMS family"},
+{"kind": "url", "ref": "https://datatracker.ietf.org/doc/html/draft-black-numscurves-02", "path": "", "why": "original curve definitions"}]},
+{"kind": "Legacy WAP and IPsec curves", "why": "These 1990s protocol-specific curves predate or sit outside the SEC and X9.62 tables that OpenJDK copies.", "answers": [
+{"name": "wap-wsg-idm-ecid-wtls1", "aliases": ["WTLS curve 1", "wtls1"]},
+{"name": "wap-wsg-idm-ecid-wtls7", "aliases": ["WTLS curve 7", "wtls7"]},
+{"name": "wap-wsg-idm-ecid-wtls8", "aliases": ["WTLS curve 8", "wtls8"]},
+{"name": "wap-wsg-idm-ecid-wtls9", "aliases": ["WTLS curve 9", "wtls9"]},
+{"name": "wap-wsg-idm-ecid-wtls12", "aliases": ["WTLS curve 12", "wtls12"]},
+{"name": "Oakley-EC2N-3", "aliases": ["Oakley Group 3", "ipsec3"]},
+{"name": "Oakley-EC2N-4", "aliases": ["Oakley Group 4", "ipsec4"]}],
+"sources": [
+{"kind": "github", "ref": "openssl/openssl", "path": "crypto/ec/ec_curve.c", "why": "lists WTLS and Oakley curves"},
+{"kind": "github", "ref": "J08nY/std-curves", "path": "wtls/curves.json", "why": "WTLS curve list"}]}
+]}
+stderr: usage: 6781 in, 5094 out

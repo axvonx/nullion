@@ -16,6 +16,7 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 ## Memory leak
 - Lorenz cipher | SZ40 | SZ42 | Tunny | Lorenz SZ40 | Lorentz Cipher | Lorentz Cypher | Lorenz Machine | Lorentz Machine | Lorenz cypher | Lorenz SZ42 | Lorenz SZ40/42 | Schlusselzusatz 40 | Tunny cipher (auto)
   note: The WWII German teleprinter Vernam cipher broken at Bletchley Park by Colossus.
+- Espresso (auto)
 
 ## Race condition
 - FISH (auto)
@@ -63,7 +64,7 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 - SOSEMANUK (auto)
 - ISAAC | indirection, shift, accumulate, add, and count (auto)
 - A5/2 (auto)
-- Crypto1 (auto)
+- Crypto1 | MIFARE Classic cipher (auto)
 - Spritz | Spritz (cipher) (auto)
 - Fruit (auto)
 - SNOW 3G | SNOW (auto)
@@ -112,6 +113,26 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 - DICING (auto)
 - A5/GMR-2 | GMR-2 (auto)
 - KW-26 (auto)
+- A2U2 (auto)
+- BMGL (auto)
+- Draco (auto)
+- FiLIP (auto)
+- HERA (auto)
+- KW-37 (auto)
+- Megamos Crypto (auto)
+- Rasta (auto)
+- Rubato (auto)
+- Strumok (auto)
+- TEA1 (auto)
+- TEA2 (auto)
+- TEA3 (auto)
+- Toyocrypt (auto)
+- ZK-Crypt (auto)
+- Enocoro (auto)
+- FLIP (auto)
+- Kreyvium (auto)
+- SOBER-t32 (auto)
+- ZipCrypto | PKZIP encryption | Traditional PKWARE encryption (auto)
 
 ## Bit Flip
 - Content Scramble System | CSS cipher
@@ -119,3 +140,15 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 
 ## Inbox
 - TSC-4 (suggested: heisenbug)
+- BEAN (suggested: heisenbug)
+- Dasta (suggested: heisenbug)
+- Fasta (suggested: heisenbug)
+- Hagelin C-36 (suggested: heisenbug)
+- Hagelin C-38 (suggested: heisenbug)
+- Hagelin C-52 (suggested: heisenbug)
+- Hagelin CD-57 (suggested: heisenbug)
+- Hagelin CX-52 (suggested: heisenbug)
+- KG-84 (suggested: heisenbug)
+- Masta (suggested: heisenbug)
+- Pasta (suggested: heisenbug)
+- WG-7 (suggested: heisenbug)

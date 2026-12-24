@@ -1,10 +1,18 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "9term": [
+   "9term",
+   4
+  ],
   "Alacritty": [
    "alacritty",
    254
+  ],
+  "Blink Shell": [
+   "blink shell",
+   16
   ],
   "COSMIC Terminal": [
    "cosmic-term",
@@ -17,6 +25,30 @@
   "ConEmu": [
    "conemu",
    8
+  ],
+  "ConnectBot": [
+   "connectbot",
+   15
+  ],
+  "CuteCom": [
+   "cutecom",
+   1
+  ],
+  "DECterm": [
+   "decterm",
+   1
+  ],
+  "Darktile": [
+   "darktile",
+   1
+  ],
+  "DomTerm": [
+   "domterm",
+   3
+  ],
+  "Extraterm": [
+   "extraterm",
+   1
   ],
   "GNOME Console": [
    "gnome console",
@@ -34,9 +66,25 @@
    "guake",
    23
   ],
+  "JediTerm": [
+   "jediterm",
+   5
+  ],
+  "JuiceSSH": [
+   "juicessh",
+   29
+  ],
+  "Kermit 95": [
+   "kermit 95",
+   2
+  ],
   "Konsole": [
    "konsole",
    166
+  ],
+  "Kuake": [
+   "kuake",
+   1
   ],
   "LXTerminal": [
    "lxterminal",
@@ -46,6 +94,14 @@
    "mate-terminal",
    3
   ],
+  "MacTerminal": [
+   "macterminal",
+   2
+  ],
+  "Minicom": [
+   "minicom",
+   16
+  ],
   "MobaXterm": [
    "mobaxterm",
    16
@@ -53,6 +109,14 @@
   "Pantheon Terminal": [
    "elementary terminal",
    1
+  ],
+  "ProComm Plus": [
+   "procomm",
+   18
+  ],
+  "QModem": [
+   "qmodem",
+   87
   ],
   "QTerminal": [
    "qterminal",
@@ -66,6 +130,22 @@
    "securecrt",
    10
   ],
+  "Seyon": [
+   "seyon",
+   1
+  ],
+  "Shell In A Box": [
+   "shellinabox",
+   3
+  ],
+  "SwiftTerm": [
+   "swiftterm",
+   18
+  ],
+  "SyncTERM": [
+   "syncterm",
+   4
+  ],
   "Tera Term": [
    "teraterm",
    4
@@ -74,13 +154,37 @@
    "terminal.app",
    140
   ],
+  "Termius": [
+   "termius",
+   106
+  ],
+  "Termux": [
+   "termux",
+   620
+  ],
   "Tilix": [
    "tilix",
    12
   ],
+  "TotalTerminal": [
+   "totalterminal",
+   3
+  ],
+  "Wave Terminal": [
+   "waveterm",
+   5
+  ],
+  "WeTTY": [
+   "wetty",
+   2
+  ],
   "WezTerm": [
    "wezterm",
    272
+  ],
+  "WindTerm": [
+   "windterm",
+   1
   ],
   "Windows Terminal": [
    "windows terminal",
@@ -102,9 +206,21 @@
    "zutty",
    10
   ],
+  "aixterm": [
+   "aixterm",
+   2
+  ],
   "cool-retro-term": [
    "cool-retro-term",
    21
+  ],
+  "dtterm": [
+   "dtterm",
+   3
+  ],
+  "eDEX-UI": [
+   "edex-ui",
+   2
   ],
   "fbterm": [
    "fbterm",
@@ -117,6 +233,10 @@
   "iTerm2": [
    "iterm2",
    545
+  ],
+  "jQuery Terminal": [
+   "jquery terminal",
+   2
   ],
   "kmscon": [
    "kmscon",
@@ -141,6 +261,18 @@
   "rxvt-unicode": [
    "urxvt",
    33
+  ],
+  "term.js": [
+   "term.js",
+   1
+  ],
+  "tn3270": [
+   "tn3270",
+   13
+  ],
+  "tn5250": [
+   "tn5250",
+   3
   ],
   "xterm": [
    "xterm",

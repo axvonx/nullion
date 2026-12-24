@@ -2742,5 +2742,10981 @@
  "vDbgPrintExWithPrefix": {
   "score": 0.37,
   "confidence": 0.83
+ },
+ "AppendMenu": {
+  "score": 1.58,
+  "confidence": 0.64
+ },
+ "BeginPaint": {
+  "score": 2.06,
+  "confidence": 0.63
+ },
+ "BringWindowToTop": {
+  "score": 2.04,
+  "confidence": 0.44
+ },
+ "CallNextHookEx": {
+  "score": 1.38,
+  "confidence": 0.7
+ },
+ "CharLower": {
+  "score": 1.35,
+  "confidence": 0.72
+ },
+ "CharNext": {
+  "score": 1.06,
+  "confidence": 0.76
+ },
+ "CharPrev": {
+  "score": 1.01,
+  "confidence": 0.74
+ },
+ "CharUpper": {
+  "score": 1.31,
+  "confidence": 0.72
+ },
+ "CheckDlgButton": {
+  "score": 1.54,
+  "confidence": 0.67
+ },
+ "CheckMenuItem": {
+  "score": 1.61,
+  "confidence": 0.63
+ },
+ "CheckRadioButton": {
+  "score": 1.84,
+  "confidence": 0.53
+ },
+ "ChildWindowFromPoint": {
+  "score": 1.02,
+  "confidence": 0.76
+ },
+ "ClientToScreen": {
+  "score": 1.94,
+  "confidence": 0.62
+ },
+ "ClipCursor": {
+  "score": 1.48,
+  "confidence": 0.68
+ },
+ "CloseClipboard": {
+  "score": 1.67,
+  "confidence": 0.62
+ },
+ "CloseServiceHandle": {
+  "score": 1.85,
+  "confidence": 0.51
+ },
+ "CloseWindow": {
+  "score": 1.93,
+  "confidence": 0.5
+ },
+ "CoGetObject": {
+  "score": 1.32,
+  "confidence": 0.67
+ },
+ "CreateFont": {
+  "score": 2.96,
+  "confidence": 0.45
+ },
+ "CreateIcon": {
+  "score": 2.22,
+  "confidence": 0.61
+ },
+ "CreateMenu": {
+  "score": 1.71,
+  "confidence": 0.6
+ },
+ "CreatePen": {
+  "score": 2.39,
+  "confidence": 0.57
+ },
+ "CreatePopupMenu": {
+  "score": 1.32,
+  "confidence": 0.7
+ },
+ "DefWindowProc": {
+  "score": 1.93,
+  "confidence": 0.62
+ },
+ "DeleteObject": {
+  "score": 2.7,
+  "confidence": 0.5
+ },
+ "GetAddrInfoW": {
+  "score": 2.27,
+  "confidence": 0.55
+ },
+ "GetAsyncKeyState": {
+  "score": 3.28,
+  "confidence": 0.31
+ },
+ "GetClientRect": {
+  "score": 2.45,
+  "confidence": 0.62
+ },
+ "GetComputerName": {
+  "score": 2.61,
+  "confidence": 0.62
+ },
+ "GetCurrentProcessId": {
+  "score": 3.09,
+  "confidence": 0.58
+ },
+ "GetCurrentThread": {
+  "score": 2.55,
+  "confidence": 0.54
+ },
+ "GetCurrentThreadId": {
+  "score": 2.55,
+  "confidence": 0.6
+ },
+ "GetCursor": {
+  "score": 2.26,
+  "confidence": 0.25
+ },
+ "GetCursorPos": {
+  "score": 3.1,
+  "confidence": 0.38
+ },
+ "GetDC": {
+  "score": 2.43,
+  "confidence": 0.57
+ },
+ "GetDlgItem": {
+  "score": 2.23,
+  "confidence": 0.63
+ },
+ "GetDriveType": {
+  "score": 2.08,
+  "confidence": 0.64
+ },
+ "GetFileSize": {
+  "score": 3.01,
+  "confidence": 0.64
+ },
+ "GetFocus": {
+  "score": 2.47,
+  "confidence": 0.24
+ },
+ "GetKeyNameText": {
+  "score": 1.46,
+  "confidence": 0.68
+ },
+ "GetKeyboardLayoutList": {
+  "score": 0.99,
+  "confidence": 0.75
+ },
+ "GetKeyboardLayoutName": {
+  "score": 1.33,
+  "confidence": 0.72
+ },
+ "GetKeyboardType": {
+  "score": 1.65,
+  "confidence": 0.6
+ },
+ "GetLastActivePopup": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "GetLastInputInfo": {
+  "score": 1.09,
+  "confidence": 0.76
+ },
+ "GetLayeredWindowAttributes": {
+  "score": 0.86,
+  "confidence": 0.78
+ },
+ "GetLengthSid": {
+  "score": 0.87,
+  "confidence": 0.69
+ },
+ "GetLocaleInfo": {
+  "score": 1.79,
+  "confidence": 0.56
+ },
+ "GetLogicalDriveStrings": {
+  "score": 1.32,
+  "confidence": 0.7
+ },
+ "GetLogicalProcessorInformation": {
+  "score": 1.2,
+  "confidence": 0.68
+ },
+ "GetMenu": {
+  "score": 1.74,
+  "confidence": 0.56
+ },
+ "GetModuleHandleEx": {
+  "score": 1.44,
+  "confidence": 0.67
+ },
+ "GetObject": {
+  "score": 2.66,
+  "confidence": 0.47
+ },
+ "GetParent": {
+  "score": 2.56,
+  "confidence": 0.15
+ },
+ "GetPixel": {
+  "score": 2.27,
+  "confidence": 0.59
+ },
+ "GetSystemMetrics": {
+  "score": 2.53,
+  "confidence": 0.57
+ },
+ "GetSystemTimeAsFileTime": {
+  "score": 1.92,
+  "confidence": 0.52
+ },
+ "GetSystemWindowsDirectory": {
+  "score": 1.77,
+  "confidence": 0.55
+ },
+ "GetTickCount64": {
+  "score": 2.15,
+  "confidence": 0.62
+ },
+ "GetTokenInformation": {
+  "score": 1.94,
+  "confidence": 0.48
+ },
+ "GetTopWindow": {
+  "score": 1.18,
+  "confidence": 0.7
+ },
+ "GetUserName": {
+  "score": 3.31,
+  "confidence": 0.6
+ },
+ "GetVersion": {
+  "score": 2.81,
+  "confidence": 0.51
+ },
+ "GetWindowLong": {
+  "score": 2.55,
+  "confidence": 0.55
+ },
+ "GetWindowTextLength": {
+  "score": 2.14,
+  "confidence": 0.6
+ },
+ "GetWindowsDirectory": {
+  "score": 2.56,
+  "confidence": 0.6
+ },
+ "HeapLock": {
+  "score": 0.83,
+  "confidence": 0.68
+ },
+ "HeapUnlock": {
+  "score": 0.76,
+  "confidence": 0.63
+ },
+ "InitializeCriticalSection": {
+  "score": 2.11,
+  "confidence": 0.62
+ },
+ "IsWindowEnabled": {
+  "score": 1.5,
+  "confidence": 0.6
+ },
+ "KillTimer": {
+  "score": 2.12,
+  "confidence": 0.58
+ },
+ "LeaveCriticalSection": {
+  "score": 2.01,
+  "confidence": 0.6
+ },
+ "LoadCursor": {
+  "score": 2.55,
+  "confidence": 0.53
+ },
+ "LoadIcon": {
+  "score": 3.36,
+  "confidence": 0.28
+ },
+ "LoadLibraryEx": {
+  "score": 2.7,
+  "confidence": 0.62
+ },
+ "MapVirtualKey": {
+  "score": 1.94,
+  "confidence": 0.62
+ },
+ "MessageBeep": {
+  "score": 2.49,
+  "confidence": 0.51
+ },
+ "OleUninitialize": {
+  "score": 0.98,
+  "confidence": 0.71
+ },
+ "OpenFileMapping": {
+  "score": 1.49,
+  "confidence": 0.65
+ },
+ "OpenService": {
+  "score": 2.29,
+  "confidence": 0.58
+ },
+ "OpenThread": {
+  "score": 1.82,
+  "confidence": 0.52
+ },
+ "PeekMessage": {
+  "score": 2.68,
+  "confidence": 0.52
+ },
+ "Polygon": {
+  "score": 2.27,
+  "confidence": 0.26
+ },
+ "PostQuitMessage": {
+  "score": 2.23,
+  "confidence": 0.58
+ },
+ "PtInRect": {
+  "score": 1.92,
+  "confidence": 0.64
+ },
+ "QueryFullProcessImageName": {
+  "score": 0.87,
+  "confidence": 0.72
+ },
+ "QueryPerformanceFrequency": {
+  "score": 1.97,
+  "confidence": 0.63
+ },
+ "QueueUserWorkItem": {
+  "score": 1.58,
+  "confidence": 0.62
+ },
+ "ReadDirectoryChangesW": {
+  "score": 1.66,
+  "confidence": 0.6
+ },
+ "Rectangle": {
+  "score": 2.8,
+  "confidence": 0.29
+ },
+ "RedrawWindow": {
+  "score": 1.57,
+  "confidence": 0.64
+ },
+ "RegCloseKey": {
+  "score": 2.23,
+  "confidence": 0.64
+ },
+ "RegCreateKey": {
+  "score": 2.58,
+  "confidence": 0.66
+ },
+ "RegCreateKeyEx": {
+  "score": 2.44,
+  "confidence": 0.62
+ },
+ "RegDeleteKey": {
+  "score": 2.6,
+  "confidence": 0.67
+ },
+ "RegDeleteValue": {
+  "score": 2.11,
+  "confidence": 0.64
+ },
+ "RegEnumKey": {
+  "score": 1.94,
+  "confidence": 0.5
+ },
+ "RegEnumValue": {
+  "score": 1.85,
+  "confidence": 0.52
+ },
+ "RegGetValue": {
+  "score": 2.4,
+  "confidence": 0.57
+ },
+ "RegSetValue": {
+  "score": 2.39,
+  "confidence": 0.56
+ },
+ "RegisterClass": {
+  "score": 2.75,
+  "confidence": 0.53
+ },
+ "RegisterHotKey": {
+  "score": 2.61,
+  "confidence": 0.57
+ },
+ "RegisterWindowMessage": {
+  "score": 1.7,
+  "confidence": 0.58
+ },
+ "ReleaseCapture": {
+  "score": 1.45,
+  "confidence": 0.68
+ },
+ "ReleaseMutex": {
+  "score": 2.39,
+  "confidence": 0.61
+ },
+ "ReleaseSemaphore": {
+  "score": 1.7,
+  "confidence": 0.6
+ },
+ "SHAddToRecentDocs": {
+  "score": 1.0,
+  "confidence": 0.76
+ },
+ "SHBrowseForFolder": {
+  "score": 2.15,
+  "confidence": 0.64
+ },
+ "SHCreateDirectory": {
+  "score": 1.42,
+  "confidence": 0.65
+ },
+ "SHCreateDirectoryEx": {
+  "score": 1.26,
+  "confidence": 0.74
+ },
+ "SHFileOperation": {
+  "score": 2.09,
+  "confidence": 0.62
+ },
+ "SHGetFileInfo": {
+  "score": 1.97,
+  "confidence": 0.64
+ },
+ "SHGetFolderPath": {
+  "score": 2.23,
+  "confidence": 0.64
+ },
+ "SHGetMalloc": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "SHGetPathFromIDList": {
+  "score": 1.81,
+  "confidence": 0.55
+ },
+ "SHGetSpecialFolderLocation": {
+  "score": 1.83,
+  "confidence": 0.64
+ },
+ "SHGetSpecialFolderPath": {
+  "score": 1.9,
+  "confidence": 0.52
+ },
+ "SHObjectProperties": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "SHOpenWithDialog": {
+  "score": 0.83,
+  "confidence": 0.74
+ },
+ "ScreenToClient": {
+  "score": 2.2,
+  "confidence": 0.6
+ },
+ "ScrollWindow": {
+  "score": 1.71,
+  "confidence": 0.57
+ },
+ "SearchPath": {
+  "score": 1.99,
+  "confidence": 0.64
+ },
+ "SendDlgItemMessage": {
+  "score": 1.83,
+  "confidence": 0.54
+ },
+ "SendInput": {
+  "score": 2.58,
+  "confidence": 0.57
+ },
+ "SendMessageTimeout": {
+  "score": 1.48,
+  "confidence": 0.66
+ },
+ "CallWindowProc": {
+  "score": 1.9,
+  "confidence": 0.49
+ },
+ "CoInitialize": {
+  "score": 2.35,
+  "confidence": 0.61
+ },
+ "DestroyWindow": {
+  "score": 2.53,
+  "confidence": 0.53
+ },
+ "EnumWindows": {
+  "score": 2.49,
+  "confidence": 0.6
+ },
+ "FindWindow": {
+  "score": 3.26,
+  "confidence": 0.54
+ },
+ "GetActiveWindow": {
+  "score": 2.21,
+  "confidence": 0.62
+ },
+ "GetCurrentDirectory": {
+  "score": 2.98,
+  "confidence": 0.62
+ },
+ "GetCurrentProcess": {
+  "score": 3.37,
+  "confidence": 0.52
+ },
+ "GetForegroundWindow": {
+  "score": 2.63,
+  "confidence": 0.56
+ },
+ "GetKeyState": {
+  "score": 3.09,
+  "confidence": 0.4
+ },
+ "GetKeyboardLayout": {
+  "score": 1.75,
+  "confidence": 0.58
+ },
+ "GetKeyboardState": {
+  "score": 2.15,
+  "confidence": 0.62
+ },
+ "GetLocalTime": {
+  "score": 3.09,
+  "confidence": 0.56
+ },
+ "GetLogicalDrives": {
+  "score": 1.79,
+  "confidence": 0.54
+ },
+ "GetSystemTime": {
+  "score": 2.98,
+  "confidence": 0.6
+ },
+ "GetTickCount": {
+  "score": 3.08,
+  "confidence": 0.4
+ },
+ "GetWindowText": {
+  "score": 3.32,
+  "confidence": 0.53
+ },
+ "IsWindow": {
+  "score": 2.34,
+  "confidence": 0.55
+ },
+ "IsWindowVisible": {
+  "score": 2.23,
+  "confidence": 0.6
+ },
+ "MoveFile": {
+  "score": 3.25,
+  "confidence": 0.59
+ },
+ "MoveWindow": {
+  "score": 2.72,
+  "confidence": 0.53
+ },
+ "MultiByteToWideChar": {
+  "score": 2.15,
+  "confidence": 0.6
+ },
+ "OpenClipboard": {
+  "score": 1.99,
+  "confidence": 0.65
+ },
+ "OpenFile": {
+  "score": 1.85,
+  "confidence": 0.5
+ },
+ "QueryPerformanceCounter": {
+  "score": 2.71,
+  "confidence": 0.62
+ },
+ "DestroyIcon": {
+  "score": 1.43,
+  "confidence": 0.68
+ },
+ "DestroyMenu": {
+  "score": 1.32,
+  "confidence": 0.68
+ },
+ "DialogBoxParam": {
+  "score": 2.11,
+  "confidence": 0.59
+ },
+ "DrawFocusRect": {
+  "score": 1.45,
+  "confidence": 0.68
+ },
+ "DrawIcon": {
+  "score": 1.77,
+  "confidence": 0.55
+ },
+ "DrawText": {
+  "score": 3.21,
+  "confidence": 0.34
+ },
+ "Ellipse": {
+  "score": 2.01,
+  "confidence": 0.4
+ },
+ "EmptyClipboard": {
+  "score": 2.47,
+  "confidence": 0.57
+ },
+ "EnableWindow": {
+  "score": 2.77,
+  "confidence": 0.49
+ },
+ "EndPaint": {
+  "score": 1.94,
+  "confidence": 0.6
+ },
+ "EnumDisplayDevicesW": {
+  "score": 1.21,
+  "confidence": 0.7
+ },
+ "EnumDisplayMonitors": {
+  "score": 1.18,
+  "confidence": 0.74
+ },
+ "EnumDisplaySettingsW": {
+  "score": 1.41,
+  "confidence": 0.69
+ },
+ "EnumFontFamiliesW": {
+  "score": 1.01,
+  "confidence": 0.75
+ },
+ "EnumProcessModules": {
+  "score": 1.86,
+  "confidence": 0.52
+ },
+ "EnumProcesses": {
+  "score": 2.17,
+  "confidence": 0.53
+ },
+ "EqualRect": {
+  "score": 1.25,
+  "confidence": 0.7
+ },
+ "EqualSid": {
+  "score": 0.68,
+  "confidence": 0.67
+ },
+ "Escape": {
+  "score": 2.26,
+  "confidence": 0.18
+ },
+ "ExitThread": {
+  "score": 2.61,
+  "confidence": 0.51
+ },
+ "ExtractIcon": {
+  "score": 1.82,
+  "confidence": 0.56
+ },
+ "FileTimeToSystemTime": {
+  "score": 1.68,
+  "confidence": 0.59
+ },
+ "FillRect": {
+  "score": 2.05,
+  "confidence": 0.65
+ },
+ "FindResource": {
+  "score": 1.79,
+  "confidence": 0.64
+ },
+ "FindWindowEx": {
+  "score": 1.87,
+  "confidence": 0.51
+ },
+ "RegOpenKey": {
+  "score": 2.58,
+  "confidence": 0.66
+ },
+ "RegQueryValueEx": {
+  "score": 2.57,
+  "confidence": 0.61
+ },
+ "ReleaseDC": {
+  "score": 2.27,
+  "confidence": 0.6
+ },
+ "SelectObject": {
+  "score": 2.4,
+  "confidence": 0.54
+ },
+ "SetFocus": {
+  "score": 3.28,
+  "confidence": 0.3
+ },
+ "SetParent": {
+  "score": 2.26,
+  "confidence": 0.6
+ },
+ "SetPixel": {
+  "score": 2.55,
+  "confidence": 0.53
+ },
+ "ShowWindow": {
+  "score": 3.59,
+  "confidence": 0.26
+ },
+ "SuspendThread": {
+  "score": 2.63,
+  "confidence": 0.61
+ },
+ "SwapBuffers": {
+  "score": 2.41,
+  "confidence": 0.57
+ },
+ "TerminateProcess": {
+  "score": 2.91,
+  "confidence": 0.65
+ },
+ "WSACleanup": {
+  "score": 1.92,
+  "confidence": 0.52
+ },
+ "WideCharToMultiByte": {
+  "score": 2.06,
+  "confidence": 0.62
+ },
+ "WindowFromPoint": {
+  "score": 2.18,
+  "confidence": 0.63
+ },
+ "recv": {
+  "score": 2.33,
+  "confidence": 0.19
+ },
+ "send": {
+  "score": 4.17,
+  "confidence": 0.34
+ },
+ "socket": {
+  "score": 3.06,
+  "confidence": 0.26
+ },
+ "RtlAllocateHeap": {
+  "score": 1.47,
+  "confidence": 0.56
+ },
+ "RtlAppendUnicodeToString": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "RtlCharToInteger": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "RtlCopyString": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "ZwQuerySystemInformation": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "ZwCreateEvent": {
+  "score": 0.8,
+  "confidence": 0.61
+ },
+ "AbortDoc": {
+  "score": 0.94,
+  "confidence": 0.72
+ },
+ "AddFontResource": {
+  "score": 1.6,
+  "confidence": 0.62
+ },
+ "RtlAppendStringToString": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "RtlAppendUnicodeStringToString": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "RtlAreAllAccessesGranted": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "RtlAreBitsClear": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "RtlAreBitsSet": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "RtlCopySid": {
+  "score": 0.74,
+  "confidence": 0.62
+ },
+ "RtlCreateUnicodeString": {
+  "score": 0.78,
+  "confidence": 0.6
+ },
+ "ZwDeviceIoControlFile": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "ZwDuplicateObject": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "ZwQueryObject": {
+  "score": 0.61,
+  "confidence": 0.68
+ },
+ "RtlAreAnyAccessesGranted": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "ZwPowerInformation": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "AbortPath": {
+  "score": 0.5,
+  "confidence": 0.75
+ },
+ "AccessCheckByType": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "ActivateKeyboardLayout": {
+  "score": 1.26,
+  "confidence": 0.7
+ },
+ "AddAccessAllowedAce": {
+  "score": 1.35,
+  "confidence": 0.65
+ },
+ "AddAccessDeniedAce": {
+  "score": 0.76,
+  "confidence": 0.63
+ },
+ "AddAce": {
+  "score": 1.35,
+  "confidence": 0.67
+ },
+ "AddClipboardFormatListener": {
+  "score": 1.05,
+  "confidence": 0.77
+ },
+ "AddFontResourceEx": {
+  "score": 1.03,
+  "confidence": 0.76
+ },
+ "AdjustTokenPrivileges": {
+  "score": 1.83,
+  "confidence": 0.5
+ },
+ "AdjustWindowRect": {
+  "score": 1.69,
+  "confidence": 0.62
+ },
+ "AdjustWindowRectEx": {
+  "score": 1.44,
+  "confidence": 0.7
+ },
+ "AnimateWindow": {
+  "score": 1.43,
+  "confidence": 0.7
+ },
+ "Arc": {
+  "score": 1.94,
+  "confidence": 0.02
+ },
+ "BeginPath": {
+  "score": 1.1,
+  "confidence": 0.76
+ },
+ "BindMoniker": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "BlockInput": {
+  "score": 1.18,
+  "confidence": 0.72
+ },
+ "BroadcastSystemMessage": {
+  "score": 1.25,
+  "confidence": 0.7
+ },
+ "CalculatePopupWindowPosition": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "CancelDC": {
+  "score": 0.83,
+  "confidence": 0.73
+ },
+ "CascadeWindows": {
+  "score": 0.99,
+  "confidence": 0.7
+ },
+ "ChangeDisplaySettings": {
+  "score": 2.29,
+  "confidence": 0.52
+ },
+ "ChangeDisplaySettingsEx": {
+  "score": 1.37,
+  "confidence": 0.7
+ },
+ "ChangeServiceConfig": {
+  "score": 1.79,
+  "confidence": 0.53
+ },
+ "ChangeServiceConfig2": {
+  "score": 1.15,
+  "confidence": 0.68
+ },
+ "CharLowerBuff": {
+  "score": 0.68,
+  "confidence": 0.72
+ },
+ "Chord": {
+  "score": 1.01,
+  "confidence": 0.52
+ },
+ "CloseDesktop": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "CloseFigure": {
+  "score": 0.79,
+  "confidence": 0.64
+ },
+ "CloseMetaFile": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "CloseWindowStation": {
+  "score": 0.49,
+  "confidence": 0.75
+ },
+ "CoGetClassObject": {
+  "score": 1.44,
+  "confidence": 0.64
+ },
+ "CoGetCurrentProcess": {
+  "score": 0.95,
+  "confidence": 0.7
+ },
+ "CoGetMalloc": {
+  "score": 0.82,
+  "confidence": 0.7
+ },
+ "CoImpersonateClient": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "CoLockObjectExternal": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "CommandLineToArgvW": {
+  "score": 2.34,
+  "confidence": 0.6
+ },
+ "ConvertSecurityDescriptorToStringSecurityDescriptor": {
+  "score": 0.7,
+  "confidence": 0.65
+ },
+ "ConvertStringSidToSid": {
+  "score": 0.84,
+  "confidence": 0.73
+ },
+ "CopyIcon": {
+  "score": 1.28,
+  "confidence": 0.72
+ },
+ "CopyImage": {
+  "score": 1.72,
+  "confidence": 0.58
+ },
+ "CopyRect": {
+  "score": 1.34,
+  "confidence": 0.68
+ },
+ "CreateBitmap": {
+  "score": 1.97,
+  "confidence": 0.61
+ },
+ "CreateCompatibleBitmap": {
+  "score": 1.54,
+  "confidence": 0.66
+ },
+ "CreateCompatibleDC": {
+  "score": 1.4,
+  "confidence": 0.7
+ },
+ "CreateDC": {
+  "score": 1.59,
+  "confidence": 0.62
+ },
+ "CreateEllipticRgn": {
+  "score": 1.17,
+  "confidence": 0.76
+ },
+ "CreateFontIndirect": {
+  "score": 1.6,
+  "confidence": 0.66
+ },
+ "CreateIconIndirect": {
+  "score": 0.87,
+  "confidence": 0.76
+ },
+ "CreateMetaFile": {
+  "score": 0.87,
+  "confidence": 0.74
+ },
+ "CreateProcessWithLogonW": {
+  "score": 1.7,
+  "confidence": 0.57
+ },
+ "CreateRectRgn": {
+  "score": 1.97,
+  "confidence": 0.65
+ },
+ "CreateRestrictedToken": {
+  "score": 0.69,
+  "confidence": 0.72
+ },
+ "CreateService": {
+  "score": 2.37,
+  "confidence": 0.63
+ },
+ "CreateSolidBrush": {
+  "score": 1.58,
+  "confidence": 0.64
+ },
+ "CredRead": {
+  "score": 1.03,
+  "confidence": 0.7
+ },
+ "CredWrite": {
+  "score": 1.17,
+  "confidence": 0.71
+ },
+ "CryptDecrypt": {
+  "score": 1.54,
+  "confidence": 0.67
+ },
+ "CryptEncrypt": {
+  "score": 1.63,
+  "confidence": 0.64
+ },
+ "CryptHashData": {
+  "score": 1.58,
+  "confidence": 0.63
+ },
+ "CryptImportKey": {
+  "score": 1.2,
+  "confidence": 0.74
+ },
+ "CryptReleaseContext": {
+  "score": 1.0,
+  "confidence": 0.75
+ },
+ "CryptSignHash": {
+  "score": 1.21,
+  "confidence": 0.72
+ },
+ "CryptUnprotectData": {
+  "score": 1.74,
+  "confidence": 0.59
+ },
+ "CryptVerifySignature": {
+  "score": 1.34,
+  "confidence": 0.72
+ },
+ "D3D11CreateDevice": {
+  "score": 1.31,
+  "confidence": 0.72
+ },
+ "D3D12CreateDevice": {
+  "score": 1.24,
+  "confidence": 0.75
+ },
+ "DWriteCreateFactory": {
+  "score": 0.77,
+  "confidence": 0.78
+ },
+ "DdeConnect": {
+  "score": 0.61,
+  "confidence": 0.72
+ },
+ "DdeInitialize": {
+  "score": 0.46,
+  "confidence": 0.77
+ },
+ "DebugBreak": {
+  "score": 2.06,
+  "confidence": 0.61
+ },
+ "DeleteCriticalSection": {
+  "score": 1.75,
+  "confidence": 0.54
+ },
+ "DeleteDC": {
+  "score": 1.01,
+  "confidence": 0.74
+ },
+ "DeleteMenu": {
+  "score": 1.63,
+  "confidence": 0.62
+ },
+ "DeleteService": {
+  "score": 2.01,
+  "confidence": 0.48
+ },
+ "DestroyCaret": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "DestroyCursor": {
+  "score": 1.18,
+  "confidence": 0.61
+ },
+ "DialogBoxIndirectParam": {
+  "score": 1.11,
+  "confidence": 0.74
+ },
+ "DisconnectNamedPipe": {
+  "score": 1.45,
+  "confidence": 0.64
+ },
+ "DoDragDrop": {
+  "score": 1.63,
+  "confidence": 0.62
+ },
+ "DragFinish": {
+  "score": 0.77,
+  "confidence": 0.64
+ },
+ "DragQueryFile": {
+  "score": 1.49,
+  "confidence": 0.66
+ },
+ "DrawEdge": {
+  "score": 1.43,
+  "confidence": 0.66
+ },
+ "DrawFrameControl": {
+  "score": 0.97,
+  "confidence": 0.72
+ },
+ "DrawIconEx": {
+  "score": 1.32,
+  "confidence": 0.71
+ },
+ "DuplicateTokenEx": {
+  "score": 1.06,
+  "confidence": 0.72
+ },
+ "EnableMenuItem": {
+  "score": 1.85,
+  "confidence": 0.53
+ },
+ "EnableScrollBar": {
+  "score": 1.28,
+  "confidence": 0.72
+ },
+ "EnableTrace": {
+  "score": 0.62,
+  "confidence": 0.69
+ },
+ "SetActiveWindow": {
+  "score": 2.43,
+  "confidence": 0.57
+ },
+ "SetCapture": {
+  "score": 2.12,
+  "confidence": 0.6
+ },
+ "SetClipboardData": {
+  "score": 2.42,
+  "confidence": 0.62
+ },
+ "SetCurrentDirectory": {
+  "score": 3.02,
+  "confidence": 0.59
+ },
+ "SetCursor": {
+  "score": 2.99,
+  "confidence": 0.39
+ },
+ "SetCursorPos": {
+  "score": 3.08,
+  "confidence": 0.56
+ },
+ "SetEnvironmentVariable": {
+  "score": 3.45,
+  "confidence": 0.53
+ },
+ "SetForegroundWindow": {
+  "score": 2.66,
+  "confidence": 0.52
+ },
+ "SetMapMode": {
+  "score": 1.3,
+  "confidence": 0.7
+ },
+ "SetMenu": {
+  "score": 1.83,
+  "confidence": 0.53
+ },
+ "SetPriorityClass": {
+  "score": 2.09,
+  "confidence": 0.64
+ },
+ "SetProcessAffinityMask": {
+  "score": 1.74,
+  "confidence": 0.55
+ },
+ "SetSecurityDescriptorDacl": {
+  "score": 1.04,
+  "confidence": 0.7
+ },
+ "SetSecurityDescriptorGroup": {
+  "score": 0.61,
+  "confidence": 0.71
+ },
+ "SetSecurityDescriptorOwner": {
+  "score": 1.18,
+  "confidence": 0.67
+ },
+ "SetSecurityDescriptorSacl": {
+  "score": 0.95,
+  "confidence": 0.73
+ },
+ "SetSecurityInfo": {
+  "score": 1.36,
+  "confidence": 0.66
+ },
+ "SetServiceStatus": {
+  "score": 1.56,
+  "confidence": 0.6
+ },
+ "SetSystemTime": {
+  "score": 2.13,
+  "confidence": 0.62
+ },
+ "SetTextColor": {
+  "score": 2.2,
+  "confidence": 0.62
+ },
+ "SetThreadPriority": {
+  "score": 2.6,
+  "confidence": 0.59
+ },
+ "SetTimer": {
+  "score": 3.15,
+  "confidence": 0.56
+ },
+ "SetWindowPos": {
+  "score": 2.64,
+  "confidence": 0.52
+ },
+ "SetWindowText": {
+  "score": 3.59,
+  "confidence": 0.27
+ },
+ "ShowCursor": {
+  "score": 2.71,
+  "confidence": 0.44
+ },
+ "ExtTextOut": {
+  "score": 1.46,
+  "confidence": 0.68
+ },
+ "ExtractAssociatedIcon": {
+  "score": 1.15,
+  "confidence": 0.76
+ },
+ "ExtractIconEx": {
+  "score": 1.54,
+  "confidence": 0.65
+ },
+ "FatalAppExit": {
+  "score": 1.32,
+  "confidence": 0.7
+ },
+ "FileTimeToDosDateTime": {
+  "score": 1.16,
+  "confidence": 0.7
+ },
+ "FillPath": {
+  "score": 0.97,
+  "confidence": 0.72
+ },
+ "FindFirstChangeNotification": {
+  "score": 1.26,
+  "confidence": 0.7
+ },
+ "FlashWindow": {
+  "score": 1.88,
+  "confidence": 0.62
+ },
+ "FloodFill": {
+  "score": 2.27,
+  "confidence": 0.31
+ },
+ "FreeEnvironmentStrings": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "FreeResource": {
+  "score": 0.77,
+  "confidence": 0.71
+ },
+ "FreeSid": {
+  "score": 0.95,
+  "confidence": 0.53
+ },
+ "GetACP": {
+  "score": 1.47,
+  "confidence": 0.6
+ },
+ "GetAce": {
+  "score": 0.66,
+  "confidence": 0.69
+ },
+ "GetAclInformation": {
+  "score": 0.98,
+  "confidence": 0.52
+ },
+ "GetActiveProcessorCount": {
+  "score": 1.16,
+  "confidence": 0.68
+ },
+ "GetAncestor": {
+  "score": 0.89,
+  "confidence": 0.7
+ },
+ "GetCaretPos": {
+  "score": 1.54,
+  "confidence": 0.64
+ },
+ "GetCharWidth": {
+  "score": 1.41,
+  "confidence": 0.7
+ },
+ "GetClassInfo": {
+  "score": 1.86,
+  "confidence": 0.63
+ },
+ "GetClassLong": {
+  "score": 1.14,
+  "confidence": 0.74
+ },
+ "GetClassName": {
+  "score": 2.3,
+  "confidence": 0.62
+ },
+ "GetClipboardData": {
+  "score": 2.88,
+  "confidence": 0.45
+ },
+ "GetClipboardOwner": {
+  "score": 0.79,
+  "confidence": 0.72
+ },
+ "GetComboBoxInfo": {
+  "score": 0.76,
+  "confidence": 0.75
+ },
+ "gethostname": {
+  "score": 1.42,
+  "confidence": 0.52
+ },
+ "recvfrom": {
+  "score": 2.34,
+  "confidence": 0.26
+ },
+ "select": {
+  "score": 2.03,
+  "confidence": 0.0
+ },
+ "sendto": {
+  "score": 3.28,
+  "confidence": 0.31
+ },
+ "setsockopt": {
+  "score": 2.92,
+  "confidence": 0.62
+ },
+ "shutdown": {
+  "score": 3.86,
+  "confidence": 0.24
+ },
+ "timeGetTime": {
+  "score": 2.09,
+  "confidence": 0.64
+ },
+ "wsprintf": {
+  "score": 2.62,
+  "confidence": 0.55
+ },
+ "CopyFile": {
+  "score": 3.56,
+  "confidence": 0.53
+ },
+ "CreateDirectory": {
+  "score": 3.54,
+  "confidence": 0.53
+ },
+ "CreateMutex": {
+  "score": 2.98,
+  "confidence": 0.66
+ },
+ "CreateSemaphore": {
+  "score": 2.2,
+  "confidence": 0.54
+ },
+ "DeleteFile": {
+  "score": 4.11,
+  "confidence": 0.48
+ },
+ "FindNextFile": {
+  "score": 2.48,
+  "confidence": 0.62
+ },
+ "FormatMessage": {
+  "score": 2.58,
+  "confidence": 0.62
+ },
+ "GetFileAttributes": {
+  "score": 3.55,
+  "confidence": 0.54
+ },
+ "GetModuleFileName": {
+  "score": 2.89,
+  "confidence": 0.61
+ },
+ "GetTempFileName": {
+  "score": 2.36,
+  "confidence": 0.6
+ },
+ "GetTempPath": {
+  "score": 3.13,
+  "confidence": 0.54
+ },
+ "OutputDebugString": {
+  "score": 2.42,
+  "confidence": 0.58
+ },
+ "NtDeviceIoControlFile": {
+  "score": 0.86,
+  "confidence": 0.57
+ },
+ "NtQueryObject": {
+  "score": 0.9,
+  "confidence": 0.55
+ },
+ "AbortSystemShutdown": {
+  "score": 0.89,
+  "confidence": 0.7
+ },
+ "OpenMutexW": {
+  "score": 1.45,
+  "confidence": 0.66
+ },
+ "OpenSemaphoreW": {
+  "score": 1.26,
+  "confidence": 0.69
+ },
+ "GetModuleFileNameEx": {
+  "score": 1.51,
+  "confidence": 0.64
+ },
+ "GetModuleInformation": {
+  "score": 1.17,
+  "confidence": 0.68
+ },
+ "GetMonitorInfo": {
+  "score": 1.46,
+  "confidence": 0.68
+ },
+ "GetNativeSystemInfo": {
+  "score": 1.27,
+  "confidence": 0.69
+ },
+ "GetOEMCP": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "GetOpenClipboardWindow": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "GetOutlineTextMetrics": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "GetPaletteEntries": {
+  "score": 0.93,
+  "confidence": 0.74
+ },
+ "GetPerformanceInfo": {
+  "score": 1.02,
+  "confidence": 0.71
+ },
+ "GetPixelFormat": {
+  "score": 1.09,
+  "confidence": 0.72
+ },
+ "GetPriorityClass": {
+  "score": 1.9,
+  "confidence": 0.5
+ },
+ "GetPrivateProfileInt": {
+  "score": 1.33,
+  "confidence": 0.68
+ },
+ "GetPrivateProfileString": {
+  "score": 2.14,
+  "confidence": 0.6
+ },
+ "GetProcessId": {
+  "score": 2.72,
+  "confidence": 0.66
+ },
+ "GetProcessMemoryInfo": {
+  "score": 1.73,
+  "confidence": 0.57
+ },
+ "GetProcessTimes": {
+  "score": 1.92,
+  "confidence": 0.5
+ },
+ "GetProcessWorkingSetSize": {
+  "score": 1.46,
+  "confidence": 0.61
+ },
+ "GetProfileInt": {
+  "score": 1.43,
+  "confidence": 0.66
+ },
+ "GetProfileString": {
+  "score": 1.9,
+  "confidence": 0.49
+ },
+ "GetProp": {
+  "score": 1.8,
+  "confidence": 0.54
+ },
+ "GetRawInputData": {
+  "score": 1.34,
+  "confidence": 0.7
+ },
+ "GetScrollInfo": {
+  "score": 1.31,
+  "confidence": 0.72
+ },
+ "GetScrollPos": {
+  "score": 1.5,
+  "confidence": 0.64
+ },
+ "GetSecurityDescriptorOwner": {
+  "score": 0.96,
+  "confidence": 0.68
+ },
+ "GetSecurityInfo": {
+  "score": 1.5,
+  "confidence": 0.63
+ },
+ "GetShortPathName": {
+  "score": 2.15,
+  "confidence": 0.6
+ },
+ "GetStartupInfoW": {
+  "score": 1.65,
+  "confidence": 0.58
+ },
+ "GetSystemDirectory": {
+  "score": 2.38,
+  "confidence": 0.57
+ },
+ "GetSystemInfo": {
+  "score": 2.55,
+  "confidence": 0.56
+ },
+ "GetSystemTimeAdjustment": {
+  "score": 0.61,
+  "confidence": 0.69
+ },
+ "GetSystemTimes": {
+  "score": 1.04,
+  "confidence": 0.72
+ },
+ "GetSystemWow64Directory": {
+  "score": 0.89,
+  "confidence": 0.7
+ },
+ "GetTabbedTextExtent": {
+  "score": 0.77,
+  "confidence": 0.74
+ },
+ "GetTextAlign": {
+  "score": 1.27,
+  "confidence": 0.69
+ },
+ "GetTextColor": {
+  "score": 1.81,
+  "confidence": 0.55
+ },
+ "GetTextExtentPoint": {
+  "score": 1.35,
+  "confidence": 0.71
+ },
+ "GetTextExtentPoint32": {
+  "score": 1.42,
+  "confidence": 0.68
+ },
+ "GetTextMetrics": {
+  "score": 1.53,
+  "confidence": 0.64
+ },
+ "GetThreadContext": {
+  "score": 1.99,
+  "confidence": 0.46
+ },
+ "GetThreadId": {
+  "score": 2.11,
+  "confidence": 0.61
+ },
+ "GetThreadLocale": {
+  "score": 0.75,
+  "confidence": 0.7
+ },
+ "GetThreadPriority": {
+  "score": 2.32,
+  "confidence": 0.54
+ },
+ "GetThreadTimes": {
+  "score": 1.41,
+  "confidence": 0.64
+ },
+ "GetTimeFormat": {
+  "score": 2.04,
+  "confidence": 0.62
+ },
+ "GetTitleBarInfo": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "GetTouchInputInfo": {
+  "score": 1.12,
+  "confidence": 0.77
+ },
+ "GetUpdateRect": {
+  "score": 1.13,
+  "confidence": 0.7
+ },
+ "GetUpdateRgn": {
+  "score": 1.09,
+  "confidence": 0.74
+ },
+ "GetUserObjectInformation": {
+  "score": 0.76,
+  "confidence": 0.7
+ },
+ "GetUserObjectSecurity": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "GetVersionEx": {
+  "score": 2.49,
+  "confidence": 0.59
+ },
+ "GetVolumeInformation": {
+  "score": 1.81,
+  "confidence": 0.55
+ },
+ "GetWindow": {
+  "score": 2.14,
+  "confidence": 0.56
+ },
+ "GetWindowDC": {
+  "score": 1.58,
+  "confidence": 0.63
+ },
+ "GetWindowLongPtr": {
+  "score": 1.96,
+  "confidence": 0.6
+ },
+ "GetWindowRect": {
+  "score": 2.49,
+  "confidence": 0.62
+ },
+ "GetWindowRgn": {
+  "score": 1.39,
+  "confidence": 0.71
+ },
+ "GetWindowThreadProcessId": {
+  "score": 1.6,
+  "confidence": 0.62
+ },
+ "GetWorldTransform": {
+  "score": 0.63,
+  "confidence": 0.69
+ },
+ "GlobalAlloc": {
+  "score": 2.77,
+  "confidence": 0.6
+ },
+ "GlobalFree": {
+  "score": 1.88,
+  "confidence": 0.5
+ },
+ "HeapValidate": {
+  "score": 1.03,
+  "confidence": 0.72
+ },
+ "HideCaret": {
+  "score": 0.87,
+  "confidence": 0.74
+ },
+ "HttpOpenRequest": {
+  "score": 1.68,
+  "confidence": 0.61
+ },
+ "ILCreateFromPath": {
+  "score": 0.89,
+  "confidence": 0.72
+ },
+ "ILFindChild": {
+  "score": 0.49,
+  "confidence": 0.78
+ },
+ "ILFree": {
+  "score": 0.39,
+  "confidence": 0.84
+ },
+ "ILGetNext": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "ILGetSize": {
+  "score": 0.69,
+  "confidence": 0.68
+ },
+ "IcmpSendEcho": {
+  "score": 1.69,
+  "confidence": 0.6
+ },
+ "ImageNtHeader": {
+  "score": 0.94,
+  "confidence": 0.55
+ },
+ "ImpersonateLoggedOnUser": {
+  "score": 1.56,
+  "confidence": 0.6
+ },
+ "ImpersonateSelf": {
+  "score": 1.51,
+  "confidence": 0.62
+ },
+ "InflateRect": {
+  "score": 1.14,
+  "confidence": 0.72
+ },
+ "InitializeAcl": {
+  "score": 1.39,
+  "confidence": 0.68
+ },
+ "EncryptFile": {
+  "score": 1.69,
+  "confidence": 0.57
+ },
+ "EndDialog": {
+  "score": 2.28,
+  "confidence": 0.58
+ },
+ "EndDoc": {
+  "score": 1.25,
+  "confidence": 0.65
+ },
+ "EndPage": {
+  "score": 0.96,
+  "confidence": 0.68
+ },
+ "EndUpdateResource": {
+  "score": 0.69,
+  "confidence": 0.74
+ },
+ "EnumChildWindows": {
+  "score": 1.8,
+  "confidence": 0.56
+ },
+ "EnumClipboardFormats": {
+  "score": 1.17,
+  "confidence": 0.74
+ },
+ "EnumDateFormatsEx": {
+  "score": 0.72,
+  "confidence": 0.75
+ },
+ "EnumDependentServicesW": {
+  "score": 0.86,
+  "confidence": 0.7
+ },
+ "EnumDisplaySettingsExW": {
+  "score": 0.78,
+  "confidence": 0.72
+ },
+ "EnumFontFamiliesExW": {
+  "score": 0.81,
+  "confidence": 0.76
+ },
+ "EnumFontsW": {
+  "score": 1.55,
+  "confidence": 0.64
+ },
+ "EnumProcessModulesEx": {
+  "score": 0.99,
+  "confidence": 0.69
+ },
+ "EnumResourceLanguagesW": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "EnumResourceNames": {
+  "score": 0.95,
+  "confidence": 0.75
+ },
+ "EnumResourceTypes": {
+  "score": 0.81,
+  "confidence": 0.76
+ },
+ "EnumServicesStatus": {
+  "score": 1.67,
+  "confidence": 0.58
+ },
+ "EnumThreadWindows": {
+  "score": 0.94,
+  "confidence": 0.72
+ },
+ "EventAccessQuery": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "EventRegister": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "EventUnregister": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "EventWrite": {
+  "score": 0.88,
+  "confidence": 0.57
+ },
+ "ExcludeClipRect": {
+  "score": 1.03,
+  "confidence": 0.72
+ },
+ "ExitWindowsEx": {
+  "score": 2.29,
+  "confidence": 0.55
+ },
+ "ExpandEnvironmentStrings": {
+  "score": 1.75,
+  "confidence": 0.59
+ },
+ "GetCommConfig": {
+  "score": 0.74,
+  "confidence": 0.72
+ },
+ "GetCommState": {
+  "score": 1.13,
+  "confidence": 0.7
+ },
+ "GetCompressedFileSize": {
+  "score": 1.01,
+  "confidence": 0.74
+ },
+ "GetComputerNameEx": {
+  "score": 1.56,
+  "confidence": 0.66
+ },
+ "GetDeviceGammaRamp": {
+  "score": 0.76,
+  "confidence": 0.72
+ },
+ "GetDpiForSystem": {
+  "score": 1.05,
+  "confidence": 0.76
+ },
+ "GetDpiForWindow": {
+  "score": 1.09,
+  "confidence": 0.79
+ },
+ "GetDynamicTimeZoneInformation": {
+  "score": 1.28,
+  "confidence": 0.71
+ },
+ "GetEnvironmentStrings": {
+  "score": 1.34,
+  "confidence": 0.68
+ },
+ "GetEnvironmentVariable": {
+  "score": 3.66,
+  "confidence": 0.46
+ },
+ "GetExitCodeThread": {
+  "score": 1.67,
+  "confidence": 0.59
+ },
+ "GetListBoxInfo": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "GetLogColorSpace": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "GetLogicalProcessorInformationEx": {
+  "score": 0.77,
+  "confidence": 0.62
+ },
+ "GetLongPathNameTransacted": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "GetMachineTypeAttributes": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "GetMapMode": {
+  "score": 0.96,
+  "confidence": 0.7
+ },
+ "GetMappedFileName": {
+  "score": 0.82,
+  "confidence": 0.73
+ },
+ "GetMenuBarInfo": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "GetMenuDefaultItem": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "GetMenuItemCount": {
+  "score": 1.43,
+  "confidence": 0.7
+ },
+ "GetMenuItemInfo": {
+  "score": 1.09,
+  "confidence": 0.76
+ },
+ "GetMessagePos": {
+  "score": 1.5,
+  "confidence": 0.62
+ },
+ "GetMessageTime": {
+  "score": 1.28,
+  "confidence": 0.67
+ },
+ "GetModuleBaseName": {
+  "score": 1.45,
+  "confidence": 0.66
+ },
+ "SleepEx": {
+  "score": 1.48,
+  "confidence": 0.62
+ },
+ "StartService": {
+  "score": 2.32,
+  "confidence": 0.62
+ },
+ "StretchBlt": {
+  "score": 1.86,
+  "confidence": 0.64
+ },
+ "SubtractRect": {
+  "score": 1.13,
+  "confidence": 0.76
+ },
+ "SwitchToThread": {
+  "score": 1.07,
+  "confidence": 0.73
+ },
+ "SystemParametersInfo": {
+  "score": 2.54,
+  "confidence": 0.54
+ },
+ "SystemTimeToFileTime": {
+  "score": 1.81,
+  "confidence": 0.55
+ },
+ "TerminateThread": {
+  "score": 2.31,
+  "confidence": 0.57
+ },
+ "TlsAlloc": {
+  "score": 1.51,
+  "confidence": 0.62
+ },
+ "TlsGetValue": {
+  "score": 1.64,
+  "confidence": 0.6
+ },
+ "TlsSetValue": {
+  "score": 1.28,
+  "confidence": 0.7
+ },
+ "TrackPopupMenu": {
+  "score": 1.8,
+  "confidence": 0.56
+ },
+ "TranslateMessage": {
+  "score": 2.14,
+  "confidence": 0.6
+ },
+ "UnhookWindowsHookEx": {
+  "score": 1.67,
+  "confidence": 0.58
+ },
+ "UnregisterClass": {
+  "score": 2.04,
+  "confidence": 0.62
+ },
+ "VirtualLock": {
+  "score": 1.11,
+  "confidence": 0.72
+ },
+ "WSAGetLastError": {
+  "score": 2.33,
+  "confidence": 0.62
+ },
+ "WSARecv": {
+  "score": 1.98,
+  "confidence": 0.62
+ },
+ "WSASend": {
+  "score": 1.84,
+  "confidence": 0.52
+ },
+ "WaitForMultipleObjects": {
+  "score": 2.43,
+  "confidence": 0.58
+ },
+ "WinExec": {
+  "score": 2.68,
+  "confidence": 0.53
+ },
+ "WritePrivateProfileString": {
+  "score": 1.91,
+  "confidence": 0.5
+ },
+ "accept": {
+  "score": 2.47,
+  "confidence": 0.03
+ },
+ "bind": {
+  "score": 2.44,
+  "confidence": 0.1
+ },
+ "gethostbyname": {
+  "score": 2.09,
+  "confidence": 0.36
+ },
+ "PrintWindow": {
+  "score": 2.07,
+  "confidence": 0.41
+ },
+ "PrivilegeCheck": {
+  "score": 1.06,
+  "confidence": 0.48
+ },
+ "Process32First": {
+  "score": 1.88,
+  "confidence": 0.52
+ },
+ "Process32Next": {
+  "score": 1.89,
+  "confidence": 0.51
+ },
+ "PurgeComm": {
+  "score": 0.91,
+  "confidence": 0.72
+ },
+ "QueryDisplayConfig": {
+  "score": 1.08,
+  "confidence": 0.73
+ },
+ "QueryDosDevice": {
+  "score": 1.47,
+  "confidence": 0.61
+ },
+ "QueryServiceConfig": {
+  "score": 1.82,
+  "confidence": 0.52
+ },
+ "QueryServiceConfig2": {
+  "score": 1.15,
+  "confidence": 0.69
+ },
+ "QueryServiceStatus": {
+  "score": 2.22,
+  "confidence": 0.56
+ },
+ "QueryServiceStatusEx": {
+  "score": 1.75,
+  "confidence": 0.55
+ },
+ "ReOpenFile": {
+  "score": 1.03,
+  "confidence": 0.71
+ },
+ "ReadDirectoryChangesExW": {
+  "score": 0.95,
+  "confidence": 0.72
+ },
+ "ReadEncryptedFileRaw": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "ReadEventLog": {
+  "score": 2.09,
+  "confidence": 0.51
+ },
+ "RealizePalette": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "RegConnectRegistry": {
+  "score": 1.28,
+  "confidence": 0.71
+ },
+ "RegDeleteKeyEx": {
+  "score": 1.41,
+  "confidence": 0.68
+ },
+ "RegDeleteKeyValue": {
+  "score": 1.69,
+  "confidence": 0.6
+ },
+ "RegDeleteTree": {
+  "score": 1.41,
+  "confidence": 0.68
+ },
+ "RegEnumKeyEx": {
+  "score": 1.75,
+  "confidence": 0.56
+ },
+ "RegFlushKey": {
+  "score": 1.23,
+  "confidence": 0.72
+ },
+ "RegLoadKey": {
+  "score": 1.55,
+  "confidence": 0.64
+ },
+ "RegNotifyChangeKeyValue": {
+  "score": 1.27,
+  "confidence": 0.7
+ },
+ "RegQueryInfoKey": {
+  "score": 1.9,
+  "confidence": 0.62
+ },
+ "RegQueryValue": {
+  "score": 2.28,
+  "confidence": 0.58
+ },
+ "RegRenameKey": {
+  "score": 1.3,
+  "confidence": 0.66
+ },
+ "RegRestoreKey": {
+  "score": 1.14,
+  "confidence": 0.71
+ },
+ "RegSaveKey": {
+  "score": 1.38,
+  "confidence": 0.69
+ },
+ "RegSetKeyValue": {
+  "score": 1.81,
+  "confidence": 0.53
+ },
+ "RegisterClipboardFormat": {
+  "score": 1.17,
+  "confidence": 0.76
+ },
+ "RegisterDeviceNotification": {
+  "score": 1.35,
+  "confidence": 0.64
+ },
+ "RegisterDragDrop": {
+  "score": 1.03,
+  "confidence": 0.76
+ },
+ "RegisterServiceCtrlHandler": {
+  "score": 1.7,
+  "confidence": 0.54
+ },
+ "RegisterServiceCtrlHandlerEx": {
+  "score": 1.27,
+  "confidence": 0.65
+ },
+ "RegisterTouchWindow": {
+  "score": 0.6,
+  "confidence": 0.74
+ },
+ "RemoveFontResource": {
+  "score": 1.11,
+  "confidence": 0.75
+ },
+ "RemoveMenu": {
+  "score": 1.79,
+  "confidence": 0.54
+ },
+ "RemoveProp": {
+  "score": 1.51,
+  "confidence": 0.64
+ },
+ "ResumeThread": {
+  "score": 2.26,
+  "confidence": 0.61
+ },
+ "RoundRect": {
+  "score": 1.94,
+  "confidence": 0.5
+ },
+ "SHAppBarMessage": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "SHAutoComplete": {
+  "score": 0.97,
+  "confidence": 0.78
+ },
+ "SHDoDragDrop": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "SHEmptyRecycleBin": {
+  "score": 1.51,
+  "confidence": 0.66
+ },
+ "SHFindFiles": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "SHFormatDrive": {
+  "score": 0.95,
+  "confidence": 0.68
+ },
+ "SHFree": {
+  "score": 1.0,
+  "confidence": 0.72
+ },
+ "SHGetDesktopFolder": {
+  "score": 1.52,
+  "confidence": 0.64
+ },
+ "SHGetDiskFreeSpaceEx": {
+  "score": 1.55,
+  "confidence": 0.65
+ },
+ "OleCreateFromFile": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "OleCreateLink": {
+  "score": 0.38,
+  "confidence": 0.81
+ },
+ "OleDraw": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "OleGetClipboard": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "OleInitialize": {
+  "score": 1.69,
+  "confidence": 0.57
+ },
+ "OleSetClipboard": {
+  "score": 1.14,
+  "confidence": 0.68
+ },
+ "OleTranslateAccelerator": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "OpenSCManager": {
+  "score": 2.17,
+  "confidence": 0.54
+ },
+ "OpenThreadToken": {
+  "score": 1.2,
+  "confidence": 0.7
+ },
+ "PatBlt": {
+  "score": 1.62,
+  "confidence": 0.59
+ },
+ "PathCombine": {
+  "score": 1.6,
+  "confidence": 0.63
+ },
+ "PathFileExists": {
+  "score": 2.14,
+  "confidence": 0.64
+ },
+ "PathRemoveFileSpec": {
+  "score": 1.04,
+  "confidence": 0.74
+ },
+ "PdhCollectQueryData": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "PdhOpenQuery": {
+  "score": 0.86,
+  "confidence": 0.71
+ },
+ "PeekNamedPipe": {
+  "score": 1.53,
+  "confidence": 0.64
+ },
+ "PickIconDlg": {
+  "score": 0.77,
+  "confidence": 0.73
+ },
+ "Pie": {
+  "score": 1.87,
+  "confidence": 0.07
+ },
+ "PlayEnhMetaFile": {
+  "score": 0.75,
+  "confidence": 0.7
+ },
+ "PlayMetaFile": {
+  "score": 1.07,
+  "confidence": 0.72
+ },
+ "PolyBezier": {
+  "score": 0.94,
+  "confidence": 0.76
+ },
+ "PolyBezierTo": {
+  "score": 0.69,
+  "confidence": 0.74
+ },
+ "PolyPolygon": {
+  "score": 0.8,
+  "confidence": 0.72
+ },
+ "Polyline": {
+  "score": 1.88,
+  "confidence": 0.48
+ },
+ "PostThreadMessage": {
+  "score": 2.02,
+  "confidence": 0.6
+ },
+ "InitializeCriticalSectionAndSpinCount": {
+  "score": 0.95,
+  "confidence": 0.7
+ },
+ "InitializeSecurityDescriptor": {
+  "score": 1.19,
+  "confidence": 0.68
+ },
+ "InitializeSid": {
+  "score": 0.8,
+  "confidence": 0.71
+ },
+ "InitiateShutdown": {
+  "score": 1.43,
+  "confidence": 0.62
+ },
+ "InitiateSystemShutdown": {
+  "score": 1.47,
+  "confidence": 0.64
+ },
+ "InitiateSystemShutdownEx": {
+  "score": 0.9,
+  "confidence": 0.7
+ },
+ "InsertMenu": {
+  "score": 1.27,
+  "confidence": 0.74
+ },
+ "InsertMenuItem": {
+  "score": 1.08,
+  "confidence": 0.76
+ },
+ "InternetOpen": {
+  "score": 1.92,
+  "confidence": 0.63
+ },
+ "InternetReadFile": {
+  "score": 1.62,
+  "confidence": 0.64
+ },
+ "IntersectRect": {
+  "score": 1.73,
+  "confidence": 0.58
+ },
+ "InvalidateRect": {
+  "score": 1.81,
+  "confidence": 0.64
+ },
+ "IsCharAlpha": {
+  "score": 1.81,
+  "confidence": 0.54
+ },
+ "IsCharAlphaNumeric": {
+  "score": 1.94,
+  "confidence": 0.49
+ },
+ "IsCharUpper": {
+  "score": 1.63,
+  "confidence": 0.62
+ },
+ "IsChild": {
+  "score": 1.51,
+  "confidence": 0.5
+ },
+ "IsClipboardFormatAvailable": {
+  "score": 1.45,
+  "confidence": 0.66
+ },
+ "IsDialogMessage": {
+  "score": 1.64,
+  "confidence": 0.61
+ },
+ "IsDlgButtonChecked": {
+  "score": 1.53,
+  "confidence": 0.66
+ },
+ "IsIconic": {
+  "score": 1.68,
+  "confidence": 0.59
+ },
+ "IsMenu": {
+  "score": 1.4,
+  "confidence": 0.64
+ },
+ "IsProcessorFeaturePresent": {
+  "score": 1.59,
+  "confidence": 0.58
+ },
+ "IsRectEmpty": {
+  "score": 1.8,
+  "confidence": 0.53
+ },
+ "IsValidSid": {
+  "score": 1.58,
+  "confidence": 0.6
+ },
+ "IsWow64Process": {
+  "score": 2.23,
+  "confidence": 0.54
+ },
+ "SetSystemCursor": {
+  "score": 1.51,
+  "confidence": 0.66
+ },
+ "SetSystemTimeAdjustment": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "SetTextAlign": {
+  "score": 1.48,
+  "confidence": 0.64
+ },
+ "SetThreadAffinityMask": {
+  "score": 1.6,
+  "confidence": 0.62
+ },
+ "SetThreadExecutionState": {
+  "score": 1.38,
+  "confidence": 0.69
+ },
+ "SetTimeZoneInformation": {
+  "score": 1.6,
+  "confidence": 0.62
+ },
+ "SetTokenInformation": {
+  "score": 1.4,
+  "confidence": 0.64
+ },
+ "SetUserObjectInformation": {
+  "score": 0.65,
+  "confidence": 0.67
+ },
+ "SetUserObjectSecurity": {
+  "score": 0.62,
+  "confidence": 0.68
+ },
+ "SetVolumeLabel": {
+  "score": 1.55,
+  "confidence": 0.62
+ },
+ "SetVolumeMountPoint": {
+  "score": 0.86,
+  "confidence": 0.73
+ },
+ "SetWindowLong": {
+  "score": 2.75,
+  "confidence": 0.48
+ },
+ "SetWindowLongPtr": {
+  "score": 2.21,
+  "confidence": 0.6
+ },
+ "SetWindowPlacement": {
+  "score": 1.52,
+  "confidence": 0.66
+ },
+ "SetWindowRgn": {
+  "score": 1.8,
+  "confidence": 0.64
+ },
+ "ShellAbout": {
+  "score": 0.99,
+  "confidence": 0.75
+ },
+ "Shell_NotifyIcon": {
+  "score": 2.09,
+  "confidence": 0.66
+ },
+ "ShowScrollBar": {
+  "score": 1.37,
+  "confidence": 0.7
+ },
+ "SizeofResource": {
+  "score": 1.07,
+  "confidence": 0.76
+ },
+ "StartDoc": {
+  "score": 1.28,
+  "confidence": 0.74
+ },
+ "StartPage": {
+  "score": 1.31,
+  "confidence": 0.33
+ },
+ "SwitchToThisWindow": {
+  "score": 1.47,
+  "confidence": 0.65
+ },
+ "SymFromAddr": {
+  "score": 0.75,
+  "confidence": 0.72
+ },
+ "SymInitialize": {
+  "score": 0.71,
+  "confidence": 0.74
+ },
+ "Thread32First": {
+  "score": 1.32,
+  "confidence": 0.68
+ },
+ "Thread32Next": {
+  "score": 1.08,
+  "confidence": 0.74
+ },
+ "TlsFree": {
+  "score": 1.03,
+  "confidence": 0.72
+ },
+ "ToAscii": {
+  "score": 1.81,
+  "confidence": 0.52
+ },
+ "ToUnicode": {
+  "score": 1.44,
+  "confidence": 0.62
+ },
+ "TrackMouseEvent": {
+  "score": 1.03,
+  "confidence": 0.76
+ },
+ "TrackPopupMenuEx": {
+  "score": 0.95,
+  "confidence": 0.76
+ },
+ "TransactNamedPipe": {
+  "score": 1.2,
+  "confidence": 0.68
+ },
+ "TranslateAccelerator": {
+  "score": 1.36,
+  "confidence": 0.7
+ },
+ "TryEnterCriticalSection": {
+  "score": 1.77,
+  "confidence": 0.55
+ },
+ "UnhandledExceptionFilter": {
+  "score": 1.03,
+  "confidence": 0.7
+ },
+ "UnlockFile": {
+  "score": 1.4,
+  "confidence": 0.64
+ },
+ "UnregisterHotKey": {
+  "score": 1.76,
+  "confidence": 0.58
+ },
+ "UnregisterWait": {
+  "score": 0.85,
+  "confidence": 0.74
+ },
+ "UpdateResource": {
+  "score": 1.57,
+  "confidence": 0.64
+ },
+ "UpdateWindow": {
+  "score": 2.02,
+  "confidence": 0.61
+ },
+ "VerifyVersionInfo": {
+  "score": 1.21,
+  "confidence": 0.68
+ },
+ "VirtualAlloc2": {
+  "score": 0.87,
+  "confidence": 0.72
+ },
+ "VirtualFreeEx": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "VirtualProtectEx": {
+  "score": 1.59,
+  "confidence": 0.62
+ },
+ "VirtualQueryEx": {
+  "score": 1.16,
+  "confidence": 0.7
+ },
+ "VirtualUnlock": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "WNetAddConnection2": {
+  "score": 1.01,
+  "confidence": 0.72
+ },
+ "WSAAccept": {
+  "score": 1.23,
+  "confidence": 0.72
+ },
+ "WSADuplicateSocket": {
+  "score": 0.66,
+  "confidence": 0.66
+ },
+ "WSAEnumNameSpaceProviders": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "SetCaretPos": {
+  "score": 1.44,
+  "confidence": 0.66
+ },
+ "SetClassLong": {
+  "score": 1.3,
+  "confidence": 0.68
+ },
+ "SetClassLongPtr": {
+  "score": 0.97,
+  "confidence": 0.72
+ },
+ "SetClipboardViewer": {
+  "score": 0.94,
+  "confidence": 0.74
+ },
+ "SetCommBreak": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "SetCommState": {
+  "score": 1.07,
+  "confidence": 0.7
+ },
+ "SetCommTimeouts": {
+  "score": 1.06,
+  "confidence": 0.7
+ },
+ "SetComputerName": {
+  "score": 1.9,
+  "confidence": 0.52
+ },
+ "SetComputerNameEx": {
+  "score": 1.16,
+  "confidence": 0.69
+ },
+ "SetCriticalSectionSpinCount": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "SetDIBColorTable": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "SetDIBits": {
+  "score": 1.11,
+  "confidence": 0.74
+ },
+ "SetDIBitsToDevice": {
+  "score": 0.96,
+  "confidence": 0.75
+ },
+ "SetDlgItemInt": {
+  "score": 1.4,
+  "confidence": 0.7
+ },
+ "SetDlgItemText": {
+  "score": 2.37,
+  "confidence": 0.62
+ },
+ "SetDoubleClickTime": {
+  "score": 0.91,
+  "confidence": 0.75
+ },
+ "SetErrorMode": {
+  "score": 1.62,
+  "confidence": 0.6
+ },
+ "SetFileSecurity": {
+  "score": 1.7,
+  "confidence": 0.57
+ },
+ "SetProcessDPIAware": {
+  "score": 1.86,
+  "confidence": 0.55
+ },
+ "SetProcessDpiAwarenessContext": {
+  "score": 1.2,
+  "confidence": 0.75
+ },
+ "SetProp": {
+  "score": 2.06,
+  "confidence": 0.61
+ },
+ "SetRect": {
+  "score": 2.26,
+  "confidence": 0.62
+ },
+ "SetServiceObjectSecurity": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "SetStretchBltMode": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "SetSysColors": {
+  "score": 1.19,
+  "confidence": 0.7
+ },
+ "listen": {
+  "score": 1.78,
+  "confidence": 0.12
+ },
+ "lstrcmp": {
+  "score": 2.21,
+  "confidence": 0.6
+ },
+ "lstrcmpi": {
+  "score": 2.0,
+  "confidence": 0.62
+ },
+ "lstrcpyn": {
+  "score": 1.56,
+  "confidence": 0.6
+ },
+ "lstrlen": {
+  "score": 2.26,
+  "confidence": 0.6
+ },
+ "mouse_event": {
+  "score": 2.67,
+  "confidence": 0.5
+ },
+ "ntohl": {
+  "score": 1.3,
+  "confidence": 0.35
+ },
+ "ntohs": {
+  "score": 1.19,
+  "confidence": 0.38
+ },
+ "PlaySound": {
+  "score": 2.41,
+  "confidence": 0.56
+ },
+ "ResizePseudoConsole": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "SetSourceFilter": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "StartTrace": {
+  "score": 0.83,
+  "confidence": 0.7
+ },
+ "timeBeginPeriod": {
+  "score": 1.5,
+  "confidence": 0.64
+ },
+ "waveOutOpen": {
+  "score": 1.43,
+  "confidence": 0.68
+ },
+ "wglCreateContext": {
+  "score": 1.15,
+  "confidence": 0.76
+ },
+ "wvsprintf": {
+  "score": 1.45,
+  "confidence": 0.65
+ },
+ "AddAtom": {
+  "score": 1.22,
+  "confidence": 0.7
+ },
+ "CallNamedPipe": {
+  "score": 1.08,
+  "confidence": 0.72
+ },
+ "CompareString": {
+  "score": 1.99,
+  "confidence": 0.62
+ },
+ "CreateFileMapping": {
+  "score": 2.28,
+  "confidence": 0.56
+ },
+ "CreateHardLink": {
+  "score": 1.71,
+  "confidence": 0.6
+ },
+ "CreateMutexEx": {
+  "score": 1.62,
+  "confidence": 0.62
+ },
+ "CreateNamedPipe": {
+  "score": 2.23,
+  "confidence": 0.55
+ },
+ "CreateProcessAsUser": {
+  "score": 1.93,
+  "confidence": 0.43
+ },
+ "CreateSemaphoreEx": {
+  "score": 1.19,
+  "confidence": 0.69
+ },
+ "LCMapString": {
+  "score": 1.46,
+  "confidence": 0.67
+ },
+ "LineTo": {
+  "score": 2.1,
+  "confidence": 0.58
+ },
+ "LoadBitmap": {
+  "score": 2.09,
+  "confidence": 0.61
+ },
+ "LoadImage": {
+  "score": 3.04,
+  "confidence": 0.4
+ },
+ "LoadMenu": {
+  "score": 1.78,
+  "confidence": 0.56
+ },
+ "LoadResource": {
+  "score": 2.12,
+  "confidence": 0.57
+ },
+ "LoadString": {
+  "score": 2.52,
+  "confidence": 0.55
+ },
+ "LocalAlloc": {
+  "score": 2.37,
+  "confidence": 0.55
+ },
+ "LocalFree": {
+  "score": 1.75,
+  "confidence": 0.55
+ },
+ "LockWorkStation": {
+  "score": 2.16,
+  "confidence": 0.36
+ },
+ "LookupPrivilegeValue": {
+  "score": 1.38,
+  "confidence": 0.64
+ },
+ "LsaOpenPolicy": {
+  "score": 1.21,
+  "confidence": 0.67
+ },
+ "MFStartup": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "MapDialogRect": {
+  "score": 0.79,
+  "confidence": 0.72
+ },
+ "MapViewOfFileEx": {
+  "score": 1.69,
+  "confidence": 0.57
+ },
+ "MapWindowPoints": {
+  "score": 1.41,
+  "confidence": 0.66
+ },
+ "MessageBoxEx": {
+  "score": 1.08,
+  "confidence": 0.72
+ },
+ "ModifyMenu": {
+  "score": 1.31,
+  "confidence": 0.7
+ },
+ "Module32First": {
+  "score": 1.65,
+  "confidence": 0.59
+ },
+ "Module32Next": {
+  "score": 1.53,
+  "confidence": 0.65
+ },
+ "MoveToEx": {
+  "score": 1.66,
+  "confidence": 0.62
+ },
+ "MsgWaitForMultipleObjectsEx": {
+  "score": 1.15,
+  "confidence": 0.71
+ },
+ "NetUserAdd": {
+  "score": 1.53,
+  "confidence": 0.59
+ },
+ "OemToChar": {
+  "score": 1.4,
+  "confidence": 0.68
+ },
+ "OleCreate": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "CreateSymbolicLink": {
+  "score": 2.31,
+  "confidence": 0.58
+ },
+ "FindFirstFileEx": {
+  "score": 1.95,
+  "confidence": 0.48
+ },
+ "GetCommandLine": {
+  "score": 2.36,
+  "confidence": 0.58
+ },
+ "GetFileAttributesEx": {
+  "score": 1.98,
+  "confidence": 0.48
+ },
+ "GetFinalPathNameByHandle": {
+  "score": 1.35,
+  "confidence": 0.68
+ },
+ "GetFullPathName": {
+  "score": 2.4,
+  "confidence": 0.6
+ },
+ "GetLongPathName": {
+  "score": 2.17,
+  "confidence": 0.64
+ },
+ "MoveFileEx": {
+  "score": 2.26,
+  "confidence": 0.63
+ },
+ "FindAtom": {
+  "score": 0.8,
+  "confidence": 0.72
+ },
+ "GetAtomName": {
+  "score": 0.88,
+  "confidence": 0.74
+ },
+ "SetLocaleInfo": {
+  "score": 1.26,
+  "confidence": 0.74
+ },
+ "AcceptEx": {
+  "score": 1.15,
+  "confidence": 0.7
+ },
+ "AlphaBlend": {
+  "score": 1.63,
+  "confidence": 0.63
+ },
+ "RtlAnsiStringToUnicodeString": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "RtlClearAllBits": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "RtlClearBit": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "RtlClearBits": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "RtlCompareMemoryUlong": {
+  "score": 0.29,
+  "confidence": 0.85
+ },
+ "RtlCompareString": {
+  "score": 0.96,
+  "confidence": 0.54
+ },
+ "RtlCompareUnicodeString": {
+  "score": 0.83,
+  "confidence": 0.59
+ },
+ "RtlCompressBuffer": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "RtlComputeCrc32": {
+  "score": 1.22,
+  "confidence": 0.62
+ },
+ "RtlConvertLongToLargeInteger": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "RtlConvertSidToUnicodeString": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "RtlConvertUlongToLargeInteger": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "AllocateLocallyUniqueId": {
+  "score": 0.66,
+  "confidence": 0.66
+ },
+ "AllowSetForegroundWindow": {
+  "score": 1.16,
+  "confidence": 0.74
+ },
+ "AngleArc": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "ArcTo": {
+  "score": 0.95,
+  "confidence": 0.75
+ },
+ "AreDpiAwarenessContextsEqual": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "AttachThreadInput": {
+  "score": 1.06,
+  "confidence": 0.73
+ },
+ "AuditEnumerateCategories": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "BCryptGenRandom": {
+  "score": 1.82,
+  "confidence": 0.62
+ },
+ "BCryptHashData": {
+  "score": 1.06,
+  "confidence": 0.74
+ },
+ "BCryptOpenAlgorithmProvider": {
+  "score": 0.66,
+  "confidence": 0.74
+ },
+ "BeginDeferWindowPos": {
+  "score": 0.95,
+  "confidence": 0.74
+ },
+ "BroadcastSystemMessageEx": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "BuildSecurityDescriptor": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "CLSIDFromProgID": {
+  "score": 1.07,
+  "confidence": 0.74
+ },
+ "CallMsgFilter": {
+  "score": 0.85,
+  "confidence": 0.7
+ },
+ "CertFindCertificateInStore": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "CertGetCertificateChain": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "CertOpenStore": {
+  "score": 1.02,
+  "confidence": 0.76
+ },
+ "ChangeClipboardChain": {
+  "score": 0.96,
+  "confidence": 0.75
+ },
+ "ChangeWindowMessageFilter": {
+  "score": 0.93,
+  "confidence": 0.75
+ },
+ "ChangeWindowMessageFilterEx": {
+  "score": 0.84,
+  "confidence": 0.74
+ },
+ "CharNextExA": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "CharToOem": {
+  "score": 1.42,
+  "confidence": 0.68
+ },
+ "CharUpperBuff": {
+  "score": 0.87,
+  "confidence": 0.74
+ },
+ "CheckColorsInGamut": {
+  "score": 0.33,
+  "confidence": 0.88
+ },
+ "SHGetFolderLocation": {
+  "score": 1.82,
+  "confidence": 0.64
+ },
+ "SHGetFolderPathAndSubDir": {
+  "score": 1.38,
+  "confidence": 0.72
+ },
+ "SHGetImageList": {
+  "score": 0.94,
+  "confidence": 0.74
+ },
+ "SHGetKnownFolderIDList": {
+  "score": 1.23,
+  "confidence": 0.72
+ },
+ "SHGetKnownFolderItem": {
+  "score": 1.6,
+  "confidence": 0.61
+ },
+ "SHGetNewLinkInfo": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "SHGetPathFromIDListEx": {
+  "score": 0.96,
+  "confidence": 0.76
+ },
+ "SHGetSetSettings": {
+  "score": 0.91,
+  "confidence": 0.66
+ },
+ "SHGetSettings": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "SHGetStockIconInfo": {
+  "score": 0.95,
+  "confidence": 0.75
+ },
+ "SHILCreateFromPath": {
+  "score": 0.8,
+  "confidence": 0.7
+ },
+ "SHInvokePrinterCommand": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "SHIsFileAvailableOffline": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "SafeArrayCreate": {
+  "score": 1.15,
+  "confidence": 0.75
+ },
+ "SaveDC": {
+  "score": 1.18,
+  "confidence": 0.73
+ },
+ "ScrollDC": {
+  "score": 0.99,
+  "confidence": 0.75
+ },
+ "ScrollWindowEx": {
+  "score": 0.97,
+  "confidence": 0.76
+ },
+ "SelectClipRgn": {
+  "score": 1.23,
+  "confidence": 0.72
+ },
+ "SelectPalette": {
+  "score": 1.01,
+  "confidence": 0.71
+ },
+ "SendMessageCallback": {
+  "score": 0.83,
+  "confidence": 0.7
+ },
+ "SendNotifyMessage": {
+  "score": 0.97,
+  "confidence": 0.74
+ },
+ "SetBkColor": {
+  "score": 1.73,
+  "confidence": 0.58
+ },
+ "SetBkMode": {
+  "score": 1.11,
+  "confidence": 0.74
+ },
+ "SetBrushOrgEx": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "SetCaretBlinkTime": {
+  "score": 0.83,
+  "confidence": 0.72
+ },
+ "ConvertStringSecurityDescriptorToSecurityDescriptor": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "CopyAcceleratorTable": {
+  "score": 0.62,
+  "confidence": 0.68
+ },
+ "CopyEnhMetaFile": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "CopyMetaFile": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "CopySid": {
+  "score": 1.04,
+  "confidence": 0.7
+ },
+ "CountClipboardFormats": {
+  "score": 0.88,
+  "confidence": 0.74
+ },
+ "CreateAcceleratorTable": {
+  "score": 0.97,
+  "confidence": 0.76
+ },
+ "CreateCaret": {
+  "score": 1.14,
+  "confidence": 0.7
+ },
+ "CreateCursor": {
+  "score": 1.74,
+  "confidence": 0.57
+ },
+ "CreateDIBSection": {
+  "score": 1.66,
+  "confidence": 0.6
+ },
+ "CreateDIBitmap": {
+  "score": 1.65,
+  "confidence": 0.6
+ },
+ "CreateDXGIFactory1": {
+  "score": 0.88,
+  "confidence": 0.78
+ },
+ "CreateDesktop": {
+  "score": 1.21,
+  "confidence": 0.71
+ },
+ "CreateDialogParam": {
+  "score": 1.4,
+  "confidence": 0.66
+ },
+ "CreateEllipticRgnIndirect": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "CreateEnhMetaFile": {
+  "score": 0.82,
+  "confidence": 0.75
+ },
+ "CreateFile3": {
+  "score": 0.73,
+  "confidence": 0.65
+ },
+ "CreateFontIndirectEx": {
+  "score": 0.75,
+  "confidence": 0.74
+ },
+ "CreateHatchBrush": {
+  "score": 1.02,
+  "confidence": 0.7
+ },
+ "CreateIC": {
+  "score": 1.17,
+  "confidence": 0.66
+ },
+ "CreateIconFromResource": {
+  "score": 1.13,
+  "confidence": 0.77
+ },
+ "CreateMDIWindow": {
+  "score": 0.88,
+  "confidence": 0.74
+ },
+ "CreatePalette": {
+  "score": 1.36,
+  "confidence": 0.67
+ },
+ "CreatePatternBrush": {
+  "score": 0.95,
+  "confidence": 0.72
+ },
+ "CreatePenIndirect": {
+  "score": 0.82,
+  "confidence": 0.76
+ },
+ "CheckMenuRadioItem": {
+  "score": 1.06,
+  "confidence": 0.76
+ },
+ "CheckTokenMembership": {
+  "score": 1.61,
+  "confidence": 0.59
+ },
+ "ChildWindowFromPointEx": {
+  "score": 0.62,
+  "confidence": 0.69
+ },
+ "ChoosePixelFormat": {
+  "score": 1.01,
+  "confidence": 0.73
+ },
+ "ClearEventLog": {
+  "score": 1.88,
+  "confidence": 0.52
+ },
+ "CloseEnhMetaFile": {
+  "score": 0.66,
+  "confidence": 0.67
+ },
+ "CloseEventLog": {
+  "score": 0.97,
+  "confidence": 0.68
+ },
+ "CloseTouchInputHandle": {
+  "score": 0.29,
+  "confidence": 0.87
+ },
+ "CoCreateInstanceEx": {
+  "score": 1.05,
+  "confidence": 0.7
+ },
+ "CoFreeLibrary": {
+  "score": 2.34,
+  "confidence": 0.52
+ },
+ "CoGetTreatAsClass": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "CoInstall": {
+  "score": 0.8,
+  "confidence": 0.61
+ },
+ "CoLoadLibrary": {
+  "score": 2.79,
+  "confidence": 0.0
+ },
+ "CoQueryClientBlanket": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "CoQueryProxyBlanket": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "CoRegisterMallocSpy": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "CoRegisterMessageFilter": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "CoRevertToSelf": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "CoRevokeMallocSpy": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "CoSetProxyBlanket": {
+  "score": 0.29,
+  "confidence": 0.87
+ },
+ "CoTestCancel": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "CoWaitForMultipleHandles": {
+  "score": 1.15,
+  "confidence": 0.7
+ },
+ "CombineRgn": {
+  "score": 1.28,
+  "confidence": 0.74
+ },
+ "ControlService": {
+  "score": 2.27,
+  "confidence": 0.58
+ },
+ "ConvertSidToStringSid": {
+  "score": 0.93,
+  "confidence": 0.72
+ },
+ "RtlCopyLuid": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "RtlFillMemoryUlong": {
+  "score": 0.57,
+  "confidence": 0.71
+ },
+ "RtlFirstEntrySList": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "RtlGetCurrentProcessorNumberEx": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "RtlInitAnsiStringEx": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "RtlInitStringEx": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "RtlOemStringToUnicodeSize": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "RtlPcToFileHeader": {
+  "score": 0.31,
+  "confidence": 0.87
+ },
+ "RtlRaiseException": {
+  "score": 0.82,
+  "confidence": 0.59
+ },
+ "RtlUTF8ToUnicodeN": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "RtlUnicodeToUTF8N": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "RtlUpcaseUnicodeStringToOemString": {
+  "score": 0.5,
+  "confidence": 0.74
+ },
+ "ZwQueryQuotaInformationFile": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "ZwSetInformationToken": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "ZwSetQuotaInformationFile": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "ZwSetTimer": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "RtlUpcaseUnicodeToOemN": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "ZwQueryFullAttributesFile": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "AddAccessAllowedAceEx": {
+  "score": 0.79,
+  "confidence": 0.6
+ },
+ "AddAccessDeniedAceEx": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "AddAuditAccessAce": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "AddFontMemResourceEx": {
+  "score": 0.79,
+  "confidence": 0.75
+ },
+ "AdjustTokenGroups": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "AdjustWindowRectExForDpi": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "AllocateAndInitializeSid": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "WSAEnumNetworkEvents": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "WSAEnumProtocols": {
+  "score": 0.94,
+  "confidence": 0.72
+ },
+ "WSAPoll": {
+  "score": 1.39,
+  "confidence": 0.68
+ },
+ "WSASetLastError": {
+  "score": 1.4,
+  "confidence": 0.62
+ },
+ "WSCEnumProtocols": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "WaitForMultipleObjectsEx": {
+  "score": 1.35,
+  "confidence": 0.69
+ },
+ "WaitForSingleObjectEx": {
+  "score": 1.76,
+  "confidence": 0.56
+ },
+ "WaitMessage": {
+  "score": 1.61,
+  "confidence": 0.62
+ },
+ "WaitNamedPipe": {
+  "score": 1.35,
+  "confidence": 0.69
+ },
+ "WritePrivateProfileSection": {
+  "score": 1.26,
+  "confidence": 0.7
+ },
+ "WritePrivateProfileStruct": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "WriteProfileString": {
+  "score": 1.74,
+  "confidence": 0.58
+ },
+ "XInputGetState": {
+  "score": 1.59,
+  "confidence": 0.67
+ },
+ "freeaddrinfo": {
+  "score": 1.22,
+  "confidence": 0.68
+ },
+ "gethostbyaddr": {
+  "score": 1.58,
+  "confidence": 0.5
+ },
+ "getnameinfo": {
+  "score": 1.58,
+  "confidence": 0.49
+ },
+ "getpeername": {
+  "score": 1.75,
+  "confidence": 0.51
+ },
+ "getsockname": {
+  "score": 1.78,
+  "confidence": 0.52
+ },
+ "getsockopt": {
+  "score": 2.43,
+  "confidence": 0.48
+ },
+ "htonl": {
+  "score": 2.37,
+  "confidence": 0.4
+ },
+ "htons": {
+  "score": 2.66,
+  "confidence": 0.09
+ },
+ "inet_addr": {
+  "score": 2.62,
+  "confidence": 0.6
+ },
+ "inet_ntoa": {
+  "score": 2.3,
+  "confidence": 0.48
+ },
+ "ioctlsocket": {
+  "score": 1.9,
+  "confidence": 0.48
+ },
+ "keybd_event": {
+  "score": 2.78,
+  "confidence": 0.46
+ },
+ "CreatePolygonRgn": {
+  "score": 1.23,
+  "confidence": 0.76
+ },
+ "CreatePrivateObjectSecurity": {
+  "score": 0.49,
+  "confidence": 0.74
+ },
+ "CreateProcessWithTokenW": {
+  "score": 1.89,
+  "confidence": 0.5
+ },
+ "CreateRectRgnIndirect": {
+  "score": 1.06,
+  "confidence": 0.76
+ },
+ "CreateRoundRectRgn": {
+  "score": 1.26,
+  "confidence": 0.76
+ },
+ "CreateScalableFontResource": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "CreateTimerQueueTimer": {
+  "score": 0.82,
+  "confidence": 0.74
+ },
+ "CreateWaitableTimerExW": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "CreateWaitableTimerW": {
+  "score": 1.16,
+  "confidence": 0.68
+ },
+ "CreateWellKnownSid": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "CreateWindowStation": {
+  "score": 0.66,
+  "confidence": 0.69
+ },
+ "CredDelete": {
+  "score": 1.03,
+  "confidence": 0.71
+ },
+ "CredEnumerate": {
+  "score": 1.04,
+  "confidence": 0.72
+ },
+ "CredFree": {
+  "score": 0.99,
+  "confidence": 0.65
+ },
+ "CredProtect": {
+  "score": 0.96,
+  "confidence": 0.7
+ },
+ "CredUnprotect": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "CryptBinaryToString": {
+  "score": 0.68,
+  "confidence": 0.76
+ },
+ "CryptCreateHash": {
+  "score": 1.35,
+  "confidence": 0.71
+ },
+ "CryptDeriveKey": {
+  "score": 0.92,
+  "confidence": 0.76
+ },
+ "CryptDestroyKey": {
+  "score": 0.93,
+  "confidence": 0.74
+ },
+ "CryptExportKey": {
+  "score": 1.01,
+  "confidence": 0.75
+ },
+ "CryptGenKey": {
+  "score": 1.52,
+  "confidence": 0.68
+ },
+ "CryptGetUserKey": {
+  "score": 0.84,
+  "confidence": 0.76
+ },
+ "CryptHashSessionKey": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "CryptSetHashParam": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "CryptSetKeyParam": {
+  "score": 0.6,
+  "confidence": 0.71
+ },
+ "CryptSetProvParam": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "D2D1CreateFactory": {
+  "score": 0.86,
+  "confidence": 0.76
+ },
+ "D3D11CreateDeviceAndSwapChain": {
+  "score": 1.21,
+  "confidence": 0.73
+ },
+ "D3D12GetDebugInterface": {
+  "score": 0.74,
+  "confidence": 0.74
+ },
+ "D3DCompile": {
+  "score": 1.16,
+  "confidence": 0.76
+ },
+ "DPtoLP": {
+  "score": 1.4,
+  "confidence": 0.64
+ },
+ "DdeAccessData": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "DdeClientTransaction": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "DdeCmpStringHandles": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "DdeCreateDataHandle": {
+  "score": 0.19,
+  "confidence": 0.91
+ },
+ "DdeCreateStringHandle": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ "DdeDisconnect": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "DdeEnableCallback": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "DdeFreeDataHandle": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "DdeFreeStringHandle": {
+  "score": 0.21,
+  "confidence": 0.91
+ },
+ "DdeGetData": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "DdeGetLastError": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "DdeUninitialize": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "DebugActiveProcess": {
+  "score": 1.11,
+  "confidence": 0.72
+ },
+ "DebugActiveProcessStop": {
+  "score": 0.72,
+  "confidence": 0.72
+ },
+ "DecryptFile": {
+  "score": 1.47,
+  "confidence": 0.68
+ },
+ "DefDlgProc": {
+  "score": 1.39,
+  "confidence": 0.68
+ },
+ "DefFrameProc": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "DefMDIChildProc": {
+  "score": 0.47,
+  "confidence": 0.77
+ },
+ "ExtEscape": {
+  "score": 0.83,
+  "confidence": 0.72
+ },
+ "ExtFloodFill": {
+  "score": 0.72,
+  "confidence": 0.74
+ },
+ "ExtSelectClipRgn": {
+  "score": 0.62,
+  "confidence": 0.69
+ },
+ "FatalExit": {
+  "score": 1.33,
+  "confidence": 0.57
+ },
+ "FileEncryptionStatus": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "FillRgn": {
+  "score": 1.55,
+  "confidence": 0.64
+ },
+ "FindCloseChangeNotification": {
+  "score": 0.65,
+  "confidence": 0.69
+ },
+ "FindExecutable": {
+  "score": 1.25,
+  "confidence": 0.74
+ },
+ "FindFirstFileNameW": {
+  "score": 0.58,
+  "confidence": 0.7
+ },
+ "FindFirstFileTransacted": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "FindFirstStreamW": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "FindFirstVolume": {
+  "score": 0.85,
+  "confidence": 0.71
+ },
+ "FindFirstVolumeMountPoint": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "FindNLSString": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "FindNextChangeNotification": {
+  "score": 0.79,
+  "confidence": 0.72
+ },
+ "FindNextVolume": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "FindResourceEx": {
+  "score": 1.11,
+  "confidence": 0.74
+ },
+ "FlashWindowEx": {
+  "score": 1.38,
+  "confidence": 0.72
+ },
+ "FlattenPath": {
+  "score": 1.01,
+  "confidence": 0.49
+ },
+ "FlushInstructionCache": {
+  "score": 1.13,
+  "confidence": 0.67
+ },
+ "FrameRect": {
+  "score": 1.53,
+  "confidence": 0.62
+ },
+ "FrameRgn": {
+  "score": 1.0,
+  "confidence": 0.72
+ },
+ "FreeAddrInfoW": {
+  "score": 1.08,
+  "confidence": 0.72
+ },
+ "FreeLibraryAndExitThread": {
+  "score": 0.88,
+  "confidence": 0.72
+ },
+ "FreeUserPhysicalPages": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "DeferWindowPos": {
+  "score": 1.27,
+  "confidence": 0.72
+ },
+ "DefineDosDevice": {
+  "score": 1.12,
+  "confidence": 0.68
+ },
+ "DeleteFileTransacted": {
+  "score": 0.62,
+  "confidence": 0.68
+ },
+ "DeleteTimerQueue": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "DeleteVolumeMountPoint": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "DestroyPrivateObjectSecurity": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "DisableProcessWindowsGhosting": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "DisableThreadProfiling": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "DlgDirList": {
+  "score": 0.75,
+  "confidence": 0.77
+ },
+ "DllRegisterServer": {
+  "score": 2.03,
+  "confidence": 0.43
+ },
+ "DllUnregisterServer": {
+  "score": 1.86,
+  "confidence": 0.53
+ },
+ "DosDateTimeToFileTime": {
+  "score": 0.79,
+  "confidence": 0.71
+ },
+ "DragAcceptFiles": {
+  "score": 1.61,
+  "confidence": 0.64
+ },
+ "DragDetect": {
+  "score": 0.91,
+  "confidence": 0.76
+ },
+ "DrawCaption": {
+  "score": 0.84,
+  "confidence": 0.72
+ },
+ "DrawMenuBar": {
+  "score": 1.38,
+  "confidence": 0.69
+ },
+ "DrawState": {
+  "score": 1.35,
+  "confidence": 0.66
+ },
+ "DrawTextEx": {
+  "score": 1.56,
+  "confidence": 0.64
+ },
+ "DuplicateIcon": {
+  "score": 1.09,
+  "confidence": 0.75
+ },
+ "DuplicateToken": {
+  "score": 1.39,
+  "confidence": 0.64
+ },
+ "DwmExtendFrameIntoClientArea": {
+  "score": 0.89,
+  "confidence": 0.77
+ },
+ "EmptyWorkingSet": {
+  "score": 1.07,
+  "confidence": 0.64
+ },
+ "EnableMouseInPointer": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "EnableNonClientDpiScaling": {
+  "score": 0.78,
+  "confidence": 0.74
+ },
+ "EnableThreadProfiling": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "GdiAlphaBlend": {
+  "score": 1.33,
+  "confidence": 0.72
+ },
+ "GdiFlush": {
+  "score": 0.83,
+  "confidence": 0.74
+ },
+ "GdiGradientFill": {
+  "score": 1.0,
+  "confidence": 0.76
+ },
+ "GdiTransparentBlt": {
+  "score": 1.17,
+  "confidence": 0.75
+ },
+ "GetActiveProcessorGroupCount": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "GetAdaptersAddresses": {
+  "score": 1.53,
+  "confidence": 0.61
+ },
+ "GetAddrInfoEx": {
+  "score": 1.02,
+  "confidence": 0.72
+ },
+ "GetAltTabInfo": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "GetApplicationUserModelId": {
+  "score": 0.68,
+  "confidence": 0.72
+ },
+ "GetBitmapBits": {
+  "score": 1.28,
+  "confidence": 0.69
+ },
+ "GetBkColor": {
+  "score": 1.37,
+  "confidence": 0.66
+ },
+ "GetBkMode": {
+  "score": 0.84,
+  "confidence": 0.68
+ },
+ "GetCalendarInfo": {
+  "score": 1.16,
+  "confidence": 0.75
+ },
+ "GetCapture": {
+  "score": 1.37,
+  "confidence": 0.34
+ },
+ "GetCaretBlinkTime": {
+  "score": 0.83,
+  "confidence": 0.72
+ },
+ "GetCharABCWidths": {
+  "score": 0.86,
+  "confidence": 0.76
+ },
+ "GetCharacterPlacement": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "GetClassInfoEx": {
+  "score": 1.37,
+  "confidence": 0.7
+ },
+ "GetClassLongPtr": {
+  "score": 0.82,
+  "confidence": 0.72
+ },
+ "GetClipBox": {
+  "score": 0.75,
+  "confidence": 0.72
+ },
+ "GetClipCursor": {
+  "score": 0.81,
+  "confidence": 0.71
+ },
+ "GetClipRgn": {
+  "score": 1.16,
+  "confidence": 0.75
+ },
+ "GetClipboardFormatName": {
+  "score": 0.83,
+  "confidence": 0.75
+ },
+ "GetClipboardSequenceNumber": {
+  "score": 0.34,
+  "confidence": 0.82
+ },
+ "GetClipboardViewer": {
+  "score": 0.69,
+  "confidence": 0.7
+ },
+ "EnableTraceEx": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "EndDeferWindowPos": {
+  "score": 0.81,
+  "confidence": 0.72
+ },
+ "EndMenu": {
+  "score": 1.38,
+  "confidence": 0.66
+ },
+ "EndPath": {
+  "score": 0.83,
+  "confidence": 0.58
+ },
+ "EndTask": {
+  "score": 2.44,
+  "confidence": 0.28
+ },
+ "EnterSynchronizationBarrier": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "EnumCalendarInfo": {
+  "score": 0.7,
+  "confidence": 0.74
+ },
+ "EnumCalendarInfoEx": {
+  "score": 0.61,
+  "confidence": 0.71
+ },
+ "EnumDateFormats": {
+  "score": 0.95,
+  "confidence": 0.74
+ },
+ "EnumDesktopWindows": {
+  "score": 0.92,
+  "confidence": 0.74
+ },
+ "EnumDesktopsW": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "EnumDeviceDrivers": {
+  "score": 1.01,
+  "confidence": 0.66
+ },
+ "EnumEnhMetaFile": {
+  "score": 0.38,
+  "confidence": 0.83
+ },
+ "EnumMetaFile": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "EnumObjects": {
+  "score": 1.02,
+  "confidence": 0.64
+ },
+ "EnumPropsW": {
+  "score": 0.98,
+  "confidence": 0.74
+ },
+ "EnumServicesStatusEx": {
+  "score": 1.34,
+  "confidence": 0.68
+ },
+ "EnumSystemLanguageGroups": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "EnumSystemLocales": {
+  "score": 0.96,
+  "confidence": 0.76
+ },
+ "EnumTimeFormats": {
+  "score": 1.0,
+  "confidence": 0.76
+ },
+ "EnumWindowStations": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "EqualRgn": {
+  "score": 1.27,
+  "confidence": 0.74
+ },
+ "EscapeCommFunction": {
+  "score": 0.7,
+  "confidence": 0.65
+ },
+ "ExtCreatePen": {
+  "score": 1.04,
+  "confidence": 0.74
+ },
+ "ExtCreateRegion": {
+  "score": 0.68,
+  "confidence": 0.74
+ },
+ "GetMessageExtraInfo": {
+  "score": 0.86,
+  "confidence": 0.71
+ },
+ "GetMetaFile": {
+  "score": 0.71,
+  "confidence": 0.74
+ },
+ "GetMouseMovePointsEx": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "GetNLSVersion": {
+  "score": 0.73,
+  "confidence": 0.7
+ },
+ "GetNameInfoW": {
+  "score": 1.28,
+  "confidence": 0.64
+ },
+ "GetNamedPipeHandleState": {
+  "score": 1.01,
+  "confidence": 0.72
+ },
+ "GetNamedPipeInfo": {
+  "score": 1.15,
+  "confidence": 0.7
+ },
+ "GetNamedSecurityInfo": {
+  "score": 1.06,
+  "confidence": 0.7
+ },
+ "GetNearestColor": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "GetNearestPaletteIndex": {
+  "score": 0.5,
+  "confidence": 0.74
+ },
+ "GetNextDlgGroupItem": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "GetNextDlgTabItem": {
+  "score": 0.87,
+  "confidence": 0.76
+ },
+ "GetNumberFormat": {
+  "score": 1.34,
+  "confidence": 0.71
+ },
+ "GetNumberOfEventLogRecords": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "GetObjectType": {
+  "score": 1.62,
+  "confidence": 0.57
+ },
+ "GetOldestEventLogRecord": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "GetPhysicalCursorPos": {
+  "score": 0.47,
+  "confidence": 0.8
+ },
+ "GetPhysicallyInstalledSystemMemory": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "GetPointerDevice": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "GetPointerDevices": {
+  "score": 0.46,
+  "confidence": 0.77
+ },
+ "GetPointerInfo": {
+  "score": 1.06,
+  "confidence": 0.72
+ },
+ "GetPointerPenInfo": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "GetPointerTouchInfo": {
+  "score": 0.48,
+  "confidence": 0.75
+ },
+ "GetPointerType": {
+  "score": 0.29,
+  "confidence": 0.87
+ },
+ "GetPolyFillMode": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "GetColorSpace": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "GetCommMask": {
+  "score": 0.83,
+  "confidence": 0.73
+ },
+ "GetCommModemStatus": {
+  "score": 0.73,
+  "confidence": 0.72
+ },
+ "GetCommProperties": {
+  "score": 0.83,
+  "confidence": 0.72
+ },
+ "GetCommTimeouts": {
+  "score": 0.74,
+  "confidence": 0.7
+ },
+ "GetCurrencyFormat": {
+  "score": 1.3,
+  "confidence": 0.73
+ },
+ "GetCurrentActCtx": {
+  "score": 0.94,
+  "confidence": 0.73
+ },
+ "GetCurrentHwProfile": {
+  "score": 0.85,
+  "confidence": 0.72
+ },
+ "GetCurrentObject": {
+  "score": 0.9,
+  "confidence": 0.7
+ },
+ "GetCurrentPositionEx": {
+  "score": 0.62,
+  "confidence": 0.72
+ },
+ "GetCurrentProcessorNumber": {
+  "score": 1.16,
+  "confidence": 0.68
+ },
+ "GetCursorInfo": {
+  "score": 2.02,
+  "confidence": 0.6
+ },
+ "GetDCEx": {
+  "score": 1.33,
+  "confidence": 0.7
+ },
+ "GetDIBColorTable": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "GetDIBits": {
+  "score": 1.54,
+  "confidence": 0.65
+ },
+ "GetDateFormat": {
+  "score": 2.06,
+  "confidence": 0.64
+ },
+ "GetDesktopWindow": {
+  "score": 2.15,
+  "confidence": 0.6
+ },
+ "GetDeviceCaps": {
+  "score": 1.94,
+  "confidence": 0.64
+ },
+ "GetDevicePowerState": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "GetDialogBaseUnits": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "GetDlgCtrlID": {
+  "score": 1.37,
+  "confidence": 0.68
+ },
+ "GetDlgItemInt": {
+  "score": 1.27,
+  "confidence": 0.74
+ },
+ "GetDlgItemText": {
+  "score": 2.4,
+  "confidence": 0.62
+ },
+ "GetDllDirectory": {
+  "score": 1.37,
+  "confidence": 0.68
+ },
+ "GetDoubleClickTime": {
+  "score": 1.09,
+  "confidence": 0.75
+ },
+ "GetEffectiveRightsFromAcl": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "GetEnhMetaFile": {
+  "score": 0.94,
+  "confidence": 0.77
+ },
+ "GetErrorMode": {
+  "score": 0.89,
+  "confidence": 0.7
+ },
+ "GetExplicitEntriesFromAcl": {
+  "score": 0.85,
+  "confidence": 0.7
+ },
+ "GetExtendedTcpTable": {
+  "score": 1.4,
+  "confidence": 0.64
+ },
+ "GetFileInformationByHandle": {
+  "score": 2.02,
+  "confidence": 0.6
+ },
+ "GetFileSecurity": {
+  "score": 1.88,
+  "confidence": 0.52
+ },
+ "GetFirmwareEnvironmentVariable": {
+  "score": 0.71,
+  "confidence": 0.7
+ },
+ "GetFirmwareType": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "GetFontData": {
+  "score": 1.17,
+  "confidence": 0.72
+ },
+ "GetGUIThreadInfo": {
+  "score": 1.1,
+  "confidence": 0.74
+ },
+ "GetGeoInfoEx": {
+  "score": 0.71,
+  "confidence": 0.72
+ },
+ "GetGestureInfo": {
+  "score": 0.69,
+  "confidence": 0.76
+ },
+ "GetGlyphIndices": {
+  "score": 0.82,
+  "confidence": 0.78
+ },
+ "GetGlyphOutline": {
+  "score": 0.89,
+  "confidence": 0.76
+ },
+ "GetHandleInformation": {
+  "score": 1.04,
+  "confidence": 0.72
+ },
+ "GetIconInfo": {
+  "score": 1.28,
+  "confidence": 0.72
+ },
+ "GetInputState": {
+  "score": 1.4,
+  "confidence": 0.64
+ },
+ "GetMaximumProcessorCount": {
+  "score": 1.11,
+  "confidence": 0.73
+ },
+ "GetMenuContextHelpId": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "GetMenuInfo": {
+  "score": 0.7,
+  "confidence": 0.72
+ },
+ "GetMenuItemID": {
+  "score": 1.15,
+  "confidence": 0.76
+ },
+ "GetMenuItemRect": {
+  "score": 0.81,
+  "confidence": 0.74
+ },
+ "GetMenuState": {
+  "score": 1.11,
+  "confidence": 0.76
+ },
+ "GetMenuString": {
+  "score": 1.13,
+  "confidence": 0.76
+ },
+ "GetPrivateObjectSecurity": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "GetPrivateProfileSection": {
+  "score": 1.41,
+  "confidence": 0.68
+ },
+ "GetPrivateProfileSectionNames": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "GetProcessAffinityMask": {
+  "score": 1.52,
+  "confidence": 0.64
+ },
+ "GetProcessGroupAffinity": {
+  "score": 0.65,
+  "confidence": 0.7
+ },
+ "GetProcessHandleCount": {
+  "score": 1.27,
+  "confidence": 0.67
+ },
+ "GetProcessIdOfThread": {
+  "score": 1.33,
+  "confidence": 0.64
+ },
+ "GetProcessImageFileName": {
+  "score": 1.21,
+  "confidence": 0.67
+ },
+ "GetProcessInformation": {
+  "score": 1.71,
+  "confidence": 0.43
+ },
+ "GetProcessIoCounters": {
+  "score": 1.6,
+  "confidence": 0.58
+ },
+ "GetProcessMitigationPolicy": {
+  "score": 0.89,
+  "confidence": 0.71
+ },
+ "GetProcessPriorityBoost": {
+  "score": 0.75,
+  "confidence": 0.71
+ },
+ "GetProcessShutdownParameters": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "GetProcessVersion": {
+  "score": 1.22,
+  "confidence": 0.7
+ },
+ "GetProcessWindowStation": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "GetProductInfo": {
+  "score": 1.11,
+  "confidence": 0.68
+ },
+ "GetProfileSection": {
+  "score": 1.5,
+  "confidence": 0.66
+ },
+ "GetQueueStatus": {
+  "score": 1.71,
+  "confidence": 0.55
+ },
+ "GetROP2": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "GetRawInputBuffer": {
+  "score": 0.83,
+  "confidence": 0.72
+ },
+ "GetRawInputDeviceInfo": {
+  "score": 0.79,
+  "confidence": 0.74
+ },
+ "GetRawInputDeviceList": {
+  "score": 0.78,
+  "confidence": 0.76
+ },
+ "GetRegionData": {
+  "score": 0.69,
+  "confidence": 0.72
+ },
+ "GetRegisteredRawInputDevices": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "GetRgnBox": {
+  "score": 0.92,
+  "confidence": 0.74
+ },
+ "GetRunningObjectTable": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "GetScrollBarInfo": {
+  "score": 0.7,
+  "confidence": 0.74
+ },
+ "GetScrollRange": {
+  "score": 0.99,
+  "confidence": 0.76
+ },
+ "GetSecurityDescriptorDacl": {
+  "score": 0.94,
+  "confidence": 0.72
+ },
+ "GetSecurityDescriptorGroup": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "GetSecurityDescriptorLength": {
+  "score": 0.66,
+  "confidence": 0.66
+ },
+ "GetSecurityDescriptorSacl": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "GetServiceDisplayName": {
+  "score": 1.44,
+  "confidence": 0.66
+ },
+ "GetShellWindow": {
+  "score": 0.81,
+  "confidence": 0.74
+ },
+ "GetStockObject": {
+  "score": 1.14,
+  "confidence": 0.7
+ },
+ "GetSubMenu": {
+  "score": 0.94,
+  "confidence": 0.68
+ },
+ "GetSysColor": {
+  "score": 1.55,
+  "confidence": 0.65
+ },
+ "GetSystemDefaultLCID": {
+  "score": 0.86,
+  "confidence": 0.74
+ },
+ "GetSystemDefaultLangID": {
+  "score": 0.96,
+  "confidence": 0.75
+ },
+ "GetSystemDefaultUILanguage": {
+  "score": 1.24,
+  "confidence": 0.7
+ },
+ "GetSystemFirmwareTable": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "GetSystemMenu": {
+  "score": 1.63,
+  "confidence": 0.61
+ },
+ "GetSystemPaletteEntries": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "GetSystemPowerStatus": {
+  "score": 1.37,
+  "confidence": 0.7
+ },
+ "GetSystemPreferredUILanguages": {
+  "score": 0.69,
+  "confidence": 0.65
+ },
+ "GetSystemTimePreciseAsFileTime": {
+  "score": 0.87,
+  "confidence": 0.74
+ },
+ "GetSystemWow64Directory2": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "GetTapeParameters": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "GetTapePosition": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "GetTapeStatus": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "GetTextCharacterExtra": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "GetTextCharset": {
+  "score": 0.92,
+  "confidence": 0.64
+ },
+ "GetTextCharsetInfo": {
+  "score": 0.64,
+  "confidence": 0.67
+ },
+ "GetTextExtentExPoint": {
+  "score": 0.83,
+  "confidence": 0.74
+ },
+ "GetTextFace": {
+  "score": 1.16,
+  "confidence": 0.74
+ },
+ "GetThreadDescription": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "GetThreadDesktop": {
+  "score": 0.82,
+  "confidence": 0.72
+ },
+ "GetThreadDpiAwarenessContext": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ "GetThreadInformation": {
+  "score": 1.5,
+  "confidence": 0.6
+ },
+ "GetThreadPriorityBoost": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "GetThreadSelectorEntry": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ "GetTimeZoneInformation": {
+  "score": 2.15,
+  "confidence": 0.61
+ },
+ "GetUILanguageInfo": {
+  "score": 0.72,
+  "confidence": 0.72
+ },
+ "GetUpdatedClipboardFormats": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "GetUserDefaultGeoName": {
+  "score": 0.5,
+  "confidence": 0.78
+ },
+ "GetUserDefaultLCID": {
+  "score": 1.28,
+  "confidence": 0.7
+ },
+ "GetUserDefaultLangID": {
+  "score": 1.43,
+  "confidence": 0.66
+ },
+ "GetUserDefaultUILanguage": {
+  "score": 1.51,
+  "confidence": 0.63
+ },
+ "GetUserPreferredUILanguages": {
+  "score": 0.88,
+  "confidence": 0.74
+ },
+ "GetVolumeInformationByHandleW": {
+  "score": 1.01,
+  "confidence": 0.72
+ },
+ "GetVolumeNameForVolumeMountPoint": {
+  "score": 0.79,
+  "confidence": 0.69
+ },
+ "GetVolumePathName": {
+  "score": 1.11,
+  "confidence": 0.71
+ },
+ "GetWindowDisplayAffinity": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "GetWindowDpiAwarenessContext": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "GetWindowInfo": {
+  "score": 1.63,
+  "confidence": 0.61
+ },
+ "InitializeConditionVariable": {
+  "score": 1.05,
+  "confidence": 0.69
+ },
+ "InitializeCriticalSectionEx": {
+  "score": 0.83,
+  "confidence": 0.7
+ },
+ "InitializeProcThreadAttributeList": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "InitializeSRWLock": {
+  "score": 0.97,
+  "confidence": 0.7
+ },
+ "InterlockedCompareExchange64": {
+  "score": 1.07,
+  "confidence": 0.68
+ },
+ "InterlockedDecrement": {
+  "score": 1.66,
+  "confidence": 0.61
+ },
+ "InterlockedExchange": {
+  "score": 1.45,
+  "confidence": 0.63
+ },
+ "InterlockedExchangeAdd": {
+  "score": 1.13,
+  "confidence": 0.69
+ },
+ "InterlockedIncrement": {
+  "score": 1.96,
+  "confidence": 0.46
+ },
+ "IsDBCSLeadByte": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "IsEqualCLSID": {
+  "score": 0.9,
+  "confidence": 0.72
+ },
+ "IsEqualGUID": {
+  "score": 1.64,
+  "confidence": 0.62
+ },
+ "IsEqualIID": {
+  "score": 0.93,
+  "confidence": 0.7
+ },
+ "IsGUIThread": {
+  "score": 1.63,
+  "confidence": 0.57
+ },
+ "IsHungAppWindow": {
+  "score": 1.31,
+  "confidence": 0.54
+ },
+ "IsImmersiveProcess": {
+  "score": 0.96,
+  "confidence": 0.72
+ },
+ "IsProcessDPIAware": {
+  "score": 1.44,
+  "confidence": 0.67
+ },
+ "IsProcessInJob": {
+  "score": 1.26,
+  "confidence": 0.66
+ },
+ "IsTextUnicode": {
+  "score": 0.96,
+  "confidence": 0.75
+ },
+ "IsTokenRestricted": {
+  "score": 0.91,
+  "confidence": 0.71
+ },
+ "IsTouchWindow": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "IsUserAnAdmin": {
+  "score": 2.11,
+  "confidence": 0.6
+ },
+ "IsValidAcl": {
+  "score": 0.97,
+  "confidence": 0.67
+ },
+ "IsValidLocale": {
+  "score": 1.04,
+  "confidence": 0.7
+ },
+ "IsValidSecurityDescriptor": {
+  "score": 0.82,
+  "confidence": 0.7
+ },
+ "GetWindowModuleFileName": {
+  "score": 1.13,
+  "confidence": 0.72
+ },
+ "GetWindowPlacement": {
+  "score": 1.58,
+  "confidence": 0.66
+ },
+ "GetWindowRgnBox": {
+  "score": 0.84,
+  "confidence": 0.75
+ },
+ "GetWindowsAccountDomainSid": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "GetXStateFeaturesMask": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "GlobalAddAtomEx": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "GlobalHandle": {
+  "score": 1.59,
+  "confidence": 0.56
+ },
+ "GlobalMemoryStatusEx": {
+  "score": 1.81,
+  "confidence": 0.54
+ },
+ "GlobalSize": {
+  "score": 1.78,
+  "confidence": 0.55
+ },
+ "Heap32First": {
+  "score": 1.06,
+  "confidence": 0.72
+ },
+ "Heap32ListFirst": {
+  "score": 0.85,
+  "confidence": 0.72
+ },
+ "Heap32ListNext": {
+  "score": 0.77,
+  "confidence": 0.72
+ },
+ "Heap32Next": {
+  "score": 0.74,
+  "confidence": 0.72
+ },
+ "HeapQueryInformation": {
+  "score": 0.56,
+  "confidence": 0.71
+ },
+ "HeapSummary": {
+  "score": 0.83,
+  "confidence": 0.7
+ },
+ "HeapWalk": {
+  "score": 1.1,
+  "confidence": 0.71
+ },
+ "HiliteMenuItem": {
+  "score": 0.94,
+  "confidence": 0.76
+ },
+ "ILClone": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "ILCombine": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "ILFindLastID": {
+  "score": 0.6,
+  "confidence": 0.71
+ },
+ "ILIsEqual": {
+  "score": 1.29,
+  "confidence": 0.38
+ },
+ "ILIsParent": {
+  "score": 1.76,
+  "confidence": 0.11
+ },
+ "ImpersonateNamedPipeClient": {
+  "score": 0.74,
+  "confidence": 0.72
+ },
+ "InSendMessage": {
+  "score": 0.9,
+  "confidence": 0.72
+ },
+ "InitOnceInitialize": {
+  "score": 1.06,
+  "confidence": 0.72
+ },
+ "IsWellKnownSid": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "IsWindowUnicode": {
+  "score": 0.86,
+  "confidence": 0.72
+ },
+ "IsWindows10OrGreater": {
+  "score": 1.91,
+  "confidence": 0.47
+ },
+ "IsWindows7OrGreater": {
+  "score": 1.75,
+  "confidence": 0.48
+ },
+ "IsWindows8OrGreater": {
+  "score": 1.85,
+  "confidence": 0.51
+ },
+ "IsWindowsServer": {
+  "score": 1.3,
+  "confidence": 0.36
+ },
+ "IsWindowsVistaOrGreater": {
+  "score": 1.87,
+  "confidence": 0.44
+ },
+ "IsWindowsXPOrGreater": {
+  "score": 1.7,
+  "confidence": 0.53
+ },
+ "IsWow64Process2": {
+  "score": 0.99,
+  "confidence": 0.72
+ },
+ "IsZoomed": {
+  "score": 1.76,
+  "confidence": 0.47
+ },
+ "LoadAccelerators": {
+  "score": 0.65,
+  "confidence": 0.74
+ },
+ "LoadCursorFromFile": {
+  "score": 1.1,
+  "confidence": 0.76
+ },
+ "LoadKeyboardLayout": {
+  "score": 1.46,
+  "confidence": 0.65
+ },
+ "LoadStringByReference": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "LocalReAlloc": {
+  "score": 1.31,
+  "confidence": 0.67
+ },
+ "LockFile": {
+  "score": 1.73,
+  "confidence": 0.56
+ },
+ "LockSetForegroundWindow": {
+  "score": 1.11,
+  "confidence": 0.58
+ },
+ "LockWindowUpdate": {
+  "score": 0.85,
+  "confidence": 0.74
+ },
+ "LogicalToPhysicalPoint": {
+  "score": 0.94,
+  "confidence": 0.74
+ },
+ "LookupAccountName": {
+  "score": 1.42,
+  "confidence": 0.66
+ },
+ "LookupAccountSid": {
+  "score": 1.26,
+  "confidence": 0.68
+ },
+ "LookupPrivilegeName": {
+  "score": 1.08,
+  "confidence": 0.68
+ },
+ "LsaAddAccountRights": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ "LsaClose": {
+  "score": 1.06,
+  "confidence": 0.68
+ },
+ "LsaCreateTrustedDomainEx": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "LsaDeleteTrustedDomain": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "LsaEnumerateAccountRights": {
+  "score": 0.86,
+  "confidence": 0.68
+ },
+ "LsaEnumerateAccountsWithUserRight": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "LsaEnumerateTrustedDomains": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "LsaEnumerateTrustedDomainsEx": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "LsaFreeMemory": {
+  "score": 0.74,
+  "confidence": 0.62
+ },
+ "LsaLookupNames": {
+  "score": 0.76,
+  "confidence": 0.62
+ },
+ "LsaLookupNames2": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "LsaLookupPrivilegeValue": {
+  "score": 1.23,
+  "confidence": 0.66
+ },
+ "LsaLookupSids": {
+  "score": 0.96,
+  "confidence": 0.7
+ },
+ "LsaLookupSids2": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "LsaNtStatusToWinError": {
+  "score": 0.78,
+  "confidence": 0.6
+ },
+ "LsaOpenTrustedDomainByName": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "LsaQueryDomainInformationPolicy": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "LsaQueryForestTrustInformation": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "LsaQueryInformationPolicy": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "LsaQueryTrustedDomainInfo": {
+  "score": 0.54,
+  "confidence": 0.72
+ },
+ "LsaRemoveAccountRights": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ "LsaSetInformationPolicy": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ "MakeAbsoluteSD": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "MakeSelfRelativeSD": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "MapGenericMask": {
+  "score": 0.8,
+  "confidence": 0.6
+ },
+ "MapUserPhysicalPages": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "MapViewOfFile2": {
+  "score": 0.92,
+  "confidence": 0.7
+ },
+ "MapViewOfFile3": {
+  "score": 0.45,
+  "confidence": 0.81
+ },
+ "MapViewOfFileExNuma": {
+  "score": 0.53,
+  "confidence": 0.72
+ },
+ "MapVirtualKeyEx": {
+  "score": 1.15,
+  "confidence": 0.73
+ },
+ "MaskBlt": {
+  "score": 1.04,
+  "confidence": 0.76
+ },
+ "MessageBoxIndirect": {
+  "score": 1.85,
+  "confidence": 0.54
+ },
+ "MiniDumpWriteDump": {
+  "score": 1.36,
+  "confidence": 0.67
+ },
+ "ModifyWorldTransform": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "MonitorFromPoint": {
+  "score": 1.65,
+  "confidence": 0.57
+ },
+ "MonitorFromWindow": {
+  "score": 1.5,
+  "confidence": 0.65
+ },
+ "MoveFileWithProgress": {
+  "score": 1.41,
+  "confidence": 0.68
+ },
+ "MsgWaitForMultipleObjects": {
+  "score": 1.86,
+  "confidence": 0.52
+ },
+ "NetShareEnum": {
+  "score": 1.15,
+  "confidence": 0.68
+ },
+ "NotifyWinEvent": {
+  "score": 0.67,
+  "confidence": 0.71
+ },
+ "OemKeyScan": {
+  "score": 0.93,
+  "confidence": 0.69
+ },
+ "OffsetClipRgn": {
+  "score": 0.74,
+  "confidence": 0.72
+ },
+ "OffsetRect": {
+  "score": 1.58,
+  "confidence": 0.63
+ },
+ "OffsetRgn": {
+  "score": 1.19,
+  "confidence": 0.74
+ },
+ "OleConvertIStorageToOLESTREAM": {
+  "score": 0.12,
+  "confidence": 0.95
+ },
+ "OleConvertOLESTREAMToIStorage": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "OleCreateDefaultHandler": {
+  "score": 0.26,
+  "confidence": 0.87
+ },
+ "OleCreateFromData": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "OleCreateLinkFromData": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "OleCreateLinkToFile": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "OleCreateMenuDescriptor": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "OleCreateStaticFromData": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "OleDestroyMenuDescriptor": {
+  "score": 0.14,
+  "confidence": 0.95
+ },
+ "OleDoAutoConvert": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "OleDuplicateData": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "OleFlushClipboard": {
+  "score": 0.92,
+  "confidence": 0.57
+ },
+ "OleGetIconOfClass": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "OleGetIconOfFile": {
+  "score": 0.41,
+  "confidence": 0.79
+ },
+ "OleIsCurrentClipboard": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "OleIsRunning": {
+  "score": 0.58,
+  "confidence": 0.7
+ },
+ "OleLoad": {
+  "score": 0.72,
+  "confidence": 0.72
+ },
+ "OleLoadFromStream": {
+  "score": 0.6,
+  "confidence": 0.71
+ },
+ "OleLockRunning": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "OleRun": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "OleSave": {
+  "score": 0.67,
+  "confidence": 0.72
+ },
+ "OleSaveToStream": {
+  "score": 0.79,
+  "confidence": 0.74
+ },
+ "OpenDesktop": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "OpenEventLog": {
+  "score": 1.66,
+  "confidence": 0.6
+ },
+ "OpenFileById": {
+  "score": 0.84,
+  "confidence": 0.69
+ },
+ "OpenIcon": {
+  "score": 0.76,
+  "confidence": 0.6
+ },
+ "OpenWindowStation": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "PFXImportCertStore": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "PackageFamilyNameFromFullName": {
+  "score": 0.3,
+  "confidence": 0.87
+ },
+ "PaintDesktop": {
+  "score": 1.23,
+  "confidence": 0.69
+ },
+ "PaintRgn": {
+  "score": 1.48,
+  "confidence": 0.64
+ },
+ "PathCanonicalize": {
+  "score": 1.15,
+  "confidence": 0.74
+ },
+ "PathResolve": {
+  "score": 0.87,
+  "confidence": 0.7
+ },
+ "PerfAddCounters": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "RegOpenUserClassesRoot": {
+  "score": 0.91,
+  "confidence": 0.7
+ },
+ "RegReplaceKey": {
+  "score": 0.85,
+  "confidence": 0.68
+ },
+ "RegSaveKeyEx": {
+  "score": 0.85,
+  "confidence": 0.74
+ },
+ "RegSetKeySecurity": {
+  "score": 0.93,
+  "confidence": 0.7
+ },
+ "RegUnLoadKey": {
+  "score": 1.28,
+  "confidence": 0.7
+ },
+ "RegisterEventSource": {
+  "score": 1.59,
+  "confidence": 0.63
+ },
+ "RegisterPowerSettingNotification": {
+  "score": 0.81,
+  "confidence": 0.72
+ },
+ "RegisterRawInputDevices": {
+  "score": 0.92,
+  "confidence": 0.76
+ },
+ "RegisterShellHookWindow": {
+  "score": 0.59,
+  "confidence": 0.69
+ },
+ "RegisterSuspendResumeNotification": {
+  "score": 0.75,
+  "confidence": 0.63
+ },
+ "ReleaseSRWLockExclusive": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "ReleaseSRWLockShared": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "RemoveClipboardFormatListener": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "RemoveDllDirectory": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "RemoveFontResourceEx": {
+  "score": 0.83,
+  "confidence": 0.74
+ },
+ "RemoveUsersFromEncryptedFile": {
+  "score": 0.29,
+  "confidence": 0.87
+ },
+ "RemoveVectoredExceptionHandler": {
+  "score": 0.58,
+  "confidence": 0.7
+ },
+ "ReplyMessage": {
+  "score": 1.05,
+  "confidence": 0.68
+ },
+ "ReportEvent": {
+  "score": 1.8,
+  "confidence": 0.55
+ },
+ "ResetDC": {
+  "score": 1.11,
+  "confidence": 0.75
+ },
+ "ResizePalette": {
+  "score": 0.62,
+  "confidence": 0.69
+ },
+ "RestoreDC": {
+  "score": 0.74,
+  "confidence": 0.72
+ },
+ "RevertToSelf": {
+  "score": 1.28,
+  "confidence": 0.67
+ },
+ "RevokeDragDrop": {
+  "score": 0.5,
+  "confidence": 0.74
+ },
+ "RtlGenRandom": {
+  "score": 1.22,
+  "confidence": 0.67
+ },
+ "PerfCloseQueryHandle": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "PerfCreateInstance": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "PerfOpenQueryHandle": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "PerfSetCounterSetInfo": {
+  "score": 0.3,
+  "confidence": 0.84
+ },
+ "PerfSetULongCounterValue": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "PerfSetULongLongCounterValue": {
+  "score": 0.26,
+  "confidence": 0.86
+ },
+ "PerfStartProvider": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "PerfStartProviderEx": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "PerfStopProvider": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "PhysicalToLogicalPoint": {
+  "score": 0.88,
+  "confidence": 0.73
+ },
+ "PlayEnhMetaFileRecord": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ "PlayMetaFileRecord": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "PlgBlt": {
+  "score": 0.79,
+  "confidence": 0.7
+ },
+ "PolyDraw": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "PolyPolyline": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "PolyTextOut": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "PolylineTo": {
+  "score": 1.09,
+  "confidence": 0.74
+ },
+ "PrefetchVirtualMemory": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "ProcessIdToSessionId": {
+  "score": 1.32,
+  "confidence": 0.67
+ },
+ "PtInRegion": {
+  "score": 1.56,
+  "confidence": 0.66
+ },
+ "PtVisible": {
+  "score": 1.09,
+  "confidence": 0.41
+ },
+ "QueryInformationJobObject": {
+  "score": 0.91,
+  "confidence": 0.7
+ },
+ "QueryInterruptTime": {
+  "score": 1.04,
+  "confidence": 0.65
+ },
+ "QueryInterruptTimePrecise": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ "QueryMemoryResourceNotification": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "QueryProcessAffinityUpdateMode": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "QueryProcessCycleTime": {
+  "score": 1.05,
+  "confidence": 0.66
+ },
+ "QueryProtectedPolicy": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "QuerySecurityAccessMask": {
+  "score": 1.04,
+  "confidence": 0.7
+ },
+ "QueryServiceLockStatus": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "QueryServiceObjectSecurity": {
+  "score": 0.97,
+  "confidence": 0.66
+ },
+ "QueryThreadCycleTime": {
+  "score": 0.78,
+  "confidence": 0.6
+ },
+ "QueryTrace": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "QueryUnbiasedInterruptTime": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ "QueryWorkingSet": {
+  "score": 1.3,
+  "confidence": 0.62
+ },
+ "QueryWorkingSetEx": {
+  "score": 0.96,
+  "confidence": 0.66
+ },
+ "ReadFileScatter": {
+  "score": 0.62,
+  "confidence": 0.68
+ },
+ "RealChildWindowFromPoint": {
+  "score": 0.55,
+  "confidence": 0.76
+ },
+ "RectInRegion": {
+  "score": 1.13,
+  "confidence": 0.67
+ },
+ "RectVisible": {
+  "score": 0.97,
+  "confidence": 0.71
+ },
+ "RegCopyTree": {
+  "score": 1.1,
+  "confidence": 0.7
+ },
+ "RegCreateKeyTransacted": {
+  "score": 0.68,
+  "confidence": 0.72
+ },
+ "RegDeleteKeyTransacted": {
+  "score": 0.68,
+  "confidence": 0.72
+ },
+ "RegDisableReflectionKey": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "RegEnableReflectionKey": {
+  "score": 0.58,
+  "confidence": 0.71
+ },
+ "RegGetKeySecurity": {
+  "score": 0.96,
+  "confidence": 0.69
+ },
+ "RegLoadAppKey": {
+  "score": 0.72,
+  "confidence": 0.71
+ },
+ "RegLoadMUIString": {
+  "score": 0.78,
+  "confidence": 0.74
+ },
+ "RegOpenCurrentUser": {
+  "score": 1.67,
+  "confidence": 0.53
+ },
+ "RegOpenKeyTransacted": {
+  "score": 0.68,
+  "confidence": 0.67
+ },
+ "SHAlloc": {
+  "score": 1.1,
+  "confidence": 0.72
+ },
+ "SHAssocEnumHandlers": {
+  "score": 0.19,
+  "confidence": 0.91
+ },
+ "SHBindToFolderIDListParent": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "SHBindToParent": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "SHChangeNotify": {
+  "score": 1.6,
+  "confidence": 0.63
+ },
+ "SHChangeNotifyDeregister": {
+  "score": 0.62,
+  "confidence": 0.69
+ },
+ "SHChangeNotifyRegister": {
+  "score": 0.84,
+  "confidence": 0.75
+ },
+ "SHCoCreateInstance": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "SHCreateDataObject": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "SHCreateDefaultPropertiesOp": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "SHCreateItemFromIDList": {
+  "score": 1.05,
+  "confidence": 0.74
+ },
+ "SHCreateItemFromParsingName": {
+  "score": 0.72,
+  "confidence": 0.74
+ },
+ "SHCreateItemFromRelativeName": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "SHCreateItemInKnownFolder": {
+  "score": 0.99,
+  "confidence": 0.75
+ },
+ "SHCreateItemWithParent": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "SHCreateProcessAsUserW": {
+  "score": 1.17,
+  "confidence": 0.68
+ },
+ "SHCreatePropSheetExtArray": {
+  "score": 0.25,
+  "confidence": 0.89
+ },
+ "SHCreateShellFolderView": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "SHCreateShellFolderViewEx": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "SHCreateShellItem": {
+  "score": 0.73,
+  "confidence": 0.74
+ },
+ "SHCreateShellItemArray": {
+  "score": 0.76,
+  "confidence": 0.75
+ },
+ "SHCreateShellItemArrayFromDataObject": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "SHCreateShellItemArrayFromIDLists": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "SHCreateShellItemArrayFromShellItem": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "SHCreateStdEnumFmtEtc": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "SetCommConfig": {
+  "score": 0.7,
+  "confidence": 0.67
+ },
+ "SetCommMask": {
+  "score": 0.87,
+  "confidence": 0.7
+ },
+ "SetConvertStg": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "SetCurrentProcessExplicitAppUserModelID": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "SetDCBrushColor": {
+  "score": 0.77,
+  "confidence": 0.72
+ },
+ "SetDCPenColor": {
+  "score": 0.79,
+  "confidence": 0.72
+ },
+ "SetDefaultDllDirectories": {
+  "score": 0.76,
+  "confidence": 0.71
+ },
+ "SetDllDirectory": {
+  "score": 1.64,
+  "confidence": 0.61
+ },
+ "SetEntriesInAcl": {
+  "score": 0.97,
+  "confidence": 0.72
+ },
+ "SetFileAttributesTransacted": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "SetFileShortName": {
+  "score": 0.9,
+  "confidence": 0.72
+ },
+ "SetFirmwareEnvironmentVariable": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "SetFirmwareEnvironmentVariableEx": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "SetGestureConfig": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "SetGraphicsMode": {
+  "score": 0.86,
+  "confidence": 0.72
+ },
+ "SetHandleInformation": {
+  "score": 1.1,
+  "confidence": 0.7
+ },
+ "SetInformationJobObject": {
+  "score": 0.96,
+  "confidence": 0.7
+ },
+ "SetKeyboardState": {
+  "score": 1.84,
+  "confidence": 0.52
+ },
+ "SetLastErrorEx": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "SetLayeredWindowAttributes": {
+  "score": 1.19,
+  "confidence": 0.77
+ },
+ "SetLocalTime": {
+  "score": 2.08,
+  "confidence": 0.64
+ },
+ "SetMapperFlags": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "SetMenuDefaultItem": {
+  "score": 0.81,
+  "confidence": 0.74
+ },
+ "SetMenuInfo": {
+  "score": 0.84,
+  "confidence": 0.75
+ },
+ "SetMenuItemBitmaps": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "SHRunControlPanel": {
+  "score": 0.77,
+  "confidence": 0.64
+ },
+ "SHSetFolderPath": {
+  "score": 1.0,
+  "confidence": 0.76
+ },
+ "SHSetKnownFolderPath": {
+  "score": 1.16,
+  "confidence": 0.76
+ },
+ "SHSetLocalizedName": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "SHStartNetConnectionDialog": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "SaferCloseLevel": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "SaferComputeTokenFromLevel": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "SaferCreateLevel": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "SaferGetLevelInformation": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "SaferGetPolicyInformation": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "SaferIdentifyLevel": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "SaferRecordEventLogEntry": {
+  "score": 0.4,
+  "confidence": 0.78
+ },
+ "SaferSetLevelInformation": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "SaferSetPolicyInformation": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "ScaleViewportExtEx": {
+  "score": 0.58,
+  "confidence": 0.71
+ },
+ "ScaleWindowExtEx": {
+  "score": 0.69,
+  "confidence": 0.72
+ },
+ "SelectClipPath": {
+  "score": 1.01,
+  "confidence": 0.76
+ },
+ "SendARP": {
+  "score": 1.34,
+  "confidence": 0.66
+ },
+ "SetAclInformation": {
+  "score": 1.07,
+  "confidence": 0.64
+ },
+ "SetAddrInfoEx": {
+  "score": 0.76,
+  "confidence": 0.63
+ },
+ "SetCalendarInfo": {
+  "score": 0.78,
+  "confidence": 0.74
+ },
+ "SetClassWord": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "SetCoalescableTimer": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "SetColorAdjustment": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "SetColorSpace": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "ShowCaret": {
+  "score": 1.1,
+  "confidence": 0.68
+ },
+ "ShowWindowAsync": {
+  "score": 1.51,
+  "confidence": 0.64
+ },
+ "ShutdownBlockReasonCreate": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "ShutdownBlockReasonDestroy": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "SleepConditionVariableCS": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "SleepConditionVariableSRW": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "StackWalk64": {
+  "score": 0.88,
+  "confidence": 0.72
+ },
+ "StartServiceCtrlDispatcher": {
+  "score": 0.74,
+  "confidence": 0.7
+ },
+ "StrCmpLogicalW": {
+  "score": 1.12,
+  "confidence": 0.72
+ },
+ "StrFormatByteSize": {
+  "score": 1.5,
+  "confidence": 0.68
+ },
+ "StretchDIBits": {
+  "score": 1.25,
+  "confidence": 0.74
+ },
+ "StrokeAndFillPath": {
+  "score": 0.62,
+  "confidence": 0.68
+ },
+ "StrokePath": {
+  "score": 0.85,
+  "confidence": 0.71
+ },
+ "SubmitThreadpoolWork": {
+  "score": 0.97,
+  "confidence": 0.73
+ },
+ "SwapMouseButton": {
+  "score": 1.1,
+  "confidence": 0.74
+ },
+ "SwitchDesktop": {
+  "score": 0.96,
+  "confidence": 0.7
+ },
+ "SysAllocString": {
+  "score": 1.18,
+  "confidence": 0.74
+ },
+ "SystemParametersInfoForDpi": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "SystemTimeToTzSpecificLocalTime": {
+  "score": 1.19,
+  "confidence": 0.73
+ },
+ "TabbedTextOut": {
+  "score": 0.78,
+  "confidence": 0.76
+ },
+ "TerminateJobObject": {
+  "score": 1.07,
+  "confidence": 0.7
+ },
+ "TileWindows": {
+  "score": 1.2,
+  "confidence": 0.66
+ },
+ "TraceEvent": {
+  "score": 1.51,
+  "confidence": 0.61
+ },
+ "TryAcquireSRWLockExclusive": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "TryAcquireSRWLockShared": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "SHDefExtractIcon": {
+  "score": 1.04,
+  "confidence": 0.71
+ },
+ "SHDestroyPropSheetExtArray": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "SHEnumerateUnreadMailAccounts": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "SHFreeNameMappings": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "SHGetAttributesFromDataObject": {
+  "score": 0.46,
+  "confidence": 0.76
+ },
+ "SHGetDataFromIDList": {
+  "score": 0.46,
+  "confidence": 0.77
+ },
+ "SHGetDriveMedia": {
+  "score": 0.69,
+  "confidence": 0.67
+ },
+ "SHGetIDListFromObject": {
+  "score": 0.98,
+  "confidence": 0.76
+ },
+ "SHGetIconOverlayIndex": {
+  "score": 0.63,
+  "confidence": 0.69
+ },
+ "SHGetInstanceExplorer": {
+  "score": 0.46,
+  "confidence": 0.76
+ },
+ "SHGetItemFromDataObject": {
+  "score": 0.8,
+  "confidence": 0.77
+ },
+ "SHGetItemFromObject": {
+  "score": 0.86,
+  "confidence": 0.76
+ },
+ "SHGetLocalizedName": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "SHGetNameFromIDList": {
+  "score": 0.99,
+  "confidence": 0.74
+ },
+ "SHGetPropertyStoreForWindow": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "SHGetPropertyStoreFromIDList": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "SHGetPropertyStoreFromParsingName": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "SHMapPIDLToSystemImageListIndex": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "SHOpenFolderAndSelectItems": {
+  "score": 0.88,
+  "confidence": 0.76
+ },
+ "SHOpenPropSheet": {
+  "score": 0.8,
+  "confidence": 0.72
+ },
+ "SHParseDisplayName": {
+  "score": 1.08,
+  "confidence": 0.73
+ },
+ "SHQueryRecycleBin": {
+  "score": 1.08,
+  "confidence": 0.78
+ },
+ "SHQueryUserNotificationState": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "SHResolveLibrary": {
+  "score": 0.52,
+  "confidence": 0.73
+ },
+ "SHRestricted": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "UnDecorateSymbolName": {
+  "score": 1.27,
+  "confidence": 0.69
+ },
+ "UnhookWinEvent": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "UnionRect": {
+  "score": 1.29,
+  "confidence": 0.72
+ },
+ "UnloadKeyboardLayout": {
+  "score": 0.94,
+  "confidence": 0.74
+ },
+ "UnlockServiceDatabase": {
+  "score": 0.79,
+  "confidence": 0.6
+ },
+ "UnregisterDeviceNotification": {
+  "score": 0.81,
+  "confidence": 0.72
+ },
+ "UnregisterPowerSettingNotification": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "UnregisterTouchWindow": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "UnregisterWaitEx": {
+  "score": 0.7,
+  "confidence": 0.73
+ },
+ "UpdateColors": {
+  "score": 0.83,
+  "confidence": 0.62
+ },
+ "UpdateLayeredWindow": {
+  "score": 1.19,
+  "confidence": 0.72
+ },
+ "UpdateProcThreadAttribute": {
+  "score": 0.65,
+  "confidence": 0.67
+ },
+ "ValidateRect": {
+  "score": 1.05,
+  "confidence": 0.74
+ },
+ "VariantChangeType": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "VirtualAllocExNuma": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "VkKeyScan": {
+  "score": 1.5,
+  "confidence": 0.68
+ },
+ "VkKeyScanEx": {
+  "score": 0.99,
+  "confidence": 0.76
+ },
+ "WSAAddressToString": {
+  "score": 0.79,
+  "confidence": 0.7
+ },
+ "WSAAsyncGetHostByName": {
+  "score": 1.01,
+  "confidence": 0.72
+ },
+ "WSAAsyncSelect": {
+  "score": 1.13,
+  "confidence": 0.71
+ },
+ "WSACloseEvent": {
+  "score": 1.05,
+  "confidence": 0.72
+ },
+ "WSAConnect": {
+  "score": 2.03,
+  "confidence": 0.63
+ },
+ "WSACreateEvent": {
+  "score": 1.45,
+  "confidence": 0.65
+ },
+ "WSAEventSelect": {
+  "score": 1.17,
+  "confidence": 0.72
+ },
+ "WSAGetOverlappedResult": {
+  "score": 0.73,
+  "confidence": 0.74
+ },
+ "SetMenuItemInfo": {
+  "score": 1.0,
+  "confidence": 0.78
+ },
+ "SetMiterLimit": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "SetNamedPipeHandleState": {
+  "score": 1.04,
+  "confidence": 0.7
+ },
+ "SetNamedSecurityInfo": {
+  "score": 0.97,
+  "confidence": 0.7
+ },
+ "SetPaletteEntries": {
+  "score": 0.96,
+  "confidence": 0.74
+ },
+ "SetPixelFormat": {
+  "score": 1.21,
+  "confidence": 0.72
+ },
+ "SetPolyFillMode": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "SetProcessDefaultLayout": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "SetProcessInformation": {
+  "score": 1.58,
+  "confidence": 0.55
+ },
+ "SetProcessMitigationPolicy": {
+  "score": 1.2,
+  "confidence": 0.7
+ },
+ "SetProcessPriorityBoost": {
+  "score": 0.95,
+  "confidence": 0.72
+ },
+ "SetProcessShutdownParameters": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "SetProcessWindowStation": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ "SetProcessWorkingSetSizeEx": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "SetROP2": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "SetRectEmpty": {
+  "score": 0.99,
+  "confidence": 0.74
+ },
+ "SetRectRgn": {
+  "score": 1.58,
+  "confidence": 0.65
+ },
+ "SetScrollInfo": {
+  "score": 1.24,
+  "confidence": 0.72
+ },
+ "SetScrollPos": {
+  "score": 1.5,
+  "confidence": 0.66
+ },
+ "SetScrollRange": {
+  "score": 1.24,
+  "confidence": 0.72
+ },
+ "SetSecurityDescriptorControl": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "SetSystemFileCacheSize": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "SetSystemPaletteUse": {
+  "score": 0.38,
+  "confidence": 0.81
+ },
+ "SetSystemPowerState": {
+  "score": 1.1,
+  "confidence": 0.72
+ },
+ "SetTapeParameters": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "SetTapePosition": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "SetTextCharacterExtra": {
+  "score": 0.58,
+  "confidence": 0.7
+ },
+ "SetTextJustification": {
+  "score": 0.84,
+  "confidence": 0.73
+ },
+ "SetThreadContext": {
+  "score": 1.71,
+  "confidence": 0.55
+ },
+ "SetThreadDescription": {
+  "score": 0.83,
+  "confidence": 0.72
+ },
+ "SetThreadDesktop": {
+  "score": 0.77,
+  "confidence": 0.7
+ },
+ "SetThreadDpiAwarenessContext": {
+  "score": 0.78,
+  "confidence": 0.77
+ },
+ "SetThreadIdealProcessor": {
+  "score": 0.83,
+  "confidence": 0.68
+ },
+ "SetThreadLocale": {
+  "score": 1.0,
+  "confidence": 0.72
+ },
+ "SetThreadPriorityBoost": {
+  "score": 0.93,
+  "confidence": 0.7
+ },
+ "SetThreadpoolTimer": {
+  "score": 0.88,
+  "confidence": 0.74
+ },
+ "SetUserGeoID": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "SetUserGeoName": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "SetViewportExtEx": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ "SetViewportOrgEx": {
+  "score": 0.79,
+  "confidence": 0.72
+ },
+ "SetWaitableTimer": {
+  "score": 1.53,
+  "confidence": 0.63
+ },
+ "SetWinEventHook": {
+  "score": 1.25,
+  "confidence": 0.74
+ },
+ "SetWindowDisplayAffinity": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "SetWindowExtEx": {
+  "score": 0.79,
+  "confidence": 0.72
+ },
+ "SetWindowOrgEx": {
+  "score": 0.97,
+  "confidence": 0.74
+ },
+ "SetWorldTransform": {
+  "score": 0.66,
+  "confidence": 0.72
+ },
+ "SetupComm": {
+  "score": 0.92,
+  "confidence": 0.7
+ },
+ "Shell_GetCachedImageIndex": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "Shell_MergeMenus": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "Shell_NotifyIconGetRect": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "WaitForThreadpoolTimerCallbacks": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "WaitForThreadpoolWaitCallbacks": {
+  "score": 0.26,
+  "confidence": 0.87
+ },
+ "WaitForThreadpoolWorkCallbacks": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "WakeAllConditionVariable": {
+  "score": 1.0,
+  "confidence": 0.68
+ },
+ "WakeConditionVariable": {
+  "score": 1.3,
+  "confidence": 0.64
+ },
+ "WinHelp": {
+  "score": 2.0,
+  "confidence": 0.45
+ },
+ "WinHttpOpen": {
+  "score": 1.65,
+  "confidence": 0.61
+ },
+ "WinHttpReceiveResponse": {
+  "score": 1.29,
+  "confidence": 0.72
+ },
+ "WinHttpSendRequest": {
+  "score": 1.48,
+  "confidence": 0.68
+ },
+ "WindowFromDC": {
+  "score": 1.57,
+  "confidence": 0.63
+ },
+ "Wow64DisableWow64FsRedirection": {
+  "score": 0.69,
+  "confidence": 0.67
+ },
+ "Wow64EnableWow64FsRedirection": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ "Wow64GetThreadContext": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "Wow64RevertWow64FsRedirection": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "Wow64SetThreadContext": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "WriteEncryptedFileRaw": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "WriteFileGather": {
+  "score": 0.39,
+  "confidence": 0.84
+ },
+ "WriteProfileSection": {
+  "score": 1.03,
+  "confidence": 0.72
+ },
+ "_lclose": {
+  "score": 1.58,
+  "confidence": 0.46
+ },
+ "_lcreat": {
+  "score": 1.36,
+  "confidence": 0.51
+ },
+ "_llseek": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "_lopen": {
+  "score": 1.24,
+  "confidence": 0.62
+ },
+ "_lread": {
+  "score": 1.03,
+  "confidence": 0.69
+ },
+ "_lwrite": {
+  "score": 1.13,
+  "confidence": 0.69
+ },
+ "ClosePseudoConsole": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "WSALookupServiceBegin": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "WSALookupServiceEnd": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "WSALookupServiceNext": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "WSARecvDisconnect": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "WSARecvFrom": {
+  "score": 1.57,
+  "confidence": 0.62
+ },
+ "WSAResetEvent": {
+  "score": 1.34,
+  "confidence": 0.58
+ },
+ "WSASendDisconnect": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "WSASendMsg": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "WSASendTo": {
+  "score": 1.29,
+  "confidence": 0.71
+ },
+ "WSASetEvent": {
+  "score": 1.27,
+  "confidence": 0.69
+ },
+ "WSAStringToAddress": {
+  "score": 0.77,
+  "confidence": 0.74
+ },
+ "WSCGetApplicationCategory": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "WSCGetProviderInfo": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "WSCGetProviderPath": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "WSCInstallNameSpace": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "WSCInstallProvider": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "WSCInstallProviderAndChains": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "WSCSetApplicationCategory": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "WSCUnInstallNameSpace": {
+  "score": 0.19,
+  "confidence": 0.9
+ },
+ "WTSGetActiveConsoleSessionId": {
+  "score": 0.9,
+  "confidence": 0.72
+ },
+ "WaitCommEvent": {
+  "score": 0.94,
+  "confidence": 0.74
+ },
+ "WaitForDebugEvent": {
+  "score": 0.88,
+  "confidence": 0.73
+ },
+ "WaitForDebugEventEx": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "WaitForInputIdle": {
+  "score": 1.26,
+  "confidence": 0.74
+ },
+ "WaitForThreadpoolIoCallbacks": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "CreateJobObject": {
+  "score": 1.58,
+  "confidence": 0.6
+ },
+ "CreateMailslot": {
+  "score": 0.81,
+  "confidence": 0.72
+ },
+ "CreatePrivateNamespace": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "CreateSymbolicLinkTransacted": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "EnumSystemCodePages": {
+  "score": 0.66,
+  "confidence": 0.69
+ },
+ "GetCPInfoEx": {
+  "score": 0.94,
+  "confidence": 0.72
+ },
+ "GetDiskFreeSpace": {
+  "score": 2.4,
+  "confidence": 0.62
+ },
+ "GetDiskFreeSpaceEx": {
+  "score": 1.53,
+  "confidence": 0.64
+ },
+ "GetGeoInfo": {
+  "score": 1.25,
+  "confidence": 0.74
+ },
+ "RemoveDirectory": {
+  "score": 2.65,
+  "confidence": 0.58
+ },
+ "ReplaceFile": {
+  "score": 1.53,
+  "confidence": 0.66
+ },
+ "SetFileAttributes": {
+  "score": 2.94,
+  "confidence": 0.66
+ },
+ "FoldString": {
+  "score": 0.74,
+  "confidence": 0.75
+ },
+ "GetBinaryType": {
+  "score": 1.56,
+  "confidence": 0.62
+ },
+ "GetDefaultCommConfig": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "GlobalAddAtom": {
+  "score": 0.78,
+  "confidence": 0.7
+ },
+ "GlobalFindAtom": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "GlobalGetAtomName": {
+  "score": 0.8,
+  "confidence": 0.69
+ },
+ "IsBadStringPtr": {
+  "score": 0.98,
+  "confidence": 0.66
+ },
+ "RtlGrowFunctionTable": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "SetDefaultCommConfig": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "AccessCheckAndAuditAlarm": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "AccessCheckByTypeAndAuditAlarm": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "OpenWaitableTimerW": {
+  "score": 0.94,
+  "confidence": 0.72
+ },
+ "ExAllocatePoolWithTag": {
+  "score": 1.18,
+  "confidence": 0.43
+ },
+ "AddMandatoryAce": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "AddUsersToEncryptedFile": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "AllocateUserPhysicalPages2": {
+  "score": 0.22,
+  "confidence": 0.89
+ },
+ "AnimatePalette": {
+  "score": 0.73,
+  "confidence": 0.72
+ },
+ "AnyPopup": {
+  "score": 0.92,
+  "confidence": 0.55
+ },
+ "ArrangeIconicWindows": {
+  "score": 0.81,
+  "confidence": 0.72
+ },
+ "AssocCreateForClasses": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "AssocGetDetailsOfPropKey": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "AuditComputeEffectivePolicyBySid": {
+  "score": 0.16,
+  "confidence": 0.93
+ },
+ "AuditComputeEffectivePolicyByToken": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "AuditEnumeratePerUserPolicy": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "AuditEnumerateSubCategories": {
+  "score": 0.34,
+  "confidence": 0.82
+ },
+ "AuditFree": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "AuditLookupCategoryGuidFromCategoryId": {
+  "score": 0.09,
+  "confidence": 0.97
+ },
+ "AuditLookupCategoryIdFromCategoryGuid": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "AuditLookupCategoryName": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "AuditLookupSubCategoryName": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "AuditQueryGlobalSacl": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "AuditQueryPerUserPolicy": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "AuditQuerySecurity": {
+  "score": 0.7,
+  "confidence": 0.67
+ },
+ "AuditQuerySystemPolicy": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "AuditSetGlobalSacl": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "AuditSetPerUserPolicy": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "AuditSetSecurity": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "AuditSetSystemPolicy": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "CreatePseudoConsole": {
+  "score": 0.87,
+  "confidence": 0.74
+ },
+ "getprotobyname": {
+  "score": 1.7,
+  "confidence": 0.44
+ },
+ "getprotobynumber": {
+  "score": 1.57,
+  "confidence": 0.46
+ },
+ "getservbyname": {
+  "score": 1.88,
+  "confidence": 0.45
+ },
+ "getservbyport": {
+  "score": 1.78,
+  "confidence": 0.47
+ },
+ "GetSystemCpuSetInformation": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "inet_ntop": {
+  "score": 1.44,
+  "confidence": 0.48
+ },
+ "inet_pton": {
+  "score": 1.89,
+  "confidence": 0.46
+ },
+ "IoCallDriver": {
+  "score": 0.96,
+  "confidence": 0.53
+ },
+ "IoCompleteRequest": {
+  "score": 0.89,
+  "confidence": 0.56
+ },
+ "KeAcquireSpinLock": {
+  "score": 1.05,
+  "confidence": 0.48
+ },
+ "mciSendString": {
+  "score": 1.58,
+  "confidence": 0.68
+ },
+ "MmMapIoSpace": {
+  "score": 0.74,
+  "confidence": 0.63
+ },
+ "MmProbeAndLockPages": {
+  "score": 0.26,
+  "confidence": 0.89
+ },
+ "PsLookupProcessByProcessId": {
+  "score": 1.28,
+  "confidence": 0.62
+ },
+ "PsSetCreateProcessNotifyRoutineEx": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "SeAccessCheck": {
+  "score": 0.99,
+  "confidence": 0.5
+ },
+ "SetIpv4SourceFilter": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "URLDownloadToFileW": {
+  "score": 2.08,
+  "confidence": 0.65
+ },
+ "WdfDriverCreate": {
+  "score": 0.65,
+  "confidence": 0.69
+ },
+ "BeginUpdateResource": {
+  "score": 0.71,
+  "confidence": 0.74
+ },
+ "CopyFileEx": {
+  "score": 1.9,
+  "confidence": 0.51
+ },
+ "CreateActCtx": {
+  "score": 0.8,
+  "confidence": 0.72
+ },
+ "CreateDirectoryEx": {
+  "score": 1.15,
+  "confidence": 0.7
+ },
+ "CreateEventEx": {
+  "score": 1.76,
+  "confidence": 0.56
+ },
+ "KeQueryPerformanceCounter": {
+  "score": 1.83,
+  "confidence": 0.5
+ },
+ "RtlAddRange": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "RtlAnsiStringToUnicodeSize": {
+  "score": 0.42,
+  "confidence": 0.78
+ },
+ "RtlContractHashTable": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "RtlCopyMemoryNonTemporal": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "RtlCopyRangeList": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "RtlDeleteGrowableFunctionTable": {
+  "score": 0.1,
+  "confidence": 0.97
+ },
+ "RtlDeriveCapabilitySidsFromName": {
+  "score": 0.15,
+  "confidence": 0.92
+ },
+ "RtlEnlargedIntegerMultiply": {
+  "score": 0.37,
+  "confidence": 0.81
+ },
+ "RtlEnumerateGenericTableLikeADirectory": {
+  "score": 0.3,
+  "confidence": 0.87
+ },
+ "RtlFreeRangeList": {
+  "score": 0.18,
+  "confidence": 0.94
+ },
+ "RtlGenerate8dot3Name": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "RtlGetAce": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "RtlGetControlSecurityDescriptor": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "RtlLookupElementGenericTableFull": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "RtlLookupElementGenericTableFullAvl": {
+  "score": 0.17,
+  "confidence": 0.94
+ },
+ "RtlUnicodeToOemN": {
+  "score": 0.6,
+  "confidence": 0.71
+ },
+ "RtlFindClearRuns": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "CheckNameLegalDOS8Dot3A": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "AccessCheckByTypeResultList": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "AddAccessAllowedObjectAce": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "AddAccessDeniedObjectAce": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "AddAuditAccessAceEx": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "AddAuditAccessObjectAce": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ "AddConditionalAce": {
+  "score": 0.35,
+  "confidence": 0.8
+ },
+ "CloseEncryptedFileRaw": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "CloseGestureInfoHandle": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "CloseThreadWaitChainSession": {
+  "score": 0.14,
+  "confidence": 0.93
+ },
+ "CoAddRefServerProcess": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "CoAllowSetForegroundWindow": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "CoAllowUnmarshalerCLSID": {
+  "score": 0.08,
+  "confidence": 0.97
+ },
+ "CoCancelCall": {
+  "score": 0.7,
+  "confidence": 0.67
+ },
+ "CoCopyProxy": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "CoDecrementMTAUsage": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "CoDisableCallCancellation": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "CoDisconnectContext": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "CoDosDateTimeToFileTime": {
+  "score": 1.14,
+  "confidence": 0.65
+ },
+ "CoEnableCallCancellation": {
+  "score": 0.3,
+  "confidence": 0.85
+ },
+ "CoFileTimeNow": {
+  "score": 2.26,
+  "confidence": 0.26
+ },
+ "CoFileTimeToDosDateTime": {
+  "score": 0.98,
+  "confidence": 0.71
+ },
+ "CoFreeAllLibraries": {
+  "score": 0.81,
+  "confidence": 0.6
+ },
+ "CoGetCallContext": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "CoGetCallerTID": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "CoGetCancelObject": {
+  "score": 0.3,
+  "confidence": 0.84
+ },
+ "CoGetDefaultContext": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "CoGetInstanceFromIStorage": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ "CoGetInterceptor": {
+  "score": 0.3,
+  "confidence": 0.87
+ },
+ "CoGetPSClsid": {
+  "score": 0.89,
+  "confidence": 0.7
+ },
+ "CoGetStdMarshalEx": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "CoHandlePriorityEventsFromMessagePump": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "CoIncrementMTAUsage": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "CoInvalidateRemoteMachineBindings": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "CoIsHandlerConnected": {
+  "score": 0.38,
+  "confidence": 0.84
+ },
+ "CoIsOle1Class": {
+  "score": 0.86,
+  "confidence": 0.6
+ },
+ "CoMarshalHresult": {
+  "score": 0.8,
+  "confidence": 0.72
+ },
+ "CoQueryAuthenticationServices": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ "CoRegisterActivationFilter": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "CoRegisterInitializeSpy": {
+  "score": 0.13,
+  "confidence": 0.95
+ },
+ "CoRegisterPSClsid": {
+  "score": 0.62,
+  "confidence": 0.68
+ },
+ "CoRegisterSurrogate": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "CoReleaseServerProcess": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "CoRevokeInitializeSpy": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "CoSetCancelObject": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "CoTreatAsClass": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "CoUnmarshalHresult": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "ColorCorrectPalette": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "ColorMatchToTarget": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "CombineTransform": {
+  "score": 1.02,
+  "confidence": 0.48
+ },
+ "ControlServiceEx": {
+  "score": 0.82,
+  "confidence": 0.58
+ },
+ "ConvertAuxiliaryCounterToPerformanceCounter": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ "ConvertPerformanceCounterToAuxiliaryCounter": {
+  "score": 0.17,
+  "confidence": 0.94
+ },
+ "ConvertToAutoInheritPrivateObjectSecurity": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "CreateAntiMoniker": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "CreateBindCtx": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "CreateBitmapIndirect": {
+  "score": 0.68,
+  "confidence": 0.72
+ },
+ "BackupEventLog": {
+  "score": 0.86,
+  "confidence": 0.7
+ },
+ "BuildExplicitAccessWithName": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "BuildTrusteeWithName": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "BuildTrusteeWithObjectsAndName": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "BuildTrusteeWithObjectsAndSid": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "BuildTrusteeWithSid": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "CDefFolderMenu_Create2": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "CIDLData_CreateFromIDArray": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "CLSIDFromProgIDEx": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "CStdAsyncStubBuffer2_Connect": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "CStdAsyncStubBuffer2_Disconnect": {
+  "score": 0.09,
+  "confidence": 0.96
+ },
+ "CStdAsyncStubBuffer2_Release": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "CStdAsyncStubBuffer_AddRef": {
+  "score": 0.09,
+  "confidence": 0.98
+ },
+ "CStdAsyncStubBuffer_Connect": {
+  "score": 0.1,
+  "confidence": 0.98
+ },
+ "CStdAsyncStubBuffer_Disconnect": {
+  "score": 0.11,
+  "confidence": 0.95
+ },
+ "CStdAsyncStubBuffer_Invoke": {
+  "score": 0.09,
+  "confidence": 0.98
+ },
+ "CStdAsyncStubBuffer_QueryInterface": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "CStdAsyncStubBuffer_Release": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "CStdStubBuffer2_Connect": {
+  "score": 0.13,
+  "confidence": 0.96
+ },
+ "CStdStubBuffer2_CountRefs": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "CStdStubBuffer2_Disconnect": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "CStdStubBuffer2_QueryInterface": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "CeipIsOptedIn": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "CharPrevExA": {
+  "score": 0.69,
+  "confidence": 0.73
+ },
+ "CharToOemBuff": {
+  "score": 0.77,
+  "confidence": 0.71
+ },
+ "CreateBrushIndirect": {
+  "score": 0.61,
+  "confidence": 0.68
+ },
+ "CreateClassMoniker": {
+  "score": 0.21,
+  "confidence": 0.91
+ },
+ "CreateColorSpace": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "CreateDIBPatternBrush": {
+  "score": 0.5,
+  "confidence": 0.78
+ },
+ "CreateDIBPatternBrushPt": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "CreateDataAdviseHolder": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "CreateDataCache": {
+  "score": 0.39,
+  "confidence": 0.83
+ },
+ "CreateDesktopEx": {
+  "score": 0.81,
+  "confidence": 0.7
+ },
+ "CreateDialogIndirectParam": {
+  "score": 0.81,
+  "confidence": 0.74
+ },
+ "CreateDiscardableBitmap": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ "CreateFileMapping2": {
+  "score": 0.74,
+  "confidence": 0.65
+ },
+ "CreateFileMoniker": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "CreateGenericComposite": {
+  "score": 0.21,
+  "confidence": 0.88
+ },
+ "CreateHalftonePalette": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "CreateIconFromResourceEx": {
+  "score": 0.83,
+  "confidence": 0.76
+ },
+ "CreateItemMoniker": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "CreateObjrefMoniker": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "CreateOleAdviseHolder": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "CreatePointerMoniker": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "CreatePolyPolygonRgn": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "CreatePrivateObjectSecurityEx": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "CreatePrivateObjectSecurityWithMultipleInheritance": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "CreateSyntheticPointerDevice": {
+  "score": 0.16,
+  "confidence": 0.92
+ },
+ "CreateTraceInstanceId": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "CreateUmsCompletionList": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "DeleteAce": {
+  "score": 0.64,
+  "confidence": 0.67
+ },
+ "DeleteColorSpace": {
+  "score": 0.19,
+  "confidence": 0.9
+ },
+ "DeleteEnclave": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "DeleteEnhMetaFile": {
+  "score": 0.5,
+  "confidence": 0.74
+ },
+ "DeleteFile2": {
+  "score": 1.02,
+  "confidence": 0.72
+ },
+ "DeleteMetaFile": {
+  "score": 0.53,
+  "confidence": 0.72
+ },
+ "DeleteProcThreadAttributeList": {
+  "score": 0.25,
+  "confidence": 0.89
+ },
+ "DeleteSynchronizationBarrier": {
+  "score": 0.21,
+  "confidence": 0.92
+ },
+ "DeleteTimerQueueEx": {
+  "score": 0.47,
+  "confidence": 0.77
+ },
+ "DeleteTimerQueueTimer": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "DeleteUmsCompletionList": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "DeleteUmsThreadContext": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "DequeueUmsCompletionListItems": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "DeregisterEventSource": {
+  "score": 1.0,
+  "confidence": 0.72
+ },
+ "DeregisterShellHookWindow": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "DeriveCapabilitySidsFromName": {
+  "score": 0.15,
+  "confidence": 0.92
+ },
+ "DescribePixelFormat": {
+  "score": 0.61,
+  "confidence": 0.68
+ },
+ "DestroyAcceleratorTable": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "DestroySyntheticPointerDevice": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "DisassociateCurrentThreadFromCallback": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "DisplayConfigGetDeviceInfo": {
+  "score": 0.38,
+  "confidence": 0.81
+ },
+ "DisplayConfigSetDeviceInfo": {
+  "score": 0.26,
+  "confidence": 0.87
+ },
+ "DlgDirListComboBox": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "DlgDirSelectComboBoxEx": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "DlgDirSelectEx": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "CreateUmsThreadContext": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "CredFindBestCredential": {
+  "score": 0.54,
+  "confidence": 0.75
+ },
+ "CredGetSessionTypes": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "CredGetTargetInfo": {
+  "score": 0.83,
+  "confidence": 0.76
+ },
+ "CredIsMarshaledCredential": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "CredIsProtected": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "CredMarshalCredential": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "CredMarshalTargetInfo": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "CredReadDomainCredentials": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "CredRename": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "CredUnmarshalCredential": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "CredWriteDomainCredentials": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "CryptContextAddRef": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ "CryptDestroyHash": {
+  "score": 0.82,
+  "confidence": 0.75
+ },
+ "CryptDuplicateHash": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "CryptDuplicateKey": {
+  "score": 0.29,
+  "confidence": 0.87
+ },
+ "CryptEnumProviderTypes": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "CryptEnumProviders": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "CryptGetDefaultProvider": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "CryptGetHashParam": {
+  "score": 0.74,
+  "confidence": 0.76
+ },
+ "CryptGetKeyParam": {
+  "score": 0.73,
+  "confidence": 0.74
+ },
+ "CryptGetProvParam": {
+  "score": 0.64,
+  "confidence": 0.72
+ },
+ "CryptSetProvider": {
+  "score": 0.76,
+  "confidence": 0.76
+ },
+ "CryptSetProviderEx": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "CveEventWrite": {
+  "score": 0.85,
+  "confidence": 0.58
+ },
+ "DAD_AutoScroll": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "DAD_DragEnterEx": {
+  "score": 0.46,
+  "confidence": 0.74
+ },
+ "DAD_DragEnterEx2": {
+  "score": 0.31,
+  "confidence": 0.87
+ },
+ "DAD_DragLeave": {
+  "score": 0.78,
+  "confidence": 0.64
+ },
+ "DAD_DragMove": {
+  "score": 0.88,
+  "confidence": 0.54
+ },
+ "DAD_SetDragImage": {
+  "score": 0.54,
+  "confidence": 0.75
+ },
+ "DAD_ShowDragImage": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "DdQueryDisplaySettingsUniqueness": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "DdeAbandonTransaction": {
+  "score": 0.16,
+  "confidence": 0.93
+ },
+ "DdeAddData": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "DdeConnectList": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "DdeDisconnectList": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "DdeImpersonateClient": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "DdeKeepStringHandle": {
+  "score": 0.13,
+  "confidence": 0.95
+ },
+ "DdeNameService": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "DdePostAdvise": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "DdeQueryConvInfo": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "DdeQueryNextServer": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "DdeQueryString": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "DdeReconnect": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "DdeSetQualityOfService": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "DdeSetUserHandle": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "DdeUnaccessData": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ "DeactivateActCtx": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "DefRawInputProc": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "DnsHostnameToComputerName": {
+  "score": 0.99,
+  "confidence": 0.71
+ },
+ "DnsQuery_W": {
+  "score": 1.71,
+  "confidence": 0.55
+ },
+ "DoEnvironmentSubst": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "DragQueryPoint": {
+  "score": 0.83,
+  "confidence": 0.7
+ },
+ "DrawAnimatedRects": {
+  "score": 0.74,
+  "confidence": 0.74
+ },
+ "DrawEscape": {
+  "score": 0.69,
+  "confidence": 0.65
+ },
+ "DuplicateEncryptionInfoFile": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "EncryptionDisable": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "EnterUmsSchedulingMode": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "EnumDynamicTimeZoneInformation": {
+  "score": 0.72,
+  "confidence": 0.7
+ },
+ "EnumICMProfilesW": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "EnumLanguageGroupLocalesW": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "EnumPageFilesW": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "EnumPropsExW": {
+  "score": 0.72,
+  "confidence": 0.72
+ },
+ "EnumResourceLanguagesEx": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "EnumResourceNamesEx": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "EnumResourceTypesEx": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "EnumSystemFirmwareTables": {
+  "score": 0.23,
+  "confidence": 0.88
+ },
+ "EnumSystemGeoNames": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "EnumerateTraceGuids": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "EnumerateTraceGuidsEx": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "EqualDomainSid": {
+  "score": 0.66,
+  "confidence": 0.67
+ },
+ "EqualPrefixSid": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "EraseTape": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "EvaluateProximityToPolygon": {
+  "score": 0.11,
+  "confidence": 0.98
+ },
+ "EvaluateProximityToRect": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "EventActivityIdControl": {
+  "score": 0.16,
+  "confidence": 0.92
+ },
+ "EventProviderEnabled": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "EventSetInformation": {
+  "score": 1.06,
+  "confidence": 0.68
+ },
+ "EventWriteEx": {
+  "score": 0.86,
+  "confidence": 0.67
+ },
+ "EventWriteString": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "EventWriteTransfer": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "ExcludeUpdateRgn": {
+  "score": 0.76,
+  "confidence": 0.72
+ },
+ "ExecuteUmsThread": {
+  "score": 0.96,
+  "confidence": 0.52
+ },
+ "ExtractAssociatedIconEx": {
+  "score": 0.79,
+  "confidence": 0.72
+ },
+ "FindActCtxSectionGuid": {
+  "score": 0.13,
+  "confidence": 0.95
+ },
+ "FindActCtxSectionString": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "FindFirstFileNameTransactedW": {
+  "score": 0.22,
+  "confidence": 0.88
+ },
+ "FindFirstFreeAce": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "FindFirstStreamTransactedW": {
+  "score": 0.22,
+  "confidence": 0.89
+ },
+ "FindNextFileNameW": {
+  "score": 1.39,
+  "confidence": 0.7
+ },
+ "FindNextStreamW": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "FindNextVolumeMountPoint": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "FindPackagesByPackageFamily": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "FindVolumeClose": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "FindVolumeMountPointClose": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "FlushProcessWriteBuffers": {
+  "score": 0.57,
+  "confidence": 0.71
+ },
+ "FlushTrace": {
+  "score": 0.3,
+  "confidence": 0.85
+ },
+ "FormatApplicationUserModelId": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "FreeAddrInfoEx": {
+  "score": 0.86,
+  "confidence": 0.73
+ },
+ "FreeDDElParam": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "FreeEncryptionCertificateHashList": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "FreeInheritedFromArray": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "FreeLibraryWhenCallbackReturns": {
+  "score": 0.29,
+  "confidence": 0.85
+ },
+ "FreeMemoryJobObject": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "GdiComment": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "GdiGetBatchLimit": {
+  "score": 0.27,
+  "confidence": 0.87
+ },
+ "GdiSetBatchLimit": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "GetAddrInfoExCancel": {
+  "score": 0.34,
+  "confidence": 0.83
+ },
+ "GetAddrInfoExOverlappedResult": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "GetAppContainerAce": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "GetAppContainerNamedObjectPath": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "GetApplicationRecoveryCallback": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "GetApplicationRestartSettings": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "GetApplicationUserModelIdFromToken": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "GetArcDirection": {
+  "score": 0.57,
+  "confidence": 0.71
+ },
+ "GetAspectRatioFilterEx": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "GetAuditedPermissionsFromAcl": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "GetAwarenessFromDpiAwarenessContext": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "GetBitmapDimensionEx": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "GetBoundsRect": {
+  "score": 0.77,
+  "confidence": 0.6
+ },
+ "GetBrushOrgEx": {
+  "score": 0.26,
+  "confidence": 0.89
+ },
+ "GetCIMSSM": {
+  "score": 0.53,
+  "confidence": 0.72
+ },
+ "GetCachedSigningLevel": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "GetCharABCWidthsFloat": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "GetCharABCWidthsI": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "GetCharWidth32": {
+  "score": 1.07,
+  "confidence": 0.72
+ },
+ "GetCharWidthFloat": {
+  "score": 0.7,
+  "confidence": 0.72
+ },
+ "GetCharWidthI": {
+  "score": 0.98,
+  "confidence": 0.7
+ },
+ "GetClassFile": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "GetClassWord": {
+  "score": 0.85,
+  "confidence": 0.59
+ },
+ "GetColorAdjustment": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "GetCommPorts": {
+  "score": 0.86,
+  "confidence": 0.68
+ },
+ "GetCompressedFileSizeTransacted": {
+  "score": 0.3,
+  "confidence": 0.85
+ },
+ "GetCurrentInputMessageSource": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "GetCurrentPackageInfo2": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "GetCurrentPackagePath2": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "GetCurrentProcessExplicitAppUserModelID": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "GetCurrentProcessorNumberEx": {
+  "score": 0.67,
+  "confidence": 0.67
+ },
+ "GetCurrentThreadStackLimits": {
+  "score": 0.61,
+  "confidence": 0.71
+ },
+ "GetCurrentUmsThread": {
+  "score": 1.86,
+  "confidence": 0.36
+ },
+ "GetDCBrushColor": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "GetDCOrgEx": {
+  "score": 0.99,
+  "confidence": 0.53
+ },
+ "GetDCPenColor": {
+  "score": 0.34,
+  "confidence": 0.83
+ },
+ "GetDeviceDriverBaseName": {
+  "score": 0.68,
+  "confidence": 0.67
+ },
+ "GetDeviceDriverFileName": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "GetDialogControlDpiChangeBehavior": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "GetDialogDpiChangeBehavior": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "GetDiskSpaceInformation": {
+  "score": 1.24,
+  "confidence": 0.68
+ },
+ "GetDisplayConfigBufferSizes": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "GetDpiAwarenessContextForProcess": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "GetDpiFromDpiAwarenessContext": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "GetDurationFormat": {
+  "score": 0.8,
+  "confidence": 0.62
+ },
+ "GetDynamicTimeZoneInformationEffectiveYears": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "GetEnabledXStateFeatures": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "GetEnhMetaFileBits": {
+  "score": 0.67,
+  "confidence": 0.75
+ },
+ "GetEnhMetaFileDescription": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "GetEnhMetaFileHeader": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "GetEnhMetaFilePaletteEntries": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "GetEnhMetaFilePixelFormat": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "GetEventLogInformation": {
+  "score": 0.94,
+  "confidence": 0.53
+ },
+ "GetFileAttributesTransacted": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "GetFileBandwidthReservation": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ "GetFileInformationByName": {
+  "score": 1.52,
+  "confidence": 0.64
+ },
+ "GetFileMUIInfo": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "GetFileMUIPath": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "GetFileNameFromBrowse": {
+  "score": 1.16,
+  "confidence": 0.43
+ },
+ "GetFirmwareEnvironmentVariableEx": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "GetFontLanguageInfo": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "GetFontUnicodeRanges": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "GetFullPathNameTransacted": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "GetGestureConfig": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "GetGestureExtraArgs": {
+  "score": 0.19,
+  "confidence": 0.91
+ },
+ "GetGraphicsMode": {
+  "score": 0.73,
+  "confidence": 0.66
+ },
+ "GetGuiResources": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "GetNumaAvailableMemoryNodeEx": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "GetNumaHighestNodeNumber": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "GetNumaNodeNumberFromHandle": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "GetNumaNodeProcessorMask": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "GetNumaNodeProcessorMaskEx": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "GetNumaProcessorNode": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "GetNumaProcessorNodeEx": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "GetNumaProximityNode": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "GetNumaProximityNodeEx": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "GetPackageApplicationIds": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "GetPackageFamilyNameFromToken": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "GetPackageFullNameFromToken": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "GetPackageId": {
+  "score": 0.58,
+  "confidence": 0.71
+ },
+ "GetPackageInfo": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "GetPackageInfo2": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "GetPackagePath": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "GetPackagePathByFullName2": {
+  "score": 0.16,
+  "confidence": 0.92
+ },
+ "GetPath": {
+  "score": 1.03,
+  "confidence": 0.52
+ },
+ "GetPointerCursorId": {
+  "score": 0.33,
+  "confidence": 0.87
+ },
+ "GetPointerDeviceCursors": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "GetPointerDeviceProperties": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "GetPointerDeviceRects": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "GetPointerFrameInfo": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "GetPointerFrameInfoHistory": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "GetPointerFramePenInfo": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "GetHostNameW": {
+  "score": 1.54,
+  "confidence": 0.49
+ },
+ "GetICMProfile": {
+  "score": 0.69,
+  "confidence": 0.73
+ },
+ "GetIconInfoEx": {
+  "score": 0.62,
+  "confidence": 0.68
+ },
+ "GetInheritanceSource": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "GetIntegratedDisplaySize": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "GetKBCodePage": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "GetKernelObjectSecurity": {
+  "score": 0.64,
+  "confidence": 0.66
+ },
+ "GetKerningPairs": {
+  "score": 0.66,
+  "confidence": 0.72
+ },
+ "GetLayout": {
+  "score": 0.92,
+  "confidence": 0.56
+ },
+ "GetLocalManagedApplications": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "GetManagedApplicationCategories": {
+  "score": 0.14,
+  "confidence": 0.95
+ },
+ "GetManagedApplications": {
+  "score": 0.29,
+  "confidence": 0.87
+ },
+ "GetMaximumProcessorGroupCount": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "GetMemoryErrorHandlingCapabilities": {
+  "score": 0.19,
+  "confidence": 0.93
+ },
+ "GetMenuCheckMarkDimensions": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "GetMetaFileBitsEx": {
+  "score": 0.3,
+  "confidence": 0.87
+ },
+ "GetMetaRgn": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "GetMiterLimit": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "GetNamedPipeClientComputerName": {
+  "score": 0.66,
+  "confidence": 0.69
+ },
+ "GetNamedPipeClientProcessId": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "GetNamedPipeClientSessionId": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "GetNamedPipeServerProcessId": {
+  "score": 0.76,
+  "confidence": 0.7
+ },
+ "GetNamedPipeServerSessionId": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "GetNextUmsListItem": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "GetNumaAvailableMemoryNode": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "GetThreadUILanguage": {
+  "score": 0.81,
+  "confidence": 0.72
+ },
+ "GetThreadWaitChain": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "GetTimeZoneInformationForYear": {
+  "score": 0.79,
+  "confidence": 0.72
+ },
+ "GetTraceEnableFlags": {
+  "score": 0.16,
+  "confidence": 0.92
+ },
+ "GetTraceEnableLevel": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "GetTraceLoggerHandle": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "GetUmsCompletionListEvent": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "GetUmsSystemThreadInformation": {
+  "score": 0.34,
+  "confidence": 0.83
+ },
+ "GetUnpredictedMessagePos": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "GetViewportExtEx": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "GetViewportOrgEx": {
+  "score": 0.64,
+  "confidence": 0.67
+ },
+ "GetVolumePathNamesForVolumeName": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "GetWinMetaFileBits": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "GetWindowContextHelpId": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "GetWindowDpiHostingBehavior": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "GetWindowExtEx": {
+  "score": 0.83,
+  "confidence": 0.7
+ },
+ "GetWindowFeedbackSetting": {
+  "score": 0.23,
+  "confidence": 0.89
+ },
+ "GetWindowOrgEx": {
+  "score": 1.21,
+  "confidence": 0.72
+ },
+ "GetWsChanges": {
+  "score": 0.9,
+  "confidence": 0.53
+ },
+ "GetWsChangesEx": {
+  "score": 0.77,
+  "confidence": 0.62
+ },
+ "GrayString": {
+  "score": 0.82,
+  "confidence": 0.74
+ },
+ "HBITMAP_UserFree": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "HBITMAP_UserFree64": {
+  "score": 0.17,
+  "confidence": 0.93
+ },
+ "HBITMAP_UserMarshal": {
+  "score": 0.16,
+  "confidence": 0.94
+ },
+ "HBITMAP_UserMarshal64": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "GetSidSubAuthority": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "GetSidSubAuthorityCount": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "GetStagedPackageOrigin": {
+  "score": 0.16,
+  "confidence": 0.92
+ },
+ "GetStagedPackagePathByFullName": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "GetStagedPackagePathByFullName2": {
+  "score": 0.08,
+  "confidence": 0.98
+ },
+ "GetStretchBltMode": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "GetStringScripts": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "GetStringTypeExW": {
+  "score": 0.87,
+  "confidence": 0.74
+ },
+ "GetSysColorBrush": {
+  "score": 1.56,
+  "confidence": 0.57
+ },
+ "GetSystemDEPPolicy": {
+  "score": 0.58,
+  "confidence": 0.7
+ },
+ "GetSystemDpiForProcess": {
+  "score": 0.71,
+  "confidence": 0.75
+ },
+ "GetSystemFileCacheSize": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "GetSystemMetricsForDpi": {
+  "score": 0.95,
+  "confidence": 0.74
+ },
+ "GetSystemPaletteUse": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "GetSystemRegistryQuota": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ "GetTempPath2": {
+  "score": 0.8,
+  "confidence": 0.7
+ },
+ "GetTextExtentExPointI": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "GetTextExtentPointI": {
+  "score": 0.82,
+  "confidence": 0.73
+ },
+ "GetThreadDpiHostingBehavior": {
+  "score": 0.2,
+  "confidence": 0.91
+ },
+ "GetThreadGroupAffinity": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "GetThreadIOPendingFlag": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "GetThreadIdealProcessorEx": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "GetThreadPreferredUILanguages": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "GetThreadSelectedCpuSetMasks": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "GetThreadSelectedCpuSets": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "GetPointerFramePenInfoHistory": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "GetPointerFrameTouchInfo": {
+  "score": 0.25,
+  "confidence": 0.89
+ },
+ "GetPointerFrameTouchInfoHistory": {
+  "score": 0.16,
+  "confidence": 0.93
+ },
+ "GetPointerInfoHistory": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "GetPointerInputTransform": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "GetPointerPenInfoHistory": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "GetPointerTouchInfoHistory": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "GetPriorityClipboardFormat": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "GetPrivateProfileStruct": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "GetProcessDEPPolicy": {
+  "score": 0.88,
+  "confidence": 0.71
+ },
+ "GetProcessDefaultCpuSetMasks": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "GetProcessDefaultCpuSets": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "GetProcessDefaultLayout": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "GetProcessPreferredUILanguages": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "GetProcessWorkingSetSizeEx": {
+  "score": 0.76,
+  "confidence": 0.64
+ },
+ "GetProcessorSystemCycleTime": {
+  "score": 0.43,
+  "confidence": 0.82
+ },
+ "GetRandomRgn": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "GetRasterizerCaps": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "GetRawPointerDeviceData": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "GetRuntimeAttestationReport": {
+  "score": 0.15,
+  "confidence": 0.92
+ },
+ "GetSecurityDescriptorControl": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "GetSecurityDescriptorRMControl": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "GetServiceKeyName": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "GetSidIdentifierAuthority": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ "GetSidLengthRequired": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "IsWinEventHookInstalled": {
+  "score": 0.82,
+  "confidence": 0.74
+ },
+ "IsWindowArranged": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "IsWindows7SP1OrGreater": {
+  "score": 1.19,
+  "confidence": 0.64
+ },
+ "IsWindows8Point1OrGreater": {
+  "score": 1.26,
+  "confidence": 0.65
+ },
+ "IsWindowsVistaSP1OrGreater": {
+  "score": 1.16,
+  "confidence": 0.62
+ },
+ "IsWindowsVistaSP2OrGreater": {
+  "score": 1.33,
+  "confidence": 0.58
+ },
+ "IsWindowsXPSP1OrGreater": {
+  "score": 0.86,
+  "confidence": 0.57
+ },
+ "IsWindowsXPSP2OrGreater": {
+  "score": 1.13,
+  "confidence": 0.68
+ },
+ "IsWindowsXPSP3OrGreater": {
+  "score": 1.13,
+  "confidence": 0.64
+ },
+ "IsWow64GuestMachineSupported": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "IsWow64Message": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "LPtoDP": {
+  "score": 1.02,
+  "confidence": 0.73
+ },
+ "LeaveCriticalSectionWhenCallbackReturns": {
+  "score": 0.34,
+  "confidence": 0.85
+ },
+ "LineDDA": {
+  "score": 1.13,
+  "confidence": 0.67
+ },
+ "LoadEnclaveImage": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "LoadMenuIndirect": {
+  "score": 0.92,
+  "confidence": 0.74
+ },
+ "LoadModule": {
+  "score": 2.08,
+  "confidence": 0.38
+ },
+ "LocalFlags": {
+  "score": 0.9,
+  "confidence": 0.55
+ },
+ "LocalHandle": {
+  "score": 1.09,
+  "confidence": 0.46
+ },
+ "LocalLock": {
+  "score": 0.85,
+  "confidence": 0.58
+ },
+ "LocalSize": {
+  "score": 1.83,
+  "confidence": 0.51
+ },
+ "LocalUnlock": {
+  "score": 0.79,
+  "confidence": 0.68
+ },
+ "LocateXStateFeature": {
+  "score": 0.27,
+  "confidence": 0.86
+ },
+ "LockResource": {
+  "score": 0.97,
+  "confidence": 0.74
+ },
+ "LockServiceDatabase": {
+  "score": 0.38,
+  "confidence": 0.81
+ },
+ "HBITMAP_UserSize": {
+  "score": 0.18,
+  "confidence": 0.94
+ },
+ "HBITMAP_UserSize64": {
+  "score": 0.13,
+  "confidence": 0.96
+ },
+ "HBITMAP_UserUnmarshal": {
+  "score": 0.11,
+  "confidence": 0.97
+ },
+ "HBITMAP_UserUnmarshal64": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "HPALETTE_UserFree": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "HPALETTE_UserFree64": {
+  "score": 0.13,
+  "confidence": 0.96
+ },
+ "HPALETTE_UserMarshal": {
+  "score": 0.14,
+  "confidence": 0.95
+ },
+ "HPALETTE_UserMarshal64": {
+  "score": 0.16,
+  "confidence": 0.92
+ },
+ "HPALETTE_UserSize": {
+  "score": 0.19,
+  "confidence": 0.93
+ },
+ "HPALETTE_UserSize64": {
+  "score": 0.13,
+  "confidence": 0.96
+ },
+ "HPALETTE_UserUnmarshal": {
+  "score": 0.14,
+  "confidence": 0.95
+ },
+ "HPALETTE_UserUnmarshal64": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "ILAppendID": {
+  "score": 0.47,
+  "confidence": 0.79
+ },
+ "ILCloneFirst": {
+  "score": 0.3,
+  "confidence": 0.88
+ },
+ "ILLoadFromStream": {
+  "score": 0.73,
+  "confidence": 0.62
+ },
+ "ILRemoveLastID": {
+  "score": 0.33,
+  "confidence": 0.82
+ },
+ "ILSaveToStream": {
+  "score": 0.7,
+  "confidence": 0.64
+ },
+ "ImpersonateAnonymousToken": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "ImpersonateDdeClientWindow": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "InSendMessageEx": {
+  "score": 0.51,
+  "confidence": 0.77
+ },
+ "InetNtopW": {
+  "score": 1.16,
+  "confidence": 0.68
+ },
+ "InetPtonW": {
+  "score": 1.52,
+  "confidence": 0.62
+ },
+ "InheritWindowMonitor": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "InitNetworkAddressControl": {
+  "score": 0.39,
+  "confidence": 0.84
+ },
+ "InitializeContext": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "InitializeProcessForWsWatch": {
+  "score": 0.18,
+  "confidence": 0.94
+ },
+ "InitializeSynchronizationBarrier": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "InitializeTouchInjection": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "InjectSyntheticPointerInput": {
+  "score": 0.43,
+  "confidence": 0.82
+ },
+ "InjectTouchInput": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "InstallApplication": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "InstallELAMCertificateInfo": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "InternalGetWindowText": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "IntersectClipRect": {
+  "score": 1.39,
+  "confidence": 0.7
+ },
+ "InvalidateRgn": {
+  "score": 1.71,
+  "confidence": 0.59
+ },
+ "InvertRect": {
+  "score": 1.48,
+  "confidence": 0.65
+ },
+ "InvertRgn": {
+  "score": 1.0,
+  "confidence": 0.76
+ },
+ "IsAccelerator": {
+  "score": 1.11,
+  "confidence": 0.57
+ },
+ "IsActiveSessionCountLimited": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "IsCharLowerA": {
+  "score": 1.5,
+  "confidence": 0.62
+ },
+ "IsDBCSLeadByteEx": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "IsMouseInPointerEnabled": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "IsNLSDefinedString": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "IsNativeVhdBoot": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "IsNetDrive": {
+  "score": 1.06,
+  "confidence": 0.47
+ },
+ "IsProcessCritical": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ "IsSystemResumeAutomatic": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "IsThreadpoolTimerSet": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "IsValidDpiAwarenessContext": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "IsValidLanguageGroup": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "LogicalToPhysicalPointForPerMonitorDPI": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "LogonUserEx": {
+  "score": 1.29,
+  "confidence": 0.69
+ },
+ "LookupIconIdFromDirectory": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "LookupIconIdFromDirectoryEx": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "LookupPrivilegeDisplayName": {
+  "score": 0.66,
+  "confidence": 0.67
+ },
+ "LookupSecurityDescriptorParts": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "LsaGetAppliedCAPIDs": {
+  "score": 0.19,
+  "confidence": 0.91
+ },
+ "LsaQueryCAPs": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "LsaQueryTrustedDomainInfoByName": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "LsaRetrievePrivateData": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "LsaSetDomainInformationPolicy": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "LsaSetForestTrustInformation": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "LsaSetTrustedDomainInfoByName": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "LsaSetTrustedDomainInformation": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "LsaStorePrivateData": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "MSChapSrvChangePassword": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "MSChapSrvChangePassword2": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "MapUserPhysicalPagesScatter": {
+  "score": 0.23,
+  "confidence": 0.89
+ },
+ "MapViewOfFile3FromApp": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "MenuItemFromPoint": {
+  "score": 0.85,
+  "confidence": 0.73
+ },
+ "MkParseDisplayName": {
+  "score": 0.77,
+  "confidence": 0.72
+ },
+ "MonikerCommonPrefixWith": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "MonikerRelativePathTo": {
+  "score": 0.15,
+  "confidence": 0.93
+ },
+ "MonitorFromRect": {
+  "score": 1.32,
+  "confidence": 0.68
+ },
+ "MoveFileTransacted": {
+  "score": 0.92,
+  "confidence": 0.74
+ },
+ "OleGetClipboardWithEnterpriseInfo": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "OleMetafilePictFromIconAndLabel": {
+  "score": 0.18,
+  "confidence": 0.93
+ },
+ "OleNoteObjectVisible": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "OleQueryCreateFromData": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "OleQueryLinkFromData": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "OleRegEnumFormatEtc": {
+  "score": 0.19,
+  "confidence": 0.91
+ },
+ "OleRegEnumVerbs": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "OleRegGetMiscStatus": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "OleRegGetUserType": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "OleSetAutoConvert": {
+  "score": 0.26,
+  "confidence": 0.89
+ },
+ "OleSetContainedObject": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "OleSetMenuDescriptor": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "OpenBackupEventLog": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "OpenCommPort": {
+  "score": 0.85,
+  "confidence": 0.6
+ },
+ "OpenEncryptedFileRaw": {
+  "score": 0.38,
+  "confidence": 0.81
+ },
+ "OpenInputDesktop": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "OpenJobObject": {
+  "score": 0.87,
+  "confidence": 0.69
+ },
+ "OpenPackageInfoByFullName": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "OpenPrivateNamespace": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "OpenRegStream": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "OpenThreadWaitChainSession": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "OperationEnd": {
+  "score": 0.78,
+  "confidence": 0.6
+ },
+ "OperationStart": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ "PackDDElParam": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "PackTouchHitTestingProximityEvaluation": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "NCryptOpenStorageProvider": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "NeedCurrentDirectoryForExePath": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "NotifyBootConfigStatus": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "NotifyChangeEventLog": {
+  "score": 0.76,
+  "confidence": 0.6
+ },
+ "NotifyServiceStatusChange": {
+  "score": 1.07,
+  "confidence": 0.66
+ },
+ "NotifyUILanguageChange": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "OOBEComplete": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "ObjectCloseAuditAlarm": {
+  "score": 0.3,
+  "confidence": 0.85
+ },
+ "ObjectDeleteAuditAlarm": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "ObjectOpenAuditAlarm": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "ObjectPrivilegeAuditAlarm": {
+  "score": 0.3,
+  "confidence": 0.87
+ },
+ "OemToCharBuff": {
+  "score": 0.83,
+  "confidence": 0.72
+ },
+ "OffsetViewportOrgEx": {
+  "score": 0.7,
+  "confidence": 0.72
+ },
+ "OffsetWindowOrgEx": {
+  "score": 0.7,
+  "confidence": 0.72
+ },
+ "OleBuildVersion": {
+  "score": 0.57,
+  "confidence": 0.7
+ },
+ "OleConvertIStorageToOLESTREAMEx": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "OleConvertOLESTREAMToIStorageEx": {
+  "score": 0.09,
+  "confidence": 0.97
+ },
+ "OleCreateEmbeddingHelper": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "OleCreateEx": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "OleCreateFromDataEx": {
+  "score": 0.2,
+  "confidence": 0.91
+ },
+ "OleCreateFromFileEx": {
+  "score": 0.16,
+  "confidence": 0.93
+ },
+ "OleCreateLinkEx": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "OleCreateLinkFromDataEx": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "OleCreateLinkToFileEx": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "OleGetAutoConvert": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "PackageFamilyNameFromId": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "PackageFullNameFromId": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "PackageIdFromFullName": {
+  "score": 0.46,
+  "confidence": 0.76
+ },
+ "PackageNameAndPublisherIdFromFamilyName": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "ParseApplicationUserModelId": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "PathCleanupSpec": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "PathGetShortPath": {
+  "score": 1.26,
+  "confidence": 0.7
+ },
+ "PathIsExe": {
+  "score": 0.85,
+  "confidence": 0.71
+ },
+ "PathIsSlow": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "PathMakeUniqueName": {
+  "score": 0.79,
+  "confidence": 0.61
+ },
+ "PathProcessCommand": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "PathToRegion": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "PathYetAnotherMakeUniqueName": {
+  "score": 0.78,
+  "confidence": 0.64
+ },
+ "PerfDecrementULongCounterValue": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "PerfDecrementULongLongCounterValue": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "PerfDeleteCounters": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "PerfDeleteInstance": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "PerfEnumerateCounterSet": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "PerfEnumerateCounterSetInstances": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "PerfIncrementULongCounterValue": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "PerfIncrementULongLongCounterValue": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "PerfQueryCounterData": {
+  "score": 0.93,
+  "confidence": 0.69
+ },
+ "PerfQueryCounterInfo": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "PerfQueryCounterSetRegistrationInfo": {
+  "score": 0.13,
+  "confidence": 0.95
+ },
+ "PerfQueryInstance": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "QueryActCtxW": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "QueryAuxiliaryCounterFrequency": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "QueryIdleProcessorCycleTime": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "QueryIdleProcessorCycleTimeEx": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "QueryIoRateControlInformationJobObject": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "QueryRecoveryAgentsOnEncryptedFile": {
+  "score": 0.17,
+  "confidence": 0.91
+ },
+ "QueryServiceDynamicInformation": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "QueryThreadProfiling": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "QueryThreadpoolStackInformation": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "QueryTraceProcessingHandle": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "QueryUmsThreadInformation": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "QueryUnbiasedInterruptTimePrecise": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "QueryUsersOnEncryptedFile": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ "QueueUserAPC2": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "ReadCabinetState": {
+  "score": 0.38,
+  "confidence": 0.84
+ },
+ "ReadFmtUserTypeStg": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "ReadThreadProfilingData": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "RealDriveType": {
+  "score": 1.07,
+  "confidence": 0.47
+ },
+ "RealGetWindowClass": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "RegDisablePredefinedCacheEx": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "RegOverridePredefKey": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ "RegQueryMultipleValues": {
+  "score": 0.89,
+  "confidence": 0.77
+ },
+ "RegQueryReflectionKey": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "RegisterApplicationRecoveryCallback": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "RegisterApplicationRestart": {
+  "score": 0.65,
+  "confidence": 0.74
+ },
+ "PerfSetCounterRefValue": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "PhysicalToLogicalPointForPerMonitorDPI": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "PifMgr_CloseProperties": {
+  "score": 0.15,
+  "confidence": 0.93
+ },
+ "PifMgr_GetProperties": {
+  "score": 0.22,
+  "confidence": 0.91
+ },
+ "PifMgr_OpenProperties": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "PifMgr_SetProperties": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "PowerClearRequest": {
+  "score": 0.6,
+  "confidence": 0.71
+ },
+ "PowerCreateRequest": {
+  "score": 0.38,
+  "confidence": 0.81
+ },
+ "PowerSetRequest": {
+  "score": 0.5,
+  "confidence": 0.78
+ },
+ "PrepareTape": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "PrivateExtractIconsW": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "PrivilegedServiceAuditAlarmW": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "ProcessSocketNotifications": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "ProgIDFromCLSID": {
+  "score": 0.87,
+  "confidence": 0.72
+ },
+ "PssCaptureSnapshot": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "PssDuplicateSnapshot": {
+  "score": 0.23,
+  "confidence": 0.89
+ },
+ "PssFreeSnapshot": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "PssQuerySnapshot": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "PssWalkMarkerCreate": {
+  "score": 0.22,
+  "confidence": 0.88
+ },
+ "PssWalkMarkerFree": {
+  "score": 0.14,
+  "confidence": 0.93
+ },
+ "PssWalkMarkerGetPosition": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "PssWalkMarkerSeekToBeginning": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "PssWalkMarkerSetPosition": {
+  "score": 0.14,
+  "confidence": 0.93
+ },
+ "PssWalkSnapshot": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "QueryActCtxSettingsW": {
+  "score": 0.35,
+  "confidence": 0.83
+ },
+ "SHMultiFileProperties": {
+  "score": 0.54,
+  "confidence": 0.72
+ },
+ "SHPathPrepareForWrite": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "SHPropStgCreate": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "SHPropStgReadMultiple": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "SHPropStgWriteMultiple": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "SHRegGetBoolValueFromHKCUHKLM": {
+  "score": 0.39,
+  "confidence": 0.83
+ },
+ "SHRemoveLocalizedName": {
+  "score": 0.23,
+  "confidence": 0.89
+ },
+ "SHReplaceFromPropSheetExtArray": {
+  "score": 0.08,
+  "confidence": 0.98
+ },
+ "SHSetDefaultProperties": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "SHSetInstanceExplorer": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "SHSetTemporaryPropertyForItem": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "SHSetUnreadMailCount": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "SHShellFolderView_Message": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "SHShowManageLibraryUI": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "SHSimpleIDListFromPath": {
+  "score": 0.76,
+  "confidence": 0.73
+ },
+ "SHTestTokenMembership": {
+  "score": 0.49,
+  "confidence": 0.75
+ },
+ "SHUpdateImage": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "SHValidateUNC": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "SaferiIsExecutableFileType": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "SendIMEMessageEx": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "SetAbortProc": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "SetAdditionalForegroundBoostProcesses": {
+  "score": 0.26,
+  "confidence": 0.86
+ },
+ "SetArcDirection": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "SetBitmapBits": {
+  "score": 1.27,
+  "confidence": 0.66
+ },
+ "SetBitmapDimensionEx": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "RegisterBadMemoryNotification": {
+  "score": 0.34,
+  "confidence": 0.82
+ },
+ "RegisterPointerDeviceNotifications": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "RegisterPointerInputTarget": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "RegisterPointerInputTargetEx": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "RegisterTouchHitTestingWindow": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "RegisterWaitChainCOMCallback": {
+  "score": 0.17,
+  "confidence": 0.93
+ },
+ "RegisterWaitUntilOOBECompleted": {
+  "score": 0.12,
+  "confidence": 0.94
+ },
+ "ReleaseActCtx": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "ReleaseMutexWhenCallbackReturns": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "ReleaseSemaphoreWhenCallbackReturns": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "ReleaseStgMedium": {
+  "score": 0.82,
+  "confidence": 0.74
+ },
+ "RemoveDirectory2": {
+  "score": 0.42,
+  "confidence": 0.82
+ },
+ "RemoveDirectoryTransacted": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "RemoveFontMemResourceEx": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "RemoveSecureMemoryCacheCallback": {
+  "score": 0.12,
+  "confidence": 0.95
+ },
+ "RemoveVectoredContinueHandler": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "RequestWakeupLatency": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "RestartDialog": {
+  "score": 1.67,
+  "confidence": 0.43
+ },
+ "RestartDialogEx": {
+  "score": 0.89,
+  "confidence": 0.68
+ },
+ "ReuseDDElParam": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "RtlDecryptMemory": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "RtlEncryptMemory": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "RtlUnwind2": {
+  "score": 0.3,
+  "confidence": 0.84
+ },
+ "SHAddDefaultPropertiesByExt": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "SHAddFromPropSheetExtArray": {
+  "score": 0.16,
+  "confidence": 0.94
+ },
+ "SHAssocEnumHandlersForProtocolByApplication": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "SHBindToFolderIDListParentEx": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "SHBindToObject": {
+  "score": 0.87,
+  "confidence": 0.75
+ },
+ "SHCLSIDFromString": {
+  "score": 0.79,
+  "confidence": 0.72
+ },
+ "SHChangeNotification_Lock": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "SHChangeNotification_Unlock": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "SHChangeNotifyRegisterThread": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "SHCloneSpecialIDList": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "SHCreateAssociationRegistration": {
+  "score": 0.16,
+  "confidence": 0.92
+ },
+ "SHCreateDefaultContextMenu": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "SHCreateDefaultExtractIcon": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "SHCreateFileExtractIcon": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "SHCreateQueryCancelAutoPlayMoniker": {
+  "score": 0.09,
+  "confidence": 0.97
+ },
+ "SHEvaluateSystemCommandTemplate": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "SHFind_InitMenuPopup": {
+  "score": 0.17,
+  "confidence": 0.93
+ },
+ "SHFlushSFCache": {
+  "score": 0.57,
+  "confidence": 0.7
+ },
+ "SHGetRealIDL": {
+  "score": 0.77,
+  "confidence": 0.69
+ },
+ "SHGetSetFolderCustomSettings": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "SHGetTemporaryPropertyForItem": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "SHGetUnreadMailCount": {
+  "score": 0.51,
+  "confidence": 0.75
+ },
+ "SHHandleUpdateImage": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "SHLimitInputEdit": {
+  "score": 0.53,
+  "confidence": 0.73
+ },
+ "SHLoadInProc": {
+  "score": 0.9,
+  "confidence": 0.73
+ },
+ "SHLoadNonloadedIconOverlayIdentifiers": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "SHLoadOLE": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "SetBoundsRect": {
+  "score": 0.9,
+  "confidence": 0.54
+ },
+ "SetCachedSigningLevel": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "SetDeviceGammaRamp": {
+  "score": 0.82,
+  "confidence": 0.72
+ },
+ "SetDialogControlDpiChangeBehavior": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "SetDialogDpiChangeBehavior": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "SetDisplayConfig": {
+  "score": 0.97,
+  "confidence": 0.74
+ },
+ "SetDynamicTimeZoneInformation": {
+  "score": 0.99,
+  "confidence": 0.7
+ },
+ "SetEnhMetaFileBits": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "SetEventWhenCallbackReturns": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "SetFileApisToANSI": {
+  "score": 0.58,
+  "confidence": 0.7
+ },
+ "SetFileApisToOEM": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "SetFileBandwidthReservation": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "SetFileCompletionNotificationModes": {
+  "score": 0.27,
+  "confidence": 0.87
+ },
+ "SetFileIoOverlappedRange": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "SetFileValidData": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "SetHandleCount": {
+  "score": 0.82,
+  "confidence": 0.67
+ },
+ "SetICMMode": {
+  "score": 0.38,
+  "confidence": 0.81
+ },
+ "SetICMProfile": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "SetIoRateControlInformationJobObject": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "SetKernelObjectSecurity": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "SetLayout": {
+  "score": 1.14,
+  "confidence": 0.44
+ },
+ "SetMenuContextHelpId": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "SetMessageExtraInfo": {
+  "score": 0.67,
+  "confidence": 0.67
+ },
+ "SetMetaFileBitsEx": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "SetMetaRgn": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "SystemTimeToTzSpecificLocalTimeEx": {
+  "score": 0.68,
+  "confidence": 0.71
+ },
+ "TerminateEnclave": {
+  "score": 0.2,
+  "confidence": 0.91
+ },
+ "TlsGetValue2": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "ToAsciiEx": {
+  "score": 1.16,
+  "confidence": 0.69
+ },
+ "ToUnicodeEx": {
+  "score": 0.75,
+  "confidence": 0.72
+ },
+ "Toolhelp32ReadProcessMemory": {
+  "score": 1.24,
+  "confidence": 0.66
+ },
+ "TraceEventInstance": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "TraceMessage": {
+  "score": 1.12,
+  "confidence": 0.43
+ },
+ "TraceMessageVa": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "TranslateCharsetInfo": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "TranslateMDISysAccel": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "TransmitCommChar": {
+  "score": 1.09,
+  "confidence": 0.69
+ },
+ "TreeResetNamedSecurityInfo": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "TreeSetNamedSecurityInfo": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "TrySubmitThreadpoolCallback": {
+  "score": 0.5,
+  "confidence": 0.74
+ },
+ "TzSpecificLocalTimeToSystemTime": {
+  "score": 0.93,
+  "confidence": 0.72
+ },
+ "TzSpecificLocalTimeToSystemTimeEx": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "UmsThreadYield": {
+  "score": 1.11,
+  "confidence": 0.58
+ },
+ "UnmapViewOfFile2": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "UnpackDDElParam": {
+  "score": 0.4,
+  "confidence": 0.79
+ },
+ "UnrealizeObject": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "UnregisterApplicationRecoveryCallback": {
+  "score": 0.29,
+  "confidence": 0.87
+ },
+ "UnregisterApplicationRestart": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "UnregisterBadMemoryNotification": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "UnregisterPointerInputTarget": {
+  "score": 0.21,
+  "confidence": 0.91
+ },
+ "SetPhysicalCursorPos": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "SetPixelV": {
+  "score": 1.35,
+  "confidence": 0.68
+ },
+ "SetPrivateObjectSecurity": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "SetPrivateObjectSecurityEx": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "SetProcessAffinityUpdateMode": {
+  "score": 0.69,
+  "confidence": 0.68
+ },
+ "SetProcessDEPPolicy": {
+  "score": 1.24,
+  "confidence": 0.7
+ },
+ "SetProcessDefaultCpuSetMasks": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "SetProcessDefaultCpuSets": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "SetProcessPreferredUILanguages": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ "SetProcessRestrictionExemption": {
+  "score": 0.26,
+  "confidence": 0.89
+ },
+ "SetProtectedPolicy": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "SetSearchPathMode": {
+  "score": 0.62,
+  "confidence": 0.71
+ },
+ "SetSecurityAccessMask": {
+  "score": 1.14,
+  "confidence": 0.68
+ },
+ "SetSecurityDescriptorRMControl": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "SetServiceBits": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "SetThreadDpiHostingBehavior": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "SetThreadGroupAffinity": {
+  "score": 0.77,
+  "confidence": 0.6
+ },
+ "SetThreadIdealProcessorEx": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "SetThreadInformation": {
+  "score": 1.24,
+  "confidence": 0.6
+ },
+ "SetThreadPreferredUILanguages": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "SetThreadSelectedCpuSetMasks": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "SetThreadSelectedCpuSets": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "SetThreadUILanguage": {
+  "score": 0.76,
+  "confidence": 0.72
+ },
+ "SetThreadpoolStackInformation": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "SetThreadpoolThreadMaximum": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "SetThreadpoolThreadMinimum": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "SetThreadpoolWait": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "SetUmsThreadInformation": {
+  "score": 0.87,
+  "confidence": 0.57
+ },
+ "SetUserFileEncryptionKey": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "SetWaitableTimerEx": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "SetWinMetaFileBits": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "SetWindowContextHelpId": {
+  "score": 0.3,
+  "confidence": 0.87
+ },
+ "SetWindowFeedbackSetting": {
+  "score": 0.49,
+  "confidence": 0.78
+ },
+ "SetXStateFeaturesMask": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "Shell_GetImageLists": {
+  "score": 0.65,
+  "confidence": 0.69
+ },
+ "ShowOwnedPopups": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "ShutdownBlockReasonQuery": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "SignalFileOpen": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "SkipPointerFrameMessages": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "SocketNotificationRetrieveEvents": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "StartThreadpoolIo": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "StgConvertPropertyToVariant": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "StgConvertVariantToProperty": {
+  "score": 0.13,
+  "confidence": 0.95
+ },
+ "StgGetIFillLockBytesOnFile": {
+  "score": 0.09,
+  "confidence": 0.96
+ },
+ "StgGetIFillLockBytesOnILockBytes": {
+  "score": 0.08,
+  "confidence": 0.97
+ },
+ "StgMakeUniqueName": {
+  "score": 0.42,
+  "confidence": 0.82
+ },
+ "StgOpenAsyncDocfileOnIFillLockBytes": {
+  "score": 0.06,
+  "confidence": 0.98
+ },
+ "StgPropertyLengthAsVariant": {
+  "score": 0.13,
+  "confidence": 0.95
+ },
+ "StrStrNIW": {
+  "score": 0.99,
+  "confidence": 0.68
+ },
+ "StrStrNW": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ "UnregisterPointerInputTargetEx": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "UnregisterSuspendResumeNotification": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "UnregisterTraceGuids": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "UnregisterWaitUntilOOBECompleted": {
+  "score": 0.09,
+  "confidence": 0.97
+ },
+ "UpdateICMRegKey": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "UpdateTrace": {
+  "score": 0.51,
+  "confidence": 0.75
+ },
+ "UserHandleGrantAccess": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "ValidateRgn": {
+  "score": 0.9,
+  "confidence": 0.72
+ },
+ "VerifyScripts": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ "VirtualAlloc2FromApp": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "WINNLSEnableIME": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "WSAAdvertiseProvider": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "WSAAsyncGetHostByAddr": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "WSAAsyncGetProtoByName": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "WSAAsyncGetProtoByNumber": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "WSAAsyncGetServByName": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "WSAAsyncGetServByPort": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "WSACancelAsyncRequest": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "WSAConnectByList": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "WSAConnectByName": {
+  "score": 0.71,
+  "confidence": 0.72
+ },
+ "WSAEnumNameSpaceProvidersEx": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "WSAGetFailConnectOnIcmpError": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "WSAGetIPUserMtu": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "WSAGetIcmpErrorInfo": {
+  "score": 0.23,
+  "confidence": 0.89
+ },
+ "WSAGetQOSByName": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "WSAGetServiceClassInfo": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "WSAGetServiceClassNameByClassId": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "WSAGetUdpRecvMaxCoalescedSize": {
+  "score": 0.08,
+  "confidence": 0.97
+ },
+ "WSAGetUdpSendMessageSize": {
+  "score": 0.16,
+  "confidence": 0.94
+ },
+ "WSAGetUnicastReceiveSharing": {
+  "score": 0.08,
+  "confidence": 0.98
+ },
+ "WSAHtonl": {
+  "score": 1.75,
+  "confidence": 0.4
+ },
+ "WSAHtons": {
+  "score": 1.89,
+  "confidence": 0.06
+ },
+ "WSAInstallServiceClass": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "WSAJoinLeaf": {
+  "score": 0.3,
+  "confidence": 0.85
+ },
+ "WSANtohl": {
+  "score": 1.34,
+  "confidence": 0.54
+ },
+ "WSANtohs": {
+  "score": 1.03,
+  "confidence": 0.62
+ },
+ "WSAProviderCompleteAsyncCall": {
+  "score": 0.16,
+  "confidence": 0.93
+ },
+ "WSAProviderConfigChange": {
+  "score": 0.27,
+  "confidence": 0.86
+ },
+ "WSARemoveServiceClass": {
+  "score": 0.2,
+  "confidence": 0.91
+ },
+ "WSASetFailConnectOnIcmpError": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "WSASetIPUserMtu": {
+  "score": 0.18,
+  "confidence": 0.93
+ },
+ "WSASetService": {
+  "score": 0.65,
+  "confidence": 0.7
+ },
+ "WSASetUdpRecvMaxCoalescedSize": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "WSASetUdpSendMessageSize": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "WSASetUnicastReceiveSharing": {
+  "score": 0.1,
+  "confidence": 0.97
+ },
+ "WSAUnadvertiseProvider": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "WSCDeinstallProvider": {
+  "score": 0.17,
+  "confidence": 0.94
+ },
+ "WSCDeinstallProvider32": {
+  "score": 0.19,
+  "confidence": 0.9
+ },
+ "WSCEnableNSProvider": {
+  "score": 0.13,
+  "confidence": 0.95
+ },
+ "WSCEnableNSProvider32": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "WSCEnumNameSpaceProviders32": {
+  "score": 0.2,
+  "confidence": 0.91
+ },
+ "WSCEnumNameSpaceProvidersEx32": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "WSCEnumProtocols32": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "WSCGetProviderInfo32": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "WSCGetProviderPath32": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "WSCInstallNameSpace32": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "WSCInstallNameSpaceEx": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "WSCInstallNameSpaceEx32": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "WSCInstallProvider64_32": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "WSCInstallProviderAndChains64_32": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "WSCSetProviderInfo": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "WSCSetProviderInfo32": {
+  "score": 0.19,
+  "confidence": 0.9
+ },
+ "WSCUnInstallNameSpace32": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "WSCUpdateProvider": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "WSCUpdateProvider32": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "WSCWriteNameSpaceOrder": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "WSCWriteNameSpaceOrder32": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "WSCWriteProviderOrder": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "WSCWriteProviderOrder32": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "WerGetFlags": {
+  "score": 0.65,
+  "confidence": 0.66
+ },
+ "WerRegisterAdditionalProcess": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "WerRegisterAppLocalDump": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "WerRegisterCustomMetadata": {
+  "score": 0.14,
+  "confidence": 0.96
+ },
+ "WerRegisterExcludedMemoryBlock": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "WerRegisterFile": {
+  "score": 0.63,
+  "confidence": 0.71
+ },
+ "WerRegisterMemoryBlock": {
+  "score": 0.38,
+  "confidence": 0.84
+ },
+ "WerRegisterRuntimeExceptionModule": {
+  "score": 0.27,
+  "confidence": 0.86
+ },
+ "WerSetFlags": {
+  "score": 1.03,
+  "confidence": 0.45
+ },
+ "WerUnregisterAdditionalProcess": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "WerUnregisterAppLocalDump": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "WerUnregisterCustomMetadata": {
+  "score": 0.09,
+  "confidence": 0.98
+ },
+ "WerUnregisterExcludedMemoryBlock": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "WerUnregisterFile": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "WerUnregisterMemoryBlock": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "WerUnregisterRuntimeExceptionModule": {
+  "score": 0.14,
+  "confidence": 0.95
+ },
+ "WindowFromPhysicalPoint": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "Wow64GetThreadSelectorEntry": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "Wow64SuspendThread": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "WriteCabinetState": {
+  "score": 0.42,
+  "confidence": 0.81
+ },
+ "WriteFmtUserTypeStg": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "WriteTapemark": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "ZombifyActCtx": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "__WSAFDIsSet": {
+  "score": 0.8,
+  "confidence": 0.6
+ },
+ "CmRegisterCallbackEx": {
+  "score": 0.69,
+  "confidence": 0.68
+ },
+ "FltRegisterFilter": {
+  "score": 0.77,
+  "confidence": 0.62
+ },
+ "getipv4sourcefilter": {
+  "score": 0.23,
+  "confidence": 0.89
+ },
+ "getsourcefilter": {
+  "score": 0.62,
+  "confidence": 0.69
+ },
+ "joyGetPosEx": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "KeAcquireInStackQueuedSpinLock": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "KeStackAttachProcess": {
+  "score": 0.29,
+  "confidence": 0.87
+ },
+ "midiOutShortMsg": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "MmGetSystemRoutineAddress": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "ObRegisterCallbacks": {
+  "score": 0.82,
+  "confidence": 0.6
+ },
+ "uaw_wcslen": {
+  "score": 1.15,
+  "confidence": 0.41
+ },
+ "BuildCommDCB": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "BuildCommDCBAndTimeouts": {
+  "score": 0.8,
+  "confidence": 0.68
+ },
+ "CommConfigDialog": {
+  "score": 0.91,
+  "confidence": 0.72
+ },
+ "CopyFileTransacted": {
+  "score": 0.72,
+  "confidence": 0.73
+ },
+ "CreateDirectoryTransacted": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "CreateFileMappingNuma": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "CreateFileTransacted": {
+  "score": 0.64,
+  "confidence": 0.67
+ },
+ "CreateHardLinkTransacted": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "EnumUILanguages": {
+  "score": 0.79,
+  "confidence": 0.73
+ },
+ "AccessCheckByTypeResultListAndAuditAlarm": {
+  "score": 0.23,
+  "confidence": 0.89
+ },
+ "AccessCheckByTypeResultListAndAuditAlarmByHandle": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "ExInitializeResourceLite": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "IoBuildDeviceIoControlRequest": {
+  "score": 0.94,
+  "confidence": 0.53
+ },
+ "ProbeForRead": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "AddLocalAlternateComputerNameA": {
+  "score": 0.3,
+  "confidence": 0.86
  }
 }

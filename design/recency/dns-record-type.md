@@ -1,6 +1,6 @@
 # Recency: dns-record-type (Name a DNS record type)
 
-89 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
+92 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
 
 ## 1. Lifted one tier by a confirmed rise (0; 0 would move in the bank)
 
@@ -10,7 +10,7 @@
 
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (3)
 
-- **DS** (Race condition today) — hn "ds records": 7 in the two years to 2024-12, 23 since (16 of them in the last 12 months) (a new name for a known thing: "ds record" had 12 before and 10 since)
+- **DS** (Race condition today) — hn "ds records": 7 in the two years to 2024-12, 23 since (16 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **SPF** (Null pointer exception today) — wiki Sender_Policy_Framework: 8,217 readers a month in 2024-11, 16,543 now (Hacker News does not agree)
 - **TLSA** (Memory leak today) — wiki DNS-based_Authentication_of_Named_Entities: 2,593 readers a month in 2024-11, 6,729 now (Hacker News does not agree)
 

@@ -1,0 +1,678 @@
+{
+ "cid": "domain-specific-language",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Blockchain smart-contract and zero-knowledge circuit languages",
+   "why": "Most appeared after 2015 in chain vendors' own repos, so editor syntax lists carry only one or two and the names rarely end in a 'query/description language' head.",
+   "answers": [
+    {
+     "name": "Michelson",
+     "aliases": [
+      "Tezos Michelson"
+     ]
+    },
+    {
+     "name": "Clarity",
+     "aliases": [
+      "Clarity language",
+      "Stacks Clarity"
+     ]
+    },
+    {
+     "name": "Cadence",
+     "aliases": [
+      "Flow Cadence"
+     ]
+    },
+    {
+     "name": "Yul",
+     "aliases": [
+      "Solidity Yul"
+     ]
+    },
+    {
+     "name": "Scilla",
+     "aliases": [
+      "Zilliqa Scilla"
+     ]
+    },
+    {
+     "name": "Noir",
+     "aliases": [
+      "Noir lang",
+      "Aztec Noir"
+     ]
+    },
+    {
+     "name": "Circom",
+     "aliases": [
+      "circom language"
+     ]
+    },
+    {
+     "name": "Marlowe",
+     "aliases": [
+      "Cardano Marlowe"
+     ]
+    },
+    {
+     "name": "Bitcoin Script",
+     "aliases": [
+      "Script"
+     ]
+    },
+    {
+     "name": "Huff",
+     "aliases": [
+      "Huff language"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/linguist-languages.yml",
+     "path": "",
+     "why": "lists several contract languages"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "broad language database including contract languages"
+    },
+    {
+     "kind": "url",
+     "ref": "https://ethereum.org/en/developers/docs/smart-contracts/languages/",
+     "path": "",
+     "why": "covers the Ethereum contract languages"
+    }
+   ]
+  },
+  {
+   "kind": "Vendor business, BI and SaaS formula or query languages",
+   "why": "They live inside proprietary cloud products and their vendor docs, not in Unix editor syntax folders or open-source trees.",
+   "answers": [
+    {
+     "name": "DAX",
+     "aliases": [
+      "Data Analysis Expressions"
+     ]
+    },
+    {
+     "name": "Power Query M",
+     "aliases": [
+      "M language",
+      "Power Query Formula Language"
+     ]
+    },
+    {
+     "name": "Power Fx",
+     "aliases": [
+      "PowerFx"
+     ]
+    },
+    {
+     "name": "SOQL",
+     "aliases": [
+      "Salesforce Object Query Language"
+     ]
+    },
+    {
+     "name": "SOSL",
+     "aliases": [
+      "Salesforce Object Search Language"
+     ]
+    },
+    {
+     "name": "LookML",
+     "aliases": [
+      "Looker Modeling Language"
+     ]
+    },
+    {
+     "name": "JQL",
+     "aliases": [
+      "Jira Query Language"
+     ]
+    },
+    {
+     "name": "MDX",
+     "aliases": [
+      "MultiDimensional eXpressions"
+     ]
+    },
+    {
+     "name": "FetchXML",
+     "aliases": [
+      "Dynamics FetchXML"
+     ]
+    },
+    {
+     "name": "FEEL",
+     "aliases": [
+      "Friendly Enough Expression Language"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/linguist-languages.yml",
+     "path": "",
+     "why": "lists several vendor languages"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Query_language",
+     "path": "",
+     "why": "lists query languages with vendor ones"
+    },
+    {
+     "kind": "github",
+     "ref": "highlightjs/highlight.js",
+     "path": "SUPPORTED_LANGUAGES.md",
+     "why": "includes third-party vendor grammars"
+    }
+   ]
+  },
+  {
+   "kind": "Observability, log-search and SIEM query languages",
+   "why": "They are recent product features known by acronym, documented only by each monitoring or security vendor.",
+   "answers": [
+    {
+     "name": "SPL",
+     "aliases": [
+      "Splunk Search Processing Language",
+      "Search Processing Language"
+     ]
+    },
+    {
+     "name": "LogQL",
+     "aliases": [
+      "Loki Query Language"
+     ]
+    },
+    {
+     "name": "TraceQL",
+     "aliases": [
+      "Tempo Query Language"
+     ]
+    },
+    {
+     "name": "MetricsQL",
+     "aliases": [
+      "VictoriaMetrics MetricsQL"
+     ]
+    },
+    {
+     "name": "NRQL",
+     "aliases": [
+      "New Relic Query Language"
+     ]
+    },
+    {
+     "name": "ES|QL",
+     "aliases": [
+      "ESQL",
+      "Elasticsearch Query Language"
+     ]
+    },
+    {
+     "name": "EQL",
+     "aliases": [
+      "Event Query Language"
+     ]
+    },
+    {
+     "name": "YARA-L",
+     "aliases": [
+      "YARA-L 2.0"
+     ]
+    },
+    {
+     "name": "InfluxQL",
+     "aliases": [
+      "Influx Query Language"
+     ]
+    },
+    {
+     "name": "Dynatrace Query Language",
+     "aliases": [
+      "DQL"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://sigmahq.io/docs/digging-deeper/backends.html",
+     "path": "",
+     "why": "lists SIEM query targets"
+    },
+    {
+     "kind": "github",
+     "ref": "highlightjs/highlight.js",
+     "path": "SUPPORTED_LANGUAGES.md",
+     "why": "lists third-party query grammars"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Query_language",
+     "path": "",
+     "why": "general list of query languages"
+    }
+   ]
+  },
+  {
+   "kind": "Interactive fiction and game-engine scripting languages",
+   "why": "They ship with a single game, engine or authoring tool, and hobbyist or studio languages are thinly covered by general editor lists and DSL categories.",
+   "answers": [
+    {
+     "name": "Ink",
+     "aliases": [
+      "inkle ink",
+      "ink script"
+     ]
+    },
+    {
+     "name": "ChoiceScript",
+     "aliases": [
+      "Choice Script"
+     ]
+    },
+    {
+     "name": "Twee",
+     "aliases": [
+      "Twee notation",
+      "Twine Twee"
+     ]
+    },
+    {
+     "name": "PuzzleScript",
+     "aliases": [
+      "Puzzle Script"
+     ]
+    },
+    {
+     "name": "ZIL",
+     "aliases": [
+      "Zork Implementation Language"
+     ]
+    },
+    {
+     "name": "SCUMM",
+     "aliases": [
+      "Script Creation Utility for Maniac Mansion"
+     ]
+    },
+    {
+     "name": "QuakeC",
+     "aliases": [
+      "Quake C",
+      "QC"
+     ]
+    },
+    {
+     "name": "Papyrus",
+     "aliases": [
+      "Papyrus script",
+      "Skyrim Papyrus"
+     ]
+    },
+    {
+     "name": "UnrealScript",
+     "aliases": [
+      "Unreal Script",
+      "UScript"
+     ]
+    },
+    {
+     "name": "Action Code Script",
+     "aliases": [
+      "ACS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.ifwiki.org/Authoring_system",
+     "path": "",
+     "why": "interactive fiction authoring systems"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/linguist-languages.yml",
+     "path": "",
+     "why": "lists several game scripting languages"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "broad language database with game languages"
+    }
+   ]
+  },
+  {
+   "kind": "Simulation languages from the 1960s to 1980s",
+   "why": "They predate modern editors and are filed under a separate simulation category, not the DSL categories harvested.",
+   "answers": [
+    {
+     "name": "GPSS",
+     "aliases": [
+      "General Purpose Simulation System"
+     ]
+    },
+    {
+     "name": "SIMSCRIPT",
+     "aliases": [
+      "SIMSCRIPT II.5"
+     ]
+    },
+    {
+     "name": "DYNAMO",
+     "aliases": [
+      "DYNAmic MOdels"
+     ]
+    },
+    {
+     "name": "ACSL",
+     "aliases": [
+      "Advanced Continuous Simulation Language"
+     ]
+    },
+    {
+     "name": "CSMP",
+     "aliases": [
+      "Continuous System Modeling Program",
+      "CSMP III"
+     ]
+    },
+    {
+     "name": "SIMAN",
+     "aliases": [
+      "SIMAN simulation language"
+     ]
+    },
+    {
+     "name": "CSSL",
+     "aliases": [
+      "Continuous System Simulation Language"
+     ]
+    },
+    {
+     "name": "SLAM II",
+     "aliases": [
+      "SLAM",
+      "Simulation Language for Alternative Modeling"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Simulation programming languages",
+     "path": "",
+     "why": "category for exactly this kind"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Simulation_language",
+     "path": "",
+     "why": "lists discrete and continuous languages"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "strong on historical languages"
+    }
+   ]
+  },
+  {
+   "kind": "Music, audio synthesis and live-coding languages",
+   "why": "Wikipedia files them under audio programming languages, and visual or browser-based ones have no text-editor syntax file.",
+   "answers": [
+    {
+     "name": "FAUST",
+     "aliases": [
+      "Functional Audio Stream"
+     ]
+    },
+    {
+     "name": "ChucK",
+     "aliases": [
+      "Chuck language"
+     ]
+    },
+    {
+     "name": "TidalCycles",
+     "aliases": [
+      "Tidal",
+      "Tidal Cycles"
+     ]
+    },
+    {
+     "name": "Pure Data",
+     "aliases": [
+      "Pd"
+     ]
+    },
+    {
+     "name": "Max",
+     "aliases": [
+      "Max/MSP",
+      "MaxMSP"
+     ]
+    },
+    {
+     "name": "Music Macro Language",
+     "aliases": [
+      "MML"
+     ]
+    },
+    {
+     "name": "Nyquist",
+     "aliases": [
+      "Nyquist language"
+     ]
+    },
+    {
+     "name": "Alda",
+     "aliases": [
+      "Alda music language"
+     ]
+    },
+    {
+     "name": "Strudel",
+     "aliases": [
+      "Strudel REPL"
+     ]
+    },
+    {
+     "name": "SAOL",
+     "aliases": [
+      "Structured Audio Orchestra Language"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Audio programming languages",
+     "path": "",
+     "why": "category for exactly this kind"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_audio_programming_languages",
+     "path": "",
+     "why": "dedicated list"
+    },
+    {
+     "kind": "github",
+     "ref": "toplap/awesome-livecoding",
+     "path": "README.md",
+     "why": "live-coding languages and tools"
+    }
+   ]
+  },
+  {
+   "kind": "Diagram-as-code languages",
+   "why": "They are known by tool name and mostly live in documentation tooling, so neither language-head searches nor DSL categories surface them.",
+   "answers": [
+    {
+     "name": "PlantUML",
+     "aliases": [
+      "Plant UML"
+     ]
+    },
+    {
+     "name": "D2",
+     "aliases": [
+      "D2 lang",
+      "Declarative Diagramming"
+     ]
+    },
+    {
+     "name": "Pikchr",
+     "aliases": [
+      "pikchr language"
+     ]
+    },
+    {
+     "name": "Structurizr DSL",
+     "aliases": [
+      "Structurizr"
+     ]
+    },
+    {
+     "name": "DBML",
+     "aliases": [
+      "Database Markup Language"
+     ]
+    },
+    {
+     "name": "Nomnoml",
+     "aliases": [
+      "nomnoml syntax"
+     ]
+    },
+    {
+     "name": "TikZ",
+     "aliases": [
+      "PGF/TikZ",
+      "PGF"
+     ]
+    },
+    {
+     "name": "BlockDiag",
+     "aliases": [
+      "blockdiag syntax"
+     ]
+    },
+    {
+     "name": "Vega-Lite",
+     "aliases": [
+      "Vega Lite"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "yuzutech/kroki",
+     "path": "README.md",
+     "why": "names the diagram languages it renders"
+    },
+    {
+     "kind": "url",
+     "ref": "https://kroki.io/",
+     "path": "",
+     "why": "shows supported diagram languages"
+    }
+   ]
+  },
+  {
+   "kind": "Industrial robot, CNC and plotter languages",
+   "why": "They belong to machine-tool and robot vendors whose controllers and manuals sit outside software repositories and general syntax lists.",
+   "answers": [
+    {
+     "name": "G-code",
+     "aliases": [
+      "Gcode",
+      "RS-274"
+     ]
+    },
+    {
+     "name": "APT",
+     "aliases": [
+      "Automatically Programmed Tool"
+     ]
+    },
+    {
+     "name": "HP-GL",
+     "aliases": [
+      "HPGL",
+      "Hewlett-Packard Graphics Language"
+     ]
+    },
+    {
+     "name": "URScript",
+     "aliases": [
+      "Universal Robots Script"
+     ]
+    },
+    {
+     "name": "VAL",
+     "aliases": [
+      "Variable Assembly Language",
+      "Unimation VAL"
+     ]
+    },
+    {
+     "name": "PDL2",
+     "aliases": [
+      "Comau PDL2"
+     ]
+    },
+    {
+     "name": "DMIS",
+     "aliases": [
+      "Dimensional Measuring Interface Standard"
+     ]
+    },
+    {
+     "name": "AutoLISP",
+     "aliases": [
+      "Auto LISP"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Robot programming languages",
+     "path": "",
+     "why": "robot languages by category"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Robot_software",
+     "path": "",
+     "why": "names vendor robot languages"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "includes numerical-control languages"
+    }
+   ]
+  }
+ ]
+}

@@ -1,4 +1,34 @@
 {
+ "BIEW": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Godot RE Tools (GDRE Tools mainly recovers Godot projects and unpacks PCKs; GDScript decompile is a feature, but it is chiefly an unpacker, not a named disassembler.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:47 UTC",
+   "why": "BIEW is a binary viewer with built-in disassembler for multiple ISAs."
+  }
+ ],
+ "BeebDis": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "BeebDis is a real BBC Micro 6502 disassembler"
+  }
+ ],
+ "Borg Disassembler": [
+  {
+   "first_why": "Borg Disassembler is a real Windows disassembler but obscure; unverified",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "Borg is a real, named Windows x86 disassembler by Cronos."
+  }
+ ],
  "Cerbero Profiler": [
   {
    "first_why": "Cerbero Profiler is a malware analysis suite with disassembler; unclear fit.",
@@ -11,6 +41,33 @@
    "why": "Cerbero's suite includes the Carbon interactive disassembler and a decompiler."
   }
  ],
+ "Champollion": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "Champollion is a real Papyrus/Python-style decompiler for Papyrus scripts"
+  }
+ ],
+ "ChunkSpy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "ChunkSpy is a real Lua bytecode disassembler"
+  }
+ ],
+ "DCC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "dcc is Cristina Cifuentes' real DOS C decompiler"
+  }
+ ],
  "DREAM": [
   {
    "first_why": "DREAM decompiler exists (academic, 'No More Gotos'), but obscure; name ambiguous.",
@@ -21,6 +78,13 @@
    "verdict": "accept",
    "when": "2026-12-22 05:22 UTC",
    "why": "DREAM: Yakdan et al.'s decompiler from 'No More Gotos' (NDSS 2015)."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "DREAM is a real academic decompiler (no-more-gotos)"
   }
  ],
  "Dare": [
@@ -30,6 +94,42 @@
    "verdict": "accept",
    "when": "2026-12-22 05:22 UTC",
    "why": "Dare is a real Dalvik-to-Java bytecode retargeting/decompiler tool (Octeau et al.)."
+  }
+ ],
+ "Ddisasm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "Ddisasm is a real GrammaTech Datalog disassembler"
+  }
+ ],
+ "DeDe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "DeDe is a real Delphi decompiler"
+  }
+ ],
+ "Dedaub Decompiler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Godot RE Tools (GDRE Tools mainly recovers Godot projects and unpacks PCKs; GDScript decompile is a feature, but it is chiefly an unpacker, not a named disassembler.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:47 UTC",
+   "why": "Dedaub Decompiler decompiles EVM bytecode to Solidity-like code."
+  }
+ ],
+ "DiztinGUIsh": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Godot RE Tools (GDRE Tools mainly recovers Godot projects and unpacks PCKs; GDScript decompile is a feature, but it is chiefly an unpacker, not a named disassembler.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:47 UTC",
+   "why": "DiztinGUIsh is a real SNES ROM disassembler tool."
   }
  ],
  "EDB (Evan's Debugger)": [
@@ -46,6 +146,107 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:22 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 02:03 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Godot RE Tools (GDRE Tools mainly recovers Godot projects and unpacks PCKs; GDScript decompile is a feature, but it is chiefly an unpacker, not a named disassembler.)",
+   "verdict": "not asked",
+   "when": "2026-12-24 17:47 UTC",
+   "why": ""
+  }
+ ],
+ "Flasm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "Flasm is a real Flash SWF bytecode disassembler"
+  }
+ ],
+ "GDA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "GDA is a real Android Dalvik decompiler"
+  }
+ ],
+ "Gigahorse": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "Gigahorse is a real EVM bytecode decompiler framework"
+  }
+ ],
+ "Godot RE Tools": [
+  {
+   "first_why": "Decompiles Godot GDScript bytecode, but is mainly a project recovery tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (GDRE Tools mainly recovers Godot projects and unpacks PCKs; GDScript decompile is a feature, but it is chiefly an unpacker, not a named disassembler.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Godot RE Tools (GDRE Tools mainly recovers Godot projects and unpacks PCKs; GDScript decompile is a feature, but it is chiefly an unpacker, not a named disassembler.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:47 UTC",
+   "why": "gdsdecomp is a named GDScript bytecode decompiler; project recovery is extra."
+  }
+ ],
+ "HT Editor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "HT Editor includes disassembler; real named tool, listed on wikibook page."
+  }
+ ],
+ "Hacker Disassembler Engine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Godot RE Tools (GDRE Tools mainly recovers Godot projects and unpacks PCKs; GDScript decompile is a feature, but it is chiefly an unpacker, not a named disassembler.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:47 UTC",
+   "why": "HDE is a real small x86/x64 length disassembler engine library."
+  }
+ ],
+ "Heimdall": [
+  {
+   "first_why": "heimdall-rs is a real EVM decompiler but bare name Heimdall is ambiguous",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "heimdall-rs, called Heimdall, is a named EVM bytecode disassembler and decompiler."
+  }
+ ],
+ "IRA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "IRA is a real Interactive ReAssembler disassembler"
+  }
+ ],
+ "Interactive Delphi Reconstructor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "Interactive Delphi Reconstructor is a real Delphi decompiler"
   }
  ],
  "JustDecompile": [
@@ -71,6 +272,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:22 UTC",
    "why": "LDasm is a real length disassembler engine/library."
+  }
+ ],
+ "LJD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "LJD is a real LuaJIT bytecode decompiler"
+  }
+ ],
+ "LLM4Decompile": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "LLM4Decompile is a real named LLM-based decompiler"
   }
  ],
  "Luyten": [
@@ -129,6 +348,13 @@
    "verdict": "accept",
    "when": "2026-12-22 05:22 UTC",
    "why": "Online Disassembler (ODA) is a real web disassembler; name is 'Online Disassembler'."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "Online Disassembler (ODA) is a real web-based disassembler"
   }
  ],
  "PE Explorer": [
@@ -140,6 +366,81 @@
    "why": "PE Explorer includes a disassembler; real named program."
   }
  ],
+ "PEBrowse Professional": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "PEBrowse Professional includes a real disassembler; named product"
+  }
+ ],
+ "Panoramix": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "Panoramix is a real Ethereum EVM decompiler"
+  }
+ ],
+ "Phoenix": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "Phoenix is a real academic decompiler from CMU"
+  }
+ ],
+ "Porosity": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Godot RE Tools (GDRE Tools mainly recovers Godot projects and unpacks PCKs; GDScript decompile is a feature, but it is chiefly an unpacker, not a named disassembler.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:47 UTC",
+   "why": "Porosity is a real Ethereum smart contract decompiler by Comae."
+  }
+ ],
+ "PyLingual": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "PyLingual is a real Python bytecode decompiler"
+  }
+ ],
+ "Radeon GPU Analyzer": [
+  {
+   "first_why": "RGA compiles shaders and shows GPU ISA disassembly; not primarily a disassembler.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Godot RE Tools (GDRE Tools mainly recovers Godot projects and unpacks PCKs; GDScript decompile is a feature, but it is chiefly an unpacker, not a named disassembler.)",
+   "verdict": "reject",
+   "when": "2026-12-24 17:47 UTC",
+   "why": "Shader compiler and performance analyzer; disassembly is only of its own output."
+  }
+ ],
+ "ReSource": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "ReSource is a real Amiga disassembler"
+  }
+ ],
+ "Regenerator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "Regenerator is a real C64 disassembler"
+  }
+ ],
  "Relyze": [
   {
    "outcome": "accepted",
@@ -147,6 +448,45 @@
    "verdict": "accept",
    "when": "2026-12-18 01:53 UTC",
    "why": "Relyze is a named binary analysis tool with disassembly and decompilation-like features."
+  }
+ ],
+ "SkoolKit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Godot RE Tools (GDRE Tools mainly recovers Godot projects and unpacks PCKs; GDScript decompile is a feature, but it is chiefly an unpacker, not a named disassembler.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:47 UTC",
+   "why": "SkoolKit's sna2skool disassembles ZX Spectrum snapshots into skool files."
+  }
+ ],
+ "Sothink SWF Decompiler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "Sothink SWF Decompiler is a real product"
+  }
+ ],
+ "SourceGen": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "SourceGen is a real 6502bench disassembler"
+  }
+ ],
+ "UE Explorer": [
+  {
+   "first_why": "UE Explorer decompiles Unreal Engine script bytecode, but it's a package browser.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Godot RE Tools (GDRE Tools mainly recovers Godot projects and unpacks PCKs; GDScript decompile is a feature, but it is chiefly an unpacker, not a named disassembler.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:47 UTC",
+   "why": "Documented as an Unreal package browser and UnrealScript bytecode decompiler."
   }
  ],
  "UQBT": [
@@ -163,6 +503,27 @@
    "verdict": "accept",
    "when": "2026-12-22 05:22 UTC",
    "why": "UQBT is a real retargetable binary translator with decompilation; Boomerang's predecessor. Named project."
+  }
+ ],
+ "UndertaleModTool": [
+  {
+   "first_why": "Mainly a GameMaker data editor; includes a decompiler for GML bytecode.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Godot RE Tools (GDRE Tools mainly recovers Godot projects and unpacks PCKs; GDScript decompile is a feature, but it is chiefly an unpacker, not a named disassembler.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:47 UTC",
+   "why": "Its built-in GML bytecode decompiler and disassembler are widely named."
+  }
+ ],
+ "VB Decompiler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "VB Decompiler is a real product"
   }
  ],
  "W32Dasm": [
@@ -194,6 +555,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:22 UTC",
    "why": "angr disassembles binaries and ships a named decompiler, also used in angr-management."
+  },
+  {
+   "first_why": "angr is a binary analysis framework with disassembly/decompiler; not clearly a disassembler itself",
+   "found_n": 5,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "angr is a binary analysis framework with a disassembler and an angr decompiler."
   }
  ],
  "bin2ml": [
@@ -206,6 +577,33 @@
    "verdict": "reject",
    "when": "2026-12-18 01:53 UTC",
    "why": "Extracts ML features from binaries via radare2; not itself a disassembler."
+  }
+ ],
+ "cuobjdump": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "cuobjdump is a real NVIDIA CUDA binary disassembler tool"
+  }
+ ],
+ "d52": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Godot RE Tools (GDRE Tools mainly recovers Godot projects and unpacks PCKs; GDScript decompile is a feature, but it is chiefly an unpacker, not a named disassembler.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:47 UTC",
+   "why": "d52 is a real 8052 disassembler."
+  }
+ ],
+ "dcc6502": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "dcc6502 is a real 6502 disassembler"
   }
  ],
  "ded": [
@@ -235,6 +633,98 @@
    "why": "dewolf is a real decompiler by Fraunhofer FKIE, a Binary Ninja plugin."
   }
  ],
+ "dis": [
+  {
+   "first_why": "Solaris/illumos dis is real but generic name; owner decide",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "Solaris/illumos dis is a named object-code disassembler program."
+  }
+ ],
+ "dnSpyEx": [
+  {
+   "of": "dnSpy",
+   "outcome": "aliased to dnSpy",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "dnSpyEx is a maintained fork of dnSpy"
+  }
+ ],
+ "dumpbin": [
+  {
+   "first_why": "dumpbin is a binary inspector; disassembles only via /disasm",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "MSVC dumpbin disassembles via /DISASM, like otool under its ruling."
+  }
+ ],
+ "dxa": [
+  {
+   "first_why": "dxa is an obscure Dalvik/DEX-related tool; unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "dxa is a real 6502 disassembler from the xa65 package."
+  }
+ ],
+ "dz80": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "dz80 is a real Z80 disassembler"
+  }
+ ],
+ "envydis": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "envydis is a real envytools GPU disassembler"
+  }
+ ],
+ "f9dasm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Godot RE Tools (GDRE Tools mainly recovers Godot projects and unpacks PCKs; GDScript decompile is a feature, but it is chiefly an unpacker, not a named disassembler.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:47 UTC",
+   "why": "f9dasm is a real Motorola 6800-family disassembler."
+  }
+ ],
+ "go tool objdump": [
+  {
+   "of": "objdump",
+   "outcome": "aliased to objdump",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "go tool objdump is Go's objdump variant"
+  }
+ ],
+ "libdisasm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "libdisasm is a real x86 disassembler library"
+  }
+ ],
  "libopcodes": [
   {
    "outcome": "accepted",
@@ -242,6 +732,183 @@
    "verdict": "accept",
    "when": "2026-12-22 05:22 UTC",
    "why": "libopcodes is the binutils disassembly library, a named engine used by objdump."
+  }
+ ],
+ "luadec": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "luadec is a real Lua decompiler, named in scope"
+  }
+ ],
+ "m2c": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "m2c is a real MIPS to C decompiler"
+  }
+ ],
+ "mgbdis": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "mgbdis is a real Game Boy disassembler"
+  }
+ ],
+ "nvdisasm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "NVIDIA CUDA binary disassembler, real named tool."
+  }
+ ],
+ "oatdump": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "AOSP tool dumping/disassembling OAT files' compiled code."
+  }
+ ],
+ "spirv-cross": [
+  {
+   "first_why": "SPIRV-Cross decompiles SPIR-V to GLSL/HLSL/MSL; a cross-compiler more than a decompiler.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Godot RE Tools (GDRE Tools mainly recovers Godot projects and unpacks PCKs; GDScript decompile is a feature, but it is chiefly an unpacker, not a named disassembler.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:47 UTC",
+   "why": "Turns compiled SPIR-V bytecode into GLSL/HLSL source; widely called a decompiler."
+  }
+ ],
+ "spirv-dis": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "SPIR-V disassembler in SPIRV-Tools; bytecode disassembler."
+  }
+ ],
+ "unidasm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "MAME's universal disassembler tool for many CPUs."
+  }
+ ],
+ "unluac": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "Well-known Lua bytecode decompiler."
+  }
+ ],
+ "unpyc3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Godot RE Tools (GDRE Tools mainly recovers Godot projects and unpacks PCKs; GDScript decompile is a feature, but it is chiefly an unpacker, not a named disassembler.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:47 UTC",
+   "why": "unpyc3 is a real Python 3 bytecode decompiler."
+  }
+ ],
+ "unrpyc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "Decompiles Ren'Py compiled .rpyc scripts; bytecode-like decompiler."
+  }
+ ],
+ "wasm-decompile": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "WABT tool decompiling WebAssembly to readable C-like code."
+  }
+ ],
+ "wasm-dis": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "Binaryen's WebAssembly disassembler to text format."
+  }
+ ],
+ "wasm-objdump": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "WABT tool that disassembles and dumps WebAssembly binaries."
+  }
+ ],
+ "wasm-tools print": [
+  {
+   "first_why": "A subcommand of wasm-tools; Out rules exclude subcommands.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "Subcommand of wasm-tools; Out excludes subcommands."
+  }
+ ],
+ "wasm2wat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "WABT tool converting WebAssembly binary to text; disassembler."
+  }
+ ],
+ "wdis": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Godot RE Tools (GDRE Tools mainly recovers Godot projects and unpacks PCKs; GDScript decompile is a feature, but it is chiefly an unpacker, not a named disassembler.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:47 UTC",
+   "why": "wdis is the real Open Watcom object-file disassembler."
+  }
+ ],
+ "yaxpeax": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "Rust disassembly library family for multiple ISAs."
+  }
+ ],
+ "z80dasm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "Named Z80 disassembler program."
   }
  ]
 }

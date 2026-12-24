@@ -1,4 +1,68 @@
 {
+ "4-Points Congruent Sets": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Real named point-set registration algorithm (4PCS)."
+  }
+ ],
+ "4PCS": [
+  {
+   "of": "4-Points Congruent Sets",
+   "outcome": "left: alias of '4-Points Congruent Sets', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "4PCS is the abbreviation of 4-Points Congruent Sets."
+  }
+ ],
+ "Advancing front method": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Named mesh generation method."
+  }
+ ],
+ "Akenine-Möller triangle-box overlap test": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Real, widely used triangle-box overlap test."
+  }
+ ],
+ "As-Rigid-As-Possible deformation (ARAP)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Named mesh deformation method (Sorkine–Alexa)."
+  }
+ ],
+ "Baldwin–Weber": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Baldwin–Weber ray-triangle intersection is a real named method."
+  }
+ ],
+ "Ball-pivoting algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Named surface reconstruction algorithm."
+  }
+ ],
  "Beam tracing": [
   {
    "outcome": "accepted",
@@ -8,6 +72,24 @@
    "why": "Beam tracing is a named geometric ray-tracing variant using polygonal beams."
   }
  ],
+ "Bern–Eppstein–Gilbert quadtree meshing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Real quadtree mesh generation algorithm."
+  }
+ ],
+ "Butterfly subdivision": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Real named mesh subdivision scheme (Dyn–Levin–Gregory)."
+  }
+ ],
  "Chaikin's algorithm": [
   {
    "outcome": "accepted",
@@ -15,6 +97,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:16 UTC",
    "why": "Chaikin's corner-cutting curve subdivision is a real, named geometric algorithm."
+  }
+ ],
+ "Chazelle's linear-time polygon triangulation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Chazelle's 1991 linear-time polygon triangulation is a famous algorithm."
   }
  ],
  "Chazelle–Edelsbrunner algorithm": [
@@ -27,6 +118,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:16 UTC",
    "why": "Optimal 1992 segment intersection algorithm, cited by this name"
+  }
+ ],
+ "Chen–Han algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Chen–Han is a real shortest-path-on-polyhedral-surface algorithm."
+  }
+ ],
+ "Clarkson's randomized linear programming": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Clarkson's randomized low-dimensional LP algorithm is real."
   }
  ],
  "Clarkson–Shor algorithm": [
@@ -49,6 +158,46 @@
    "verdict": "alias",
    "when": "2026-12-22 05:16 UTC",
    "why": "Same Clarkson–Shor work applied to segment intersection; variant naming."
+  },
+  {
+   "first_why": "Clarkson–Shor is mainly a random-sampling technique; a named segment-intersection algorithm is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Clarkson and Shor's randomized optimal segment intersection algorithm is real and author-named."
+  }
+ ],
+ "Cocone": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Cocone is a real surface reconstruction algorithm (Amenta et al.)."
+  }
+ ],
+ "Coherent point drift": [
+  {
+   "first_why": "Point set registration; borderline geometry scope.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Real named point-set registration algorithm (Myronenko and Song)."
+  }
+ ],
+ "Conservative advancement": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Named collision detection method."
   }
  ],
  "Convex layers": [
@@ -75,6 +224,33 @@
    "why": "Problem name, not a specific algorithm"
   }
  ],
+ "Crust algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Crust is a real surface reconstruction algorithm (Amenta–Bern)."
+  }
+ ],
+ "Cubical marching squares": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Real isosurface extraction method; fits mesh/isosurface ruling."
+  }
+ ],
+ "Curless–Levoy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Curless–Levoy volumetric merging is a real named algorithm."
+  }
+ ],
  "Digital Morse theory": [
   {
    "first_why": "Theory for volume data topology; not clearly an algorithm in scope.",
@@ -96,6 +272,15 @@
    "why": "Named skeletonization algorithm on Wikipedia computer graphics algorithms list."
   }
  ],
+ "DistMesh": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "DistMesh is a real named mesh generation algorithm (Persson–Strang)."
+  }
+ ],
  "Divide-and-conquer convex hull": [
   {
    "first_why": "Generic descriptive name; Preparata–Hong divide and conquer hull is the named one.",
@@ -106,6 +291,33 @@
    "verdict": "reject",
    "when": "2026-12-22 05:16 UTC",
    "why": "Generic description; the named method is Preparata–Hong"
+  }
+ ],
+ "Doo–Sabin subdivision": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Doo–Sabin is a classic named subdivision scheme."
+  }
+ ],
+ "Dual contouring": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Named isosurface extraction method."
+  }
+ ],
+ "Dual marching cubes": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Dual marching cubes is a real isosurface method."
   }
  ],
  "Dubins path": [
@@ -132,6 +344,75 @@
    "why": "Problem or data-structure class, not a single named algorithm"
   }
  ],
+ "Extended marching cubes": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Extended marching cubes (Kobbelt et al.) is a real isosurface method."
+  }
+ ],
+ "Fast marching method": [
+  {
+   "first_why": "Real, but a grid eikonal solver; geometric scope is borderline.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Real method; computes geodesic distances on meshes and triangulated domains (Kimmel–Sethian)."
+  }
+ ],
+ "Felkel–Obdržálek straight skeleton": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Felkel–Obdržálek is a real straight skeleton algorithm."
+  }
+ ],
+ "Flying edges": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Flying edges is a real isosurface extraction algorithm."
+  }
+ ],
+ "Funnel algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Named shortest path in polygon algorithm."
+  }
+ ],
+ "Generalized ICP": [
+  {
+   "first_why": "ICP registration variant; borderline geometry scope.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Named ICP variant (Segal et al.); named variants count as their own entries."
+  }
+ ],
+ "Go-ICP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Go-ICP is a real global point-set registration algorithm."
+  }
+ ],
  "Grassfire transform": [
   {
    "outcome": "accepted",
@@ -139,6 +420,33 @@
    "verdict": "accept",
    "when": "2026-12-18 01:26 UTC",
    "why": "Grassfire transform is a named skeletonization/distance algorithm over shapes."
+  }
+ ],
+ "Greedy projection triangulation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Greedy projection triangulation is a real surface reconstruction method (PCL)."
+  }
+ ],
+ "Guibas–Hershberger shortest path": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Guibas–Hershberger shortest path query method is real."
+  }
+ ],
+ "Guigue–Devillers": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Guigue–Devillers is a real triangle-triangle intersection test."
   }
  ],
  "Half-plane intersection": [
@@ -163,6 +471,24 @@
    "verdict": "reject",
    "when": "2026-12-18 01:26 UTC",
    "why": "Theorem or problem, not a named algorithm"
+  }
+ ],
+ "Heat method": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Heat method is a real geodesic distance algorithm on meshes."
+  }
+ ],
+ "Hershberger–Suri shortest path": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Hershberger–Suri is a real shortest path algorithm in the plane."
   }
  ],
  "Incremental convex hull": [
@@ -266,6 +592,24 @@
    "why": "Problem or shape name from a CGAL demo, not a method"
   }
  ],
+ "Least squares conformal maps": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "LSCM is a real mesh parameterization algorithm."
+  }
+ ],
+ "Lee's visibility graph algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Lee's rotational sweep visibility graph is a real algorithm."
+  }
+ ],
  "Lee–Preparata chain method": [
   {
    "outcome": "accepted",
@@ -273,6 +617,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:16 UTC",
    "why": "Lee–Preparata chain method is a real point location algorithm."
+  }
+ ],
+ "Lindstrom–Turk simplification": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Lindstrom–Turk is a real mesh simplification algorithm."
+  }
+ ],
+ "Li–Openshaw": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Li–Openshaw is a real line simplification algorithm."
   }
  ],
  "Local convex hull": [
@@ -295,6 +657,25 @@
    "verdict": "accept",
    "when": "2026-12-22 05:16 UTC",
    "why": "LoCoH, a named method building unions of local hulls"
+  },
+  {
+   "first_why": "Local convex hull is a concept/algorithm for hull approximation; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "LoCoH, a named method building unions of local hulls"
+  }
+ ],
+ "Lo–Matoušek–Steiger ham sandwich algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Lo–Matoušek–Steiger ham sandwich cut algorithm is real."
   }
  ],
  "MAE1": [
@@ -317,6 +698,25 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:16 UTC",
    "why": "Unknown name; cannot verify what it refers to"
+  },
+  {
+   "first_why": "MAE1 is obscure; Wikipedia list entry, can't verify as geometric algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Unknown name; cannot verify what it refers to"
+  }
+ ],
+ "MMP algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "MMP is a real continuous Dijkstra geodesic algorithm."
   }
  ],
  "Maillot clipping": [
@@ -331,6 +731,33 @@
    "why": "Maillot's polygon clipping algorithm, Graphics Gems III, 1992"
   }
  ],
+ "Marching Cubes 33": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Marching Cubes 33 is a real Chernyaev isosurface algorithm."
+  }
+ ],
+ "Martínez–Rueda clipping": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Martínez–Rueda is a real polygon clipping algorithm."
+  }
+ ],
+ "Matoušek–Sharir–Welzl algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Matoušek–Sharir–Welzl is a real LP-type problem algorithm."
+  }
+ ],
  "Megiddo's algorithm": [
   {
    "first_why": "Megiddo's prune-and-search for linear programming is real, but the bare name is ambiguous.",
@@ -340,6 +767,16 @@
    "run": "precision check 7/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Mulmuley's segment intersection (Mulmuley's randomized incremental intersection algorithm exists but this is a descriptive phrase, not a name experts use as such; unsure.); Megiddo's algorithm (Ambiguous: Megiddo's prune-and-search covers linear programming in fixed dimension and parametric search, not a single geometric algorithm name; unsure it is a distinct geometric entry.); Zhao–Saalfeld (Zhao–Saalfeld is a known line-clipping algorithm for polygon clipping with a Wikipedia mention? Not certain; unsure it exists as a named algorithm, so reject.); Sloan's algorithm (Sloan's algorithm is a graph/matrix bandwidth and profile reordering algorithm, not computational geometry. Sloan also has a Delaunay-related paper, but the name refers to the reordering.)",
    "verdict": "accept",
    "when": "2026-12-22 05:16 UTC",
+   "why": "Megiddo's linear-time LP and enclosing-circle prune-and-search algorithm"
+  },
+  {
+   "first_why": "Megiddo's prune-and-search for linear programming is real, but the bare name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
    "why": "Megiddo's linear-time LP and enclosing-circle prune-and-search algorithm"
   }
  ],
@@ -353,6 +790,25 @@
    "verdict": "accept",
    "when": "2026-12-22 05:16 UTC",
    "why": "Mulmuley's randomized segment intersection algorithm, real named method"
+  },
+  {
+   "first_why": "Mulmuley's randomized segment intersection is real, but the name is not standard.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Mulmuley's randomized segment intersection algorithm, real named method"
+  }
+ ],
+ "Möller triangle–triangle test": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Möller's triangle-triangle test is a real, distinct named method."
   }
  ],
  "Nearest neighbour algorithm": [
@@ -362,6 +818,18 @@
    "verdict": "reject",
    "when": "2026-12-18 01:26 UTC",
    "why": "Generic heuristic (TSP/ML); not specifically computational geometry; too ambiguous."
+  }
+ ],
+ "Normal distributions transform": [
+  {
+   "first_why": "Registration method; borderline geometry scope.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Real named point-cloud registration algorithm (Biber and Straßer)."
   }
  ],
  "O'Rourke's minimum bounding box": [
@@ -421,6 +889,24 @@
    "why": "Geometric object; rotating calipers is the method"
   }
  ],
+ "Overmars–Welzl visibility graph": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Overmars–Welzl visibility graph algorithm is real."
+  }
+ ],
+ "Paving": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Named quadrilateral mesh generation algorithm."
+  }
+ ],
  "Point in polygon": [
   {
    "first_why": "Problem name; scope accepts crossing-number and winding-number tests as methods.",
@@ -433,6 +919,15 @@
    "why": "Problem name; the crossing-number and winding-number tests are the methods"
   }
  ],
+ "Poisson surface reconstruction": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Named mesh reconstruction from points, Kazhdan et al."
+  }
+ ],
  "Polygon Mesh Boolean Operations": [
   {
    "first_why": "CGAL package ID; mesh Boolean operations are a real method but generic name.",
@@ -443,6 +938,24 @@
    "verdict": "reject",
    "when": "2026-12-18 01:26 UTC",
    "why": "Generic operation name or package title"
+  }
+ ],
+ "Polylabel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Named pole of inaccessibility polygon algorithm."
+  }
+ ],
+ "Power Crust": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Named surface reconstruction algorithm using power diagrams."
   }
  ],
  "Quadric error metrics": [
@@ -473,6 +986,16 @@
    "run": "precision check 7/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Mulmuley's segment intersection (Mulmuley's randomized incremental intersection algorithm exists but this is a descriptive phrase, not a name experts use as such; unsure.); Megiddo's algorithm (Ambiguous: Megiddo's prune-and-search covers linear programming in fixed dimension and parametric search, not a single geometric algorithm name; unsure it is a distinct geometric entry.); Zhao–Saalfeld (Zhao–Saalfeld is a known line-clipping algorithm for polygon clipping with a Wikipedia mention? Not certain; unsure it exists as a named algorithm, so reject.); Sloan's algorithm (Sloan's algorithm is a graph/matrix bandwidth and profile reordering algorithm, not computational geometry. Sloan also has a Delaunay-related paper, but the name refers to the reordering.)",
    "verdict": "accept",
    "when": "2026-12-22 05:16 UTC",
+   "why": "Named method fitting geometric primitives to point sets"
+  },
+  {
+   "first_why": "RANSAC is a robust fitting method, used in geometry but not strictly computational geometry.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
    "why": "Named method fitting geometric primitives to point sets"
   }
  ],
@@ -506,6 +1029,24 @@
    "why": "Sarnak–Tarjan persistent search tree point location is a named classic method."
   }
  ],
+ "Schneider's curve fitting algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Named Bézier curve fitting method from Graphics Gems."
+  }
+ ],
+ "Screened Poisson surface reconstruction": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Named variant of Poisson reconstruction with its own paper."
+  }
+ ],
  "Seidel's algorithm": [
   {
    "outcome": "accepted",
@@ -524,6 +1065,15 @@
    "why": "Seidel's randomized polygon triangulation algorithm is a real, named method."
   }
  ],
+ "Sliver exudation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Named Delaunay mesh sliver removal technique."
+  }
+ ],
  "Sloan's algorithm": [
   {
    "first_why": "Sloan's algorithm exists for Delaunay and also for bandwidth reduction; ambiguous.",
@@ -534,6 +1084,106 @@
    "verdict": "accept",
    "when": "2026-12-22 05:16 UTC",
    "why": "Sloan's 1987 fast Delaunay triangulation algorithm; this category resolves the ambiguity"
+  },
+  {
+   "first_why": "Sloan's algorithm exists for Delaunay and also for bandwidth reduction; ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Sloan's 1987 fast Delaunay triangulation algorithm; this category resolves the ambiguity"
+  }
+ ],
+ "Super4PCS": [
+  {
+   "first_why": "Point cloud registration; borderline geometry scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Real named point-set registration algorithm (Mellado et al. 2014) that computes from points."
+  }
+ ],
+ "Surface nets": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Named isosurface mesh extraction method."
+  }
+ ],
+ "Taubin smoothing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Named mesh smoothing algorithm."
+  }
+ ],
+ "Tight Cocone": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Named watertight surface reconstruction algorithm."
+  }
+ ],
+ "Topological sweep": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Named line arrangement sweep algorithm."
+  }
+ ],
+ "Transvoxel algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Named mesh extraction method extending marching cubes."
+  }
+ ],
+ "Umeyama's method": [
+  {
+   "first_why": "Point set alignment; borderline geometry scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Real named least-squares alignment method for point sets (Umeyama 1991)."
+  }
+ ],
+ "Vector heat method": [
+  {
+   "first_why": "Mesh geometry-processing method; borderline scope.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Real named mesh geometry-processing algorithm (Sharp, Soliman, Crane 2019)."
+  }
+ ],
+ "Wang–Müller": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Named line simplification algorithm."
   }
  ],
  "Warnock algorithm": [
@@ -552,6 +1202,16 @@
    "why": "Warnock algorithm is a real hidden-surface area-subdivision algorithm; found in Wikipedia category."
   }
  ],
+ "Watertight ray-triangle intersection": [
+  {
+   "of": "Woop's watertight ray-triangle intersection",
+   "outcome": "left: alias of \"Woop's watertight ray-triangle intersection\", which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Same method, generic name for Woop–Benthin–Wald."
+  }
+ ],
  "Well-separated pair decomposition": [
   {
    "first_why": "Well-separated pair decomposition is a named construction but arguably a data structure.",
@@ -564,6 +1224,24 @@
    "why": "Decomposition or data structure, not a method"
   }
  ],
+ "Woop's watertight ray-triangle intersection": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Named ray-triangle intersection method."
+  }
+ ],
+ "Xin–Wang algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Named geodesic distance algorithm on meshes."
+  }
+ ],
  "Zhao–Saalfeld": [
   {
    "first_why": "Zhao–Saalfeld is a real line simplification algorithm, but the bare name is ambiguous.",
@@ -574,6 +1252,31 @@
    "verdict": "accept",
    "when": "2026-12-22 05:16 UTC",
    "why": "Zhao–Saalfeld sleeve-fitting polyline simplification algorithm"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Zhao–Saalfeld sleeve-fitting line simplification is a real named algorithm."
+  }
+ ],
+ "Zhao–Saalfeld simplification": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Named polyline simplification algorithm."
+  }
+ ],
+ "k-nearest concave hull": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:59 UTC",
+   "why": "Named concave hull algorithm."
   }
  ],
  "k-nearest neighbors algorithm": [

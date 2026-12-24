@@ -1,0 +1,590 @@
+{
+ "cid": "join-algorithm",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Vendor-documented joins outside Spark, DuckDB and Postgres",
+   "why": "The listings cover three open-source engines, so methods named only in Oracle, SQL Server, MySQL, ClickHouse, CockroachDB, StarRocks or Teradata docs never appear.",
+   "answers": [
+    {
+     "name": "Batched Key Access join",
+     "aliases": [
+      "BKA",
+      "BKA join",
+      "batched key access"
+     ]
+    },
+    {
+     "name": "Partition-wise join",
+     "aliases": [
+      "partitionwise join",
+      "full partition-wise join"
+     ]
+    },
+    {
+     "name": "Adaptive join",
+     "aliases": [
+      "batch mode adaptive join"
+     ]
+    },
+    {
+     "name": "Lookup join",
+     "aliases": [
+      "distributed lookup join"
+     ]
+    },
+    {
+     "name": "Inverted join",
+     "aliases": [
+      "inverted index join"
+     ]
+    },
+    {
+     "name": "Colocated join",
+     "aliases": [
+      "colocate join",
+      "co-located join",
+      "collocated join"
+     ]
+    },
+    {
+     "name": "Bucket shuffle join",
+     "aliases": [
+      "bucket-shuffle join"
+     ]
+    },
+    {
+     "name": "Partial merge join",
+     "aliases": [
+      "partial_merge"
+     ]
+    },
+    {
+     "name": "Parallel hash join",
+     "aliases": [
+      "parallel_hash"
+     ]
+    },
+    {
+     "name": "Cluster join",
+     "aliases": [
+      "Oracle cluster join"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ClickHouse/ClickHouse",
+     "path": "src/Interpreters",
+     "why": "one file per join algorithm"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.cockroachlabs.com/docs/stable/joins",
+     "path": "",
+     "why": "lists lookup, inverted, merge and hash joins"
+    },
+    {
+     "kind": "url",
+     "ref": "https://dev.mysql.com/doc/refman/8.4/en/bnl-bka-optimization.html",
+     "path": "",
+     "why": "MySQL block nested-loop and BKA joins"
+    }
+   ]
+  },
+  {
+   "kind": "Streaming, progressive and window joins from papers",
+   "why": "Engine source trees hold only the shipped operators, while most non-blocking stream joins exist only in research papers.",
+   "answers": [
+    {
+     "name": "Handshake join",
+     "aliases": [
+      "low-latency handshake join"
+     ]
+    },
+    {
+     "name": "SplitJoin",
+     "aliases": [
+      "split join"
+     ]
+    },
+    {
+     "name": "MJoin",
+     "aliases": [
+      "M-join"
+     ]
+    },
+    {
+     "name": "Rate-based progressive join",
+     "aliases": [
+      "RPJ"
+     ]
+    },
+    {
+     "name": "CellJoin",
+     "aliases": [
+      "cell join"
+     ]
+    },
+    {
+     "name": "ScaleJoin",
+     "aliases": [
+      "scale join"
+     ]
+    },
+    {
+     "name": "Early hash join",
+     "aliases": [
+      "EHJ"
+     ]
+    },
+    {
+     "name": "Double index nested-loop reactive join",
+     "aliases": [
+      "DINER"
+     ]
+    },
+    {
+     "name": "MESHJOIN",
+     "aliases": [
+      "mesh join"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://dblp.org/search/publ/api?q=stream%20join&h=1000&format=json",
+     "path": "",
+     "why": "titles of stream join papers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://dblp.org/search/publ/api?q=progressive%20join&h=1000&format=json",
+     "path": "",
+     "why": "titles of progressive join papers"
+    }
+   ]
+  },
+  {
+   "kind": "Similarity joins on sets, strings and vectors",
+   "why": "The listed engines centre on equality and inequality joins, so threshold-based similarity algorithms from data-cleaning research have no operator file there.",
+   "answers": [
+    {
+     "name": "PPJoin",
+     "aliases": [
+      "position prefix join"
+     ]
+    },
+    {
+     "name": "PPJoin+",
+     "aliases": [
+      "PPJoin plus"
+     ]
+    },
+    {
+     "name": "All-Pairs",
+     "aliases": [
+      "AllPairs",
+      "All-Pairs similarity join"
+     ]
+    },
+    {
+     "name": "Ed-Join",
+     "aliases": [
+      "EdJoin"
+     ]
+    },
+    {
+     "name": "Trie-Join",
+     "aliases": [
+      "TrieJoin"
+     ]
+    },
+    {
+     "name": "Pass-Join",
+     "aliases": [
+      "PassJoin"
+     ]
+    },
+    {
+     "name": "MPJoin",
+     "aliases": [
+      "MP-Join"
+     ]
+    },
+    {
+     "name": "AdaptJoin",
+     "aliases": [
+      "Adapt-Join"
+     ]
+    },
+    {
+     "name": "PartEnum",
+     "aliases": [
+      "Part-Enum"
+     ]
+    },
+    {
+     "name": "QuickJoin",
+     "aliases": [
+      "Quick Join"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://dblp.org/search/publ/api?q=similarity%20join&h=1000&format=json",
+     "path": "",
+     "why": "titles of similarity join papers"
+    }
+   ]
+  },
+  {
+   "kind": "Spatial joins",
+   "why": "The sources are general relational engines, while spatial join methods come from GIS and spatial database research.",
+   "answers": [
+    {
+     "name": "Partition Based Spatial-Merge Join",
+     "aliases": [
+      "PBSM",
+      "PBSM join"
+     ]
+    },
+    {
+     "name": "R-tree join",
+     "aliases": [
+      "synchronized R-tree traversal",
+      "RJ"
+     ]
+    },
+    {
+     "name": "Spatial hash join",
+     "aliases": [
+      "spatial hash-join"
+     ]
+    },
+    {
+     "name": "Size Separation Spatial Join",
+     "aliases": [
+      "S3J"
+     ]
+    },
+    {
+     "name": "Scalable Sweeping-Based Spatial Join",
+     "aliases": [
+      "SSSJ"
+     ]
+    },
+    {
+     "name": "Slot index spatial join",
+     "aliases": [
+      "SISJ"
+     ]
+    },
+    {
+     "name": "Seeded tree join",
+     "aliases": [
+      "seeded trees"
+     ]
+    },
+    {
+     "name": "TOUCH",
+     "aliases": [
+      "TOUCH spatial join"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://dblp.org/search/publ/api?q=spatial%20join&h=1000&format=json",
+     "path": "",
+     "why": "titles of spatial join papers"
+    }
+   ]
+  },
+  {
+   "kind": "XML structural and twig joins",
+   "why": "These belong to the 2000s native-XML database era, which relational engine code and a small Wikipedia category do not reflect.",
+   "answers": [
+    {
+     "name": "Structural join",
+     "aliases": [
+      "containment join"
+     ]
+    },
+    {
+     "name": "Stack-Tree-Desc",
+     "aliases": [
+      "Stack-Tree join",
+      "Stack-Tree-Descendant"
+     ]
+    },
+    {
+     "name": "Stack-Tree-Anc",
+     "aliases": [
+      "Stack-Tree-Ancestor"
+     ]
+    },
+    {
+     "name": "MPMGJN",
+     "aliases": [
+      "multi-predicate merge join"
+     ]
+    },
+    {
+     "name": "TwigStack",
+     "aliases": [
+      "holistic twig join"
+     ]
+    },
+    {
+     "name": "PathStack",
+     "aliases": [
+      "Path Stack"
+     ]
+    },
+    {
+     "name": "Staircase join",
+     "aliases": [
+      "staircase-join"
+     ]
+    },
+    {
+     "name": "TJFast",
+     "aliases": [
+      "TJ-Fast"
+     ]
+    },
+    {
+     "name": "Twig2Stack",
+     "aliases": [
+      "Twig²Stack"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://dblp.org/search/publ/api?q=structural%20join&h=1000&format=json",
+     "path": "",
+     "why": "titles of structural join papers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://dblp.org/search/publ/api?q=twig%20join&h=1000&format=json",
+     "path": "",
+     "why": "titles of twig join papers"
+    }
+   ]
+  },
+  {
+   "kind": "Parallel, skew-aware and hardware-conscious research joins",
+   "why": "Engine listings name generic operators, not the multicore, GPU, RDMA and cluster variants that papers name separately.",
+   "answers": [
+    {
+     "name": "MPSM join",
+     "aliases": [
+      "MPSM",
+      "massively parallel sort-merge join"
+     ]
+    },
+    {
+     "name": "No-partitioning hash join",
+     "aliases": [
+      "no-partitioning join",
+      "NOP join",
+      "NPO"
+     ]
+    },
+    {
+     "name": "Track join",
+     "aliases": [
+      "trackjoin"
+     ]
+    },
+    {
+     "name": "Flow-Join",
+     "aliases": [
+      "FlowJoin"
+     ]
+    },
+    {
+     "name": "Triton join",
+     "aliases": [
+      "Triton GPU join"
+     ]
+    },
+    {
+     "name": "Cyclo-join",
+     "aliases": [
+      "cyclojoin"
+     ]
+    },
+    {
+     "name": "PRPD",
+     "aliases": [
+      "partial redistribution partial duplication"
+     ]
+    },
+    {
+     "name": "1-Bucket-Theta",
+     "aliases": [
+      "one-bucket-theta"
+     ]
+    },
+    {
+     "name": "Concise hash table join",
+     "aliases": [
+      "CHT join",
+      "CHTJ"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://dblp.org/search/publ/api?q=hash%20join&h=1000&format=json",
+     "path": "",
+     "why": "titles of hash join papers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://dblp.org/search/publ/api?q=parallel%20join&h=1000&format=json",
+     "path": "",
+     "why": "titles of parallel join papers"
+    }
+   ]
+  },
+  {
+   "kind": "Worst-case-optimal and multiway joins from theory",
+   "why": "The listed engines are built mainly on binary joins, so multiway algorithms from database theory and recent prototypes are absent.",
+   "answers": [
+    {
+     "name": "Minesweeper",
+     "aliases": [
+      "Minesweeper join"
+     ]
+    },
+    {
+     "name": "Tetris",
+     "aliases": [
+      "Tetris join"
+     ]
+    },
+    {
+     "name": "PANDA",
+     "aliases": [
+      "PANDA algorithm"
+     ]
+    },
+    {
+     "name": "HyperCube",
+     "aliases": [
+      "HyperCube shuffle",
+      "HyperCube join",
+      "Shares algorithm"
+     ]
+    },
+    {
+     "name": "BiGJoin",
+     "aliases": [
+      "BigJoin"
+     ]
+    },
+    {
+     "name": "Hash trie join",
+     "aliases": [
+      "hash-trie join"
+     ]
+    },
+    {
+     "name": "Cached Leapfrog Triejoin",
+     "aliases": [
+      "CLFTJ",
+      "cached trie join"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://dblp.org/search/publ/api?q=optimal%20join&h=1000&format=json",
+     "path": "",
+     "why": "titles of worst-case optimal join papers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://dblp.org/search/publ/api?q=multiway%20join&h=1000&format=json",
+     "path": "",
+     "why": "titles of multiway join papers"
+    }
+   ]
+  },
+  {
+   "kind": "Interval and temporal overlap joins",
+   "why": "Mainstream engines rarely ship a dedicated overlap operator, so the named algorithms sit in temporal database papers.",
+   "answers": [
+    {
+     "name": "Overlap Interval Partition Join",
+     "aliases": [
+      "OIPJoin",
+      "OIP join"
+     ]
+    },
+    {
+     "name": "Disjoint Interval Partitioning join",
+     "aliases": [
+      "DIPMerge",
+      "DIP join"
+     ]
+    },
+    {
+     "name": "Endpoint-Based Interval Join",
+     "aliases": [
+      "EBI join",
+      "EBI"
+     ]
+    },
+    {
+     "name": "Lazy Endpoint-Based Interval Join",
+     "aliases": [
+      "LEBI join",
+      "LEBI"
+     ]
+    },
+    {
+     "name": "Timeline join",
+     "aliases": [
+      "Timeline Index join"
+     ]
+    },
+    {
+     "name": "Forward scan join",
+     "aliases": [
+      "forward scan plane sweep",
+      "FS join"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://dblp.org/search/publ/api?q=interval%20join&h=1000&format=json",
+     "path": "",
+     "why": "titles of interval join papers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://dblp.org/search/publ/api?q=temporal%20join&h=1000&format=json",
+     "path": "",
+     "why": "titles of temporal join papers"
+    }
+   ]
+  }
+ ]
+}

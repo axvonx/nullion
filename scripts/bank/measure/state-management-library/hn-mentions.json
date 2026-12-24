@@ -1,5 +1,5 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "Apollo Client": [
@@ -18,13 +18,25 @@
    "easy-peasy",
    225
   ],
+  "Elmish": [
+   "elmish",
+   8
+  ],
   "Ember Data": [
    "ember data",
    5
   ],
+  "Flyd": [
+   "flyd",
+   2
+  ],
   "Fulcro": [
    "fulcro",
    4
+  ],
+  "JSData": [
+   "js-data",
+   25
   ],
   "Jotai": [
    "jotai",
@@ -42,6 +54,14 @@
    "legend-state",
    3
   ],
+  "LiveStore": [
+   "livestore",
+   26
+  ],
+  "Microstates": [
+   "microstates",
+   58
+  ],
   "MobX": [
    "mobx",
    79
@@ -57,6 +77,10 @@
   "NgRx": [
    "ngrx",
    18
+  ],
+  "Pinia Colada": [
+   "pinia-colada",
+   2
   ],
   "Preact Signals": [
    "preact signals",
@@ -74,9 +98,29 @@
    "redux toolkit",
    32
   ],
+  "Riverpod": [
+   "riverpod",
+   17
+  ],
+  "Starbeam": [
+   "starbeam",
+   2
+  ],
+  "Svelte stores": [
+   "svelte stores",
+   5
+  ],
+  "TanStack DB": [
+   "tanstack db",
+   23
+  ],
   "TanStack Query": [
    "tanstack query",
    100
+  ],
+  "TinyBase": [
+   "tinybase",
+   16
   ],
   "Unistore": [
    "unistore",
@@ -98,9 +142,49 @@
    "xstate",
    59
   ],
+  "XState Store": [
+   "xstate store",
+   4
+  ],
   "Zustand": [
    "zustand",
    184
+  ],
+  "alien-signals": [
+   "alien-signals",
+   14
+  ],
+  "angular-redux": [
+   "angular-redux",
+   1
+  ],
+  "little-state-machine": [
+   "little-state-machine",
+   2
+  ],
+  "pure-store": [
+   "pure-store",
+   1
+  ],
+  "re-frame": [
+   "re-frame",
+   77
+  ],
+  "reactn": [
+   "reactn",
+   1
+  ],
+  "tiny-atom": [
+   "tiny-atom",
+   1
+  ],
+  "use-between": [
+   "use-between",
+   70
+  ],
+  "xoid": [
+   "xoid",
+   1
   ]
  },
  "since": "2024-12-01"

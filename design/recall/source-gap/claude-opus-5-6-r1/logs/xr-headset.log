@@ -1,0 +1,24 @@
+--- opus call, 40s, exit 0, prompt 11009 chars, stdout 8630 chars
+P Cyberface", "aliases": ["Cyberface", "Cyberface 2"]},
+{"name": "Sensics piSight", "aliases": ["piSight"]},
+{"name": "Sensics zSight", "aliases": ["zSight"]},
+{"name": "Private Eye", "aliases": ["Reflection Technology Private Eye"]}
+], "sources": [
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Head-mounted_display", "path": "", "why": "Covers professional HMD makers and uses"},
+{"kind": "url", "ref": "https://www.vrs.org.uk/virtual-reality-gear/head-mounted-displays/", "path": "", "why": "Overview of HMDs by type"}
+]},
+{"kind": "Sports and helmet AR displays", "why": "They are marketed as cycling, swimming, ski or motorcycle gear, so VR/AR and vendor categories rarely include them.", "answers": [
+{"name": "Recon Jet", "aliases": ["Recon Instruments Jet"]},
+{"name": "Recon Snow2", "aliases": ["Snow2", "Recon MOD Live"]},
+{"name": "Everysight Raptor", "aliases": ["Raptor"]},
+{"name": "Everysight Maverick", "aliases": ["Maverick"]},
+{"name": "Garmin Varia Vision", "aliases": ["Varia Vision"]},
+{"name": "FORM Smart Swim Goggles", "aliases": ["FORM goggles", "FORM Swim Goggles", "Form Smart Swim"]},
+{"name": "ENGO", "aliases": ["ENGO 2", "ENGO 1", "ENGO eyewear"]},
+{"name": "Skully AR-1", "aliases": ["Skully", "Skully helmet"]}
+], "sources": [
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Smartglasses", "path": "", "why": "Lists sports smart glasses among products"},
+{"kind": "url", "ref": "https://vr-compare.com/ar", "path": "", "why": "AR device database"}
+]}
+]}
+stderr: usage: 7434 in, 5579 out

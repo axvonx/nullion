@@ -45,3 +45,12 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - xavionsfcronq | https://sites.google.com/site/xavionsfcronq/ (suggested: heisenbug) — Site-path fragment from a URL, not a named terminal emulator
 - https://www.muppetlabs.com/~breadbox/software/chd.html (suggested: heisenbug) — URL for breadbox's chd utility, not a terminal emulator
 - https://www.nongnu.org/gap/terminal/ (suggested: heisenbug) — Bare URL; GNUstep Terminal should be listed by its name
+
+## 2026-12-23
+
+- CoolTerm (suggested: leak) — Serial-port data monitor, not a pty terminal emulator.
+- RealTerm (suggested: leak) — Serial/binary data capture tool, not a pty terminal emulator.
+- moserial (suggested: race) — GNOME serial-port monitor, no pty terminal emulation.
+- dterm | dterm-git (suggested: heisenbug) — Command-line serial program run inside a terminal, not an emulator.
+- fshell (suggested: heisenbug) — Symbian command shell; shells are out of scope.
+- tinyserial (suggested: heisenbug) — Minimal command-line serial program, not a terminal emulator.

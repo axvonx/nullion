@@ -1,4 +1,169 @@
 {
+ "+12 V Power Connector": [
+  {
+   "first_why": "Generic name for the ATX12V 4/8-pin connector; ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "ATX12V",
+   "outcome": "left: alias of 'ATX12V', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Generic name for the ATX12V 4/8-pin power connector."
+  }
+ ],
+ "1 MHz bus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "BBC Micro 1 MHz bus expansion connector, real physical port."
+  }
+ ],
+ "1-Wire": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "1-Wire is a signalling protocol, not a connector."
+  }
+ ],
+ "12V-2x6": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Real GPU power connector, 12VHPWR revision."
+  }
+ ],
+ "12VHPWR connector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "12VHPWR is a real GPU power connector."
+  }
+ ],
+ "4-pin PWM fan connector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Real 4-pin PWM fan header connector."
+  }
+ ],
+ "6-pin / 8-pin PCIe power connector": [
+  {
+   "of": "PCIe 8-pin power connector",
+   "outcome": "left: alias of 'PCIe 8-pin power connector', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Family of PCIe 6/8-pin power connectors."
+  }
+ ],
+ "8-pin EPS12V connector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Real 8-pin CPU power connector."
+  }
+ ],
+ "ARM 20-pin JTAG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Real ARM standard 20-pin JTAG connector."
+  }
+ ],
+ "AT": [
+  {
+   "first_why": "Bare 'AT' is ambiguous; likely means AT power connector.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Bare 'AT' names a form factor, not a specific connector."
+  }
+ ],
+ "AT power connector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "AT power connector is real (P8/P9)."
+  }
+ ],
+ "ATX auxiliary power connector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "ATX 4/8-pin auxiliary power connector is real."
+  }
+ ],
+ "ATX main power connector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "ATX 24-pin main power connector is real."
+  }
+ ],
+ "ATX12V": [
+  {
+   "first_why": "ATX12V is a PSU spec; also names the 4-pin connector.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "ATX12V names the 4-pin P4 motherboard power connector."
+  }
+ ],
+ "ATX12V / EPS12V power connector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Real motherboard CPU power connector."
+  }
+ ],
+ "ATX12V 4-pin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Real 4-pin CPU power connector."
+  }
+ ],
+ "Amiga video port": [
+  {
+   "of": "DB-23",
+   "outcome": "left: alias of 'DB-23', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Amiga video port is the DB-23 connector."
+  }
+ ],
  "Amphenol 50-pin": [
   {
    "outcome": "accepted",
@@ -6,6 +171,91 @@
    "verdict": "accept",
    "when": "2026-12-22 05:16 UTC",
    "why": "Amphenol 50-pin is listed in scope examples as a connector (SCSI Centronics 50)."
+  }
+ ],
+ "Analog audio jack": [
+  {
+   "first_why": "Generic jack; may duplicate 3.5 mm TRS jack.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "3.5 mm TRS jack",
+   "outcome": "left: alias of '3.5 mm TRS jack', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Generic description of the standard audio jack."
+  }
+ ],
+ "Anderson Powerpole": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Real power connector family."
+  }
+ ],
+ "Apple II game I/O connector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Real Apple II game I/O connector."
+  }
+ ],
+ "Atari SIO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Real Atari serial I/O connector."
+  }
+ ],
+ "Atari ST ACSI port": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Real Atari ST DMA/ACSI port."
+  }
+ ],
+ "BBC Micro Tube": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Real Acorn Tube expansion connector."
+  }
+ ],
+ "BS 6312": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Real British telephone plug standard."
+  }
+ ],
+ "Berg floppy connector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Berg connector is the real floppy drive power connector."
+  }
+ ],
+ "Cisco Smart Serial": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Real Cisco 26-pin serial connector."
   }
  ],
  "CoaXPress": [
@@ -24,6 +274,60 @@
    "verdict": "accept",
    "when": "2026-12-22 05:16 UTC",
    "why": "Commodore 64 user port is a real proprietary edge connector."
+  }
+ ],
+ "Cortex Debug connector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Real ARM Cortex debug header connector."
+  }
+ ],
+ "DB-23": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Real DB-23 connector used on Amiga."
+  }
+ ],
+ "DB-60": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Real Cisco 60-pin serial connector."
+  }
+ ],
+ "DTX": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Motherboard form factor, not a connector."
+  }
+ ],
+ "Datasette port": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Real Commodore cassette port."
+  }
+ ],
+ "Delon circuit": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Voltage doubler circuit, not a connector."
   }
  ],
  "Digital Control Bus": [
@@ -45,6 +349,16 @@
    "run": "precision check 7/8; flagged (stayed in the Inbox): Triax (Triax is a cable type (triaxial cable), not a computer port or connector named by a connector standard; the source is a D-subminiature page list. Not a clear member.)",
    "verdict": "accept",
    "when": "2026-12-22 05:16 UTC",
+   "why": "Proprietary Yamaha MIDI-like port, a real named physical port."
+  },
+  {
+   "first_why": "Digital Control Bus is a proprietary MIDI-like port on Yamaha gear; obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
    "why": "Proprietary Yamaha MIDI-like port, a real named physical port."
   }
  ],
@@ -77,6 +391,126 @@
    "why": "Digital display interface with its own connector; Wikipedia files it under digital display connectors."
   }
  ],
+ "Dreamcast controller port": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Real Dreamcast Maple controller port."
+  }
+ ],
+ "E2000": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Real fiber optic connector."
+  }
+ ],
+ "EPS": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Ambiguous acronym, not a connector name."
+  }
+ ],
+ "EPS12V": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Real 8-pin CPU power connector standard."
+  }
+ ],
+ "ESCON connector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Real IBM ESCON fiber connector."
+  }
+ ],
+ "ESM": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Module form factor/disambiguation, not a connector."
+  }
+ ],
+ "ESMexpress": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Computer-on-module standard, not a connector."
+  }
+ ],
+ "ESMini": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Module form factor, not a connector."
+  }
+ ],
+ "Econet port": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Real Acorn Econet socket."
+  }
+ ],
+ "FDDI MIC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Real FDDI Media Interface Connector."
+  }
+ ],
+ "FFC connector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Real flat flexible cable connector."
+  }
+ ],
+ "FMC": [
+  {
+   "first_why": "Real FPGA mezzanine connector but name ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "FMC (VITA 57) is an internal board-to-board mezzanine slot."
+  }
+ ],
+ "FastPort": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Real Sony Ericsson proprietary connector, in Wikipedia connector category."
+  }
+ ],
  "Feature connector": [
   {
    "outcome": "accepted",
@@ -84,6 +518,24 @@
    "verdict": "accept",
    "when": "2026-12-18 01:39 UTC",
    "why": "VGA feature connector is a real internal graphics card header connector."
+  }
+ ],
+ "FireWire 800": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "FireWire 800 uses a distinct 9-pin connector."
+  }
+ ],
+ "Floppy drive connector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Real legacy drive connector."
   }
  ],
  "GBIC": [
@@ -106,6 +558,34 @@
    "verdict": "accept",
    "when": "2026-12-22 05:16 UTC",
    "why": "Pluggable transceiver port on network equipment, named by its standard."
+  },
+  {
+   "first_why": "Transceiver module, not clearly a port or connector.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "GBIC is a named external pluggable port/module slot on network gear."
+  }
+ ],
+ "Game Link port": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Real Game Boy link port."
+  }
+ ],
+ "GameCube controller port": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Real proprietary controller port."
   }
  ],
  "Gigabit Video Interface": [
@@ -120,6 +600,24 @@
    "why": "GVIF is listed among computer and audiovisual connectors on Wikipedia."
   }
  ],
+ "Grove connector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Real Seeed Grove connector system."
+  }
+ ],
+ "HP-HIL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Real HP Human Interface Loop connector."
+  }
+ ],
  "HSSI": [
   {
    "first_why": "HSSI is a serial interface with 50-pin connector; borderline.",
@@ -130,6 +628,24 @@
    "verdict": "accept",
    "when": "2026-12-18 01:39 UTC",
    "why": "Router serial interface whose standard defines its own 50-pin connector."
+  }
+ ],
+ "HTC ExtUSB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Real HTC proprietary 11-pin USB connector."
+  }
+ ],
+ "IBM data connector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Real IBM Token Ring data connector."
   }
  ],
  "IDC": [
@@ -152,6 +668,46 @@
    "verdict": "accept",
    "when": "2026-12-22 05:16 UTC",
    "why": "Insulation-displacement connector, a named connector family used on ribbon cables."
+  },
+  {
+   "first_why": "IDC is a termination method; used on ribbon connectors, not a port per se.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Insulation-displacement connector, a named connector family used on ribbon cables."
+  }
+ ],
+ "IDC connector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Real insulation-displacement connector."
+  }
+ ],
+ "IEC 62700": [
+  {
+   "first_why": "DC power standard for laptops; connector status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "IEC standard defining a laptop DC power plug and interface."
+  }
+ ],
+ "IEC C5": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Real IEC 60320 C5 power connector."
   }
  ],
  "IEC C7": [
@@ -172,6 +728,51 @@
    "why": "IEEE 1284-C is the real mini-Centronics 36-pin parallel connector type."
   }
  ],
+ "JST PH": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Real JST PH connector."
+  }
+ ],
+ "JST XH": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Real JST XH connector."
+  }
+ ],
+ "LFH-60": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Real Molex LFH-60 display connector."
+  }
+ ],
+ "M34": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "M34 is the Winchester 34-pin V.35 connector."
+  }
+ ],
+ "MCIO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "MCIO is a real SFF-TA-1016 internal connector."
+  }
+ ],
  "MHF": [
   {
    "outcome": "rejected",
@@ -179,6 +780,33 @@
    "verdict": "reject",
    "when": "2026-12-18 01:39 UTC",
    "why": "MHF is a miniature RF connector listing mislinked; not a computer port answer."
+  }
+ ],
+ "MPO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "MPO is a multi-fiber optical connector."
+  }
+ ],
+ "MT-RJ": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "MT-RJ is a real fiber optic connector."
+  }
+ ],
+ "MU connector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "MU is a real small fiber optic connector."
   }
  ],
  "Mini-jack": [
@@ -197,6 +825,68 @@
    "verdict": "alias",
    "when": "2026-12-22 05:16 UTC",
    "why": "Minijack is another name for the 3.5 mm phone connector."
+  },
+  {
+   "of": "3.5 mm TRS jack",
+   "outcome": "left: alias of '3.5 mm TRS jack', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Minijack is another name for the 3.5 mm jack."
+  }
+ ],
+ "Molex Mini-Fit Jr": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Real power connector family used in ATX supplies."
+  }
+ ],
+ "NES controller port": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Proprietary NES controller port, a vendor-specific connector."
+  }
+ ],
+ "Nintendo 64 controller port": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Proprietary N64 controller port."
+  }
+ ],
+ "Nintendo AV Multi Out": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Proprietary Nintendo AV Multi Out connector."
+  }
+ ],
+ "OCuLink": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "OCuLink is a real cable connector standard."
+  }
+ ],
+ "OSFP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "OSFP is a real pluggable transceiver connector."
   }
  ],
  "OpenLDI": [
@@ -211,6 +901,35 @@
    "why": "Display interface that defines its own connector; filed under digital display connectors."
   }
  ],
+ "Optical": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Generic word, not a connector name."
+  }
+ ],
+ "P4 connector": [
+  {
+   "of": "ATX12V / EPS12V power connector",
+   "outcome": "left: alias of 'ATX12V / EPS12V power connector', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "P4 connector is another name for the ATX12V 4-pin."
+  }
+ ],
+ "P8/P9": [
+  {
+   "of": "AT power connector",
+   "outcome": "left: alias of 'AT power connector', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "P8/P9 are the two AT power plugs."
+  }
+ ],
  "PC Card": [
   {
    "outcome": "rejected",
@@ -218,6 +937,34 @@
    "verdict": "reject",
    "when": "2026-12-18 01:39 UTC",
    "why": "PC Card is an expansion card standard, an internal slot-like bus."
+  }
+ ],
+ "PCIe 8-pin power connector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Real PCIe 8-pin power connector."
+  }
+ ],
+ "PDMI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "PDMI is listed in Wikipedia's computer connectors category."
+  }
+ ],
+ "Peripheral power connector": [
+  {
+   "of": "Molex",
+   "outcome": "aliased to Molex connector",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Peripheral power connector is the Molex 4-pin."
   }
  ],
  "Planar Crown connector": [
@@ -232,6 +979,24 @@
    "why": "Test-equipment RF connector, not a computer port or connector."
   }
  ],
+ "PlayStation AV Multi Out": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Proprietary PlayStation AV Multi Out connector."
+  }
+ ],
+ "PlayStation controller port": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Proprietary PlayStation controller port."
+  }
+ ],
  "Pogo pin": [
   {
    "first_why": "Pogo pin is a contact mechanism, not a named port.",
@@ -242,6 +1007,42 @@
    "verdict": "reject",
    "when": "2026-12-18 01:39 UTC",
    "why": "Spring-loaded contact mechanism, not a named port or connector."
+  }
+ ],
+ "QSFP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "QSFP is a real pluggable connector."
+  }
+ ],
+ "Qseven": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Computer-on-module standard, not a connector."
+  }
+ ],
+ "Qwiic": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Qwiic is a real SparkFun connector system."
+  }
+ ],
+ "RJ-21": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "RJ-21 is a real 50-pin telco connector."
   }
  ],
  "RP-SMA": [
@@ -255,6 +1056,24 @@
    "verdict": "alias",
    "when": "2026-12-18 01:39 UTC",
    "why": "Reverse-polarity variant of the SMA antenna connector."
+  }
+ ],
+ "SATA power connector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "15-pin SATA power connector is real."
+  }
+ ],
+ "SCA-80": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "SCA-80 is a real SCSI connector."
   }
  ],
  "SCSI": [
@@ -273,6 +1092,16 @@
    "verdict": "alias",
    "when": "2026-12-22 05:16 UTC",
    "why": "SCSI connector names the family; scope lists SCSI 50-pin as the answer."
+  },
+  {
+   "first_why": "Interface name; scope lists SCSI 50-pin connector specifically.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "SCSI connector family; players commonly name it as a SCSI port."
   }
  ],
  "SDI": [
@@ -285,6 +1114,42 @@
    "verdict": "reject",
    "when": "2026-12-18 01:39 UTC",
    "why": "Signal standard carried on BNC; it names no connector of its own."
+  }
+ ],
+ "SFF-8088": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "SFF-8088 is the external mini-SAS connector."
+  }
+ ],
+ "SFF-8643": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "SFF-8643 is the internal mini-SAS HD connector."
+  }
+ ],
+ "SFF-8644": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "SFF-8644 is the external mini-SAS HD connector."
+  }
+ ],
+ "SFP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "SFP is a real pluggable transceiver connector."
   }
  ],
  "SHV": [
@@ -305,6 +1170,42 @@
    "why": "SMC is an RF connector, not a computer port."
   }
  ],
+ "SNES controller port": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Proprietary SNES controller port."
+  }
+ ],
+ "STEMMA QT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "STEMMA QT is a real Adafruit connector."
+  }
+ ],
+ "SWTX": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Motherboard form factor, not a connector."
+  }
+ ],
+ "Serial ATA power connector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Real SATA power connector."
+  }
+ ],
  "Shugart floppy connector": [
   {
    "first_why": "Shugart interface is a real 34-pin floppy connector, but the name is informal.",
@@ -315,6 +1216,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:16 UTC",
    "why": "Real 34-pin Shugart floppy interface connector, named by its vendor."
+  }
+ ],
+ "SlimSAS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "SlimSAS (SFF-8654) is a real connector."
   }
  ],
  "Small Form-factor Pluggable (SFP)": [
@@ -337,6 +1247,43 @@
    "verdict": "accept",
    "when": "2026-12-22 05:16 UTC",
    "why": "SFP cage ports on switches are a named physical pluggable interface."
+  },
+  {
+   "first_why": "SFP is a transceiver module cage; borderline connector.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "SFP cage ports on switches are a named physical pluggable interface."
+  }
+ ],
+ "Smart Connector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Apple Smart Connector is a proprietary magnetic connector."
+  }
+ ],
+ "Sony Ericsson Fast Port": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Fast Port is a proprietary phone connector."
+  }
+ ],
+ "Sun DIN-8": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Sun keyboard DIN-8 connector is real."
   }
  ],
  "TDIF": [
@@ -405,6 +1352,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:16 UTC",
    "why": "Triax is a real connector type (triaxial connector) used in broadcast video."
+  },
+  {
+   "first_why": "Triax is a cable/connector type; connector naming unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Triax connector is a real named coaxial connector, like BNC."
   }
  ],
  "Triaxial": [
@@ -439,6 +1396,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:16 UTC",
    "why": "Twinax connectors and ports on IBM midrange terminals are a real named connector."
+  },
+  {
+   "first_why": "Twinax is a cable type with connectors; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Twinax connectors and ports on IBM midrange terminals are a real named connector."
   }
  ],
  "Unified Display Interface": [
@@ -451,6 +1418,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:39 UTC",
    "why": "Display interface with its own defined connector; filed under digital display connectors."
+  }
+ ],
+ "Universal Power Adapter for Mobile Devices": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Standard title, not a typeable connector name."
   }
  ],
  "VIVO": [
@@ -475,6 +1451,17 @@
    "verdict": "alias",
    "when": "2026-12-22 05:16 UTC",
    "why": "Abbreviation of Video-in video-out."
+  },
+  {
+   "first_why": "VIVO is a video-in video-out port capability, not a connector.",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "Video-in video-out",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Abbreviation of Video-in video-out."
   }
  ],
  "Video-in video-out": [
@@ -487,6 +1474,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:39 UTC",
    "why": "Mini-DIN video port on graphics cards; filed under analog video connectors."
+  }
+ ],
+ "Wii Nunchuk connector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Wii Nunchuk expansion connector is a proprietary connector."
   }
  ],
  "X2 transceiver": [
@@ -509,6 +1505,25 @@
    "verdict": "accept",
    "when": "2026-12-22 05:16 UTC",
    "why": "10G pluggable transceiver port form factor on routers and switches."
+  },
+  {
+   "first_why": "X2 is a 10G transceiver module form factor; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "10G pluggable transceiver port form factor on routers and switches."
+  }
+ ],
+ "XTX": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Module form factor, not a connector."
   }
  ],
  "Zoomed Video port": [
@@ -521,6 +1536,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:39 UTC",
    "why": "Video bus inside the PC Card slot, not a connector of its own."
+  }
+ ],
+ "link": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:51 UTC",
+   "why": "Fragment, not a connector name."
   }
  ]
 }

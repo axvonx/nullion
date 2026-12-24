@@ -1,0 +1,474 @@
+{
+ "cid": "memory-allocator",
+ "model": "claude-opus-5-5",
+ "run": "fresh",
+ "gaps": [
+  {
+   "kind": "research and modern high-performance allocators",
+   "why": "The trees only contain allocators these projects vendor or ship, so the academic and benchmarked allocators outside them are missed.",
+   "answers": [
+    {
+     "name": "Mesh",
+     "aliases": [
+      "mesh allocator",
+      "libmesh"
+     ]
+    },
+    {
+     "name": "nedmalloc",
+     "aliases": []
+    },
+    {
+     "name": "ltalloc",
+     "aliases": []
+    },
+    {
+     "name": "TBB scalable allocator",
+     "aliases": [
+      "tbbmalloc",
+      "TBB malloc",
+      "scalable_malloc"
+     ]
+    },
+    {
+     "name": "SuperMalloc",
+     "aliases": [
+      "supermalloc"
+     ]
+    },
+    {
+     "name": "Streamflow",
+     "aliases": []
+    },
+    {
+     "name": "LRMalloc",
+     "aliases": [
+      "lrmalloc"
+     ]
+    },
+    {
+     "name": "lockless allocator",
+     "aliases": [
+      "Lockless malloc"
+     ]
+    },
+    {
+     "name": "ptmalloc3",
+     "aliases": []
+    },
+    {
+     "name": "Hoard",
+     "aliases": [
+      "hoard allocator"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "daanx/mimalloc-bench",
+     "path": "build-bench-env.sh",
+     "why": "builds every benchmarked allocator by name"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/C_dynamic_memory_allocation",
+     "path": "",
+     "why": "implementations section"
+    }
+   ]
+  },
+  {
+   "kind": "allocators inside applications and language runtimes",
+   "why": "The plan's trees skip postgres, cpython, browsers and other application codebases that each carry their own named C allocator.",
+   "answers": [
+    {
+     "name": "pymalloc",
+     "aliases": [
+      "obmalloc",
+      "Python object allocator"
+     ]
+    },
+    {
+     "name": "AllocSet",
+     "aliases": [
+      "PostgreSQL AllocSetContext",
+      "aset.c"
+     ]
+    },
+    {
+     "name": "PostgreSQL generation context",
+     "aliases": [
+      "GenerationContext"
+     ]
+    },
+    {
+     "name": "talloc",
+     "aliases": [
+      "Samba talloc"
+     ]
+    },
+    {
+     "name": "PartitionAlloc",
+     "aliases": [
+      "Chromium PartitionAlloc"
+     ]
+    },
+    {
+     "name": "mozjemalloc",
+     "aliases": [
+      "Firefox jemalloc"
+     ]
+    },
+    {
+     "name": "bmalloc",
+     "aliases": [
+      "WebKit bmalloc"
+     ]
+    },
+    {
+     "name": "libpas",
+     "aliases": []
+    },
+    {
+     "name": "Zend Memory Manager",
+     "aliases": [
+      "Zend MM",
+      "PHP Zend allocator"
+     ]
+    },
+    {
+     "name": "GSlice",
+     "aliases": [
+      "g_slice",
+      "GLib slice allocator"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/postgres",
+     "path": "src/backend/utils/mmgr",
+     "why": "aset.c, slab.c, generation.c, bump.c"
+    },
+    {
+     "kind": "local",
+     "ref": "src/cpython",
+     "path": "Objects/obmalloc.c",
+     "why": "pymalloc"
+    },
+    {
+     "kind": "github",
+     "ref": "WebKit/WebKit",
+     "path": "Source/bmalloc",
+     "why": "bmalloc and libpas"
+    }
+   ]
+  },
+  {
+   "kind": "embedded and RTOS heaps",
+   "why": "None of the trees is an RTOS or microcontroller codebase, so small-target heaps never appear.",
+   "answers": [
+    {
+     "name": "umm_malloc",
+     "aliases": []
+    },
+    {
+     "name": "o1heap",
+     "aliases": []
+    },
+    {
+     "name": "FreeRTOS heap_5",
+     "aliases": [
+      "heap_5"
+     ]
+    },
+    {
+     "name": "FreeRTOS heap_2",
+     "aliases": [
+      "heap_2"
+     ]
+    },
+    {
+     "name": "FreeRTOS heap_1",
+     "aliases": [
+      "heap_1"
+     ]
+    },
+    {
+     "name": "Zephyr sys_heap",
+     "aliases": [
+      "sys_heap"
+     ]
+    },
+    {
+     "name": "RT-Thread memheap",
+     "aliases": [
+      "memheap"
+     ]
+    },
+    {
+     "name": "ThreadX byte pool",
+     "aliases": [
+      "tx_byte_pool"
+     ]
+    },
+    {
+     "name": "picolibc malloc",
+     "aliases": []
+    },
+    {
+     "name": "lwIP mem pools",
+     "aliases": [
+      "memp"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "FreeRTOS/FreeRTOS-Kernel",
+     "path": "portable/MemMang",
+     "why": "heap_1 to heap_5"
+    },
+    {
+     "kind": "github",
+     "ref": "zephyrproject-rtos/zephyr",
+     "path": "lib/heap",
+     "why": "sys_heap"
+    },
+    {
+     "kind": "github",
+     "ref": "pavel-kirienko/o1heap",
+     "path": "README.md",
+     "why": "compares embedded allocators"
+    }
+   ]
+  },
+  {
+   "kind": "other-OS system allocators (Solaris, BSD, Windows, macOS)",
+   "why": "The trees are Linux and FreeBSD, so the system mallocs of Solaris, OpenBSD, Windows and Darwin are absent.",
+   "answers": [
+    {
+     "name": "libumem",
+     "aliases": [
+      "umem"
+     ]
+    },
+    {
+     "name": "vmem",
+     "aliases": [
+      "Solaris vmem",
+      "vmem allocator"
+     ]
+    },
+    {
+     "name": "OpenBSD malloc",
+     "aliases": [
+      "otto malloc",
+      "omalloc"
+     ]
+    },
+    {
+     "name": "phkmalloc",
+     "aliases": [
+      "PHK malloc"
+     ]
+    },
+    {
+     "name": "Low Fragmentation Heap",
+     "aliases": [
+      "LFH"
+     ]
+    },
+    {
+     "name": "Segment Heap",
+     "aliases": [
+      "Windows segment heap"
+     ]
+    },
+    {
+     "name": "magazine malloc",
+     "aliases": [
+      "magazine_malloc",
+      "Darwin szone"
+     ]
+    },
+    {
+     "name": "nanomalloc",
+     "aliases": [
+      "nano malloc",
+      "nano zone"
+     ]
+    },
+    {
+     "name": "UMA",
+     "aliases": [
+      "Universal Memory Allocator",
+      "FreeBSD UMA"
+     ]
+    },
+    {
+     "name": "Kingsley malloc",
+     "aliases": [
+      "BSD caching malloc"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/illumos-gate",
+     "path": "usr/src/lib/libumem",
+     "why": "libumem and vmem"
+    },
+    {
+     "kind": "github",
+     "ref": "apple-oss-distributions/libmalloc",
+     "path": "src",
+     "why": "magazine and nano zones"
+    },
+    {
+     "kind": "github",
+     "ref": "openbsd/src",
+     "path": "lib/libc/stdlib/malloc.c",
+     "why": "OpenBSD malloc"
+    }
+   ]
+  },
+  {
+   "kind": "hardened and research security allocators",
+   "why": "Security-focused allocators from papers and mobile OSes live outside the plan's trees.",
+   "answers": [
+    {
+     "name": "DieHard",
+     "aliases": []
+    },
+    {
+     "name": "IsoAlloc",
+     "aliases": [
+      "isoalloc"
+     ]
+    },
+    {
+     "name": "FreeGuard",
+     "aliases": []
+    },
+    {
+     "name": "Guarder",
+     "aliases": []
+    },
+    {
+     "name": "SlimGuard",
+     "aliases": []
+    },
+    {
+     "name": "Cling",
+     "aliases": []
+    },
+    {
+     "name": "kalloc_type",
+     "aliases": [
+      "XNU kalloc_type"
+     ]
+    },
+    {
+     "name": "zalloc",
+     "aliases": [
+      "XNU zone allocator"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "daanx/mimalloc-bench",
+     "path": "build-bench-env.sh",
+     "why": "includes secure allocators"
+    },
+    {
+     "kind": "local",
+     "ref": "src/xnu",
+     "path": "osfmk/kern",
+     "why": "zalloc.c, kalloc.c"
+    }
+   ]
+  },
+  {
+   "kind": "lesser-known fit and buddy algorithms",
+   "why": "Code trees name the algorithms they implement, not the textbook strategy variants.",
+   "answers": [
+    {
+     "name": "worst-fit",
+     "aliases": [
+      "worst fit"
+     ]
+    },
+    {
+     "name": "quick-fit",
+     "aliases": [
+      "quick fit"
+     ]
+    },
+    {
+     "name": "Fibonacci buddy system",
+     "aliases": [
+      "Fibonacci buddy"
+     ]
+    },
+    {
+     "name": "weighted buddy system",
+     "aliases": [
+      "weighted buddy"
+     ]
+    },
+    {
+     "name": "binary buddy system",
+     "aliases": [
+      "binary buddy"
+     ]
+    },
+    {
+     "name": "half-fit",
+     "aliases": [
+      "Half-Fit"
+     ]
+    },
+    {
+     "name": "bump allocator",
+     "aliases": [
+      "bump pointer allocator",
+      "linear allocator"
+     ]
+    },
+    {
+     "name": "stack allocator",
+     "aliases": [
+      "LIFO allocator"
+     ]
+    },
+    {
+     "name": "slab allocation",
+     "aliases": [
+      "slab allocator"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Memory management algorithms",
+     "path": "",
+     "why": "lists allocation algorithms"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "buddy and fit entries"
+    }
+   ]
+  }
+ ]
+}

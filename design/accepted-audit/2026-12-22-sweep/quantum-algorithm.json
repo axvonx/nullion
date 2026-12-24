@@ -1,0 +1,25 @@
+{
+ "since": "dfcdb507",
+ "new": 40,
+ "flags": [
+  {
+   "name": "MNRS quantum walk search",
+   "v": "same",
+   "why": "Same Magniez–Nayak–Roland–Santha quantum walk search framework",
+   "of": "MNRS quantum walk framework"
+  },
+  {
+   "name": "Quantum Krylov subspace diagonalization",
+   "v": "same",
+   "why": "Krylov quantum diagonalization is quantum Krylov subspace diagonalization",
+   "of": "Krylov quantum diagonalization"
+  },
+  {
+   "name": "Quantum recommendation systems algorithm",
+   "v": "same",
+   "why": "The quantum recommendation systems algorithm is Kerenidis–Prakash's",
+   "of": "Kerenidis–Prakash recommendation algorithm"
+  }
+ ],
+ "applied": true
+}

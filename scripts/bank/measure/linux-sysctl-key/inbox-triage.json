@@ -1,4 +1,67 @@
 {
+ "abi.cp15_barrier": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real arm64 abi sysctl for CP15 barrier emulation."
+  }
+ ],
+ "abi.riscv_v_default_allow": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real RISC-V vector sysctl, documented in riscv/vector docs."
+  }
+ ],
+ "abi.setend": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real arm64 legacy instruction emulation sysctl."
+  }
+ ],
+ "abi.sme_default_vector_length": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real arm64 SME default vector length sysctl."
+  }
+ ],
+ "abi.sve_default_vector_length": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real arm64 SVE default vector length sysctl."
+  }
+ ],
+ "abi.swp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real arm64 SWP emulation sysctl."
+  }
+ ],
+ "abi.tagged_addr_disabled": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real arm64 tagged address ABI sysctl."
+  }
+ ],
  "debug.kprobes-optimization": [
   {
    "outcome": "accepted",
@@ -26,6 +89,24 @@
    "why": "Real dev.cdrom sysctl."
   }
  ],
+ "dev.cdrom.check_media": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real cdrom sysctl documented in cdrom docs."
+  }
+ ],
+ "dev.cdrom.info": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real dev.cdrom sysctl exposing drive info."
+  }
+ ],
  "dev.hpet.max-user-freq": [
   {
    "outcome": "accepted",
@@ -35,6 +116,24 @@
    "why": "Real HPET sysctl, documented in admin-guide."
   }
  ],
+ "dev.i915.oa_max_sample_rate": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real i915 perf sysctl."
+  }
+ ],
+ "dev.i915.perf_stream_paranoid": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real i915 perf paranoia sysctl."
+  }
+ ],
  "dev.scsi.logging_level": [
   {
    "outcome": "accepted",
@@ -42,6 +141,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:37 UTC",
    "why": "Real SCSI sysctl under /proc/sys/dev/scsi."
+  }
+ ],
+ "dev.tty.legacy_tiocsti": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real tty sysctl added in Linux 6.2."
   }
  ],
  "entropy_avail": [
@@ -66,6 +174,35 @@
    "verdict": "alias",
    "when": "2026-12-22 05:37 UTC",
    "why": "Docs list this leaf name for the kernel.random.entropy_avail key; it is unambiguous."
+  },
+  {
+   "first_why": "Real as kernel.random.entropy_avail, but bare name is a fragment; owner decides on prefix.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "kernel.random.entropy_avail",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Docs list this leaf name for the kernel.random.entropy_avail key; it is unambiguous."
+  }
+ ],
+ "fs.aio-nr": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real fs AIO sysctl documented in fs.rst."
+  }
+ ],
+ "fs.dir-notify-enable": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real fs dnotify sysctl."
   }
  ],
  "fs.file-nr": [
@@ -77,6 +214,15 @@
    "why": "Real read-only fs key, documented."
   }
  ],
+ "fs.fuse.max_pages_limit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real FUSE sysctl in fs table."
+  }
+ ],
  "fs.inotify.max_user_instances": [
   {
    "outcome": "accepted",
@@ -86,6 +232,24 @@
    "why": "Real inotify limit, documented."
   }
  ],
+ "fs.lease-break-time": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real fs lease sysctl documented in fs.rst."
+  }
+ ],
+ "fs.leases-enable": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real fs lease sysctl documented in fs.rst."
+  }
+ ],
  "fs.mqueue.msg_max": [
   {
    "outcome": "accepted",
@@ -93,6 +257,150 @@
    "verdict": "accept",
    "when": "2026-12-22 05:37 UTC",
    "why": "Real mqueue limit, documented."
+  }
+ ],
+ "fs.mqueue.msgsize_max": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real mqueue sysctl documented in fs.rst."
+  }
+ ],
+ "fs.mqueue.queues_max": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real mqueue sysctl documented in fs.rst."
+  }
+ ],
+ "fs.nfs.nlm_grace_period": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real lockd sysctl under fs.nfs."
+  }
+ ],
+ "fs.nfs.nlm_tcpport": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real lockd sysctl under fs.nfs."
+  }
+ ],
+ "fs.overflowuid": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real fs sysctl documented in fs.rst."
+  }
+ ],
+ "fs.xfs.error_level": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real XFS sysctl documented in xfs admin docs."
+  }
+ ],
+ "fs.xfs.inherit_noatime": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real XFS sysctl documented in xfs docs."
+  }
+ ],
+ "fs.xfs.panic_mask": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real XFS sysctl documented in xfs docs."
+  }
+ ],
+ "fs.xfs.rotorstep": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real XFS sysctl documented in xfs docs."
+  }
+ ],
+ "fs.xfs.xfssyncd_centisecs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real XFS sysctl documented in xfs docs."
+  }
+ ],
+ "kernel.keys.gc_delay": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real keyring sysctl documented in keys docs."
+  }
+ ],
+ "kernel.keys.maxkeys": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real keyring quota sysctl documented in keys docs."
+  }
+ ],
+ "kernel.keys.root_maxbytes": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real keyring quota sysctl documented in keys docs."
+  }
+ ],
+ "kernel.random.boot_id": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real kernel.random read-only key."
+  }
+ ],
+ "kernel.random.entropy_avail": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real kernel.random key documented in sysctl kernel docs."
+  }
+ ],
+ "kernel.random.uuid": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real kernel.random key documented in sysctl kernel docs."
   }
  ],
  "kernel.sched_autogroup_enabled": [
@@ -114,6 +422,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:37 UTC",
    "why": "Real kernel key; unsure whether current kernels still define it after EEVDF"
+  },
+  {
+   "first_why": "Removed from sysctl in recent kernels (EEVDF); may no longer exist.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real kernel key; unsure whether current kernels still define it after EEVDF"
   }
  ],
  "kernel.sched_rt_runtime_us": [
@@ -123,6 +441,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:37 UTC",
    "why": "Real, documented RT scheduling sysctl."
+  }
+ ],
+ "kernel.seccomp.actions_avail": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real seccomp sysctl documented in seccomp docs."
+  }
+ ],
+ "kernel.seccomp.actions_logged": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real seccomp sysctl documented in seccomp docs."
   }
  ],
  "max_rcu_stall_to_panic": [
@@ -152,6 +488,33 @@
    "why": "vm.movable_gigantic_pages, documented in vm.html."
   }
  ],
+ "net.bridge.bridge-nf-call-ip6tables": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real bridge netfilter sysctl, widely documented."
+  }
+ ],
+ "net.bridge.bridge-nf-call-iptables": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real bridge netfilter sysctl, widely documented."
+  }
+ ],
+ "net.core.bpf_jit_harden": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real net.core sysctl documented in net sysctl docs."
+  }
+ ],
  "net.core.busy_poll": [
   {
    "outcome": "accepted",
@@ -159,6 +522,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:37 UTC",
    "why": "Real net.core key, documented."
+  }
+ ],
+ "net.core.busy_read": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real net.core sysctl documented in net sysctl docs."
+  }
+ ],
+ "net.core.dev_weight": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real net.core sysctl documented in net sysctl docs."
   }
  ],
  "net.core.netdev_budget": [
@@ -179,6 +560,15 @@
    "why": "Real net.core key."
   }
  ],
+ "net.core.rps_sock_flow_entries": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real net.core RFS sysctl."
+  }
+ ],
  "net.core.wmem_default": [
   {
    "outcome": "accepted",
@@ -186,6 +576,78 @@
    "verdict": "accept",
    "when": "2026-12-22 05:37 UTC",
    "why": "Real net.core key."
+  }
+ ],
+ "net.ipv4.conf.all.accept_source_route": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real, documented ip-sysctl key."
+  }
+ ],
+ "net.ipv4.conf.all.arp_announce": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real, documented ip-sysctl key."
+  }
+ ],
+ "net.ipv4.conf.all.arp_ignore": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real, documented ip-sysctl key."
+  }
+ ],
+ "net.ipv4.conf.all.log_martians": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real, documented ip-sysctl key."
+  }
+ ],
+ "net.ipv4.conf.all.proxy_arp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real, documented ip-sysctl key."
+  }
+ ],
+ "net.ipv4.conf.all.route_localnet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real, documented ip-sysctl key."
+  }
+ ],
+ "net.ipv4.conf.all.rp_filter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real, documented ip-sysctl key."
+  }
+ ],
+ "net.ipv4.conf.all.send_redirects": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real, documented ip-sysctl key."
   }
  ],
  "net.ipv4.icmp_echo_ignore_broadcasts": [
@@ -213,6 +675,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:37 UTC",
    "why": "Real, documented ipv4 key."
+  }
+ ],
+ "net.ipv4.neigh.default.base_reachable_time_ms": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real neigh default key, documented."
+  }
+ ],
+ "net.ipv4.neigh.default.gc_thresh1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real neigh default key, documented."
   }
  ],
  "net.ipv4.tcp_congestion_control": [
@@ -287,6 +767,15 @@
    "why": "Real, documented ipv4 key."
   }
  ],
+ "net.ipv4.tcp_window_scaling": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real, documented TCP key."
+  }
+ ],
  "net.ipv4.tcp_wmem": [
   {
    "outcome": "accepted",
@@ -294,6 +783,312 @@
    "verdict": "accept",
    "when": "2026-12-22 05:37 UTC",
    "why": "Real, documented ipv4 key."
+  }
+ ],
+ "net.ipv6.anycast_src_echo_reply": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real, documented IPv6 key."
+  }
+ ],
+ "net.ipv6.auto_flowlabels": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real, documented IPv6 key."
+  }
+ ],
+ "net.ipv6.bindv6only": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real, documented IPv6 key."
+  }
+ ],
+ "net.ipv6.conf.all.accept_ra": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real, documented IPv6 conf key."
+  }
+ ],
+ "net.ipv6.conf.all.disable_ipv6": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real, documented IPv6 conf key."
+  }
+ ],
+ "net.ipv6.conf.all.forwarding": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real, documented IPv6 conf key."
+  }
+ ],
+ "net.ipv6.conf.all.use_tempaddr": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real, documented IPv6 conf key."
+  }
+ ],
+ "net.ipv6.fib_multipath_hash_policy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real, documented IPv6 key."
+  }
+ ],
+ "net.ipv6.flowlabel_consistency": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real, documented IPv6 key."
+  }
+ ],
+ "net.ipv6.icmp.ratelimit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real, documented IPv6 icmp key."
+  }
+ ],
+ "net.ipv6.idgen_retries": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real, documented IPv6 key."
+  }
+ ],
+ "net.ipv6.ip_nonlocal_bind": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real, documented IPv6 key."
+  }
+ ],
+ "net.ipv6.route.gc_thresh": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real, documented IPv6 route key."
+  }
+ ],
+ "net.ipv6.seg6_flowlabel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real, documented IPv6 SRv6 key."
+  }
+ ],
+ "net.mpls.platform_labels": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real MPLS sysctl, documented."
+  }
+ ],
+ "net.mptcp.add_addr_timeout": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real MPTCP sysctl, documented."
+  }
+ ],
+ "net.mptcp.checksum_enabled": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real MPTCP sysctl, documented."
+  }
+ ],
+ "net.mptcp.enabled": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real MPTCP sysctl, documented."
+  }
+ ],
+ "net.mptcp.scheduler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real MPTCP sysctl, documented."
+  }
+ ],
+ "net.netfilter.nf_conntrack_acct": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real conntrack sysctl, documented."
+  }
+ ],
+ "net.netfilter.nf_conntrack_checksum": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real conntrack sysctl, documented."
+  }
+ ],
+ "net.netfilter.nf_conntrack_count": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real conntrack sysctl (read-only count), documented."
+  }
+ ],
+ "net.netfilter.nf_conntrack_events": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real conntrack sysctl, documented."
+  }
+ ],
+ "net.netfilter.nf_conntrack_helper": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real conntrack sysctl, documented."
+  }
+ ],
+ "net.netfilter.nf_conntrack_log_invalid": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real conntrack sysctl, documented."
+  }
+ ],
+ "net.netfilter.nf_conntrack_tcp_be_liberal": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real conntrack sysctl, documented."
+  }
+ ],
+ "net.netfilter.nf_conntrack_tcp_loose": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real conntrack sysctl, documented."
+  }
+ ],
+ "net.netfilter.nf_conntrack_tcp_timeout_established": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real conntrack sysctl, documented."
+  }
+ ],
+ "net.netfilter.nf_conntrack_timestamp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real netfilter conntrack sysctl, documented in nf_conntrack-sysctl.rst."
+  }
+ ],
+ "net.sctp.addip_enable": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real SCTP sysctl addip_enable, documented in ip-sysctl.rst."
+  }
+ ],
+ "net.sctp.auth_enable": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real SCTP sysctl auth_enable, documented in ip-sysctl.rst."
+  }
+ ],
+ "net.sctp.hb_interval": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real SCTP sysctl hb_interval, documented in ip-sysctl.rst."
+  }
+ ],
+ "net.sctp.rto_initial": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real SCTP sysctl rto_initial, documented in ip-sysctl.rst."
+  }
+ ],
+ "net.unix.max_dgram_qlen": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real AF_UNIX sysctl max_dgram_qlen, documented in kernel docs."
   }
  ],
  "nmi_wd_lpm_factor": [
@@ -335,6 +1130,17 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-22 05:37 UTC",
+   "why": "Docs list this leaf name for the kernel.random.poolsize key; it is unambiguous."
+  },
+  {
+   "first_why": "Real as kernel.random.poolsize, but bare name is a fragment; owner decides on prefix.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "kernel.random.poolsize",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 19:12 UTC",
    "why": "Docs list this leaf name for the kernel.random.poolsize key; it is unambiguous."
   }
  ],
@@ -410,6 +1216,24 @@
    "why": "kernel.shm_rmid_forced, documented sysctl."
   }
  ],
+ "sunrpc.rpc_debug": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real sunrpc debug sysctl under /proc/sys/sunrpc; widely referenced."
+  }
+ ],
+ "sunrpc.tcp_slot_table_entries": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "Real sunrpc sysctl for TCP slot table, widely documented."
+  }
+ ],
  "unaligned-trap": [
   {
    "outcome": "accepted",
@@ -462,6 +1286,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:37 UTC",
    "why": "Real user namespace limit key."
+  }
+ ],
+ "vm.cmm_pages": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "s390 cmm sysctl vm.cmm_pages exists in kernel s390 driver."
+  }
+ ],
+ "vm.cmm_timeout": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:12 UTC",
+   "why": "s390 cmm sysctl vm.cmm_timeout exists in kernel s390 driver."
   }
  ],
  "vm.laptop_mode": [

@@ -21,6 +21,24 @@
    "why": "AHA-Fuzz is a named research fuzzer listed on awesome-fuzzing."
   }
  ],
+ "APIFuzzer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "APIFuzzer is a real Python REST API fuzzer."
+  }
+ ],
+ "AxMan": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "AxMan is HD Moore's ActiveX fuzzer."
+  }
+ ],
  "BFF": [
   {
    "outcome": "accepted",
@@ -44,6 +62,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:27 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 02:06 UTC",
+   "why": ""
   }
  ],
  "BFuzz": [
@@ -65,6 +90,60 @@
    "verdict": "accept",
    "when": "2026-12-18 01:54 UTC",
    "why": "Endava's CATS is a REST API fuzzer; fuzzing is its core purpose."
+  }
+ ],
+ "CLsmith": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "CLsmith is a Csmith extension that generates random OpenCL programs."
+  }
+ ],
+ "COMRaider": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "COMRaider is iDefense's ActiveX/COM fuzzer."
+  }
+ ],
+ "ConFuzzius": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "ConFuzzius is a smart contract fuzzer."
+  }
+ ],
+ "ContractFuzzer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "ContractFuzzer is a smart contract fuzzer."
+  }
+ ],
+ "Crowbar": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "Crowbar is a real OCaml fuzzing library."
+  }
+ ],
+ "DIE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "DIE is a JavaScript engine fuzzer from research."
   }
  ],
  "DR.FUZZ": [
@@ -90,6 +169,25 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:27 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 02:06 UTC",
+   "why": ""
+  }
+ ],
+ "EvoMaster": [
+  {
+   "first_why": "EvoMaster is an evolutionary test generator that is sometimes called a fuzzer.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "Self-described as test generation, also known as fuzzing, for REST/web APIs."
   }
  ],
  "FExM": [
@@ -120,6 +218,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:54 UTC",
    "why": "A GitHub research group name, not a fuzzer."
+  }
+ ],
+ "Fuzz4All": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "Fuzz4All is an LLM-based universal fuzzer."
   }
  ],
  "FuzzNG": [
@@ -163,6 +270,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:27 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 02:06 UTC",
+   "why": ""
   }
  ],
  "Fuzzolic (AFL++, fuzzy)": [
@@ -179,6 +293,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:27 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 02:06 UTC",
+   "why": ""
   }
  ],
  "GDBFuzz": [
@@ -190,6 +311,15 @@
    "why": "GDBFuzz is a real embedded fuzzer using GDB hardware breakpoints."
   }
  ],
+ "GraphicsFuzz": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "GraphicsFuzz is a shader compiler fuzzer."
+  }
+ ],
  "HALucinator": [
   {
    "outcome": "accepted",
@@ -197,6 +327,117 @@
    "verdict": "accept",
    "when": "2026-12-22 05:27 UTC",
    "why": "HALucinator is a real firmware rehosting tool used for fuzzing embedded firmware."
+  }
+ ],
+ "HEALER": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "HEALER is a Linux kernel fuzzer using relation learning."
+  }
+ ],
+ "HFL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "HFL is a hybrid kernel fuzzer."
+  }
+ ],
+ "Harvey": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "Harvey is a greybox fuzzer for smart contracts."
+  }
+ ],
+ "HyperCube": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "HyperCube is a hypervisor fuzzer."
+  }
+ ],
+ "ILF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "ILF is an imitation-learning smart contract fuzzer."
+  }
+ ],
+ "IOCTL Fuzzer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "IOCTL Fuzzer is a Windows driver fuzzer."
+  }
+ ],
+ "ISIC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "ISIC is an IP stack fuzzing tool."
+  }
+ ],
+ "IoTFuzzer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "IoTFuzzer is a research fuzzer for IoT devices."
+  }
+ ],
+ "ItyFuzz": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "ItyFuzz is a smart contract fuzzer."
+  }
+ ],
+ "Jazzer.js": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "Jazzer.js is the coverage-guided fuzzer for Node.js."
+  }
+ ],
+ "Mayhem": [
+  {
+   "first_why": "Mayhem is a commercial platform combining fuzzing and symbolic execution.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "ForAllSecure's Mayhem is marketed as a fuzz testing tool; CGC winner."
+  }
+ ],
+ "Medusa": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "Medusa is Trail of Bits' smart contract fuzzer."
   }
  ],
  "Montage": [
@@ -217,6 +458,24 @@
    "why": "MoonShine is a real syzkaller seed-distillation tool for kernel fuzzing."
   }
  ],
+ "PHP-Fuzzer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "PHP-Fuzzer is a coverage-guided fuzzer for PHP."
+  }
+ ],
+ "ProcessorFuzz": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "ProcessorFuzz is a CPU fuzzer."
+  }
+ ],
  "QSYM": [
   {
    "outcome": "rejected",
@@ -224,6 +483,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:54 UTC",
    "why": "QSYM is a concolic execution engine hybrid; scope excludes symbolic/concolic engines."
+  }
+ ],
+ "RFUZZ": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "RFUZZ is a coverage-directed hardware fuzzer."
   }
  ],
  "RGFuzz": [
@@ -247,6 +515,45 @@
    "why": "Named fuzzer on a curated list; the novel article is a namesake."
   }
  ],
+ "Revizor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "Revizor is a CPU microarchitectural fuzzer."
+  }
+ ],
+ "RustSmith": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "RustSmith is a Rust compiler fuzzer."
+  }
+ ],
+ "SQLancer": [
+  {
+   "first_why": "SQLancer is a DBMS logic bug tester, only borderline a fuzzer.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "Generates random databases and queries to find DBMS bugs; its core purpose."
+  }
+ ],
+ "Sharefuzz": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "Sharefuzz is Dave Aitel's library and environment fuzzer."
+  }
+ ],
  "Shellphish Fuzzer": [
   {
    "first_why": "Shellphish Fuzzer is a team's AFL-based tool; its name is generic.",
@@ -259,6 +566,24 @@
    "why": "Shellphish's AFL-wrapping fuzzer from Mechanical Phish, a named project."
   }
  ],
+ "SiliFuzz": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "SiliFuzz is Google's CPU fuzzer."
+  }
+ ],
+ "Smartian": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "Smartian is a smart contract fuzzer."
+  }
+ ],
  "Snowboard": [
   {
    "outcome": "accepted",
@@ -266,6 +591,33 @@
    "verdict": "accept",
    "when": "2026-12-22 05:27 UTC",
    "why": "Snowboard is a real kernel concurrency fuzzer (SOSP 2021)."
+  }
+ ],
+ "TheHuzz": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "TheHuzz is a processor fuzzer."
+  }
+ ],
+ "TnT-Fuzzer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "TnT-Fuzzer is an OpenAPI/Swagger fuzzer."
+  }
+ ],
+ "Verismith": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "Verismith is a Verilog synthesis tool fuzzer."
   }
  ],
  "WebGL Fuzzer": [
@@ -309,6 +661,45 @@
    "why": "Groce's published AFL-based compiler fuzzer with its own name."
   }
  ],
+ "afl.rs": [
+  {
+   "first_why": "afl.rs is a Rust front end to AFL; alias or separate is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "Named Rust AFL front end (cargo-afl), comparable to cargo-fuzz's standing."
+  }
+ ],
+ "beSTORM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "beSTORM is a commercial black-box fuzzer."
+  }
+ ],
+ "crashme": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "crashme is a classic random-instruction stress fuzzer."
+  }
+ ],
+ "cross_fuzz": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "cross_fuzz is Michal Zalewski's DOM fuzzer."
+  }
+ ],
  "libafl_libfuzzer": [
   {
    "outcome": "left: the precision guard flagged it (A libFuzzer-compatible drop-in front end built on LibAFL, listed as a FuzzBench directory name; it is a directory/variant name of LibAFL/libFuzzer, not a distinct entry.)",
@@ -329,6 +720,15 @@
    "why": "LibAFL's libFuzzer-compatible front end, a LibAFL variant rather than separate fuzzer."
   }
  ],
+ "mangleme": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "mangleme is Zalewski's HTML fuzzer."
+  }
+ ],
  "pythia_effect_bb": [
   {
    "first_why": "Pythia variant in FuzzBench; a configuration, possibly alias of Pythia.",
@@ -340,6 +740,54 @@
    "verdict": "alias",
    "when": "2026-12-18 01:54 UTC",
    "why": "FuzzBench configuration variant of the Pythia fuzzer."
+  }
+ ],
+ "python-afl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "python-afl is a real AFL-based fuzzer for Python programs."
+  }
+ ],
+ "ref_fuzz": [
+  {
+   "first_why": "Can't confirm a real fuzzer called ref_fuzz; no source.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "No source; cannot confirm a fuzzer by this name exists."
+  }
+ ],
+ "spirv-fuzz": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "spirv-fuzz is a real SPIR-V fuzzer in SPIRV-Tools and the GraphicsFuzz lineage."
+  }
+ ],
+ "wasm-smith": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "wasm-smith is a Bytecode Alliance generator of random Wasm modules for fuzzing, like Csmith."
+  }
+ ],
+ "wtf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "wtf (what the fuzz) is 0vercl0k's real snapshot-based fuzzer."
   }
  ]
 }

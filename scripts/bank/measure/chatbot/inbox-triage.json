@@ -16,6 +16,28 @@
    "verdict": "accept",
    "when": "2026-12-22 05:13 UTC",
    "why": "Google's named conversational AI chat mode in Search, multi-turn dialogue product"
+  },
+  {
+   "first_why": "Google Search conversational feature; product-name status uncertain, not clearly a named assistant",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Google's named conversational AI chat mode in Search, multi-turn dialogue product"
+  }
+ ],
+ "Aider": [
+  {
+   "first_why": "Terminal AI pair-programming tool; conversational coding assistant, borderline.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Aider is a chat-based terminal AI pair-programming assistant"
   }
  ],
  "Alexaphone": [
@@ -25,6 +47,65 @@
    "verdict": "reject",
    "when": "2026-12-18 01:38 UTC",
    "why": "Not a known assistant; likely a wiki-page oddity"
+  }
+ ],
+ "Anima": [
+  {
+   "first_why": "Anima AI companion app exists, but name ambiguous and obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Anima is a real AI companion chatbot app, like Replika"
+  }
+ ],
+ "Anna": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "IKEA's Anna was a well-known virtual customer service agent."
+  }
+ ],
+ "Aria": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Opera's Aria is a browser AI assistant, conversational."
+  }
+ ],
+ "Ask Anna": [
+  {
+   "of": "Anna",
+   "outcome": "left: alias of 'Anna', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "alias",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Another name for IKEA's Anna."
+  }
+ ],
+ "Ask Jenn": [
+  {
+   "of": "Jenn",
+   "outcome": "left: alias of 'Jenn', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "alias",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Alaska Airlines' Jenn, also called Ask Jenn."
+  }
+ ],
+ "Aura": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Telefónica's Aura is a named voice/chat assistant."
   }
  ],
  "AutoGPT": [
@@ -37,6 +118,45 @@
    "verdict": "reject",
    "when": "2026-12-18 01:38 UTC",
    "why": "Autonomous goal-running agent framework, not a conversational assistant"
+  }
+ ],
+ "AutoTutor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "AutoTutor is a named conversational tutoring dialogue system."
+  }
+ ],
+ "Brother Jerome": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Brother Jerome is a Loebner Prize chatbot entry (Peter Cole and Benji Adams)."
+  }
+ ],
+ "CLOVA X": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Naver's CLOVA X is a chatbot service."
+  }
+ ],
+ "Chip Vivant": [
+  {
+   "first_why": "Chip Vivant is a Kinetic Social chatbot-like persona; unverified.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Chip Vivant is a real chatbot that won the 2012 Loebner Prize"
   }
  ],
  "Claude Code": [
@@ -59,6 +179,28 @@
    "verdict": "accept",
    "when": "2026-12-22 05:13 UTC",
    "why": "Named Anthropic agent product you converse with in natural language"
+  },
+  {
+   "first_why": "Claude Code is an agentic coding tool; conversational but arguably a product of Claude.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Anthropic's conversational coding agent, a distinct product; listed on Wikipedia's chatbot list"
+  }
+ ],
+ "Cline": [
+  {
+   "first_why": "Cline is a coding agent in VS Code; borderline conversational.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Cline (formerly Claude Dev) is a conversational coding agent in VS Code"
   }
  ],
  "Cluely": [
@@ -81,6 +223,34 @@
    "verdict": "accept",
    "when": "2026-12-22 05:13 UTC",
    "why": "Cluely is a named real-time AI assistant product"
+  },
+  {
+   "first_why": "Company name; its product is an AI assistant, ambiguous",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Cluely is a named real-time AI assistant product"
+  }
+ ],
+ "Converse": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Converse is a real Loebner-winning chatbot (David Levy, 1997)."
+  }
+ ],
+ "Cora": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "NatWest's Cora is a named banking virtual assistant."
   }
  ],
  "Devin AI": [
@@ -92,6 +262,51 @@
    "why": "Devin is a named AI software engineer agent you converse with"
   }
  ],
+ "Djingo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Orange's Djingo is a voice assistant and smart speaker."
+  }
+ ],
+ "Do-Much-More": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Do-Much-More is a real Loebner-winning chatbot (Robby Garner's entry, 2001-era)."
+  }
+ ],
+ "Duck.ai": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Duck.ai is DuckDuckGo's AI chat product."
+  }
+ ],
+ "DuerOS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "DuerOS is Baidu's voice assistant."
+  }
+ ],
+ "Einstein Copilot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Einstein Copilot is Salesforce's conversational enterprise assistant."
+  }
+ ],
  "Elbot": [
   {
    "outcome": "accepted",
@@ -101,6 +316,15 @@
    "why": "Elbot is a real chatbot, Loebner Prize 2008 winner"
   }
  ],
+ "Ella": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Ella is a real Loebner Prize chatbot (Kevin Copple's entry)."
+  }
+ ],
  "ElliQ": [
   {
    "outcome": "accepted",
@@ -108,6 +332,24 @@
    "verdict": "accept",
    "when": "2026-12-18 01:38 UTC",
    "why": "ElliQ is a voice companion robot assistant"
+  }
+ ],
+ "Ellie": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Ellie is a virtual human interviewer dialogue agent from USC ICT."
+  }
+ ],
+ "Emma": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Emma is the USCIS virtual assistant."
   }
  ],
  "Eno": [
@@ -126,6 +368,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:13 UTC",
    "why": "Erica is Bank of America's real virtual financial assistant"
+  }
+ ],
+ "Fargo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Fargo is Wells Fargo's virtual assistant."
   }
  ],
  "Fred": [
@@ -168,6 +419,69 @@
    "verdict": "alias",
    "when": "2026-12-22 05:13 UTC",
    "why": "GLM is a model name; product is Z.ai chat, and Z.ai may not be in the category"
+  },
+  {
+   "of": "Z.ai",
+   "outcome": "left: alias of 'Z.ai', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "alias",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Model name; Z.ai chat product, GLM only a model. Unsure whether Z.ai is in category."
+  }
+ ],
+ "Gemini Code Assist": [
+  {
+   "first_why": "Coding assistant with chat; borderline, formerly Duet AI.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Google's chat coding assistant, formerly Duet AI; a named product"
+  }
+ ],
+ "GitHub Copilot": [
+  {
+   "first_why": "Coding assistant with chat; borderline in scope.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Named AI assistant with Copilot Chat; separate from Microsoft Copilot"
+  }
+ ],
+ "GitHub Copilot Chat": [
+  {
+   "of": "GitHub Copilot",
+   "outcome": "left: alias of 'GitHub Copilot', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "alias",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Chat feature of GitHub Copilot."
+  }
+ ],
+ "GitLab Duo Chat": [
+  {
+   "first_why": "Coding chat assistant; borderline scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "GitLab's named conversational AI assistant"
+  }
+ ],
+ "HeX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "HeX is a real Loebner-winning chatbot (Jimmy Lee, 1998)."
   }
  ],
  "Humane AI Pin": [
@@ -202,6 +516,52 @@
    "verdict": "accept",
    "when": "2026-12-22 05:13 UTC",
    "why": "Listed in German Wikipedia's list of chatbots; Internxt's AI chat assistant"
+  },
+  {
+   "first_why": "Obscure; unclear if a conversational assistant",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Listed in German Wikipedia's list of chatbots; Internxt's AI chat assistant"
+  }
+ ],
+ "JUPITER": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "MIT JUPITER is a named spoken weather dialogue system."
+  }
+ ],
+ "Jenn": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Jenn is Alaska Airlines' virtual assistant."
+  }
+ ],
+ "Joule": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "SAP Joule is a named generative AI assistant."
+  }
+ ],
+ "Julie": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Julie is Amtrak's virtual assistant."
   }
  ],
  "Kalliope": [
@@ -211,6 +571,27 @@
    "verdict": "accept",
    "when": "2026-12-18 01:38 UTC",
    "why": "Kalliope is an open-source voice-controlled assistant"
+  }
+ ],
+ "Khoj": [
+  {
+   "first_why": "Khoj is an open-source personal AI assistant; obscure but plausible.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Khoj is a real open-source personal AI chat assistant"
+  }
+ ],
+ "Kindroid": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Kindroid is an AI companion app."
   }
  ],
  "Knowledge Navigator": [
@@ -239,6 +620,27 @@
    "verdict": "accept",
    "when": "2026-12-18 01:38 UTC",
    "why": "Lenovo Smart Assistant is a voice assistant smart speaker"
+  }
+ ],
+ "Leon": [
+  {
+   "first_why": "Leon is an open-source personal assistant; obscure, ambiguous.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Leon is a real open-source voice and text personal assistant"
+  }
+ ],
+ "Mohan Embar": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "reject",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Person's name (author of Loebner winner), not a chatbot name."
   }
  ],
  "Muse": [
@@ -275,6 +677,17 @@
    "verdict": "alias",
    "when": "2026-12-22 05:13 UTC",
    "why": "Variant in Meta's Muse family; listed among chatbots"
+  },
+  {
+   "first_why": "Unclear; possibly a Meta model name, not verified",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Muse",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "alias",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Variant in Meta's Muse family; listed among chatbots"
   }
  ],
  "Musio": [
@@ -287,6 +700,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:38 UTC",
    "why": "Musio is a social robot built for spoken conversation"
+  }
+ ],
+ "Noah Duncan": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "reject",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Person's name, a Loebner winner's author, not a chatbot."
   }
  ],
  "Nomi": [
@@ -330,6 +752,25 @@
    "verdict": "accept",
    "when": "2026-12-22 05:13 UTC",
    "why": "Clinicians ask OpenEvidence questions conversationally; it is an LLM assistant"
+  },
+  {
+   "first_why": "Medical AI Q&A platform; chat-like but borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Clinicians ask OpenEvidence questions conversationally; it is an LLM assistant"
+  }
+ ],
+ "PC Therapist": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "PC Therapist is a real chatbot that won the first Loebner Prize."
   }
  ],
  "Prody Parrot": [
@@ -362,6 +803,15 @@
    "why": "Rhasspy is a voice toolkit/framework, out of scope"
   }
  ],
+ "Richard Churchill and Marie-Claire Jenkins": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "reject",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Two people's names (authors of Jabberwacky-related entry), not a chatbot."
+  }
+ ],
  "Rinna": [
   {
    "outcome": "accepted",
@@ -369,6 +819,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:13 UTC",
    "why": "Rinna is Microsoft Japan's real chatbot"
+  }
+ ],
+ "Robby Garner": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "reject",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Person's name (Loebner winner author), not a chatbot."
+  }
+ ],
+ "Robert Medeksza": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "reject",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Person's name (author of Loebner winner), not a chatbot."
   }
  ],
  "Rose": [
@@ -381,6 +849,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:13 UTC",
    "why": "Bruce Wilcox's chatbot Rose, Loebner Prize winner 2014 and 2015"
+  }
+ ],
+ "Rufus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Amazon's Rufus is a conversational shopping assistant."
   }
  ],
  "Ruuh": [
@@ -399,6 +876,81 @@
    "verdict": "accept",
    "when": "2026-12-18 01:38 UTC",
    "why": "SEPIA is an open-source voice assistant framework/assistant"
+  }
+ ],
+ "SHRDLU": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "SHRDLU is a historic natural-language dialogue program."
+  }
+ ],
+ "SUSI.AI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "SUSI.AI is an open-source personal assistant."
+  }
+ ],
+ "Scott Hutchins": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "reject",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Person's name, not a chatbot."
+  }
+ ],
+ "Slackbot": [
+  {
+   "first_why": "Slackbot is a Slack helper bot, partly scripted; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Slack's built-in conversational bot, now an AI assistant"
+  }
+ ],
+ "Sourcegraph Cody": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Cody is Sourcegraph's AI chat assistant."
+  }
+ ],
+ "SparkDesk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "SparkDesk is iFlytek's Spark chatbot."
+  }
+ ],
+ "Suzette": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Suzette is a Loebner Prize-winning chatbot."
+  }
+ ],
+ "TRAINS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "TRAINS is a conversational planning dialogue system from Rochester."
   }
  ],
  "Talkie": [
@@ -421,6 +973,25 @@
    "verdict": "accept",
    "when": "2026-12-22 05:13 UTC",
    "why": "Talkie is also MiniMax's AI companion chat app"
+  },
+  {
+   "first_why": "Language model name; chat product Talkie also exists, ambiguous",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Talkie is also MiniMax's AI companion chat app"
+  }
+ ],
+ "Tess": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Tess by X2AI is a real mental-health chatbot."
   }
  ],
  "The Digital Village": [
@@ -432,6 +1003,15 @@
    "why": "Website/community, not a chatbot"
   }
  ],
+ "Tim Child": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "reject",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Person's name, not a chatbot."
+  }
+ ],
  "Wysa": [
   {
    "outcome": "accepted",
@@ -439,6 +1019,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:13 UTC",
    "why": "Wysa is a real AI mental health chatbot"
+  }
+ ],
+ "Xiao AI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Xiaomi's Xiao AI is a real voice assistant."
   }
  ],
  "Xiaoi": [
@@ -458,6 +1047,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:13 UTC",
    "why": "Xiao-i Robot, well-known Chinese chatbot on MSN/QQ, commonly called Xiaoi"
+  }
+ ],
+ "Youper": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Youper is a real conversational AI mental-health assistant app."
+  }
+ ],
+ "iFlytek Spark": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "iFlytek Spark is a real LLM chat assistant product (SparkDesk)."
   }
  ]
 }

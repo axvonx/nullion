@@ -38,5 +38,45 @@
   "title": "livepatch",
   "verdict": "own",
   "about": "livepatch Linux kernel live patching"
+ },
+ "AMD SEV": {
+  "title": "amd sev",
+  "verdict": "own",
+  "about": "AMD's SEV confidential VM memory encryption"
+ },
+ "Memory Tagging Extension": {
+  "title": "memory tagging extension",
+  "verdict": "own",
+  "about": "ARM Memory Tagging Extension memory safety feature"
+ },
+ "DECnet": {
+  "title": "decnet",
+  "verdict": "own",
+  "about": "DEC's DECnet networking protocol"
+ },
+ "Intel SGX": {
+  "title": "intel sgx",
+  "verdict": "own",
+  "about": "Intel SGX secure enclaves"
+ },
+ "Intel TDX": {
+  "title": "intel tdx",
+  "verdict": "own",
+  "about": "Intel TDX confidential computing technology"
+ },
+ "dm-verity": {
+  "title": "dm-verity",
+  "verdict": "own",
+  "about": "Linux dm-verity block device integrity verification"
+ },
+ "CONFIG_SCHED_CLASS_EXT": {
+  "title": "sched_ext",
+  "verdict": "own",
+  "about": "Linux sched_ext extensible BPF scheduler"
+ },
+ "nubus": {
+  "title": "nubus",
+  "verdict": "own",
+  "about": "Apple Macintosh NuBus expansion bus"
  }
 }

@@ -1178,5 +1178,711 @@
    "wild pointers",
    null
   ]
+ ],
+ "Poison message": [
+  [
+   "poison message",
+   null
+  ],
+  [
+   "poison pill",
+   "queue"
+  ],
+  [
+   "poison messages",
+   null
+  ]
+ ],
+ "Reference count leak": [
+  [
+   "reference count leak",
+   null
+  ],
+  [
+   "refcount leak",
+   null
+  ],
+  [
+   "refcount",
+   "leak"
+  ]
+ ],
+ "Runtime error": [
+  [
+   "runtime error",
+   "program"
+  ],
+  [
+   "runtime errors",
+   "program"
+  ]
+ ],
+ "Misaligned access": [
+  [
+   "misaligned access",
+   null
+  ],
+  [
+   "unaligned access",
+   null
+  ],
+  [
+   "misaligned memory access",
+   null
+  ]
+ ],
+ "Uncontrolled format string": [
+  [
+   "uncontrolled format string",
+   null
+  ],
+  [
+   "format string vulnerability",
+   null
+  ],
+  [
+   "format string bug",
+   null
+  ]
+ ],
+ "Unreachable code": [
+  [
+   "unreachable code",
+   null
+  ]
+ ],
+ "use-after-scope": [
+  [
+   "use-after-scope",
+   null
+  ],
+  [
+   "use after scope",
+   null
+  ]
+ ],
+ "Infinite recursion": [
+  [
+   "infinite recursion",
+   null
+  ]
+ ],
+ "Dirty read": [
+  [
+   "dirty read",
+   null
+  ],
+  [
+   "dirty reads",
+   null
+  ]
+ ],
+ "Beaujolais effect": [
+  [
+   "beaujolais effect",
+   null
+  ]
+ ],
+ "Fandango on core": [
+  [
+   "fandango on core",
+   null
+  ]
+ ],
+ "Paper cut bug": [
+  [
+   "paper cut bug",
+   null
+  ],
+  [
+   "paper cut bugs",
+   null
+  ],
+  [
+   "papercut",
+   "bug"
+  ]
+ ],
+ "Bridging fault": [
+  [
+   "bridging fault",
+   null
+  ],
+  [
+   "bridging faults",
+   null
+  ]
+ ],
+ "Cupertino effect": [
+  [
+   "cupertino effect",
+   null
+  ],
+  [
+   "auto incorrect",
+   null
+  ]
+ ],
+ "Halloween Problem": [
+  [
+   "halloween problem",
+   null
+  ]
+ ],
+ "Y2K22": [
+  [
+   "y2k22",
+   null
+  ],
+  [
+   "y2k22 bug",
+   null
+  ]
+ ],
+ "Invalid free": [
+  [
+   "invalid free",
+   null
+  ],
+  [
+   "invalid free",
+   "memory"
+  ]
+ ],
+ "Typo": [
+  [
+   "typo",
+   "code"
+  ],
+  [
+   "typos",
+   "bug"
+  ]
+ ],
+ "Storage violation": [
+  [
+   "storage violation",
+   null
+  ],
+  [
+   "storage violations",
+   null
+  ]
+ ],
+ "Cache stampede": [
+  [
+   "cache stampede",
+   null
+  ],
+  [
+   "dogpile effect",
+   null
+  ],
+  [
+   "dog-pile effect",
+   null
+  ]
+ ],
+ "thundering herd": [
+  [
+   "thundering herd",
+   null
+  ]
+ ],
+ "Alloc-dealloc mismatch": [
+  [
+   "alloc-dealloc-mismatch",
+   null
+  ],
+  [
+   "allocation deallocation mismatch",
+   null
+  ],
+  [
+   "mismatched new delete",
+   null
+  ]
+ ],
+ "Signedness bug": [
+  [
+   "signedness bug",
+   null
+  ],
+  [
+   "signedness error",
+   null
+  ],
+  [
+   "signedness bugs",
+   null
+  ]
+ ],
+ "Dangling else": [
+  [
+   "dangling else",
+   null
+  ]
+ ],
+ "Signed integer overflow": [
+  [
+   "signed integer overflow",
+   null
+  ],
+  [
+   "signed overflow",
+   null
+  ]
+ ],
+ "Lost wakeup": [
+  [
+   "lost wakeup",
+   null
+  ],
+  [
+   "missed wakeup",
+   null
+  ],
+  [
+   "lost wake-up",
+   null
+  ]
+ ],
+ "Fall-through bug": [
+  [
+   "fall-through",
+   "switch"
+  ],
+  [
+   "fallthrough",
+   "switch"
+  ],
+  [
+   "implicit fallthrough",
+   null
+  ]
+ ],
+ "Lock inversion": [
+  [
+   "lock inversion",
+   null
+  ],
+  [
+   "lock order inversion",
+   null
+  ],
+  [
+   "lock-order-inversion",
+   null
+  ]
+ ],
+ "Order violation": [
+  [
+   "order violation",
+   null
+  ],
+  [
+   "order violations",
+   "concurrency"
+  ]
+ ],
+ "Write skew": [
+  [
+   "write skew",
+   null
+  ],
+  [
+   "write skew anomaly",
+   null
+  ]
+ ],
+ "Z-fighting": [
+  [
+   "z-fighting",
+   null
+  ],
+  [
+   "z fighting",
+   null
+  ],
+  [
+   "zfighting",
+   null
+  ]
+ ],
+ "Operator precedence error": [
+  [
+   "operator precedence",
+   "bug"
+  ],
+  [
+   "operator precedence",
+   "expression"
+  ]
+ ],
+ "Double fetch": [
+  [
+   "double fetch",
+   null
+  ],
+  [
+   "double-fetch",
+   null
+  ]
+ ],
+ "Endianness bug": [
+  [
+   "endianness bug",
+   null
+  ],
+  [
+   "endianness",
+   "bug"
+  ],
+  [
+   "byte order",
+   "bug"
+  ]
+ ],
+ "use-after-return": [
+  [
+   "use-after-return",
+   null
+  ],
+  [
+   "use after return",
+   null
+  ]
+ ],
+ "Starvation": [
+  [
+   "starvation",
+   "thread"
+  ],
+  [
+   "starvation",
+   "lock"
+  ],
+  [
+   "starvation",
+   "scheduler"
+  ]
+ ],
+ "Year 2100 problem": [
+  [
+   "year 2100 problem",
+   null
+  ],
+  [
+   "y2100",
+   null
+  ]
+ ],
+ "phase-of-the-moon bug": [
+  [
+   "phase-of-the-moon bug",
+   null
+  ],
+  [
+   "phase of the moon bug",
+   null
+  ]
+ ],
+ "Integer truncation": [
+  [
+   "integer truncation",
+   null
+  ]
+ ],
+ "Memory ordering bug": [
+  [
+   "memory ordering bug",
+   null
+  ],
+  [
+   "memory ordering",
+   "bug"
+  ],
+  [
+   "memory reordering",
+   "bug"
+  ]
+ ],
+ "Lock convoy": [
+  [
+   "lock convoy",
+   null
+  ],
+  [
+   "lock convoys",
+   null
+  ]
+ ],
+ "Stack underflow": [
+  [
+   "stack underflow",
+   null
+  ]
+ ],
+ "Static initialization order fiasco": [
+  [
+   "static initialization order fiasco",
+   null
+  ],
+  [
+   "siof",
+   "static"
+  ],
+  [
+   "static init order fiasco",
+   null
+  ]
+ ],
+ "Sign extension bug": [
+  [
+   "sign extension bug",
+   null
+  ],
+  [
+   "sign extension",
+   "bug"
+  ],
+  [
+   "sign-extension",
+   "bug"
+  ]
+ ],
+ "Lost update": [
+  [
+   "lost update",
+   null
+  ],
+  [
+   "lost updates",
+   null
+  ]
+ ],
+ "Year 2036 problem": [
+  [
+   "year 2036 problem",
+   null
+  ],
+  [
+   "y2036",
+   null
+  ],
+  [
+   "ntp",
+   "2036"
+  ]
+ ],
+ "Stale closure": [
+  [
+   "stale closure",
+   null
+  ],
+  [
+   "stale closures",
+   null
+  ]
+ ],
+ "Soft error": [
+  [
+   "soft error",
+   null
+  ],
+  [
+   "soft errors",
+   "bit"
+  ]
+ ],
+ "Sleeping in atomic context": [
+  [
+   "sleeping in atomic context",
+   null
+  ],
+  [
+   "sleep in atomic context",
+   null
+  ],
+  [
+   "scheduling while atomic",
+   null
+  ]
+ ],
+ "Atomicity violation": [
+  [
+   "atomicity violation",
+   null
+  ],
+  [
+   "atomicity violations",
+   null
+  ]
+ ],
+ "Stuck-at fault": [
+  [
+   "stuck-at fault",
+   null
+  ],
+  [
+   "stuck-at faults",
+   null
+  ],
+  [
+   "stuck at fault",
+   null
+  ]
+ ],
+ "Aging-related bug": [
+  [
+   "software aging",
+   null
+  ],
+  [
+   "aging-related bug",
+   null
+  ],
+  [
+   "aging related bugs",
+   null
+  ]
+ ],
+ "Y10K problem": [
+  [
+   "y10k problem",
+   null
+  ],
+  [
+   "year 10,000 problem",
+   null
+  ],
+  [
+   "y10k",
+   null
+  ]
+ ],
+ "Goroutine leak": [
+  [
+   "goroutine leak",
+   null
+  ],
+  [
+   "goroutine leaks",
+   null
+  ]
+ ],
+ "Leap second bug": [
+  [
+   "leap second bug",
+   null
+  ],
+  [
+   "leap second",
+   "bug"
+  ],
+  [
+   "leap second",
+   "crash"
+  ]
+ ],
+ "Double encoding": [
+  [
+   "double encoding",
+   null
+  ],
+  [
+   "double encoded",
+   null
+  ],
+  [
+   "double-encoding",
+   "url"
+  ]
+ ],
+ "Write hole": [
+  [
+   "write hole",
+   "raid"
+  ],
+  [
+   "raid write hole",
+   null
+  ]
+ ],
+ "Spurious wakeup": [
+  [
+   "spurious wakeup",
+   null
+  ],
+  [
+   "spurious wakeups",
+   null
+  ],
+  [
+   "spurious wake-up",
+   null
+  ]
+ ],
+ "Stack clash": [
+  [
+   "stack clash",
+   null
+  ]
+ ],
+ "Strict aliasing violation": [
+  [
+   "strict aliasing violation",
+   null
+  ],
+  [
+   "strict aliasing violations",
+   null
+  ],
+  [
+   "violates strict aliasing",
+   null
+  ]
+ ],
+ "Byzantine fault": [
+  [
+   "byzantine fault",
+   null
+  ],
+  [
+   "byzantine failure",
+   null
+  ],
+  [
+   "byzantine faults",
+   null
+  ]
+ ],
+ "Missing memory barrier": [
+  [
+   "missing memory barrier",
+   null
+  ],
+  [
+   "missing memory fence",
+   null
+  ],
+  [
+   "missing barrier",
+   "memory"
+  ]
+ ],
+ "Reference counting bug": [
+  [
+   "reference counting bug",
+   null
+  ],
+  [
+   "refcount bug",
+   null
+  ],
+  [
+   "reference counting",
+   "bug"
+  ]
  ]
 }

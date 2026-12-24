@@ -1947,12 +1947,33 @@
    "redirect": false,
    "to": null
   },
+  "AWS Kiro": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Adobe Flex Builder": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Adobe Flash Builder"
+  },
+  "Altova XMLSpy": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "XMLSpy"
+  },
+  "Android IDE": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Apache Xelfi": {
    "disambiguation": false,
@@ -2072,6 +2093,13 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "Census and Survey Processing System": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "CSPro"
   },
   "Cincom Smalltalk": {
    "disambiguation": false,
@@ -2295,6 +2323,13 @@
    "redirect": false,
    "to": null
   },
+  "Fleet": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Fleet"
+  },
   "Flex Builder": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2490,6 +2525,13 @@
    "redirect": true,
    "to": "MonoDevelop"
   },
+  "Mu Editor": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Nokia Carbide": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2576,6 +2618,13 @@
    "redirect": false,
    "to": null
   },
+  "Posit Positron": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Proce55ing": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2611,6 +2660,13 @@
    "redirect": true,
    "to": "QBasic"
   },
+  "QNX Momentics": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Qbasic notes": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2624,6 +2680,20 @@
    "rcats": [],
    "redirect": true,
    "to": "Qt Creator"
+  },
+  "Quartus": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Quartus"
+  },
+  "Quartus II": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Quartus Prime"
   },
   "R Markdown": {
    "disambiguation": false,
@@ -2717,6 +2787,13 @@
    "redirect": true,
    "to": "AppleScript Editor"
   },
+  "SoftVelocity Clarion": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Solaris Studio": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2766,6 +2843,13 @@
    "redirect": false,
    "to": null
   },
+  "Totally Integrated Automation Portal": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Turbo Pascal for Windows": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2774,6 +2858,20 @@
    ],
    "redirect": true,
    "to": "Turbo Pascal"
+  },
+  "VAST": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "VAST"
+  },
+  "VAST Platform": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "VB Express": {
    "disambiguation": false,
@@ -2788,6 +2886,13 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "VFP": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "VFP"
   },
   "VS05": {
    "disambiguation": false,
@@ -2853,6 +2958,34 @@
    "redirect": true,
    "to": "Visual Studio"
   },
+  "Void Editor": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "WSAD": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Wa Self-Administered Division"
+  },
+  "Watcom": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Watcom"
+  },
+  "WeChat Developer Tools": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Web Tools Platform": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2866,6 +2999,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Microsoft WebMatrix"
+  },
+  "Windsurf Editor": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "XDE": {
    "disambiguation": true,
@@ -2887,6 +3027,15 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "Xilinx Vivado": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Vivado"
   },
   "Yoxos": {
    "disambiguation": false,

@@ -1,4 +1,13 @@
 {
+ "AP hash": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Arash Partow's AP string hash, a known table hash."
+  }
+ ],
  "BKDR hash": [
   {
    "outcome": "accepted",
@@ -17,6 +26,15 @@
    "why": "BLAKE2 is cryptographic, explicitly out of scope."
   }
  ],
+ "CRC-15/CAN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Named CRC-15 variant used in CAN bus."
+  }
+ ],
  "CRC-16-CCITT": [
   {
    "outcome": "accepted",
@@ -24,6 +42,60 @@
    "verdict": "accept",
    "when": "2026-12-22 05:43 UTC",
    "why": "CRC-16-CCITT is a named CRC variant widely used as a checksum."
+  }
+ ],
+ "CRC-16/ARC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Standard named CRC-16 variant."
+  }
+ ],
+ "CRC-16/KERMIT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Named CRC-16 variant from Kermit."
+  }
+ ],
+ "CRC-16/MODBUS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Named CRC-16 variant used in Modbus."
+  }
+ ],
+ "CRC-16/XMODEM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Named CRC-16 variant used in XMODEM."
+  }
+ ],
+ "CRC-32/BZIP2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Named CRC-32 variant used in bzip2."
+  }
+ ],
+ "CRC-32/MPEG-2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Named CRC-32 variant from MPEG-2."
   }
  ],
  "CRC-64-ECMA": [
@@ -35,6 +107,42 @@
    "why": "CRC-64-ECMA is a named CRC variant used as a checksum."
   }
  ],
+ "CRC-64/ISO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Named CRC-64 variant (ISO 3309)."
+  }
+ ],
+ "CRC-64/XZ": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Named CRC-64 variant used in xz."
+  }
+ ],
+ "CRC-8/MAXIM-DOW": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Named CRC-8 variant used in Dallas 1-Wire."
+  }
+ ],
+ "CRC-T10DIF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Named CRC-16 used in T10 DIF."
+  }
+ ],
  "Chaskey": [
   {
    "outcome": "rejected",
@@ -42,6 +150,24 @@
    "verdict": "reject",
    "when": "2026-12-18 01:32 UTC",
    "why": "Chaskey is a MAC, keyed, out of scope."
+  }
+ ],
+ "ChibiHash": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Real small fast 64-bit non-cryptographic hash."
+  }
+ ],
+ "DEK hash": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Knuth's string hash, named DEK hash."
   }
  ],
  "DJBX33A": [
@@ -63,6 +189,15 @@
    "why": "Edon-R is a cryptographic hash (SHA-3 candidate), out of scope."
   }
  ],
+ "Fletcher-2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "ZFS fletcher2 checksum variant."
+  }
+ ],
  "Fletcher-64": [
   {
    "outcome": "accepted",
@@ -72,6 +207,33 @@
    "why": "Fletcher-64 is a real member of the Fletcher checksum family."
   }
  ],
+ "GNU hash": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Real GNU ELF symbol hash, djb2-like."
+  }
+ ],
+ "Gear hash": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Real rolling hash used in FastCDC chunking."
+  }
+ ],
+ "LowLevelHash": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Abseil's real non-cryptographic hash."
+  }
+ ],
  "MD5": [
   {
    "outcome": "rejected",
@@ -79,6 +241,30 @@
    "verdict": "reject",
    "when": "2026-12-18 01:32 UTC",
    "why": "MD5 is a cryptographic hash, out of scope."
+  }
+ ],
+ "MinHash": [
+  {
+   "first_why": "Locality-sensitive sketching technique; not clearly a byte-to-digest hash.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Set-similarity sketching technique, not a byte-input fixed-size hash function"
+  }
+ ],
+ "Multilinear hashing": [
+  {
+   "first_why": "Universal hash family rather than a single named function.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Keyed universal hash family, a technique rather than a named function"
   }
  ],
  "MurmurHash64A": [
@@ -107,6 +293,36 @@
    "why": "Real 64-bit MurmurHash2 variant from Appleby's MurmurHash2_64 source, for 32-bit platforms."
   }
  ],
+ "MuseAir": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Real recent fast non-cryptographic hash."
+  }
+ ],
+ "NH": [
+  {
+   "first_why": "UMAC's keyed universal hash; keyed, so borderline.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Keyed universal hash inside the UMAC MAC; keyed MACs are out"
+  }
+ ],
+ "QuickXorHash": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Real Microsoft OneDrive non-cryptographic hash."
+  }
+ ],
  "RIPEMD": [
   {
    "outcome": "rejected",
@@ -114,6 +330,36 @@
    "verdict": "reject",
    "when": "2026-12-18 01:32 UTC",
    "why": "RIPEMD is a cryptographic hash family, out of scope."
+  }
+ ],
+ "RS hash": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Sedgewick string hash, a known table hash."
+  }
+ ],
+ "Rollsum": [
+  {
+   "first_why": "bup's rolling checksum, related to rsync rolling checksum; may be duplicate.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "bup's named rolling checksum, distinct from rsync's"
+  }
+ ],
+ "Rupasov hash": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Real ReiserFS Yura/Rupasov directory hash."
   }
  ],
  "SHA-1": [
@@ -157,6 +403,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:43 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 23:12 UTC",
+   "why": ""
   }
  ],
  "T1HA0 (32-bit little-endian)": [
@@ -172,6 +425,13 @@
    "run": "precision check 5/5",
    "verdict": "not asked",
    "when": "2026-12-22 05:43 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 23:12 UTC",
    "why": ""
   }
  ],
@@ -189,6 +449,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:43 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 23:12 UTC",
+   "why": ""
   }
  ],
  "T1HA0 (AES AVX2)": [
@@ -204,6 +471,13 @@
    "run": "precision check 5/5",
    "verdict": "not asked",
    "when": "2026-12-22 05:43 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 23:12 UTC",
    "why": ""
   }
  ],
@@ -221,6 +495,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:43 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 23:12 UTC",
+   "why": ""
   }
  ],
  "T1HA1 (64-bit big-endian)": [
@@ -236,6 +517,13 @@
    "run": "precision check 5/5",
    "verdict": "not asked",
    "when": "2026-12-22 05:43 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 23:12 UTC",
    "why": ""
   }
  ],
@@ -253,6 +541,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:43 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 23:12 UTC",
+   "why": ""
   }
  ],
  "T1HA2 (atonce 128-bit)": [
@@ -268,6 +563,13 @@
    "run": "precision check 5/5",
    "verdict": "not asked",
    "when": "2026-12-22 05:43 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 23:12 UTC",
    "why": ""
   }
  ],
@@ -285,6 +587,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:43 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 23:12 UTC",
+   "why": ""
   }
  ],
  "T1HA2 (stream)": [
@@ -301,6 +610,49 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:43 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 23:12 UTC",
+   "why": ""
+  }
+ ],
+ "TEA hash": [
+  {
+   "first_why": "TEA-based filesystem directory hash; keyed and borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Named ext3/ReiserFS directory hash; the seed is not a MAC key"
+  }
+ ],
+ "TLSH": [
+  {
+   "first_why": "Locality-sensitive fuzzy hash, not a conventional digest.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.)",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Named non-cryptographic fuzzy hash with fixed-length digest"
+  }
+ ],
+ "VHASH": [
+  {
+   "first_why": "Keyed universal hash for VMAC; may count as MAC.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Keyed universal hash for the VMAC MAC; keyed MACs are out"
   }
  ],
  "VHASH-32": [
@@ -336,6 +688,91 @@
    "why": "VMAC is a MAC, out of scope."
   }
  ],
+ "aeshash": [
+  {
+   "first_why": "Go runtime AES-based hash; generic implementation name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Go runtime's named AES-based hash-map hash, no security claim"
+  }
+ ],
+ "djb2a": [
+  {
+   "of": "djb2",
+   "outcome": "aliased to djb2",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "XOR variant of Bernstein's djb2."
+  }
+ ],
+ "dx_hack_hash": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Real legacy ext3 directory hash function."
+  }
+ ],
+ "foldhash": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Real Rust fast non-cryptographic hash."
+  }
+ ],
+ "full_name_hash": [
+  {
+   "first_why": "Linux kernel internal function name, not a widely named hash.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Linux kernel API function name, not a separately named hash"
+  }
+ ],
+ "half-MD4": [
+  {
+   "first_why": "MD4-derived ext4 directory hash; borderline cryptographic origin.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Named ext3/ext4 directory hash used without a security claim"
+  }
+ ],
+ "hash_32": [
+  {
+   "first_why": "Kernel golden-ratio multiplicative function; generic name.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Generic kernel API name for golden-ratio multiplicative hashing"
+  }
+ ],
+ "jhash": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Linux kernel Jenkins hash, real named function."
+  }
+ ],
  "loselose": [
   {
    "outcome": "accepted",
@@ -354,6 +791,15 @@
    "why": "mir-hash variant in SMHasher, a non-cryptographic hash; though obscure, it is real."
   }
  ],
+ "ntHash": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Real rolling hash for nucleotide k-mers."
+  }
+ ],
  "pair multiply-shift": [
   {
    "outcome": "accepted",
@@ -361,6 +807,57 @@
    "verdict": "accept",
    "when": "2026-12-18 01:32 UTC",
    "why": "Pair multiply-shift is a named universal hash family, non-cryptographic, listed in SMHasher."
+  }
+ ],
+ "r5 hash": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Real ReiserFS r5 hash."
+  }
+ ],
+ "rsync rolling checksum": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Real named rsync weak rolling checksum."
+  }
+ ],
+ "sdhash": [
+  {
+   "first_why": "Similarity digest (fuzzy hash), not a classic hash; fixed-size output but scope unclear.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Similarity digest whose size grows with input; not fixed-size"
+  }
+ ],
+ "ssdeep": [
+  {
+   "first_why": "Fuzzy hash (CTPH) in Wikipedia hash category; non-cryptographic, but variable-length digest, scope unclear.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Named non-cryptographic fuzzy hash (CTPH) with bounded digest"
+  }
+ ],
+ "xfs_da_hashname": [
+  {
+   "outcome": "left: the precision guard flagged it (It is a function name in the XFS kernel code, not a named hash kind; functions never count.)",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): TLSH (TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.); xfs_da_hashname (It is a function name in the XFS kernel code, not a named hash kind; functions never count.); ssdeep (Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:12 UTC",
+   "why": "Real XFS directory name hash function; non-cryptographic, named in kernel source."
   }
  ]
 }

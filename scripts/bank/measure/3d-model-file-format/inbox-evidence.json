@@ -1,4 +1,26 @@
 {
+ "3D Studio (3DS)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "legacy 3D Studio",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "3D Tiles": [
+  {
+   "source": "url:https://www.ogc.org/standards/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called B3DM, Cesium 3D Tiles",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "3DMF": [
   {
    "source": "model memory",
@@ -15,6 +37,28 @@
    "when": "2026-12-07"
   }
  ],
+ "3DMLW": [
+  {
+   "source": "wiki:3DMLW",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 3D Markup Language for Web",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "3DV": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "3DV file",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "3DXML": [
   {
    "source": "model memory",
@@ -29,6 +73,30 @@
    "under": "calibration probe (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ACIS SAT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ACIS, SAB, SAT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ALS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "ALS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "AN8": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "AN8",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "ANIM": [
@@ -62,6 +130,22 @@
    "when": "2026-12-07"
   }
  ],
+ "ASC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "ASC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ASF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "ASF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "ASF/AMC": [
   {
    "source": "model memory",
@@ -75,6 +159,66 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "ASM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "AVS UCD": [
+  {
+   "source": "https://github.com/nschloe/meshio/src/meshio",
+   "text": "avsucd",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Abaqus INP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called INP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Alias": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "Alias",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Arnold ASS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Arnold Scene Source",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "ASS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "B5T": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "B5T",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "B6T": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "B6T",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "BAM": [
@@ -83,6 +227,28 @@
    "text": "BAM Format",
    "via": "authority-finds.py (3d-model-file-format.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "BCRES": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "BCRES",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BFRES": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_file_formats",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Nintendo BFRES",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "BGEO": [
@@ -101,12 +267,68 @@
    "when": "2026-12-06"
   }
  ],
+ "BLOCK.GBX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "BLOCK.GBX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BMD": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_file_formats",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called BDL, J3D, J3D BMD, Nintendo BMD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BME": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "BME",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BMF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "BMF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "BREP": [
   {
    "source": "model memory",
    "under": "memory.json (?)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_file_formats",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BRep format, Open CASCADE BREP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "BREP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "BRRES": [
@@ -115,6 +337,20 @@
    "text": "BRRES",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "BVA": [
+  {
+   "source": "url:https://research.cs.wisc.edu/graphics/Courses/cs-838-1999/Jeff/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Biovision BVA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "BasicSkel": [
@@ -147,6 +383,46 @@
    "when": "2026-12-06"
   }
  ],
+ "C2D": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "C2D",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "C3": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "C3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "C3L": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "C3L",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "C4": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "C4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CAG": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "CAG",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "CATPart": [
   {
    "source": "unknown",
@@ -162,11 +438,115 @@
    "when": "2026-12-06"
   }
  ],
+ "CAU": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "CAU",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CBFX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "CBFX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CCC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "CCC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CCF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "CCF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CCM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "CCM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CCS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "CCS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CEX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "CEX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "CGR": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "CIT": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "CIT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CJS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "CJS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CKD": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "CKD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "COL": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "COL",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "COPC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Cloud Optimized Point Cloud",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CORE3D": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "CORE3D",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Cal3D": [
@@ -193,6 +573,20 @@
    "when": "2026-12-07"
   }
  ],
+ "CityJSON": [
+  {
+   "source": "url:https://www.ogc.org/standards/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called City JSON",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "DFF": [
   {
    "source": "unknown",
@@ -200,11 +594,35 @@
    "when": "2026-12-06"
   }
  ],
+ "DGK": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "DGK",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "DGN": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "DMKIT": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "DMKIT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DMT": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "DMT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "DMX": [
@@ -215,6 +633,14 @@
    "when": "2026-12-21"
   }
  ],
+ "DPM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "DPM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "DSF": [
   {
    "source": "unknown",
@@ -222,11 +648,35 @@
    "when": "2026-12-06"
   }
  ],
+ "DSG": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "DSG",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "DUF": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "DWB": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "DWB",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DWD": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "DWD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "DXF": [
@@ -250,12 +700,90 @@
    "when": "2026-12-06"
   }
  ],
+ "EBFX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "EBFX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "EEA": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "EEA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "EGF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "EGF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "EGG": [
   {
    "source": "https://docs.panda3d.org/1.11/cpp/pipeline/model-file-formats",
    "text": "Egg Files",
    "via": "authority-finds.py (3d-model-file-format.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "EGT": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "EGT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "EOSSA": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "EOSSA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ESW": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "ESW",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "EXP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "EXP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Enigma Transportation Format": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "Enigma Transportation Format",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Exodus": [
+  {
+   "source": "https://github.com/nschloe/meshio/src/meshio",
+   "text": "exodus",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called EXO, Exodus, ExodusII",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "F3D": [
@@ -272,11 +800,83 @@
    "when": "2026-12-06"
   }
  ],
+ "FEF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "FEF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FLARE": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "FLARE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FLB": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "FLB",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FMF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "FMF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FMZ": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "FMZ",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FRZ": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "FRZ",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Flatspace": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "Flatspace",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GA3": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "GA3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "GEO": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "GLM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "GLM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Generative Modelling Language": [
@@ -285,6 +885,22 @@
    "text": "Generative Modelling Language",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Gmsh MSH": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Gmsh mesh, MSH",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "H5M": [
+  {
+   "source": "https://github.com/nschloe/meshio/src/meshio",
+   "text": "h5m",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "HIP": [
@@ -301,6 +917,14 @@
    "when": "2026-12-06"
   }
  ],
+ "HMF": [
+  {
+   "source": "https://github.com/nschloe/meshio/src/meshio",
+   "text": "hmf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "HTR": [
   {
    "source": "model memory",
@@ -309,12 +933,50 @@
    "when": "2026-12-21"
   }
  ],
+ "I3S": [
+  {
+   "source": "url:https://www.ogc.org/standards/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Indexed 3D Scene Layer, Indexed 3D Scene Layers, SLPK",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "IOB": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "IOB",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "IQBLOCKS": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_file_formats#3D_graphics",
    "text": "IQBLOCKS",
    "via": "authority-finds.py (3d-model-file-format.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "IROCK": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "IROCK",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ITEM.GBX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "ITEM.GBX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Intergraph Standard File Formats": [
@@ -346,12 +1008,122 @@
    "when": "2026-12-06"
   }
  ],
+ "JAI": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "JAI",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "JAIC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "JAIC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "JAS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "JAS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "JMESH": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "JMESH",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "JPP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "JPP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "JRF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "JRF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "JSY": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "JSY",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "KPRX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "KPRX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "KPUB": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "KPUB",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "KVX": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Build engine voxel",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LAS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ASPRS LAS, LASer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "LAWRENCE": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_file_formats#3D_graphics",
    "text": "LAWRENCE",
    "via": "authority-finds.py (3d-model-file-format.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "LAWRENCE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LAZ": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called LASzip",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LCW": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "LCW",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "LDR": [
@@ -370,12 +1142,26 @@
    "when": "2026-12-06"
   }
  ],
+ "LGT": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "LGT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "LVL": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_file_formats#3D_graphics",
    "text": "LVL",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "LVL",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "LWO": [
@@ -416,6 +1202,14 @@
    "when": "2026-12-06"
   }
  ],
+ "MAF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "MAF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "MAP": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_file_formats#3D_graphics",
@@ -448,6 +1242,14 @@
    "when": "2026-12-06"
   }
  ],
+ "MDPA": [
+  {
+   "source": "https://github.com/nschloe/meshio/src/meshio",
+   "text": "mdpa",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "MDX": [
   {
    "source": "model memory",
@@ -456,12 +1258,26 @@
    "when": "2026-12-06"
   }
  ],
+ "MED": [
+  {
+   "source": "https://github.com/nschloe/meshio/src/meshio",
+   "text": "med",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "MELWORLD": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_file_formats#3D_graphics",
    "text": "MELWORLD",
    "via": "authority-finds.py (3d-model-file-format.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "MELWORLD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "MIFRAMES": [
@@ -470,6 +1286,14 @@
    "text": "MIFRAMES",
    "via": "authority-finds.py (3d-model-file-format.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "MIMODEL": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "MIMODEL",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "MIOBJECT": [
@@ -486,6 +1310,36 @@
    "text": "MIPARTICLE",
    "via": "authority-finds.py (3d-model-file-format.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "MIPARTICLE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MM3D": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "MM3D",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MOL (MDL Molfile)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "MOL",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MOT": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "MOT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "MRML": [
@@ -502,11 +1356,61 @@
    "when": "2026-12-06"
   }
  ],
+ "Medit": [
+  {
+   "source": "github:nschloe/meshio README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:nschloe/meshio src/meshio",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called INRIA mesh, Medit mesh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/nschloe/meshio/src/meshio",
+   "text": "medit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Metasequoia MQO": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Minecraft schematic": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called schem, schematic",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Mitsuba XML": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Mitsuba scene",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "NCF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "NCF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "NIF": [
@@ -532,6 +1436,14 @@
    "when": "2026-12-06"
   }
  ],
+ "NV2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "NV2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "NWD": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_file_formats#3D_graphics",
@@ -546,6 +1458,14 @@
    "text": "NWF",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Nastran BDF": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called BDF, NAS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Nexus": [
@@ -568,6 +1488,14 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "OMM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "OMM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Ogre Mesh": [
@@ -602,6 +1530,28 @@
    "when": "2026-12-06"
   }
  ],
+ "OpenVDB": [
+  {
+   "source": "wiki:OpenVDB",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called VDB",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "P3D": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "P3D",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "PC2": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_file_formats#3D_graphics",
@@ -624,6 +1574,12 @@
    "text": "PEZ",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "PEZ",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "PHY": [
@@ -633,12 +1589,28 @@
    "when": "2026-12-06"
   }
  ],
+ "PLN": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "PLN",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "PLOT3D": [
   {
    "source": "https://en.wikipedia.org/wiki/PLOT3D_file_format",
    "text": "PLOT3D file format",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "PMDX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "PMDX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "POV": [
@@ -696,12 +1668,32 @@
    "when": "2026-12-06"
   }
  ],
+ "PSMODEL": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "PSMODEL",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "PTS": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_file_formats#3D_graphics",
    "text": "PTS",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Leica PTS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "PTS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "PTX": [
@@ -710,6 +1702,18 @@
    "text": "PTX",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Leica PTX",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "PTX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Panda3D EGG": [
@@ -736,6 +1740,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Qubicle QB": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called QB, QBT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "QuickDraw 3D Metafile": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_file_formats#3D_graphics",
@@ -758,6 +1770,12 @@
    "text": "RBXLX",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "RBXLX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "RBXM": [
@@ -783,6 +1801,28 @@
    "when": "2026-12-06"
   }
  ],
+ "RIB": [
+  {
+   "source": "url:https://paulbourke.net/dataformats/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called RenderMan Interface Bytestream",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "RLF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "RLF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "RVT": [
   {
    "source": "unknown",
@@ -798,11 +1838,35 @@
    "when": "2026-12-06"
   }
  ],
+ "RaX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "RaX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Radiance scene (.rad)": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Reality": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called .reality, Reality Composer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "S1ES": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "S1ES",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "S3O": [
@@ -833,6 +1897,20 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "SCDOC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SCN": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "SCN",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "SDF": [
@@ -849,6 +1927,14 @@
    "when": "2026-12-06"
   }
  ],
+ "SHAPR": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "SHAPR",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "SKL": [
   {
    "source": "unknown",
@@ -862,6 +1948,20 @@
    "under": "calibration probe (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "SKB",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SKZ": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "SKZ",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "SLDASM": [
@@ -878,6 +1978,22 @@
    "when": "2026-12-06"
   }
  ],
+ "SLOP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "SLOP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SLP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "SLP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "SMF": [
   {
    "source": "model memory",
@@ -886,12 +2002,70 @@
    "when": "2026-12-21"
   }
  ],
+ "SMP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "SMP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SOLID.GBX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "SOLID.GBX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SPWN": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "SPWN",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SPZ": [
+  {
+   "source": "github:playcanvas/splat-transform README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Niantic SPZ",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "STEP": [
   {
    "source": "https://fileinfo.com/filetypes/3d_image",
    "text": "P21",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SU2 mesh": [
+  {
+   "source": "github:nschloe/meshio src/meshio",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/nschloe/meshio/src/meshio",
+   "text": "su2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "SVF": [
@@ -908,12 +2082,52 @@
    "when": "2026-12-06"
   }
  ],
+ "SYJS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "SYJS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SYPY": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "SYPY",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Source MDL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Valve MDL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "StudioFactory": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "StudioFactory",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "T3D": [
   {
    "source": "model memory",
    "under": "memory.json (?)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "TCW": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "TCW",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "TILT": [
@@ -928,6 +2142,14 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "TMDX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "TMDX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "TRC": [
@@ -946,12 +2168,60 @@
    "when": "2026-12-06"
   }
  ],
+ "TXM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "TXM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "UGRID": [
+  {
+   "source": "github:nschloe/meshio README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:nschloe/meshio src/meshio",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AFLR3 UGRID",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/nschloe/meshio/src/meshio",
+   "text": "ugrid",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "USLD": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "USLD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "USX": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_file_formats#3D_graphics",
    "text": "USX",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "USX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Universal 3D": [
@@ -991,12 +2261,28 @@
    "when": "2026-12-06"
   }
  ],
+ "VRMA": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called VRM Animation",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "VRML": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_file_formats#3D_graphics",
    "text": "VRML97",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "VRscene": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called V-Ray scene",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "VTK": [
@@ -1007,6 +2293,32 @@
    "when": "2026-12-21"
   }
  ],
+ "VTU": [
+  {
+   "source": "github:nschloe/meshio README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:nschloe/meshio src/meshio",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called VTK XML unstructured grid",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/nschloe/meshio/src/meshio",
+   "text": "vtu",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "VTX": [
   {
    "source": "unknown",
@@ -1014,11 +2326,31 @@
    "when": "2026-12-06"
   }
  ],
+ "VUD": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "VUD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "VUE": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "VUE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "Vue",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "VVD": [
@@ -1026,6 +2358,14 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "VWX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "VWX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "W3D": [
@@ -1043,12 +2383,68 @@
    "when": "2026-12-06"
   }
  ],
+ "WRAP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "WRAP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "WRIX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "WRIX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "X3D": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "XDMF": [
+  {
+   "source": "github:nschloe/meshio README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:nschloe/meshio src/meshio",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:XDMF",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called eXtensible Data Model and Format",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/nschloe/meshio/src/meshio",
+   "text": "xdmf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "XE": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "XE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "XMT": [
@@ -1083,6 +2479,54 @@
    "when": "2026-12-07"
   }
  ],
+ "X_B": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "X_B",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "YNI": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "YNI",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Z3D": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "Z3D",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ZBMX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "ZBMX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ZTL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ZBrush tool, ZPR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "binvox": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "eDrawings Assembly (EASM)": [
   {
    "source": "unknown",
@@ -1095,6 +2539,54 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "mental ray MI": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called mental ray scene",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "nSignE": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "nSignE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "waData": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "waData",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "waIndx": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "waIndx",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "waJournal": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "waJournal",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "waModel": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "waModel",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ]
 }

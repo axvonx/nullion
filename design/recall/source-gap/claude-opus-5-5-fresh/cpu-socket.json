@@ -1,0 +1,347 @@
+{
+ "cid": "cpu-socket",
+ "model": "claude-opus-5-5",
+ "run": "fresh",
+ "gaps": [
+  {
+   "kind": "Intel and AMD mobile PGA sockets",
+   "why": "The desktop- and server-centred categories and kernel trees rarely name notebook sockets, and those that appear go by mPGA/rPGA package codes that a harvest can drop as package-type names.",
+   "answers": [
+    {
+     "name": "Socket 479",
+     "aliases": [
+      "mPGA479M",
+      "Socket 479M"
+     ]
+    },
+    {
+     "name": "Socket M",
+     "aliases": [
+      "mPGA478MT"
+     ]
+    },
+    {
+     "name": "Socket P",
+     "aliases": [
+      "mPGA478MN"
+     ]
+    },
+    {
+     "name": "Socket G1",
+     "aliases": [
+      "rPGA988A",
+      "PGA988A"
+     ]
+    },
+    {
+     "name": "Socket G2",
+     "aliases": [
+      "rPGA988B",
+      "PGA988B"
+     ]
+    },
+    {
+     "name": "Socket G3",
+     "aliases": [
+      "rPGA946B",
+      "rPGA947"
+     ]
+    },
+    {
+     "name": "Socket 495",
+     "aliases": [
+      "Micro-PGA2"
+     ]
+    },
+    {
+     "name": "Socket 563",
+     "aliases": [
+      "Socket 563 Athlon XP-M"
+     ]
+    },
+    {
+     "name": "Socket S1",
+     "aliases": [
+      "S1g1",
+      "Socket S1g1",
+      "Socket 638"
+     ]
+    },
+    {
+     "name": "Socket FS1",
+     "aliases": [
+      "FS1"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mirror/dmidecode",
+     "path": "dmidecode.c",
+     "why": "SMBIOS processor-upgrade table names mobile sockets"
+    },
+    {
+     "kind": "local",
+     "ref": "src/illumos-gate",
+     "path": "usr/src/uts/common/sys/smbios.h",
+     "why": "SMB_PRU_ socket constants with names"
+    },
+    {
+     "kind": "github",
+     "ref": "coreboot/coreboot",
+     "path": "src/cpu/intel",
+     "why": "socket_m, socket_p and similar socket directories"
+    }
+   ]
+  },
+  {
+   "kind": "Intel letter-codename socket names",
+   "why": "The harvest keys on LGA pin-count titles, while Intel's own letter names (Socket H2, Socket R3) exist only as redirects and datasheet text, not as category members.",
+   "answers": [
+    {
+     "name": "Socket T",
+     "aliases": [
+      "LGA 775"
+     ]
+    },
+    {
+     "name": "Socket B",
+     "aliases": [
+      "LGA 1366"
+     ]
+    },
+    {
+     "name": "Socket H",
+     "aliases": [
+      "Socket H1",
+      "LGA 1156"
+     ]
+    },
+    {
+     "name": "Socket H2",
+     "aliases": [
+      "LGA 1155"
+     ]
+    },
+    {
+     "name": "Socket H3",
+     "aliases": [
+      "LGA 1150"
+     ]
+    },
+    {
+     "name": "Socket H4",
+     "aliases": [
+      "LGA 1151"
+     ]
+    },
+    {
+     "name": "Socket R",
+     "aliases": [
+      "Socket R1",
+      "LGA 2011"
+     ]
+    },
+    {
+     "name": "Socket R3",
+     "aliases": [
+      "LGA 2011-3"
+     ]
+    },
+    {
+     "name": "Socket R4",
+     "aliases": [
+      "LGA 2066"
+     ]
+    },
+    {
+     "name": "Socket E",
+     "aliases": [
+      "LGA 4677"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/CPU_socket",
+     "path": "",
+     "why": "comparison table lists the alternative socket names"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/LGA_1155",
+     "path": "",
+     "why": "infobox and text give the Socket H2 naming"
+    }
+   ]
+  },
+  {
+   "kind": "Pre-Pentium II socket generations",
+   "why": "The kernel trees carry no 486-era socket names, and the early numbered sockets other than Socket 7 rarely surface in CPU-context harvesting.",
+   "answers": [
+    {
+     "name": "Socket 0",
+     "aliases": [
+      "486 OverDrive socket"
+     ]
+    },
+    {
+     "name": "Socket 1",
+     "aliases": []
+    },
+    {
+     "name": "Socket 2",
+     "aliases": []
+    },
+    {
+     "name": "Socket 3",
+     "aliases": []
+    },
+    {
+     "name": "Socket 6",
+     "aliases": []
+    },
+    {
+     "name": "Socket 8",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/CPU_socket",
+     "path": "",
+     "why": "table covers the 486 and Pentium-era sockets"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Socket_3",
+     "path": "",
+     "why": "navbox lists the whole early socket series"
+    }
+   ]
+  },
+  {
+   "kind": "Itanium and expandable multi-socket server sockets",
+   "why": "These niche enterprise platforms are absent from the Linux and FreeBSD trees, and their PAC or LGA pin-count names are easily filtered as package names.",
+   "answers": [
+    {
+     "name": "PAC418",
+     "aliases": [
+      "Socket PAC418"
+     ]
+    },
+    {
+     "name": "PAC611",
+     "aliases": [
+      "Socket PAC611"
+     ]
+    },
+    {
+     "name": "LGA 1248",
+     "aliases": [
+      "Socket LGA1248"
+     ]
+    },
+    {
+     "name": "LGA 1567",
+     "aliases": [
+      "Socket LS"
+     ]
+    },
+    {
+     "name": "LGA 1356",
+     "aliases": [
+      "Socket B2"
+     ]
+    },
+    {
+     "name": "LGA 2011-1",
+     "aliases": [
+      "Socket R2"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mirror/dmidecode",
+     "path": "dmidecode.c",
+     "why": "SMBIOS socket names include LGA1567 and LGA1356"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Intel_Itanium_processors",
+     "path": "",
+     "why": "gives the socket for each Itanium generation"
+    }
+   ]
+  },
+  {
+   "kind": "Recent server and desktop sockets (2020 onward)",
+   "why": "Newer sockets lag in the Wikipedia categories and have no socket strings in the kernel trees.",
+   "answers": [
+    {
+     "name": "LGA 4189",
+     "aliases": [
+      "Socket P+",
+      "Socket P4",
+      "Socket P5"
+     ]
+    },
+    {
+     "name": "LGA 4710",
+     "aliases": [
+      "Socket E2"
+     ]
+    },
+    {
+     "name": "LGA 7529",
+     "aliases": [
+      "Socket BR"
+     ]
+    },
+    {
+     "name": "LGA 1954",
+     "aliases": [
+      "Socket V2"
+     ]
+    },
+    {
+     "name": "SP6",
+     "aliases": [
+      "Socket SP6"
+     ]
+    },
+    {
+     "name": "SP7",
+     "aliases": [
+      "Socket SP7"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mirror/dmidecode",
+     "path": "dmidecode.c",
+     "why": "recent SMBIOS entries such as LGA7529, LGA4710 and SP6"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Epyc",
+     "path": "",
+     "why": "lists SP6 and SP7 per generation"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Xeon",
+     "path": "",
+     "why": "lists LGA 4189, 4710 and 7529 per platform"
+    }
+   ]
+  }
+ ]
+}

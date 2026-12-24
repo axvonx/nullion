@@ -23,3 +23,11 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-07
 
 - jQuery Mobile (suggested: race) — jQuery Mobile is a JavaScript UI framework, not primarily a stylesheet framework.
+
+## 2026-12-23
+
+- Float Label CSS (suggested: heisenbug) — Single floating-label form component, not a framework.
+- asciidoctor-skins (suggested: heisenbug) — Skin collection for Asciidoctor output, not a named web framework.
+- normalize.css | normalize (suggested: npe) — Normalizer, explicitly out of scope
+- Pandoc Scholar (suggested: race) — Pandoc document-conversion toolkit, not a CSS framework
+- Sanitize.css | sanitize (suggested: npe) — Normalizer/reset, out of scope

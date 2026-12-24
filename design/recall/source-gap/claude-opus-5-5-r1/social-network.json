@@ -1,0 +1,481 @@
+{
+ "cid": "social-network",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "regional and non-English networks",
+   "why": "The harvested categories are English-Wikipedia parent categories, and country-specific services are filed in per-country subcategories or appear only in list articles.",
+   "answers": [
+    {
+     "name": "Sina Weibo",
+     "aliases": [
+      "Weibo"
+     ]
+    },
+    {
+     "name": "Qzone",
+     "aliases": [
+      "QQ Zone"
+     ]
+    },
+    {
+     "name": "Douban",
+     "aliases": []
+    },
+    {
+     "name": "Kaixin001",
+     "aliases": [
+      "Kaixin"
+     ]
+    },
+    {
+     "name": "Odnoklassniki",
+     "aliases": [
+      "OK.ru",
+      "OK"
+     ]
+    },
+    {
+     "name": "Nasza-klasa",
+     "aliases": [
+      "nk.pl",
+      "Nasza Klasa"
+     ]
+    },
+    {
+     "name": "StudiVZ",
+     "aliases": [
+      "VZ Netzwerke"
+     ]
+    },
+    {
+     "name": "Draugiem.lv",
+     "aliases": [
+      "Draugiem"
+     ]
+    },
+    {
+     "name": "Tuenti",
+     "aliases": []
+    },
+    {
+     "name": "iWiW",
+     "aliases": [
+      "iWiW.hu"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_social_networking_services",
+     "path": "",
+     "why": "table lists regional networks with country of origin"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Social_networking_service",
+     "path": "",
+     "why": "regional networks discussed by market"
+    }
+   ]
+  },
+  {
+   "kind": "defunct services",
+   "why": "Closed services are moved into a separate defunct subcategory, so the parent categories no longer list them directly.",
+   "answers": [
+    {
+     "name": "Path",
+     "aliases": []
+    },
+    {
+     "name": "Google Buzz",
+     "aliases": [
+      "Buzz"
+     ]
+    },
+    {
+     "name": "Yahoo! 360°",
+     "aliases": [
+      "Yahoo 360"
+     ]
+    },
+    {
+     "name": "Friends Reunited",
+     "aliases": []
+    },
+    {
+     "name": "Ping",
+     "aliases": [
+      "iTunes Ping"
+     ]
+    },
+    {
+     "name": "Jaiku",
+     "aliases": []
+    },
+    {
+     "name": "Pownce",
+     "aliases": []
+    },
+    {
+     "name": "Cohost",
+     "aliases": [
+      "cohost!"
+     ]
+    },
+    {
+     "name": "Orkut",
+     "aliases": []
+    },
+    {
+     "name": "Xanga",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Defunct social networking services",
+     "path": "",
+     "why": "enumerates closed services"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_defunct_social_networking_services",
+     "path": "",
+     "why": "dedicated list of defunct networks"
+    }
+   ]
+  },
+  {
+   "kind": "fediverse and decentralized networks",
+   "why": "Federated services are categorized as free software or under Fediverse, not under social networking websites.",
+   "answers": [
+    {
+     "name": "Diaspora",
+     "aliases": [
+      "diaspora*"
+     ]
+    },
+    {
+     "name": "Friendica",
+     "aliases": []
+    },
+    {
+     "name": "Pixelfed",
+     "aliases": []
+    },
+    {
+     "name": "Misskey",
+     "aliases": []
+    },
+    {
+     "name": "Pleroma",
+     "aliases": []
+    },
+    {
+     "name": "Hubzilla",
+     "aliases": []
+    },
+    {
+     "name": "GNU social",
+     "aliases": [
+      "StatusNet"
+     ]
+    },
+    {
+     "name": "Identi.ca",
+     "aliases": [
+      "identica"
+     ]
+    },
+    {
+     "name": "Firefish",
+     "aliases": [
+      "Calckey"
+     ]
+    },
+    {
+     "name": "Akkoma",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Fediverse",
+     "path": "",
+     "why": "enumerates fediverse platforms"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Fediverse",
+     "path": "",
+     "why": "software and platforms table"
+    }
+   ]
+  },
+  {
+   "kind": "niche-interest and geosocial networks",
+   "why": "Hobby, cataloguing and location networks are filed under topical categories such as social cataloging or geosocial, not under the generic social networking ones.",
+   "answers": [
+    {
+     "name": "Goodreads",
+     "aliases": []
+    },
+    {
+     "name": "Letterboxd",
+     "aliases": []
+    },
+    {
+     "name": "Untappd",
+     "aliases": []
+    },
+    {
+     "name": "Strava",
+     "aliases": []
+    },
+    {
+     "name": "Ravelry",
+     "aliases": []
+    },
+    {
+     "name": "Couchsurfing",
+     "aliases": []
+    },
+    {
+     "name": "Foursquare",
+     "aliases": [
+      "Swarm"
+     ]
+    },
+    {
+     "name": "Gowalla",
+     "aliases": []
+    },
+    {
+     "name": "LibraryThing",
+     "aliases": []
+    },
+    {
+     "name": "Nextdoor",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Social cataloging applications",
+     "path": "",
+     "why": "book, film and music networks"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Geosocial networking",
+     "path": "",
+     "why": "location-based networks"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_social_networking_services",
+     "path": "",
+     "why": "lists niche networks by focus"
+    }
+   ]
+  },
+  {
+   "kind": "recent Twitter alternatives and new apps (2020–2026)",
+   "why": "Newly launched apps are categorized slowly or only as mobile apps, so the category harvest lags behind their release.",
+   "answers": [
+    {
+     "name": "Threads",
+     "aliases": [
+      "Instagram Threads"
+     ]
+    },
+    {
+     "name": "BeReal",
+     "aliases": [
+      "BeReal."
+     ]
+    },
+    {
+     "name": "Lemon8",
+     "aliases": []
+    },
+    {
+     "name": "Post News",
+     "aliases": [
+      "Post"
+     ]
+    },
+    {
+     "name": "Spill",
+     "aliases": []
+    },
+    {
+     "name": "Hive Social",
+     "aliases": [
+      "Hive"
+     ]
+    },
+    {
+     "name": "Pebble",
+     "aliases": [
+      "T2"
+     ]
+    },
+    {
+     "name": "noplace",
+     "aliases": []
+    },
+    {
+     "name": "Clubhouse",
+     "aliases": []
+    },
+    {
+     "name": "Poparazzi",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Microblogging services",
+     "path": "",
+     "why": "enumerates microblogging services, including new ones"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Twitter_migration",
+     "path": "",
+     "why": "names the alternative platforms users moved to"
+    }
+   ]
+  },
+  {
+   "kind": "alt-tech networks",
+   "why": "These are grouped under the Alt-tech category and political topics rather than under social networking services.",
+   "answers": [
+    {
+     "name": "Gab",
+     "aliases": [
+      "Gab.com"
+     ]
+    },
+    {
+     "name": "Parler",
+     "aliases": []
+    },
+    {
+     "name": "Gettr",
+     "aliases": [
+      "GETTR"
+     ]
+    },
+    {
+     "name": "Truth Social",
+     "aliases": [
+      "Truth"
+     ]
+    },
+    {
+     "name": "MeWe",
+     "aliases": []
+    },
+    {
+     "name": "Minds",
+     "aliases": []
+    },
+    {
+     "name": "Locals",
+     "aliases": []
+    },
+    {
+     "name": "CloutHub",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Alt-tech",
+     "path": "",
+     "why": "enumerates alt-tech platforms"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Alt-tech",
+     "path": "",
+     "why": "lists the platforms"
+    }
+   ]
+  },
+  {
+   "kind": "mobile-first short-video and live-streaming networks",
+   "why": "App-centric services are filed under video-sharing or mobile software categories, not under the social networking website categories.",
+   "answers": [
+    {
+     "name": "TikTok",
+     "aliases": []
+    },
+    {
+     "name": "Douyin",
+     "aliases": []
+    },
+    {
+     "name": "Kuaishou",
+     "aliases": [
+      "Kwai"
+     ]
+    },
+    {
+     "name": "Snapchat",
+     "aliases": []
+    },
+    {
+     "name": "Musical.ly",
+     "aliases": [
+      "musically"
+     ]
+    },
+    {
+     "name": "Dubsmash",
+     "aliases": []
+    },
+    {
+     "name": "Likee",
+     "aliases": []
+    },
+    {
+     "name": "Triller",
+     "aliases": []
+    },
+    {
+     "name": "Periscope",
+     "aliases": []
+    },
+    {
+     "name": "Meerkat",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Mobile social software",
+     "path": "",
+     "why": "mobile-first social apps"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_social_networking_services",
+     "path": "",
+     "why": "includes app-based networks"
+    }
+   ]
+  }
+ ]
+}

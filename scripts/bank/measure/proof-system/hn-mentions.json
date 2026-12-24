@@ -1,7 +1,11 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "ACL2": [
+   "acl2",
+   31
+  ],
   "Agda": [
    "agda",
    140
@@ -74,6 +78,10 @@
    "hoare logic",
    32
   ],
+  "Homotopy type theory": [
+   "hott",
+   42
+  ],
   "Incorrectness logic": [
    "incorrectness logic",
    2
@@ -113,6 +121,10 @@
   "Natural deduction": [
    "natural deduction",
    22
+  ],
+  "Paramodulation": [
+   "paramodulation",
+   1
   ],
   "Positivstellensatz refutations": [
    "positivstellensatz",
@@ -161,6 +173,10 @@
   "Superposition calculus": [
    "superposition calculus",
    1
+  ],
+  "Twelf": [
+   "twelf",
+   2
   ],
   "epsilon calculus": [
    "hilbert's epsilon",

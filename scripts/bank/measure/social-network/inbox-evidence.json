@@ -108,12 +108,40 @@
    "when": "2026-12-07"
   }
  ],
+ "Airchat": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Air Chat",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Airtime": [
   {
    "source": "https://en.wikipedia.org/wiki/Airtime.com",
    "text": "Social media website",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Akkoma": [
+  {
+   "source": "github:emilebosch/awesome-fediverse README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/emilebosch/awesome-fediverse/README.md",
+   "text": "Akkoma",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Amen": [
@@ -245,6 +273,14 @@
    "text": "Social network and creative research platform",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Arto": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Arto.com",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "AsianAve": [
@@ -463,12 +499,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Bonfire": [
+  {
+   "source": "https://github.com/emilebosch/awesome-fediverse/README.md",
+   "text": "Bonfire",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "BookLikes": [
   {
    "source": "https://en.wikipedia.org/wiki/BookLikes",
    "text": "Social cataloging website",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Bookwyrm": [
+  {
+   "source": "https://github.com/emilebosch/awesome-fediverse/README.md",
+   "text": "Bookwyrm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Bottlenotes": [
@@ -694,6 +746,28 @@
    "when": "2026-12-07"
   }
  ],
+ "CloutHub": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Alt-tech",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cobalt": [
+  {
+   "source": "https://github.com/emilebosch/awesome-fediverse/README.md",
+   "text": "Cobalt",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Cohost": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_social_networking_services",
@@ -837,12 +911,34 @@
    "when": "2026-12-06"
   }
  ],
+ "Damus": [
+  {
+   "source": "github:aljazceru/awesome-nostr README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Dayviews": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_social_networking_services",
    "text": "Dayviews",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "DeadJournal": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Dead Journal",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Diary-X": [
@@ -1024,6 +1120,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Epicyon": [
+  {
+   "source": "https://github.com/emilebosch/awesome-fediverse/README.md",
+   "text": "Epicyon",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Everloop": [
   {
    "source": "https://en.wikipedia.org/wiki/Everloop",
@@ -1118,6 +1222,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Farcaster": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Warpcast",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "FetLife": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_social_networking_services",
@@ -1171,6 +1283,26 @@
    "under": "Wikipedia Category:Social networking services (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Firefish": [
+  {
+   "source": "github:emilebosch/awesome-fediverse README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Calckey",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/emilebosch/awesome-fediverse/README.md",
+   "text": "FireFish",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Firefly": [
@@ -1273,6 +1405,14 @@
    "under": "Wikipedia Category:Social networking websites (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Foundkey": [
+  {
+   "source": "https://github.com/emilebosch/awesome-fediverse/README.md",
+   "text": "Foundkey",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Foursquare": [
@@ -1474,6 +1614,26 @@
    "text": "GetGlue",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "GoToSocial": [
+  {
+   "source": "github:emilebosch/awesome-fediverse README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GTS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/emilebosch/awesome-fediverse/README.md",
+   "text": "GotoSocial",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Gogoyoko": [
@@ -1732,6 +1892,26 @@
    "when": "2026-12-06"
   }
  ],
+ "Hubzilla": [
+  {
+   "source": "github:emilebosch/awesome-fediverse README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Red Matrix",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/emilebosch/awesome-fediverse/README.md",
+   "text": "Hubzilla",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "I Had Cancer": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_social_networking_services",
@@ -1823,6 +2003,14 @@
    "text": "Influenster",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "InsaneJournal": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Insane Journal",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Inspire": [
@@ -2115,6 +2303,32 @@
    "when": "2026-12-07"
   }
  ],
+ "LibraryThing": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_social_networking_services",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Social cataloging applications",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:LibraryThing",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Library Thing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Lifeknot": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_social_networking_services",
@@ -2196,6 +2410,14 @@
    "text": "Social media application",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Locals": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Loops": [
@@ -2318,6 +2540,20 @@
    "text": "Cannabis community social network",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Mastodon": [
+  {
+   "source": "https://github.com/emilebosch/awesome-fediverse/README.md",
+   "text": "Hometown",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/emilebosch/awesome-fediverse/README.md",
+   "text": "Mastodon Glitch Edition (glitch-soc)",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Matmice": [
@@ -3088,6 +3324,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Pinetta": [
+  {
+   "source": "https://github.com/emilebosch/awesome-fediverse/README.md",
+   "text": "Pinetta",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Pixelfed": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_social_networking_services",
@@ -3164,6 +3408,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Plume": [
+  {
+   "source": "https://github.com/emilebosch/awesome-fediverse/README.md",
+   "text": "Plume",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Plus+": [
   {
    "source": "https://en.wikipedia.org/wiki/Plus%2B",
@@ -3215,6 +3467,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Post News": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Post, Post News",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Posterous": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_social_networking_services",
@@ -3248,6 +3508,28 @@
    "text": "Japanese social networking website",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Primal": [
+  {
+   "source": "github:aljazceru/awesome-nostr README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pubcast": [
+  {
+   "source": "https://github.com/emilebosch/awesome-fediverse/README.md",
+   "text": "Pubcast",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "PureVolume": [
@@ -3563,6 +3845,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Sharkey": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Shelfari": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_defunct_social_networking_services",
@@ -3704,6 +3994,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Socialhome": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Soul": [
   {
    "source": "https://en.wikipedia.org/wiki/Soul_%28app%29",
@@ -3720,6 +4018,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Soundstorm": [
+  {
+   "source": "https://github.com/emilebosch/awesome-fediverse/README.md",
+   "text": "Soundstorm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Soup.io": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_defunct_social_networking_services",
@@ -3733,6 +4039,14 @@
    "under": "Wikipedia Category:Social networking services (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Spill": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Spire": [
@@ -3835,6 +4149,20 @@
    "text": "Social media site for investors",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Strava": [
+  {
+   "source": "wiki:Strava",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Streamzoo": [
@@ -3983,6 +4311,14 @@
    "under": "Wikipedia Category:Social networking services (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Takahē": [
+  {
+   "source": "https://github.com/emilebosch/awesome-fediverse/README.md",
+   "text": "Takahē",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "TakingITGlobal": [
@@ -4830,6 +5166,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Zing Me": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ZingMe",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Zoo.gr": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_social_networking_services",
@@ -4978,6 +5322,14 @@
    "when": "2026-12-06"
   }
  ],
+ "friend.tech": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called friendtech",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "iFunny": [
   {
    "source": "https://en.wikipedia.org/wiki/IFunny",
@@ -5051,6 +5403,14 @@
    "text": "myYearbook",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "noplace": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called No Place",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "pixiv": [

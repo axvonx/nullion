@@ -1,14 +1,58 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "Auction algorithm": [
+   "auction algorithm",
+   2
+  ],
+  "Augmenting path algorithm": [
+   "augmenting path",
+   1
+  ],
   "Bellman-Ford algorithm": [
    "bellman-ford",
    6
   ],
+  "Best-first search": [
+   "best-first search",
+   3
+  ],
+  "Biconnected components": [
+   "biconnected components",
+   2
+  ],
+  "Bridges": [
+   "bridge finding",
+   1
+  ],
+  "Chaitin's algorithm": [
+   "chaitin's algorithm",
+   1
+  ],
   "Christofides algorithm": [
    "christofides",
    4
+  ],
+  "Connected-component labeling": [
+   "connected-component labeling",
+   1
+  ],
+  "Constrained Shortest Path First": [
+   "cspf",
+   1
+  ],
+  "Critical path method": [
+   "critical path analysis",
+   5
+  ],
+  "Customizable contraction hierarchies": [
+   "customizable contraction hierarchies",
+   1
+  ],
+  "Customizable route planning": [
+   "customizable route planning",
+   1
   ],
   "D* Lite": [
    "d star lite",
@@ -16,6 +60,10 @@
   ],
   "DSatur": [
    "dsatur",
+   1
+  ],
+  "Deutsch–Schorr–Waite algorithm": [
+   "deutsch-schorr-waite",
    1
   ],
   "Dijkstra's algorithm": [
@@ -30,6 +78,10 @@
    "blossom algorithm",
    1
   ],
+  "Flood fill": [
+   "flood fill",
+   54
+  ],
   "Floyd-Warshall algorithm": [
    "floyd-warshall",
    5
@@ -37,6 +89,14 @@
   "Ford-Fulkerson algorithm": [
    "ford-fulkerson",
    2
+  ],
+  "Gale–Shapley algorithm": [
+   "gale-shapley",
+   15
+  ],
+  "HITS": [
+   "hits algorithm",
+   1
   ],
   "HITS algorithm": [
    "hits algorithm",
@@ -50,8 +110,16 @@
    "held-karp",
    1
   ],
+  "Highway hierarchies": [
+   "highway hierarchies",
+   2
+  ],
   "Hopcroft-Karp algorithm": [
    "hopcroft-karp",
+   1
+  ],
+  "Hub labeling": [
+   "hub labels",
    1
   ],
   "Hungarian algorithm": [
@@ -60,6 +128,10 @@
   ],
   "Johnson's algorithm": [
    "johnson's algorithm",
+   1
+  ],
+  "K shortest path routing": [
+   "k shortest path routing",
    1
   ],
   "Kahn's algorithm": [
@@ -78,9 +150,29 @@
    "kruskal",
    22
   ],
+  "Label propagation algorithm": [
+   "label propagation algorithm",
+   1
+  ],
   "Leiden algorithm": [
    "leiden clustering",
    4
+  ],
+  "Lengauer-Tarjan dominator algorithm": [
+   "lengauer-tarjan",
+   5
+  ],
+  "Maximum cardinality search": [
+   "maximum cardinality search",
+   1
+  ],
+  "Mega-Merger": [
+   "mega-merger",
+   11
+  ],
+  "Out-of-kilter algorithm": [
+   "out-of-kilter",
+   9
   ],
   "PageRank": [
    "pagerank",
@@ -90,7 +182,19 @@
    "prims algorithm",
    1
   ],
+  "Schorr-Waite algorithm": [
+   "schorr-waite",
+   1
+  ],
+  "Stable marriage algorithm": [
+   "stable marriage",
+   17
+  ],
   "Stoer-Wagner algorithm": [
+   "stoer-wagner",
+   1
+  ],
+  "Stoer-Wagner minimum cut": [
    "stoer-wagner",
    1
   ],

@@ -1073,6 +1073,13 @@
    "redirect": true,
    "to": "Cairo"
   },
+  "Analytic Rendering Interface": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Ancient cairo": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1087,6 +1094,27 @@
    "redirect": true,
    "to": "Core Image"
   },
+  "Argonaut BRender": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Brook": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Brook"
+  },
+  "CGI": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "CGI"
+  },
   "Cairene": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1095,6 +1123,13 @@
    ],
    "redirect": true,
    "to": "Cairo"
+  },
+  "Cairo Graphics": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Cairo in the middle ages": {
    "disambiguation": false,
@@ -1303,6 +1338,13 @@
    "redirect": true,
    "to": "PHIGS"
   },
+  "Forge": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Forge"
+  },
   "GDI printer": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1393,12 +1435,33 @@
    "redirect": true,
    "to": "Graphics Device Interface"
   },
+  "Graphical Kernel System": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Graphical Kernel System"
+  },
+  "Graphical Kernel System 3D": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Graphics Device Interface": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": "Graphics Device Interface"
+  },
+  "HP Starbase": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Handle of Device Context": {
    "disambiguation": false,
@@ -1514,6 +1577,13 @@
    "redirect": true,
    "to": "Simple DirectMedia Layer"
   },
+  "Low Level Graphics Library": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Mantle amd": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1585,6 +1655,13 @@
    "rcats": [],
    "redirect": false,
    "to": "Molehill"
+  },
+  "NVIDIA Rendering Hardware Interface": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Nvidia Compute Unified Device Architecture": {
    "disambiguation": false,
@@ -1669,6 +1746,13 @@
    "redirect": true,
    "to": "OptiX"
   },
+  "PHIGS Extension to X": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "PRMan": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1712,6 +1796,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Al Qahirah"
+  },
+  "RAVE": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "RAVE"
   },
   "RISpec": {
    "disambiguation": false,
@@ -1763,6 +1854,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Simple DirectMedia Layer"
+  },
+  "SGI GL": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Simple DirectMedia Library": {
    "disambiguation": false,
@@ -1838,12 +1936,26 @@
    "redirect": true,
    "to": "Vulkan"
   },
+  "Vulkan Safety Critical": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "VulkanRT": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Vulkan"
+  },
+  "Web Computing Language": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Web Graphics Library": {
    "disambiguation": false,
@@ -1877,12 +1989,26 @@
    "redirect": false,
    "to": null
   },
+  "Windows Presentation Foundation 3D": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Windows Printing System": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Graphics Device Interface"
+  },
+  "XNA": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "XNA"
   },
   "glNext": {
    "disambiguation": false,
@@ -1893,6 +2019,13 @@
    ],
    "redirect": true,
    "to": "Vulkan"
+  },
+  "oneAPI Level Zero": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "القاهرة": {
    "disambiguation": false,

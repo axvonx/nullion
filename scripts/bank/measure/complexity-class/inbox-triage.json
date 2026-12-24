@@ -1,4 +1,22 @@
 {
+ "2-EXPSPACE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Double exponential space class."
+  }
+ ],
+ "3-EXPTIME": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Triple exponential time class."
+  }
+ ],
  "ACC^0": [
   {
    "outcome": "left: clashes with a tiered name",
@@ -13,6 +31,22 @@
    "verdict": "accept",
    "when": "2026-12-22 05:15 UTC",
    "why": "ACC0 is a standard circuit class in Complexity Zoo and Wikipedia."
+  },
+  {
+   "outcome": "left: clashes with a tiered name",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "ACC0 is a standard circuit class."
+  }
+ ],
+ "ACKERMANN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "ACKERMANN is a fast-growing complexity class."
   }
  ],
  "AC^0/poly": [
@@ -29,6 +63,47 @@
    "verdict": "accept",
    "when": "2026-12-22 05:15 UTC",
    "why": "AC0 with polynomial advice; nonuniform class in the literature."
+  },
+  {
+   "first_why": "Nonuniform AC0 with poly advice is unclear as a separately named class.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "AC0",
+   "outcome": "aliased to AC0",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "AC0 is nonuniform by default; poly advice adds nothing beyond AC0."
+  }
+ ],
+ "AEXP(poly)": [
+  {
+   "outcome": "left: the precision guard flagged it (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.)",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Alternating exponential time with poly alternations, in Complexity Zoo."
+  }
+ ],
+ "AM^cc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Communication complexity analogue of AM."
+  }
+ ],
+ "APEPP": [
+  {
+   "first_why": "Total function class, outside decision problems.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Named TFNP subclass in the literature; bank accepts PPAD-style classes."
   }
  ],
  "APP": [
@@ -63,6 +138,25 @@
    "verdict": "accept",
    "when": "2026-12-22 05:15 UTC",
    "why": "Standard approximation complexity class; Wikipedia category Complexity classes."
+  },
+  {
+   "first_why": "Optimization approximation class, not clearly decision problems.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Named class in Wikipedia's complexity classes category and the Complexity Zoo."
+  }
+ ],
+ "A[1]": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Parameterized A-hierarchy class."
   }
  ],
  "BH_2": [
@@ -72,6 +166,36 @@
    "verdict": "accept",
    "when": "2026-12-18 01:26 UTC",
    "why": "Second level of the Boolean hierarchy (DP)."
+  }
+ ],
+ "BP(NP_R^0)": [
+  {
+   "first_why": "BSS real-number model class; obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Koiran's Boolean part of constant-free NP over reals; named class."
+  }
+ ],
+ "BPLD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Randomized local decision class."
+  }
+ ],
+ "BPP^cc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Communication complexity BPP."
   }
  ],
  "BP·PP": [
@@ -95,6 +219,15 @@
    "why": "BQP relativized to oracle A; relativized classes are in scope."
   }
  ],
+ "CBPL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Catalytic bounded-error logspace class."
+  }
+ ],
  "CL (Catalytic Logspace)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
@@ -108,6 +241,13 @@
    "run": "precision check 6/8; flagged (stayed in the Inbox): NP/1 (No source; NP/1 (one bit of advice) is not clearly a standard named zoo class, and alias 'NP/one' is a variant. Unsure it exists.); AC^0/poly (No source; AC0/poly is just AC0 with polynomial advice, which equals nonuniform AC0 (unrestricted), so not a distinct standard named class; unsure it exists as a name.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:15 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 23:00 UTC",
    "why": ""
   }
  ],
@@ -131,6 +271,76 @@
    "verdict": "accept",
    "when": "2026-12-22 05:15 UTC",
    "why": "Complexity Zoo class; bank already accepts counting classes such as #P."
+  },
+  {
+   "first_why": "Counting-style class; not confirmed as a decision class.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Complexity Zoo class; bank already accepts counting classes such as #P."
+  }
+ ],
+ "CLP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Catalytic logspace polynomial-time class from catalytic computing."
+  }
+ ],
+ "CLS": [
+  {
+   "first_why": "Total search class (TFNP subclass), not decision.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Continuous Local Search; established named class like PPAD, which the bank accepts."
+  }
+ ],
+ "CNL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Catalytic nondeterministic logspace."
+  }
+ ],
+ "CSPACE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Catalytic space class."
+  }
+ ],
+ "CUL": [
+  {
+   "first_why": "Catalytic unambiguous logspace; recent and obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Catalytic unambiguous logspace, defined in the catalytic computation literature."
+  }
+ ],
+ "Choiceless Logarithmic Space": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Choiceless Logarithmic Space is a named class in descriptive complexity"
   }
  ],
  "D#P": [
@@ -155,6 +365,26 @@
    "verdict": "alias",
    "when": "2026-12-22 05:15 UTC",
    "why": "Zoo lists D#P as another name for GapP."
+  },
+  {
+   "first_why": "Counting-related Zoo class; scope excludes counting classes.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "GapP",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Zoo lists D#P as another name for GapP."
+  }
+ ],
+ "DMRC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Deterministic MapReduce class from Karloff et al."
   }
  ],
  "DiffAC⁰": [
@@ -177,6 +407,64 @@
    "verdict": "accept",
    "when": "2026-12-22 05:15 UTC",
    "why": "Complexity Zoo class: difference of #AC0 functions."
+  },
+  {
+   "first_why": "Zoo-style class but likely a function class.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Complexity Zoo class: difference of #AC0 functions."
+  }
+ ],
+ "DynAC0": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Dynamic complexity class."
+  }
+ ],
+ "DynCQ": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Dynamic complexity class of conjunctive queries."
+  }
+ ],
+ "DynProp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Dynamic complexity class with propositional updates."
+  }
+ ],
+ "DynQF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Dynamic complexity class with quantifier-free updates."
+  }
+ ],
+ "EOPL": [
+  {
+   "first_why": "Total function class, not decision.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "End of Potential Line; named TFNP subclass in the literature."
   }
  ],
  "FO": [
@@ -189,6 +477,51 @@
    "verdict": "accept",
    "when": "2026-12-18 01:26 UTC",
    "why": "Descriptive complexity class of first-order-definable languages."
+  }
+ ],
+ "FO(DTC)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Descriptive complexity logic class, equals L."
+  }
+ ],
+ "FO(LFP)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Least fixed point logic, captures P."
+  }
+ ],
+ "FO(PFP)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Partial fixed point logic, captures PSPACE."
+  }
+ ],
+ "FO(TC)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Transitive closure logic, captures NL."
+  }
+ ],
+ "First-order logic": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "First-order logic is a logic, not a class name; the class is AC0"
   }
  ],
  "GI": [
@@ -210,6 +543,16 @@
    "run": "precision check 6/8; flagged (stayed in the Inbox): NP/1 (No source; NP/1 (one bit of advice) is not clearly a standard named zoo class, and alias 'NP/one' is a variant. Unsure it exists.); AC^0/poly (No source; AC0/poly is just AC0 with polynomial advice, which equals nonuniform AC0 (unrestricted), so not a distinct standard named class; unsure it exists as a name.)",
    "verdict": "accept",
    "when": "2026-12-22 05:15 UTC",
+   "why": "Zoo class of problems reducible to graph isomorphism."
+  },
+  {
+   "first_why": "Graph isomorphism class versus the problem; ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
    "why": "Zoo class of problems reducible to graph isomorphism."
   }
  ],
@@ -233,6 +576,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:15 UTC",
    "why": "Named class of problems complete for GI, like NP-complete; listed among complexity classes."
+  },
+  {
+   "first_why": "Set of problems complete for GI; not clearly a class.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Named class of problems complete for GI, like NP-complete; listed among complexity classes."
   }
  ],
  "GapAC0": [
@@ -255,6 +608,34 @@
    "verdict": "accept",
    "when": "2026-12-22 05:15 UTC",
    "why": "Complexity Zoo class GapAC0."
+  },
+  {
+   "first_why": "Gap function class; may be out of scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Complexity Zoo class GapAC0."
+  }
+ ],
+ "Grzegorczyk hierarchy": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Grzegorczyk hierarchy is a function hierarchy, not a decision class"
+  }
+ ],
+ "HO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "HO is higher-order logic class, equals ELEMENTARY"
   }
  ],
  "IOP": [
@@ -277,6 +658,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:15 UTC",
    "why": "Interactive oracle proofs: unsure it is used as a class name."
+  },
+  {
+   "first_why": "Interactive oracle proofs is a proof system, not clearly a class.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Interactive oracle proofs: unsure it is used as a class name."
   }
  ],
  "L/poly": [
@@ -293,6 +684,43 @@
    "verdict": "accept",
    "when": "2026-12-22 05:15 UTC",
    "why": "Nonuniform logspace with polynomial advice; Wikipedia article exists."
+  },
+  {
+   "outcome": "left: clashes with a tiered name",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Nonuniform logspace with advice; standard class."
+  }
+ ],
+ "LCL": [
+  {
+   "first_why": "Distributed problem family; unclear as complexity class.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Family of distributed problems, not a resource-bounded complexity class."
+  }
+ ],
+ "LCP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Locally checkable proofs class in distributed computing."
+  }
+ ],
+ "LD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Local decision class."
   }
  ],
  "LogLog": [
@@ -314,6 +742,16 @@
    "run": "precision check 6/8; flagged (stayed in the Inbox): NP/1 (No source; NP/1 (one bit of advice) is not clearly a standard named zoo class, and alias 'NP/one' is a variant. Unsure it exists.); AC^0/poly (No source; AC0/poly is just AC0 with polynomial advice, which equals nonuniform AC0 (unrestricted), so not a distinct standard named class; unsure it exists as a name.)",
    "verdict": "unsure",
    "when": "2026-12-22 05:15 UTC",
+   "why": "Cannot confirm a class named LogLog."
+  },
+  {
+   "first_why": "Unclear what class this names.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 23:00 UTC",
    "why": "Cannot confirm a class named LogLog."
   }
  ],
@@ -349,6 +787,43 @@
    "verdict": "accept",
    "when": "2026-12-22 05:15 UTC",
    "why": "Complexity Zoo class: majority of AC0."
+  },
+  {
+   "first_why": "Unverified; unclear Zoo class.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Complexity Zoo class: majority of AC0."
+  }
+ ],
+ "MIP^co": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Commuting-operator MIP class."
+  }
+ ],
+ "MRC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "MapReduce class from Karloff et al."
+  }
+ ],
+ "M[1]": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Parameterized M-hierarchy class."
   }
  ],
  "MaxNP": [
@@ -383,6 +858,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:15 UTC",
    "why": "Complexity Zoo class MaxSNP."
+  },
+  {
+   "first_why": "Optimization class, not decision problems.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Complexity Zoo class MaxSNP."
   }
  ],
  "MaxSNP_0": [
@@ -404,6 +889,16 @@
    "run": "precision check 6/8; flagged (stayed in the Inbox): NP/1 (No source; NP/1 (one bit of advice) is not clearly a standard named zoo class, and alias 'NP/one' is a variant. Unsure it exists.); AC^0/poly (No source; AC0/poly is just AC0 with polynomial advice, which equals nonuniform AC0 (unrestricted), so not a distinct standard named class; unsure it exists as a name.)",
    "verdict": "accept",
    "when": "2026-12-22 05:15 UTC",
+   "why": "Complexity Zoo class MaxSNP0, the generating class of MaxSNP."
+  },
+  {
+   "first_why": "Optimization class variant; not decision problems.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
    "why": "Complexity Zoo class MaxSNP0, the generating class of MaxSNP."
   }
  ],
@@ -427,6 +922,34 @@
    "verdict": "accept",
    "when": "2026-12-22 05:15 UTC",
    "why": "Complexity Zoo modular counting class ModP."
+  },
+  {
+   "first_why": "Modular counting class; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Complexity Zoo modular counting class ModP."
+  }
+ ],
+ "NLD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Nondeterministic local decision class."
+  }
+ ],
+ "NONELEMENTARY": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "NONELEMENTARY is a named complexity class in the literature"
   }
  ],
  "NP-equivalent": [
@@ -448,6 +971,16 @@
    "run": "precision check 6/8; flagged (stayed in the Inbox): NP/1 (No source; NP/1 (one bit of advice) is not clearly a standard named zoo class, and alias 'NP/one' is a variant. Unsure it exists.); AC^0/poly (No source; AC0/poly is just AC0 with polynomial advice, which equals nonuniform AC0 (unrestricted), so not a distinct standard named class; unsure it exists as a name.)",
    "verdict": "accept",
    "when": "2026-12-22 05:15 UTC",
+   "why": "Wikipedia complexity class; function classes are in per the 2026-12-09 ruling."
+  },
+  {
+   "first_why": "Concerns function problems; scope ambiguous.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
    "why": "Wikipedia complexity class; function classes are in per the 2026-12-09 ruling."
   }
  ],
@@ -474,6 +1007,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:15 UTC",
    "why": "NP with one bit of advice; Complexity Zoo lists NP/1."
+  },
+  {
+   "first_why": "NP with 1-bit advice; unclear if named in literature.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "NP with one bit of advice; used in advice hierarchy literature."
   }
  ],
  "NP^A": [
@@ -483,6 +1026,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:15 UTC",
    "why": "NP relativized to oracle A; in scope as relativized class."
+  }
+ ],
+ "NP^cc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Communication complexity NP."
+  }
+ ],
+ "NP_R": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "NP over the reals (BSS model) is a real class"
   }
  ],
  "P-LOCAL": [
@@ -504,6 +1065,16 @@
    "run": "precision check 6/8; flagged (stayed in the Inbox): NP/1 (No source; NP/1 (one bit of advice) is not clearly a standard named zoo class, and alias 'NP/one' is a variant. Unsure it exists.); AC^0/poly (No source; AC0/poly is just AC0 with polynomial advice, which equals nonuniform AC0 (unrestricted), so not a distinct standard named class; unsure it exists as a name.)",
    "verdict": "accept",
    "when": "2026-12-22 05:15 UTC",
+   "why": "Complexity Zoo distributed class P-LOCAL."
+  },
+  {
+   "first_why": "Local-search-style class; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
    "why": "Complexity Zoo distributed class P-LOCAL."
   }
  ],
@@ -527,6 +1098,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:15 UTC",
    "why": "Complexity Zoo randomized distributed class P-RLOCAL."
+  },
+  {
+   "first_why": "Local-search-style class; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Complexity Zoo randomized distributed class P-RLOCAL."
   }
  ],
  "PAC^0": [
@@ -548,6 +1129,16 @@
    "run": "precision check 6/8; flagged (stayed in the Inbox): NP/1 (No source; NP/1 (one bit of advice) is not clearly a standard named zoo class, and alias 'NP/one' is a variant. Unsure it exists.); AC^0/poly (No source; AC0/poly is just AC0 with polynomial advice, which equals nonuniform AC0 (unrestricted), so not a distinct standard named class; unsure it exists as a name.)",
    "verdict": "accept",
    "when": "2026-12-22 05:15 UTC",
+   "why": "Complexity Zoo class: probabilistic AC0."
+  },
+  {
+   "first_why": "Possible probabilistic AC0 class; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
    "why": "Complexity Zoo class: probabilistic AC0."
   }
  ],
@@ -571,6 +1162,58 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:15 UTC",
    "why": "Ambiguous acronym; cannot confirm as a class."
+  },
+  {
+   "first_why": "Ambiguous acronym.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Ambiguous acronym; cannot confirm as a class."
+  }
+ ],
+ "PH^cc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Communication complexity polynomial hierarchy PH^cc is a real class"
+  }
+ ],
+ "PLC": [
+  {
+   "first_why": "Polynomial Long Choice is a TFNP-related class; function/search class, scope unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Polynomial Long Choice; named TFNP subclass in recent literature."
+  }
+ ],
+ "PPA-k": [
+  {
+   "first_why": "PPA-k is a TFNP search class family; non-decision",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Mod-k PPA variants; named classes in the literature."
+  }
+ ],
+ "PP^cc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "PP^cc is a Babai-Frankl-Simon communication complexity class"
   }
  ],
  "PSPACE^PSPACE": [
@@ -582,6 +1225,36 @@
    "why": "Listed explicitly in scope sub-kinds as oracle-relative class."
   }
  ],
+ "PSPACE^cc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "PSPACE^cc is a communication complexity class"
+  }
+ ],
+ "PTIME (relational queries)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 23:00 UTC",
+   "why": ""
+  }
+ ],
+ "PWPP": [
+  {
+   "first_why": "PWPP is a TFNP search class, not decision",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Polynomial Weak Pigeonhole Principle; established named class."
+  }
+ ],
  "P^A": [
   {
    "outcome": "accepted",
@@ -589,6 +1262,34 @@
    "verdict": "accept",
    "when": "2026-12-22 05:15 UTC",
    "why": "P^A named explicitly in scope as relativized class."
+  }
+ ],
+ "Polynomial hierarchy (PH)": [
+  {
+   "of": "PH",
+   "outcome": "aliased to PH",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Polynomial hierarchy is the full name of PH"
+  }
+ ],
+ "PreciseQMA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "PreciseQMA is a defined quantum class in literature"
+  }
+ ],
+ "QCPH": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "QCPH is a quantum-classical polynomial hierarchy class from literature"
   }
  ],
  "QL": [
@@ -611,6 +1312,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:15 UTC",
    "why": "Possibly quantum logspace; cannot confirm this name."
+  },
+  {
+   "first_why": "Possibly quantum logspace; ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Possibly quantum logspace; cannot confirm this name."
   }
  ],
  "SIZE": [
@@ -625,6 +1336,114 @@
    "why": "Bare family name without a bound; a fragment of SIZE(f(n))."
   }
  ],
+ "SO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "SO is second-order logic, equals PH in descriptive complexity"
+  }
+ ],
+ "SO(Horn)": [
+  {
+   "outcome": "left: the precision guard flagged it (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "SO-Horn is a descriptive class equal to P"
+  }
+ ],
+ "SO(Krom)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "SO-Krom is a descriptive class equal to NL"
+  }
+ ],
+ "SOPL": [
+  {
+   "first_why": "SOPL is a TFNP search class, not decision",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Sink of Potential Line; named TFNP subclass."
+  }
+ ],
+ "Star-free languages": [
+  {
+   "first_why": "Star-free languages is a language class, equal to FO; not a complexity class name",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Formal language class, not a resource-bounded complexity class."
+  }
+ ],
+ "UEOPL": [
+  {
+   "first_why": "UEOPL is a TFNP search class, not decision",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Unique End of Potential Line; named TFNP subclass."
+  }
+ ],
+ "UPP^cc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "UPP^cc is a communication complexity class"
+  }
+ ],
+ "VBP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "VBP is a Valiant algebraic complexity class"
+  }
+ ],
+ "VF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "VF is a Valiant algebraic class (formula size)"
+  }
+ ],
+ "VNP": [
+  {
+   "outcome": "left: the precision guard flagged it (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.)",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "VNP is Valiant's algebraic class"
+  }
+ ],
+ "VP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "VP is Valiant's algebraic class"
+  }
+ ],
  "W hierarchy": [
   {
    "first_why": "Hierarchy of classes W[t], not a single class.",
@@ -635,6 +1454,24 @@
    "verdict": "reject",
    "when": "2026-12-18 01:26 UTC",
    "why": "A hierarchy of classes W[t], not a single class."
+  }
+ ],
+ "W[2]": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "W[2] is a parameterized complexity class in the W-hierarchy"
+  }
+ ],
+ "XALP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "XALP is a parameterized class from Bodlaender et al."
   }
  ],
  "XL": [
@@ -657,6 +1494,25 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:15 UTC",
    "why": "Cannot confirm a complexity class named XL."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Parameterized slicewise logspace class XL."
+  }
+ ],
+ "avgUnitaryBQP": [
+  {
+   "first_why": "avgUnitaryBQP is obscure; unclear it is a standard named class",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Defined in the unitary complexity literature (Bostanci et al.)."
   }
  ],
  "coCSL": [
@@ -666,6 +1522,135 @@
    "verdict": "accept",
    "when": "2026-12-18 01:26 UTC",
    "why": "Complement of context-sensitive languages; class literature name."
+  }
+ ],
+ "coNP^cc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "coNP^cc is a communication complexity class"
+  }
+ ],
+ "para-NP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "para-NP is a parameterized complexity class"
+  }
+ ],
+ "slicewise": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "slicewise is an adjective for XP, not a class name"
+  }
+ ],
+ "stateBQP": [
+  {
+   "first_why": "stateBQP is a state synthesis class, not decision problems",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Named state synthesis complexity class in the literature."
+  }
+ ],
+ "statePSPACE": [
+  {
+   "first_why": "statePSPACE is a state synthesis class, not decision problems",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.)",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Named state synthesis complexity class in the literature."
+  }
+ ],
+ "stateQIP": [
+  {
+   "first_why": "stateQIP is a state synthesis class, not decision problems",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Named state synthesis complexity class in the literature."
+  }
+ ],
+ "stateQMA": [
+  {
+   "first_why": "stateQMA is a state synthesis class, not decision problems",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Named state synthesis complexity class in the literature."
+  }
+ ],
+ "transitive closure logic": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Transitive closure logic is a logic, not a class name"
+  }
+ ],
+ "unitaryBQP": [
+  {
+   "first_why": "unitaryBQP is a unitary synthesis class, not decision problems",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Named unitary synthesis complexity class in the literature."
+  }
+ ],
+ "unitaryPSPACE": [
+  {
+   "first_why": "unitaryPSPACE is a unitary synthesis class, not decision problems",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Named unitary synthesis complexity class in the literature."
+  }
+ ],
+ "unitaryQIP": [
+  {
+   "first_why": "unitaryQIP is a unitary synthesis class, not decision problems",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Named unitary synthesis complexity class in the literature."
+  }
+ ],
+ "weft": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Weft is a parameter of the W-hierarchy circuit depth, not a class itself."
   }
  ],
  "Φ2P": [
@@ -687,6 +1672,16 @@
    "run": "precision check 6/8; flagged (stayed in the Inbox): NP/1 (No source; NP/1 (one bit of advice) is not clearly a standard named zoo class, and alias 'NP/one' is a variant. Unsure it exists.); AC^0/poly (No source; AC0/poly is just AC0 with polynomial advice, which equals nonuniform AC0 (unrestricted), so not a distinct standard named class; unsure it exists as a name.)",
    "verdict": "unsure",
    "when": "2026-12-22 05:15 UTC",
+   "why": "May be a garbled Delta_2P; cannot confirm."
+  },
+  {
+   "first_why": "Garbled form of Delta_2P perhaps.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 23:00 UTC",
    "why": "May be a garbled Delta_2P; cannot confirm."
   }
  ]

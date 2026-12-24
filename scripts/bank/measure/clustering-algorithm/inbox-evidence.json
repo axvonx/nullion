@@ -1,10 +1,40 @@
 {
+ "4C": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Clustering_high-dimensional_data",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called 4C algorithm, computing correlation connected clusters",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Adaptive Resonance Theory": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Alternating k-medoids": [
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "Alternating k-medoids",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Anderberg": [
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "Anderberg",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "AutoClass": [
@@ -15,12 +45,238 @@
    "when": "2026-12-21"
   }
  ],
+ "BETULA k-Means": [
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "BETULA k-Means",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BICO": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BIRCH Leaf Clustering": [
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "BIRCH Leaf Clustering",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BIRCH k-Means": [
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "BIRCH k-Means",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BLASTClust": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Sequence_clustering",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BLAST Clust",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Bayesian Hierarchical Clustering": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "BiMax": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Biclustering",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Bimax, Bimax algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Buckshot": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called buckshot clustering",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CACTUS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Clustering Categorical Data Using Summaries",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CASH": [
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "CASH",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CD-HIT": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Sequence_clustering",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called CDHIT, cd-hit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CFSFDP (Density Peak Clustering)": [
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "CFSFDP Density-Peak Clustering",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CLICK": [
+  {
+   "source": "github:seandavi/awesome-single-cell README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Sequence_clustering",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Cluster Identification via Connectivity Kernels",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CLOPE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Clustering with sLOPE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "COOLCAT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called COOLCAT algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "COPAC": [
+  {
+   "source": "github:elki-project/elki elki-clustering/src/main/java/elki/clustering/correlation",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Copac",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called correlation partition clustering",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "COPAC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cheng and Church": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Biclustering",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called CC biclustering, Cheng-Church algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ckmeans": [
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "CKMeans",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CluStream": [
+  {
+   "source": "github:online-ml/river river/cluster",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Clu Stream, Clustream",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ClusTree": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Clus Tree, Clustree",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ClusterGAN": [
+  {
+   "source": "github:zhoushengisnoob/DeepClustering README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Consensus clustering": [
@@ -30,6 +286,20 @@
    "under": "Wikipedia Category:Cluster analysis (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Contrastive Clustering": [
+  {
+   "source": "github:zhoushengisnoob/DeepClustering README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called CC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Correlation clustering": [
@@ -47,12 +317,28 @@
    "when": "2026-12-06"
   }
  ],
+ "D-Stream": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called DStream",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "DBCLASD": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "DBSCAN": [
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "ParalleGeneralizedDBSCAN",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "DBSCAN++": [
@@ -63,11 +349,155 @@
    "when": "2026-12-21"
   }
  ],
+ "DBSTREAM": [
+  {
+   "source": "github:online-ml/river river/cluster",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://cran.r-project.org/web/packages/stream/index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called DB-Stream, DBStream",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DNACLUST": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DOC": [
+  {
+   "source": "github:elki-project/elki elki-clustering/src/main/java/elki/clustering/subspace",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Doc (computing)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called FastDOC, density-based optimal projective clustering",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/elki-project/elki/elki-clustering/src/main/java/elki/clustering/subspace",
+   "text": "DOC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "DOC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DeLiClu": [
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "DeLiClu Density-Link Clustering",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Deep Clustering Network": [
+  {
+   "source": "github:zhoushengisnoob/DeepClustering README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called DCN",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Deep Embedded Clustering": [
+  {
+   "source": "github:zhoushengisnoob/DeepClustering README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called DEC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DeepCluster": [
+  {
+   "source": "github:zhoushengisnoob/DeepClustering README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Deep Cluster",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DenStream": [
+  {
+   "source": "github:online-ml/river river/cluster",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Den Stream, Denstream",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Dendrite method": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "DiSH": [
+  {
+   "source": "url:https://elki-project.github.io/algorithms/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called detecting subspace cluster hierarchies",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "DiSH",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Dirichlet Process Mixture Model": [
@@ -76,6 +506,56 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "ENCLUS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called entropy-based subspace clustering",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ERiC": [
+  {
+   "source": "github:elki-project/elki elki-clustering/src/main/java/elki/clustering/correlation",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://elki-project.github.io/algorithms/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ERiC algorithm, exploring relationships among correlation clusters",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "ERiC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "EagerPAM": [
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "EagerPAM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Evidential c-means": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ECM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Expectation–maximization algorithm": [
@@ -87,12 +567,168 @@
    "when": "2026-12-06"
   }
  ],
+ "Exponion": [
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "Exponion",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FABIA": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Biclustering",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Factor Analysis for Bicluster Acquisition",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FANNY": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Fuzzy Analysis Clustering",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FDBSCAN": [
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "FDBSCAN",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FastCLARA": [
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "FastCLARA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FastCLARANS": [
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "FastCLARANS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FastDOC": [
+  {
+   "source": "https://github.com/elki-project/elki/elki-clustering/src/main/java/elki/clustering/subspace",
+   "text": "FastDOC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "FastDOC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FastMSC": [
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "FastMSC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FastOPTICS": [
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "FastOPTICS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FastPAM": [
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "FastPAM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FastPAM1": [
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "FastPAM1",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FasterCLARA": [
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "FasterCLARA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FasterMSC": [
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "FasterMSC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FasterPAM": [
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "FasterPAM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FlowSOM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Flow SOM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Fractionation": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "GDBSCAN": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Gath–Geva": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Gath-Geva, Gath-Geva algorithm, fuzzy maximum likelihood clustering",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gaussian Mixture Model (EM)": [
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "Gaussian Mixture Modeling with EM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Genie": [
@@ -103,6 +739,30 @@
    "when": "2026-12-07"
   }
  ],
+ "GriDBSCAN": [
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "GriDBSCAN",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gustafson–Kessel": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called GK clustering, Gustafson-Kessel, Gustafson-Kessel algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "HACAM": [
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "HACAM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "HCS clustering algorithm": [
   {
    "source": "https://en.wikipedia.org/wiki/Cluster_analysis",
@@ -111,12 +771,106 @@
    "when": "2026-12-06"
   }
  ],
+ "HDBSCAN": [
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "HDBSCAN* with linear memory consumption",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "SLINK-based HDBSCAN* with linear memory consumption",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "HPStream": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called HP Stream",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hamerly's k-means": [
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "Hamerly",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hartigan-Wong": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Hartigan-Wong algorithm, Hartigan-Wong k-means",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "HiCO": [
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "HiCO",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "HiSC": [
+  {
+   "source": "url:https://elki-project.github.io/algorithms/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called hierarchical subspace clustering",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/elki-project/elki/elki-clustering/src/main/java/elki/clustering/subspace",
+   "text": "HiSC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "HiSC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Hybrid Kohonen self-organizing map": [
   {
    "source": "https://en.wikipedia.org/wiki/Hybrid_Kohonen_self-organizing_map",
    "text": "Hybrid Kohonen self-organizing map",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "ISODATA": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Iterative Self-Organizing Data Analysis Technique",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Improved Deep Embedded Clustering": [
+  {
+   "source": "github:zhoushengisnoob/DeepClustering README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called IDEC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Information bottleneck method": [
@@ -128,12 +882,76 @@
    "when": "2026-12-06"
   }
  ],
+ "Invariant Information Clustering": [
+  {
+   "source": "github:zhoushengisnoob/DeepClustering README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called IIC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Iterative Signature Algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ISA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Biclustering",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Iterative Signature Algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "JULE": [
+  {
+   "source": "github:zhoushengisnoob/DeepClustering README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Joint Unsupervised Learning",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "K-harmonic means": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called KHM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "KHOPCA": [
   {
    "source": "https://en.wikipedia.org/wiki/KHOPCA_clustering_algorithm",
    "text": "KHOPCA clustering algorithm",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Kernel fuzzy c-means": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called KFCM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "LEACH": [
@@ -143,6 +961,126 @@
    "under": "Wikipedia Category:Cluster analysis (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "LIMBO": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called scalable information bottleneck clustering",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LMCLUS": [
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "LMCLUS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LSDBC": [
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "LSDBC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Linclust": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Sequence_clustering",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MMseqs2 Linclust, MMseqs2 linclust",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Lingo": [
+  {
+   "source": "github:carrot2/carrot2 core/src/main/java/org/carrot2/clustering",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Lingo (programming language)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Lingo algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MAFIA": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MAFIA clustering, merging of adaptive finite intervals",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MCODE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Molecular Complex Detection",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Markov clustering": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Sequence_clustering",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Medoid Linkage Clustering": [
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "Medoid Linkage Clustering",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MiniMax with Anderberg acceleration": [
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "MiniMax with Anderberg acceleration",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MiniMax with NN-Chain": [
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "MiniMax with NN-Chain",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Minimax clustering": [
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "MiniMax Clustering",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Nearest-neighbor chain algorithm": [
@@ -162,6 +1100,28 @@
    "when": "2026-12-06"
   }
  ],
+ "OPSM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Order-Preserving Submatrix, order-preserving submatrix",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "OPTICS": [
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "OPTICS with Heap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "OPTICS with List",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "OPTICS-Xi": [
   {
    "source": "model memory",
@@ -178,12 +1138,280 @@
    "when": "2026-12-21"
   }
  ],
+ "P3C": [
+  {
+   "source": "github:elki-project/elki elki-clustering/src/main/java/elki/clustering/subspace",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://elki-project.github.io/algorithms/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called P3C algorithm, projected clustering via cluster cores",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/elki-project/elki/elki-clustering/src/main/java/elki/clustering/subspace",
+   "text": "P3C",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "P3C",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PAMMEDSIL": [
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "PAMMEDSIL",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PAMSIL": [
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "PAMSIL",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PhenoGraph": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Pheno Graph",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Plaid model": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Biclustering",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called plaid biclustering, plaid models",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Possibilistic fuzzy c-means": [
+  {
+   "source": "url:https://cran.r-project.org/web/packages/ppclust/index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PFCM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PreDeCon": [
+  {
+   "source": "github:elki-project/elki elki-clustering/src/main/java/elki/clustering/subspace",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://elki-project.github.io/algorithms/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Clustering_high-dimensional_data",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called subspace preference weighted density connected clustering",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/elki-project/elki/elki-clustering/src/main/java/elki/clustering/subspace",
+   "text": "PreDeCon",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "PreDeCon",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "QUBIC": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Biclustering",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Qualitative Biclustering",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Quick Shift": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "RepresentativeUncertainClustering": [
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "RepresentativeUncertainClustering",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Rough k-means": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called rough c-means",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SAMBA": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Biclustering",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Statistical-Algorithmic Method for Bicluster Analysis",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SC3": [
+  {
+   "source": "github:seandavi/awesome-single-cell README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called single-cell consensus clustering",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SCAN": [
+  {
+   "source": "github:zhoushengisnoob/DeepClustering README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Semantic Clustering by Adopting Nearest neighbors",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SNN clustering": [
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "SNNClustering",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SPADE": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Flow_cytometry_bioinformatics",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called spanning-tree progression analysis of density-normalized events",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SPICi": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Speed and Performance In Clustering",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "STIRR": [
+  {
+   "source": "wiki:Stirr",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called STIRR algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "STREAM": [
+  {
+   "source": "url:https://cran.r-project.org/web/packages/stream/index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called LOCALSEARCH, LSEARCH, STREAM algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Scatter/Gather": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Scatter-Gather",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Shallot": [
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "Shallot",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Spectral Co-clustering": [
@@ -194,6 +1422,36 @@
    "when": "2026-12-21"
   }
  ],
+ "SpectralNet": [
+  {
+   "source": "github:zhoushengisnoob/DeepClustering README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Spectral Net",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Squeezer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Squeezer algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "StreamKM++": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called STREAMKMeans, Stream KM++, StreamKM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Suffix tree clustering": [
   {
    "source": "https://en.wikipedia.org/wiki/Suffix_tree_clustering",
@@ -202,12 +1460,80 @@
    "when": "2026-12-07"
   }
  ],
+ "Support Vector Clustering": [
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "Support Vector Clustering",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Swarm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called swarm OTU clustering",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "TextClust": [
+  {
+   "source": "github:online-ml/river river/cluster",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Trimmed k-means": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "TwoStep cluster": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SPSS TwoStep, two-step clustering",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "UCLUST": [
   {
    "source": "https://en.wikipedia.org/wiki/UCLUST",
    "text": "Algorithm in genetics published in 2010",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "UK-means": [
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "UKMeans",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Variational Deep Embedding": [
+  {
+   "source": "github:zhoushengisnoob/DeepClustering README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called VaDE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Ward's method": [
@@ -232,12 +1558,144 @@
    "when": "2026-12-06"
   }
  ],
+ "X-shift": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Xshift",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Yinyang k-means": [
+  {
+   "source": "github:elki-project/elki elki-clustering/src/main/java/elki/clustering/kmeans",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Yin-Yang k-means",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "evoStream": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called evo stream",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "hierarchical clustering": [
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "Linear Memory NN-Chain",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "k-means": [
   {
    "source": "https://arxiv.org/html/2401.07389v1",
    "text": "Forgy",
    "via": "authority-finds.py (clustering-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Hamerly, Hamerly k-means",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "Lloyd k-means",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "MacQueen",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "Parallel Lloyd",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "Simplified Elkan",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "Spherical Elkan k-means",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "Spherical Hamerly k-means",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "Spherical Lloyd k-means",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "Spherical simplified Elkan k-means",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "Spherical simplified Hamerly k-means",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "Spherical single assignment k-means",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "k-d-tree Pruning",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "k-d-tree Filtering",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "k-medians": [
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "Lloyd k-medians",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "k-medoids": [
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "Reynolds’ PAM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "spectral clustering": [
@@ -251,6 +1709,14 @@
    "text": "normalized cuts",
    "via": "authority-finds.py (clustering-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "xMOTIFs": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called conserved gene expression motifs, xMOTIF, xMotif",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

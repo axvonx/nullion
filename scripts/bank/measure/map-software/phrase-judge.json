@@ -48,5 +48,30 @@
   "title": "geohash",
   "verdict": "parent",
   "about": "Geohash geocoding algorithm encoding locations as strings"
+ },
+ "MapComplete": {
+  "title": "mapcomplete",
+  "verdict": "own",
+  "about": "OpenStreetMap thematic map editor MapComplete"
+ },
+ "MarineTraffic": {
+  "title": "marinetraffic",
+  "verdict": "own",
+  "about": "ship tracking website MarineTraffic"
+ },
+ "ForeFlight": {
+  "title": "foreflight",
+  "verdict": "own",
+  "about": "pilot flight planning app ForeFlight"
+ },
+ "Protomaps": {
+  "title": "protomaps",
+  "verdict": "own",
+  "about": "open-source map tiles PMTiles maker Protomaps"
+ },
+ "ICEBlock": {
+  "title": "iceblock",
+  "verdict": "own",
+  "about": "app tracking ICE agent sightings, ICEBlock"
  }
 }

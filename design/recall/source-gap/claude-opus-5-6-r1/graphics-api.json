@@ -1,0 +1,661 @@
+{
+ "cid": "graphics-api",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Vendor and proprietary 3D APIs of the 1990s PC era",
+   "why": "RetroArch, SDL and imgui only carry backends that still run today, so APIs that died with their 3D cards never appear.",
+   "answers": [
+    {
+     "name": "Glide",
+     "aliases": [
+      "3dfx Glide",
+      "Glide API"
+     ]
+    },
+    {
+     "name": "S3 MeTaL",
+     "aliases": [
+      "MeTaL",
+      "S3 Metal API"
+     ]
+    },
+    {
+     "name": "RRedline",
+     "aliases": [
+      "Rendition Redline",
+      "Redline"
+     ]
+    },
+    {
+     "name": "Speedy3D",
+     "aliases": [
+      "Rendition Speedy3D"
+     ]
+    },
+    {
+     "name": "PowerSGL",
+     "aliases": [
+      "SGL",
+      "PowerVR SGL"
+     ]
+    },
+    {
+     "name": "ATI 3D CIF",
+     "aliases": [
+      "3D CIF",
+      "ATI3DCIF"
+     ]
+    },
+    {
+     "name": "Matrox Simple Interface",
+     "aliases": [
+      "MSI",
+      "Matrox MSI"
+     ]
+    },
+    {
+     "name": "QuickDraw 3D",
+     "aliases": [
+      "QD3D"
+     ]
+    },
+    {
+     "name": "QuickDraw 3D RAVE",
+     "aliases": [
+      "RAVE",
+      "QD3D RAVE"
+     ]
+    },
+    {
+     "name": "Intel 3DR",
+     "aliases": [
+      "3DR"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.vogonswiki.com/index.php/3D_Accelerated_Games_List_(Proprietary_APIs_-_No_3DFX/Direct3D)",
+     "path": "",
+     "why": "games grouped by proprietary 3D API"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_3D_graphics_libraries",
+     "path": "",
+     "why": "lists low-level and high-level 3D APIs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Graphics libraries",
+     "path": "",
+     "why": "includes discontinued APIs"
+    }
+   ]
+  },
+  {
+   "kind": "GPU compute APIs",
+   "why": "All three listings are drawing backends for emulators, 2D rendering and UI, which never need a compute-only API.",
+   "answers": [
+    {
+     "name": "CUDA",
+     "aliases": [
+      "Nvidia CUDA",
+      "Compute Unified Device Architecture"
+     ]
+    },
+    {
+     "name": "OpenCL",
+     "aliases": [
+      "Open Computing Language"
+     ]
+    },
+    {
+     "name": "HIP",
+     "aliases": [
+      "AMD HIP",
+      "ROCm HIP"
+     ]
+    },
+    {
+     "name": "SYCL",
+     "aliases": [
+      "Khronos SYCL"
+     ]
+    },
+    {
+     "name": "Level Zero",
+     "aliases": [
+      "oneAPI Level Zero",
+      "Intel Level Zero"
+     ]
+    },
+    {
+     "name": "DirectCompute",
+     "aliases": [
+      "Direct Compute"
+     ]
+    },
+    {
+     "name": "C++ AMP",
+     "aliases": [
+      "C++ Accelerated Massive Parallelism"
+     ]
+    },
+    {
+     "name": "RenderScript",
+     "aliases": [
+      "Android RenderScript"
+     ]
+    },
+    {
+     "name": "Close to Metal",
+     "aliases": [
+      "CTM",
+      "ATI Close to Metal"
+     ]
+    },
+    {
+     "name": "BrookGPU",
+     "aliases": [
+      "Brook",
+      "Brook+"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:GPGPU",
+     "path": "",
+     "why": "GPU compute platforms and APIs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/General-purpose_computing_on_graphics_processing_units",
+     "path": "",
+     "why": "surveys GPGPU APIs by vendor"
+    }
+   ]
+  },
+  {
+   "kind": "Workstation APIs and formal graphics standards of the 1970s to 1990s",
+   "why": "The sources are modern game and UI codebases, while these APIs belonged to Unix workstations, CAD and standards bodies.",
+   "answers": [
+    {
+     "name": "IRIS GL",
+     "aliases": [
+      "IrisGL",
+      "SGI GL"
+     ]
+    },
+    {
+     "name": "PHIGS",
+     "aliases": [
+      "Programmer's Hierarchical Interactive Graphics System",
+      "PHIGS+"
+     ]
+    },
+    {
+     "name": "GKS",
+     "aliases": [
+      "Graphical Kernel System"
+     ]
+    },
+    {
+     "name": "GKS-3D",
+     "aliases": [
+      "GKS 3D"
+     ]
+    },
+    {
+     "name": "PEX",
+     "aliases": [
+      "PEXlib",
+      "PHIGS Extension to X"
+     ]
+    },
+    {
+     "name": "Starbase",
+     "aliases": [
+      "HP Starbase"
+     ]
+    },
+    {
+     "name": "HOOPS 3D",
+     "aliases": [
+      "HOOPS",
+      "HOOPS 3D Graphics System"
+     ]
+    },
+    {
+     "name": "Open Inventor",
+     "aliases": [
+      "OpenInventor",
+      "IRIS Inventor"
+     ]
+    },
+    {
+     "name": "Sun XGL",
+     "aliases": [
+      "XGL",
+      "Solaris XGL"
+     ]
+    },
+    {
+     "name": "Fahrenheit",
+     "aliases": [
+      "Fahrenheit graphics API"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Graphics standards",
+     "path": "",
+     "why": "formal graphics standards"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_3D_graphics_libraries",
+     "path": "",
+     "why": "covers older 3D APIs"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "dictionary strong on this era"
+    }
+   ]
+  },
+  {
+   "kind": "Official console SDK graphics APIs",
+   "why": "Open-source repositories cannot publish code for NDA-bound SDKs, so only homebrew replacements show up.",
+   "answers": [
+    {
+     "name": "GNM",
+     "aliases": [
+      "PS4 GNM",
+      "libgnm"
+     ]
+    },
+    {
+     "name": "GNMX",
+     "aliases": [
+      "PS4 GNMX"
+     ]
+    },
+    {
+     "name": "AGC",
+     "aliases": [
+      "PS5 AGC",
+      "libagc"
+     ]
+    },
+    {
+     "name": "NVN",
+     "aliases": [
+      "Nintendo Switch NVN",
+      "Nvidia NVN"
+     ]
+    },
+    {
+     "name": "LibGCM",
+     "aliases": [
+      "GCM",
+      "PS3 GCM"
+     ]
+    },
+    {
+     "name": "PSGL",
+     "aliases": [
+      "PlayStation Graphics Library"
+     ]
+    },
+    {
+     "name": "GXM",
+     "aliases": [
+      "libgxm",
+      "SceGxm"
+     ]
+    },
+    {
+     "name": "GX2",
+     "aliases": [
+      "Wii U GX2"
+     ]
+    },
+    {
+     "name": "Kamui",
+     "aliases": [
+      "Dreamcast Kamui",
+      "Kamui2"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.copetti.org/writings/consoles/playstation-3/",
+     "path": "",
+     "why": "describes the PS3 graphics APIs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/PlayStation_4_technical_specifications",
+     "path": "",
+     "why": "may cover the PS4 APIs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Graphics libraries",
+     "path": "",
+     "why": "includes console APIs with articles"
+    }
+   ]
+  },
+  {
+   "kind": "Cross-API abstraction layers",
+   "why": "The listed projects write their own backends per native API, so rival portability layers are not named in them.",
+   "answers": [
+    {
+     "name": "bgfx",
+     "aliases": []
+    },
+    {
+     "name": "wgpu",
+     "aliases": [
+      "wgpu-rs",
+      "wgpu-native"
+     ]
+    },
+    {
+     "name": "Dawn",
+     "aliases": [
+      "Google Dawn"
+     ]
+    },
+    {
+     "name": "sokol_gfx",
+     "aliases": [
+      "sokol",
+      "sokol-gfx"
+     ]
+    },
+    {
+     "name": "Diligent Engine",
+     "aliases": [
+      "DiligentEngine",
+      "Diligent Core"
+     ]
+    },
+    {
+     "name": "The Forge",
+     "aliases": [
+      "ConfettiFX The Forge"
+     ]
+    },
+    {
+     "name": "LLGL",
+     "aliases": [
+      "Low Level Graphics Library"
+     ]
+    },
+    {
+     "name": "NVRHI",
+     "aliases": [
+      "NVIDIA Rendering Hardware Interface"
+     ]
+    },
+    {
+     "name": "IGL",
+     "aliases": [
+      "Intermediate Graphics Library"
+     ]
+    },
+    {
+     "name": "Veldrid",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "vinjn/awesome-vulkan",
+     "path": "README.md",
+     "why": "lists engines and abstraction libraries"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/graphics-api",
+     "path": "",
+     "why": "repositories tagged as graphics APIs"
+    }
+   ]
+  },
+  {
+   "kind": "2D and vector drawing APIs",
+   "why": "The sources list 3D-style device backends, not the 2D drawing interfaces that the Cairo ruling lets in.",
+   "answers": [
+    {
+     "name": "Skia",
+     "aliases": [
+      "Skia Graphics Engine"
+     ]
+    },
+    {
+     "name": "Direct2D",
+     "aliases": [
+      "D2D"
+     ]
+    },
+    {
+     "name": "Core Graphics",
+     "aliases": [
+      "Quartz 2D",
+      "CoreGraphics"
+     ]
+    },
+    {
+     "name": "GDI",
+     "aliases": [
+      "Graphics Device Interface",
+      "Windows GDI"
+     ]
+    },
+    {
+     "name": "GDI+",
+     "aliases": [
+      "GDI Plus",
+      "GdiPlus"
+     ]
+    },
+    {
+     "name": "QuickDraw",
+     "aliases": [
+      "Apple QuickDraw"
+     ]
+    },
+    {
+     "name": "OpenVG",
+     "aliases": [
+      "Khronos OpenVG"
+     ]
+    },
+    {
+     "name": "Java 2D",
+     "aliases": [
+      "Java2D"
+     ]
+    },
+    {
+     "name": "NanoVG",
+     "aliases": []
+    },
+    {
+     "name": "Anti-Grain Geometry",
+     "aliases": [
+      "AGG"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Graphics libraries",
+     "path": "",
+     "why": "includes 2D libraries"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/sdk-api",
+     "path": "",
+     "why": "Windows API docs covering GDI, GDI+ and Direct2D"
+    }
+   ]
+  },
+  {
+   "kind": "Web, mobile and managed-runtime APIs",
+   "why": "The sources are native C and C++ projects, so APIs exposed through browsers, plugins, phones or virtual machines are absent.",
+   "answers": [
+    {
+     "name": "WebGL",
+     "aliases": [
+      "Web Graphics Library",
+      "WebGL 2"
+     ]
+    },
+    {
+     "name": "Stage3D",
+     "aliases": [
+      "Adobe Stage3D",
+      "Molehill"
+     ]
+    },
+    {
+     "name": "O3D",
+     "aliases": [
+      "Google O3D"
+     ]
+    },
+    {
+     "name": "Java 3D",
+     "aliases": [
+      "Java3D"
+     ]
+    },
+    {
+     "name": "JOGL",
+     "aliases": [
+      "Java OpenGL"
+     ]
+    },
+    {
+     "name": "Mobile 3D Graphics API",
+     "aliases": [
+      "M3G",
+      "JSR 184"
+     ]
+    },
+    {
+     "name": "Mascot Capsule",
+     "aliases": [
+      "MascotCapsule"
+     ]
+    },
+    {
+     "name": "Managed DirectX",
+     "aliases": [
+      "MDX"
+     ]
+    },
+    {
+     "name": "Canvas API",
+     "aliases": [
+      "HTML5 Canvas",
+      "Canvas 2D"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_3D_graphics_libraries",
+     "path": "",
+     "why": "includes web and Java 3D APIs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://developer.mozilla.org/en-US/docs/Web/API",
+     "path": "",
+     "why": "index of browser APIs"
+    }
+   ]
+  },
+  {
+   "kind": "GPU ray tracing APIs",
+   "why": "Emulator, 2D and UI renderers only rasterise, so recent ray tracing interfaces have no backend there.",
+   "answers": [
+    {
+     "name": "OptiX",
+     "aliases": [
+      "Nvidia OptiX"
+     ]
+    },
+    {
+     "name": "DirectX Raytracing",
+     "aliases": [
+      "DXR"
+     ]
+    },
+    {
+     "name": "HIP RT",
+     "aliases": [
+      "HIPRT",
+      "AMD HIP RT"
+     ]
+    },
+    {
+     "name": "Radeon Rays",
+     "aliases": [
+      "RadeonRays",
+      "AMD FireRays"
+     ]
+    },
+    {
+     "name": "Vulkan Ray Tracing",
+     "aliases": [
+      "VK_KHR_ray_tracing_pipeline",
+      "Vulkan RT"
+     ]
+    },
+    {
+     "name": "OpenRL",
+     "aliases": [
+      "Open Ray Tracing Library",
+      "Caustic OpenRL"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Ray-tracing_hardware",
+     "path": "",
+     "why": "history of ray tracing hardware and its APIs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Nvidia_RTX",
+     "path": "",
+     "why": "names the APIs that expose RTX"
+    }
+   ]
+  }
+ ]
+}

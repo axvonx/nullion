@@ -1,0 +1,27 @@
+--- opus call, 27s, exit 0, prompt 8799 chars, stdout 7732 chars
+afka"]},
+{"name": "lapin", "aliases": []},
+{"name": "kube", "aliases": ["kube-rs"]},
+{"name": "async-stripe", "aliases": ["async_stripe"]},
+{"name": "serenity", "aliases": []},
+{"name": "teloxide", "aliases": []}],
+"sources": [
+{"kind": "github", "ref": "awslabs/aws-sdk-rust", "path": "sdk", "why": "one directory per AWS SDK crate"},
+{"kind": "github", "ref": "rusoto/rusoto", "path": "rusoto/services", "why": "one directory per retired Rusoto service crate"},
+{"kind": "github", "ref": "Azure/azure-sdk-for-rust", "path": "sdk", "why": "Azure SDK crates"}]},
+{"kind": "Retired and superseded early-era crates", "why": "Current distribution snapshots drop crates once nothing depends on them, so abandoned pre-2020 names disappear.", "answers": [
+{"name": "rustc-serialize", "aliases": ["rustc_serialize"]},
+{"name": "error-chain", "aliases": ["error_chain"]},
+{"name": "failure", "aliases": []},
+{"name": "iron", "aliases": []},
+{"name": "nickel", "aliases": ["nickel.rs"]},
+{"name": "gotham", "aliases": []},
+{"name": "tokio-core", "aliases": ["tokio_core"]},
+{"name": "quick-error", "aliases": ["quick_error"]},
+{"name": "conrod", "aliases": ["conrod_core"]},
+{"name": "tempdir", "aliases": []}],
+"sources": [
+{"kind": "github", "ref": "rustsec/advisory-db", "path": "crates", "why": "one directory per crate with an advisory, including many unmaintained ones"},
+{"kind": "github", "ref": "flosse/rust-web-framework-comparison", "path": "README.md", "why": "lists outdated web frameworks"}]}
+]}
+stderr: usage: 6631 in, 3578 out

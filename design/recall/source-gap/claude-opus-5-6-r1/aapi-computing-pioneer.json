@@ -1,0 +1,411 @@
+{
+ "cid": "aapi-computing-pioneer",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Video game programmers and studio founders",
+   "why": "The derived list draws on computer scientist and tech founder categories, while game developers are filed under video game occupations.",
+   "answers": [
+    {
+     "name": "John Tobias",
+     "aliases": []
+    },
+    {
+     "name": "Kim Swift",
+     "aliases": [
+      "Kimberly Swift"
+     ]
+    },
+    {
+     "name": "Robin Hunicke",
+     "aliases": []
+    },
+    {
+     "name": "Jenova Chen",
+     "aliases": [
+      "Xinghan Chen"
+     ]
+    },
+    {
+     "name": "Kellee Santiago",
+     "aliases": []
+    },
+    {
+     "name": "Derek Yu",
+     "aliases": []
+    },
+    {
+     "name": "Nasir Gebelli",
+     "aliases": [
+      "Nasir"
+     ]
+    },
+    {
+     "name": "Philip Tan",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:American video game designers",
+     "path": "",
+     "why": "lists US game designers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:American video game programmers",
+     "path": "",
+     "why": "lists US game programmers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game developers",
+     "path": "",
+     "why": "parent for game people"
+    }
+   ]
+  },
+  {
+   "kind": "Consumer web and app startup founders",
+   "why": "Recent founders are categorised as businesspeople or internet company founders, not as computer scientists or pioneers.",
+   "answers": [
+    {
+     "name": "Steve Chen",
+     "aliases": [
+      "Steven Chen"
+     ]
+    },
+    {
+     "name": "Jawed Karim",
+     "aliases": []
+    },
+    {
+     "name": "Tony Hsieh",
+     "aliases": []
+    },
+    {
+     "name": "Justin Kan",
+     "aliases": []
+    },
+    {
+     "name": "Kevin Lin",
+     "aliases": []
+    },
+    {
+     "name": "Bobby Murphy",
+     "aliases": [
+      "Robert Murphy"
+     ]
+    },
+    {
+     "name": "Tony Xu",
+     "aliases": []
+    },
+    {
+     "name": "Apoorva Mehta",
+     "aliases": []
+    },
+    {
+     "name": "Ben Silbermann",
+     "aliases": []
+    },
+    {
+     "name": "Eric Yuan",
+     "aliases": [
+      "Eric S. Yuan"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:American technology company founders",
+     "path": "",
+     "why": "lists US tech founders"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:American computer businesspeople",
+     "path": "",
+     "why": "lists computing businesspeople"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Businesspeople in information technology",
+     "path": "",
+     "why": "broader IT business list"
+    }
+   ]
+  },
+  {
+   "kind": "Hired chief executives and senior tech executives",
+   "why": "Executives who did not found a company or publish research fall outside founder and scientist listings.",
+   "answers": [
+    {
+     "name": "Satya Nadella",
+     "aliases": []
+    },
+    {
+     "name": "Sundar Pichai",
+     "aliases": [
+      "Pichai Sundararajan"
+     ]
+    },
+    {
+     "name": "Shantanu Narayen",
+     "aliases": []
+    },
+    {
+     "name": "Arvind Krishna",
+     "aliases": []
+    },
+    {
+     "name": "Lisa Su",
+     "aliases": []
+    },
+    {
+     "name": "Lip-Bu Tan",
+     "aliases": []
+    },
+    {
+     "name": "Padmasree Warrior",
+     "aliases": []
+    },
+    {
+     "name": "Sanjay Mehrotra",
+     "aliases": []
+    },
+    {
+     "name": "Nikesh Arora",
+     "aliases": []
+    },
+    {
+     "name": "Qi Lu",
+     "aliases": [
+      "Lu Qi"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:American technology chief executives",
+     "path": "",
+     "why": "lists US tech CEOs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:American chief executives of Fortune 500 companies",
+     "path": "",
+     "why": "includes large tech CEOs"
+    }
+   ]
+  },
+  {
+   "kind": "Chip, circuit and semiconductor engineers",
+   "why": "Hardware people are classified as electrical engineers or physicists, so computing-labelled sources skip them.",
+   "answers": [
+    {
+     "name": "Simon Sze",
+     "aliases": [
+      "Simon M. Sze",
+      "S. M. Sze"
+     ]
+    },
+    {
+     "name": "Chenming Hu",
+     "aliases": [
+      "Chenming Calvin Hu",
+      "Calvin Hu"
+     ]
+    },
+    {
+     "name": "Dawon Kahng",
+     "aliases": []
+    },
+    {
+     "name": "Vinod Dham",
+     "aliases": []
+    },
+    {
+     "name": "Ajay Bhatt",
+     "aliases": [
+      "Ajay V. Bhatt"
+     ]
+    },
+    {
+     "name": "Leon Chua",
+     "aliases": [
+      "Leon O. Chua"
+     ]
+    },
+    {
+     "name": "Tsu-Jae King Liu",
+     "aliases": [
+      "Tsu-Jae King"
+     ]
+    },
+    {
+     "name": "Raja Koduri",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:American electrical engineers",
+     "path": "",
+     "why": "lists US electrical engineers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Semiconductor physicists",
+     "path": "",
+     "why": "lists device physicists"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer hardware engineers",
+     "path": "",
+     "why": "lists hardware engineers"
+    }
+   ]
+  },
+  {
+   "kind": "Recent AI researchers and AI startup founders",
+   "why": "Their prominence is recent, so an older or static harvest of pioneers would lack them.",
+   "answers": [
+    {
+     "name": "Alexandr Wang",
+     "aliases": [
+      "Alex Wang"
+     ]
+    },
+    {
+     "name": "Ashish Vaswani",
+     "aliases": []
+    },
+    {
+     "name": "Andrew Ng",
+     "aliases": [
+      "Andrew Yan-Tak Ng"
+     ]
+    },
+    {
+     "name": "Percy Liang",
+     "aliases": []
+    },
+    {
+     "name": "Yejin Choi",
+     "aliases": []
+    },
+    {
+     "name": "Anima Anandkumar",
+     "aliases": [
+      "Animashree Anandkumar"
+     ]
+    },
+    {
+     "name": "Jason Wei",
+     "aliases": []
+    },
+    {
+     "name": "Quoc V. Le",
+     "aliases": [
+      "Quoc Le"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:American artificial intelligence researchers",
+     "path": "",
+     "why": "lists US AI researchers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Artificial intelligence researchers",
+     "path": "",
+     "why": "broader AI researcher list"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Machine learning researchers",
+     "path": "",
+     "why": "lists ML researchers"
+    }
+   ]
+  },
+  {
+   "kind": "Theorists, cryptographers and database academics",
+   "why": "Academics are often categorised by research field or descent such as Indian or Taiwanese, not by an Asian American computing label.",
+   "answers": [
+    {
+     "name": "Rajeev Motwani",
+     "aliases": []
+    },
+    {
+     "name": "Umesh Vazirani",
+     "aliases": [
+      "Umesh V. Vazirani"
+     ]
+    },
+    {
+     "name": "Vijay Vazirani",
+     "aliases": [
+      "Vijay V. Vazirani"
+     ]
+    },
+    {
+     "name": "Narendra Karmarkar",
+     "aliases": []
+    },
+    {
+     "name": "Shang-Hua Teng",
+     "aliases": []
+    },
+    {
+     "name": "Jeannette Wing",
+     "aliases": [
+      "Jeannette M. Wing"
+     ]
+    },
+    {
+     "name": "Dawn Song",
+     "aliases": []
+    },
+    {
+     "name": "Ravi Sethi",
+     "aliases": []
+    },
+    {
+     "name": "Jeffrey Ullman",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Theoretical computer scientists",
+     "path": "",
+     "why": "lists theorists by field"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:American people of Indian descent",
+     "path": "",
+     "why": "descent-based listing"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Fellows of the Association for Computing Machinery",
+     "path": "",
+     "why": "lists eminent academics"
+    }
+   ]
+  }
+ ]
+}

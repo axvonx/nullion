@@ -106,3 +106,84 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/operating-system.md: 1.
 - Left for you in the Inbox: 32 (16 unsure, 3 proposed aliases, 13 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 19:16 UTC (Sonnet; its 32 unsure to Opus, which answered 32; precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.))
+
+- Accepted into their suggested tiers as (auto), no source names them (68): ArceOS, Arrakis, CardOS, ClickOS, Comware, Corey, DISPAK, Diversi-DOS, DragonOS, Drawbridge, Dubna monitor system, Hermit, Kinibi, MultiDOS, MyDOS, OS RV, QSEE, RAFOS, STARCOS, TencentOS Tiny, Unikraft, scmRTOS, AlmeidaOS, Animal, AurixOS, Basekernel, Bottlerocket OS, Charlotte, DreamOS64, Equinox OS, Ethereal, EwokOS, Felix OS, Fern-Night, GUK, GreenteaOS, HaLVM, HalideOS, KiddieOS, L4Re, LING, Lateralus OS, MaslOS, NESOS, Northport, OSRTOS, Ovation, Pagh-OS, ParvaOS, Planet Kernel, PouplyOS, Proka OS, PyOS, Runtime.js, SayoriOS, Sculpt OS, Stanix, Twilight OS, DahliaOS, lytlnyblOS, myOS, mya, nopeos, OneOS, orange_slice, quickOS, unox-os, willOS.
+- Folded into an existing answer as an alias (1): Darwin XNU -> Darwin.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/operating-system.md: 0.
+- Left for you in the Inbox: 35 (19 unsure, 3 proposed aliases, 13 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 21:43 UTC (Sonnet; its 2 unsure to Opus, which answered 2; precision check 5/6; flagged (stayed in the Inbox): DIPS (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.))
+
+- Accepted into their suggested tiers as (auto), no source names them (5): ZeppOS, HermitCore, OP-TEE, ErlangOnXen, RSX-11S.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/operating-system.md: 0.
+- Left for you in the Inbox: 32 (16 unsure, 3 proposed aliases, 13 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+## Pipeline report
+
+Generated 2026-12-22 19:25 UTC by scripts/bank/pipeline.py (stages built by pipeline none). Status stays `approved`: approval is the owner's call.
+
+**INCOMPLETE RUN: stage aliases failed: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion-wt-opus56/scripts/bank/alias-pass.py operating-system` exited 1: turn off malloc stack logging because it was not enabled.
+Python(31128) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(32**
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| link coverage | PASS | 1338/3050 answers have an article (0 found now) (44%); score.py looks up the rest itself |
+| answer count | PASS | 3113 tiered answers (roadmap admission test: at least 40) |
+| overlap with existing categories | PASS | no existing category shares 10% of its answers |
+| picks (owner) | PASS | 1 Bit Flip, 2 Works on my machine in the file; approval needs exactly 1 Bit Flip (Works on my machine: none or more): choose from the shortlists below |
+| source kinds the card promises | PASS | every promised kind has a source, or the card promises none |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 10 | 4 |
+| Works on my machine | 2 | 0 |
+| Null pointer exception | 113 | 110 |
+| Memory leak | 223 | 220 |
+| Race condition | 362 | 358 |
+| Heisenbug | 2402 | 2399 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 35.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## operating-system
+_Name an operating system_
+
+Works on my machine:
+- [ ] other: 
+
+Bit Flip:
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | pending |  |
+| harvest | pending |  |
+| filter | pending |  |
+| compare | pending |  |
+| escalate | pending |  |
+| merge | pending |  |
+| aliases | failed | 523 |
+| recall | pending |  |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |

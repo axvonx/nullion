@@ -233,3 +233,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/package-manager.md: 1.
 - Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 03:47 UTC (Sonnet; its 2 unsure to Opus, which answered 2; precision check 9/10; flagged (stayed in the Inbox): Zebra (Zebra is a routing daemon, not a package manager. The Wikipedia hits are a programming language and namesakes, so this is unsupported by evidence.))
+
+- Accepted into their suggested tiers as (auto), no source names them (35): Ansible Galaxy, Berkshelf, Devbox, Entware, FDNPKG, Flox, HaikuDepot, IRIX inst, KISS, Krew, Octopi, PCSI, PDM, RiscPkg, Rye, Sileo, Software Distributor, VMSINSTAL, Wally, Aqua, Aura, ipkg, Librarian-puppet, nala, pacaur, paru, pikaur, pipx, pkgman, pkgutils, pkgx, setld, vlt, yaourt, yay.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/package-manager.md: 0.
+- Left for you in the Inbox: 3 (3 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

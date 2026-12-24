@@ -1,0 +1,330 @@
+{
+ "cid": "cpu-socket",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Intel socket codename letter names",
+   "why": "The harvested category titles use pin-count names (LGA 1151), so the letter codenames people also type, such as Socket H4 and Socket T, appear only inside article bodies and infoboxes.",
+   "answers": [
+    {
+     "name": "Socket T",
+     "aliases": [
+      "LGA 775"
+     ]
+    },
+    {
+     "name": "Socket B",
+     "aliases": [
+      "LGA 1366"
+     ]
+    },
+    {
+     "name": "Socket H",
+     "aliases": [
+      "LGA 1156",
+      "Socket H1"
+     ]
+    },
+    {
+     "name": "Socket H2",
+     "aliases": [
+      "LGA 1155"
+     ]
+    },
+    {
+     "name": "Socket H3",
+     "aliases": [
+      "LGA 1150"
+     ]
+    },
+    {
+     "name": "Socket H4",
+     "aliases": [
+      "LGA 1151"
+     ]
+    },
+    {
+     "name": "Socket R",
+     "aliases": [
+      "LGA 2011",
+      "Socket R1"
+     ]
+    },
+    {
+     "name": "Socket R3",
+     "aliases": [
+      "LGA 2011-3"
+     ]
+    },
+    {
+     "name": "Socket V",
+     "aliases": [
+      "LGA 1700",
+      "Socket V0"
+     ]
+    },
+    {
+     "name": "Socket E",
+     "aliases": [
+      "LGA 4677",
+      "Socket E1"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/CPU_socket",
+     "path": "",
+     "why": "socket table lists codename and LGA name side by side"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.cpu-world.com/Sockets/",
+     "path": "",
+     "why": "per-socket pages give alternate names"
+    }
+   ]
+  },
+  {
+   "kind": "Recent and less-known server sockets",
+   "why": "Sockets from the last few product generations, and secondary server sockets, are often missing from the categories or are rarely mentioned in the kernel and FreeBSD trees.",
+   "answers": [
+    {
+     "name": "LGA 4189",
+     "aliases": [
+      "Socket P4",
+      "Socket P5"
+     ]
+    },
+    {
+     "name": "LGA 4710",
+     "aliases": [
+      "Socket E2"
+     ]
+    },
+    {
+     "name": "LGA 7529",
+     "aliases": [
+      "Socket BR"
+     ]
+    },
+    {
+     "name": "SP6",
+     "aliases": [
+      "Socket SP6"
+     ]
+    },
+    {
+     "name": "LGA 1356",
+     "aliases": [
+      "Socket B2"
+     ]
+    },
+    {
+     "name": "LGA 1567",
+     "aliases": [
+      "Socket LS"
+     ]
+    },
+    {
+     "name": "LGA 2011-1",
+     "aliases": [
+      "Socket R2"
+     ]
+    },
+    {
+     "name": "LGA 1207",
+     "aliases": [
+      "Socket F"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/CPU_socket",
+     "path": "",
+     "why": "full socket table including newest server sockets"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.cpu-world.com/Sockets/",
+     "path": "",
+     "why": "enumerates server sockets"
+    }
+   ]
+  },
+  {
+   "kind": "Mobile and laptop sockets",
+   "why": "Laptop sockets go by rPGA or letter names and sit in mobile platform articles, so desktop- and server-focused categories and kernel grep for 'Socket' miss many of them.",
+   "answers": [
+    {
+     "name": "Socket 479",
+     "aliases": [
+      "mPGA479M"
+     ]
+    },
+    {
+     "name": "Socket M",
+     "aliases": [
+      "mPGA478MT"
+     ]
+    },
+    {
+     "name": "Socket P",
+     "aliases": [
+      "mPGA478MN"
+     ]
+    },
+    {
+     "name": "Socket 495",
+     "aliases": [
+      "MMC-2"
+     ]
+    },
+    {
+     "name": "Socket G2",
+     "aliases": [
+      "rPGA988B"
+     ]
+    },
+    {
+     "name": "Socket G3",
+     "aliases": [
+      "rPGA947",
+      "rPGA946"
+     ]
+    },
+    {
+     "name": "Socket S1",
+     "aliases": [
+      "S1g1",
+      "Socket S1g1"
+     ]
+    },
+    {
+     "name": "Socket FS1",
+     "aliases": [
+      "FS1"
+     ]
+    },
+    {
+     "name": "Socket 563",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/CPU_socket",
+     "path": "",
+     "why": "table includes mobile sockets"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.cpu-world.com/Sockets/",
+     "path": "",
+     "why": "lists mobile sockets"
+    }
+   ]
+  },
+  {
+   "kind": "Early 486 and Pentium Pro era sockets",
+   "why": "The harvest favours modern sockets that Linux and FreeBSD still mention, and pre-1997 sockets barely appear in current kernel source.",
+   "answers": [
+    {
+     "name": "Socket 0",
+     "aliases": [
+      "486 OverDrive socket"
+     ]
+    },
+    {
+     "name": "Socket 1",
+     "aliases": []
+    },
+    {
+     "name": "Socket 2",
+     "aliases": []
+    },
+    {
+     "name": "Socket 3",
+     "aliases": []
+    },
+    {
+     "name": "Socket 6",
+     "aliases": []
+    },
+    {
+     "name": "Socket 8",
+     "aliases": []
+    },
+    {
+     "name": "Socket 463",
+     "aliases": [
+      "Socket NexGen"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/CPU_socket",
+     "path": "",
+     "why": "historical socket table"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.cpu-world.com/Sockets/",
+     "path": "",
+     "why": "covers 486-era sockets"
+    }
+   ]
+  },
+  {
+   "kind": "Itanium and non-x86 server sockets",
+   "why": "The categories and the scope lean on x86, while Itanium and ARM server sockets live in vendor datasheets and architecture articles.",
+   "answers": [
+    {
+     "name": "PAC418",
+     "aliases": [
+      "Socket PAC418"
+     ]
+    },
+    {
+     "name": "PAC611",
+     "aliases": [
+      "Socket PAC611"
+     ]
+    },
+    {
+     "name": "LGA 1248",
+     "aliases": [
+      "Socket LGA 1248"
+     ]
+    },
+    {
+     "name": "LGA 4926",
+     "aliases": [
+      "Ampere Altra socket"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Itanium",
+     "path": "",
+     "why": "names Itanium sockets per generation"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/CPU_socket",
+     "path": "",
+     "why": "socket table includes Itanium"
+    }
+   ]
+  }
+ ]
+}

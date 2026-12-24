@@ -28,5 +28,15 @@
   "title": "RP2350",
   "verdict": "own",
   "about": "Raspberry Pi RP2350 microcontroller chip"
+ },
+ "Microchip PIC": {
+  "title": "PIC_microcontrollers",
+  "verdict": "parent",
+  "about": "PIC microcontroller family by Microchip"
+ },
+ "Ricoh 2A03": {
+  "title": "Ricoh_2A03",
+  "verdict": "own",
+  "about": "Ricoh 2A03 NES processor chip"
  }
 }

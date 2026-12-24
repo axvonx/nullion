@@ -1,4 +1,34 @@
 {
+ "Amazon DynamoDB": [
+  {
+   "first_why": "DynamoDB is a managed service distinct from the Dynamo paper design.",
+   "found_n": 5,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): rrDHT (No source line names it. Holochain's DHT is called rrDHT (relay-routed DHT) in its docs, but I'm not sure the name is established, so I'm rejecting it as unverified.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Managed database service, not the Dynamo ring design; partition-leader architecture"
+  }
+ ],
+ "Aquiles": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): rrDHT (No source line names it. Holochain's DHT is called rrDHT (relay-routed DHT) in its docs, but I'm not sure the name is established, so I'm rejecting it as unverified.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Cassandra client library, out of scope."
+  }
+ ],
+ "Beehive": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): rrDHT (No source line names it. Holochain's DHT is called rrDHT (relay-routed DHT) in its docs, but I'm not sure the name is established, so I'm rejecting it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Beehive is a published proactive-replication DHT."
+  }
+ ],
  "BitTorrent": [
   {
    "outcome": "rejected",
@@ -6,6 +36,24 @@
    "verdict": "reject",
    "when": "2026-12-18 01:27 UTC",
    "why": "A protocol/client, not a DHT itself; Mainline DHT is the answer."
+  }
+ ],
+ "Broose": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): rrDHT (No source line names it. Holochain's DHT is called rrDHT (relay-routed DHT) in its docs, but I'm not sure the name is established, so I'm rejecting it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Broose is a published Kademlia-like de Bruijn DHT."
+  }
+ ],
+ "Canon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): rrDHT (No source line names it. Holochain's DHT is called rrDHT (relay-routed DHT) in its docs, but I'm not sure the name is established, so I'm rejecting it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Canon is a published hierarchical DHT design (Crescendo)."
   }
  ],
  "Chimera": [
@@ -24,6 +72,26 @@
    "run": "precision check 8/10, second sample 3/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Ulysses (Ulysses is a butterfly-based overlay proposed for P2P (Kumar et al.) with logarithmic diameter, but I am unsure it is a DHT as such, and nothing confirms it exists as one. The Wikipedia hit is a namesake.); Chimera (Listed in Wikipedia's Distributed data storage category, but the evidence is only a disambiguation page, and I know of no DHT named Chimera. Likely a namesake.); HyperDex (HyperDex is a real distributed key-value store, but it uses hyperspace hashing with a coordinator, not a DHT ring. It is not usually called a DHT, so it is out of scope. If kept, leak would fit better than race.)",
    "verdict": "accept",
    "when": "2026-12-22 05:23 UTC",
+   "why": "Chimera: UCSB lightweight C structured overlay (Tapestry/Pastry-style) DHT implementation."
+  },
+  {
+   "first_why": "Chimera may be a DHT-related storage system, but the listing is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "accept",
+   "when": "2026-12-22 19:05 UTC",
+   "why": "Chimera: UCSB lightweight C structured overlay (Tapestry/Pastry-style) DHT implementation."
+  },
+  {
+   "first_why": "Chimera may be a DHT-related storage system, but the listing is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): rrDHT (No source line names it. Holochain's DHT is called rrDHT (relay-routed DHT) in its docs, but I'm not sure the name is established, so I'm rejecting it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
    "why": "Chimera: UCSB lightweight C structured overlay (Tapestry/Pastry-style) DHT implementation."
   }
  ],
@@ -96,6 +164,18 @@
    "why": "Yandex storage explicitly designed as a ring-based distributed hash table"
   }
  ],
+ "Entangled": [
+  {
+   "first_why": "Python Kademlia implementation, not a design in its own right.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): rrDHT (No source line names it. Holochain's DHT is called rrDHT (relay-routed DHT) in its docs, but I'm not sure the name is established, so I'm rejecting it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Named Kademlia DHT implementation; named implementations like OpenDHT are in scope"
+  }
+ ],
  "Freenet": [
   {
    "first_why": "Scope lists Freenet's key routing; bare Freenet is the system, not the DHT.",
@@ -118,6 +198,24 @@
    "verdict": "alias",
    "when": "2026-12-22 05:23 UTC",
    "why": "Players name Freenet for its key-based routing DHT"
+  },
+  {
+   "first_why": "Scope lists Freenet's key routing; bare Freenet is the system, not the DHT.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Freenet's key routing",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-22 19:05 UTC",
+   "why": "Players name Freenet for its key-based routing DHT"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): rrDHT (No source line names it. Holochain's DHT is called rrDHT (relay-routed DHT) in its docs, but I'm not sure the name is established, so I'm rejecting it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Freenet's key routing is a named example in scope."
   }
  ],
  "GNUnet": [
@@ -140,6 +238,38 @@
    "verdict": "accept",
    "when": "2026-12-22 05:23 UTC",
    "why": "GNUnet's R5N DHT; key-based routing overlay, commonly named as GNUnet DHT"
+  },
+  {
+   "first_why": "GNUnet uses a R5N DHT, but bare name is the framework.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "accept",
+   "when": "2026-12-22 19:05 UTC",
+   "why": "GNUnet's R5N DHT; key-based routing overlay, commonly named as GNUnet DHT"
+  },
+  {
+   "first_why": "Application using the R5N DHT; unclear if named as the DHT.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): rrDHT (No source line names it. Holochain's DHT is called rrDHT (relay-routed DHT) in its docs, but I'm not sure the name is established, so I'm rejecting it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "GNUnet project names its own R5N DHT; Wikipedia categorizes it as key-based routing"
+  }
+ ],
+ "GlusterFS DHT": [
+  {
+   "first_why": "Hash-based placement in GlusterFS; unclear if named as a DHT.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): rrDHT (No source line names it. Holochain's DHT is called rrDHT (relay-routed DHT) in its docs, but I'm not sure the name is established, so I'm rejecting it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "GlusterFS's hash-placement translator is literally named DHT (elastic hashing)"
   }
  ],
  "GlusterFS elastic hash": [
@@ -154,6 +284,27 @@
    "why": "GlusterFS's DHT translator places files by its named elastic hashing algorithm."
   }
  ],
+ "Hector": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): rrDHT (No source line names it. Holochain's DHT is called rrDHT (relay-routed DHT) in its docs, but I'm not sure the name is established, so I'm rejecting it as unverified.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Cassandra client library, out of scope."
+  }
+ ],
+ "Holochain": [
+  {
+   "first_why": "Framework whose DHT is rrDHT; the framework itself is borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): rrDHT (No source line names it. Holochain's DHT is called rrDHT (relay-routed DHT) in its docs, but I'm not sure the name is established, so I'm rejecting it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Holochain's own DHT design (rrDHT) is commonly named by the project"
+  }
+ ],
  "HyperCup": [
   {
    "outcome": "accepted",
@@ -161,6 +312,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:23 UTC",
    "why": "HyperCup is a published hypercube-based P2P overlay design."
+  }
+ ],
+ "HyperDHT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): rrDHT (No source line names it. Holochain's DHT is called rrDHT (relay-routed DHT) in its docs, but I'm not sure the name is established, so I'm rejecting it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "HyperDHT is the DHT underlying Hyperswarm."
   }
  ],
  "HyperDex": [
@@ -172,6 +332,26 @@
    "run": "precision check 8/10, second sample 3/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Ulysses (Ulysses is a butterfly-based overlay proposed for P2P (Kumar et al.) with logarithmic diameter, but I am unsure it is a DHT as such, and nothing confirms it exists as one. The Wikipedia hit is a namesake.); Chimera (Listed in Wikipedia's Distributed data storage category, but the evidence is only a disambiguation page, and I know of no DHT named Chimera. Likely a namesake.); HyperDex (HyperDex is a real distributed key-value store, but it uses hyperspace hashing with a coordinator, not a DHT ring. It is not usually called a DHT, so it is out of scope. If kept, leak would fit better than race.)",
    "verdict": "accept",
    "when": "2026-12-22 05:23 UTC",
+   "why": "Distributed key-value store placing keys by named hyperspace hashing scheme."
+  },
+  {
+   "first_why": "HyperDex uses hyperspace hashing, a hash-based placement store, but not typically called a DHT.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "accept",
+   "when": "2026-12-22 19:05 UTC",
+   "why": "Distributed key-value store placing keys by named hyperspace hashing scheme."
+  },
+  {
+   "first_why": "HyperDex uses hyperspace hashing, a hash-based placement store, but not typically called a DHT.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): rrDHT (No source line names it. Holochain's DHT is called rrDHT (relay-routed DHT) in its docs, but I'm not sure the name is established, so I'm rejecting it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
    "why": "Distributed key-value store placing keys by named hyperspace hashing scheme."
   }
  ],
@@ -193,6 +373,18 @@
    "why": "I2P NetDB is a Kademlia-derived distributed network database."
   }
  ],
+ "I2P-Bote": [
+  {
+   "first_why": "Mail application using a Kademlia DHT; not the DHT itself.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): rrDHT (No source line names it. Holochain's DHT is called rrDHT (relay-routed DHT) in its docs, but I'm not sure the name is established, so I'm rejecting it as unverified.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Email application that uses a Kademlia DHT, not a DHT itself"
+  }
+ ],
  "IPFS": [
   {
    "first_why": "Scope accepts IPFS DHT; bare IPFS is the whole system.",
@@ -206,6 +398,30 @@
    "why": "Bare IPFS names the system whose DHT is in scope"
   }
  ],
+ "Khashmir": [
+  {
+   "first_why": "Kademlia implementation in BitTorrent; implementation, not a design.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): rrDHT (No source line names it. Holochain's DHT is called rrDHT (relay-routed DHT) in its docs, but I'm not sure the name is established, so I'm rejecting it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Named Kademlia DHT used by early BitTorrent clients"
+  }
+ ],
+ "LokiTorrent": [
+  {
+   "first_why": "BitTorrent site/tool using DHT; not a DHT design.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): rrDHT (No source line names it. Holochain's DHT is called rrDHT (relay-routed DHT) in its docs, but I'm not sure the name is established, so I'm rejecting it as unverified.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Defunct BitTorrent tracker website, not a DHT"
+  }
+ ],
  "Meghdoot": [
   {
    "outcome": "accepted",
@@ -215,6 +431,102 @@
    "why": "Meghdoot is a published DHT-based content pub/sub system on CAN."
   }
  ],
+ "Mercury": [
+  {
+   "first_why": "Mercury is a range-query overlay, not hash-based; name is ambiguous.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): rrDHT (No source line names it. Holochain's DHT is called rrDHT (relay-routed DHT) in its docs, but I'm not sure the name is established, so I'm rejecting it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Mercury, published P2P overlay design (SIGCOMM 2004); accepts line covers overlay designs"
+  }
+ ],
+ "OneHop": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): rrDHT (No source line names it. Holochain's DHT is called rrDHT (relay-routed DHT) in its docs, but I'm not sure the name is established, so I'm rejecting it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "One Hop Lookups is a published DHT design."
+  }
+ ],
+ "Open Chord": [
+  {
+   "first_why": "Java implementation of Chord; may be an alias of Chord.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): rrDHT (No source line names it. Holochain's DHT is called rrDHT (relay-routed DHT) in its docs, but I'm not sure the name is established, so I'm rejecting it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Named Java Chord DHT implementation, distinct project from the Chord design"
+  }
+ ],
+ "Overlay Weaver": [
+  {
+   "first_why": "Overlay toolkit implementing several DHTs, not a DHT itself.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): rrDHT (No source line names it. Holochain's DHT is called rrDHT (relay-routed DHT) in its docs, but I'm not sure the name is established, so I'm rejecting it as unverified.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Toolkit hosting several DHT algorithms, not a single DHT"
+  }
+ ],
+ "P-Ring": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): rrDHT (No source line names it. Holochain's DHT is called rrDHT (relay-routed DHT) in its docs, but I'm not sure the name is established, so I'm rejecting it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "P-Ring is a published range-query P2P index overlay."
+  }
+ ],
+ "PeerTracker": [
+  {
+   "first_why": "Tracker software with DHT; not a DHT design.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): rrDHT (No source line names it. Holochain's DHT is called rrDHT (relay-routed DHT) in its docs, but I'm not sure the name is established, so I'm rejecting it as unverified.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "BitTorrent tracker software, not a DHT design"
+  }
+ ],
+ "Perfect Dark": [
+  {
+   "first_why": "File-sharing app using a DHT; not a DHT design.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): rrDHT (No source line names it. Holochain's DHT is called rrDHT (relay-routed DHT) in its docs, but I'm not sure the name is established, so I'm rejecting it as unverified.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "File-sharing application using a DHT, not a DHT itself"
+  }
+ ],
+ "RELOAD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): rrDHT (No source line names it. Holochain's DHT is called rrDHT (relay-routed DHT) in its docs, but I'm not sure the name is established, so I'm rejecting it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "RELOAD is the RFC 6940 DHT-based P2P signalling protocol."
+  }
+ ],
+ "Rainberry": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): rrDHT (No source line names it. Holochain's DHT is called rrDHT (relay-routed DHT) in its docs, but I'm not sure the name is established, so I'm rejecting it as unverified.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Company, not a DHT."
+  }
+ ],
  "Rainbow Skip Graph": [
   {
    "outcome": "accepted",
@@ -222,6 +534,30 @@
    "verdict": "accept",
    "when": "2026-12-22 05:23 UTC",
    "why": "Rainbow Skip Graph is a published skip-graph overlay variant."
+  }
+ ],
+ "RetroShare": [
+  {
+   "first_why": "Application using a DHT; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): rrDHT (No source line names it. Holochain's DHT is called rrDHT (relay-routed DHT) in its docs, but I'm not sure the name is established, so I'm rejecting it as unverified.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Communication application that uses a DHT, not a DHT itself"
+  }
+ ],
+ "RetroShare DHT": [
+  {
+   "first_why": "RetroShare's Kademlia-style DHT; borderline application name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): rrDHT (No source line names it. Holochain's DHT is called rrDHT (relay-routed DHT) in its docs, but I'm not sure the name is established, so I'm rejecting it as unverified.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "RetroShare's bitdht joins Mainline DHT; application-specific name, not own design"
   }
  ],
  "Scribe": [
@@ -270,6 +606,27 @@
    "why": "Storj used a Kademlia DHT; a deployment variant, not a separate design."
   }
  ],
+ "Swarm": [
+  {
+   "first_why": "Ethereum Swarm uses Kademlia routing; name is generic and ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): rrDHT (No source line names it. Holochain's DHT is called rrDHT (relay-routed DHT) in its docs, but I'm not sure the name is established, so I'm rejecting it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Ethereum Swarm, Kademlia-based distributed storage overlay with its own DHT"
+  }
+ ],
+ "TON DHT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): rrDHT (No source line names it. Holochain's DHT is called rrDHT (relay-routed DHT) in its docs, but I'm not sure the name is established, so I'm rejecting it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "TON DHT is a named Kademlia-like DHT used in TON."
+  }
+ ],
  "Tox": [
   {
    "outcome": "rejected",
@@ -277,6 +634,16 @@
    "verdict": "reject",
    "when": "2026-12-18 01:27 UTC",
    "why": "Messaging protocol; uses a DHT but is not itself one."
+  },
+  {
+   "first_why": "Messenger using a DHT for discovery; not a DHT design.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): rrDHT (No source line names it. Holochain's DHT is called rrDHT (relay-routed DHT) in its docs, but I'm not sure the name is established, so I'm rejecting it as unverified.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Instant messenger that uses a DHT for discovery, not a DHT itself"
   }
  ],
  "Tuotu": [
@@ -291,6 +658,18 @@
    "why": "File-sharing client, not a named DHT design or system"
   }
  ],
+ "Twister": [
+  {
+   "first_why": "Microblogging app using a DHT; not a DHT design.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): rrDHT (No source line names it. Holochain's DHT is called rrDHT (relay-routed DHT) in its docs, but I'm not sure the name is established, so I'm rejecting it as unverified.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Microblogging application built on a DHT, not a DHT itself"
+  }
+ ],
  "Ulysses": [
   {
    "first_why": "Ulysses may be a DHT-based design, but identity is unclear.",
@@ -301,6 +680,35 @@
    "verdict": "accept",
    "when": "2026-12-22 05:23 UTC",
    "why": "Ulysses: butterfly-topology low-diameter DHT design by Kumar, Liu, Ross (2005)."
+  },
+  {
+   "first_why": "Ulysses may be a DHT-based design, but identity is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "accept",
+   "when": "2026-12-22 19:05 UTC",
+   "why": "Ulysses: butterfly-topology low-diameter DHT design by Kumar, Liu, Ross (2005)."
+  },
+  {
+   "first_why": "Ulysses may be a DHT-based design, but identity is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): rrDHT (No source line names it. Holochain's DHT is called rrDHT (relay-routed DHT) in its docs, but I'm not sure the name is established, so I'm rejecting it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Ulysses: butterfly-topology low-diameter DHT design by Kumar, Liu, Ross (2005)."
+  }
+ ],
+ "Whānau": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): rrDHT (No source line names it. Holochain's DHT is called rrDHT (relay-routed DHT) in its docs, but I'm not sure the name is established, so I'm rejecting it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Whānau is a published Sybil-proof DHT."
   }
  ],
  "YaCy": [
@@ -321,6 +729,18 @@
    "why": "ZHT is a published zero-hop distributed hash table for HPC."
   }
  ],
+ "Znet": [
+  {
+   "first_why": "Obscure overlay name; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): rrDHT (No source line names it. Holochain's DHT is called rrDHT (relay-routed DHT) in its docs, but I'm not sure the name is established, so I'm rejecting it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "ZNet, published P2P multi-dimensional range-query overlay (Shu et al. 2005)"
+  }
+ ],
  "etree": [
   {
    "outcome": "rejected",
@@ -338,6 +758,15 @@
    "verdict": "alias",
    "when": "2026-12-22 05:23 UTC",
    "why": "libp2p Kademlia DHT is an implementation of Kademlia, similar to IPFS DHT."
+  }
+ ],
+ "rrDHT": [
+  {
+   "outcome": "left: the precision guard flagged it (No source line names it. Holochain's DHT is called rrDHT (relay-routed DHT) in its docs, but I'm not sure the name is established, so I'm rejecting it as unverified.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): rrDHT (No source line names it. Holochain's DHT is called rrDHT (relay-routed DHT) in its docs, but I'm not sure the name is established, so I'm rejecting it as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "rrDHT is Holochain's named DHT design."
   }
  ]
 }

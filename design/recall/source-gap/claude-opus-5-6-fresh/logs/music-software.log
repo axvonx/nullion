@@ -1,0 +1,27 @@
+--- opus call, 29s, exit 0, prompt 11047 chars, stdout 8557 chars
+: "KORG M01", "aliases": ["M01", "Korg M01D"]},
+{"name": "Magix Music Maker", "aliases": ["Music Maker"]},
+{"name": "Dance eJay", "aliases": ["eJay"]},
+{"name": "SimTunes", "aliases": ["Sim Tunes"]},
+{"name": "Jam2go", "aliases": []}
+], "sources": [
+{"kind": "wiki", "ref": "Category:Music generating games", "path": "", "why": "games that create music"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/List_of_music_software", "path": "", "why": "broad list with consumer titles"}
+]},
+{"kind": "Early research and algorithmic composition systems", "why": "They are known from papers and computer-music histories, predate packaging, and often have no article of their own.", "answers": [
+{"name": "MUSIC V", "aliases": ["Music 5"]},
+{"name": "MUSIC 11", "aliases": ["Music11"]},
+{"name": "Cmix", "aliases": ["RTcmix"]},
+{"name": "GROOVE", "aliases": ["GROOVE system"]},
+{"name": "Common Lisp Music", "aliases": ["CLM"]},
+{"name": "Common Music", "aliases": ["Grace"]},
+{"name": "OpenMusic", "aliases": ["Open Music"]},
+{"name": "PatchWork", "aliases": ["Patch Work"]},
+{"name": "HMSL", "aliases": ["Hierarchical Music Specification Language"]},
+{"name": "Symbolic Composer", "aliases": ["SCOM"]}
+], "sources": [
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/MUSIC-N", "path": "", "why": "names MUSIC-N family and descendants"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/List_of_audio_programming_languages", "path": "", "why": "lists sound and composition languages"}
+]}
+]}
+stderr: usage: 7631 in, 4115 out

@@ -1,5 +1,5 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "Ascon-Hash": [
@@ -44,6 +44,18 @@
   ],
   "MASH-1": [
    "mash-1",
+   1
+  ],
+  "MiMC": [
+   "mimc",
+   2
+  ],
+  "ParallelHash128": [
+   "parallelhash",
+   1
+  ],
+  "Pedersen hash": [
+   "pedersen hashes",
    1
   ],
   "RIPEMD-160": [
@@ -102,7 +114,15 @@
    "shake-256",
    2
   ],
+  "SHAMATA": [
+   "shamata",
+   2
+  ],
   "SWIFFT": [
+   "swifft",
+   1
+  ],
+  "SWIFFTX": [
    "swifft",
    1
   ],
@@ -114,6 +134,14 @@
    "streebog",
    1
   ],
+  "TupleHash": [
+   "tuplehash",
+   2
+  ],
+  "TurboSHAKE": [
+   "turboshake",
+   5
+  ],
   "Whirlpool": [
    "whrlpool",
    1
@@ -121,6 +149,14 @@
   "Xoodyak": [
    "xoodyak",
    1
+  ],
+  "bash-hash": [
+   "bash-hash",
+   1
+  ],
+  "cSHAKE": [
+   "cshake",
+   3
   ]
  },
  "since": "2024-12-01"

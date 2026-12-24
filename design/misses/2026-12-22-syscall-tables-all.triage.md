@@ -1,0 +1,115 @@
+# Missed-guess triage: 2026-12-22-syscall-tables-all.md (2026-12-22)
+
+## linux-system-call · Name a Linux system call
+
+- atomic_barrier (×1): **to the Inbox** (judge unsure) as atomic_barrier (heisenbug): I can't place this name in the man-pages or any architecture's syscall table, so it needs a reviewer.
+- cachectl (×1): **to the Inbox** as cachectl (heisenbug): MIPS-specific cache control syscall listed in the MIPS syscall table.
+- dipc (×1): **to the Inbox** (judge unsure) as dipc (heisenbug): I can't confirm a Linux syscall named dipc in any architecture's table, so it needs a reviewer.
+- exec_with_loader (×1): **to the Inbox** (judge unsure) as exec_with_loader (heisenbug): I can't confirm this as a Linux syscall in any architecture's table, so it needs a reviewer.
+- execv (×1): not an answer: execv is a libc wrapper around execve, not a kernel system call.
+- memory_ordering (×1): **to the Inbox** (judge unsure) as memory_ordering (heisenbug): I can't confirm this as a Linux syscall in any architecture's table, so it needs a reviewer.
+- multiplexer (×1): **to the Inbox** (judge unsure) as multiplexer (heisenbug): I don't recognise this as a Linux syscall name, so it needs a reviewer.
+- osf_adjtime (×1): **to the Inbox** as osf_adjtime (heisenbug): Alpha OSF/1 compatibility syscall in the Linux Alpha syscall table.
+- osf_afs_syscall (×1): **to the Inbox** as osf_afs_syscall (heisenbug): Alpha OSF/1 compatibility syscall in the Linux Alpha syscall table.
+- osf_alt_plock (×1): **to the Inbox** as osf_alt_plock (heisenbug): Alpha OSF/1 compatibility syscall in the Linux Alpha syscall table.
+- osf_alt_setsid (×1): **to the Inbox** as osf_alt_setsid (heisenbug): Alpha OSF/1 compatibility syscall in the Linux Alpha syscall table.
+- osf_alt_sigpending (×1): **to the Inbox** as osf_alt_sigpending (heisenbug): Alpha OSF/1 compatibility syscall in the Linux Alpha syscall table.
+- osf_asynch_daemon (×1): **to the Inbox** as osf_asynch_daemon (heisenbug): Alpha OSF/1 compatibility syscall in the Linux Alpha syscall table.
+- osf_audcntl (×1): **to the Inbox** as osf_audcntl (heisenbug): Alpha OSF/1 compatibility syscall in the Linux Alpha syscall table.
+- osf_audgen (×1): **to the Inbox** as osf_audgen (heisenbug): Alpha OSF/1 compatibility syscall in the Linux Alpha syscall table.
+- osf_chflags (×1): **to the Inbox** as osf_chflags (heisenbug): Alpha OSF/1 compatibility syscall in the Linux Alpha syscall table.
+- osf_execve (×1): **to the Inbox** as osf_execve (heisenbug): Alpha OSF/1 compatibility syscall in the Linux Alpha syscall table.
+- osf_exportfs (×1): **to the Inbox** as osf_exportfs (heisenbug): Alpha OSF/1 compatibility syscall in the Linux Alpha syscall table.
+- osf_fchflags (×1): **to the Inbox** as osf_fchflags (heisenbug): Alpha OSF/1 compatibility syscall in the Linux Alpha syscall table.
+- osf_fdatasync (×1): **to the Inbox** as osf_fdatasync (heisenbug): Alpha OSF/1 compatibility syscall in the Linux Alpha syscall table.
+- osf_fpathconf (×1): **to the Inbox** as osf_fpathconf (heisenbug): Alpha OSF/1 compatibility syscall in the Linux Alpha syscall table.
+- osf_fstat (×1): **to the Inbox** as osf_fstat (heisenbug): Alpha OSF/1 compatibility syscall in the Linux Alpha syscall table.
+- osf_fstatfs (×1): **to the Inbox** as osf_fstatfs (heisenbug): Alpha OSF/1 compatibility syscall in the Linux Alpha syscall table.
+- osf_fstatfs64 (×1): **to the Inbox** as osf_fstatfs64 (heisenbug): Alpha OSF/1 compatibility syscall in the Linux Alpha syscall table.
+- osf_fuser (×1): **to the Inbox** as osf_fuser (heisenbug): Alpha OSF/1 compatibility syscall in the Linux Alpha syscall table.
+- osf_getaddressconf (×1): **to the Inbox** as osf_getaddressconf (heisenbug): Tru64/OSF1 compatibility call that appears in the Linux alpha syscall table.
+- osf_getfh (×1): **to the Inbox** as osf_getfh (heisenbug): OSF/1 compatibility call for getting an NFS file handle, present in the Linux alpha syscall table.
+- osf_getfsstat (×1): **to the Inbox** as osf_getfsstat (race): OSF/1 compatibility wrapper for listing mounted filesystem statistics, present in the Linux alpha syscall table.
+- osf_gethostid (×1): **to the Inbox** as osf_gethostid (race): OSF/1 compatibility call returning the host ID, present in the Linux alpha syscall table.
+- osf_getitimer (×1): **to the Inbox** as osf_getitimer (leak): OSF/1 variant of getitimer, present in the Linux alpha syscall table.
+- osf_getlogin (×1): **to the Inbox** as osf_getlogin (race): OSF/1 compatibility call returning the login name, present in the Linux alpha syscall table.
+- osf_getmnt (×1): **to the Inbox** as osf_getmnt (heisenbug): OSF/1 compatibility call for reading mount table entries, present in the Linux alpha syscall table.
+- osf_getrusage (×1): **to the Inbox** as osf_getrusage (leak): OSF/1 variant of getrusage, present in the Linux alpha syscall table.
+- osf_gettimeofday (×1): **to the Inbox** as osf_gettimeofday (leak): OSF/1 variant of gettimeofday, present in the Linux alpha syscall table.
+- osf_kloadcall (×1): **to the Inbox** (judge unsure) as osf_kloadcall (heisenbug): Tru64 kernel-loader call I can't confirm is in the Linux alpha table.
+- osf_kmodcall (×1): **to the Inbox** (judge unsure) as osf_kmodcall (heisenbug): Tru64 kernel-module call I can't confirm is in the Linux alpha table.
+- osf_lstat (×1): **to the Inbox** as osf_lstat (leak): OSF/1 compatibility variant of lstat, present in the Linux alpha syscall table.
+- osf_memcntl (×1): **to the Inbox** as osf_memcntl (heisenbug): OSF/1 memory-control call, present in the Linux alpha syscall table.
+- osf_mincore (×1): **to the Inbox** as osf_mincore (race): OSF/1 variant of mincore, present in the Linux alpha syscall table.
+- osf_mremap (×1): **to the Inbox** as osf_mremap (race): OSF/1 variant of mremap, present in the Linux alpha syscall table.
+- osf_msfs_syscall (×1): **to the Inbox** (judge unsure) as osf_msfs_syscall (heisenbug): Tru64 MSFS filesystem multiplexer call I can't confirm is in the Linux alpha table.
+- osf_msleep (×1): **to the Inbox** (judge unsure) as osf_msleep (heisenbug): Tru64 kernel sleep primitive I can't confirm is in the Linux alpha table.
+- osf_mvalid (×1): **to the Inbox** (judge unsure) as osf_mvalid (heisenbug): Tru64 memory-validation call I can't confirm is in the Linux alpha table.
+- osf_mwakeup (×1): **to the Inbox** (judge unsure) as osf_mwakeup (heisenbug): Tru64 kernel wakeup primitive I can't confirm is in the Linux alpha table.
+- osf_naccept (×1): **to the Inbox** as osf_naccept (heisenbug): OSF/1 socket accept variant, present in the Linux alpha syscall table.
+- osf_nfssvc (×1): **to the Inbox** as osf_nfssvc (race): OSF/1 NFS server control call, present in the Linux alpha syscall table.
+- osf_ngetpeername (×1): **to the Inbox** as osf_ngetpeername (heisenbug): OSF/1 socket getpeername variant, present in the Linux alpha syscall table.
+- osf_ngetsockname (×1): **to the Inbox** as osf_ngetsockname (heisenbug): OSF/1 socket getsockname variant, present in the Linux alpha syscall table.
+- osf_nrecvfrom (×1): **to the Inbox** as osf_nrecvfrom (heisenbug): OSF/1 socket recvfrom variant, present in the Linux alpha syscall table.
+- osf_nrecvmsg (×1): **to the Inbox** as osf_nrecvmsg (heisenbug): OSF/1 socket recvmsg variant, present in the Linux alpha syscall table.
+- osf_nsendmsg (×1): **to the Inbox** (judge unsure) as osf_nsendmsg (heisenbug): I can't confirm this name in the Alpha syscall table, so it needs review.
+- osf_ntp_adjtime (×1): **to the Inbox** as osf_ntp_adjtime (race): An OSF/1 compatibility entry in the Linux Alpha syscall table, the NTP adjtime call.
+- osf_ntp_gettime (×1): **to the Inbox** as osf_ntp_gettime (race): An OSF/1 compatibility entry in the Linux Alpha syscall table, the NTP gettime call.
+- osf_old_creat (×1): **to the Inbox** as osf_old_creat (heisenbug): The legacy OSF/1 creat entry in the Linux Alpha syscall table.
+- osf_old_fstat (×1): **to the Inbox** as osf_old_fstat (heisenbug): The legacy OSF/1 fstat entry in the Linux Alpha syscall table.
+- osf_old_getpgrp (×1): **to the Inbox** as osf_old_getpgrp (heisenbug): The legacy OSF/1 getpgrp entry in the Linux Alpha syscall table.
+- osf_old_killpg (×1): **to the Inbox** as osf_old_killpg (heisenbug): The legacy OSF/1 killpg entry in the Linux Alpha syscall table.
+- osf_old_lstat (×1): **to the Inbox** as osf_old_lstat (heisenbug): The legacy OSF/1 lstat entry in the Linux Alpha syscall table.
+- osf_old_open (×1): **to the Inbox** as osf_old_open (heisenbug): The legacy OSF/1 open entry in the Linux Alpha syscall table.
+- osf_old_sigaction (×1): **to the Inbox** as osf_old_sigaction (heisenbug): The legacy OSF/1 sigaction entry in the Linux Alpha syscall table.
+- osf_old_sigblock (×1): **to the Inbox** as osf_old_sigblock (heisenbug): The legacy OSF/1 sigblock entry in the Linux Alpha syscall table.
+- osf_old_sigreturn (×1): **to the Inbox** as osf_old_sigreturn (heisenbug): The legacy OSF/1 sigreturn entry in the Linux Alpha syscall table.
+- osf_old_sigsetmask (×1): **to the Inbox** as osf_old_sigsetmask (heisenbug): The legacy OSF/1 sigsetmask entry in the Linux Alpha syscall table.
+- osf_old_sigvec (×1): **to the Inbox** as osf_old_sigvec (heisenbug): The legacy OSF/1 sigvec entry in the Linux Alpha syscall table.
+- osf_old_stat (×1): **to the Inbox** as osf_old_stat (heisenbug): The legacy OSF/1 stat entry in the Linux Alpha syscall table.
+- osf_old_vadvise (×1): **to the Inbox** as osf_old_vadvise (heisenbug): The legacy OSF/1 vadvise entry in the Linux Alpha syscall table.
+- osf_old_vtrace (×1): **to the Inbox** (judge unsure) as osf_old_vtrace (heisenbug): I'm not certain this entry appears in the Linux syscall table, so it needs review.
+- osf_old_wait (×1): **to the Inbox** (judge unsure) as osf_old_wait (heisenbug): I'm not certain of this exact name in the Linux Alpha table, so it needs review.
+- osf_oldquota (×1): **to the Inbox** as osf_oldquota (heisenbug): The legacy OSF/1 quota entry in the Linux Alpha syscall table.
+- osf_pathconf (×1): **to the Inbox** as osf_pathconf (race): An OSF/1 compatibility entry in the Linux Alpha syscall table, the pathconf call.
+- osf_pid_block (×1): **to the Inbox** as osf_pid_block (heisenbug): An OSF/1 compatibility entry in the Linux Alpha syscall table.
+- osf_pid_unblock (×1): **to the Inbox** as osf_pid_unblock (heisenbug): An OSF/1 compatibility entry in the Linux Alpha syscall table.
+- osf_plock (×1): **to the Inbox** as osf_plock (race): An OSF/1 compatibility entry in the Linux Alpha syscall table, the process-lock call.
+- osf_priocntlset (×1): **to the Inbox** as osf_priocntlset (race): An OSF/1 compatibility entry in the Linux Alpha syscall table, the priocntlset call.
+- osf_profil (×1): **to the Inbox** as osf_profil (race): An OSF/1 compatibility entry in the Linux Alpha syscall table, the profil call.
+- osf_proplist_syscall (×1): **to the Inbox** as osf_proplist_syscall (heisenbug): OSF/1 compatibility syscall present in the Linux Alpha syscall table.
+- osf_reboot (×1): **to the Inbox** as osf_reboot (heisenbug): OSF/1 compatibility syscall present in the Linux Alpha syscall table.
+- osf_revoke (×1): **to the Inbox** (judge unsure) as osf_revoke (heisenbug): Likely an OSF/1 call, but I cannot confirm it appears in the Linux syscall table.
+- osf_sbrk (×1): **to the Inbox** (judge unsure) as osf_sbrk (heisenbug): Possibly an OSF/1 call, but I cannot confirm it appears in the Linux syscall table.
+- osf_security (×1): **to the Inbox** (judge unsure) as osf_security (heisenbug): Possibly an OSF/1 call, but I cannot confirm it appears in the Linux syscall table.
+- osf_set_program_attributes (×1): **to the Inbox** as osf_set_program_attributes (heisenbug): OSF/1 compatibility syscall present in the Linux Alpha syscall table.
+- osf_set_speculative (×1): **to the Inbox** (judge unsure) as osf_set_speculative (heisenbug): Possibly an OSF/1 call, but I cannot confirm it appears in the Linux syscall table.
+- osf_sethostid (×1): **to the Inbox** as osf_sethostid (heisenbug): OSF/1 compatibility syscall present in the Linux Alpha syscall table.
+- osf_setitimer (×1): **to the Inbox** as osf_setitimer (race): OSF/1 compatibility variant of setitimer in the Linux Alpha syscall table.
+- osf_setlogin (×1): **to the Inbox** as osf_setlogin (heisenbug): OSF/1 compatibility syscall present in the Linux Alpha syscall table.
+- osf_settimeofday (×1): **to the Inbox** as osf_settimeofday (race): OSF/1 compatibility variant of settimeofday in the Linux Alpha syscall table.
+- osf_signal (×1): **to the Inbox** (judge unsure) as osf_signal (heisenbug): Possibly an OSF/1 call, but I cannot confirm it appears in the Linux syscall table.
+- osf_sigsendset (×1): **to the Inbox** (judge unsure) as osf_sigsendset (heisenbug): Likely an OSF/1 call, but I cannot confirm it appears in the Linux syscall table.
+- osf_sigstack (×1): **to the Inbox** as osf_sigstack (heisenbug): OSF/1 compatibility syscall present in the Linux Alpha syscall table.
+- osf_sigwaitprim (×1): **to the Inbox** (judge unsure) as osf_sigwaitprim (heisenbug): Likely an OSF/1 call, but I cannot confirm it appears in the Linux syscall table.
+- osf_sstk (×1): **to the Inbox** (judge unsure) as osf_sstk (heisenbug): Possibly an OSF/1 call, but I cannot confirm it appears in the Linux syscall table.
+- osf_stat (×1): **to the Inbox** as osf_stat (race): OSF/1 compatibility stat variant present in the Linux Alpha syscall table.
+- osf_statfs64 (×1): **to the Inbox** as osf_statfs64 (heisenbug): OSF/1 compatibility statfs variant present in the Linux Alpha syscall table.
+- osf_subsys_info (×1): **to the Inbox** (judge unsure) as osf_subsys_info (heisenbug): Possibly an OSF/1 call, but I cannot confirm it appears in the Linux syscall table.
+- osf_swapctl (×1): **to the Inbox** as osf_swapctl (heisenbug): OSF/1 compatibility syscall present in the Linux Alpha syscall table.
+- osf_swapon (×1): **to the Inbox** as osf_swapon (race): OSF/1 compatibility variant of swapon in the Linux Alpha syscall table.
+- osf_syscall (×1): **to the Inbox** as osf_syscall (race): The Alpha syscall table's entry 0, the OSF/1 compatibility dispatcher.
+- osf_sysinfo (×1): **to the Inbox** as osf_sysinfo (heisenbug): OSF/1 compatibility syscall present in the Linux Alpha syscall table.
+- osf_table (×1): **to the Inbox** (judge unsure) as osf_table (heisenbug): Possibly an OSF/1 call, but I cannot confirm it appears in the Linux syscall table.
+- osf_uadmin (×1): **to the Inbox** as osf_uadmin (heisenbug): OSF/1 compatibility syscall present in the Linux Alpha syscall table.
+- osf_uswitch (×1): **to the Inbox** as osf_uswitch (heisenbug): A legacy OSF/1 compatibility entry in the Linux Alpha syscall table.
+- osf_utc_adjtime (×1): **to the Inbox** (judge unsure) as osf_utc_adjtime (heisenbug): Possibly an OSF/1 compatibility entry in the Linux Alpha table, but I cannot confirm it.
+- osf_utc_gettime (×1): **to the Inbox** (judge unsure) as osf_utc_gettime (heisenbug): Possibly an OSF/1 compatibility entry in the Linux Alpha table, but I cannot confirm it.
+- osf_utimes (×1): **to the Inbox** as osf_utimes (race): A legacy OSF/1 compatibility entry in the Linux Alpha syscall table.
+- osf_wait4 (×1): **to the Inbox** as osf_wait4 (race): A legacy OSF/1 compatibility entry in the Linux Alpha syscall table.
+- osf_waitid (×1): **to the Inbox** (judge unsure) as osf_waitid (heisenbug): Possibly an OSF/1 compatibility entry in the Linux Alpha table, but I cannot confirm it.
+- spill (×1): not an answer: A register-window trap term, not a system call.
+- swapcontext (×1): not an answer: A libc function from the ucontext API (section 3), not a system call.
+- timerfd (×1): not an answer: Only timerfd_create, timerfd_settime and timerfd_gettime are syscalls; the bare name is not one.
+- utimesat (×1): not an answer: A misspelling of the real syscall utimensat (or futimesat).
+- xtensa (×1): not an answer: A processor architecture, not a system call.

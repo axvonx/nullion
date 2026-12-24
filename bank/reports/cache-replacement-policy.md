@@ -200,3 +200,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/cache-replacement-policy.md: 0.
 - Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 04:33 UTC (Sonnet; its 14 unsure to Opus, which answered 14; precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.))
+
+- Accepted into their suggested tiers as (auto), no source names them (43): Aging, NFU, AD-LRU, BPLRU, CART, CCF-LRU, CFDC, CFLRU, CLIMB, DBMIN, DULO, EAF, Enhanced second chance, FAB, FRD, Flush When Full, H2O, HALP, LB-CLOCK, LFO, LRU-Threshold, LRU-WSR, LRV, LUV, Log2-SIZE, Lowest Latency First, Marking algorithm, PBM, Parrot, Pitkow/Recker, RLR, Randomized marking, Raven, S4LRU, SARC, SEQ, Scissorhands, SnapKV, UBM, ULC, VMIN, WOW, q-LRU.
+- Folded into an existing answer as an alias (3): In-cache LFU -> LFU, Perfect LFU -> LFU, Bélády's optimal algorithm -> Belady's MIN.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/cache-replacement-policy.md: 3.
+- Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

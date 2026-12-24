@@ -1,0 +1,495 @@
+{
+ "cid": "orm",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "PHP ORMs",
+   "why": "No repology category for PHP is harvested and no PHP source tree is included, so the whole PHP ecosystem is absent.",
+   "answers": [
+    {
+     "name": "Eloquent",
+     "aliases": [
+      "Laravel Eloquent",
+      "Eloquent ORM"
+     ]
+    },
+    {
+     "name": "Propel",
+     "aliases": [
+      "Propel ORM"
+     ]
+    },
+    {
+     "name": "RedBeanPHP",
+     "aliases": [
+      "RedBean"
+     ]
+    },
+    {
+     "name": "Cycle ORM",
+     "aliases": [
+      "Cycle"
+     ]
+    },
+    {
+     "name": "Atlas.Orm",
+     "aliases": [
+      "Atlas ORM"
+     ]
+    },
+    {
+     "name": "Paris",
+     "aliases": [
+      "Paris ORM"
+     ]
+    },
+    {
+     "name": "Spot",
+     "aliases": [
+      "Spot ORM",
+      "Spot2"
+     ]
+    },
+    {
+     "name": "Analogue",
+     "aliases": [
+      "Analogue ORM"
+     ]
+    },
+    {
+     "name": "CakePHP ORM",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ziadoz/awesome-php",
+     "path": "README.md",
+     "why": "Has a Database / ORM section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_object%E2%80%93relational_mapping_software",
+     "path": "",
+     "why": "Has a PHP section"
+    }
+   ]
+  },
+  {
+   "kind": ".NET ORMs",
+   "why": "The harvested sources are Linux distro categories and Unix source trees, which omit the Windows and .NET world.",
+   "answers": [
+    {
+     "name": "NHibernate",
+     "aliases": []
+    },
+    {
+     "name": "PetaPoco",
+     "aliases": []
+    },
+    {
+     "name": "NPoco",
+     "aliases": []
+    },
+    {
+     "name": "LINQ to SQL",
+     "aliases": [
+      "LINQ2SQL",
+      "Linq-to-SQL"
+     ]
+    },
+    {
+     "name": "linq2db",
+     "aliases": [
+      "LINQ to DB"
+     ]
+    },
+    {
+     "name": "RepoDB",
+     "aliases": []
+    },
+    {
+     "name": "SubSonic",
+     "aliases": []
+    },
+    {
+     "name": "XPO",
+     "aliases": [
+      "eXpress Persistent Objects",
+      "DevExpress XPO"
+     ]
+    },
+    {
+     "name": "Telerik Data Access",
+     "aliases": [
+      "OpenAccess ORM",
+      "Telerik OpenAccess"
+     ]
+    },
+    {
+     "name": "Castle ActiveRecord",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "quozd/awesome-dotnet",
+     "path": "README.md",
+     "why": "Has an ORM section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_object%E2%80%93relational_mapping_software",
+     "path": "",
+     "why": "Has a .NET section"
+    }
+   ]
+  },
+  {
+   "kind": "Go ORMs",
+   "why": "No Go repology category is harvested and src/golang is the language runtime, not its ecosystem.",
+   "answers": [
+    {
+     "name": "GORM",
+     "aliases": [
+      "gorm.io"
+     ]
+    },
+    {
+     "name": "XORM",
+     "aliases": []
+    },
+    {
+     "name": "Bun",
+     "aliases": [
+      "uptrace/bun"
+     ]
+    },
+    {
+     "name": "Ent",
+     "aliases": [
+      "entgo"
+     ]
+    },
+    {
+     "name": "SQLBoiler",
+     "aliases": [
+      "sqlboiler"
+     ]
+    },
+    {
+     "name": "upper/db",
+     "aliases": [
+      "upper.io/db"
+     ]
+    },
+    {
+     "name": "Beego ORM",
+     "aliases": [
+      "beego orm"
+     ]
+    },
+    {
+     "name": "go-pg",
+     "aliases": [
+      "pg"
+     ]
+    },
+    {
+     "name": "Reform",
+     "aliases": [
+      "go-reform"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "avelino/awesome-go",
+     "path": "README.md",
+     "why": "Has an ORM section"
+    }
+   ]
+  },
+  {
+   "kind": "Mobile and app-platform persistence (Swift, Kotlin/Android, Dart)",
+   "why": "The sources are desktop and server Linux packages, while mobile ORMs ship through CocoaPods, SwiftPM, Gradle and pub.dev.",
+   "answers": [
+    {
+     "name": "Core Data",
+     "aliases": [
+      "CoreData"
+     ]
+    },
+    {
+     "name": "SwiftData",
+     "aliases": []
+    },
+    {
+     "name": "GRDB",
+     "aliases": [
+      "GRDB.swift"
+     ]
+    },
+    {
+     "name": "Room",
+     "aliases": [
+      "Android Room"
+     ]
+    },
+    {
+     "name": "greenDAO",
+     "aliases": []
+    },
+    {
+     "name": "Sugar ORM",
+     "aliases": [
+      "SugarORM"
+     ]
+    },
+    {
+     "name": "ActiveAndroid",
+     "aliases": []
+    },
+    {
+     "name": "DBFlow",
+     "aliases": []
+    },
+    {
+     "name": "Drift",
+     "aliases": [
+      "Moor"
+     ]
+    },
+    {
+     "name": "Isar",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "vsouza/awesome-ios",
+     "path": "README.md",
+     "why": "Has a Database section"
+    },
+    {
+     "kind": "github",
+     "ref": "Solido/awesome-flutter",
+     "path": "README.md",
+     "why": "Lists Flutter storage and ORM packages"
+    }
+   ]
+  },
+  {
+   "kind": "Ruby ORMs and ODMs",
+   "why": "No Ruby repology category or Ruby source tree is harvested.",
+   "answers": [
+    {
+     "name": "Sequel",
+     "aliases": []
+    },
+    {
+     "name": "DataMapper",
+     "aliases": [
+      "dm-core"
+     ]
+    },
+    {
+     "name": "ROM",
+     "aliases": [
+      "rom-rb",
+      "Ruby Object Mapper"
+     ]
+    },
+    {
+     "name": "Hanami Model",
+     "aliases": [
+      "hanami-model"
+     ]
+    },
+    {
+     "name": "Mongoid",
+     "aliases": []
+    },
+    {
+     "name": "MongoMapper",
+     "aliases": []
+    },
+    {
+     "name": "Ohm",
+     "aliases": []
+    },
+    {
+     "name": "Sequel::Model",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "markets/awesome-ruby",
+     "path": "README.md",
+     "why": "Has ORM/ODM sections"
+    }
+   ]
+  },
+  {
+   "kind": "Functional and alternative JVM-language ORMs",
+   "why": "The harvested Java categories and openjdk cover core Java, not the Scala, Kotlin, Clojure, Haskell or Elixir ecosystems.",
+   "answers": [
+    {
+     "name": "Slick",
+     "aliases": [
+      "Scala Slick"
+     ]
+    },
+    {
+     "name": "Squeryl",
+     "aliases": []
+    },
+    {
+     "name": "Exposed",
+     "aliases": [
+      "Kotlin Exposed"
+     ]
+    },
+    {
+     "name": "Ktorm",
+     "aliases": []
+    },
+    {
+     "name": "Korma",
+     "aliases": []
+    },
+    {
+     "name": "Toucan",
+     "aliases": []
+    },
+    {
+     "name": "Ecto",
+     "aliases": []
+    },
+    {
+     "name": "Persistent",
+     "aliases": [
+      "persistent (Haskell)"
+     ]
+    },
+    {
+     "name": "Beam",
+     "aliases": [
+      "beam (Haskell)"
+     ]
+    },
+    {
+     "name": "GORM (Grails)",
+     "aliases": [
+      "Grails GORM"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "h4cc/awesome-elixir",
+     "path": "README.md",
+     "why": "Has an ORM and Datamapping section"
+    },
+    {
+     "kind": "github",
+     "ref": "krispo/awesome-haskell",
+     "path": "README.md",
+     "why": "Has a Database section"
+    },
+    {
+     "kind": "github",
+     "ref": "KotlinBy/awesome-kotlin",
+     "path": "README.md",
+     "why": "Lists Kotlin ORMs"
+    }
+   ]
+  },
+  {
+   "kind": "Historical and commercial ORMs",
+   "why": "Current distro snapshots miss discontinued, proprietary and pre-Linux-packaging products such as NeXT, Oracle, Delphi and early Java JDO tools.",
+   "answers": [
+    {
+     "name": "TopLink",
+     "aliases": [
+      "Oracle TopLink"
+     ]
+    },
+    {
+     "name": "Enterprise Objects Framework",
+     "aliases": [
+      "EOF"
+     ]
+    },
+    {
+     "name": "Kodo",
+     "aliases": [
+      "BEA Kodo",
+      "SolarMetric Kodo"
+     ]
+    },
+    {
+     "name": "Apache OJB",
+     "aliases": [
+      "ObJectRelationalBridge",
+      "OJB"
+     ]
+    },
+    {
+     "name": "Apache Torque",
+     "aliases": [
+      "Torque"
+     ]
+    },
+    {
+     "name": "Castor",
+     "aliases": [
+      "Castor JDO"
+     ]
+    },
+    {
+     "name": "TMS Aurelius",
+     "aliases": [
+      "Aurelius"
+     ]
+    },
+    {
+     "name": "InstantObjects",
+     "aliases": []
+    },
+    {
+     "name": "mORMot",
+     "aliases": [
+      "Synopse mORMot"
+     ]
+    },
+    {
+     "name": "Propel",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Object-relational mapping",
+     "path": "",
+     "why": "Includes discontinued and commercial ORMs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_object%E2%80%93relational_mapping_software",
+     "path": "",
+     "why": "Lists per-language entries, including legacy tools"
+    }
+   ]
+  }
+ ]
+}

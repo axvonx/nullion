@@ -13,6 +13,22 @@
    "when": "2026-12-07"
   }
  ],
+ "13TABS": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "13TABS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "360 Search": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Haosou, so.com",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "A9": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_search_engines",
@@ -33,6 +49,26 @@
    "text": "Adzuna",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Alexandria": [
+  {
+   "source": "url:https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Alexandria.org",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "Alexandria",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "All the Internet": [
@@ -71,12 +107,44 @@
    "when": "2026-12-07"
   }
  ],
+ "Amidalla": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "Amidalla",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Andi": [
   {
    "source": "https://github.com/davidshq/awesome-search-engines",
    "text": "Andi",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Anoox": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "Anoox",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ArtCyclopedia": [
+  {
+   "source": "wiki:Category:Scholarly search services",
+   "text": "ArtCyclopedia",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Artado Search": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "Artado Search",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "BTDigg": [
@@ -123,6 +191,20 @@
    "text": "Search service for books based in Bowral, New South Wales, Australia",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "BinaryEdge": [
+  {
+   "source": "github:edoardottt/awesome-hacker-search-engines README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Binary Edge",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Bing Health": [
@@ -205,6 +287,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Blog Surf": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "Blog Surf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Blog- search.com": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "Blog- search.com",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Blogdex": [
   {
    "source": "https://en.wikipedia.org/wiki/Blogdex",
@@ -213,12 +311,84 @@
    "when": "2026-12-07"
   }
  ],
+ "Bonzamate": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "Bonzamate",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "BookFinder.com": [
   {
    "source": "https://en.wikipedia.org/wiki/BookFinder.com",
    "text": "Vertical search website owned by Amazon",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Burf.co": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "Burf.co",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CNKI": [
+  {
+   "source": "wiki:Category:Scholarly search services",
+   "text": "CNKI",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CORE": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_academic_databases_and_search_engines",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Scholarly search services",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Scholarly search services",
+   "text": "CORE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CQVIP": [
+  {
+   "source": "wiki:Category:Scholarly search services",
+   "text": "CQVIP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Candle": [
+  {
+   "source": "github:megadose/OnionSearch README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Censys": [
@@ -243,6 +413,14 @@
    "text": "ChaCha Search",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ChatNoir": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "ChatNoir",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Cheapflights": [
@@ -277,6 +455,26 @@
    "when": "2026-12-07"
   }
  ],
+ "Clew": [
+  {
+   "source": "url:https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Clew Search",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "Clew",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Clicker.com": [
   {
    "source": "https://en.wikipedia.org/wiki/Clicker.com",
@@ -293,12 +491,36 @@
    "when": "2026-12-07"
   }
  ],
+ "Crawlson": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "Crawlson",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Criminal IP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CriminalIP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Cue": [
   {
    "source": "https://en.wikipedia.org/wiki/Cue_%28search_engine%29",
    "text": "Former company",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Cyberfind/find.tf": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "Cyberfind/find.tf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Cốc Cốc": [
@@ -309,12 +531,28 @@
    "when": "2026-12-06"
   }
  ],
+ "DSearch": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "DSearch",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Dandelon.com": [
   {
    "source": "https://en.wikipedia.org/wiki/Dandelon.com",
    "text": "Dandelon.com",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "DarkSearch": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Dark Search, DarkSearch.io",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Daybees Search": [
@@ -339,6 +577,26 @@
    "text": "Deja News",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Dimensions": [
+  {
+   "source": "wiki:Category:Scholarly search services",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Dimensions.ai",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Scholarly search services",
+   "text": "Dimensions",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Direct Hit": [
@@ -405,12 +663,28 @@
    "when": "2026-12-07"
   }
  ],
+ "Ekoru": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "Ekoru",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Elephind": [
   {
    "source": "https://en.wikipedia.org/wiki/Elephind",
    "text": "Search engine for historic digitized newspapers",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Elicit": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Empas": [
@@ -451,6 +725,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Epic Search": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "Epic Search",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Eurekster": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_search_engines",
@@ -459,12 +741,34 @@
    "when": "2026-12-06"
   }
  ],
+ "Europe PMC": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_academic_databases_and_search_engines",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Europe PubMed Central, EuropePMC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Ex.plode.us": [
   {
    "source": "https://en.wikipedia.org/wiki/Ex.plode.us",
    "text": "Former internet search engine",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Exa": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Metaphor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "ExactSeek": [
@@ -483,6 +787,20 @@
    "when": "2026-12-06"
   }
  ],
+ "FOFA": [
+  {
+   "source": "github:edoardottt/awesome-hacker-search-engines README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called fofa.info",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "FilesTube": [
   {
    "source": "https://en.wikipedia.org/wiki/FilesTube",
@@ -499,6 +817,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Findx": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "Findx",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Forestle": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_search_engines",
@@ -511,6 +837,30 @@
    "text": "Forestle",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Fynd": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "Fynd",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GMX Search": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "GMX Search",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gabanza": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "Gabanza",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Galaxy": [
@@ -558,12 +908,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Givero": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "Givero",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "GlobalSpec": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_search_engines",
    "text": "GlobalSpec",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Gnomit": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "Gnomit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Go.com": [
@@ -594,6 +960,14 @@
    "text": "Software company",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "GoodSearch": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "GOOD Search",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Google Dataset Search": [
@@ -644,6 +1018,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Gowiki": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "Gowiki",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Grams": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_search_engines",
@@ -657,6 +1039,20 @@
    "under": "Wikipedia Category:Search engine software (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "GreyNoise": [
+  {
+   "source": "github:edoardottt/awesome-hacker-search-engines README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Grey Noise",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Grokker": [
@@ -691,6 +1087,22 @@
    "when": "2026-12-07"
   }
  ],
+ "Haystak": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Haystack",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "High Browse": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "High Browse",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Hitta.se": [
   {
    "source": "https://en.wikipedia.org/wiki/Hitta.se",
@@ -705,6 +1117,14 @@
    "text": "Search engine",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Ichido": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "Ichido",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "ImHalal": [
@@ -731,12 +1151,28 @@
    "when": "2026-12-07"
   }
  ],
+ "Infinity Decentralized": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "Infinity Decentralized",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "InfinitySearch": [
   {
    "source": "https://github.com/davidshq/awesome-search-engines",
    "text": "InfinitySearch",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Infotiger": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "Infotiger",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Internet Archive Scholar": [
@@ -753,6 +1189,14 @@
    "text": "BitTorrent metasearch engine",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Jambo": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "Jambo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "JetRadar": [
@@ -826,12 +1270,66 @@
    "when": "2026-12-06"
   }
  ],
+ "Keybot": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "Keybot",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kilos": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Knowledge Engine": [
   {
    "source": "https://en.wikipedia.org/wiki/Knowledge_Engine_%28search_engine%29",
    "text": "Wikimedia search engine project (2015–2016)",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Komo": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Komo AI, Komo Search",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kozmonavt": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "Kozmonavt",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kukei.eu": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "Kukei.eu",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LeakIX": [
+  {
+   "source": "github:edoardottt/awesome-hacker-search-engines README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Leak IX",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "LeapFish": [
@@ -852,6 +1350,22 @@
    "text": "LeapFish",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Lens.org": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called The Lens",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LetSearch.ru": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "LetSearch.ru",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Lexxe": [
@@ -893,6 +1407,22 @@
    "when": "2026-12-07"
   }
  ],
+ "Live Search Books": [
+  {
+   "source": "wiki:Category:Scholarly search services",
+   "text": "Live Search Books",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Lixia Labs Search": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "Lixia Labs Search",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "LookSmart": [
   {
    "source": "https://en.wikipedia.org/wiki/Timeline_of_web_search_engines",
@@ -917,12 +1447,28 @@
    "when": "2026-12-07"
   }
  ],
+ "Mail.ru Search": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "go.mail.ru",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Mamma.com": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_search_engines",
    "text": "Mamma.com",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Marlo": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "Marlo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Masterseek": [
@@ -939,6 +1485,14 @@
    "text": "Mefeedia.com",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Meorca": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "Meorca",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Mobissimo": [
@@ -970,6 +1524,14 @@
    "text": "MonsterCrawler",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Moose.at": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "Moose.at",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Mullvad Leta": [
@@ -1033,6 +1595,44 @@
    "when": "2026-12-07"
   }
  ],
+ "Netlas": [
+  {
+   "source": "github:edoardottt/awesome-hacker-search-engines README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Netlas.io",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Netzzappen": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "Netzzappen",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ninfex": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "Ninfex",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Not Evil": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called notEvil",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "OAIster": [
   {
    "source": "https://en.wikipedia.org/wiki/OAIster",
@@ -1055,6 +1655,20 @@
    "text": "Search engine website",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Onyphe": [
+  {
+   "source": "github:edoardottt/awesome-hacker-search-engines README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "OpenText": [
@@ -1111,6 +1725,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Paperity": [
+  {
+   "source": "wiki:Category:Scholarly search services",
+   "text": "Paperity",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "PeekYou": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_search_engines",
@@ -1162,6 +1784,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Plumb": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "Plumb",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Plumbe.one": [
   {
    "source": "https://github.com/davidshq/awesome-search-engines",
@@ -1190,6 +1820,14 @@
    "text": "Powerset",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "PriEco": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "PriEco",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "PriceGrabber": [
@@ -1224,6 +1862,30 @@
    "when": "2026-12-07"
   }
  ],
+ "PrivacyWall": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "PrivacyWall",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Privado": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "Privado",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Private.sh": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "Private.sh",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Priyo": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_search_engines",
@@ -1246,6 +1908,20 @@
    "text": "PubGene",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "PublicWWW": [
+  {
+   "source": "github:edoardottt/awesome-hacker-search-engines README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Public WWW",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Qwant": [
@@ -1272,12 +1948,40 @@
    "when": "2026-12-07"
   }
  ],
+ "RefSeek": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Ref Seek",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Regator": [
   {
    "source": "https://en.wikipedia.org/wiki/Regator",
    "text": "Curated blog directory and search engine",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Right Dao": [
+  {
+   "source": "url:https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called RightDao",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "Right Dao",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Rollyo": [
@@ -1311,12 +2015,28 @@
    "when": "2026-12-06"
   }
  ],
+ "SOLOFIELD": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "SOLOFIELD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "SavvySearch": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Scientific Information Database": [
+  {
+   "source": "wiki:Category:Scholarly search services",
+   "text": "Scientific Information Database",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "ScientificCommons": [
@@ -1335,12 +2055,40 @@
    "when": "2026-12-07"
   }
  ],
+ "Scopus": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_academic_databases_and_search_engines",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Scopus",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Scour": [
   {
    "source": "https://en.wikipedia.org/wiki/Scour_Inc.",
    "text": "Former multimedia Internet search engine company",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "SeSe Engine": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "SeSe Engine",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "SearchEncrypt": [
@@ -1395,12 +2143,28 @@
    "when": "2026-12-06"
   }
  ],
+ "SearchScene": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "Search­Scene",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Secret Search Engine Labs": [
   {
    "source": "https://github.com/davidshq/awesome-search-engines",
    "text": "Secret Search Engine Labs",
    "via": "authority-finds.py (search-engine.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Seekport": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "seekport",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "SeeqPod": [
@@ -1434,12 +2198,28 @@
    "when": "2026-12-07"
   }
  ],
+ "Siik": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "Siik",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Simpli": [
   {
    "source": "https://en.wikipedia.org/wiki/Simpli",
    "text": "Early search engine that offered word-sense disambiguation to search terms",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "SimplyHired": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Simply Hired",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Singingfish": [
@@ -1456,6 +2236,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Slzii.com": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "Slzii.com",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Soso": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_search_engines",
@@ -1468,6 +2256,14 @@
    "text": "Soso",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Sparrho": [
+  {
+   "source": "wiki:Category:Scholarly search services",
+   "text": "Sparrho",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "SpeechBot": [
@@ -1515,12 +2311,48 @@
    "when": "2026-12-07"
   }
  ],
+ "Spyda": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "Spyda",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "StarFinder": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "StarFinder",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Stock in the Channel": [
   {
    "source": "https://en.wikipedia.org/wiki/Stock_in_the_Channel",
    "text": "Vertical search engine",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Stract": [
+  {
+   "source": "url:https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "Stract",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Tafiti": [
@@ -1553,12 +2385,52 @@
    "when": "2026-12-06"
   }
  ],
+ "Teclis": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "Teclis",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Tenor": [
   {
    "source": "https://en.wikipedia.org/wiki/Tenor_%28website%29",
    "text": "Search engine",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "The Lens": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_academic_databases_and_search_engines",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Scholarly search services",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:The Lens",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Lens.org",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Scholarly search services",
+   "text": "The Lens",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "TheFind": [
@@ -1583,6 +2455,22 @@
    "text": "Event ticket search engine",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "TinyGem": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "TinyGem",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Torch": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Tor Search, TorSearch",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Torrent Project": [
@@ -1714,6 +2602,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Vuhuv": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "Vuhuv",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "WDYL": [
   {
    "source": "https://en.wikipedia.org/wiki/WDYL_%28search_engine%29",
@@ -1722,12 +2618,62 @@
    "when": "2026-12-07"
   }
  ],
+ "Walla!": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_search_engines",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Walla",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Wanderu": [
   {
    "source": "https://en.wikipedia.org/wiki/Wanderu_Inc.",
    "text": "Ground and air travel metasearch engine",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Wanfang Data": [
+  {
+   "source": "wiki:Category:Scholarly search services",
+   "text": "Wanfang Data",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Web of Science": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_academic_databases_and_search_engines",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Web of Science",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Weblog DataBase": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "Weblog DataBase",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Wego": [
@@ -1766,6 +2712,14 @@
    "text": "Wikia Search",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Wikilala": [
+  {
+   "source": "wiki:Category:Scholarly search services",
+   "text": "Wikilala",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Wikiseek": [
@@ -1844,12 +2798,28 @@
    "when": "2026-12-07"
   }
  ],
+ "Yessle": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "Yessle",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Yioop": [
   {
    "source": "https://github.com/davidshq/awesome-search-engines",
    "text": "Yioop",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Yisou": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "Yisou",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Yongzin": [
@@ -1914,6 +2884,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Zarebin": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "Zarebin",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "ZoomEye": [
   {
    "source": "model memory",
@@ -1959,6 +2937,20 @@
    "under": "searx/searx/searx/engines (file names)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "eTools.ch",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "fastbot": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "fastbot",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "grep.app": [
@@ -1967,6 +2959,28 @@
    "text": "grep.app",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "greppr": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "greppr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "iAsk": [
+  {
+   "source": "github:felladrin/awesome-ai-web-search README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called iAsk AI, iAsk.ai",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "iWon": [
@@ -1983,6 +2997,22 @@
    "text": "Isohunt",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "kaz.kz": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "kaz.kz",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "kilroy": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "kilroy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "mozDex": [
@@ -2005,6 +3035,38 @@
    "text": "MySimon",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "search.dxhub.de": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "search.dxhub.de",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "search.tl": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "search.tl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sengine.info": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "sengine.info",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "wbsrch": [
+  {
+   "source": "https://seirdy.one/posts/2021/03/10/search-engines-with-own-indexes/",
+   "text": "wbsrch",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ]
 }

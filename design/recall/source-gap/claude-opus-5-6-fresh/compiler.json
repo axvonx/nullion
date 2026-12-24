@@ -1,0 +1,646 @@
+{
+ "cid": "compiler",
+ "model": "claude-opus-5-6",
+ "run": "fresh",
+ "gaps": [
+  {
+   "kind": "Compile-to-JavaScript and web front-end compilers",
+   "why": "Wikipedia's compiler list is organised around classic native languages, and nixpkgs files npm-distributed compilers outside its compilers directory.",
+   "answers": [
+    {
+     "name": "Babel",
+     "aliases": [
+      "babeljs",
+      "6to5"
+     ]
+    },
+    {
+     "name": "SWC",
+     "aliases": [
+      "Speedy Web Compiler"
+     ]
+    },
+    {
+     "name": "Svelte",
+     "aliases": [
+      "svelte compiler",
+      "sveltec"
+     ]
+    },
+    {
+     "name": "CoffeeScript",
+     "aliases": [
+      "coffee"
+     ]
+    },
+    {
+     "name": "LiveScript",
+     "aliases": [
+      "lsc"
+     ]
+    },
+    {
+     "name": "Traceur",
+     "aliases": [
+      "traceur-compiler"
+     ]
+    },
+    {
+     "name": "Bublé",
+     "aliases": [
+      "buble"
+     ]
+    },
+    {
+     "name": "Civet",
+     "aliases": []
+    },
+    {
+     "name": "Imba",
+     "aliases": [
+      "imbac"
+     ]
+    },
+    {
+     "name": "Fable",
+     "aliases": [
+      "fable compiler"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://github.com/jashkenas/coffeescript/wiki/List-of-languages-that-compile-to-JS",
+     "path": "",
+     "why": "long list of compile-to-JS languages and tools"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Source-to-source compilers",
+     "path": "",
+     "why": "transpiler articles"
+    },
+    {
+     "kind": "local",
+     "ref": "src/awesome-javascript",
+     "path": "",
+     "why": "curated JS tools, including transpilers"
+    }
+   ]
+  },
+  {
+   "kind": "Shader and GPU kernel compilers",
+   "why": "They ship inside graphics SDKs and driver stacks, so general compiler lists and the nixpkgs compilers directory mostly skip them.",
+   "answers": [
+    {
+     "name": "glslang",
+     "aliases": [
+      "glslangValidator"
+     ]
+    },
+    {
+     "name": "glslc",
+     "aliases": [
+      "shaderc"
+     ]
+    },
+    {
+     "name": "DXC",
+     "aliases": [
+      "DirectX Shader Compiler",
+      "dxc.exe"
+     ]
+    },
+    {
+     "name": "FXC",
+     "aliases": [
+      "fxc.exe",
+      "Effect Compiler"
+     ]
+    },
+    {
+     "name": "Slang",
+     "aliases": [
+      "slangc"
+     ]
+    },
+    {
+     "name": "nvcc",
+     "aliases": [
+      "CUDA compiler",
+      "NVIDIA CUDA Compiler"
+     ]
+    },
+    {
+     "name": "cgc",
+     "aliases": [
+      "Cg compiler"
+     ]
+    },
+    {
+     "name": "Naga",
+     "aliases": [
+      "naga-cli"
+     ]
+    },
+    {
+     "name": "Tint",
+     "aliases": []
+    },
+    {
+     "name": "ISPC",
+     "aliases": [
+      "Intel SPMD Program Compiler",
+      "Intel Implicit SPMD Program Compiler"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Shading_language",
+     "path": "",
+     "why": "enumerates shading languages and some of their tools"
+    },
+    {
+     "kind": "github",
+     "ref": "NixOS/nixpkgs",
+     "path": "pkgs/by-name/sh",
+     "why": "newer nixpkgs location holding shader packages"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.khronos.org/spirv/",
+     "path": "",
+     "why": "SPIR-V ecosystem compilers and translators"
+    }
+   ]
+  },
+  {
+   "kind": "Smart-contract and zero-knowledge circuit compilers",
+   "why": "They are recent and blockchain-specific, so they are packaged and catalogued with blockchain tooling instead of general compilers.",
+   "answers": [
+    {
+     "name": "solc",
+     "aliases": [
+      "Solidity compiler",
+      "solidity"
+     ]
+    },
+    {
+     "name": "Vyper",
+     "aliases": [
+      "vyper compiler"
+     ]
+    },
+    {
+     "name": "Solang",
+     "aliases": [
+      "Hyperledger Solang"
+     ]
+    },
+    {
+     "name": "Fe",
+     "aliases": [
+      "fe compiler"
+     ]
+    },
+    {
+     "name": "circom",
+     "aliases": [
+      "circom compiler"
+     ]
+    },
+    {
+     "name": "LIGO",
+     "aliases": [
+      "ligo compiler",
+      "ligolang"
+     ]
+    },
+    {
+     "name": "SmartPy",
+     "aliases": []
+    },
+    {
+     "name": "Huff",
+     "aliases": [
+      "huffc",
+      "huff-rs"
+     ]
+    },
+    {
+     "name": "ZoKrates",
+     "aliases": []
+    },
+    {
+     "name": "Aiken",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ethereum.org/en/developers/docs/smart-contracts/languages/",
+     "path": "",
+     "why": "Ethereum contract languages"
+    },
+    {
+     "kind": "github",
+     "ref": "bkrem/awesome-solidity",
+     "path": "README.md",
+     "why": "lists contract languages and compilers"
+    },
+    {
+     "kind": "github",
+     "ref": "ventali/awesome-zk",
+     "path": "README.md",
+     "why": "lists zero-knowledge languages and tools"
+    }
+   ]
+  },
+  {
+   "kind": "Hobby, retro-console and 8-bit cross compilers",
+   "why": "They are distributed through homebrew communities and hobby sites, and few have a Wikipedia article.",
+   "answers": [
+    {
+     "name": "cc65",
+     "aliases": []
+    },
+    {
+     "name": "z88dk",
+     "aliases": [
+      "sccz80",
+      "zcc"
+     ]
+    },
+    {
+     "name": "KickC",
+     "aliases": []
+    },
+    {
+     "name": "Oscar64",
+     "aliases": []
+    },
+    {
+     "name": "Prog8",
+     "aliases": [
+      "prog8c"
+     ]
+    },
+    {
+     "name": "Millfork",
+     "aliases": []
+    },
+    {
+     "name": "vbcc",
+     "aliases": []
+    },
+    {
+     "name": "CMOC",
+     "aliases": []
+    },
+    {
+     "name": "batari Basic",
+     "aliases": [
+      "bB",
+      "batariBasic"
+     ]
+    },
+    {
+     "name": "Mad Pascal",
+     "aliases": [
+      "MadPascal"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "gbdev/awesome-gbdev",
+     "path": "README.md",
+     "why": "Game Boy compilers and toolchains"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.nesdev.org/wiki/Tools",
+     "path": "",
+     "why": "NES development tools, including compilers"
+    },
+    {
+     "kind": "local",
+     "ref": "src/cc65",
+     "path": "",
+     "why": "confirms the cc65 toolchain names"
+    }
+   ]
+  },
+  {
+   "kind": "Python, machine-learning and array-code compilers",
+   "why": "They are distributed as Python packages or inside ML frameworks, so lists arranged by source language and the nixpkgs compilers directory tend to miss them.",
+   "answers": [
+    {
+     "name": "Numba",
+     "aliases": []
+    },
+    {
+     "name": "Pythran",
+     "aliases": []
+    },
+    {
+     "name": "Codon",
+     "aliases": [
+      "codon python"
+     ]
+    },
+    {
+     "name": "Shed Skin",
+     "aliases": [
+      "shedskin"
+     ]
+    },
+    {
+     "name": "mypyc",
+     "aliases": []
+    },
+    {
+     "name": "Transcrypt",
+     "aliases": []
+    },
+    {
+     "name": "LPython",
+     "aliases": []
+    },
+    {
+     "name": "Triton",
+     "aliases": [
+      "triton compiler"
+     ]
+    },
+    {
+     "name": "Futhark",
+     "aliases": [
+      "futhark compiler"
+     ]
+    },
+    {
+     "name": "Pyccel",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "merrymercy/awesome-tensor-compilers",
+     "path": "README.md",
+     "why": "tensor and ML compiler projects"
+    },
+    {
+     "kind": "url",
+     "ref": "https://wiki.python.org/moin/PythonImplementations",
+     "path": "",
+     "why": "lists Python compilers and implementations"
+    }
+   ]
+  },
+  {
+   "kind": "Hardware description and high-level synthesis compilers",
+   "why": "Electronic design tools are catalogued as simulators or synthesis software, not as compilers.",
+   "answers": [
+    {
+     "name": "Verilator",
+     "aliases": []
+    },
+    {
+     "name": "Icarus Verilog",
+     "aliases": [
+      "iverilog"
+     ]
+    },
+    {
+     "name": "GHDL",
+     "aliases": []
+    },
+    {
+     "name": "Clash",
+     "aliases": [
+      "clash compiler",
+      "CλaSH"
+     ]
+    },
+    {
+     "name": "bsc",
+     "aliases": [
+      "Bluespec Compiler",
+      "Bluespec"
+     ]
+    },
+    {
+     "name": "firtool",
+     "aliases": [
+      "CIRCT firtool"
+     ]
+    },
+    {
+     "name": "sv2v",
+     "aliases": []
+    },
+    {
+     "name": "Vitis HLS",
+     "aliases": [
+      "Vivado HLS"
+     ]
+    },
+    {
+     "name": "Bambu",
+     "aliases": [
+      "PandA-bambu",
+      "Bambu HLS"
+     ]
+    },
+    {
+     "name": "LegUp",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/High-level_synthesis",
+     "path": "",
+     "why": "lists HLS tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_HDL_simulators",
+     "path": "",
+     "why": "lists HDL tools, including compiling simulators"
+    },
+    {
+     "kind": "github",
+     "ref": "drom/awesome-hdl",
+     "path": "README.md",
+     "why": "HDL languages and their compilers"
+    }
+   ]
+  },
+  {
+   "kind": "Mainframe and early historical compilers",
+   "why": "They predate open-source packaging and are usually covered inside language or machine articles instead of having their own compiler entry.",
+   "answers": [
+    {
+     "name": "FORTRAN H",
+     "aliases": [
+      "IBM FORTRAN H",
+      "Fortran H Extended"
+     ]
+    },
+    {
+     "name": "FORTRAN G",
+     "aliases": [
+      "IBM FORTRAN G"
+     ]
+    },
+    {
+     "name": "WATFOR",
+     "aliases": []
+    },
+    {
+     "name": "WATFIV",
+     "aliases": []
+    },
+    {
+     "name": "PL/C",
+     "aliases": [
+      "Cornell PL/C"
+     ]
+    },
+    {
+     "name": "A-0",
+     "aliases": [
+      "A-0 System"
+     ]
+    },
+    {
+     "name": "FLOW-MATIC",
+     "aliases": [
+      "B-0"
+     ]
+    },
+    {
+     "name": "MATH-MATIC",
+     "aliases": [
+      "AT-3"
+     ]
+    },
+    {
+     "name": "NELIAC",
+     "aliases": []
+    },
+    {
+     "name": "Whetstone Algol",
+     "aliases": [
+      "Kidsgrove Algol"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/History_of_compiler_construction",
+     "path": "",
+     "why": "names early compilers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/ALGOL_60",
+     "path": "",
+     "why": "table of ALGOL 60 implementations"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "entries for many historical languages and compilers"
+    }
+   ]
+  },
+  {
+   "kind": "Small self-hosted, bootstrap and hobby C compilers",
+   "why": "They live as personal GitHub projects with no Wikipedia article and often no compiler package in nixpkgs.",
+   "answers": [
+    {
+     "name": "chibicc",
+     "aliases": []
+    },
+    {
+     "name": "8cc",
+     "aliases": []
+    },
+    {
+     "name": "9cc",
+     "aliases": []
+    },
+    {
+     "name": "cproc",
+     "aliases": []
+    },
+    {
+     "name": "lacc",
+     "aliases": []
+    },
+    {
+     "name": "SmallerC",
+     "aliases": [
+      "Smaller C",
+      "smlrc"
+     ]
+    },
+    {
+     "name": "M2-Planet",
+     "aliases": []
+    },
+    {
+     "name": "GNU Mes",
+     "aliases": [
+      "mescc",
+      "Mes"
+     ]
+    },
+    {
+     "name": "c4",
+     "aliases": [
+      "C in four functions"
+     ]
+    },
+    {
+     "name": "kefir",
+     "aliases": [
+      "kefir C compiler"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "aalhour/awesome-compilers",
+     "path": "README.md",
+     "why": "lists small and educational compilers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://bootstrappable.org/projects.html",
+     "path": "",
+     "why": "bootstrap compiler projects"
+    },
+    {
+     "kind": "github",
+     "ref": "oriansj/M2-Planet",
+     "path": "README.md",
+     "why": "confirms the bootstrap-chain compiler"
+    }
+   ]
+  }
+ ]
+}

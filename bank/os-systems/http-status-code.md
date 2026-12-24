@@ -75,6 +75,7 @@ id: http-status-code · domain: os-systems · status: approved
 - 226 IM Used | 226 | IM Used (auto)
   note: RFC 3229 delta-encoding response indicating the server applied instance manipulations.
 - 306 | 15.4.7 306 (auto)
+- 104 Upload Resumption Supported (auto)
 
 ## Bit Flip
 - 402 Payment Required | 402 | Payment Required

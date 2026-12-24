@@ -1,4 +1,44 @@
 {
+ "Aigis-sig": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): BBQ (Wikipedia article is Barbecue; BBQ is not a known PQ signature scheme (BBQ is a block-cipher-based AES-related construct at best). Unsupported.); Winternitz (Winternitz one-time signature (WOTS) is a building block of hash-based schemes; listed on Wikipedia Hash-based cryptography as 'Winternitz scheme', but it is a one-time signature component rather than a standalone named scheme; WOTS/WOTS+ more apt. Ruled alias/component.); PRISM (Wikipedia PRISM is the surveillance program; no known PQ signature scheme by this name (a source line reads 'None'). Not sure it exists.); BiBa (BiBa (Bins and Balls) is a one-time broadcast authentication signature from Perrig (2001), hash-based and quantum-resistant in principle, but not designed as a post-quantum scheme; the source line was empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:14 UTC",
+   "why": "Aigis-sig is a real lattice signature scheme."
+  }
+ ],
+ "Antrag": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): BBQ (Wikipedia article is Barbecue; BBQ is not a known PQ signature scheme (BBQ is a block-cipher-based AES-related construct at best). Unsupported.); Winternitz (Winternitz one-time signature (WOTS) is a building block of hash-based schemes; listed on Wikipedia Hash-based cryptography as 'Winternitz scheme', but it is a one-time signature component rather than a standalone named scheme; WOTS/WOTS+ more apt. Ruled alias/component.); PRISM (Wikipedia PRISM is the surveillance program; no known PQ signature scheme by this name (a source line reads 'None'). Not sure it exists.); BiBa (BiBa (Bins and Balls) is a one-time broadcast authentication signature from Perrig (2001), hash-based and quantum-resistant in principle, but not designed as a post-quantum scheme; the source line was empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:14 UTC",
+   "why": "Antrag is a real Falcon-like lattice signature scheme."
+  }
+ ],
+ "BBQ": [
+  {
+   "outcome": "left: the precision guard flagged it (Wikipedia article is Barbecue; BBQ is not a known PQ signature scheme (BBQ is a block-cipher-based AES-related construct at best). Unsupported.)",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): BBQ (Wikipedia article is Barbecue; BBQ is not a known PQ signature scheme (BBQ is a block-cipher-based AES-related construct at best). Unsupported.); Winternitz (Winternitz one-time signature (WOTS) is a building block of hash-based schemes; listed on Wikipedia Hash-based cryptography as 'Winternitz scheme', but it is a one-time signature component rather than a standalone named scheme; WOTS/WOTS+ more apt. Ruled alias/component.); PRISM (Wikipedia PRISM is the surveillance program; no known PQ signature scheme by this name (a source line reads 'None'). Not sure it exists.); BiBa (BiBa (Bins and Balls) is a one-time broadcast authentication signature from Perrig (2001), hash-based and quantum-resistant in principle, but not designed as a post-quantum scheme; the source line was empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:14 UTC",
+   "why": "BBQ is a real AES-based Picnic-style ZK signature."
+  }
+ ],
+ "BLISS-B": [
+  {
+   "first_why": "Real BLISS variant; unclear whether it counts separately from BLISS.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "BLISS",
+   "outcome": "aliased to BLISS",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): BBQ (Wikipedia article is Barbecue; BBQ is not a known PQ signature scheme (BBQ is a block-cipher-based AES-related construct at best). Unsupported.); Winternitz (Winternitz one-time signature (WOTS) is a building block of hash-based schemes; listed on Wikipedia Hash-based cryptography as 'Winternitz scheme', but it is a one-time signature component rather than a standalone named scheme; WOTS/WOTS+ more apt. Ruled alias/component.); PRISM (Wikipedia PRISM is the surveillance program; no known PQ signature scheme by this name (a source line reads 'None'). Not sure it exists.); BiBa (BiBa (Bins and Balls) is a one-time broadcast authentication signature from Perrig (2001), hash-based and quantum-resistant in principle, but not designed as a post-quantum scheme; the source line was empty.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:14 UTC",
+   "why": "BLISS-B is an improved variant of the BLISS lattice signature."
+  }
+ ],
  "Balanced Oil and Vinegar": [
   {
    "outcome": "rejected",
@@ -17,6 +57,18 @@
    "why": "Banquet: MPC-in-the-head signature using AES, NIST alternate-style submission paper."
   }
  ],
+ "BiBa": [
+  {
+   "first_why": "Hash-based one-time signature, but not designed against quantum attacks.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (BiBa (Bins and Balls) is a one-time broadcast authentication signature from Perrig (2001), hash-based and quantum-resistant in principle, but not designed as a post-quantum scheme; the source line was empty.)",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): BBQ (Wikipedia article is Barbecue; BBQ is not a known PQ signature scheme (BBQ is a block-cipher-based AES-related construct at best). Unsupported.); Winternitz (Winternitz one-time signature (WOTS) is a building block of hash-based schemes; listed on Wikipedia Hash-based cryptography as 'Winternitz scheme', but it is a one-time signature component rather than a standalone named scheme; WOTS/WOTS+ more apt. Ruled alias/component.); PRISM (Wikipedia PRISM is the surveillance program; no known PQ signature scheme by this name (a source line reads 'None'). Not sure it exists.); BiBa (BiBa (Bins and Balls) is a one-time broadcast authentication signature from Perrig (2001), hash-based and quantum-resistant in principle, but not designed as a post-quantum scheme; the source line was empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:14 UTC",
+   "why": "Perrig's hash-based few-time signature, quantum-resistant, precursor of HORS/SPHINCS."
+  }
+ ],
  "CFS": [
   {
    "outcome": "accepted",
@@ -26,6 +78,15 @@
    "why": "CFS code-based signature, listed in scope sub-kinds."
   }
  ],
+ "CMSS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): BBQ (Wikipedia article is Barbecue; BBQ is not a known PQ signature scheme (BBQ is a block-cipher-based AES-related construct at best). Unsupported.); Winternitz (Winternitz one-time signature (WOTS) is a building block of hash-based schemes; listed on Wikipedia Hash-based cryptography as 'Winternitz scheme', but it is a one-time signature component rather than a standalone named scheme; WOTS/WOTS+ more apt. Ruled alias/component.); PRISM (Wikipedia PRISM is the surveillance program; no known PQ signature scheme by this name (a source line reads 'None'). Not sure it exists.); BiBa (BiBa (Bins and Balls) is a one-time broadcast authentication signature from Perrig (2001), hash-based and quantum-resistant in principle, but not designed as a post-quantum scheme; the source line was empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:14 UTC",
+   "why": "CMSS is a real Merkle signature scheme."
+  }
+ ],
  "CSI-FiSh": [
   {
    "outcome": "accepted",
@@ -33,6 +94,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": "CSI-FiSh isogeny signature, listed in scope."
+  }
+ ],
+ "CSI-SharK": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): BBQ (Wikipedia article is Barbecue; BBQ is not a known PQ signature scheme (BBQ is a block-cipher-based AES-related construct at best). Unsupported.); Winternitz (Winternitz one-time signature (WOTS) is a building block of hash-based schemes; listed on Wikipedia Hash-based cryptography as 'Winternitz scheme', but it is a one-time signature component rather than a standalone named scheme; WOTS/WOTS+ more apt. Ruled alias/component.); PRISM (Wikipedia PRISM is the surveillance program; no known PQ signature scheme by this name (a source line reads 'None'). Not sure it exists.); BiBa (BiBa (Bins and Balls) is a one-time broadcast authentication signature from Perrig (2001), hash-based and quantum-resistant in principle, but not designed as a post-quantum scheme; the source line was empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:14 UTC",
+   "why": "CSI-SharK is a real isogeny signature scheme."
   }
  ],
  "De Feo-Jao-Plût signature": [
@@ -53,6 +123,27 @@
    "why": "Durandal: rank-metric code-based signature scheme (Aragon et al., 2019)."
   }
  ],
+ "FIBS": [
+  {
+   "first_why": "Can't confirm FIBS as a post-quantum signature scheme.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): BBQ (Wikipedia article is Barbecue; BBQ is not a known PQ signature scheme (BBQ is a block-cipher-based AES-related construct at best). Unsupported.); Winternitz (Winternitz one-time signature (WOTS) is a building block of hash-based schemes; listed on Wikipedia Hash-based cryptography as 'Winternitz scheme', but it is a one-time signature component rather than a standalone named scheme; WOTS/WOTS+ more apt. Ruled alias/component.); PRISM (Wikipedia PRISM is the surveillance program; no known PQ signature scheme by this name (a source line reads 'None'). Not sure it exists.); BiBa (BiBa (Bins and Balls) is a one-time broadcast authentication signature from Perrig (2001), hash-based and quantum-resistant in principle, but not designed as a post-quantum scheme; the source line was empty.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:14 UTC",
+   "why": "No known post-quantum signature named FIBS; disambiguation suggests namesakes."
+  }
+ ],
+ "FLASH": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): BBQ (Wikipedia article is Barbecue; BBQ is not a known PQ signature scheme (BBQ is a block-cipher-based AES-related construct at best). Unsupported.); Winternitz (Winternitz one-time signature (WOTS) is a building block of hash-based schemes; listed on Wikipedia Hash-based cryptography as 'Winternitz scheme', but it is a one-time signature component rather than a standalone named scheme; WOTS/WOTS+ more apt. Ruled alias/component.); PRISM (Wikipedia PRISM is the surveillance program; no known PQ signature scheme by this name (a source line reads 'None'). Not sure it exists.); BiBa (BiBa (Bins and Balls) is a one-time broadcast authentication signature from Perrig (2001), hash-based and quantum-resistant in principle, but not designed as a post-quantum scheme; the source line was empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:14 UTC",
+   "why": "FLASH is a real multivariate signature by Patarin et al."
+  }
+ ],
  "FORS": [
   {
    "first_why": "FORS is a few-time signature component of SPHINCS+, not standalone scheme name.",
@@ -65,6 +156,33 @@
    "why": "Forest of Random Subsets: named hash-based few-time signature scheme from the SPHINCS+ paper"
   }
  ],
+ "GCKSign": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): BBQ (Wikipedia article is Barbecue; BBQ is not a known PQ signature scheme (BBQ is a block-cipher-based AES-related construct at best). Unsupported.); Winternitz (Winternitz one-time signature (WOTS) is a building block of hash-based schemes; listed on Wikipedia Hash-based cryptography as 'Winternitz scheme', but it is a one-time signature component rather than a standalone named scheme; WOTS/WOTS+ more apt. Ruled alias/component.); PRISM (Wikipedia PRISM is the surveillance program; no known PQ signature scheme by this name (a source line reads 'None'). Not sure it exists.); BiBa (BiBa (Bins and Balls) is a one-time broadcast authentication signature from Perrig (2001), hash-based and quantum-resistant in principle, but not designed as a post-quantum scheme; the source line was empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:14 UTC",
+   "why": "GCKSign is a real KpqC lattice signature."
+  }
+ ],
+ "GMSS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): BBQ (Wikipedia article is Barbecue; BBQ is not a known PQ signature scheme (BBQ is a block-cipher-based AES-related construct at best). Unsupported.); Winternitz (Winternitz one-time signature (WOTS) is a building block of hash-based schemes; listed on Wikipedia Hash-based cryptography as 'Winternitz scheme', but it is a one-time signature component rather than a standalone named scheme; WOTS/WOTS+ more apt. Ruled alias/component.); PRISM (Wikipedia PRISM is the surveillance program; no known PQ signature scheme by this name (a source line reads 'None'). Not sure it exists.); BiBa (BiBa (Bins and Balls) is a one-time broadcast authentication signature from Perrig (2001), hash-based and quantum-resistant in principle, but not designed as a post-quantum scheme; the source line was empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:14 UTC",
+   "why": "GMSS is the real Generalized Merkle Signature Scheme."
+  }
+ ],
+ "GPV": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): BBQ (Wikipedia article is Barbecue; BBQ is not a known PQ signature scheme (BBQ is a block-cipher-based AES-related construct at best). Unsupported.); Winternitz (Winternitz one-time signature (WOTS) is a building block of hash-based schemes; listed on Wikipedia Hash-based cryptography as 'Winternitz scheme', but it is a one-time signature component rather than a standalone named scheme; WOTS/WOTS+ more apt. Ruled alias/component.); PRISM (Wikipedia PRISM is the surveillance program; no known PQ signature scheme by this name (a source line reads 'None'). Not sure it exists.); BiBa (BiBa (Bins and Balls) is a one-time broadcast authentication signature from Perrig (2001), hash-based and quantum-resistant in principle, but not designed as a post-quantum scheme; the source line was empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:14 UTC",
+   "why": "GPV is a real lattice hash-and-sign signature framework."
+  }
+ ],
  "HFE": [
   {
    "first_why": "HFE is a multivariate family for encryption and signatures; Quartz is the signature scheme.",
@@ -75,6 +193,15 @@
    "verdict": "accept",
    "when": "2026-12-18 02:00 UTC",
    "why": "Hidden Field Equations: Patarin's multivariate trapdoor, used as a named signature scheme."
+  }
+ ],
+ "HFEv-": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): BBQ (Wikipedia article is Barbecue; BBQ is not a known PQ signature scheme (BBQ is a block-cipher-based AES-related construct at best). Unsupported.); Winternitz (Winternitz one-time signature (WOTS) is a building block of hash-based schemes; listed on Wikipedia Hash-based cryptography as 'Winternitz scheme', but it is a one-time signature component rather than a standalone named scheme; WOTS/WOTS+ more apt. Ruled alias/component.); PRISM (Wikipedia PRISM is the surveillance program; no known PQ signature scheme by this name (a source line reads 'None'). Not sure it exists.); BiBa (BiBa (Bins and Balls) is a one-time broadcast authentication signature from Perrig (2001), hash-based and quantum-resistant in principle, but not designed as a post-quantum scheme; the source line was empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:14 UTC",
+   "why": "HFEv- is a real multivariate signature, basis of GeMSS."
   }
  ],
  "HORS": [
@@ -95,6 +222,15 @@
    "why": "HORST is a named hash-based few-time signature scheme from SPHINCS."
   }
  ],
+ "KKS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): BBQ (Wikipedia article is Barbecue; BBQ is not a known PQ signature scheme (BBQ is a block-cipher-based AES-related construct at best). Unsupported.); Winternitz (Winternitz one-time signature (WOTS) is a building block of hash-based schemes; listed on Wikipedia Hash-based cryptography as 'Winternitz scheme', but it is a one-time signature component rather than a standalone named scheme; WOTS/WOTS+ more apt. Ruled alias/component.); PRISM (Wikipedia PRISM is the surveillance program; no known PQ signature scheme by this name (a source line reads 'None'). Not sure it exists.); BiBa (BiBa (Bins and Balls) is a one-time broadcast authentication signature from Perrig (2001), hash-based and quantum-resistant in principle, but not designed as a post-quantum scheme; the source line was empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:14 UTC",
+   "why": "KKS is a real code-based signature scheme."
+  }
+ ],
  "LMS (Leighton-Micali Signature)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
@@ -109,6 +245,110 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:47 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): BBQ (Wikipedia article is Barbecue; BBQ is not a known PQ signature scheme (BBQ is a block-cipher-based AES-related construct at best). Unsupported.); Winternitz (Winternitz one-time signature (WOTS) is a building block of hash-based schemes; listed on Wikipedia Hash-based cryptography as 'Winternitz scheme', but it is a one-time signature component rather than a standalone named scheme; WOTS/WOTS+ more apt. Ruled alias/component.); PRISM (Wikipedia PRISM is the surveillance program; no known PQ signature scheme by this name (a source line reads 'None'). Not sure it exists.); BiBa (BiBa (Bins and Balls) is a one-time broadcast authentication signature from Perrig (2001), hash-based and quantum-resistant in principle, but not designed as a post-quantum scheme; the source line was empty.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 02:14 UTC",
+   "why": ""
+  }
+ ],
+ "LegRoast": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): BBQ (Wikipedia article is Barbecue; BBQ is not a known PQ signature scheme (BBQ is a block-cipher-based AES-related construct at best). Unsupported.); Winternitz (Winternitz one-time signature (WOTS) is a building block of hash-based schemes; listed on Wikipedia Hash-based cryptography as 'Winternitz scheme', but it is a one-time signature component rather than a standalone named scheme; WOTS/WOTS+ more apt. Ruled alias/component.); PRISM (Wikipedia PRISM is the surveillance program; no known PQ signature scheme by this name (a source line reads 'None'). Not sure it exists.); BiBa (BiBa (Bins and Balls) is a one-time broadcast authentication signature from Perrig (2001), hash-based and quantum-resistant in principle, but not designed as a post-quantum scheme; the source line was empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:14 UTC",
+   "why": "LegRoast is a real Legendre-PRF-based signature scheme."
+  }
+ ],
+ "Loquat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): BBQ (Wikipedia article is Barbecue; BBQ is not a known PQ signature scheme (BBQ is a block-cipher-based AES-related construct at best). Unsupported.); Winternitz (Winternitz one-time signature (WOTS) is a building block of hash-based schemes; listed on Wikipedia Hash-based cryptography as 'Winternitz scheme', but it is a one-time signature component rather than a standalone named scheme; WOTS/WOTS+ more apt. Ruled alias/component.); PRISM (Wikipedia PRISM is the surveillance program; no known PQ signature scheme by this name (a source line reads 'None'). Not sure it exists.); BiBa (BiBa (Bins and Balls) is a one-time broadcast authentication signature from Perrig (2001), hash-based and quantum-resistant in principle, but not designed as a post-quantum scheme; the source line was empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:14 UTC",
+   "why": "Loquat is a real Legendre-PRF-based signature scheme."
+  }
+ ],
+ "MQ-Sign": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): BBQ (Wikipedia article is Barbecue; BBQ is not a known PQ signature scheme (BBQ is a block-cipher-based AES-related construct at best). Unsupported.); Winternitz (Winternitz one-time signature (WOTS) is a building block of hash-based schemes; listed on Wikipedia Hash-based cryptography as 'Winternitz scheme', but it is a one-time signature component rather than a standalone named scheme; WOTS/WOTS+ more apt. Ruled alias/component.); PRISM (Wikipedia PRISM is the surveillance program; no known PQ signature scheme by this name (a source line reads 'None'). Not sure it exists.); BiBa (BiBa (Bins and Balls) is a one-time broadcast authentication signature from Perrig (2001), hash-based and quantum-resistant in principle, but not designed as a post-quantum scheme; the source line was empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:14 UTC",
+   "why": "MQ-Sign is a real multivariate KpqC signature."
+  }
+ ],
+ "MQQ-SIG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): BBQ (Wikipedia article is Barbecue; BBQ is not a known PQ signature scheme (BBQ is a block-cipher-based AES-related construct at best). Unsupported.); Winternitz (Winternitz one-time signature (WOTS) is a building block of hash-based schemes; listed on Wikipedia Hash-based cryptography as 'Winternitz scheme', but it is a one-time signature component rather than a standalone named scheme; WOTS/WOTS+ more apt. Ruled alias/component.); PRISM (Wikipedia PRISM is the surveillance program; no known PQ signature scheme by this name (a source line reads 'None'). Not sure it exists.); BiBa (BiBa (Bins and Balls) is a one-time broadcast authentication signature from Perrig (2001), hash-based and quantum-resistant in principle, but not designed as a post-quantum scheme; the source line was empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:14 UTC",
+   "why": "MQQ-SIG is a real multivariate signature scheme."
+  }
+ ],
+ "Mitaka": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): BBQ (Wikipedia article is Barbecue; BBQ is not a known PQ signature scheme (BBQ is a block-cipher-based AES-related construct at best). Unsupported.); Winternitz (Winternitz one-time signature (WOTS) is a building block of hash-based schemes; listed on Wikipedia Hash-based cryptography as 'Winternitz scheme', but it is a one-time signature component rather than a standalone named scheme; WOTS/WOTS+ more apt. Ruled alias/component.); PRISM (Wikipedia PRISM is the surveillance program; no known PQ signature scheme by this name (a source line reads 'None'). Not sure it exists.); BiBa (BiBa (Bins and Balls) is a one-time broadcast authentication signature from Perrig (2001), hash-based and quantum-resistant in principle, but not designed as a post-quantum scheme; the source line was empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:14 UTC",
+   "why": "Mitaka is a real Falcon-style lattice signature scheme."
+  }
+ ],
+ "ModFalcon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): BBQ (Wikipedia article is Barbecue; BBQ is not a known PQ signature scheme (BBQ is a block-cipher-based AES-related construct at best). Unsupported.); Winternitz (Winternitz one-time signature (WOTS) is a building block of hash-based schemes; listed on Wikipedia Hash-based cryptography as 'Winternitz scheme', but it is a one-time signature component rather than a standalone named scheme; WOTS/WOTS+ more apt. Ruled alias/component.); PRISM (Wikipedia PRISM is the surveillance program; no known PQ signature scheme by this name (a source line reads 'None'). Not sure it exists.); BiBa (BiBa (Bins and Balls) is a one-time broadcast authentication signature from Perrig (2001), hash-based and quantum-resistant in principle, but not designed as a post-quantum scheme; the source line was empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:14 UTC",
+   "why": "ModFalcon is a real module-lattice Falcon variant scheme."
+  }
+ ],
+ "NCC-Sign": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): BBQ (Wikipedia article is Barbecue; BBQ is not a known PQ signature scheme (BBQ is a block-cipher-based AES-related construct at best). Unsupported.); Winternitz (Winternitz one-time signature (WOTS) is a building block of hash-based schemes; listed on Wikipedia Hash-based cryptography as 'Winternitz scheme', but it is a one-time signature component rather than a standalone named scheme; WOTS/WOTS+ more apt. Ruled alias/component.); PRISM (Wikipedia PRISM is the surveillance program; no known PQ signature scheme by this name (a source line reads 'None'). Not sure it exists.); BiBa (BiBa (Bins and Balls) is a one-time broadcast authentication signature from Perrig (2001), hash-based and quantum-resistant in principle, but not designed as a post-quantum scheme; the source line was empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:14 UTC",
+   "why": "NCC-Sign is a real KpqC lattice signature."
+  }
+ ],
+ "Oil and Vinegar": [
+  {
+   "first_why": "Balanced Oil and Vinegar is the original of UOV; may be alias.",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "UOV",
+   "outcome": "aliased to UOV",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): BBQ (Wikipedia article is Barbecue; BBQ is not a known PQ signature scheme (BBQ is a block-cipher-based AES-related construct at best). Unsupported.); Winternitz (Winternitz one-time signature (WOTS) is a building block of hash-based schemes; listed on Wikipedia Hash-based cryptography as 'Winternitz scheme', but it is a one-time signature component rather than a standalone named scheme; WOTS/WOTS+ more apt. Ruled alias/component.); PRISM (Wikipedia PRISM is the surveillance program; no known PQ signature scheme by this name (a source line reads 'None'). Not sure it exists.); BiBa (BiBa (Bins and Balls) is a one-time broadcast authentication signature from Perrig (2001), hash-based and quantum-resistant in principle, but not designed as a post-quantum scheme; the source line was empty.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:14 UTC",
+   "why": "Patarin's original Oil and Vinegar, the scheme UOV generalizes."
+  }
+ ],
+ "PASSSign": [
+  {
+   "first_why": "PASS-style lattice signature; unsure whether PASSSign is a distinct named scheme.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): BBQ (Wikipedia article is Barbecue; BBQ is not a known PQ signature scheme (BBQ is a block-cipher-based AES-related construct at best). Unsupported.); Winternitz (Winternitz one-time signature (WOTS) is a building block of hash-based schemes; listed on Wikipedia Hash-based cryptography as 'Winternitz scheme', but it is a one-time signature component rather than a standalone named scheme; WOTS/WOTS+ more apt. Ruled alias/component.); PRISM (Wikipedia PRISM is the surveillance program; no known PQ signature scheme by this name (a source line reads 'None'). Not sure it exists.); BiBa (BiBa (Bins and Balls) is a one-time broadcast authentication signature from Perrig (2001), hash-based and quantum-resistant in principle, but not designed as a post-quantum scheme; the source line was empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:14 UTC",
+   "why": "PASS Sign: Hoffstein et al. lattice signature from partial Fourier recovery."
+  }
+ ],
+ "PKP-DSS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): BBQ (Wikipedia article is Barbecue; BBQ is not a known PQ signature scheme (BBQ is a block-cipher-based AES-related construct at best). Unsupported.); Winternitz (Winternitz one-time signature (WOTS) is a building block of hash-based schemes; listed on Wikipedia Hash-based cryptography as 'Winternitz scheme', but it is a one-time signature component rather than a standalone named scheme; WOTS/WOTS+ more apt. Ruled alias/component.); PRISM (Wikipedia PRISM is the surveillance program; no known PQ signature scheme by this name (a source line reads 'None'). Not sure it exists.); BiBa (BiBa (Bins and Balls) is a one-time broadcast authentication signature from Perrig (2001), hash-based and quantum-resistant in principle, but not designed as a post-quantum scheme; the source line was empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:14 UTC",
+   "why": "PKP-DSS is a real permuted-kernel-problem signature scheme."
   }
  ],
  "PORS": [
@@ -140,6 +380,26 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": "PRISM: isogeny-based identification and signature scheme (Basso et al., PKC 2025); not NSA PRISM"
+  },
+  {
+   "first_why": "No known post-quantum signature named PRISM; only the surveillance namesake.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Wikipedia PRISM is the surveillance program; no known PQ signature scheme by this name (a source line reads 'None'). Not sure it exists.)",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): BBQ (Wikipedia article is Barbecue; BBQ is not a known PQ signature scheme (BBQ is a block-cipher-based AES-related construct at best). Unsupported.); Winternitz (Winternitz one-time signature (WOTS) is a building block of hash-based schemes; listed on Wikipedia Hash-based cryptography as 'Winternitz scheme', but it is a one-time signature component rather than a standalone named scheme; WOTS/WOTS+ more apt. Ruled alias/component.); PRISM (Wikipedia PRISM is the surveillance program; no known PQ signature scheme by this name (a source line reads 'None'). Not sure it exists.); BiBa (BiBa (Bins and Balls) is a one-time broadcast authentication signature from Perrig (2001), hash-based and quantum-resistant in principle, but not designed as a post-quantum scheme; the source line was empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:14 UTC",
+   "why": "PRISM: isogeny-based identification and signature scheme from large prime degree isogenies (PKC 2025)."
+  }
+ ],
+ "Parallel-CFS": [
+  {
+   "of": "CFS",
+   "outcome": "aliased to CFS",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): BBQ (Wikipedia article is Barbecue; BBQ is not a known PQ signature scheme (BBQ is a block-cipher-based AES-related construct at best). Unsupported.); Winternitz (Winternitz one-time signature (WOTS) is a building block of hash-based schemes; listed on Wikipedia Hash-based cryptography as 'Winternitz scheme', but it is a one-time signature component rather than a standalone named scheme; WOTS/WOTS+ more apt. Ruled alias/component.); PRISM (Wikipedia PRISM is the surveillance program; no known PQ signature scheme by this name (a source line reads 'None'). Not sure it exists.); BiBa (BiBa (Bins and Balls) is a one-time broadcast authentication signature from Perrig (2001), hash-based and quantum-resistant in principle, but not designed as a post-quantum scheme; the source line was empty.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:14 UTC",
+   "why": "Parallel-CFS is a variant of CFS."
   }
  ],
  "Peregrine": [
@@ -149,6 +409,33 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": "Peregrine is a lattice-based NTRU signature, NIST round 1 additional."
+  }
+ ],
+ "QUARTZ": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): BBQ (Wikipedia article is Barbecue; BBQ is not a known PQ signature scheme (BBQ is a block-cipher-based AES-related construct at best). Unsupported.); Winternitz (Winternitz one-time signature (WOTS) is a building block of hash-based schemes; listed on Wikipedia Hash-based cryptography as 'Winternitz scheme', but it is a one-time signature component rather than a standalone named scheme; WOTS/WOTS+ more apt. Ruled alias/component.); PRISM (Wikipedia PRISM is the surveillance program; no known PQ signature scheme by this name (a source line reads 'None'). Not sure it exists.); BiBa (BiBa (Bins and Balls) is a one-time broadcast authentication signature from Perrig (2001), hash-based and quantum-resistant in principle, but not designed as a post-quantum scheme; the source line was empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:14 UTC",
+   "why": "QUARTZ is a real multivariate HFEv- signature."
+  }
+ ],
+ "Rainier": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): BBQ (Wikipedia article is Barbecue; BBQ is not a known PQ signature scheme (BBQ is a block-cipher-based AES-related construct at best). Unsupported.); Winternitz (Winternitz one-time signature (WOTS) is a building block of hash-based schemes; listed on Wikipedia Hash-based cryptography as 'Winternitz scheme', but it is a one-time signature component rather than a standalone named scheme; WOTS/WOTS+ more apt. Ruled alias/component.); PRISM (Wikipedia PRISM is the surveillance program; no known PQ signature scheme by this name (a source line reads 'None'). Not sure it exists.); BiBa (BiBa (Bins and Balls) is a one-time broadcast authentication signature from Perrig (2001), hash-based and quantum-resistant in principle, but not designed as a post-quantum scheme; the source line was empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:14 UTC",
+   "why": "Rainier is a real Rain-based MPC-in-the-head signature."
+  }
+ ],
+ "Ring-TESLA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): BBQ (Wikipedia article is Barbecue; BBQ is not a known PQ signature scheme (BBQ is a block-cipher-based AES-related construct at best). Unsupported.); Winternitz (Winternitz one-time signature (WOTS) is a building block of hash-based schemes; listed on Wikipedia Hash-based cryptography as 'Winternitz scheme', but it is a one-time signature component rather than a standalone named scheme; WOTS/WOTS+ more apt. Ruled alias/component.); PRISM (Wikipedia PRISM is the surveillance program; no known PQ signature scheme by this name (a source line reads 'None'). Not sure it exists.); BiBa (BiBa (Bins and Balls) is a one-time broadcast authentication signature from Perrig (2001), hash-based and quantum-resistant in principle, but not designed as a post-quantum scheme; the source line was empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:14 UTC",
+   "why": "Ring-TESLA is a real ring-lattice signature scheme."
   }
  ],
  "SFLASH": [
@@ -172,6 +459,28 @@
    "why": "SOLMAE is a Korean lattice-based Falcon-like signature proposal."
   }
  ],
+ "SPHINCS+C": [
+  {
+   "first_why": "Real SPHINCS+ variant; unclear if counted separately.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "SPHINCS+",
+   "outcome": "aliased to SLH-DSA",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): BBQ (Wikipedia article is Barbecue; BBQ is not a known PQ signature scheme (BBQ is a block-cipher-based AES-related construct at best). Unsupported.); Winternitz (Winternitz one-time signature (WOTS) is a building block of hash-based schemes; listed on Wikipedia Hash-based cryptography as 'Winternitz scheme', but it is a one-time signature component rather than a standalone named scheme; WOTS/WOTS+ more apt. Ruled alias/component.); PRISM (Wikipedia PRISM is the surveillance program; no known PQ signature scheme by this name (a source line reads 'None'). Not sure it exists.); BiBa (BiBa (Bins and Balls) is a one-time broadcast authentication signature from Perrig (2001), hash-based and quantum-resistant in principle, but not designed as a post-quantum scheme; the source line was empty.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:14 UTC",
+   "why": "SPHINCS+C is a compressed variant of SPHINCS+."
+  }
+ ],
+ "SQIPrime": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): BBQ (Wikipedia article is Barbecue; BBQ is not a known PQ signature scheme (BBQ is a block-cipher-based AES-related construct at best). Unsupported.); Winternitz (Winternitz one-time signature (WOTS) is a building block of hash-based schemes; listed on Wikipedia Hash-based cryptography as 'Winternitz scheme', but it is a one-time signature component rather than a standalone named scheme; WOTS/WOTS+ more apt. Ruled alias/component.); PRISM (Wikipedia PRISM is the surveillance program; no known PQ signature scheme by this name (a source line reads 'None'). Not sure it exists.); BiBa (BiBa (Bins and Balls) is a one-time broadcast authentication signature from Perrig (2001), hash-based and quantum-resistant in principle, but not designed as a post-quantum scheme; the source line was empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:14 UTC",
+   "why": "SQIPrime is a real isogeny signature scheme."
+  }
+ ],
  "SQIsign2D-East": [
   {
    "first_why": "SQIsign2D-East is a variant of SQIsign; separate name but variant.",
@@ -183,6 +492,13 @@
    "verdict": "alias",
    "when": "2026-12-22 05:47 UTC",
    "why": "Two-dimensional isogeny variant of SQIsign"
+  },
+  {
+   "outcome": "left: proposed as an alias of SQIsign (a confirmed line: the owner applies); not asked again",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): BBQ (Wikipedia article is Barbecue; BBQ is not a known PQ signature scheme (BBQ is a block-cipher-based AES-related construct at best). Unsupported.); Winternitz (Winternitz one-time signature (WOTS) is a building block of hash-based schemes; listed on Wikipedia Hash-based cryptography as 'Winternitz scheme', but it is a one-time signature component rather than a standalone named scheme; WOTS/WOTS+ more apt. Ruled alias/component.); PRISM (Wikipedia PRISM is the surveillance program; no known PQ signature scheme by this name (a source line reads 'None'). Not sure it exists.); BiBa (BiBa (Bins and Balls) is a one-time broadcast authentication signature from Perrig (2001), hash-based and quantum-resistant in principle, but not designed as a post-quantum scheme; the source line was empty.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 02:14 UTC",
+   "why": ""
   }
  ],
  "SQIsign2D-West": [
@@ -196,6 +512,13 @@
    "verdict": "alias",
    "when": "2026-12-22 05:47 UTC",
    "why": "Two-dimensional isogeny variant of SQIsign"
+  },
+  {
+   "outcome": "left: proposed as an alias of SQIsign (a confirmed line: the owner applies); not asked again",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): BBQ (Wikipedia article is Barbecue; BBQ is not a known PQ signature scheme (BBQ is a block-cipher-based AES-related construct at best). Unsupported.); Winternitz (Winternitz one-time signature (WOTS) is a building block of hash-based schemes; listed on Wikipedia Hash-based cryptography as 'Winternitz scheme', but it is a one-time signature component rather than a standalone named scheme; WOTS/WOTS+ more apt. Ruled alias/component.); PRISM (Wikipedia PRISM is the surveillance program; no known PQ signature scheme by this name (a source line reads 'None'). Not sure it exists.); BiBa (BiBa (Bins and Balls) is a one-time broadcast authentication signature from Perrig (2001), hash-based and quantum-resistant in principle, but not designed as a post-quantum scheme; the source line was empty.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 02:14 UTC",
+   "why": ""
   }
  ],
  "SQIsignHD": [
@@ -225,6 +548,24 @@
    "why": "Stern's code-based identification/signature scheme is a real named scheme."
   }
  ],
+ "TESLA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): BBQ (Wikipedia article is Barbecue; BBQ is not a known PQ signature scheme (BBQ is a block-cipher-based AES-related construct at best). Unsupported.); Winternitz (Winternitz one-time signature (WOTS) is a building block of hash-based schemes; listed on Wikipedia Hash-based cryptography as 'Winternitz scheme', but it is a one-time signature component rather than a standalone named scheme; WOTS/WOTS+ more apt. Ruled alias/component.); PRISM (Wikipedia PRISM is the surveillance program; no known PQ signature scheme by this name (a source line reads 'None'). Not sure it exists.); BiBa (BiBa (Bins and Balls) is a one-time broadcast authentication signature from Perrig (2001), hash-based and quantum-resistant in principle, but not designed as a post-quantum scheme; the source line was empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:14 UTC",
+   "why": "TESLA is a real lattice signature scheme."
+  }
+ ],
+ "TTS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): BBQ (Wikipedia article is Barbecue; BBQ is not a known PQ signature scheme (BBQ is a block-cipher-based AES-related construct at best). Unsupported.); Winternitz (Winternitz one-time signature (WOTS) is a building block of hash-based schemes; listed on Wikipedia Hash-based cryptography as 'Winternitz scheme', but it is a one-time signature component rather than a standalone named scheme; WOTS/WOTS+ more apt. Ruled alias/component.); PRISM (Wikipedia PRISM is the surveillance program; no known PQ signature scheme by this name (a source line reads 'None'). Not sure it exists.); BiBa (BiBa (Bins and Balls) is a one-time broadcast authentication signature from Perrig (2001), hash-based and quantum-resistant in principle, but not designed as a post-quantum scheme; the source line was empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:14 UTC",
+   "why": "TTS is a real multivariate signature scheme."
+  }
+ ],
  "Véron signature scheme": [
   {
    "outcome": "accepted",
@@ -232,6 +573,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": "Véron's code-based signature scheme is a real named scheme."
+  }
+ ],
+ "Winternitz": [
+  {
+   "outcome": "left: the precision guard flagged it (Winternitz one-time signature (WOTS) is a building block of hash-based schemes; listed on Wikipedia Hash-based cryptography as 'Winternitz scheme', but it is a one-time signature component rather than a standalone named scheme; WOTS/WOTS+ more apt. Ruled alias/component.)",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): BBQ (Wikipedia article is Barbecue; BBQ is not a known PQ signature scheme (BBQ is a block-cipher-based AES-related construct at best). Unsupported.); Winternitz (Winternitz one-time signature (WOTS) is a building block of hash-based schemes; listed on Wikipedia Hash-based cryptography as 'Winternitz scheme', but it is a one-time signature component rather than a standalone named scheme; WOTS/WOTS+ more apt. Ruled alias/component.); PRISM (Wikipedia PRISM is the surveillance program; no known PQ signature scheme by this name (a source line reads 'None'). Not sure it exists.); BiBa (BiBa (Bins and Balls) is a one-time broadcast authentication signature from Perrig (2001), hash-based and quantum-resistant in principle, but not designed as a post-quantum scheme; the source line was empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:14 UTC",
+   "why": "Winternitz is a real hash-based one-time signature scheme."
+  }
+ ],
+ "enTTS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): BBQ (Wikipedia article is Barbecue; BBQ is not a known PQ signature scheme (BBQ is a block-cipher-based AES-related construct at best). Unsupported.); Winternitz (Winternitz one-time signature (WOTS) is a building block of hash-based schemes; listed on Wikipedia Hash-based cryptography as 'Winternitz scheme', but it is a one-time signature component rather than a standalone named scheme; WOTS/WOTS+ more apt. Ruled alias/component.); PRISM (Wikipedia PRISM is the surveillance program; no known PQ signature scheme by this name (a source line reads 'None'). Not sure it exists.); BiBa (BiBa (Bins and Balls) is a one-time broadcast authentication signature from Perrig (2001), hash-based and quantum-resistant in principle, but not designed as a post-quantum scheme; the source line was empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:14 UTC",
+   "why": "enTTS is a real multivariate signature scheme."
   }
  ]
 }

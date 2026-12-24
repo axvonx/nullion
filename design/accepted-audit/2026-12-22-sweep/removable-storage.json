@@ -1,0 +1,19 @@
+{
+ "since": "dfcdb507",
+ "new": 34,
+ "flags": [
+  {
+   "name": "Famicom Disk System disk card",
+   "v": "same",
+   "why": "Same Famicom disk medium; 'disk card' is the less-typed name",
+   "of": "Famicom Disk System disk"
+  },
+  {
+   "name": "Removable disk pack",
+   "v": "same",
+   "why": "Disk packs are removable by definition; same medium",
+   "of": "Disk pack"
+  }
+ ],
+ "applied": true
+}

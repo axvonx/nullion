@@ -3,17 +3,17 @@ id: procedural-noise-function · domain: data-graphics-algorithms · status: app
 > Any named gradient, cellular, spectral or other coherent noise function used to generate procedural content.
 
 ## Off-by-one
-- Perlin noise | perlin | classic Perlin | improved Perlin | Original Perlin | Permutation-table hash noise | Perlin permutation-table noise | TYPE_PERLIN | Ken Perlin's noise | Perlin noise 3D | Gustavson classic noise | Improved Perlin noise (auto)
+- Perlin noise | perlin | classic Perlin | improved Perlin | Original Perlin | Permutation-table hash noise | Perlin permutation-table noise | TYPE_PERLIN | Ken Perlin's noise | Perlin noise 3D | Gustavson classic noise | Improved Perlin noise | Tileable Perlin noise (auto)
 
 ## Works on my machine
 - OpenSimplex | OpenSimplex noise
   note: built to dodge Perlin's simplex-noise patent, which expired in 2022. still dodging, are we?
 
 ## Null pointer exception
-- fBm | fractal Brownian motion | fractal noise | fBm noise | fractional Brownian motion (auto)
+- fBm | fractal Brownian motion | fractal noise | fBm noise | fractional Brownian motion | Derivative fBm | Fractional Brownian surface (auto)
 - cellular noise | cellular | Cell Noise (auto)
 - gradient noise (auto)
-- Worley noise | worley | Voronoi noise | voronoi | Steven Worley noise | Worley noise (F1) | Worley F1 noise | Worley noise (F2) | Worley F2 noise | Worley noise (F2-F1) | Worley F2-F1 noise | Cellular texture basis | Cellular texture basis (Worley noise) | Smooth Voronoi noise (auto)
+- Worley noise | worley | Voronoi noise | voronoi | Steven Worley noise | Worley noise (F1) | Worley F1 noise | Worley noise (F2) | Worley F2 noise | Worley noise (F2-F1) | Worley F2-F1 noise | Cellular texture basis | Cellular texture basis (Worley noise) | Smooth Voronoi noise | Chebyshev cellular noise | Inverted Worley noise | Manhattan cellular noise | Tileable Worley noise | Worley fBm (auto)
 - value noise | value | lattice value noise | TYPE_VALUE (auto)
 - simplex noise | simplex | Ken Perlin simplex | webgl-noise | Ashima simplex noise | Simplex noise 4D | TYPE_SIMPLEX (auto)
 - Perlin-Worley noise (auto)
@@ -42,7 +42,7 @@ id: procedural-noise-function · domain: data-graphics-algorithms · status: app
 - Voronoise (auto)
 - phasor noise (auto)
 - domain warping | domain-warped noise | Iterated domain warping (auto)
-- flow noise (auto)
+- flow noise | Simplex flow noise (auto)
 - Gaussian random field | GRF | Matérn random field (auto)
 - sparse convolution noise (auto)
 - Lévy noise (auto)
@@ -55,6 +55,14 @@ id: procedural-noise-function · domain: data-graphics-algorithms · status: app
 - Local random-phase noise (auto)
 - Swiss turbulence (auto)
 - Texton noise (auto)
+- Jordan turbulence (auto)
+- Alligator noise (auto)
+- Bitangent noise (auto)
+- Cyclostationary Gabor noise (auto)
+- Lattice convolution noise (auto)
+- Uber noise (auto)
+- Anisotropic noise (auto)
+- Better gradient noise (auto)
 
 ## Bit Flip
 - curl noise
@@ -64,4 +72,21 @@ id: procedural-noise-function · domain: data-graphics-algorithms · status: app
 - Simplex noise (Gustavson) | Gustavson simplex noise (suggested: race)
 - PCG hash noise (suggested: heisenbug)
 - Gradient noise (Gonzalez) (suggested: leak)
-- Jordan turbulence (suggested: heisenbug)
+- Blistered turbulence (suggested: heisenbug)
+- Buya noise (suggested: heisenbug)
+- Cubist noise (suggested: heisenbug)
+- Curly-Alligator noise (suggested: heisenbug)
+- Displaced turbulence (suggested: heisenbug)
+- Divergence-free noise (suggested: leak)
+- Erosion noise (suggested: race)
+- Hermite noise (suggested: heisenbug)
+- Luka noise (suggested: heisenbug)
+- Musgrave noise (suggested: leak)
+- Naki noise (suggested: heisenbug)
+- Nutous noise (suggested: heisenbug)
+- Perlin surflet noise (suggested: race)
+- Polka dot noise (suggested: heisenbug)
+- Simplex cellular noise (suggested: race)
+- Simplex curl noise (suggested: leak)
+- Stars noise (suggested: heisenbug)
+- VL noise (suggested: heisenbug)

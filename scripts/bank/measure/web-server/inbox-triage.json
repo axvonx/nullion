@@ -1,4 +1,22 @@
 {
+ "Adobe JRun": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Falcon (Falcon (Ruby) is an async HTTP server for Ruby, but the bare name 'Falcon' is ambiguous with Falcon Python framework (not a server). Source lines show nothing. Unsure it is recognised as a named web server, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "JRun was a real J2EE app server with HTTP serving; servlet container class."
+  }
+ ],
+ "Algernon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Falcon (Falcon (Ruby) is an async HTTP server for Ruby, but the bare name 'Falcon' is ambiguous with Falcon Python framework (not a server). Source lines show nothing. Unsure it is recognised as a named web server, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Algernon is a real Go web server."
+  }
+ ],
  "Apache TomEE": [
   {
    "first_why": "Java EE server built on Tomcat; scope covers app servers described as web servers, borderline.",
@@ -9,6 +27,45 @@
    "verdict": "accept",
    "when": "2026-12-22 06:08 UTC",
    "why": "Tomcat-based Java EE app server that answers HTTP by design"
+  }
+ ],
+ "BFE": [
+  {
+   "first_why": "BFE is Baidu's L7 load balancer/reverse proxy; likely excluded as pure load balancer.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Falcon (Falcon (Ruby) is an async HTTP server for Ruby, but the bare name 'Falcon' is ambiguous with Falcon Python framework (not a server). Source lines show nothing. Unsure it is recognised as a named web server, so reject.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Baidu's layer 7 load balancer; scope rules out pure load balancers."
+  }
+ ],
+ "Bandit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Falcon (Falcon (Ruby) is an async HTTP server for Ruby, but the bare name 'Falcon' is ambiguous with Falcon Python framework (not a server). Source lines show nothing. Unsure it is recognised as a named web server, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Bandit is a real Elixir HTTP server for Plug applications."
+  }
+ ],
+ "Barracuda Web Server": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Falcon (Falcon (Ruby) is an async HTTP server for Ruby, but the bare name 'Falcon' is ambiguous with Falcon Python framework (not a server). Source lines show nothing. Unsure it is recognised as a named web server, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Real embedded web server by Real Time Logic."
+  }
+ ],
+ "Bjoern": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Falcon (Falcon (Ruby) is an async HTTP server for Ruby, but the bare name 'Falcon' is ambiguous with Falcon Python framework (not a server). Source lines show nothing. Unsure it is recognised as a named web server, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Bjoern is a real fast WSGI HTTP server for Python."
   }
  ],
  "Copyparty": [
@@ -31,6 +88,28 @@
    "verdict": "accept",
    "when": "2026-12-22 06:08 UTC",
    "why": "HTTP file server; serving HTTP requests is its core job"
+  },
+  {
+   "first_why": "Copyparty is a file server serving over HTTP; real but file-sharing software.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Falcon (Falcon (Ruby) is an async HTTP server for Ruby, but the bare name 'Falcon' is ambiguous with Falcon Python framework (not a server). Source lines show nothing. Unsure it is recognised as a named web server, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "HTTP file server; serving HTTP requests is its core job"
+  }
+ ],
+ "ESPAsyncWebServer": [
+  {
+   "first_why": "Async web server library for ESP32; library rather than named server.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Falcon (Falcon (Ruby) is an async HTTP server for Ruby, but the bare name 'Falcon' is ambiguous with Falcon Python framework (not a server). Source lines show nothing. Unsure it is recognised as a named web server, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Embedded HTTP server library for ESP chips, named as a web server."
   }
  ],
  "Eventlet": [
@@ -43,6 +122,54 @@
    "verdict": "reject",
    "when": "2026-12-18 02:57 UTC",
    "why": "Concurrency library; server is a module within it"
+  }
+ ],
+ "Falcon": [
+  {
+   "first_why": "Falcon Ruby is an async HTTP server, but name collides with Python Falcon framework.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Falcon (Ruby) is an async HTTP server for Ruby, but the bare name 'Falcon' is ambiguous with Falcon Python framework (not a server). Source lines show nothing. Unsure it is recognised as a named web server, so reject.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Falcon (Falcon (Ruby) is an async HTTP server for Ruby, but the bare name 'Falcon' is ambiguous with Falcon Python framework (not a server). Source lines show nothing. Unsure it is recognised as a named web server, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Falcon is a real Ruby Rack web server by socketry."
+  }
+ ],
+ "Ferron": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Falcon (Falcon (Ruby) is an async HTTP server for Ruby, but the bare name 'Falcon' is ambiguous with Falcon Python framework (not a server). Source lines show nothing. Unsure it is recognised as a named web server, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Ferron is a real Rust web server with reverse proxy."
+  }
+ ],
+ "FrankenPHP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Falcon (Falcon (Ruby) is an async HTTP server for Ruby, but the bare name 'Falcon' is ambiguous with Falcon Python framework (not a server). Source lines show nothing. Unsure it is recognised as a named web server, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "FrankenPHP is a real PHP app server built on Caddy."
+  }
+ ],
+ "GN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Falcon (Falcon (Ruby) is an async HTTP server for Ruby, but the bare name 'Falcon' is ambiguous with Falcon Python framework (not a server). Source lines show nothing. Unsure it is recognised as a named web server, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "GN was a real early Gopher/HTTP server by Mark Rosenstein."
+  }
+ ],
+ "GoServe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Falcon (Falcon (Ruby) is an async HTTP server for Ruby, but the bare name 'Falcon' is ambiguous with Falcon Python framework (not a server). Source lines show nothing. Unsure it is recognised as a named web server, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "GoServe was a real OS/2 web and Gopher server."
   }
  ],
  "Grizzly": [
@@ -66,6 +193,60 @@
    "why": "Hunchentoot is a real Common Lisp web server."
   }
  ],
+ "Inets httpd": [
+  {
+   "first_why": "Erlang/OTP inets includes an httpd; library component rather than separately named server.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Falcon (Falcon (Ruby) is an async HTTP server for Ruby, but the bare name 'Falcon' is ambiguous with Falcon Python framework (not a server). Source lines show nothing. Unsure it is recognised as a named web server, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Erlang/OTP inets ships a named HTTP server, httpd."
+  }
+ ],
+ "Jetzig": [
+  {
+   "first_why": "Jetzig is a Zig web framework; framework, not a server.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Falcon (Falcon (Ruby) is an async HTTP server for Ruby, but the bare name 'Falcon' is ambiguous with Falcon Python framework (not a server). Source lines show nothing. Unsure it is recognised as a named web server, so reject.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Zig web framework, not a named server."
+  }
+ ],
+ "Kangle": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Falcon (Falcon (Ruby) is an async HTTP server for Ruby, but the bare name 'Falcon' is ambiguous with Falcon Python framework (not a server). Source lines show nothing. Unsure it is recognised as a named web server, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Kangle is a real Chinese web server and reverse proxy."
+  }
+ ],
+ "Lotus Domino": [
+  {
+   "first_why": "Domino is an application server with HTTP task; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Falcon (Falcon (Ruby) is an async HTTP server for Ruby, but the bare name 'Falcon' is ambiguous with Falcon Python framework (not a server). Source lines show nothing. Unsure it is recognised as a named web server, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Domino's HTTP task served websites; Netcraft surveys listed Lotus-Domino."
+  }
+ ],
+ "Lotus Domino Go Webserver": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Falcon (Falcon (Ruby) is an async HTTP server for Ruby, but the bare name 'Falcon' is ambiguous with Falcon Python framework (not a server). Source lines show nothing. Unsure it is recognised as a named web server, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Real IBM web server product, Domino Go Webserver."
+  }
+ ],
  "Merecat": [
   {
    "outcome": "accepted",
@@ -82,6 +263,15 @@
    "verdict": "accept",
    "when": "2026-12-18 02:57 UTC",
    "why": "Nokia Mobile Web Server is a named web server for smartphones, in Wikipedia's category."
+  }
+ ],
+ "MochiWeb": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Falcon (Falcon (Ruby) is an async HTTP server for Ruby, but the bare name 'Falcon' is ambiguous with Falcon Python framework (not a server). Source lines show nothing. Unsure it is recognised as a named web server, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "MochiWeb is a real Erlang HTTP server library, widely named."
   }
  ],
  "Netius": [
@@ -103,6 +293,15 @@
    "verdict": "accept",
    "when": "2026-12-22 06:08 UTC",
    "why": "Netscape FastTrack Server was a real historical Netscape web server."
+  }
+ ],
+ "OSU DECthreads HTTP server": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Falcon (Falcon (Ruby) is an async HTTP server for Ruby, but the bare name 'Falcon' is ambiguous with Falcon Python framework (not a server). Source lines show nothing. Unsure it is recognised as a named web server, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "OSU HTTP server was a real DECthreads web server for VMS."
   }
  ],
  "OmniHTTPd": [
@@ -148,6 +347,17 @@
    "verdict": "alias",
    "when": "2026-12-22 06:08 UTC",
    "why": "Same product as Virtuoso Universal Server"
+  },
+  {
+   "first_why": "Virtuoso is a database/universal server with HTTP server; same as line 5, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Virtuoso Universal Server",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Falcon (Falcon (Ruby) is an async HTTP server for Ruby, but the bare name 'Falcon' is ambiguous with Falcon Python framework (not a server). Source lines show nothing. Unsure it is recognised as a named web server, so reject.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Same product as Virtuoso Universal Server"
   }
  ],
  "Payara Server": [
@@ -174,6 +384,18 @@
    "why": "Described as reverse proxy and web server; serves files, not pure balancer"
   }
  ],
+ "RWS": [
+  {
+   "first_why": "Rust Web Server by bohdaq exists, but obscure and name ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Falcon (Falcon (Ruby) is an async HTTP server for Ruby, but the bare name 'Falcon' is ambiguous with Falcon Python framework (not a server). Source lines show nothing. Unsure it is recognised as a named web server, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "rws (Rust Web Server, bohdaq) is a real static HTTP server."
+  }
+ ],
  "RoadRunner": [
   {
    "first_why": "RoadRunner is a Go application server and process manager serving HTTP; borderline.",
@@ -186,6 +408,15 @@
    "why": "PHP application server serving HTTP by design"
   }
  ],
+ "RomPager": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Falcon (Falcon (Ruby) is an async HTTP server for Ruby, but the bare name 'Falcon' is ambiguous with Falcon Python framework (not a server). Source lines show nothing. Unsure it is recognised as a named web server, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "RomPager is a real embedded web server by Allegro."
+  }
+ ],
  "SAP NetWeaver": [
   {
    "first_why": "SAP NetWeaver Application Server is an app server; docs name it a web server? Owner decides.",
@@ -196,6 +427,24 @@
    "verdict": "accept",
    "when": "2026-12-18 02:57 UTC",
    "why": "NetWeaver Application Server answers HTTP; listed in web server comparison and category"
+  }
+ ],
+ "Static Web Server": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Falcon (Falcon (Ruby) is an async HTTP server for Ruby, but the bare name 'Falcon' is ambiguous with Falcon Python framework (not a server). Source lines show nothing. Unsure it is recognised as a named web server, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Static Web Server (SWS) is a real Rust web server."
+  }
+ ],
+ "TclHttpd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Falcon (Falcon (Ruby) is an async HTTP server for Ruby, but the bare name 'Falcon' is ambiguous with Falcon Python framework (not a server). Source lines show nothing. Unsure it is recognised as a named web server, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "TclHttpd is a real Tcl web server."
   }
  ],
  "TinyWeb": [
@@ -227,6 +476,26 @@
    "verdict": "accept",
    "when": "2026-12-22 06:08 UTC",
    "why": "Twisted Web is a named HTTP server; in web server comparison"
+  },
+  {
+   "first_why": "Twisted is a framework with a web server; scope excludes frameworks not named as servers.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Falcon (Falcon (Ruby) is an async HTTP server for Ruby, but the bare name 'Falcon' is ambiguous with Falcon Python framework (not a server). Source lines show nothing. Unsure it is recognised as a named web server, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Twisted Web is a named HTTP server; in web server comparison"
+  }
+ ],
+ "Virata-EmWeb": [
+  {
+   "of": "EmWeb",
+   "outcome": "left: alias of 'EmWeb', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Falcon (Falcon (Ruby) is an async HTTP server for Ruby, but the bare name 'Falcon' is ambiguous with Falcon Python framework (not a server). Source lines show nothing. Unsure it is recognised as a named web server, so reject.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Virata-EmWeb is the Agranat EmWeb embedded server, a variant name."
   }
  ],
  "Virtuoso Universal Server": [
@@ -239,6 +508,15 @@
    "verdict": "accept",
    "when": "2026-12-18 02:57 UTC",
    "why": "Built-in HTTP server; in Wikipedia free web server software category"
+  }
+ ],
+ "WASD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Falcon (Falcon (Ruby) is an async HTTP server for Ruby, but the bare name 'Falcon' is ambiguous with Falcon Python framework (not a server). Source lines show nothing. Unsure it is recognised as a named web server, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "WASD is a real VMS web server."
   }
  ],
  "Wt": [
@@ -289,6 +567,15 @@
    "why": "Module path, an API name rather than a server name"
   }
  ],
+ "lwIP httpd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Falcon (Falcon (Ruby) is an async HTTP server for Ruby, but the bare name 'Falcon' is ambiguous with Falcon Python framework (not a server). Source lines show nothing. Unsure it is recognised as a named web server, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "lwIP includes a real embedded httpd server."
+  }
+ ],
  "publicfile": [
   {
    "outcome": "accepted",
@@ -296,6 +583,15 @@
    "verdict": "accept",
    "when": "2026-12-22 06:08 UTC",
    "why": "publicfile is Bernstein's real HTTP/FTP file server."
+  }
+ ],
+ "uhttpd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Falcon (Falcon (Ruby) is an async HTTP server for Ruby, but the bare name 'Falcon' is ambiguous with Falcon Python framework (not a server). Source lines show nothing. Unsure it is recognised as a named web server, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "uhttpd is OpenWrt's real lightweight web server."
   }
  ]
 }

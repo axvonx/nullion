@@ -140,8 +140,8 @@ id: arm-core · domain: hardware-security-history · status: approved
 - Cortex-M55 | M55 | CM55 (auto)
 - Cortex-M85 | M85 | CM85 (auto)
 - ARM926EJ-S | ARM926 (auto)
-- Cortex-R4 | CR4 (auto)
-- Cortex-R5 | CR5 (auto)
+- Cortex-R4 | CR4 | Cortex-R4F (auto)
+- Cortex-R5 | CR5 | Cortex-R5F (auto)
 - Cortex-A715 | A715 (auto)
 - Cortex-A725 | A725 (auto)
 - Cortex-A510 | A510 (auto)
@@ -182,6 +182,14 @@ id: arm-core · domain: hardware-security-history · status: approved
 - Exynos M3 | Samsung Exynos M3 (auto)
 - Applied Micro Helix (auto)
 - Cortex-X1C (auto)
+- Cortex-R82AE (auto)
+- FTC662 (auto)
+- SC100 (auto)
+- SC110 (auto)
+- SC200 (auto)
+- SC210 (auto)
+- PJ4B | Marvell PJ4B (auto)
+- Saphira (auto)
 
 ## Bit Flip
 - ARM1

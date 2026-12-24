@@ -1,4 +1,66 @@
 {
+ "4-Points Congruent Sets": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 4PCS, four-point congruent sets",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "4PCS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called 4-points congruent sets, Super4PCS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Advancing front method": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called advancing front",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Akenine-Möller triangle-box overlap test": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Akenine-Möller AABB-triangle test, triangle-box overlap test",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "As-Rigid-As-Possible deformation (ARAP)": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ARAP, as-rigid-as-possible surface modeling",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Baldwin–Weber": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Baldwin–Weber ray-triangle intersection",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ball-pivoting algorithm": [
+  {
+   "source": "github:CGAL/cgal Documentation/doc/biblio/geom.bib",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called BPA, ball pivoting",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Beam tracing": [
   {
    "source": "batch-00.txt line 333",
@@ -6,6 +68,14 @@
    "under": "Wikipedia Category:Computer graphics algorithms (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Bern–Eppstein–Gilbert quadtree meshing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called quadtree mesh generation",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Best bin first": [
@@ -39,6 +109,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Butterfly subdivision": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called butterfly scheme",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Catmull–Clark subdivision": [
   {
    "source": "https://en.wikipedia.org/wiki/Catmull%E2%80%93Clark_subdivision_surface",
@@ -55,12 +133,42 @@
    "when": "2026-12-21"
   }
  ],
+ "Chazelle's linear-time polygon triangulation": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Chazelle's algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "calibration probe (claude-sonnet-5-5)",
+   "via": "accepted-audit.py (the same as a confirmed line)",
+   "when": "2026-12-22"
+  }
+ ],
  "Chazelle–Edelsbrunner algorithm": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Chen–Han algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Chen and Han's algorithm, Chen–Han",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Clarkson's randomized linear programming": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Clarkson's algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Clarkson–Shor algorithm": [
@@ -71,12 +179,12 @@
    "when": "2026-12-21"
   }
  ],
- "Clarkson–Shor segment intersection": [
+ "Cocone": [
   {
    "source": "model memory",
-   "under": "claude-sonnet-5-5",
-   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
-   "when": "2026-12-21"
+   "under": "named by claude-opus-5-6-r1; also called cocone algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Cohen–Sutherland algorithm": [
@@ -85,6 +193,52 @@
    "under": "probe.json",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Coherent point drift": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Point-set_registration",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called CPD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Conservative advancement": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Crust algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Amenta–Bern crust, crust",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cubical marching squares": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CMS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Curless–Levoy": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called VRIP, volumetric range image processing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Delaunay refinement": [
@@ -103,6 +257,124 @@
    "when": "2026-12-07"
   }
  ],
+ "DistMesh": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Persson–Strang",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Doo–Sabin subdivision": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Doo-Sabin, Doo–Sabin",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dual contouring": [
+  {
+   "source": "github:libigl/libigl include/igl",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Isosurface",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called dual contouring of Hermite data",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dual marching cubes": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DMC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Extended marching cubes": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called EMC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Fast marching method": [
+  {
+   "source": "github:nmwsharp/geometry-central include/geometrycentral/surface",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Fast marching method",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called FMM, fast marching",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Felkel–Obdržálek straight skeleton": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called straight skeleton algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Flying edges": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called flying edges algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Funnel algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Lee–Preparata funnel, simple stupid funnel algorithm, string pulling",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Generalized ICP": [
+  {
+   "source": "github:isl-org/Open3D cpp/open3d/pipelines/registration",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called GICP, generalized iterative closest point",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Go-ICP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called globally optimal ICP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Graham–Yao algorithm": [
   {
    "source": "https://en.wikipedia.org/wiki/Convex_hull_algorithms",
@@ -119,6 +391,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Greedy projection triangulation": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GP3, greedy projection",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Greedy triangulation": [
   {
    "source": "https://en.wikipedia.org/wiki/Greedy_triangulation",
@@ -133,6 +413,44 @@
    "text": "Algorithm in computer graphics",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Guibas–Hershberger shortest path": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Guigue–Devillers": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Devillers–Guigue, Guigue–Devillers triangle-triangle test",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Heat method": [
+  {
+   "source": "url:https://doc.cgal.org/latest/Manual/packages.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called geodesics in heat",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hershberger–Suri shortest path": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Hershberger–Suri",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Iterative closest point": [
@@ -245,12 +563,50 @@
    "when": "2026-12-21"
   }
  ],
+ "Least squares conformal maps": [
+  {
+   "source": "url:https://doc.cgal.org/latest/Manual/packages.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called LSCM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Lee's visibility graph algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called rotational sweep visibility graph",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Lee–Preparata chain method": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Lindstrom–Turk simplification": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Lindstrom–Turk",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Li–Openshaw": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Li–Openshaw algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Local convex hull": [
@@ -269,6 +625,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Lo–Matoušek–Steiger ham sandwich algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ham sandwich cut algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "MAE1": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_algorithms#Computational_geometry",
@@ -277,12 +641,44 @@
    "when": "2026-12-07"
   }
  ],
+ "MMP algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Mitchell–Mount–Papadimitriou, continuous Dijkstra",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Maillot clipping": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Marching Cubes 33": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Chernyaev's marching cubes, MC33",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Martinez–Rueda": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Martinez polygon clipping",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Matoušek–Sharir–Welzl algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called MSW algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Megiddo's algorithm": [
@@ -316,6 +712,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Möller triangle–triangle test": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Guigue–Devillers, Moller tri-tri",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Newell's algorithm": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_algorithms#Computational_geometry",
@@ -347,6 +751,32 @@
    "when": "2026-12-06"
   }
  ],
+ "Normal distributions transform": [
+  {
+   "source": "github:isl-org/Open3D cpp/open3d/pipelines/registration",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Point-set_registration",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Normal distributions transform",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called NDT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "O'Rourke's minimum bounding box": [
   {
    "source": "model memory",
@@ -369,6 +799,58 @@
    "text": "2D Optimal Transportation Curve Reconstruction",
    "via": "authority-finds.py (computational-geometry-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Overmars–Welzl visibility graph": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Paving": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called paving algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Poisson surface reconstruction": [
+  {
+   "source": "url:https://doc.cgal.org/latest/Manual/packages.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Kazhdan's algorithm, Poisson reconstruction, screened Poisson reconstruction",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Polylabel": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called pole of inaccessibility algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Power Crust": [
+  {
+   "source": "github:CGAL/cgal Documentation/doc/biblio/geom.bib",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called power crust algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Progressive meshes": [
@@ -426,6 +908,22 @@
    "when": "2026-12-21"
   }
  ],
+ "Schneider's curve fitting algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Philip J. Schneider curve fitting, Schneider's algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Screened Poisson surface reconstruction": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called screened Poisson",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Seidel's algorithm": [
   {
    "source": "https://en.wikipedia.org/wiki/Convex_hull_algorithms",
@@ -440,6 +938,14 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Sliver exudation": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Sloan's algorithm": [
@@ -458,12 +964,66 @@
    "when": "2026-12-07"
   }
  ],
+ "Super4PCS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Super 4PCS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Surface nets": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Isosurface",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SurfaceNets, naive surface nets",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Sweep and prune": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_algorithms#Computational_geometry",
    "text": "Sweep and prune",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Taubin smoothing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called lambda-mu smoothing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Tight Cocone": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called tight cocone algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Topological sweep": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Edelsbrunner–Guibas topological sweep",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Transvoxel algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Lengyel's Transvoxel, Transvoxel",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Tutte embedding": [
@@ -474,12 +1034,42 @@
    "when": "2026-12-07"
   }
  ],
+ "Umeyama's method": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Umeyama algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Vatti clipping": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_algorithms#Computational_geometry",
    "text": "Vatti",
    "via": "authority-finds.py (computational-geometry-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Vector heat method": [
+  {
+   "source": "github:nmwsharp/geometry-central include/geometrycentral/surface",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Wang–Müller": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Wang–Müller algorithm, bend simplify",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Warnock algorithm": [
@@ -491,12 +1081,62 @@
    "when": "2026-12-06"
   }
  ],
+ "Watertight ray-triangle intersection": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Woop–Benthin–Wald",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Woop's watertight ray-triangle intersection": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Woop–Benthin–Wald, watertight ray-triangle intersection",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Xin–Wang algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ICH, improved Chen–Han",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Zhao–Saalfeld": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Ramer%E2%80%93Douglas%E2%80%93Peucker_algorithm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Zhao–Saalfeld simplification, sleeve-fitting algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called sleeve-fitting",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "k-nearest concave hull": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Moreira–Santos concave hull",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "marching cubes": [

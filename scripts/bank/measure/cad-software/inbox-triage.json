@@ -30,6 +30,25 @@
    "verdict": "accept",
    "when": "2026-12-18 01:24 UTC",
    "why": "Block-based 3D design for printing, like Tinkercad"
+  },
+  {
+   "first_why": "3D Slash is a block-based modeling tool for beginners; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Block-based 3D design for printing, like Tinkercad"
+  }
+ ],
+ "3DEXPERIENCE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "3DEXPERIENCE is Dassault's CAD/PLM platform including CATIA and SolidWorks."
   }
  ],
  "3DLDF": [
@@ -39,6 +58,30 @@
    "verdict": "accept",
    "when": "2026-12-18 01:24 UTC",
    "why": "3DLDF is a 3D technical drawing package."
+  }
+ ],
+ "4M S.A": [
+  {
+   "first_why": "4M S.A is a company listed under kernels, not a product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "reject",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Company name, not a program"
+  }
+ ],
+ "ADEM Group": [
+  {
+   "first_why": "ADEM Group is a company; ADEM CAD/CAM is the product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "reject",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Company name; the product is ADEM CAD/CAM"
   }
  ],
  "ANSA": [
@@ -53,6 +96,36 @@
    "why": "CAE pre-processor with geometry handling; CAE-integrated CAD"
   }
  ],
+ "APM": [
+  {
+   "first_why": "APM is a kernel family name from Russian vendor; ambiguous short name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "reject",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Vendor name; its products are APM WinMachine and APM Studio"
+  }
+ ],
+ "APM Engine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "APM Engine is a named geometry kernel."
+  }
+ ],
+ "APM Studio": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "APM Studio is a named CAD system/product."
+  }
+ ],
  "ASi-Profile": [
   {
    "outcome": "accepted",
@@ -62,6 +135,36 @@
    "why": "ASi-Profile is 3D CAD software for steel and metal construction."
   }
  ],
+ "ATMOS": [
+  {
+   "first_why": "ATMOS is a historical CAD system but obscure; unverified.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Historical CAD system listed in the history of CAD"
+  }
+ ],
+ "Advance Steel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Autodesk Advance Steel is steel detailing CAD/BIM software"
+  }
+ ],
+ "Alias FreeStyle": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Alias FreeStyle is a surface design CAD tool."
+  }
+ ],
  "Amapi": [
   {
    "outcome": "accepted",
@@ -69,6 +172,48 @@
    "verdict": "accept",
    "when": "2026-12-18 01:24 UTC",
    "why": "Amapi is a 3D modeling program with CAD-like surface modeling."
+  }
+ ],
+ "Applicon BRAVO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Applicon BRAVO was a historical CAD system"
+  }
+ ],
+ "Arcol": [
+  {
+   "first_why": "Arcol is a web-based architectural design tool; obscure",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Real browser-based collaborative architectural design and BIM tool"
+  }
+ ],
+ "Astree/Foucault2": [
+  {
+   "first_why": "Astree/Foucault2 is a historical French system, a slash compound name.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Historical French CAD system listed in the history of CAD"
+  }
+ ],
+ "AutoCAD Mechanical": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Separately shipped AutoCAD vertical for mechanical design"
   }
  ],
  "AutoShade": [
@@ -83,6 +228,18 @@
    "why": "Rendering add-on for AutoCAD, not a design tool"
   }
  ],
+ "Autodesk Forma": [
+  {
+   "first_why": "Site/urban planning tool; precision modeling questionable",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Autodesk architectural design tool for early-stage massing and site models"
+  }
+ ],
  "Autokon": [
   {
    "outcome": "accepted",
@@ -90,6 +247,27 @@
    "verdict": "accept",
    "when": "2026-12-18 01:24 UTC",
    "why": "Autokon is a ship design CAD system."
+  }
+ ],
+ "BAZIS Center": [
+  {
+   "first_why": "BAZIS Center is a company/kernel vendor; product unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "reject",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Company name; the product is BAZIS"
+  }
+ ],
+ "Bentley OpenPlant": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Bentley OpenPlant is plant design CAD software"
   }
  ],
  "CAD Overlay": [
@@ -101,12 +279,55 @@
    "why": "CAD Overlay is a CAD software product for raster/vector editing in AutoCAD."
   }
  ],
+ "CADMATIC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "CADMATIC is shipbuilding and plant 3D design software"
+  }
+ ],
+ "CADWorx": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "CADWorx is plant/piping design CAD software"
+  }
+ ],
+ "CADian": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "CADian is a Korean 2D CAD program"
+  }
+ ],
+ "CAXA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "CAXA is a Chinese CAD software suite"
+  }
+ ],
  "CGM (Convergent Geometric Modeling)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
    "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (11 more, 4 more flagged); flagged (stayed in the Inbox): ZEISS Reverse Engineering (No source line; it is a point-cloud/mesh reverse-engineering and inspection software, not clearly a CAD program, and unsure it exists as a named product.); Zemax (Optical design and ray-tracing simulation software; listed only in the CAE category, not CAD; closer to analysis tool out of scope.); Scan2CAD (In Wikipedia CAD category, but it is a raster-to-vector conversion tool, not a program for designing models; borderline. Treated as a converter, not CAD. Tier would be race at best.); STAAD (Structural analysis and design software (CAE), primarily analysis rather than precise drawing/modeling; out as pure analysis tool. Tier would be race.); CLO3D (No source evidence; CLO3D (CLO) is 3D garment/fashion design and simulation software, not CAD for precise models of physical engineered things in the scope; a fashion/art-oriented tool. Tier also off.); DriveWorks (Design automation add-on for SOLIDWORKS (configurator/rules engine), not itself a CAD program; borderline, treated as an add-on tool. Tier would be heisenbug-ish.); 3D Slash (Block-based 3D modeling tool for beginners, closer to a toy/art tool than precise engineering CAD, though listed in the Wikipedia CAD category; similar to Tinkercad it could count, but it is weak. Leaning out.); Gmsh (Finite-element mesh generator; although it has a built-in CAD-ish geometry module, it is primarily a CAE meshing tool, i.e. analysis pre-processing rather than a CAD program.); Materialise Mimics (Listed in the Wikipedia CAD category, but Mimics is medical image segmentation/3D reconstruction software, not a tool for designing precise models of physical things; borderline, leaning out of scope.); KOMPAS-Builder (No source line; I can't confirm a product by this name exists (KOMPAS-3D is the real Russian CAD, this looks like a variant or invention).)",
    "verdict": "not asked",
    "when": "2026-12-18 01:24 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:02 UTC",
    "why": ""
   }
  ],
@@ -120,6 +341,64 @@
    "verdict": "accept",
    "when": "2026-12-18 01:24 UTC",
    "why": "Fashion CAD for precise garment patterns and 3D garments"
+  },
+  {
+   "first_why": "3D garment design software; apparel CAD, not engineering; listed on kernel page",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.)",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Apparel 3D CAD for precise garment models; physical things, not excluded by scope"
+  }
+ ],
+ "CR-2000": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "CR-2000 is Zuken's PCB CAD system."
+  }
+ ],
+ "Calma": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Calma was a historic CAD/IC layout system and vendor."
+  }
+ ],
+ "Cascade Studio": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Cascade Studio is a web CAD built on OpenCASCADE"
+  }
+ ],
+ "Center GeoS": [
+  {
+   "first_why": "Center GeoS is a vendor listed as kernel; product unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "reject",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Company name, not a program"
+  }
+ ],
+ "Chili3D": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Chili3D is an open-source web CAD application"
   }
  ],
  "CityEngine": [
@@ -134,6 +413,15 @@
    "why": "Procedural city visualization, not precise engineered models"
   }
  ],
+ "Convergence Geometric Modeler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Convergence Geometric Modeler is a named geometry kernel (Dassault)"
+  }
+ ],
  "CoolSPICE": [
   {
    "first_why": "CoolSPICE is a circuit simulation tool; may include schematic capture.",
@@ -146,6 +434,18 @@
    "why": "SPICE suite with schematic capture editor"
   }
  ],
+ "Curv": [
+  {
+   "first_why": "Curv is a functional-geometry CAD language; plausible but uncertain",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Curv is a code-CAD language for 2D and 3D shape modeling"
+  }
+ ],
  "Delcam": [
   {
    "outcome": "accepted",
@@ -153,6 +453,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:24 UTC",
    "why": "Delcam was a CAD/CAM software company; its products (PowerSHAPE, PowerMILL) are CAD/CAM; name ambiguous, but listed in CAD category."
+  }
+ ],
+ "Delta Design": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Delta Design is a Russian ECAD system."
   }
  ],
  "DriveWorks": [
@@ -165,6 +474,37 @@
    "verdict": "accept",
    "when": "2026-12-18 01:24 UTC",
    "why": "Separate design automation product generating SolidWorks models"
+  },
+  {
+   "first_why": "DriveWorks automates SolidWorks design; add-on, not standalone CAD.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Separate design automation product generating SolidWorks models"
+  }
+ ],
+ "Dune 3D": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Dune 3D is an open-source parametric CAD program"
+  }
+ ],
+ "EDS": [
+  {
+   "first_why": "EDS is a company/ambiguous; unclear as CAD program.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "reject",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Company (Electronic Data Systems), not a CAD program"
   }
  ],
  "EEsof": [
@@ -176,6 +516,24 @@
    "why": "EEsof is a real EDA/RF design software line (Keysight, now PathWave Design)."
   }
  ],
+ "EPLAN Electric P8": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "EPLAN Electric P8 is electrical design ECAD software"
+  }
+ ],
+ "ESPRIT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "ESPRIT is a real CAM/CAD software."
+  }
+ ],
  "ETAP": [
   {
    "outcome": "rejected",
@@ -183,6 +541,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:24 UTC",
    "why": "ETAP is electrical power system analysis, not CAD modeling."
+  }
+ ],
+ "European Solid Modeller (ESM)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "European Solid Modeller is a real historical geometry kernel."
   }
  ],
  "FASTGEN": [
@@ -195,6 +562,19 @@
    "verdict": "reject",
    "when": "2026-12-18 01:24 UTC",
    "why": "Shotline vulnerability analysis code consuming target geometry, not a modeler"
+  }
+ ],
+ "FINE": [
+  {
+   "first_why": "FINE is ambiguous; FINE MEP is a BIM product.",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "FINE MEP",
+   "outcome": "aliased to FINE MEP",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "alias",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Short name of the 4M FINE BIM/MEP product line"
   }
  ],
  "FastTrack Automation Studio": [
@@ -218,6 +598,57 @@
    "why": "Femap is finite element pre/post-processing analysis, not modeling CAD."
   }
  ],
+ "Flux": [
+  {
+   "first_why": "Flux (graphics software) is ambiguous; may be Flux PCB design tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Flux, browser-based PCB design (ECAD) tool"
+  }
+ ],
+ "Fornjot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Fornjot is a Rust code-CAD kernel/program"
+  }
+ ],
+ "Friendship Systems": [
+  {
+   "first_why": "Friendship Systems is a company; CAESES is its product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "reject",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Company name; its product is CAESES"
+  }
+ ],
+ "Fujitsu ICAD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Fujitsu ICAD is a Japanese CAD system"
+  }
+ ],
+ "Generic CADD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Generic CADD was a historical 2D CAD program"
+  }
+ ],
  "Geomagic": [
   {
    "first_why": "Geomagic is scan-to-CAD and reverse engineering software; borderline.",
@@ -228,6 +659,30 @@
    "verdict": "accept",
    "when": "2026-12-18 01:24 UTC",
    "why": "Short form for Geomagic Design X and Freeform CAD"
+  }
+ ],
+ "Geopter": [
+  {
+   "first_why": "Geopter is listed but obscure; unverified as CAD.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Unknown name listed on CAD pages; cannot verify product or vendor"
+  }
+ ],
+ "Gerber AccuMark": [
+  {
+   "first_why": "Apparel pattern CAD; precise but garment, not engineered physical models",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Gerber AccuMark is precise apparel pattern CAD, a real CAD product"
   }
  ],
  "Glodon": [
@@ -252,6 +707,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:24 UTC",
    "why": "Mesher with built-in scripted CAD geometry engine"
+  },
+  {
+   "first_why": "Gmsh has a built-in CAD kernel engine but is primarily a mesher.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Mesher with built-in scripted CAD geometry engine"
   }
  ],
  "Graitec": [
@@ -264,6 +729,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:24 UTC",
    "why": "Company name; its products are the software"
+  }
+ ],
+ "Granite": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "GRANITE is PTC's geometry kernel used in Creo"
   }
  ],
  "Graphisoft MEP Modeler": [
@@ -284,6 +758,36 @@
    "why": "HydroCAD is hydrology modeling and analysis, not geometric CAD."
   }
  ],
+ "Jw_cad": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Jw_cad is a Japanese 2D CAD program"
+  }
+ ],
+ "KCM": [
+  {
+   "first_why": "KCM is a vendor/kernel; ambiguous name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Ambiguous acronym on kernel page; vendor or product unclear"
+  }
+ ],
+ "KLayout": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "KLayout is an IC layout viewer/editor, EDA tool"
+  }
+ ],
  "KOMPAS-Builder": [
   {
    "first_why": "KOMPAS-Builder is obscure; KOMPAS-3D is the CAD, builder unclear.",
@@ -294,6 +798,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:24 UTC",
    "why": "ASCON's construction-focused KOMPAS product shipped separately"
+  },
+  {
+   "first_why": "Russian KOMPAS-3D related module; unclear if separate product",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Named ASCON product built on the C3D kernel; a distinct CAD application"
   }
  ],
  "LASCAD": [
@@ -303,6 +817,18 @@
    "verdict": "reject",
    "when": "2026-12-18 01:24 UTC",
    "why": "LASCAD is laser cavity analysis software, simulation not CAD."
+  }
+ ],
+ "LO CNITI": [
+  {
+   "first_why": "LO CNITI is a Russian organization, not clearly a product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "reject",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Russian research organization, not a program"
   }
  ],
  "Makers Empire 3D": [
@@ -317,6 +843,15 @@
    "why": "Kids' 3D design-for-printing tool, Tinkercad-like"
   }
  ],
+ "ManifoldCAD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "ManifoldCAD is a web code-CAD tool on Manifold"
+  }
+ ],
  "Materialise Mimics": [
   {
    "first_why": "Mimics is medical image segmentation, listed in CAD category but borderline.",
@@ -327,6 +862,34 @@
    "verdict": "accept",
    "when": "2026-12-18 01:24 UTC",
    "why": "Builds anatomical 3D models for implant design; Wikipedia CAD category"
+  },
+  {
+   "first_why": "Mimics is medical image segmentation, listed in CAD category but borderline.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Builds anatomical 3D models for implant design; Wikipedia CAD category"
+  }
+ ],
+ "MatrixGold": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "MatrixGold is jewelry 3D CAD software"
+  }
+ ],
+ "Maxsurf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Maxsurf is naval architecture hull design software"
   }
  ],
  "Momentum": [
@@ -341,6 +904,15 @@
    "why": "Pure EM simulator inside ADS; ambiguous common word"
   }
  ],
+ "NAPA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "NAPA is naval architecture ship design software"
+  }
+ ],
  "NC-CAM": [
   {
    "first_why": "NC-CAM is CAM software; only borderline CAD.",
@@ -353,6 +925,69 @@
    "why": "Pure CAM toolpath software consuming CAD output"
   }
  ],
+ "NIP-Informatic": [
+  {
+   "first_why": "NIP-Informatic is a company; product unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "reject",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Company (RGK kernel developer), not a program name"
+  }
+ ],
+ "NanoSoft": [
+  {
+   "first_why": "NanoSoft is a company (NanoCAD vendor); not a product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "reject",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Company, vendor of nanoCAD; not a product"
+  }
+ ],
+ "OSLO": [
+  {
+   "first_why": "OSLO is optical design software; modeling vs CAD ambiguous.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "OSLO optical design program; designs precise lens systems; listed in CAD navbox"
+  }
+ ],
+ "Ondsel ES": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Ondsel ES is a FreeCAD-based CAD product"
+  }
+ ],
+ "OpenBuildings Designer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "OpenBuildings Designer is Bentley BIM architectural software"
+  }
+ ],
+ "OpenPlant Modeler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "OpenPlant Modeler is Bentley plant 3D design software"
+  }
+ ],
  "OpenStructures": [
   {
    "outcome": "rejected",
@@ -362,6 +997,42 @@
    "why": "OpenStructures is a modular construction concept, not software."
   }
  ],
+ "Optitex": [
+  {
+   "first_why": "Apparel pattern CAD; garment rather than engineered models",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Optitex is real apparel pattern and 3D garment CAD"
+  }
+ ],
+ "Overdrive": [
+  {
+   "first_why": "Overdrive is a listed kernel, obscure and ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Unknown listed item; cannot confirm it is a CAD system or kernel"
+  }
+ ],
+ "PASSAT": [
+  {
+   "first_why": "PASSAT is a geometry kernel (Wikipedia list), but obscure; owner should confirm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Unknown listed item; cannot confirm what PASSAT is"
+  }
+ ],
  "PCB-Investigator": [
   {
    "outcome": "accepted",
@@ -369,6 +1040,24 @@
    "verdict": "accept",
    "when": "2026-12-18 01:24 UTC",
    "why": "PCB-Investigator is ECAD software for PCB data viewing and analysis."
+  }
+ ],
+ "PDGS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Ford's PDGS was a historical CAD/CAM system"
+  }
+ ],
+ "PRONTO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "PRONTO is an early CAD system listed in history of CAD."
   }
  ],
  "Photopia Optical Design Software": [
@@ -383,6 +1072,15 @@
    "why": "Luminaire optical design CAD; Wikipedia CAD category"
   }
  ],
+ "Plastic Software": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "reject",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Plastic Software is a company name, not a kernel or program."
+  }
+ ],
  "Qucs-S": [
   {
    "outcome": "rejected",
@@ -390,6 +1088,66 @@
    "verdict": "reject",
    "when": "2026-12-18 01:24 UTC",
    "why": "Qucs-S is a circuit simulator front end; simulation, not design capture CAD."
+  }
+ ],
+ "RSDC APM": [
+  {
+   "first_why": "RSDC APM is a kernel/CAD by a company; unclear naming.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "APM WinMachine CAD by Russian RSDC APM; real engineering CAD"
+  }
+ ],
+ "Replicad": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Replicad is a code-CAD library on OpenCASCADE"
+  }
+ ],
+ "Rubius": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "reject",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Rubius is a company; kernel is not clearly named this."
+  }
+ ],
+ "SDS/2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "SDS/2 is steel detailing 3D CAD software"
+  }
+ ],
+ "SES": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "reject",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "SES is an ambiguous company abbreviation, not a program."
+  }
+ ],
+ "SKiDL": [
+  {
+   "first_why": "SKiDL is a Python schematic description library; ECAD-adjacent",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "reject",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Python netlist description language without a CAD front end"
   }
  ],
  "STAAD": [
@@ -402,6 +1160,37 @@
    "verdict": "accept",
    "when": "2026-12-18 01:24 UTC",
    "why": "Structural modeling and design front end, not pure analysis"
+  },
+  {
+   "first_why": "Structural analysis software; scope excludes pure analysis, though STAAD has modeling front end.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Structural modeling and design front end, not pure analysis"
+  }
+ ],
+ "STEPEngine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "STEPEngine is a named geometry modeling kernel/toolkit."
+  }
+ ],
+ "STRIM": [
+  {
+   "first_why": "STRIM is a Japanese Cadcorp-style CAD for garments/shipbuilding; unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "STRIM (Strim100) was a French surface CAD system, later Matra Datavision"
   }
  ],
  "Scan2CAD": [
@@ -414,6 +1203,55 @@
    "verdict": "accept",
    "when": "2026-12-18 01:24 UTC",
    "why": "Raster-to-vector CAD drawing tool; Wikipedia CAD category"
+  },
+  {
+   "first_why": "Scan2CAD converts raster to vector; a CAD tool but conversion utility.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Raster-to-vector CAD drawing tool; Wikipedia CAD category"
+  }
+ ],
+ "Seamly2D": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Seamly2D is open-source pattern-making CAD for garments."
+  }
+ ],
+ "Shape Data": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "reject",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Shape Data is a company (Parasolid's early developer), not a program."
+  }
+ ],
+ "ShipConstructor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "ShipConstructor is real ship design CAD software on AutoCAD."
+  }
+ ],
+ "Sketchpad III": [
+  {
+   "first_why": "Sketchpad III was a 1963 3D extension of Sketchpad; alias or separate unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Johnson's 1963 3D system, distinct from Sutherland's Sketchpad"
   }
  ],
  "SmartCAM": [
@@ -434,6 +1272,42 @@
    "why": "SmartDraw is a diagramming tool, not precise engineering CAD."
   }
  ],
+ "Snaptrude": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Snaptrude is a real web BIM/architecture design tool."
+  }
+ ],
+ "SolidFace": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "SolidFace is a named geometry kernel."
+  }
+ ],
+ "SolidPython": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "SolidPython is a Python frontend generating OpenSCAD code; script CAD."
+  }
+ ],
+ "SteamCAD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "SteamCAD is a real 2D CAD program."
+  }
+ ],
  "Surface Evolver": [
   {
    "outcome": "rejected",
@@ -452,6 +1326,18 @@
    "why": "T-Square is an early technical drawing program in the CAD category."
   }
  ],
+ "TECHTRAN": [
+  {
+   "first_why": "TECHTRAN is a historical CAD/kernel; obscure, unclear category fit.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Unknown listed item; cannot confirm what TECHTRAN is"
+  }
+ ],
  "TINA-TI": [
   {
    "outcome": "rejected",
@@ -459,6 +1345,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:24 UTC",
    "why": "TINA-TI is a SPICE circuit simulator, simulation only."
+  }
+ ],
+ "Tanner L-Edit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "L-Edit is Tanner's IC layout editor, EDA CAD."
   }
  ],
  "Tecnomatix": [
@@ -471,6 +1366,33 @@
    "verdict": "accept",
    "when": "2026-12-18 01:24 UTC",
    "why": "Siemens digital manufacturing suite with plant layout design; CAD category"
+  }
+ ],
+ "Teigha Platform": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Teigha is a CAD development platform (Open Design Alliance)."
+  }
+ ],
+ "Top Systems": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "reject",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Top Systems is a company; its product is T-FLEX CAD."
+  }
+ ],
+ "United Computing": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "reject",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "United Computing is a company (Unigraphics originator), not a program."
   }
  ],
  "VGACAD": [
@@ -491,6 +1413,36 @@
    "why": "VTR is an open-source FPGA CAD flow including placement and routing."
   }
  ],
+ "VersaCAD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "VersaCAD is a real historical 2D/3D CAD program."
+  }
+ ],
+ "XFLR5": [
+  {
+   "first_why": "XFLR5 is airfoil analysis software, not clearly CAD modeling.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "reject",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Airfoil and wing analysis tool, primarily simulation, not CAD"
+  }
+ ],
+ "Xschem": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Xschem is an open-source schematic capture EDA tool."
+  }
+ ],
  "ZEISS Reverse Engineering": [
   {
    "first_why": "Reverse engineering software from scans; borderline CAD, product name with vendor prefix.",
@@ -501,6 +1453,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:24 UTC",
    "why": "Scan-to-CAD reverse engineering product that builds CAD surfaces"
+  },
+  {
+   "first_why": "Reverse engineering/inspection software; listed on kernel page; modeling scope unclear",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Builds CAD surface models from scans; a reverse-engineering CAD product"
   }
  ],
  "Zemax": [
@@ -513,6 +1475,70 @@
    "verdict": "accept",
    "when": "2026-12-18 01:24 UTC",
    "why": "Designs precise physical lens systems with CAD export"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "reject",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Optical design/simulation software; not modeling physical-part CAD"
+  }
+ ],
+ "Zoo Design Studio": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "Zoo Design Studio (KittyCAD) is a real CAD application."
+  }
+ ],
+ "exocad": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "exocad is real dental CAD software."
+  }
+ ],
+ "gdsfactory": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "gdsfactory is a Python chip layout design library, EDA CAD."
+  }
+ ],
+ "nTop": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "nTop is engineering design software with implicit modeling."
+  }
+ ],
+ "openNURBS": [
+  {
+   "first_why": "openNURBS is a Rhino file I/O library, not clearly CAD software.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "reject",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "openNURBS is a file I/O toolkit for the 3dm format, not CAD software"
+  }
+ ],
+ "pythonOCC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:02 UTC",
+   "why": "pythonOCC is Python bindings to OpenCASCADE, a CAD library."
   }
  ]
 }

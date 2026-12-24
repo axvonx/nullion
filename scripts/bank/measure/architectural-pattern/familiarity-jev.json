@@ -278,5 +278,501 @@
  "action–domain–responder": {
   "score": 1.28,
   "confidence": 0.71
+ },
+ "Medallion architecture": {
+  "score": 0.95,
+  "confidence": 0.52
+ },
+ "Mediator topology": {
+  "score": 1.94,
+  "confidence": 0.43
+ },
+ "Shared-everything architecture": {
+  "score": 2.14,
+  "confidence": 0.41
+ },
+ "Data warehouse bus architecture": {
+  "score": 1.26,
+  "confidence": 0.67
+ },
+ "Orchestrator-workers": {
+  "score": 2.9,
+  "confidence": 0.62
+ },
+ "Separation kernel": {
+  "score": 0.96,
+  "confidence": 0.67
+ },
+ "VIPER": {
+  "score": 1.95,
+  "confidence": 0.7
+ },
+ "delta architecture": {
+  "score": 0.73,
+  "confidence": 0.65
+ },
+ "Functional core, imperative shell": {
+  "score": 1.32,
+  "confidence": 0.73
+ },
+ "Interceptor": {
+  "score": 2.58,
+  "confidence": 0.48
+ },
+ "Islands architecture": {
+  "score": 1.44,
+  "confidence": 0.67
+ },
+ "Presentation Model": {
+  "score": 2.24,
+  "confidence": 0.63
+ },
+ "Primary-backup": {
+  "score": 2.48,
+  "confidence": 0.64
+ },
+ "State machine replication": {
+  "score": 1.36,
+  "confidence": 0.63
+ },
+ "Intercepting Filter": {
+  "score": 1.95,
+  "confidence": 0.48
+ },
+ "Client-side UI composition": {
+  "score": 1.37,
+  "confidence": 0.63
+ },
+ "Decompose by subdomain": {
+  "score": 2.16,
+  "confidence": 0.61
+ },
+ "Deployment Stamps": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "Scheduler Agent Supervisor": {
+  "score": 1.15,
+  "confidence": 0.59
+ },
+ "Data, Context and Interaction": {
+  "score": 1.09,
+  "confidence": 0.77
+ },
+ "Hierarchical control system": {
+  "score": 1.79,
+  "confidence": 0.46
+ },
+ "JSP Model 1 architecture": {
+  "score": 1.35,
+  "confidence": 0.68
+ },
+ "Subsumption architecture": {
+  "score": 0.95,
+  "confidence": 0.66
+ },
+ "System prevalence": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "Web-oriented architecture": {
+  "score": 1.82,
+  "confidence": 0.52
+ },
+ "XRX": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ "Data lakehouse": {
+  "score": 2.27,
+  "confidence": 0.62
+ },
+ "Command-side replica": {
+  "score": 1.0,
+  "confidence": 0.52
+ },
+ "Distributed Data Management Architecture": {
+  "score": 0.92,
+  "confidence": 0.68
+ },
+ "Distributed Relational Database Architecture": {
+  "score": 0.54,
+  "confidence": 0.72
+ },
+ "Compute Resource Consolidation": {
+  "score": 0.78,
+  "confidence": 0.63
+ },
+ "Geode": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "Domain inventory": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "Enterprise inventory": {
+  "score": 0.77,
+  "confidence": 0.61
+ },
+ "Hybrid transactional/analytical processing": {
+  "score": 1.43,
+  "confidence": 0.62
+ },
+ "Naked Objects": {
+  "score": 0.8,
+  "confidence": 0.74
+ },
+ "Node graph architecture": {
+  "score": 1.2,
+  "confidence": 0.65
+ },
+ "Resource-oriented computing": {
+  "score": 1.11,
+  "confidence": 0.64
+ },
+ "Service normalization pattern": {
+  "score": 0.97,
+  "confidence": 0.52
+ },
+ "Client-queue-client": {
+  "score": 1.13,
+  "confidence": 0.58
+ },
+ "Zeta architecture": {
+  "score": 0.45,
+  "confidence": 0.76
+ },
+ "Component Configurator": {
+  "score": 0.98,
+  "confidence": 0.64
+ },
+ "Corporate Information Factory": {
+  "score": 1.08,
+  "confidence": 0.65
+ },
+ "Exokernel": {
+  "score": 1.32,
+  "confidence": 0.55
+ },
+ "Group chat orchestration": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "Handoff orchestration": {
+  "score": 0.63,
+  "confidence": 0.72
+ },
+ "Multikernel": {
+  "score": 1.14,
+  "confidence": 0.62
+ },
+ "Nanokernel": {
+  "score": 1.63,
+  "confidence": 0.52
+ },
+ "Table Module": {
+  "score": 1.39,
+  "confidence": 0.69
+ },
+ "API Gateway": {
+  "score": 3.9,
+  "confidence": 0.64
+ },
+ "Service layer": {
+  "score": 3.92,
+  "confidence": 0.43
+ },
+ "Circuit Breaker": {
+  "score": 3.51,
+  "confidence": 0.58
+ },
+ "Bulkhead": {
+  "score": 2.38,
+  "confidence": 0.6
+ },
+ "Sharding": {
+  "score": 3.02,
+  "confidence": 0.66
+ },
+ "Component-based architecture": {
+  "score": 3.8,
+  "confidence": 0.35
+ },
+ "Dataflow architecture": {
+  "score": 2.64,
+  "confidence": 0.66
+ },
+ "Active Record": {
+  "score": 3.7,
+  "confidence": 0.34
+ },
+ "Single-page application": {
+  "score": 3.93,
+  "confidence": 0.35
+ },
+ "Message broker": {
+  "score": 3.24,
+  "confidence": 0.52
+ },
+ "Backend for Frontends": {
+  "score": 2.6,
+  "confidence": 0.64
+ },
+ "Database per Service": {
+  "score": 2.87,
+  "confidence": 0.69
+ },
+ "Remote Procedure Invocation": {
+  "score": 2.66,
+  "confidence": 0.38
+ },
+ "Server-side discovery": {
+  "score": 1.46,
+  "confidence": 0.57
+ },
+ "Serverless deployment": {
+  "score": 3.63,
+  "confidence": 0.28
+ },
+ "Shared database": {
+  "score": 2.69,
+  "confidence": 0.54
+ },
+ "Saga": {
+  "score": 2.38,
+  "confidence": 0.64
+ },
+ "Sidecar": {
+  "score": 2.93,
+  "confidence": 0.68
+ },
+ "Claim Check": {
+  "score": 1.58,
+  "confidence": 0.61
+ },
+ "Federated Identity": {
+  "score": 1.8,
+  "confidence": 0.52
+ },
+ "Gateway Routing": {
+  "score": 2.07,
+  "confidence": 0.39
+ },
+ "Microservice chassis": {
+  "score": 1.19,
+  "confidence": 0.62
+ },
+ "Self registration": {
+  "score": 1.28,
+  "confidence": 0.64
+ },
+ "Service instance per Container": {
+  "score": 1.48,
+  "confidence": 0.56
+ },
+ "Service instance per VM": {
+  "score": 1.63,
+  "confidence": 0.52
+ },
+ "Service instance per host": {
+  "score": 1.59,
+  "confidence": 0.52
+ },
+ "Static Content Hosting": {
+  "score": 1.95,
+  "confidence": 0.48
+ },
+ "Transactional outbox": {
+  "score": 2.07,
+  "confidence": 0.64
+ },
+ "Ambassador": {
+  "score": 1.17,
+  "confidence": 0.68
+ },
+ "Asynchronous Request-Reply": {
+  "score": 2.35,
+  "confidence": 0.52
+ },
+ "Cache-Aside": {
+  "score": 3.01,
+  "confidence": 0.7
+ },
+ "Choreography": {
+  "score": 2.54,
+  "confidence": 0.62
+ },
+ "JAMstack": {
+  "score": 3.12,
+  "confidence": 0.56
+ },
+ "Hub-and-spoke architecture": {
+  "score": 2.72,
+  "confidence": 0.6
+ },
+ "Reactive architecture": {
+  "score": 2.94,
+  "confidence": 0.61
+ },
+ "Repository architecture": {
+  "score": 2.76,
+  "confidence": 0.64
+ },
+ "App shell": {
+  "score": 2.15,
+  "confidence": 0.63
+ },
+ "Hybrid kernel": {
+  "score": 2.21,
+  "confidence": 0.48
+ },
+ "Monolithic kernel": {
+  "score": 2.64,
+  "confidence": 0.52
+ },
+ "Retrieval-augmented generation": {
+  "score": 2.07,
+  "confidence": 0.4
+ },
+ "Unikernel": {
+  "score": 1.61,
+  "confidence": 0.62
+ },
+ "Data fabric": {
+  "score": 1.58,
+  "confidence": 0.62
+ },
+ "Service mesh": {
+  "score": 2.87,
+  "confidence": 0.7
+ },
+ "Client-side discovery": {
+  "score": 1.98,
+  "confidence": 0.42
+ },
+ "Competing Consumers": {
+  "score": 2.06,
+  "confidence": 0.5
+ },
+ "Decompose by business capability": {
+  "score": 2.32,
+  "confidence": 0.53
+ },
+ "Server-side page fragment composition": {
+  "score": 0.69,
+  "confidence": 0.67
+ },
+ "Time-Triggered Architecture": {
+  "score": 1.21,
+  "confidence": 0.72
+ },
+ "ANSI-SPARC architecture": {
+  "score": 1.47,
+  "confidence": 0.57
+ },
+ "Broker": {
+  "score": 2.01,
+  "confidence": 0.62
+ },
+ "Database-centric architecture": {
+  "score": 2.25,
+  "confidence": 0.62
+ },
+ "Federated architecture": {
+  "score": 1.4,
+  "confidence": 0.69
+ },
+ "JSP Model 2 architecture": {
+  "score": 1.55,
+  "confidence": 0.65
+ },
+ "Resource-oriented architecture": {
+  "score": 1.81,
+  "confidence": 0.57
+ },
+ "Software bus": {
+  "score": 2.5,
+  "confidence": 0.53
+ },
+ "Unidirectional data flow": {
+  "score": 3.19,
+  "confidence": 0.52
+ },
+ "Primary-replica": {
+  "score": 3.23,
+  "confidence": 0.65
+ },
+ "Gateway Aggregation": {
+  "score": 1.5,
+  "confidence": 0.62
+ },
+ "Gateway Offloading": {
+  "score": 1.14,
+  "confidence": 0.65
+ },
+ "Multiple service instances per host": {
+  "score": 1.11,
+  "confidence": 0.59
+ },
+ "Sequential Convoy": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "Service Template": {
+  "score": 0.97,
+  "confidence": 0.63
+ },
+ "Service deployment platform": {
+  "score": 1.51,
+  "confidence": 0.58
+ },
+ "Transaction log tailing": {
+  "score": 0.91,
+  "confidence": 0.55
+ },
+ "Valet Key": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "3rd Party Registration": {
+  "score": 0.81,
+  "confidence": 0.6
+ },
+ "Compensating Transaction": {
+  "score": 1.86,
+  "confidence": 0.51
+ },
+ "External Configuration Store": {
+  "score": 1.47,
+  "confidence": 0.55
+ },
+ "Gatekeeper": {
+  "score": 1.21,
+  "confidence": 0.54
+ },
+ "Health Endpoint Monitoring": {
+  "score": 0.92,
+  "confidence": 0.52
+ },
+ "Queue-Based Load Leveling": {
+  "score": 1.89,
+  "confidence": 0.52
+ },
+ "Front controller": {
+  "score": 2.46,
+  "confidence": 0.62
+ },
+ "Transactional inbox and outbox": {
+  "score": 1.87,
+  "confidence": 0.52
+ },
+ "Polyglot persistence": {
+  "score": 2.27,
+  "confidence": 0.64
+ },
+ "Sidecar proxy": {
+  "score": 2.58,
+  "confidence": 0.68
  }
 }

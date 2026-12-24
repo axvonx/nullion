@@ -1,0 +1,25 @@
+--- opus call, 47s, exit 0, prompt 9224 chars, stdout 8412 chars
+t"]},
+{"name": "MegaZeux", "aliases": ["MZX"]},
+{"name": "OHRRPGCE", "aliases": ["OHR", "Official Hamster Republic RPG Creation Engine"]},
+{"name": "Arcade Game Designer", "aliases": ["AGD"]},
+{"name": "The Games Factory", "aliases": ["Games Factory", "TGF"]}
+], "sources": [
+{"kind": "url", "ref": "https://itch.io/game-development/engines", "path": "", "why": "engines ranked by itch.io projects"},
+{"kind": "wiki", "ref": "Category:Video game development software", "path": "", "why": "makers filed as development software"}
+]},
+{"kind": "Text adventure and interactive fiction systems", "why": "The interactive fiction community calls these authoring systems and catalogues them on its own wiki, so engine lists skip most of them.", "answers": [
+{"name": "TADS", "aliases": ["Text Adventure Development System", "TADS 3"]},
+{"name": "Quest", "aliases": ["Quest 5", "Text Adventures Quest"]},
+{"name": "ADRIFT", "aliases": ["Adrift"]},
+{"name": "ChoiceScript", "aliases": ["Choice Script"]},
+{"name": "Adventuron", "aliases": ["Adventuron Classroom"]},
+{"name": "The Quill", "aliases": ["Quill"]},
+{"name": "Professional Adventure Writer", "aliases": ["PAW", "PAWS"]},
+{"name": "Graphic Adventure Creator", "aliases": ["GAC"]}
+], "sources": [
+{"kind": "url", "ref": "https://www.ifwiki.org/Authoring_system", "path": "", "why": "IFWiki's overview of authoring systems"},
+{"kind": "wiki", "ref": "Category:Text adventure game engines", "path": "", "why": "articles on text adventure engines"}
+]}
+]}
+stderr: usage: 6805 in, 6206 out

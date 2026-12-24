@@ -1,0 +1,549 @@
+{
+ "cid": "x86-instruction",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "VEX/EVEX V-prefixed forms of SSE instructions",
+   "why": "The SDM index names each page by its legacy mnemonic (ADDPS, PXOR), so the AVX spellings documented inside the page are not listed.",
+   "answers": [
+    {
+     "name": "VADDPS",
+     "aliases": []
+    },
+    {
+     "name": "VMULPD",
+     "aliases": []
+    },
+    {
+     "name": "VPXOR",
+     "aliases": []
+    },
+    {
+     "name": "VPADDD",
+     "aliases": []
+    },
+    {
+     "name": "VMOVAPS",
+     "aliases": []
+    },
+    {
+     "name": "VPSHUFB",
+     "aliases": []
+    },
+    {
+     "name": "VSQRTSD",
+     "aliases": []
+    },
+    {
+     "name": "VAESENC",
+     "aliases": []
+    },
+    {
+     "name": "VPTERNLOGD",
+     "aliases": []
+    },
+    {
+     "name": "VMOVDQU8",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/uops-instructions.xml",
+     "path": "",
+     "why": "Per-form instruction list with VEX and EVEX mnemonics"
+    },
+    {
+     "kind": "github",
+     "ref": "netwide-assembler/nasm",
+     "path": "x86/insns.dat",
+     "why": "Assembler table of all mnemonics"
+    }
+   ]
+  },
+  {
+   "kind": "Expanded condition-code mnemonics",
+   "why": "The SDM index collapses these families into placeholder pages such as Jcc, SETcc, CMOVcc and FCMOVcc.",
+   "answers": [
+    {
+     "name": "JNZ",
+     "aliases": [
+      "JNE"
+     ]
+    },
+    {
+     "name": "JZ",
+     "aliases": [
+      "JE"
+     ]
+    },
+    {
+     "name": "JA",
+     "aliases": [
+      "JNBE"
+     ]
+    },
+    {
+     "name": "JLE",
+     "aliases": [
+      "JNG"
+     ]
+    },
+    {
+     "name": "JECXZ",
+     "aliases": [
+      "JCXZ",
+      "JRCXZ"
+     ]
+    },
+    {
+     "name": "CMOVZ",
+     "aliases": [
+      "CMOVE"
+     ]
+    },
+    {
+     "name": "CMOVNS",
+     "aliases": []
+    },
+    {
+     "name": "SETNZ",
+     "aliases": [
+      "SETNE"
+     ]
+    },
+    {
+     "name": "SETB",
+     "aliases": [
+      "SETC",
+      "SETNAE"
+     ]
+    },
+    {
+     "name": "FCMOVNBE",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/uops-instructions.xml",
+     "path": "",
+     "why": "Lists each condition separately"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.felixcloutier.com/x86/jcc",
+     "path": "",
+     "why": "Table of every conditional jump"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/X86_instruction_listings",
+     "path": "",
+     "why": "Lists condition-code families"
+    }
+   ]
+  },
+  {
+   "kind": "AMD-only SIMD and bit extensions (3DNow!, SSE4a, XOP, FMA4, TBM)",
+   "why": "The only source is Intel's manual, which omits extensions that Intel never implemented.",
+   "answers": [
+    {
+     "name": "PFADD",
+     "aliases": []
+    },
+    {
+     "name": "PFRCP",
+     "aliases": []
+    },
+    {
+     "name": "FEMMS",
+     "aliases": []
+    },
+    {
+     "name": "PSWAPD",
+     "aliases": []
+    },
+    {
+     "name": "EXTRQ",
+     "aliases": []
+    },
+    {
+     "name": "MOVNTSS",
+     "aliases": []
+    },
+    {
+     "name": "VPCMOV",
+     "aliases": []
+    },
+    {
+     "name": "VPPERM",
+     "aliases": []
+    },
+    {
+     "name": "VFMADDPS",
+     "aliases": []
+    },
+    {
+     "name": "BLCFILL",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_discontinued_x86_instructions",
+     "path": "",
+     "why": "Tables for 3DNow!, XOP, FMA4 and TBM"
+    },
+    {
+     "kind": "github",
+     "ref": "netwide-assembler/nasm",
+     "path": "x86/insns.dat",
+     "why": "Includes AMD extensions"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/uops-instructions.xml",
+     "path": "",
+     "why": "Covers AMD extension sets"
+    }
+   ]
+  },
+  {
+   "kind": "Recent Intel extensions (APX, FRED, AVX10.2, newer AMX and others)",
+   "why": "New instructions first appear in Intel's separate ISA extensions and architecture specification documents, so an SDM index snapshot lags behind them.",
+   "answers": [
+    {
+     "name": "PUSH2",
+     "aliases": []
+    },
+    {
+     "name": "POP2",
+     "aliases": []
+    },
+    {
+     "name": "JMPABS",
+     "aliases": []
+    },
+    {
+     "name": "ERETU",
+     "aliases": []
+    },
+    {
+     "name": "ERETS",
+     "aliases": []
+    },
+    {
+     "name": "LKGS",
+     "aliases": []
+    },
+    {
+     "name": "URDMSR",
+     "aliases": []
+    },
+    {
+     "name": "AADD",
+     "aliases": []
+    },
+    {
+     "name": "TDPFP16PS",
+     "aliases": []
+    },
+    {
+     "name": "VMINMAXPS",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/X86_instruction_listings",
+     "path": "",
+     "why": "Lists recently added instructions"
+    },
+    {
+     "kind": "local",
+     "ref": "src/linux/arch/x86/lib/x86-opcode-map.txt",
+     "path": "",
+     "why": "Kernel opcode map with APX and FRED entries"
+    },
+    {
+     "kind": "github",
+     "ref": "netwide-assembler/nasm",
+     "path": "x86/insns.dat",
+     "why": "Assembler table with newer extensions"
+    }
+   ]
+  },
+  {
+   "kind": "AMD system, virtualization and SEV instructions",
+   "why": "AMD's SVM, SEV-SNP and other system instructions are defined in AMD's own manual, not in Intel's SDM.",
+   "answers": [
+    {
+     "name": "VMRUN",
+     "aliases": []
+    },
+    {
+     "name": "VMMCALL",
+     "aliases": []
+    },
+    {
+     "name": "VMSAVE",
+     "aliases": []
+    },
+    {
+     "name": "CLGI",
+     "aliases": []
+    },
+    {
+     "name": "STGI",
+     "aliases": []
+    },
+    {
+     "name": "SKINIT",
+     "aliases": []
+    },
+    {
+     "name": "INVLPGA",
+     "aliases": []
+    },
+    {
+     "name": "PVALIDATE",
+     "aliases": []
+    },
+    {
+     "name": "RMPADJUST",
+     "aliases": []
+    },
+    {
+     "name": "CLZERO",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/X86_instruction_listings",
+     "path": "",
+     "why": "Has AMD-specific and SVM tables"
+    },
+    {
+     "kind": "github",
+     "ref": "netwide-assembler/nasm",
+     "path": "x86/insns.dat",
+     "why": "Includes SVM and AMD system mnemonics"
+    },
+    {
+     "kind": "local",
+     "ref": "src/llvm/llvm/lib/Target/X86/X86InstrSVM.td",
+     "path": "",
+     "why": "Defines the SVM instructions"
+    }
+   ]
+  },
+  {
+   "kind": "Compare-predicate and other immediate pseudo-op mnemonics",
+   "why": "The index lists only the base instruction (CMPPS, PCLMULQDQ), while these assembler aliases appear only in tables inside its page.",
+   "answers": [
+    {
+     "name": "CMPEQPS",
+     "aliases": []
+    },
+    {
+     "name": "CMPLTPD",
+     "aliases": []
+    },
+    {
+     "name": "CMPNEQSD",
+     "aliases": []
+    },
+    {
+     "name": "CMPUNORDSS",
+     "aliases": []
+    },
+    {
+     "name": "CMPORDPS",
+     "aliases": []
+    },
+    {
+     "name": "VCMPEQPS",
+     "aliases": []
+    },
+    {
+     "name": "VCMPGEPD",
+     "aliases": []
+    },
+    {
+     "name": "PCLMULLQLQDQ",
+     "aliases": []
+    },
+    {
+     "name": "PCLMULHQHQDQ",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "netwide-assembler/nasm",
+     "path": "x86/insns.dat",
+     "why": "Lists predicate aliases as mnemonics"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.felixcloutier.com/x86/cmpps",
+     "path": "",
+     "why": "Pseudo-op tables for CMPPS and VCMPPS"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.felixcloutier.com/x86/pclmulqdq",
+     "path": "",
+     "why": "Pseudo-op table for PCLMULQDQ"
+    }
+   ]
+  },
+  {
+   "kind": "Undocumented, early-stepping and withdrawn instructions",
+   "why": "The current SDM index does not give entries to opcodes Intel left undocumented or dropped after early processors.",
+   "answers": [
+    {
+     "name": "SALC",
+     "aliases": [
+      "SETALC"
+     ]
+    },
+    {
+     "name": "LOADALL",
+     "aliases": [
+      "LOADALL286",
+      "LOADALL386"
+     ]
+    },
+    {
+     "name": "ICEBP",
+     "aliases": [
+      "INT1"
+     ]
+    },
+    {
+     "name": "UMOV",
+     "aliases": []
+    },
+    {
+     "name": "IBTS",
+     "aliases": []
+    },
+    {
+     "name": "XBTS",
+     "aliases": []
+    },
+    {
+     "name": "FFREEP",
+     "aliases": []
+    },
+    {
+     "name": "FSETPM",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_discontinued_x86_instructions",
+     "path": "",
+     "why": "Lists withdrawn instructions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/X86_instruction_listings",
+     "path": "",
+     "why": "Has an undocumented instructions section"
+    },
+    {
+     "kind": "github",
+     "ref": "netwide-assembler/nasm",
+     "path": "x86/insns.dat",
+     "why": "Retains obsolete and undocumented opcodes"
+    }
+   ]
+  },
+  {
+   "kind": "VIA/Centaur and Cyrix/Geode vendor instructions",
+   "why": "Smaller x86 vendors documented their extensions in their own datasheets, which an Intel-only index excludes.",
+   "answers": [
+    {
+     "name": "XSTORE",
+     "aliases": [
+      "XSTORERNG",
+      "XSTORE-RNG"
+     ]
+    },
+    {
+     "name": "XCRYPTECB",
+     "aliases": [
+      "XCRYPT-ECB"
+     ]
+    },
+    {
+     "name": "XCRYPTCBC",
+     "aliases": [
+      "XCRYPT-CBC"
+     ]
+    },
+    {
+     "name": "XSHA1",
+     "aliases": []
+    },
+    {
+     "name": "XSHA256",
+     "aliases": []
+    },
+    {
+     "name": "MONTMUL",
+     "aliases": []
+    },
+    {
+     "name": "PAVEB",
+     "aliases": []
+    },
+    {
+     "name": "PDISTIB",
+     "aliases": []
+    },
+    {
+     "name": "SVDC",
+     "aliases": []
+    },
+    {
+     "name": "RSDC",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "netwide-assembler/nasm",
+     "path": "x86/insns.dat",
+     "why": "Includes PadLock and Cyrix mnemonics"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/VIA_PadLock",
+     "path": "",
+     "why": "Covers the PadLock instructions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_discontinued_x86_instructions",
+     "path": "",
+     "why": "Covers discontinued vendor extensions"
+    }
+   ]
+  }
+ ]
+}

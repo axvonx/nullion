@@ -1,18 +1,66 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "/e/OS": [
    "/e/os",
    239
   ],
+  "10biForthOS": [
+   "10biforthos",
+   2
+  ],
+  "1BSD": [
+   "1bsd",
+   6
+  ],
+  "2.11BSD": [
+   "2.11bsd",
+   5
+  ],
+  "2.9BSD": [
+   "2.9bsd",
+   3
+  ],
+  "2BSD": [
+   "2bsd",
+   20
+  ],
+  "32V": [
+   "32v unix",
+   1
+  ],
+  "32V Unix": [
+   "32v unix",
+   1
+  ],
   "386BSD": [
    "386bsd",
    44
   ],
+  "3BSD": [
+   "3bsd",
+   27
+  ],
+  "4.2BSD": [
+   "4.2bsd",
+   13
+  ],
   "4.3BSD": [
    "4.3bsd",
    23
+  ],
+  "4.3BSD Reno": [
+   "4.3bsd-reno",
+   3
+  ],
+  "4.3BSD Tahoe": [
+   "4.3bsd-tahoe",
+   1
+  ],
+  "4BSD": [
+   "4bsd",
+   34
   ],
   "68K/OS": [
    "68k/os",
@@ -22,17 +70,37 @@
    "86-dos",
    26
   ],
+  "9ferno": [
+   "9ferno",
+   1
+  ],
   "9front": [
    "9front",
    104
+  ],
+  "9legacy": [
+   "9legacy",
+   4
   ],
   "A/UX": [
    "a/ux",
    852
   ],
+  "ACP/TPF": [
+   "acp/tpf",
+   1
+  ],
+  "ALMOS": [
+   "almos",
+   6
+  ],
   "ALT Linux": [
    "alt linux",
    1
+  ],
+  "AMBOSS": [
+   "amboss",
+   3
   ],
   "AMIBIOS": [
    "amibios",
@@ -74,6 +142,10 @@
    "ageless linux",
    12
   ],
+  "Agnix": [
+   "agnix",
+   1
+  ],
   "Akaros": [
    "akaros",
    1
@@ -109,6 +181,26 @@
   "AmigaOS": [
    "amigaos",
    122
+  ],
+  "AmigaOS 3.1": [
+   "amiga os 3.1",
+   3
+  ],
+  "AmigaOS 3.2": [
+   "amigaos 3.2",
+   4
+  ],
+  "AmigaOS 3.5": [
+   "amigaos 3.5",
+   1
+  ],
+  "AmigaOS 3.9": [
+   "amigaos 3.9",
+   2
+  ],
+  "AmigaOS 4.1": [
+   "amigaos 4.1",
+   3
   ],
   "Android 10": [
    "android 10",
@@ -250,6 +342,10 @@
    "domain/os",
    12
   ],
+  "Apollo Domain/OS": [
+   "domain/os",
+   12
+  ],
   "Apple DOS": [
    "apple dos",
    6
@@ -314,6 +410,10 @@
    "asahi linux",
    527
   ],
+  "Asterinas": [
+   "asterinas",
+   26
+  ],
   "AsteroidOS": [
    "asteroidos",
    19
@@ -333,6 +433,10 @@
   "Atari TOS": [
    "atari tos",
    6
+  ],
+  "Atari Unix": [
+   "atari unix",
+   2
   ],
   "AtheOS": [
    "atheos",
@@ -370,6 +474,10 @@
    "b-right/v",
    1
   ],
+  "BOS/VS": [
+   "bos/vs",
+   1
+  ],
   "BS2000": [
    "bs2000",
    1
@@ -377,6 +485,10 @@
   "BSD": [
    "4.4bsd",
    29
+  ],
+  "BSD Net/1": [
+   "bsd net/1",
+   2
   ],
   "BSD/OS": [
    "bsdi",
@@ -393,6 +505,10 @@
   "BackTrack": [
    "backtrack linux",
    3
+  ],
+  "Banan-OS": [
+   "banan-os",
+   2
   ],
   "Banyan VINES": [
    "banyan vines",
@@ -450,6 +566,10 @@
    "blendos",
    5
   ],
+  "BleskOS": [
+   "bleskos",
+   1
+  ],
   "Bliss OS": [
    "bliss os",
    2
@@ -474,9 +594,17 @@
    "tomsrtbt",
    7
   ],
+  "Bottlerocket OS": [
+   "bottlerocket os",
+   2
+  ],
   "BrazilFW": [
    "brazilfw",
    1
+  ],
+  "Bunnix": [
+   "bunnix",
+   3
   ],
   "BunsenLabs": [
    "bunsenlabs",
@@ -485,6 +613,14 @@
   "Burroughs MCP": [
    "unisys mcp",
    5
+  ],
+  "C64 OS": [
+   "c64 os",
+   6
+  ],
+  "CAPS-8": [
+   "caps-8",
+   1
   ],
   "CCDOS": [
    "ccdos",
@@ -513,6 +649,10 @@
   "CRUX": [
    "crux linux",
    2
+  ],
+  "CX/SX": [
+   "cx/sx",
+   1
   ],
   "CX/UX": [
    "cx/ux",
@@ -598,6 +738,10 @@
    "ios-xe",
    5
   ],
+  "Cisco IOS XR": [
+   "ios-xr",
+   8
+  ],
   "Classic Mac OS": [
    "classic mac os",
    123
@@ -609,6 +753,10 @@
   "ClearOS": [
    "clearos",
    2
+  ],
+  "ClickOS": [
+   "clickos",
+   1
   ],
   "Clockwork OS": [
    "clockwork os",
@@ -646,11 +794,23 @@
    "commodore dos",
    1
   ],
+  "Compaq DOS": [
+   "compaq dos",
+   5
+  ],
   "Compatible Time-Sharing System": [
    "compatible time-sharing system",
    3
   ],
+  "Comware": [
+   "comware",
+   1
+  ],
   "Concurrent CP/M": [
+   "concurrent cp/m",
+   7
+  ],
+  "Concurrent CP/M-80": [
    "concurrent cp/m",
    7
   ],
@@ -676,6 +836,10 @@
   ],
   "Contiki-NG": [
    "contiki-ng",
+   1
+  ],
+  "ConvexOS": [
+   "convexos",
    1
   ],
   "CopperheadOS": [
@@ -730,6 +894,10 @@
    "dg/ux",
    10
   ],
+  "DGOS": [
+   "dgos",
+   1
+  ],
   "DOS Plus": [
    "dos plus",
    3
@@ -738,9 +906,17 @@
    "dos/360",
    3
   ],
+  "DOS/ES": [
+   "dos/es",
+   1
+  ],
   "DOS/VS": [
    "dos/vs",
    4
+  ],
+  "DPCX": [
+   "dpcx",
+   1
   ],
   "DR-DOS": [
    "dr-dos",
@@ -758,9 +934,21 @@
    "dslinux",
    4
   ],
+  "DYNIX/ptx": [
+   "dynix/ptx",
+   2
+  ],
   "Damn Small Linux": [
    "damn small linux",
    26
+  ],
+  "DangerOS": [
+   "dangeros",
+   1
+  ],
+  "Darbat": [
+   "darbat",
+   1
   ],
   "Darik's Boot and Nuke": [
    "dban",
@@ -781,6 +969,14 @@
   "Data General RDOS": [
    "data general rdos",
    1
+  ],
+  "DawnOS": [
+   "dawnos",
+   1
+  ],
+  "Debian": [
+   "debian",
+   4195
   ],
   "Debian 12 \"bookworm\"": [
    "debian 12",
@@ -854,6 +1050,10 @@
    "deepin",
    22
   ],
+  "Dell UNIX": [
+   "dell unix",
+   2
+  ],
   "DemoLinux": [
    "demolinux",
    1
@@ -861,6 +1061,10 @@
   "Desinfec't": [
    "desinfec't",
    1
+  ],
+  "Desktop-VMS": [
+   "desktop-vms",
+   8
   ],
   "Deutsche Linux-Distribution": [
    "deutsche linux-distribution",
@@ -873,6 +1077,14 @@
   "DietPi": [
    "dietpi",
    25
+  ],
+  "DilOS": [
+   "dilos",
+   1
+  ],
+  "DiscoBSD": [
+   "discobsd",
+   2
   ],
   "DiskStation Manager": [
    "synology dsm",
@@ -893,6 +1105,10 @@
   "DragonFly BSD": [
    "dragonflybsd",
    46
+  ],
+  "DragonOS": [
+   "dragonos",
+   2
   ],
   "Dusk OS": [
    "duskos",
@@ -919,6 +1135,10 @@
    1
   ],
   "EXEC": [
+   "univac exec",
+   1
+  ],
+  "EXEC (UNIVAC)": [
    "univac exec",
    1
   ],
@@ -966,6 +1186,14 @@
    "exherbo",
    8
   ],
+  "Exokernel": [
+   "exokernel",
+   22
+  ],
+  "FRANK OS": [
+   "frank os",
+   2
+  ],
   "FREESCO": [
    "freesco",
    4
@@ -985,6 +1213,14 @@
   "Fedora Linux": [
    "fedora linux",
    91
+  ],
+  "Fiasco": [
+   "fiasco.oc",
+   1
+  ],
+  "Fiasco.OC": [
+   "fiasco.oc",
+   1
   ],
   "Finnix": [
    "finnix",
@@ -1018,9 +1254,17 @@
    "fox linux",
    2
   ],
+  "FrameOS": [
+   "frameos",
+   2
+  ],
   "Free60": [
    "free60",
    2
+  ],
+  "Free95": [
+   "free95",
+   8
   ],
   "FreeBSD": [
    "freebsd",
@@ -1066,6 +1310,10 @@
    "furybsd",
    2
   ],
+  "Fusion OS": [
+   "fusion os",
+   1
+  ],
   "Fuzix OS": [
    "fuzix",
    26
@@ -1109,6 +1357,14 @@
   "GNUinOS": [
    "gnuinos",
    1
+  ],
+  "GOS/VS": [
+   "gos/vs",
+   1
+  ],
+  "GRiD-OS": [
+   "gridos",
+   2
   ],
   "GalliumOS": [
    "galliumos",
@@ -1170,6 +1426,10 @@
    "grapheneos",
    2128
   ],
+  "GreenteaOS": [
+   "greenteaos",
+   1
+  ],
   "Grml": [
    "grml",
    12
@@ -1178,9 +1438,25 @@
    "mpe/ix",
    1
   ],
+  "HP-1000/RTE": [
+   "hp-1000/rte",
+   1
+  ],
+  "HP-RT": [
+   "hp-rt",
+   2
+  ],
   "HP-UX": [
    "hp-ux",
    175
+  ],
+  "HT-11": [
+   "ht-11",
+   1
+  ],
+  "HaLVM": [
+   "halvm",
+   1
   ],
   "Haiku": [
    "beos",
@@ -1244,6 +1520,10 @@
   ],
   "IBM 4690 OS": [
    "ibm 4690",
+   1
+  ],
+  "IBM 7040/7044 Operating System": [
+   "ibm 7044",
    1
   ],
   "IBM 7090/94 IBSYS": [
@@ -1342,8 +1622,28 @@
    "integrity rtos",
    4
   ],
+  "Interactive 386/ix": [
+   "386/ix",
+   1
+  ],
   "Interactive Unix": [
    "interactive unix",
+   2
+  ],
+  "Interdata 7/32 Unix": [
+   "interdata 7/32",
+   1
+  ],
+  "Interim OS": [
+   "interim os",
+   2
+  ],
+  "IodeOS": [
+   "iodeos",
+   18
+  ],
+  "JS-OS": [
+   "js-os",
    2
   ],
   "JX": [
@@ -1370,7 +1670,15 @@
    "joli os",
    1
   ],
+  "JonOS": [
+   "jonos",
+   1
+  ],
   "Junos": [
+   "junos",
+   24
+  ],
+  "Junos OS": [
    "junos",
    24
   ],
@@ -1442,9 +1750,21 @@
    "l4 microkernel",
    9
   ],
+  "L4-embedded": [
+   "l4-embedded",
+   2
+  ],
+  "L4Ka::Pistachio": [
+   "l4ka::pistachio",
+   1
+  ],
   "L4Linux": [
    "l4linux",
    5
+  ],
+  "L4Re": [
+   "l4re",
+   6
   ],
   "LAN Manager": [
    "lan manager",
@@ -1453,6 +1773,10 @@
   "LANtastic": [
    "lantastic",
    7
+  ],
+  "LING": [
+   "erlang on xen",
+   2
   ],
   "LNX-BBC": [
    "lnx-bbc",
@@ -1466,8 +1790,16 @@
    "lakka",
    2
   ],
+  "Lambda OS": [
+   "lambda os",
+   1
+  ],
   "LastOSLinux": [
    "lastos",
+   1
+  ],
+  "LemonOS": [
+   "lemonos",
    1
   ],
   "LiMux": [
@@ -1538,6 +1870,10 @@
    "ps2 linux",
    12
   ],
+  "Linux on IBM Z": [
+   "linux on z",
+   4
+  ],
   "LinuxFX": [
    "linuxfx",
    1
@@ -1550,6 +1886,10 @@
    "linvo",
    1
   ],
+  "LionsOS": [
+   "lionsos",
+   11
+  ],
   "Lisa Office System": [
    "lisa os",
    11
@@ -1557,6 +1897,10 @@
   "LiteOS": [
    "liteos",
    3
+  ],
+  "Little Kernel": [
+   "little kernel",
+   6
   ],
   "LuneOS": [
    "luneos",
@@ -1566,9 +1910,17 @@
    "lycoris desktop/lx",
    1
   ],
+  "Lycoris Desktop": [
+   "lycoris desktop",
+   1
+  ],
   "LynxOS": [
    "lynxos",
    2
+  ],
+  "MAI Basic Four": [
+   "mai basic four",
+   1
   ],
   "MCC Interim Linux": [
    "mcc interim",
@@ -1596,6 +1948,14 @@
   ],
   "MMURTL": [
    "mmurtl",
+   1
+  ],
+  "MOSIX": [
+   "mosix",
+   7
+  ],
+  "MP-RAS": [
+   "mpras",
    1
   ],
   "MP/M": [
@@ -1630,6 +1990,14 @@
    "msx-dos",
    5
   ],
+  "MULTI-8": [
+   "multi-8",
+   1
+  ],
+  "MUTOS": [
+   "mutos",
+   1
+  ],
   "MVS": [
    "ibm mvs",
    3
@@ -1645,6 +2013,10 @@
   "MX Linux": [
    "mx linux",
    49
+  ],
+  "MZOS": [
+   "mzos",
+   1
   ],
   "MaRTE OS": [
    "marte os",
@@ -1726,13 +2098,33 @@
    "magic linux",
    2
   ],
+  "Managarm": [
+   "managarm",
+   3
+  ],
   "Mandriva Linux": [
    "mandriva",
    30
   ],
+  "Manjaro": [
+   "manjaro",
+   208
+  ],
+  "Mbed OS": [
+   "mbed os",
+   2
+  ],
+  "Medos-2": [
+   "medos-2",
+   2
+  ],
   "MeeGo": [
    "meego",
    108
+  ],
+  "Menix": [
+   "menix",
+   1
   ],
   "MenuetOS": [
    "menuetos",
@@ -1749,6 +2141,22 @@
   "Michigan Terminal System": [
    "michigan terminal system",
    3
+  ],
+  "Micrium OS": [
+   "micrium",
+   1
+  ],
+  "MicroPythonOS": [
+   "micropythonos",
+   8
+  ],
+  "MicroVMS": [
+   "microvms",
+   311
+  ],
+  "Micronix": [
+   "micronix",
+   1
   ],
   "Microsoft Forefront": [
    "microsoft forefront",
@@ -1770,6 +2178,10 @@
    "milax",
    1
   ],
+  "MiniDOS": [
+   "minidos",
+   1
+  ],
   "Minimal Linux Live": [
    "minimal linux live",
    2
@@ -1777,6 +2189,10 @@
   "Minix": [
    "minix",
    211
+  ],
+  "Minix-vmd": [
+   "minix-vmd",
+   1
   ],
   "Miosix": [
    "miosix",
@@ -1814,6 +2230,10 @@
    "monkeylinux",
    1
   ],
+  "MontaVista Linux": [
+   "montavista",
+   3
+  ],
   "MorphOS": [
    "morphos",
    25
@@ -1830,6 +2250,10 @@
    "mulinux",
    4
   ],
+  "MuditaOS": [
+   "muditaos",
+   2
+  ],
   "Multi-tasking MS-DOS 4.0": [
    "multitasking ms-dos 4.0",
    1
@@ -1845,6 +2269,10 @@
   "Multiuser DOS": [
    "multiuser dos",
    4
+  ],
+  "Munal-OS": [
+   "munal-os",
+   5
   ],
   "Murena": [
    "murena",
@@ -1938,9 +2366,17 @@
    "nintendo switch system software",
    1
   ],
+  "NitrOS-9": [
+   "nitros-9",
+   1
+  ],
   "Nitrux": [
    "nitrux",
    3
+  ],
+  "NixBSD": [
+   "nixbsd",
+   10
   ],
   "NixOS": [
    "nixos",
@@ -2002,9 +2438,17 @@
    "nyarch",
    1
   ],
+  "OKL4": [
+   "okl4",
+   6
+  ],
   "ONTAP": [
    "ontap",
    7
+  ],
+  "OP-TEE": [
+   "op-tee",
+   17
   ],
   "OPENSTEP": [
    "openstep",
@@ -2013,6 +2457,10 @@
   "OPNsense": [
    "opnsense",
    263
+  ],
+  "OPUS5": [
+   "opus5",
+   70
   ],
   "OS 2200": [
    "os 2200",
@@ -2070,6 +2518,18 @@
    "os/400",
    31
   ],
+  "OS/K": [
+   "os/k",
+   3
+  ],
+  "OS/M": [
+   "os/m",
+   3
+  ],
+  "OS/MVT": [
+   "os/mvt",
+   2
+  ],
   "OS/VS": [
    "os/vs",
    33
@@ -2082,6 +2542,10 @@
    "os/vs2",
    2
   ],
+  "OS/Z": [
+   "os/z",
+   4
+  ],
   "OS4000": [
    "os4000",
    1
@@ -2089,6 +2553,10 @@
   "OSF/1": [
    "tru64",
    32
+  ],
+  "OSF/MK": [
+   "osf/mk",
+   2
   ],
   "OSMC": [
    "osmc",
@@ -2104,6 +2572,18 @@
   ],
   "OcNOS": [
    "ocnos",
+   1
+  ],
+  "Omarchy": [
+   "omarchy",
+   1025
+  ],
+  "OmniOS": [
+   "omnios",
+   14
+  ],
+  "On Time RTOS-32": [
+   "rtos-32",
    1
   ],
   "OpenBSD": [
@@ -2153,6 +2633,10 @@
   "OpenMediaVault": [
    "openmediavault",
    22
+  ],
+  "OpenRTOS": [
+   "openrtos",
+   1
   ],
   "OpenSolaris": [
    "opensolaris",
@@ -2210,6 +2694,10 @@
    "pclinuxos",
    5
   ],
+  "PDP-7 Unix": [
+   "pdp-7 unix",
+   2
+  ],
   "PEN/GEOS": [
    "pen/geos",
    1
@@ -2245,6 +2733,14 @@
   "Parsix": [
    "parsix",
    2
+  ],
+  "PatchworkOS": [
+   "patchworkos",
+   3
+  ],
+  "PebbleOS": [
+   "pebbleos",
+   54
   ],
   "PenPoint OS": [
    "penpoint os",
@@ -2302,9 +2798,21 @@
    "psp firmware",
    6
   ],
+  "Playbit": [
+   "playbit",
+   6
+  ],
+  "PlusOS": [
+   "plusos",
+   1
+  ],
   "Pocket Linux": [
    "pocket linux",
    8
+  ],
+  "Pocket OS": [
+   "pocket os",
+   3
   ],
   "Pocket PC": [
    "pocket pc",
@@ -2321,6 +2829,10 @@
   "Porteus": [
    "porteus",
    7
+  ],
+  "PotatOS": [
+   "potatos",
+   43
   ],
   "Proxmox Backup Server": [
    "proxmox backup server",
@@ -2350,6 +2862,14 @@
    "q4os",
    13
   ],
+  "QSEE": [
+   "qsee",
+   2
+  ],
+  "QUNIX": [
+   "qunix",
+   1
+  ],
   "Qt Extended": [
    "qtopia",
    1
@@ -2370,6 +2890,10 @@
    "r9 plan 9",
    1
   ],
+  "RCA TSOS": [
+   "rca tsos",
+   1
+  ],
   "REAL/32": [
    "real/32",
    3
@@ -2385,6 +2909,14 @@
   "RISC OS": [
    "risc os",
    76
+  ],
+  "RISC OS 2": [
+   "risc os 2",
+   5
+  ],
+  "RISC OS 3": [
+   "risc os 3",
+   2
   ],
   "RISC iX": [
    "risc ix",
@@ -2414,6 +2946,10 @@
    "rsx-11",
    17
   ],
+  "RSX-11M": [
+   "rsx-11m",
+   9
+  ],
   "RT-11": [
    "rt-11",
    14
@@ -2426,8 +2962,16 @@
    "rtems",
    46
   ],
+  "RTLinux": [
+   "rtlinux",
+   8
+  ],
   "RTXC Quadros": [
    "rtxc",
+   1
+  ],
+  "RX/V": [
+   "rx/v",
    1
   ],
   "RancherOS": [
@@ -2490,9 +3034,25 @@
    "unix v7",
    12
   ],
+  "RetrOS-32": [
+   "retros-32",
+   3
+  ],
+  "Retro Rocket": [
+   "retrorocket",
+   1
+  ],
+  "RetroBSD": [
+   "retrobsd",
+   3
+  ],
   "RetroPie": [
    "retropie",
    12
+  ],
+  "RezOS": [
+   "rezos",
+   1
   ],
   "Robigalia": [
    "robigalia",
@@ -2514,9 +3074,29 @@
    "routeros",
    54
   ],
+  "Rump kernel": [
+   "rump kernel",
+   18
+  ],
+  "Rumprun": [
+   "rumprun",
+   1
+  ],
+  "Runtime.js": [
+   "runtime.js",
+   5
+  ],
   "Russian Fedora Remix": [
    "fedora",
    2232
+  ],
+  "RustOS": [
+   "rustos",
+   1
+  ],
+  "Rustboot": [
+   "rustboot",
+   2
   ],
   "S60": [
    "symbian s60",
@@ -2532,6 +3112,18 @@
   ],
   "SMSQ/E": [
    "smsq/e",
+   1
+  ],
+  "SPP-UX": [
+   "spp-ux",
+   1
+  ],
+  "SRT8": [
+   "srt8",
+   2
+  ],
+  "ST-DOS": [
+   "st-dos",
    1
   ],
   "SUPER-UX": [
@@ -2550,6 +3142,10 @@
    "sles",
    30
   ],
+  "SYSMIC": [
+   "twinserver",
+   1
+  ],
   "Sabayon Linux": [
    "sabayon",
    2
@@ -2558,6 +3154,10 @@
    "sailfish os",
    103
   ],
+  "SanOS": [
+   "sanos",
+   1
+  ],
   "Scientific Linux": [
    "scientific linux",
    12
@@ -2565,6 +3165,10 @@
   "ScreenOS": [
    "screenos",
    1
+  ],
+  "Sculpt OS": [
+   "sculpt os",
+   10
   ],
   "SeaBIOS": [
    "seabios",
@@ -2581,6 +3185,14 @@
   "Series 40": [
    "series 40",
    8
+  ],
+  "Serpent OS": [
+   "serpentos",
+   5
+  ],
+  "Share/7": [
+   "share/7",
+   1
   ],
   "ShredOS": [
    "shredos",
@@ -2621,6 +3233,10 @@
   "SmoothWall": [
    "smoothwall",
    4
+  ],
+  "Snowdrop OS": [
+   "snowdrop os",
+   3
   ],
   "Snowlinux": [
    "snowlinux",
@@ -2674,6 +3290,14 @@
    "sprite os",
    2
   ],
+  "SqueakNOS": [
+   "squeaknos",
+   1
+  ],
+  "StardustOS": [
+   "stardustos",
+   1
+  ],
   "StartOS": [
    "startos",
    2
@@ -2690,6 +3314,10 @@
    "stratus vos",
    8
   ],
+  "StreamOS": [
+   "streamos",
+   1
+  ],
   "Suicide Linux": [
    "suicide linux",
    7
@@ -2698,6 +3326,10 @@
    "sunos",
    206
   ],
+  "SvarDOS": [
+   "svardos",
+   14
+  ],
   "SymbOS": [
    "symbos",
    9
@@ -2705,6 +3337,10 @@
   "Symbian": [
    "symbian",
    218
+  ],
+  "Synthesis": [
+   "synthesis kernel",
+   2
   ],
   "SysLinuxOS": [
    "syslinuxos",
@@ -2742,8 +3378,20 @@
    "the multiprogramming system",
    1
   ],
+  "TI System V": [
+   "ti system v",
+   1
+  ],
+  "TI-RTOS Kernel": [
+   "sys/bios",
+   1
+  ],
   "TI‐RTOS": [
    "sys/bios",
+   1
+  ],
+  "TMach": [
+   "tmach",
    1
   ],
   "TOPS-10": [
@@ -2762,6 +3410,10 @@
    "trsdos",
    3
   ],
+  "TSS": [
+   "tss/8",
+   1
+  ],
   "TSS-8": [
    "tss/8",
    1
@@ -2776,6 +3428,10 @@
   ],
   "TSX-32": [
    "tsx-32",
+   1
+  ],
+  "TUD:OS": [
+   "tud:os",
    1
   ],
   "TWRP": [
@@ -2801,6 +3457,10 @@
   "TiMOS": [
    "timos",
    2
+  ],
+  "Tilck": [
+   "tilck",
+   8
   ],
   "Tinix": [
    "tinix",
@@ -2846,6 +3506,14 @@
    "transaction processing facility",
    4
   ],
+  "Tribblix": [
+   "tribblix",
+   18
+  ],
+  "Trinix": [
+   "trinix",
+   1
+  ],
   "Trinux": [
    "trinux",
    1
@@ -2873,6 +3541,10 @@
   "Trustix": [
    "trustix",
    2
+  ],
+  "Trusty": [
+   "trusty os",
+   4
   ],
   "TurboDOS": [
    "turbodos",
@@ -2909,6 +3581,10 @@
   "UNIX System V": [
    "sysv",
    162
+  ],
+  "UNIX/TS": [
+   "unix/ts",
+   1
   ],
   "UOS": [
    "unified operating system",
@@ -2994,6 +3670,14 @@
    "ubuntu for android",
    2
   ],
+  "Uinxed-Kernel": [
+   "uinxed-kernel",
+   1
+  ],
+  "Ultibo Core": [
+   "ultibo",
+   3
+  ],
   "Ultramarine Linux": [
    "ultramarine linux",
    6
@@ -3005,6 +3689,10 @@
   "UniFLEX": [
    "uniflex",
    1
+  ],
+  "Unikraft": [
+   "unikraft",
+   46
   ],
   "Unity Linux": [
    "unity linux",
@@ -3022,8 +3710,24 @@
    "unixware",
    13
   ],
+  "Unraid": [
+   "unraid",
+   153
+  ],
   "Unununium": [
    "unununium",
+   1
+  ],
+  "Urbit": [
+   "urbit",
+   71
+  ],
+  "V/386": [
+   "v/386",
+   1
+  ],
+  "V2_OS": [
+   "v2_os",
    1
   ],
   "VAX VMM": [
@@ -3033,6 +3737,10 @@
   "VAXELN": [
    "vaxeln",
    2
+  ],
+  "VEKOS": [
+   "vekos",
+   3
   ],
   "VIDAA": [
    "vidaa",
@@ -3046,9 +3754,29 @@
    "vm/386",
    2
   ],
+  "VM/ESA": [
+   "vm/esa",
+   3
+  ],
+  "VM/IS": [
+   "vm/is",
+   486
+  ],
+  "VM/SP": [
+   "vm/sp",
+   1
+  ],
+  "VMS/As": [
+   "vms/as",
+   96
+  ],
   "VMware ESXi": [
    "esxi",
    77
+  ],
+  "VOS": [
+   "stratus vos",
+   8
   ],
   "VPS/VM": [
    "vps/vm",
@@ -3090,6 +3818,10 @@
    "vibeos",
    26
   ],
+  "Vinix": [
+   "vinix",
+   10
+  ],
   "Visopsys": [
    "visopsys",
    15
@@ -3117,6 +3849,10 @@
   "WHAX": [
    "whoppix",
    2
+  ],
+  "Wanix": [
+   "wanix",
+   5
   ],
   "WarpOS": [
    "warpos",
@@ -3286,6 +4022,14 @@
    "windows mobile 2003",
    1
   ],
+  "Windows Mobile 5": [
+   "windows mobile 5",
+   3
+  ],
+  "Windows Mobile 6": [
+   "windows mobile 6",
+   16
+  ],
   "Windows Mobile 6.0": [
    "windows mobile 6",
    16
@@ -3442,6 +4186,14 @@
    "windows 10 mobile",
    11
   ],
+  "WingOS": [
+   "wingos",
+   1
+  ],
+  "Winix": [
+   "winix",
+   11
+  ],
   "Winux": [
    "wubuntu",
    5
@@ -3453,6 +4205,10 @@
   "XCP-ng": [
    "xcp-ng",
    41
+  ],
+  "XEOS": [
+   "xeos",
+   1
   ],
   "XOS": [
    "xerox operating system",
@@ -3489,6 +4245,10 @@
   "Xebian": [
    "xebian",
    1
+  ],
+  "XenevaOS": [
+   "xenevaos",
+   10
   ],
   "Xenix": [
    "xenix",
@@ -3530,6 +4290,10 @@
    "yurix",
    1
   ],
+  "ZealOS": [
+   "zealos",
+   5
+  ],
   "Zentyal": [
    "zentyal",
    1
@@ -3537,6 +4301,10 @@
   "Zephyr": [
    "zephyr rtos",
    34
+  ],
+  "ZeppOS": [
+   "zepp os",
+   2
   ],
   "Zeta": [
    "yellowtab zeta",
@@ -3553,6 +4321,10 @@
   "Zorin OS": [
    "zorin",
    172
+  ],
+  "ZygOS": [
+   "zygos",
+   2
   ],
   "antiX": [
    "antix",
@@ -3578,6 +4350,10 @@
    "bridgeos",
    2
   ],
+  "colorForth": [
+   "colorforth",
+   36
+  ],
   "crDroid": [
    "crdroid",
    11
@@ -3586,6 +4362,10 @@
    "ecomstation",
    3
   ],
+  "eggos": [
+   "eggos",
+   1
+  ],
   "ekkoBSD": [
    "ekkobsd",
    1
@@ -3593,6 +4373,10 @@
   "elementary OS": [
    "elementary os",
    43
+  ],
+  "embOS": [
+   "embos",
+   1
   ],
   "emteria.OS": [
    "emteria",
@@ -3670,9 +4454,17 @@
    "illumos",
    185
   ],
+  "intermezzOS": [
+   "intermezzos",
+   1
+  ],
   "leJOS": [
    "lejos",
    6
+  ],
+  "lytlnyblOS": [
+   "lytlnyblos",
+   1
   ],
   "m0n0wall": [
    "m0n0wall",
@@ -3730,8 +4522,16 @@
    "machine language monitor",
    3
   ],
+  "mattOS": [
+   "mattos",
+   1
+  ],
   "nUbuntu": [
    "nubuntu",
+   1
+  ],
+  "nsys kernel": [
+   "nsys kernel",
    1
   ],
   "openKylin": [
@@ -3762,6 +4562,10 @@
    "pfsense",
    193
   ],
+  "plain-OS": [
+   "plain-os",
+   2
+  ],
   "rPath": [
    "rpath",
    35
@@ -3769,6 +4573,10 @@
   "ravynOS": [
    "ravynos",
    22
+  ],
+  "rou2exOS": [
+   "rou2exos",
+   4
   ],
   "seL4": [
    "sel4",
@@ -3886,13 +4694,29 @@
    "z/vm",
    13
   ],
+  "µC/OS": [
+   "µc/os",
+   2
+  ],
   "ΜnOS": [
    "munos",
+   1
+  ],
+  "μC/OS-II": [
+   "μc/os-ii",
+   1
+  ],
+  "μC/OS-III": [
+   "ucos-iii",
    1
   ],
   "μClinux": [
    "uclinux",
    22
+  ],
+  "μITRON": [
+   "uitron",
+   3
   ]
  },
  "since": "2024-12-01"

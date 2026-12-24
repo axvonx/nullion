@@ -1,0 +1,21 @@
+--- opus call, 43s, exit 0, prompt 10521 chars, stdout 8964 chars
+, "aliases": ["2V2PL", "two-version 2PL"]},
+{"name": "Multiversion timestamp ordering", "aliases": ["MVTO", "Reed's multiversion timestamping"]},
+{"name": "Multiversion optimistic concurrency control", "aliases": ["MVOCC", "MV-OCC", "multiversion OCC"]}
+], "sources": [
+{"kind": "url", "ref": "http://www.vldb.org/pvldb/vol10/p781-Wu.pdf", "path": "", "why": "empirical evaluation enumerating MVCC protocols"},
+{"kind": "github", "ref": "thawk105/ccbench", "path": "", "why": "directories include SI and ERMIA variants"}
+]},
+{"kind": "Real-time database protocols", "why": "The sources are general-purpose engines and general categories, so deadline- and priority-aware protocols from the real-time literature are absent.", "answers": [
+{"name": "2PL-HP", "aliases": ["two-phase locking high priority", "2PL high priority", "High Priority 2PL"]},
+{"name": "WAIT-50", "aliases": ["OPT-WAIT-50", "Wait 50"]},
+{"name": "OPT-SACRIFICE", "aliases": ["optimistic sacrifice"]},
+{"name": "OPT-WAIT", "aliases": ["optimistic wait"]},
+{"name": "Speculative concurrency control", "aliases": ["SCC"]},
+{"name": "Read/write priority ceiling protocol", "aliases": ["RWPCP", "read-write priority ceiling protocol"]}
+], "sources": [
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Real-time_database", "path": "", "why": "overview article on real-time transaction handling"},
+{"kind": "wiki", "ref": "Category:Real-time computing", "path": "", "why": "neighbouring category for priority-based protocols"}
+]}
+]}
+stderr: usage: 7299 in, 5697 out

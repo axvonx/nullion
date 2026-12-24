@@ -186,3 +186,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/elliptic-curve.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 02:05 UTC (Sonnet; its 2 unsure to Opus, which answered 2; precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BLS12-383 (No source; I know BLS12-381 and BLS12-377, not a standard BLS12-383. Unsure it exists.); wapip192v1 (No source; I know the Chinese WAPI curve as a 192-bit curve but not this name, so I can't confirm it exists.))
+
+- Accepted into their suggested tiers as (auto), no source names them (35): BLS12-446, BLS12-461, BLS24-479, BN-P638, EcGFp5, FP256BN, FP512BN, Fp254BNb, GLS254, Oakley-EC2N-3, Oakley-EC2N-4, brainpoolP160t1, brainpoolP192t1, brainpoolP224t1, brainpoolP320t1, do255e, do255s, id-GostR3410-2001-CryptoPro-B-ParamSet, id-GostR3410-2001-CryptoPro-C-ParamSet, id-tc26-gost-3410-2012-512-paramSetA, id-tc26-gost-3410-2012-512-paramSetB, id-tc26-gost-3410-2012-512-paramSetC, jq255e, jq255s, NUMSP256D1, NUMSP256T1, NUMSP384D1, NUMSP384T1, NUMSP512D1, NUMSP512T1, wap-wsg-idm-ecid-wtls1, wap-wsg-idm-ecid-wtls12, wap-wsg-idm-ecid-wtls7, wap-wsg-idm-ecid-wtls8, wap-wsg-idm-ecid-wtls9.
+- Folded into an existing answer as an alias (1): BN(2,254) -> BN254.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/elliptic-curve.md: 3.
+- Left for you in the Inbox: 3 (3 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

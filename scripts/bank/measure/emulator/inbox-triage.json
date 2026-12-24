@@ -1,4 +1,142 @@
 {
+ "1964": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "1964 is a known N64 emulator with a Wikipedia article."
+  }
+ ],
+ "6502Em": [
+  {
+   "first_why": "Obscure; no evidence of an article or distro package.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Obscure list entry: no article, not packaged."
+  }
+ ],
+ "65Host": [
+  {
+   "first_why": "Obscure; no evidence of an article or distro package.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Obscure list entry: no article, not packaged."
+  }
+ ],
+ "A310Emu": [
+  {
+   "first_why": "Obscure Archimedes emulator; notability unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Obscure Archimedes emulator: no article, not packaged."
+  }
+ ],
+ "A8E": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Atari 8-bit emulator packaged in openSUSE per Repology."
+  }
+ ],
+ "ACE": [
+  {
+   "first_why": "Jupiter Ace emulator; notability unconfirmed, name ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Obscure Jupiter Ace emulator, generic name, no article or package."
+  }
+ ],
+ "ATM Turbo": [
+  {
+   "first_why": "Emulator of the ATM clone; unclear it has its own article.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "ATM Turbo is a ZX Spectrum clone computer, not an emulator."
+  }
+ ],
+ "Acorn-Pattenden": [
+  {
+   "first_why": "Obscure; notability unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Obscure BBC emulator: no article, not packaged."
+  }
+ ],
+ "Aeon": [
+  {
+   "first_why": "Ambiguous name; emulator notability unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Article is a namesake; emulator has no article or package."
+  }
+ ],
+ "AetherSX2": [
+  {
+   "first_why": "Discontinued Android PS2 emulator; no evidence of article or distribution packaging.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Widely covered Android PS2 emulator; a Wikipedia article likely exists."
+  }
+ ],
+ "AlphaVM": [
+  {
+   "first_why": "Alpha emulator; notability and packaging unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Commercial Alpha emulator: no article, not packaged."
+  }
+ ],
+ "AmeDS": [
+  {
+   "first_why": "Obscure; notability unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Obscure list entry: no article, not packaged."
+  }
+ ],
  "Amiberry": [
   {
    "outcome": "accepted",
@@ -8,6 +146,123 @@
    "why": "Amiga emulator (UAE fork), packaged by distributions."
   }
  ],
+ "Anex86": [
+  {
+   "first_why": "Real PC-98 emulator; article or packaging unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Real PC-98 emulator; no article or distribution package confirmed."
+  }
+ ],
+ "AppleIIGo": [
+  {
+   "first_why": "Apple II emulator; notability unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Obscure Apple II applet: no article, not packaged."
+  }
+ ],
+ "Appler": [
+  {
+   "first_why": "Wikipedia article may be a namesake; notability unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Article is a surname page; emulator lacks article and package."
+  }
+ ],
+ "ArchiEmu": [
+  {
+   "first_why": "Obscure Archimedes emulator; notability unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Obscure Archimedes emulator: no article, not packaged."
+  }
+ ],
+ "Archie": [
+  {
+   "first_why": "Archimedes emulator; article likely a namesake.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Article is a given-name page; emulator lacks article and package."
+  }
+ ],
+ "AtariXLBox": [
+  {
+   "first_why": "Obscure; notability unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Obscure list entry: no article, not packaged."
+  }
+ ],
+ "Atomulator": [
+  {
+   "first_why": "Acorn Atom emulator; notability unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Obscure Acorn Atom emulator: no article, not packaged."
+  }
+ ],
+ "Avanti": [
+  {
+   "first_why": "Ambiguous name; notability unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Disambiguation page is a namesake; emulator lacks article and package."
+  }
+ ],
+ "Azahar": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "3DS emulator packaged in Repology (liguros, t2)."
+  }
+ ],
+ "Azimuth": [
+  {
+   "first_why": "Ambiguous name; notability unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Article is about the angle; emulator lacks article and package."
+  }
+ ],
  "BASin": [
   {
    "outcome": "accepted",
@@ -15,6 +270,126 @@
    "verdict": "accept",
    "when": "2026-12-18 01:40 UTC",
    "why": "BASin is a ZX Spectrum emulator, listed on Wikipedia."
+  }
+ ],
+ "BeebInC": [
+  {
+   "first_why": "BBC Micro emulator; notability unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "BBC Micro emulator on Wikipedia's computer system emulator list."
+  }
+ ],
+ "BeebIt": [
+  {
+   "first_why": "BBC Micro emulator; notability unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "RISC OS BBC Micro emulator on Wikipedia's emulator list."
+  }
+ ],
+ "BeebItJ": [
+  {
+   "first_why": "Java BBC Micro emulator; notability unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Java BBC Micro emulator on Wikipedia's emulator list."
+  }
+ ],
+ "Beebdroid": [
+  {
+   "first_why": "Android BBC Micro emulator; article may be a namesake.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Has its own Wikipedia article in the Android emulation software category."
+  }
+ ],
+ "C64 MiSTer": [
+  {
+   "first_why": "FPGA core rather than software emulator; scope unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "An FPGA core for the MiSTer platform, not a standalone emulator program."
+  }
+ ],
+ "C64S": [
+  {
+   "first_why": "C64 emulator; notability unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Early, well-known DOS Commodore 64 emulator."
+  }
+ ],
+ "CPCBox": [
+  {
+   "first_why": "Amstrad CPC emulator; notability unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Amstrad CPC emulator on Wikipedia's emulator list."
+  }
+ ],
+ "CPCDroid": [
+  {
+   "first_why": "Android CPC emulator; notability unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Android Amstrad CPC emulator on Wikipedia's emulator list."
+  }
+ ],
+ "Callus": [
+  {
+   "first_why": "Obscure; unclear it exists or meets the notability scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Bloodlust CPS1 emulator; the found article is a namesake; notability unverified."
+  }
+ ],
+ "Catakig": [
+  {
+   "first_why": "Acorn Archimedes emulator; notability unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Mac OS X Apple II emulator on Wikipedia's emulator list."
   }
  ],
  "Ceibo emulator": [
@@ -31,6 +406,61 @@
    "verdict": "accept",
    "when": "2026-12-22 05:24 UTC",
    "why": "Has Wikipedia article; Ceibo in-circuit emulator for microcontrollers, hardware emulator."
+  },
+  {
+   "outcome": "left: the precision guard flagged it (Wikipedia article exists, but Ceibo is a company making in-circuit emulators (microcontroller development tools), and the article covers that product line. It is not a hardware/console emulator in the game sense, so it is a namesake and out of scope.)",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Ceibo emulator (Wikipedia article exists, but Ceibo is a company making in-circuit emulators (microcontroller development tools), and the article covers that product line. It is not a hardware/console emulator in the game sense, so it is a namesake and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:06 UTC",
+   "why": "Ceibo emulator has a Wikipedia article; in-circuit emulators for microcontrollers, hardware emulator."
+  },
+  {
+   "first_why": "Wikipedia article is on a microcontroller in-circuit emulator; fit with scope unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "In-circuit emulator, a hardware debugging device, not a system emulator."
+  }
+ ],
+ "Chankast": [
+  {
+   "first_why": "Obscure Dreamcast emulator; notability unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Real Dreamcast emulator; article or packaging unconfirmed."
+  }
+ ],
+ "Charon-AXP/SMA": [
+  {
+   "first_why": "Stromasys Charon product; may be a variant of another entry.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "CHARON",
+   "outcome": "aliased to Charon",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "One product variant of the Stromasys CHARON emulator family."
+  }
+ ],
+ "Charon-SSP/E450": [
+  {
+   "first_why": "Stromasys Charon product; may be a variant of another entry.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "CHARON",
+   "outcome": "aliased to Charon",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "One product variant of the Stromasys CHARON emulator family."
   }
  ],
  "Charon-SSP/SS20": [
@@ -45,6 +475,18 @@
    "why": "Stromasys commercial SPARCstation hardware emulator, a notable real product"
   }
  ],
+ "Citron": [
+  {
+   "first_why": "Yuzu fork; no evidence of article or packaging.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Yuzu fork; the found article is a namesake fruit; notability unverified."
+  }
+ ],
  "ColEm": [
   {
    "outcome": "accepted",
@@ -52,6 +494,54 @@
    "verdict": "accept",
    "when": "2026-12-22 05:24 UTC",
    "why": "ColecoVision emulator, packaged on os4depot; real emulator."
+  }
+ ],
+ "Consolatoric": [
+  {
+   "first_why": "Obscure; notability unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Named emulator on Wikipedia's computer system emulator list."
+  }
+ ],
+ "ContrAlto": [
+  {
+   "first_why": "Xerox Alto emulator; notability unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Real Xerox Alto emulator; no article or package confirmed."
+  }
+ ],
+ "CrocoDS": [
+  {
+   "first_why": "CPC emulator for DS; notability unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Amstrad CPC emulator for the Nintendo DS."
+  }
+ ],
+ "DCMOTO": [
+  {
+   "first_why": "Thomson emulator; notability unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Daniel Coulom's Thomson MO/TO computer emulator."
   }
  ],
  "DOSBox Staging": [
@@ -62,6 +552,39 @@
    "verdict": "alias",
    "when": "2026-12-22 05:24 UTC",
    "why": "Fork of DOSBox; packaged, but a variant of DOSBox."
+  }
+ ],
+ "DPS8M": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Packaged in pkgsrc and listed on Wikipedia's emulator list."
+  }
+ ],
+ "DS85": [
+  {
+   "first_why": "Obscure; notability unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Named emulator on Wikipedia's computer system emulator list."
+  }
+ ],
+ "DSoric": [
+  {
+   "first_why": "Oric emulator for DS; notability unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Oric emulator for the Nintendo DS."
   }
  ],
  "Daphne": [
@@ -94,6 +617,168 @@
    "why": "Demul is a Dreamcast/Naomi emulator with Wikipedia coverage."
   }
  ],
+ "Desktop Cyber": [
+  {
+   "first_why": "CDC Cyber emulator; notability unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Emulator of CDC Cyber mainframes."
+  }
+ ],
+ "DingusPPC": [
+  {
+   "first_why": "PowerPC Mac emulator; notability unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Real PowerPC Mac emulator; notability unconfirmed."
+  }
+ ],
+ "Dioscuri": [
+  {
+   "first_why": "Java x86 emulator; article may be a namesake.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Java x86 emulator from the Dutch National Archive; the Wikipedia lookup was a namesake."
+  }
+ ],
+ "DraStic": [
+  {
+   "first_why": "Commercial Android DS emulator; notability unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Real commercial DS emulator; article or packaging unconfirmed."
+  }
+ ],
+ "EM400": [
+  {
+   "first_why": "MERA-400 emulator; notability unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Emulator of the MERA-400 minicomputer."
+  }
+ ],
+ "EP32": [
+  {
+   "first_why": "Obscure; notability unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Enterprise 64/128 emulator on Wikipedia's emulator list."
+  }
+ ],
+ "EX68": [
+  {
+   "first_why": "Obscure; notability unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Sharp X68000 emulator on Wikipedia's emulator list."
+  }
+ ],
+ "Enterprise 64/128": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "A computer system, not an emulator name."
+  }
+ ],
+ "EstyJs": [
+  {
+   "first_why": "Obscure JS ZX81 emulator; no article or distro packaging confirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "JavaScript emulator on Wikipedia's emulator list."
+  }
+ ],
+ "Euphoric": [
+  {
+   "first_why": "Oric emulator; notability and packaging unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Classic Oric emulator; the Wikipedia lookup was a namesake."
+  }
+ ],
+ "FC64": [
+  {
+   "first_why": "C64 emulator; notability unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Commodore 64 emulator on Wikipedia's emulator list."
+  }
+ ],
+ "Falcon": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Likely a system heading (Atari Falcon), not an emulator name."
+  }
+ ],
+ "Final Burn Alpha": [
+  {
+   "first_why": "Predecessor of FinalBurn Neo; separate project or alias is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Distinct predecessor project of FinalBurn Neo, covered on Wikipedia."
+  }
+ ],
+ "Firebird Emu": [
+  {
+   "first_why": "TI-Nspire emulator; notability unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Known TI-Nspire calculator emulator, packaged on Flathub."
+  }
+ ],
  "Flex-ES": [
   {
    "outcome": "accepted",
@@ -103,6 +788,73 @@
    "why": "Flex-ES is a mainframe emulator by Fundamental Software."
   }
  ],
+ "FreeAXP": [
+  {
+   "first_why": "Alpha emulator; Wikipedia article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Established Alpha system emulator from Migration Specialties, not a hobby repo."
+  }
+ ],
+ "FreeBee": [
+  {
+   "first_why": "Obscure emulator; notability unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Hobby AT&T UNIX PC emulator repo; no article, not packaged."
+  }
+ ],
+ "FrodoDS": [
+  {
+   "first_why": "Nintendo DS port of Frodo; variant or separate unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Frodo",
+   "outcome": "aliased to Frodo",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Nintendo DS port of the Frodo C64 emulator."
+  }
+ ],
+ "GBA4iOS": [
+  {
+   "first_why": "iOS GBA emulator frontend; notability unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Notable iOS GBA emulator with a Wikipedia article."
+  }
+ ],
+ "GE-200 series": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "A computer series, not an emulator."
+  }
+ ],
+ "GE-600 series": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "A computer series, not an emulator."
+  }
+ ],
  "GO64": [
   {
    "outcome": "rejected",
@@ -110,6 +862,42 @@
    "verdict": "reject",
    "when": "2026-12-18 01:40 UTC",
    "why": "GO64 is a C64 mode on the Commodore 128, not an emulator project."
+  }
+ ],
+ "GSport": [
+  {
+   "first_why": "Apple IIGS emulator, KEGS fork; notability unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Real Apple IIGS emulator; notability unconfirmed."
+  }
+ ],
+ "Gemulator": [
+  {
+   "first_why": "Atari ST emulator for PC; article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Well-known commercial Atari ST emulator with a Wikipedia article."
+  }
+ ],
+ "Genecyst": [
+  {
+   "first_why": "Old Genesis emulator; article or packaging unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Real early Genesis emulator; article or packaging unconfirmed."
   }
  ],
  "Genesis Plus GX": [
@@ -142,6 +930,18 @@
    "why": "Neo Geo emulator, packaged in T2 and elsewhere."
   }
  ],
+ "Hyper64": [
+  {
+   "first_why": "Obscure; notability unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Unknown emulator; cannot tell its kind or notability."
+  }
+ ],
  "Hypseus Singe": [
   {
    "outcome": "left: the precision guard flagged it (A Daphne fork for laserdisc arcade games; no source line and no distribution package or Wikipedia article is evident, so it is a hobby repo. Not sure it meets the packaged criterion.)",
@@ -149,6 +949,97 @@
    "verdict": "accept",
    "when": "2026-12-22 05:24 UTC",
    "why": "Laserdisc arcade emulator, Daphne fork; separate project, packaged in some distros."
+  },
+  {
+   "first_why": "Laserdisc arcade emulator (Daphne fork); Wikipedia/distribution status unclear, may be a Hypseus variant.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Ceibo emulator (Wikipedia article exists, but Ceibo is a company making in-circuit emulators (microcontroller development tools), and the article covers that product line. It is not a hardware/console emulator in the game sense, so it is a namesake and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:06 UTC",
+   "why": "Real Daphne-derived laserdisc arcade emulator, separately named, packaged by Batocera and RetroPie."
+  }
+ ],
+ "JACE": [
+  {
+   "first_why": "Jupiter Ace Java emulator; notability unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Hobby Java emulator; no article, not packaged."
+  }
+ ],
+ "JME C64": [
+  {
+   "first_why": "Java C64 emulator; notability unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Hobby Java C64 emulator; no article, not packaged."
+  }
+ ],
+ "JX-Speccy": [
+  {
+   "first_why": "Spectrum emulator; notability unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Hobby Spectrum emulator; no article, not packaged."
+  }
+ ],
+ "Jac64": [
+  {
+   "first_why": "Java C64 emulator; notability unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Java applet C64 emulator; no article, not packaged."
+  }
+ ],
+ "JavaCPC": [
+  {
+   "first_why": "Java CPC emulator; notability unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Hobby Java CPC emulator; no article, not packaged."
+  }
+ ],
+ "Jbeeb": [
+  {
+   "first_why": "JS BBC Micro emulator; notability unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Hobby BBC Micro emulator; no article, not packaged."
+  }
+ ],
+ "JtyOne Online ZX81 Emulator": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "One-off online page, not a named project."
   }
  ],
  "Kawaks": [
@@ -163,6 +1054,18 @@
    "why": "Real Neo Geo/CPS arcade emulator with an English Wikipedia article (Kawaks)."
   }
  ],
+ "Kernal64": [
+  {
+   "first_why": "Scala C64 emulator; notability unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Hobby Scala C64 emulator repo; no article, not packaged."
+  }
+ ],
  "Lime3DS": [
   {
    "outcome": "accepted",
@@ -172,6 +1075,78 @@
    "why": "3DS emulator, Citra fork; real project."
   }
  ],
+ "M88": [
+  {
+   "first_why": "PC-8801 emulator listed on Wikipedia list; no article confirmed.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "On the Wikipedia emulator list, but its own article is only a disambiguation page."
+  }
+ ],
+ "MAce": [
+  {
+   "first_why": "Jupiter Ace emulator; notability unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Hobby Jupiter Ace emulator; no article, not packaged."
+  }
+ ],
+ "MSKISS": [
+  {
+   "first_why": "Obscure; notability unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Unknown name; cannot tell what it emulates."
+  }
+ ],
+ "MZ-800 Emulator": [
+  {
+   "first_why": "Descriptive name; notability unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Descriptive name, not a project name; hobby emulator."
+  }
+ ],
+ "MZ-80B Emulator": [
+  {
+   "first_why": "Descriptive name; notability unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Descriptive name, not a project name; hobby emulator."
+  }
+ ],
+ "MacCPC": [
+  {
+   "first_why": "Mac CPC emulator; notability unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Hobby Mac CPC emulator; no article, not packaged."
+  }
+ ],
  "MacWorks XL": [
   {
    "outcome": "accepted",
@@ -179,6 +1154,42 @@
    "verdict": "accept",
    "when": "2026-12-18 01:40 UTC",
    "why": "MacWorks XL has a Wikipedia article; Mac emulation on Apple Lisa."
+  }
+ ],
+ "MartyPC": [
+  {
+   "first_why": "Recent IBM PC emulator; Wikipedia article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Hobby GitHub IBM PC emulator; no article, not packaged."
+  }
+ ],
+ "MiSTer": [
+  {
+   "first_why": "FPGA platform rather than software emulator; scope borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "FPGA hardware platform, not a software emulator program."
+  }
+ ],
+ "Micro64": [
+  {
+   "first_why": "N64 emulator; notability unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Defunct hobby N64 emulator; no article, not packaged."
   }
  ],
  "Microsoft Virtual PC": [
@@ -197,6 +1208,30 @@
    "verdict": "reject",
    "when": "2026-12-18 01:40 UTC",
    "why": "Minimig is an FPGA hardware re-implementation, not software emulator."
+  }
+ ],
+ "Minus4": [
+  {
+   "first_why": "Obscure; notability unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Hobby Plus/4 emulator; no article, not packaged."
+  }
+ ],
+ "Mocha": [
+  {
+   "first_why": "Obscure; name ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Ambiguous name; the Wikipedia disambiguation page does not confirm this emulator."
   }
  ],
  "Model 2 Emulator": [
@@ -220,6 +1255,55 @@
    "why": "Android app player virtualising x86 Android, not hardware emulation"
   }
  ],
+ "MyUAE": [
+  {
+   "first_why": "UAE fork; alias or separate unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "UAE",
+   "outcome": "aliased to UAE",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Fork of the UAE Amiga emulator."
+  }
+ ],
+ "NAAE": [
+  {
+   "first_why": "Obscure; notability unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Unknown name; cannot tell what it emulates."
+  }
+ ],
+ "NLMSX": [
+  {
+   "first_why": "MSX emulator; notability unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Real established MSX emulator by Frits Hilderink."
+  }
+ ],
+ "NO$CPC": [
+  {
+   "first_why": "CPC emulator; notability unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Martin Korth's no$ family Amstrad CPC emulator."
+  }
+ ],
  "NO$GBA": [
   {
    "outcome": "accepted",
@@ -227,6 +1311,30 @@
    "verdict": "accept",
    "when": "2026-12-22 05:24 UTC",
    "why": "Well-known GBA/DS emulator and debugger, has Wikipedia coverage."
+  }
+ ],
+ "NO$MSX": [
+  {
+   "first_why": "MSX emulator; notability unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Martin Korth's no$ family MSX emulator."
+  }
+ ],
+ "NO$ZX81": [
+  {
+   "first_why": "ZX81 emulator; notability unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Martin Korth's no$ family ZX81 emulator."
   }
  ],
  "Nebula": [
@@ -239,6 +1347,48 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:24 UTC",
    "why": "ElSemi's arcade emulator; lookup hit astronomy namesake, no article or packaging confirmed."
+  },
+  {
+   "first_why": "Arcade emulator Nebula exists, but notability and packaging unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Ceibo emulator (Wikipedia article exists, but Ceibo is a company making in-circuit emulators (microcontroller development tools), and the article covers that product line. It is not a hardware/console emulator in the game sense, so it is a namesake and out of scope.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:06 UTC",
+   "why": "ElSemi's arcade emulator; lookup hit astronomy namesake, no article or packaging confirmed."
+  },
+  {
+   "first_why": "Nebula arcade emulator exists, but the Wikipedia article found is a company.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Real CPS2/Neo Geo emulator, but article and packaging are unverified."
+  }
+ ],
+ "Neko Project 21": [
+  {
+   "first_why": "Real PC-98 emulator; notability unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Real PC-98 emulator, distinct from Neko Project II; notability unconfirmed."
+  }
+ ],
+ "Neko Project 21/W": [
+  {
+   "of": "Neko Project 21",
+   "outcome": "left: alias of 'Neko Project 21', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Windows port/variant of Neko Project 21."
   }
  ],
  "Nintendulator": [
@@ -269,6 +1419,125 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:24 UTC",
    "why": "Real PC Engine emulator; lookup hit a city, no article or packaging confirmed."
+  },
+  {
+   "first_why": "PC Engine emulator; Wikipedia article and packaging unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Ceibo emulator (Wikipedia article exists, but Ceibo is a company making in-circuit emulators (microcontroller development tools), and the article covers that product line. It is not a hardware/console emulator in the game sense, so it is a namesake and out of scope.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:06 UTC",
+   "why": "Real PC Engine emulator; lookup hit a city, no article or packaging confirmed."
+  },
+  {
+   "first_why": "PC Engine emulator; Wikipedia article and packaging unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Real PC Engine emulator; lookup hit a city, no article or packaging confirmed."
+  }
+ ],
+ "OpenEmulator": [
+  {
+   "first_why": "Plausibly has an article; unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Real multi-system emulator for Apple II and others."
+  }
+ ],
+ "Owl": [
+  {
+   "first_why": "Obscure; name ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Cannot identify the emulator; the Wikipedia article is about the bird."
+  }
+ ],
+ "PC64Dos": [
+  {
+   "first_why": "Obscure DOS emulator; no packaging or article evidence",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "PC64, Wolfgang Lorenz's C64 emulator, DOS edition."
+  }
+ ],
+ "PC64Win": [
+  {
+   "first_why": "Obscure; no packaging or article evidence",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "PC64 C64 emulator, Windows edition; distinct released program."
+  }
+ ],
+ "PCE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "PCE PC emulator packaged in pkgsrc (emulators/pce)."
+  }
+ ],
+ "PCjs": [
+  {
+   "first_why": "JS PC emulator; unclear Wikipedia article or packaging",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Well-known JavaScript IBM PC emulator by Jeff Parsons."
+  }
+ ],
+ "PDP-1 emulator (Java)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:56 UTC",
+   "why": ""
+  }
+ ],
+ "PDP-1 emulator (JavaScript)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:56 UTC",
+   "why": ""
+  }
+ ],
+ "PERQemu": [
+  {
+   "first_why": "PERQ emulator; notability unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Real PERQ workstation emulator from Living Computers Museum."
   }
  ],
  "PSPCAP32": [
@@ -283,6 +1552,138 @@
    "why": "One-off PSP homebrew CPC emulator with no article or packaging"
   }
  ],
+ "PSPMO5": [
+  {
+   "first_why": "PSP port of a Thomson emulator; notability unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Homebrew PSP port of DCMO5; no article or packaging."
+  }
+ ],
+ "PSPSIM": [
+  {
+   "first_why": "Obscure PSP emulator; no evidence",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Obscure PSP homebrew; no article or packaging."
+  }
+ ],
+ "PSPTHOM": [
+  {
+   "first_why": "Obscure PSP emulator; no evidence",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Homebrew PSP port of Thom; no article or packaging."
+  }
+ ],
+ "PSPXTI": [
+  {
+   "first_why": "Obscure PSP emulator; no evidence",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Homebrew PSP TI calculator port; no article or packaging."
+  }
+ ],
+ "PX68k": [
+  {
+   "first_why": "X68000 emulator; notability unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Real X68000 emulator; notability unconfirmed."
+  }
+ ],
+ "PacifiST": [
+  {
+   "first_why": "Atari ST emulator; notability unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Historic early Atari ST emulator."
+  }
+ ],
+ "PalmApple": [
+  {
+   "first_why": "Obscure Apple II emulator for Palm; no evidence",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Palm homebrew hobby port; no article or packaging."
+  }
+ ],
+ "Panda3DS": [
+  {
+   "first_why": "3DS emulator; packaging or article unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Real 3DS emulator; packaging by a major distribution unconfirmed."
+  }
+ ],
+ "PersonalAlpha": [
+  {
+   "first_why": "Obscure; no packaging or article evidence",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Stromasys's free Alpha system emulator."
+  }
+ ],
+ "Pfau Zeh": [
+  {
+   "first_why": "Obscure; no packaging or article evidence",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Cannot identify the emulator or its target system."
+  }
+ ],
+ "Phoebe": [
+  {
+   "first_why": "Namesake disambiguation only; unclear emulator article",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Only a namesake disambiguation page; emulator unidentified."
+  }
+ ],
  "Pico XT": [
   {
    "first_why": "Obscure XT emulator; unclear Wikipedia article or packaging.",
@@ -295,6 +1696,51 @@
    "why": "Hobby XT emulator with no article or distro package"
   }
  ],
+ "PocketDOS": [
+  {
+   "first_why": "Commercial DOS emulator; notability unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Commercial x86 PC emulator for Pocket PC."
+  }
+ ],
+ "PokeyDS": [
+  {
+   "first_why": "Obscure Atari emulator for DS; no evidence",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Nintendo DS homebrew hobby port; no article or packaging."
+  }
+ ],
+ "Pom1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Apple I emulator packaged in openSUSE"
+  }
+ ],
+ "Power20": [
+  {
+   "first_why": "Obscure VIC-20 emulator; no evidence",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Roland Lieger's Mac VIC-20 emulator, sibling of Power64."
+  }
+ ],
  "ProSystem": [
   {
    "outcome": "accepted",
@@ -304,6 +1750,91 @@
    "why": "Atari 7800 emulator, packaged in pkgsrc and Liguros."
   }
  ],
+ "Profi": [
+  {
+   "first_why": "Namesake article only; unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "The article is a supermarket chain; the emulator is unidentified."
+  }
+ ],
+ "Q-emuLator": [
+  {
+   "first_why": "Sinclair QL emulator; notability unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Well-known Sinclair QL emulator by Daniele Terdina."
+  }
+ ],
+ "QLay2": [
+  {
+   "first_why": "Obscure QL emulator; no evidence",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "QLay2, Sinclair QL emulator, successor to QLay"
+  }
+ ],
+ "QPL": [
+  {
+   "first_why": "Article is Q Public License; emulator unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Likely the Q Public License from a list's license column, not an emulator"
+  }
+ ],
+ "Qaop/JS": [
+  {
+   "first_why": "Spectrum emulator variant; notability unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Qaop/Java",
+   "outcome": "left: alias of 'Qaop/Java', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "JavaScript build of the Qaop ZX Spectrum emulator"
+  }
+ ],
+ "Qaop/Java": [
+  {
+   "first_why": "Spectrum emulator variant; notability unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Qaop, ZX Spectrum emulator by Jan Bobrowski"
+  }
+ ],
+ "Rainbow": [
+  {
+   "first_why": "Namesake article only; unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Named emulator on Wikipedia's emulator list; the rainbow article is a namesake"
+  }
+ ],
  "Raine": [
   {
    "outcome": "accepted",
@@ -311,6 +1842,133 @@
    "verdict": "accept",
    "when": "2026-12-22 05:24 UTC",
    "why": "Arcade emulator, packaged in pkgsrc."
+  }
+ ],
+ "Red Squirrel": [
+  {
+   "first_why": "Namesake article only; unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Red Squirrel, Acorn Archimedes/RISC OS emulator; squirrel article is namesake"
+  }
+ ],
+ "Renode": [
+  {
+   "first_why": "Embedded/SoC simulation framework; has Wikipedia article possibly, but may be simulator rather than emulator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Ceibo emulator (Wikipedia article exists, but Ceibo is a company making in-circuit emulators (microcontroller development tools), and the article covers that product line. It is not a hardware/console emulator in the game sense, so it is a namesake and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:06 UTC",
+   "why": "Antmicro's open-source emulator running unmodified firmware on emulated SoCs and boards."
+  }
+ ],
+ "RuMSX": [
+  {
+   "first_why": "MSX emulator; notability unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "RuMSX, real MSX emulator"
+  }
+ ],
+ "SIMH (PDP-8/E)": [
+  {
+   "first_why": "Variant of SIMH; SIMH not confirmed as an answer",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Source name is Baehr's Mac PDP-8/E Simulator, not SIMH; mislabelled."
+  }
+ ],
+ "SPC/AT": [
+  {
+   "first_why": "Obscure PC emulator; unclear if distinct from SPC/AT Emulator",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "SPC/AT, PC emulator listed on Wikipedia"
+  }
+ ],
+ "SPC/AT Emulator": [
+  {
+   "first_why": "Obscure PC emulator; unclear if distinct from SPC/AT",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "SPC/AT",
+   "outcome": "left: alias of 'SPC/AT', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Longer form of the SPC/AT name"
+  }
+ ],
+ "SZ81": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "ZX81 emulator packaged by distributions (Debian, OS4Depot)."
+  }
+ ],
+ "SainT": [
+  {
+   "first_why": "Atari ST emulator; notability unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "SainT, real Atari ST emulator"
+  }
+ ],
+ "Sara": [
+  {
+   "first_why": "Disambiguation only; unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "SARA, Apple III emulator; disambiguation page is a namesake"
+  }
+ ],
+ "ShapeShifter": [
+  {
+   "first_why": "Amiga Mac emulator; Wikipedia article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Real Amiga Mac emulator; the lookup found Unsanity, a namesake."
+  }
+ ],
+ "Shoebill": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Macintosh 68k emulator packaged in pkgsrc"
   }
  ],
  "SimNow": [
@@ -342,6 +2000,110 @@
    "verdict": "accept",
    "when": "2026-12-22 05:24 UTC",
    "why": "Full-system hardware emulator with Wikipedia article, like QEMU in scope"
+  },
+  {
+   "first_why": "Simics is a full-system simulator; may be a research ISA simulator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Ceibo emulator (Wikipedia article exists, but Ceibo is a company making in-circuit emulators (microcontroller development tools), and the article covers that product line. It is not a hardware/console emulator in the game sense, so it is a namesake and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:06 UTC",
+   "why": "Full-system hardware emulator with Wikipedia article, like QEMU in scope"
+  },
+  {
+   "first_why": "Simics is a full-system simulator; may be a research ISA simulator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Full-system hardware emulator with Wikipedia article, like QEMU in scope"
+  }
+ ],
+ "SkyEmu": [
+  {
+   "first_why": "Real GBA/DS emulator; notability unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Real GBA/DS emulator; notability unconfirmed."
+  }
+ ],
+ "Skyline": [
+  {
+   "first_why": "Android Switch emulator; notability unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Real Android Switch emulator; the found article is a namesake."
+  }
+ ],
+ "Snow": [
+  {
+   "first_why": "Namesake article only; unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Snow, classic Macintosh emulator; weather article is a namesake"
+  }
+ ],
+ "SoftMac": [
+  {
+   "first_why": "Mac emulator; notability unverified.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Real Mac emulator; article or packaging unconfirmed."
+  }
+ ],
+ "SoftMac XP": [
+  {
+   "first_why": "Commercial Mac emulator; notability unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "SoftMac XP, commercial Macintosh emulator from Emulators Inc."
+  }
+ ],
+ "Spectacol": [
+  {
+   "first_why": "Obscure ZX emulator; no evidence",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Spectacol, ZX Spectrum emulator listed on Wikipedia"
+  }
+ ],
+ "Spectaculator": [
+  {
+   "first_why": "ZX Spectrum emulator; article or packaging unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Real ZX Spectrum emulator; article or packaging unconfirmed."
   }
  ],
  "Spectre GCR": [
@@ -353,6 +2115,18 @@
    "why": "Spectre GCR is a Wikipedia-listed Atari ST Macintosh emulator."
   }
  ],
+ "Sudachi": [
+  {
+   "first_why": "Yuzu fork; notability unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Yuzu fork; the found article is a namesake fruit; notability unconfirmed."
+  }
+ ],
  "Supermodel": [
   {
    "outcome": "accepted",
@@ -360,6 +2134,30 @@
    "verdict": "accept",
    "when": "2026-12-22 05:24 UTC",
    "why": "Sega Model 3 emulator, packaged in pkgsrc."
+  }
+ ],
+ "Suyu": [
+  {
+   "first_why": "Yuzu fork; notability unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Yuzu fork with press coverage; no article or package confirmed."
+  }
+ ],
+ "T98-Next": [
+  {
+   "first_why": "PC-98 emulator; notability unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Real PC-98 emulator, but no Wikipedia article or distro package."
   }
  ],
  "TI-Nspire Emulator": [
@@ -374,6 +2172,404 @@
    "why": "Generic descriptive title, not a nameable emulator project"
   }
  ],
+ "TME": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "The Machine Emulator, packaged in pkgsrc"
+  }
+ ],
+ "TMSX": [
+  {
+   "first_why": "Obscure MSX emulator; no evidence",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "TMSX, MSX emulator listed on Wikipedia"
+  }
+ ],
+ "TRS32": [
+  {
+   "first_why": "TRS-80 emulator; notability unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "TRS32, TRS-80 emulator by Matthew Reed"
+  }
+ ],
+ "Tand-Em": [
+  {
+   "first_why": "Obscure Tandem emulator; no evidence",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Tand-Em, emulator listed on Wikipedia's emulator list"
+  }
+ ],
+ "Teo": [
+  {
+   "first_why": "Thomson emulator; packaging unconfirmed",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Teo, Thomson TO8 emulator; disambiguation page is a namesake"
+  }
+ ],
+ "ThomDS": [
+  {
+   "first_why": "Obscure Thomson emulator; Wikipedia article or packaging unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "ThomDS, Thomson computer emulator for Nintendo DS"
+  }
+ ],
+ "Ti994w": [
+  {
+   "first_why": "TI-99/4A emulator; notability unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Ti994w, TI-99/4A emulator for Windows"
+  }
+ ],
+ "Tsugaru": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "FM Towns emulator packaged in pkgsrc."
+  }
+ ],
+ "UAE4All": [
+  {
+   "first_why": "UAE port for handhelds; only packaged on os4depot, not a major distribution",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "UAE",
+   "outcome": "aliased to UAE",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Handheld port of UAE"
+  }
+ ],
+ "UnrealSpeccy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Well-known ZX Spectrum emulator, widely documented"
+  }
+ ],
+ "VARCem": [
+  {
+   "first_why": "PCem fork; notability unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "VARCem, distinct PC emulator project forked from PCem"
+  }
+ ],
+ "VB81": [
+  {
+   "first_why": "ZX81 emulator; notability unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "VB81, ZX81 emulator"
+  }
+ ],
+ "VICE PSP": [
+  {
+   "of": "VICE",
+   "outcome": "aliased to VICE",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "PSP port of VICE"
+  }
+ ],
+ "VMachine": [
+  {
+   "first_why": "Obscure; notability unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "VMachine, named emulator on Wikipedia's emulator list"
+  }
+ ],
+ "VVM": [
+  {
+   "first_why": "Ambiguous name; notability unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "VVM, emulator on Wikipedia's list; disambiguation page is a namesake"
+  }
+ ],
+ "Vcc": [
+  {
+   "first_why": "CoCo emulator; notability unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Windows CoCo emulator; no own article or distro package, so out by scope"
+  }
+ ],
+ "Virtu": [
+  {
+   "first_why": "Apple II emulator; notability unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Windows Apple II emulator; no own article or distro package"
+  }
+ ],
+ "Virtual A5000": [
+  {
+   "first_why": "Archimedes emulator; notability unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Commercial Archimedes emulator; no own article or distro package"
+  }
+ ],
+ "Virtual MC-10": [
+  {
+   "first_why": "MC-10 emulator; notability unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Small MC-10 emulator; no own article or distro package"
+  }
+ ],
+ "Virtual T": [
+  {
+   "first_why": "Obscure; notability unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Model 100 emulator; no own article or distro package known"
+  }
+ ],
+ "Virtual TI": [
+  {
+   "first_why": "TI calculator emulator; notability unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Windows TI calculator emulator; no own article or distro package"
+  }
+ ],
+ "Virtual ][": [
+  {
+   "first_why": "Apple II emulator for Mac; notability unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Commercial Mac Apple II emulator; macOS cask packaging may count, unclear."
+  }
+ ],
+ "VirtualC64": [
+  {
+   "first_why": "C64 emulator; article or packaging unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Real C64 emulator for macOS; packaging status (Homebrew?) unverified"
+  }
+ ],
+ "VirtualRPC": [
+  {
+   "first_why": "RiscPC emulator; notability unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Commercial RiscPC emulator; no own article or distro package"
+  }
+ ],
+ "VirtualXT": [
+  {
+   "first_why": "XT emulator; notability unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Real modern XT emulator; distro packaging unverified"
+  }
+ ],
+ "WebMSX": [
+  {
+   "first_why": "Browser MSX emulator; notability unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Browser MSX emulator; no own article or distro package"
+  }
+ ],
+ "WiiApple": [
+  {
+   "first_why": "Wii homebrew Apple II emulator; hobby-level",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Wii homebrew port; hobby-level, no article or package"
+  }
+ ],
+ "WiiXL": [
+  {
+   "first_why": "Wii homebrew Atari port; hobby-level",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Wii homebrew port; hobby-level, no article or package"
+  }
+ ],
+ "Wiituka": [
+  {
+   "first_why": "Wii homebrew port; hobby-level",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Wii homebrew port; hobby-level, no article or package"
+  }
+ ],
+ "Win994a": [
+  {
+   "first_why": "TI-99/4A emulator; notability unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Windows TI-99/4A emulator; no own article or distro package"
+  }
+ ],
+ "WinCPC": [
+  {
+   "first_why": "Amstrad CPC emulator; notability unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Windows CPC emulator; no own article or distro package"
+  }
+ ],
+ "WinEMU": [
+  {
+   "first_why": "Generic name; notability unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Obscure Windows emulator; no own article or distro package"
+  }
+ ],
+ "WinSTon": [
+  {
+   "first_why": "Atari ST emulator on Wikipedia list; no article confirmed.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Atari ST emulator only on a list: no article, not packaged."
+  }
+ ],
+ "WinX68k": [
+  {
+   "first_why": "X68000 emulator on Wikipedia list; no article confirmed.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "X68000 emulator only on a list: no article, not packaged."
+  }
+ ],
  "Windows Virtual PC": [
   {
    "outcome": "rejected",
@@ -383,6 +2579,161 @@
    "why": "Windows Virtual PC is a hypervisor running guests natively."
   }
  ],
+ "XGS": [
+  {
+   "first_why": "Apple IIGS emulator; notability unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Real IIGS emulator; possible old Debian package, unverified; lookup is namesake"
+  }
+ ],
+ "XGS-DOS": [
+  {
+   "first_why": "XGS variant; unclear standing",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "XGS",
+   "outcome": "left: alias of 'XGS', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "DOS build of the XGS emulator"
+  }
+ ],
+ "XGS/32": [
+  {
+   "first_why": "XGS variant; unclear standing",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "XGS",
+   "outcome": "left: alias of 'XGS', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Win32 build of the XGS emulator"
+  }
+ ],
+ "XL-it!": [
+  {
+   "first_why": "Atari 8-bit emulator; notability unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Atari 8-bit emulator; no own article or distro package"
+  }
+ ],
+ "XM6": [
+  {
+   "first_why": "X68000 emulator; notability unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "X68000 emulator with no Wikipedia article or distro package."
+  }
+ ],
+ "XM7": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Fujitsu FM-7 emulator packaged in pkgsrc."
+  }
+ ],
+ "XNACPC": [
+  {
+   "first_why": "CPC emulator in XNA; hobby-level",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Hobby XNA CPC emulator; no article or package"
+  }
+ ],
+ "XTender": [
+  {
+   "first_why": "Obscure; notability unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Obscure emulator; no own article or distro package"
+  }
+ ],
+ "Xeuphoric": [
+  {
+   "first_why": "Obscure; notability unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Real Oric emulator for X11; Debian packaging plausible, unverified"
+  }
+ ],
+ "Xformer": [
+  {
+   "first_why": "Atari 8-bit emulator; notability unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Atari emulator; no own article or distro package; lookup is namesake"
+  }
+ ],
+ "Z.com": [
+  {
+   "first_why": "Odd entry; not clearly an emulator project",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Cannot identify the emulator; lookup is an unrelated company"
+  }
+ ],
+ "Z64K": [
+  {
+   "first_why": "Obscure; notability unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Obscure hobby emulator; no Wikipedia article or major distribution package"
+  }
+ ],
+ "Z80Stealth": [
+  {
+   "first_why": "Spectrum emulator; notability unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Hobby Spectrum emulator; no article or distribution package"
+  }
+ ],
  "ZX Spin": [
   {
    "outcome": "accepted",
@@ -390,6 +2741,39 @@
    "verdict": "accept",
    "when": "2026-12-18 01:40 UTC",
    "why": "ZX Spin is a ZX Spectrum emulator, listed on Wikipedia."
+  }
+ ],
+ "ZXDS": [
+  {
+   "first_why": "ZX Spectrum emulator; notability unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Hobby Spectrum emulator; no article or distribution package"
+  }
+ ],
+ "Zinc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "PlayStation arcade emulator packaged in liguros games-emulation."
+  }
+ ],
+ "core8": [
+  {
+   "first_why": "Obscure; notability unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Obscure hobby emulator; no article or distribution package"
   }
  ],
  "ec64": [
@@ -404,6 +2788,68 @@
    "why": "Hobby C64 emulator with no article or distro package"
   }
  ],
+ "ee9": [
+  {
+   "first_why": "KDF9 emulator; notability unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "One-person KDF9 emulator; no article or distribution package"
+  }
+ ],
+ "g3ee": [
+  {
+   "first_why": "Obscure; notability unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Obscure hobby emulator; no article or distribution package"
+  }
+ ],
+ "jBacteria": [
+  {
+   "first_why": "Obscure; no evidence of Wikipedia article or distribution packaging.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Hobby Java Spectrum emulator; no article or distribution package"
+  }
+ ],
+ "jDosbox": [
+  {
+   "first_why": "Java DOSBox port; unclear if separate from DOSBox or notable.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "DOSBox",
+   "outcome": "aliased to DOSBox",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Java port of DOSBox, a variant of it"
+  }
+ ],
+ "js-dos": [
+  {
+   "first_why": "DOSBox-based web build; may be DOSBox variant or separate.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "DOSBox",
+   "outcome": "aliased to DOSBox",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Web port of DOSBox compiled to JavaScript."
+  }
+ ],
  "jzIntv": [
   {
    "outcome": "accepted",
@@ -413,6 +2859,78 @@
    "why": "Intellivision emulator, packaged in openSUSE."
   }
  ],
+ "kat5200": [
+  {
+   "first_why": "Atari 5200 emulator; packaging or article not shown.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Hobby Atari 5200 emulator; no article or distribution package"
+  }
+ ],
+ "kx10": [
+  {
+   "first_why": "PDP-10 emulator; notability and packaging unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Hobby PDP-10 emulator; no article or distribution package"
+  }
+ ],
+ "m48+": [
+  {
+   "first_why": "HP 48 emulator; packaging or article not shown.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Hobby HP 48 emulator; no article or distribution package"
+  }
+ ],
+ "meisei": [
+  {
+   "first_why": "MSX emulator; only a namesake article found.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Article is a sumo wrestler; emulator unpackaged, no article"
+  }
+ ],
+ "paraMSX": [
+  {
+   "first_why": "MSX emulator; notability not shown.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Hobby MSX emulator; no article or distribution package"
+  }
+ ],
+ "pomDS": [
+  {
+   "first_why": "Nintendo DS emulator for Pocket PC; notability not shown.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Hobby Pocket PC DS emulator; no article or package"
+  }
+ ],
  "puNES": [
   {
    "outcome": "accepted",
@@ -420,6 +2938,102 @@
    "verdict": "accept",
    "when": "2026-12-22 05:24 UTC",
    "why": "NES emulator packaged in Liguros."
+  }
+ ],
+ "rCC64": [
+  {
+   "first_why": "Obscure C64 emulator; no evidence of article or packaging.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Hobby C64 emulator; no article or distribution package"
+  }
+ ],
+ "rMSX": [
+  {
+   "first_why": "MSX emulator; notability not shown.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Hobby MSX emulator; no article or distribution package"
+  }
+ ],
+ "s709": [
+  {
+   "first_why": "IBM 709 simulator; notability not shown.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Hobby IBM 709 simulator; no article or distribution package"
+  }
+ ],
+ "sim980": [
+  {
+   "first_why": "TI 980 simulator; notability not shown.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Hobby TI 980 simulator; no article or distribution package"
+  }
+ ],
+ "sim990": [
+  {
+   "first_why": "TI 990 simulator; notability not shown.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Hobby TI 990 simulator; no article or distribution package"
+  }
+ ],
+ "touchHLE": [
+  {
+   "first_why": "iPhone OS high-level emulator; may count as compatibility layer.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Wikipedia article in Emulation software; emulates ARM iPhone hardware"
+  }
+ ],
+ "ts10": [
+  {
+   "first_why": "Obscure PDP-10-family emulator; notability not shown.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Hobby PDP-10 family emulator; no article or package"
+  }
+ ],
+ "vAmiga": [
+  {
+   "first_why": "Amiga emulator; packaging or article unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Amiga emulator; no article, Homebrew cask packaging uncertain."
   }
  ],
  "vic20emu": [
@@ -432,6 +3046,63 @@
    "verdict": "reject",
    "when": "2026-12-18 01:40 UTC",
    "why": "Hobby VIC-20 emulator with no article or packaging"
+  }
+ ],
+ "vtAlpha": [
+  {
+   "first_why": "Alpha emulator; notability not shown.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Commercial Alpha emulator; no Wikipedia article or distribution package"
+  }
+ ],
+ "vtVAX": [
+  {
+   "first_why": "VAX emulator; notability not shown.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Commercial VAX emulator; no Wikipedia article or distribution package"
+  }
+ ],
+ "x49gp": [
+  {
+   "first_why": "HP 49G emulator; packaging unverified.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "HP calculator emulator, not packaged by major distros, no article."
+  }
+ ],
+ "xAce": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "Jupiter Ace emulator packaged in pkgsrc and Debian."
+  }
+ ],
+ "zPDT": [
+  {
+   "first_why": "IBM mainframe emulator; Wikipedia article or distro packaging unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:56 UTC",
+   "why": "IBM mainframe emulator; own Wikipedia article uncertain."
   }
  ]
 }

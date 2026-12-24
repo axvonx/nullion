@@ -143,5 +143,20 @@
   "title": "Windows_RT",
   "verdict": "own",
   "about": "Microsoft's ARM-based Windows 8 tablet OS"
+ },
+ "HarmonyOS NEXT": {
+  "title": "HarmonyOS_5",
+  "verdict": "parent",
+  "about": "Huawei's HarmonyOS 5 version, which includes NEXT"
+ },
+ "Fuchsia": {
+  "title": "Fuchsia_(operating_system)",
+  "verdict": "own",
+  "about": "Google's Fuchsia operating system"
+ },
+ "Indus OS": {
+  "title": "Indus_Appstore",
+  "verdict": "parent",
+  "about": "Indus Appstore, app store made by Indus OS maker"
  }
 }

@@ -1,4 +1,22 @@
 {
+ "Address-ordered first fit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Named fit and placement policy from allocator surveys"
+  }
+ ],
+ "AllocSet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "PostgreSQL's C memory-context allocator, a named implementation"
+  }
+ ],
  "Apache APR pools": [
   {
    "outcome": "accepted",
@@ -8,6 +26,58 @@
    "why": "Apache APR pools named explicitly in scope examples."
   }
  ],
+ "Binary buddy system": [
+  {
+   "of": "buddy system",
+   "outcome": "aliased to Buddy system",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Binary buddy is the standard buddy system"
+  }
+ ],
+ "Boundary tag method": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Knuth's named allocation technique"
+  }
+ ],
+ "Cling": [
+  {
+   "first_why": "Cling allocator exists (Wikipedia page is a namesake); little-known, needs verification.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:52 UTC",
+   "why": "Cling, Akritidis's USENIX Security 2010 allocator against dangling pointers."
+  }
+ ],
+ "D3D12 Memory Allocator": [
+  {
+   "first_why": "GPU resource allocator for D3D12, not C-style heap; scope borderline.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-24 17:52 UTC",
+   "why": "GPU resource allocator for D3D12, not a C-style heap allocator."
+  }
+ ],
+ "FFmalloc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Real one-time-allocation secure allocator, FFmalloc"
+  }
+ ],
  "Fibonacci buddy system": [
   {
    "outcome": "accepted",
@@ -15,6 +85,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:40 UTC",
    "why": "Fibonacci buddy system is a named buddy allocation variant algorithm."
+  }
+ ],
+ "FreeGuard": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Real secure allocator from research"
   }
  ],
  "FreeRTOS heap_1": [
@@ -35,6 +114,15 @@
    "why": "FreeRTOS heap_2 is a named embedded allocator, like heap_4."
   }
  ],
+ "FreeRTOS heap_3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:52 UTC",
+   "why": "FreeRTOS heap_3 wraps malloc, but is a named heap scheme like heap_4."
+  }
+ ],
  "FreeRTOS heap_4": [
   {
    "outcome": "accepted",
@@ -44,6 +132,63 @@
    "why": "FreeRTOS heap_4 listed in scope sub-kinds."
   }
  ],
+ "FreeRTOS heap_5": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Real FreeRTOS heap scheme, sibling of heap_4"
+  }
+ ],
+ "GSlice": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:52 UTC",
+   "why": "GLib's GSlice is a named slice allocator."
+  }
+ ],
+ "Guarder": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Real security-focused allocator from research"
+  }
+ ],
+ "Halloc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Real CUDA GPU allocator in C-style code"
+  }
+ ],
+ "Heap Layers": [
+  {
+   "first_why": "Heap Layers is a framework for building allocators, not an allocator itself.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:52 UTC",
+   "why": "Berger's composable allocator library; it ships ready heaps and underlies Hoard."
+  }
+ ],
+ "IsoHeap": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "WebKit's isolated-heap hardened allocator"
+  }
+ ],
  "Kingsley allocator": [
   {
    "outcome": "accepted",
@@ -51,6 +196,111 @@
    "verdict": "accept",
    "when": "2026-12-22 05:40 UTC",
    "why": "Kingsley allocator (4.2BSD malloc) is a known historical power-of-two allocator."
+  }
+ ],
+ "Kingsley malloc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Classic 4.2BSD malloc by Chris Kingsley"
+  }
+ ],
+ "LRMalloc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Real lock-free allocator from research"
+  }
+ ],
+ "LTalloc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Real C/C++ allocator, LTalloc"
+  }
+ ],
+ "Lockless allocator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:52 UTC",
+   "why": "Lockless Inc.'s allocator is a real named general-purpose malloc."
+  }
+ ],
+ "MallocBinned2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:52 UTC",
+   "why": "Unreal Engine's binned allocator, a named C++ heap allocator."
+  }
+ ],
+ "MallocBinned3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:52 UTC",
+   "why": "Unreal Engine's MallocBinned3 is a named binned allocator."
+  }
+ ],
+ "MarkUs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:52 UTC",
+   "why": "MarkUs is a named research secure allocator with use-after-free protection."
+  }
+ ],
+ "NT Heap": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Windows NT heap manager, a named OS allocator"
+  }
+ ],
+ "OffsetAllocator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Real named offset-based allocator, C++ library"
+  }
+ ],
+ "Ouroboros": [
+  {
+   "first_why": "Real GPU allocator, but name is ambiguous with the protocol",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Ouroboros is a published GPU dynamic memory allocator (Winter et al., 2020)."
+  }
+ ],
+ "PostgreSQL generation context": [
+  {
+   "first_why": "PostgreSQL memory context type; arena-like but per-instance flavour, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:52 UTC",
+   "why": "PostgreSQL's GenerationContext is a named memory-context allocator type, not an instance."
   }
  ],
  "PostgreSQL memory contexts": [
@@ -74,6 +324,18 @@
    "why": "Quick Fit is a known named allocation algorithm (Weinstock and Wulf)."
   }
  ],
+ "RAPIDS Memory Manager": [
+  {
+   "first_why": "GPU device memory manager; not clearly a C-style heap allocator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-24 17:52 UTC",
+   "why": "RMM manages GPU device memory; out of C-style heap scope."
+  }
+ ],
  "SLQB": [
   {
    "outcome": "accepted",
@@ -83,6 +345,33 @@
    "why": "SLQB is a real Linux kernel slab allocator variant."
   }
  ],
+ "ScatterAlloc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Real CUDA allocator, ScatterAlloc"
+  }
+ ],
+ "Sequential fit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Sequential fit is a classic named allocation strategy class."
+  }
+ ],
+ "SlimGuard": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Real security-focused allocator from research"
+  }
+ ],
  "TBB scalable allocator": [
   {
    "outcome": "accepted",
@@ -90,6 +379,36 @@
    "verdict": "accept",
    "when": "2026-12-22 05:40 UTC",
    "why": "Intel TBB scalable allocator is a real named general-purpose allocator."
+  }
+ ],
+ "TBBmalloc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Intel TBB's scalable allocator, a named implementation"
+  }
+ ],
+ "Talc": [
+  {
+   "first_why": "Talc is a Rust allocator; C-style heap scope fit is unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Real named Rust manual heap allocator (talc crate)."
+  }
+ ],
+ "ThreadX byte pool": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:52 UTC",
+   "why": "ThreadX byte pool is a named RTOS dynamic allocator."
   }
  ],
  "UMA": [
@@ -104,6 +423,36 @@
    "why": "FreeBSD's Universal Memory Allocator, the kernel slab/zone allocator; unambiguous in this category"
   }
  ],
+ "Vulkan Memory Allocator": [
+  {
+   "first_why": "GPU memory allocator for Vulkan; not C-style heap, borderline scope.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-24 17:52 UTC",
+   "why": "Vulkan GPU memory allocator, not a C-style heap allocator."
+  }
+ ],
+ "Weighted buddy system": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Weighted buddy system is a real named allocation algorithm."
+  }
+ ],
+ "XMalloc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Real CUDA GPU allocator, XMalloc"
+  }
+ ],
  "Zephyr sys_heap": [
   {
    "outcome": "accepted",
@@ -111,6 +460,18 @@
    "verdict": "accept",
    "when": "2026-12-22 05:40 UTC",
    "why": "Zephyr sys_heap is a named embedded allocator."
+  }
+ ],
+ "Zig GeneralPurposeAllocator": [
+  {
+   "first_why": "Real allocator but Zig, not clearly C-style heaps",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Named Zig manual-heap allocator, non-GC; Zig heaps are C-style."
   }
  ],
  "bget": [
@@ -131,6 +492,148 @@
    "why": "bmalloc is WebKit's real allocator."
   }
  ],
+ "bsdmalloc": [
+  {
+   "of": "Kingsley malloc",
+   "outcome": "left: alias of 'Kingsley malloc', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "bsdmalloc is the Kingsley BSD malloc"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:52 UTC",
+   "why": "Kingsley's BSD malloc, a real historical allocator."
+  }
+ ],
+ "bumpalo": [
+  {
+   "first_why": "Rust bump allocator, not clearly C-style",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Real named Rust bump/arena allocator; manual non-GC heap, arena sub-kind."
+  }
+ ],
+ "double buddy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Named buddy-system variant with a Wikipedia article"
+  }
+ ],
+ "embedded-alloc": [
+  {
+   "first_why": "Rust embedded allocator crate, not clearly C-style",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Real Rust embedded heap allocator crate, formerly alloc-cortex-m."
+  }
+ ],
+ "emmalloc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Emscripten's real emmalloc allocator"
+  }
+ ],
+ "ff": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Benchmark shorthand tag, not a name a player would type."
+  }
+ ],
+ "good-fit": [
+  {
+   "first_why": "Fit policy name, obscure and uncertain",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Named fit policy, e.g. TLSF is described as good-fit."
+  }
+ ],
+ "hd": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Benchmark shorthand tag, not a name a player would type."
+  }
+ ],
+ "heap_1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Real FreeRTOS heap implementation"
+  }
+ ],
+ "heap_2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Real FreeRTOS heap implementation"
+  }
+ ],
+ "heap_5": [
+  {
+   "of": "FreeRTOS heap_5",
+   "outcome": "left: alias of 'FreeRTOS heap_5', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Same FreeRTOS heap_5 under its short name"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:52 UTC",
+   "why": "FreeRTOS heap_5 is a named embedded allocator, sibling of heap_4."
+  }
+ ],
+ "hm": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Benchmark shorthand tag, not a name a player would type."
+  }
+ ],
+ "iso": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Benchmark shorthand tag, not a name a player would type."
+  }
+ ],
  "isoalloc": [
   {
    "outcome": "accepted",
@@ -138,6 +641,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:40 UTC",
    "why": "IsoAlloc is a real security-focused allocator."
+  }
+ ],
+ "kalloc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "XNU kernel allocator, a named kernel heap"
   }
  ],
  "kalloc_type": [
@@ -152,6 +664,217 @@
    "why": "XNU's type-isolated kernel heap allocator, a named security-focused kernel allocator"
   }
  ],
+ "kmem": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Solaris kmem slab allocator, a named kernel allocator"
+  }
+ ],
+ "lf": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Benchmark shorthand tag, not a name a player would type."
+  }
+ ],
+ "libmalloc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "macOS system malloc implementation library"
+  }
+ ],
+ "libpas": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "WebKit's libpas allocator, real"
+  }
+ ],
+ "linked_list_allocator": [
+  {
+   "first_why": "Rust crate, not clearly C-style",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Real named Rust heap allocator crate by phil-opp."
+  }
+ ],
+ "lockfree-malloc": [
+  {
+   "first_why": "Generic name, not a clearly specific project",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Possibly a specific GitHub project; cannot confirm it is not generic."
+  },
+  {
+   "first_why": "Generic name, not a clearly specific project",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-24 17:52 UTC",
+   "why": "Possibly a specific GitHub project; cannot confirm it is not generic."
+  }
+ ],
+ "lol_alloc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:52 UTC",
+   "why": "lol_alloc is a real small Rust/Wasm allocator library."
+  }
+ ],
+ "lp": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Benchmark shorthand tag, not a name a player would type."
+  }
+ ],
+ "lt": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Benchmark shorthand tag, not a name a player would type."
+  }
+ ],
+ "lwIP mem pools": [
+  {
+   "first_why": "lwIP memp pools are fixed-size pool allocators; name is loose.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:52 UTC",
+   "why": "lwIP's memp is a named fixed-size pool allocator for embedded use."
+  }
+ ],
+ "lwmem": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Real embedded C memory manager library, LwMEM"
+  }
+ ],
+ "magazine layer": [
+  {
+   "first_why": "Slab cache layer component, not a standalone allocator",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Component of the Solaris slab allocator, not a standalone allocator."
+  }
+ ],
+ "magazine malloc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "macOS magazine malloc scalable zone allocator"
+  }
+ ],
+ "mallocMC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "mallocMC is a real named GPU dynamic allocator (ScatterAlloc-based)."
+  }
+ ],
+ "mapmalloc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Solaris libmapmalloc is a real, named allocator."
+  }
+ ],
+ "memheap": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "RT-Thread memheap is a real embedded heap allocator."
+  }
+ ],
+ "memsys5": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "SQLite's memsys5 is a real named buddy-style allocator."
+  }
+ ],
+ "mng": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Benchmark shorthand tag, not a name a player would type."
+  }
+ ],
+ "mozjemalloc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Mozilla's named fork of jemalloc."
+  }
+ ],
+ "mtmalloc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Solaris mtmalloc is a real multithreaded allocator."
+  }
+ ],
+ "nano malloc zone": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Apple's nano malloc zone is a real named allocator."
+  }
+ ],
  "nano-malloc": [
   {
    "of": "newlib's nano-malloc",
@@ -160,6 +883,39 @@
    "verdict": "alias",
    "when": "2026-12-22 05:40 UTC",
    "why": "Same as newlib's nano-malloc named in scope."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "newlib nano-malloc is named in the scope's embedded examples"
+  }
+ ],
+ "newlib nano-malloc": [
+  {
+   "of": "newlib's nano-malloc",
+   "outcome": "left: alias of \"newlib's nano-malloc\", which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Same as the scope's newlib nano-malloc example."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:52 UTC",
+   "why": "newlib's nano-malloc is listed in scope's embedded sub-kind."
+  }
+ ],
+ "nginx slab allocator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "nginx's ngx_slab is a real named slab allocator."
   }
  ],
  "o1heap": [
@@ -171,6 +927,136 @@
    "why": "o1heap is a real constant-time real-time allocator."
   }
  ],
+ "oldmalloc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "musl's legacy oldmalloc is a real named allocator."
+  }
+ ],
+ "pa": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Benchmark shorthand tag, not a name a player would type."
+  }
+ ],
+ "picolibc malloc": [
+  {
+   "first_why": "picolibc's malloc derives from newlib nano-malloc; maybe variant of it.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "newlib nano-malloc",
+   "outcome": "left: alias of 'newlib nano-malloc', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-24 17:52 UTC",
+   "why": "picolibc's malloc is derived from newlib's nano-malloc."
+  }
+ ],
+ "ptmalloc3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:52 UTC",
+   "why": "ptmalloc3 is a named version of ptmalloc, referred to by name."
+  }
+ ],
+ "rlsf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:52 UTC",
+   "why": "rlsf is a real Rust TLSF allocator implementation."
+  }
+ ],
+ "rp": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Benchmark shorthand tag, not a name a player would type."
+  }
+ ],
+ "sc": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Benchmark shorthand tag, not a name a player would type."
+  }
+ ],
+ "sg": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Benchmark shorthand tag, not a name a player would type."
+  }
+ ],
+ "sm": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Benchmark shorthand tag, not a name a player would type."
+  }
+ ],
+ "sn": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Benchmark shorthand tag, not a name a player would type."
+  }
+ ],
+ "sys_heap": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Zephyr's sys_heap is a real named allocator."
+  }
+ ],
+ "tinyalloc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "tinyalloc is a real small C allocator."
+  }
+ ],
+ "uClibc malloc-simple": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "uClibc malloc-simple is a real named allocator."
+  }
+ ],
+ "uClibc malloc-standard": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "uClibc malloc-standard is a real named allocator (dlmalloc-based)."
+  }
+ ],
  "umm_malloc": [
   {
    "outcome": "accepted",
@@ -178,6 +1064,45 @@
    "verdict": "accept",
    "when": "2026-12-22 05:40 UTC",
    "why": "umm_malloc is a real embedded allocator library."
+  }
+ ],
+ "watchmalloc": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-24 17:52 UTC",
+   "why": "watchmalloc is a Solaris debugging malloc, a checking tool."
+  }
+ ],
+ "wee_alloc": [
+  {
+   "first_why": "wee_alloc is a real Rust/Wasm allocator; scope fit unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Real named Rust/Wasm heap allocator."
+  }
+ ],
+ "xzone malloc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "xzone malloc is Apple's newer named allocator."
+  }
+ ],
+ "yal": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:15 UTC",
+   "why": "Benchmark shorthand tag, not a name a player would type."
   }
  ]
 }

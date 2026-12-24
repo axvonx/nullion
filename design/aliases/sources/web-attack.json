@@ -526,6 +526,26 @@
    "title": "DOM clobbering",
    "wikidata": []
   },
+  "DROWN attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "lead": "The <b>DROWN</b> (<b>Decrypting RSA with Obsolete and Weakened eNcryption</b>) attack is a cross-protocol security bug that attacks servers supporting modern SSLv3/TLS protocol suites by using their support for the obsolete, insecure, SSL v2 protocol to leverage an attack on connections using up-to-date protocols that would otherwise be secure. DROWN can affect all types of servers that offer services encrypted with SSLv3/TLS yet still support SSLv2, provided they share the same public key credentials between the two protocols.  Additionally, if the same public key certificate is used on a different server that supports SSLv2, the TLS server is also vulnerable due to the SSLv2 server leaking key information that can be used against the TLS server.",
+   "missing": false,
+   "qid": "Q22985864",
+   "redirects": {
+    "CVE-2016-0800": [
+     "Redirects from Common Vulnerabilities and Exposures"
+    ],
+    "DROWN": [
+     "Redirects mentioned in hatnotes"
+    ],
+    "Drown attack": []
+   },
+   "title": "DROWN attack",
+   "wikidata": [
+    "DROWN"
+   ]
+  },
   "Directory traversal attack": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -920,6 +940,20 @@
   }
  },
  "names": {
+  "Algorithm confusion attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Application Layer Protocol Confusion Analysis and Composition": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Blind SQLi": {
    "disambiguation": false,
    "fetched": "2026-12-22",
@@ -947,6 +981,13 @@
    "rcats": [],
    "redirect": true,
    "to": "SQL injection"
+  },
+  "Browser-powered desync": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Brute checker": {
    "disambiguation": false,
@@ -1044,6 +1085,15 @@
    "redirect": true,
    "to": "FREAK"
   },
+  "CVE-2016-0800": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from Common Vulnerabilities and Exposures"
+   ],
+   "redirect": true,
+   "to": "DROWN attack"
+  },
   "CWE-1022": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1110,6 +1160,13 @@
    "rcats": [],
    "redirect": true,
    "to": "DNS rebinding"
+  },
+  "Decrypting RSA with Obsolete and Weakened eNcryption": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "EAR": {
    "disambiguation": true,
@@ -1214,6 +1271,13 @@
   "HTML injection": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "HTTP Encrypted Information can be Stolen through TCP-windows": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -1414,12 +1478,26 @@
    "redirect": false,
    "to": "RIF"
   },
+  "RPO": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "RPO"
+  },
   "Regular expression Denial of Service - ReDoS": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "ReDoS"
+  },
+  "Return of Bleichenbacher's Oracle Threat": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Robert'); DROP TABLE Students;--": {
    "disambiguation": false,
@@ -1459,6 +1537,13 @@
   "Self cross-site scripting": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Session sidejacking": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -1572,6 +1657,13 @@
    "redirect": true,
    "to": "Cross-site scripting"
   },
+  "Unrestricted file upload": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Use of Web Link to Untrusted Target with window.opener Access": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1603,6 +1695,13 @@
   "XML entity expansion": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "XSW": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null

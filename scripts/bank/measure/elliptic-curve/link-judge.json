@@ -3,5 +3,10 @@
   "title": "Curve25519",
   "verdict": "own",
   "about": "Curve25519 elliptic curve used in cryptography"
+ },
+ "P-384": {
+  "title": "P-384",
+  "verdict": "own",
+  "about": "NIST P-384 elliptic curve used in cryptography"
  }
 }

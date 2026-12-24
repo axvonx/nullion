@@ -1,4 +1,44 @@
 {
+ "AAFFT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Ann Arbor FFT, Ann Arbor fast Fourier transform",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Additive FFT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Cantor additive FFT, Cantor's additive FFT, Gao-Mateer additive FFT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bergland real FFT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Bergland algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Binary-exchange FFT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called binary exchange algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Binary-exchange algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called binary exchange FFT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Bluestein's algorithm": [
   {
    "source": "https://en.wikipedia.org/wiki/Fast_Fourier_transform",
@@ -19,6 +59,30 @@
    "under": "probe.json",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Burrus-Eschenbacher algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Burrus-Eschenbacher PFA, in-place in-order prime factor FFT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cantor's additive FFT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Cantor FFT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Circle FFT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CFFT, Circle STARK FFT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Conjugate-pair FFT": [
@@ -42,12 +106,76 @@
    "when": "2026-12-06"
   }
  ],
+ "Dutt-Rokhlin algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Dutt-Rokhlin NUFFT, Dutt–Rokhlin NUFFT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ECFFT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Elliptic curve FFT, Elliptic curve fast Fourier transform",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Exponential of semicircle NUFFT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ES kernel NUFFT, FINUFFT algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Extended split-radix FFT": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "FFAST": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Fast Fourier Aliasing-based Sparse Transform",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FMM-FFT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called FMMFFT, fast multipole FFT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Frobenius FFT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Frobenius fast Fourier transform",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gao-Mateer FFT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Gao-Mateer additive FFT, Gao-Mateer algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gauss's FFT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Gauss FFT, Gauss algorithm 1805, Gauss's algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Generalized Goertzel algorithm": [
@@ -58,12 +186,40 @@
    "when": "2026-12-21"
   }
  ],
+ "Goertzel algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called sliding Goertzel DFT, sliding Goertzel algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Good-Thomas algorithm": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Cooley%E2%80%93Tukey_FFT_algorithm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Good 1958 FFT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Greengard-Lee NUFFT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Gaussian gridding NUFFT, accelerated NUFFT, fast Gaussian gridding",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Hexagonal fast Fourier transform": [
@@ -73,12 +229,132 @@
    "when": "2026-12-06"
   }
  ],
+ "Hopping DFT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called HDFT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kolba-Parks FFT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Kolba-Parks prime factor FFT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Lin-Chung-Han FFT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called LCH FFT, LCH additive FFT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Min-max NUFFT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Fessler-Sutton NUFFT, min-max interpolation NUFFT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Modulated sliding DFT": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Sliding_DFT",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called mSDFT, modulated SDFT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Nearly optimal sparse Fourier transform (sFFT)": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Sparse_Fourier_transform",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called sFFT 2.0, sFFT-2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Non-uniform FFT (NUFFT)": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called NFFT, NUFFT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Nonuniform FFT": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Non-uniform_discrete_Fourier_transform",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called NFFT, NUFFT, USFFT, non-uniform FFT, nonequispaced FFT, unequally spaced FFT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pencil decomposition FFT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 2D decomposition FFT, pencil FFT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Polar FFT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called polar fast Fourier transform",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pseudo-polar FFT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PPFFT, pseudopolar FFT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "R-FFAST": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called robust FFAST",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Radix-2/8 split-radix FFT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called radix-2/8 FFT, split-radix 2/8",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Radix-2^3": [
@@ -87,6 +363,12 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called radix-2 cubed, radix-23, radix-2³",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Radix-3": [
@@ -97,6 +379,20 @@
    "when": "2026-12-06"
   }
  ],
+ "Recursive cyclotomic factorization": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Split-radix_FFT_algorithm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Martens algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Row-column FFT": [
   {
    "source": "model memory",
@@ -105,12 +401,52 @@
    "when": "2026-12-21"
   }
  ],
+ "Runge-König algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Runge–König",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SOI FFT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called low-communication FFT, segment-of-interest FFT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Sande-Tukey": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Singleton FFT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Singleton mixed-radix FFT, Singleton's algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Slab decomposition FFT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 1D decomposition FFT, slab FFT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sorensen real-valued split-radix FFT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Sorensen real FFT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Sparse FFT": [
@@ -129,6 +465,20 @@
    "when": "2026-12-07"
   }
  ],
+ "Split vector-radix FFT": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Vector-radix_FFT_algorithm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called split-radix vector-radix FFT, vector split-radix FFT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Split-radix": [
   {
    "source": "https://en.wikipedia.org/wiki/Cooley%E2%80%93Tukey_FFT_algorithm",
@@ -143,6 +493,14 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Truncated Fourier transform": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called TFT, Truncated FFT, truncated FFT, van der Hoeven's TFT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Winograd FFT": [
@@ -165,6 +523,20 @@
    "text": "cache-oblivious",
    "via": "authority-finds.py (fft-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "pruned FFT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Markel pruning, Markel's FFT pruning",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Skinner pruning, Skinner's FFT pruning",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

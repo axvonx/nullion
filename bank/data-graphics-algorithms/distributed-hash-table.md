@@ -31,15 +31,15 @@ id: distributed-hash-table · domain: data-graphics-algorithms · status: approv
 - Prefix hash tree | PHT (auto)
 - Elliptics (auto)
 - Chord# (auto)
-- D1HT (auto)
+- D1HT | Distributed one-hop hash table (auto)
 - DHash (auto)
 - Distance Halving DHT (auto)
 - Dynomite (auto)
 - GlusterFS elastic hash (auto)
 - HyperCup (auto)
-- I2P NetDB (auto)
+- I2P NetDB | I2P network database (auto)
 - Meghdoot (auto)
-- ZHT (auto)
+- ZHT | zero-hop distributed hash table (auto)
 
 ## Heisenbug
 - Symphony (auto)
@@ -93,14 +93,32 @@ id: distributed-hash-table · domain: data-graphics-algorithms · status: approv
 - Simple Sloppy Semantic Database (auto)
 - Vuze DHT | Azureus DHT (auto)
 - Rainbow Skip Graph (auto)
+- Broose (auto)
+- Canon (auto)
+- Entangled (auto)
+- Khashmir (auto)
+- Mercury (auto)
+- P-Ring (auto)
+- Whānau (auto)
+- Znet (auto)
+- Freenet (auto)
+- GlusterFS DHT (auto)
+- Holochain (auto)
+- GNUnet (auto)
+- Beehive (auto)
+- HyperDHT (auto)
+- OneHop (auto)
+- Open Chord (auto)
+- RELOAD | Resource Location and Discovery (auto)
+- Swarm (auto)
+- TON DHT | The Open Network DHT (auto)
 
 ## Bit Flip
 - Overnet
   note: Overnet was an early large-scale Kademlia network from eDonkey maker MetaMachine. MetaMachine shut it down after agreeing in 2006 to pay the RIAA $30 million, and in 2007 the Storm worm botnet used the Overnet protocol for peer-to-peer command and control.
 
 ## Inbox
-- Freenet (suggested: npe)
-- GNUnet (suggested: race)
 - Chimera (suggested: race)
 - HyperDex (suggested: race)
 - Ulysses (suggested: heisenbug)
+- rrDHT (suggested: heisenbug)

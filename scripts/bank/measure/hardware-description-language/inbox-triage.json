@@ -19,6 +19,25 @@
    "verdict": "accept",
    "when": "2026-12-22 05:30 UTC",
    "why": "Yale's ACT is a language for describing asynchronous circuits"
+  },
+  {
+   "first_why": "ACT is an asynchronous circuit HDL from Yale, listed on awesome-hdl; likely real but namesake-prone.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PDL (Ambiguous bare name; PDL as pipeline description language is unclear and I am not sure it exists as a named HDL; unverified, too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Yale AVLSI ACT language describes asynchronous circuits; a real HDL."
+  }
+ ],
+ "AMAZE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PDL (Ambiguous bare name; PDL as pipeline description language is unclear and I am not sure it exists as a named HDL; unverified, too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "AMAZE is a real Signetics PLD hardware description language."
   }
  ],
  "AMPLE": [
@@ -45,6 +64,24 @@
    "why": "Describes boundary-scan test features, not hardware for simulation or synthesis"
   }
  ],
+ "Bach C": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PDL (Ambiguous bare name; PDL as pipeline description language is unclear and I am not sure it exists as a named HDL; unverified, too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Bach C is a real hardware-synthesis C-based language from Sharp."
+  }
+ ],
+ "Blarney": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PDL (Ambiguous bare name; PDL as pipeline description language is unclear and I am not sure it exists as a named HDL; unverified, too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Blarney is a real Haskell-embedded HDL from Matthew Naylor."
+  }
+ ],
  "CDL": [
   {
    "first_why": "Computer Design Language (HDL) vs Circuit Description Language (netlist); ambiguous.",
@@ -55,6 +92,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:30 UTC",
    "why": "Chu's Computer Design Language (1965) is a historical HDL; netlist sense aside."
+  }
+ ],
+ "Caisson": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PDL (Ambiguous bare name; PDL as pipeline description language is unclear and I am not sure it exists as a named HDL; unverified, too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Caisson is a real hardware description language for secure information flow (Cornell/UCSB)."
   }
  ],
  "Calyx": [
@@ -87,6 +133,15 @@
    "why": "DFiant is a Scala-embedded HDL, later renamed DFHDL."
   }
  ],
+ "DIME-C": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PDL (Ambiguous bare name; PDL as pipeline description language is unclear and I am not sure it exists as a named HDL; unverified, too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "DIME-C is a real C-like language for FPGA design, listed on Wikipedia."
+  }
+ ],
  "Esterel": [
   {
    "outcome": "accepted",
@@ -94,6 +149,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:55 UTC",
    "why": "Esterel is a synchronous language used for hardware; Wikipedia lists it under HDLs."
+  }
+ ],
+ "Flow to HDL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PDL (Ambiguous bare name; PDL as pipeline description language is unclear and I am not sure it exists as a named HDL; unverified, too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Flow to HDL is in Wikipedia's Hardware description languages category."
   }
  ],
  "HDCaml": [
@@ -126,6 +190,15 @@
    "why": "Names the HACKT toolkit, not its HAC language"
   }
  ],
+ "Instant-SoC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PDL (Ambiguous bare name; PDL as pipeline description language is unclear and I am not sure it exists as a named HDL; unverified, too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Instant-SoC is a real C-to-HDL FPGA language, listed on Wikipedia."
+  }
+ ],
  "Julia-Verilog": [
   {
    "first_why": "Julia-Verilog is likely a Julia tool for Verilog, not clearly a language.",
@@ -146,6 +219,47 @@
    "verdict": "accept",
    "when": "2026-12-22 05:30 UTC",
    "why": "Julia-embedded hardware description that generates Verilog, listed as an HDL"
+  },
+  {
+   "first_why": "Julia-Verilog is likely a Julia tool for Verilog, not clearly a language.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PDL (Ambiguous bare name; PDL as pipeline description language is unclear and I am not sure it exists as a named HDL; unverified, too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Julia-embedded hardware description that generates Verilog, listed as an HDL"
+  }
+ ],
+ "Kansas Lava": [
+  {
+   "of": "Lava",
+   "outcome": "aliased to Lava",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PDL (Ambiguous bare name; PDL as pipeline description language is unclear and I am not sure it exists as a named HDL; unverified, too generic.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Kansas Lava is a Haskell Lava implementation from the University of Kansas."
+  }
+ ],
+ "LARD": [
+  {
+   "first_why": "LARD is a real asynchronous-hardware language, but uncertain how experts classify it.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PDL (Ambiguous bare name; PDL as pipeline description language is unclear and I am not sure it exists as a named HDL; unverified, too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Manchester's LARD, a language for modelling asynchronous hardware."
+  }
+ ],
+ "LOG/iC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PDL (Ambiguous bare name; PDL as pipeline description language is unclear and I am not sure it exists as a named HDL; unverified, too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "LOG/iC is a real Isdata PLD design language."
   }
  ],
  "Lucid": [
@@ -158,6 +272,37 @@
    "verdict": "accept",
    "when": "2026-12-22 05:30 UTC",
    "why": "Alchitry's Lucid is an FPGA hardware description language."
+  },
+  {
+   "first_why": "Alchitry's Lucid is an FPGA HDL, but the name is shared with a dataflow language.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PDL (Ambiguous bare name; PDL as pipeline description language is unclear and I am not sure it exists as a named HDL; unverified, too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Alchitry's Lucid is an FPGA hardware description language."
+  }
+ ],
+ "Mitrion-C": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PDL (Ambiguous bare name; PDL as pipeline description language is unclear and I am not sure it exists as a named HDL; unverified, too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Mitrion-C is a real C-like language for FPGA hardware design, listed on Wikipedia."
+  }
+ ],
+ "PDL": [
+  {
+   "first_why": "PDL pipeline description language is ambiguous; not confidently an established HDL.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Ambiguous bare name; PDL as pipeline description language is unclear and I am not sure it exists as a named HDL; unverified, too generic.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PDL (Ambiguous bare name; PDL as pipeline description language is unclear and I am not sure it exists as a named HDL; unverified, too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "PDL (PipeDL), a PLDI 2022 language for designing pipelined processors."
   }
  ],
  "PHDL": [
@@ -167,6 +312,18 @@
    "verdict": "accept",
    "when": "2026-12-18 01:55 UTC",
    "why": "PHDL is a Python-like hardware description language for PCB netlists; real named language."
+  }
+ ],
+ "PLPL": [
+  {
+   "first_why": "PLPL is obscure; cannot confirm it as an HDL.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PDL (Ambiguous bare name; PDL as pipeline description language is unclear and I am not sure it exists as a named HDL; unverified, too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "AMD's PLPL, a programmable-logic language for PAL devices."
   }
  ],
  "PyCoRAM": [
@@ -181,6 +338,15 @@
    "why": "Python CoRAM memory-architecture framework, not a hardware language"
   }
  ],
+ "PyGears": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PDL (Ambiguous bare name; PDL as pipeline description language is unclear and I am not sure it exists as a named HDL; unverified, too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "PyGears is a real Python-embedded hardware design framework/language."
+  }
+ ],
  "Quokka": [
   {
    "first_why": "Quokka is an obscure hardware tool; not confirmed as an HDL.",
@@ -191,6 +357,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:55 UTC",
    "why": "Quokka is a C#-embedded hardware language targeting Verilog/VHDL"
+  }
+ ],
+ "SA-C": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PDL (Ambiguous bare name; PDL as pipeline description language is unclear and I am not sure it exists as a named HDL; unverified, too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "SA-C is a single-assignment C language for FPGA hardware compilation."
   }
  ],
  "SAFL": [
@@ -214,6 +389,27 @@
    "why": "SFL (Structured Function description Language) is NTT's hardware description language."
   }
  ],
+ "Sapper": [
+  {
+   "first_why": "Sapper is a secure HDL (Sapper) in research, uncertain; namesake risk.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PDL (Ambiguous bare name; PDL as pipeline description language is unclear and I am not sure it exists as a named HDL; unverified, too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Sapper, ASPLOS 2014 HDL for enforcing hardware security policy."
+  }
+ ],
+ "SecVerilog": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PDL (Ambiguous bare name; PDL as pipeline description language is unclear and I am not sure it exists as a named HDL; unverified, too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "SecVerilog is a real Verilog extension for information-flow-secure hardware."
+  }
+ ],
  "Spatial": [
   {
    "first_why": "Spatial is a hardware-accelerator language; HDL status debatable, name ambiguous.",
@@ -224,6 +420,36 @@
    "verdict": "accept",
    "when": "2026-12-18 01:55 UTC",
    "why": "Stanford Spatial is a high-level language for accelerator hardware"
+  }
+ ],
+ "Streams-C": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PDL (Ambiguous bare name; PDL as pipeline description language is unclear and I am not sure it exists as a named HDL; unverified, too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Streams-C is a real C-based FPGA hardware compilation language from Los Alamos."
+  }
+ ],
+ "TI-HDL": [
+  {
+   "first_why": "TI-HDL cannot be confirmed as a distinct named language.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PDL (Ambiguous bare name; PDL as pipeline description language is unclear and I am not sure it exists as a named HDL; unverified, too generic.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Possibly a Texas Instruments in-house HDL; cannot confirm it."
+  }
+ ],
+ "Transmogrifier C": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PDL (Ambiguous bare name; PDL as pipeline description language is unclear and I am not sure it exists as a named HDL; unverified, too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Transmogrifier C is a real C-based hardware description language from Toronto."
   }
  ],
  "XLS": [
@@ -254,6 +480,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:55 UTC",
    "why": "A URL, not a name; Darkroom is an image-processing language anyway."
+  }
+ ],
+ "muFP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PDL (Ambiguous bare name; PDL as pipeline description language is unclear and I am not sure it exists as a named HDL; unverified, too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "muFP is a real functional hardware description language by Sheeran."
   }
  ]
 }

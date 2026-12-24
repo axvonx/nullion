@@ -242,5 +242,201 @@
  "DLFloat": {
   "score": 1.04,
   "confidence": 0.48
+ },
+ "FP6": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "IEEE 754-2008 binary256": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "Largenum": {
+  "score": 0.49,
+  "confidence": 0.74
+ },
+ "Flexpoint": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "RGB9E5": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "decimal256": {
+  "score": 0.55,
+  "confidence": 0.76
+ },
+ "takum": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "20e4 depth float": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "FP6 E2M3": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "FP6 E3M2": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "FP8 E3M4": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "FP8 E4M3FNUZ": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "FP8 E5M2FNUZ": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "HFP8": {
+  "score": 0.36,
+  "confidence": 0.81
+ },
+ "HiFloat8": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ "Itanium 82-bit register format": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "MIL-STD-1750A 48-bit extended": {
+  "score": 0.2,
+  "confidence": 0.91
+ },
+ "Motorola 68881 packed decimal real": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "TI-83 BCD float": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "TI-89 SMAP II BCD float": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "TI-99/4A radix-100 float": {
+  "score": 0.12,
+  "confidence": 0.95
+ },
+ "Wozniak 6502 floating point": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "Xbox 360 7e3 float": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "Triple-double": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "Double-extended": {
+  "score": 1.02,
+  "confidence": 0.72
+ },
+ ".NET decimal": {
+  "score": 1.6,
+  "confidence": 0.61
+ },
+ "Java BigDecimal": {
+  "score": 1.25,
+  "confidence": 0.7
+ },
+ "Python decimal": {
+  "score": 1.39,
+  "confidence": 0.66
+ },
+ "BBC BASIC floating point": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "Locomotive BASIC 40-bit float": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "FP4": {
+  "score": 1.56,
+  "confidence": 0.39
+ },
+ "s10e5": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "Binary Integer Decimal": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "Minifloat": {
+  "score": 1.21,
+  "confidence": 0.73
+ },
+ "E8M0": {
+  "score": 0.52,
+  "confidence": 0.78
+ },
+ "AMD Am9511 floating point": {
+  "score": 0.21,
+  "confidence": 0.91
+ },
+ "Atari BCD floating point": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "HP Saturn BCD float": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "HP-41 BCD float": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "IBM 1620 floating point": {
+  "score": 0.2,
+  "confidence": 0.91
+ },
+ "IBM 704 floating point": {
+  "score": 0.29,
+  "confidence": 0.87
+ },
+ "MSX BASIC BCD float": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "PDP-11 FP11 floating-point format": {
+  "score": 0.3,
+  "confidence": 0.85
+ },
+ "SHARC 40-bit extended float": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "Sinclair ZX Spectrum 5-byte float": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "TMS320C3x floating point": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "Unsigned 10-bit float": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Unsigned 11-bit float": {
+  "score": 0.46,
+  "confidence": 0.79
+ },
+ "PMBus Linear-11": {
+  "score": 0.19,
+  "confidence": 0.92
  }
 }

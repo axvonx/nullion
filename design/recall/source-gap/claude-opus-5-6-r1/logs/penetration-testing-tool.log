@@ -1,0 +1,27 @@
+--- opus call, 35s, exit 0, prompt 9102 chars, stdout 7341 chars
+racker"]},
+{"name": "mfcuk", "aliases": ["MiFare Classic Universal toolKit"]},
+{"name": "KillerBee", "aliases": []},
+{"name": "Btlejack", "aliases": []},
+{"name": "GATTacker", "aliases": []},
+{"name": "crackle", "aliases": []},
+{"name": "Universal Radio Hacker", "aliases": ["URH"]},
+{"name": "RouterSploit", "aliases": ["Router Sploit"]},
+{"name": "Proxmark3", "aliases": ["Proxmark", "pm3"]}],
+"sources": [
+{"kind": "github", "ref": "V33RU/awesome-connected-things-sec", "path": "README.md", "why": "IoT, BLE, Zigbee and radio tool list"},
+{"kind": "url", "ref": "https://www.kali.org/tools/all-tools/", "path": "", "why": "indexes the RFID, Bluetooth and SDR packages"}]},
+{"kind": "AI red-teaming and LLM-driven pentest tools", "why": "They appeared mostly since 2021, after the established categories and lists took shape.", "answers": [
+{"name": "garak", "aliases": ["NVIDIA garak"]},
+{"name": "PyRIT", "aliases": ["Python Risk Identification Tool"]},
+{"name": "promptfoo", "aliases": []},
+{"name": "Counterfit", "aliases": ["Microsoft Counterfit"]},
+{"name": "PentestGPT", "aliases": ["Pentest GPT"]},
+{"name": "PentAGI", "aliases": []},
+{"name": "HexStrike AI", "aliases": ["HexStrike"]},
+{"name": "Strix", "aliases": []}],
+"sources": [
+{"kind": "github", "ref": "corca-ai/awesome-llm-security", "path": "README.md", "why": "LLM security list with a tools section"},
+{"kind": "url", "ref": "https://github.com/topics/ai-pentesting", "path": "", "why": "repos tagged as AI pentest tools"}]}
+]}
+stderr: usage: 6607 in, 4777 out

@@ -3,5 +3,25 @@
   "title": "preact signals",
   "verdict": "own",
   "about": "Preact's signals reactivity library for state management"
+ },
+ "LiveStore": {
+  "title": "livestore",
+  "verdict": "own",
+  "about": "LiveStore, the local-first reactive state/sync library"
+ },
+ "TanStack DB": {
+  "title": "tanstack db",
+  "verdict": "own",
+  "about": "TanStack DB, the reactive client-side database/store"
+ },
+ "Microstates": {
+  "title": "microstates",
+  "verdict": "namesake",
+  "about": "Microstates, the immutable state library for JavaScript"
+ },
+ "use-between": {
+  "title": "use-between",
+  "verdict": "own",
+  "about": "use-between, React hook for sharing state between components"
  }
 }

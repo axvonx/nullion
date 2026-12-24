@@ -21,3 +21,11 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-18
 
 - General Reality (suggested: heisenbug) — Company name alone; its HMD was the CyberEye
+
+## 2026-12-22
+
+- Android XR (suggested: race) — Android XR is a platform, out of scope.
+- Portals Technology (suggested: race) — Portals Technology is a company/tech listing, not a named headset.
+- VTime XR (suggested: race) — VTime XR is a social VR app, software.
+- Vision Systems International (suggested: heisenbug) — Vision Systems International is a company, not a product.
+- cue weapons systems (suggested: heisenbug) — Fragment describing helmet-display function, not a named headset product line.

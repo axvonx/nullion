@@ -1,0 +1,610 @@
+{
+ "cid": "bug-tracker",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "commercial hosted and small-vendor trackers",
+   "why": "The code sources are open-source trees and two open-source trackers, which rarely mention rival paid products.",
+   "answers": [
+    {
+     "name": "FogBugz",
+     "aliases": [
+      "Fog Bugz",
+      "Manuscript"
+     ]
+    },
+    {
+     "name": "Axosoft",
+     "aliases": [
+      "OnTime",
+      "Axosoft OnTime"
+     ]
+    },
+    {
+     "name": "Zoho BugTracker",
+     "aliases": [
+      "Zoho Bug Tracker"
+     ]
+    },
+    {
+     "name": "Lighthouse",
+     "aliases": [
+      "Lighthouse App",
+      "lighthouseapp"
+     ]
+    },
+    {
+     "name": "Sifter",
+     "aliases": [
+      "SifterApp"
+     ]
+    },
+    {
+     "name": "DoneDone",
+     "aliases": [
+      "Done Done"
+     ]
+    },
+    {
+     "name": "Unfuddle",
+     "aliases": [
+      "Unfuddle STACK"
+     ]
+    },
+    {
+     "name": "Countersoft Gemini",
+     "aliases": [
+      "Gemini"
+     ]
+    },
+    {
+     "name": "Bugify",
+     "aliases": []
+    },
+    {
+     "name": "Shortcut",
+     "aliases": [
+      "Clubhouse"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_issue-tracking_systems",
+     "path": "",
+     "why": "table includes proprietary and hosted systems"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Bug and issue tracking software",
+     "path": "",
+     "why": "articles on individual trackers"
+    }
+   ]
+  },
+  {
+   "kind": "enterprise ALM and change-management defect trackers",
+   "why": "These are licensed corporate suites used behind firewalls, so open-source trees and tracker code seldom name them.",
+   "answers": [
+    {
+     "name": "IBM Rational ClearQuest",
+     "aliases": [
+      "ClearQuest",
+      "Rational ClearQuest"
+     ]
+    },
+    {
+     "name": "HP Quality Center",
+     "aliases": [
+      "Quality Center",
+      "HP ALM",
+      "Mercury Quality Center",
+      "TestDirector"
+     ]
+    },
+    {
+     "name": "Helix ALM",
+     "aliases": [
+      "TestTrack",
+      "TestTrack Pro",
+      "Perforce ALM"
+     ]
+    },
+    {
+     "name": "Team Foundation Server",
+     "aliases": [
+      "TFS",
+      "Azure DevOps Server"
+     ]
+    },
+    {
+     "name": "Azure Boards",
+     "aliases": [
+      "Azure DevOps",
+      "Visual Studio Team Services",
+      "VSTS"
+     ]
+    },
+    {
+     "name": "Rational Team Concert",
+     "aliases": [
+      "RTC",
+      "IBM Engineering Workflow Management"
+     ]
+    },
+    {
+     "name": "StarTeam",
+     "aliases": [
+      "Borland StarTeam"
+     ]
+    },
+    {
+     "name": "PVCS Tracker",
+     "aliases": [
+      "Merant Tracker"
+     ]
+    },
+    {
+     "name": "Serena TeamTrack",
+     "aliases": [
+      "TeamTrack",
+      "Serena Business Manager"
+     ]
+    },
+    {
+     "name": "Polarion",
+     "aliases": [
+      "Polarion ALM"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_issue-tracking_systems",
+     "path": "",
+     "why": "lists enterprise trackers beside open-source ones"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Application_lifecycle_management",
+     "path": "",
+     "why": "names ALM suites"
+    }
+   ]
+  },
+  {
+   "kind": "vendor in-house trackers",
+   "why": "They are internal to one company and appear in source trees only as bare IDs or link prefixes, not as system names.",
+   "answers": [
+    {
+     "name": "Radar",
+     "aliases": [
+      "Apple Radar",
+      "rdar",
+      "RadarWeb"
+     ]
+    },
+    {
+     "name": "Buganizer",
+     "aliases": [
+      "Google Buganizer"
+     ]
+    },
+    {
+     "name": "Google Issue Tracker",
+     "aliases": [
+      "issuetracker.google.com"
+     ]
+    },
+    {
+     "name": "RAID",
+     "aliases": [
+      "Microsoft RAID"
+     ]
+    },
+    {
+     "name": "Product Studio",
+     "aliases": [
+      "Microsoft Product Studio"
+     ]
+    },
+    {
+     "name": "Microsoft Connect",
+     "aliases": [
+      "MS Connect"
+     ]
+    },
+    {
+     "name": "Bugster",
+     "aliases": [
+      "Sun Bugster"
+     ]
+    },
+    {
+     "name": "CDETS",
+     "aliases": [
+      "Cisco CDETS",
+      "Cisco Defect and Enhancement Tracking System"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Bug and issue tracking software",
+     "path": "",
+     "why": "covers the few in-house systems with articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Bug_tracking_system",
+     "path": "",
+     "why": "overview article that names example systems"
+    }
+   ]
+  },
+  {
+   "kind": "distributed and in-repository trackers",
+   "why": "They are small tools that keep issues inside version control, while the sources reflect central web trackers.",
+   "answers": [
+    {
+     "name": "git-bug",
+     "aliases": [
+      "git bug"
+     ]
+    },
+    {
+     "name": "Bugs Everywhere",
+     "aliases": [
+      "BE",
+      "bugseverywhere"
+     ]
+    },
+    {
+     "name": "ditz",
+     "aliases": []
+    },
+    {
+     "name": "TicGit",
+     "aliases": [
+      "ticgit-ng"
+     ]
+    },
+    {
+     "name": "git-issue",
+     "aliases": [
+      "git issue"
+     ]
+    },
+    {
+     "name": "git-dit",
+     "aliases": [
+      "git dit"
+     ]
+    },
+    {
+     "name": "SIT",
+     "aliases": [
+      "Serverless Information Tracker"
+     ]
+    },
+    {
+     "name": "Artemis",
+     "aliases": [
+      "Mercurial Artemis"
+     ]
+    },
+    {
+     "name": "Fossil",
+     "aliases": [
+      "Fossil tickets",
+      "Fossil SCM"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://dist-bugs.branchable.com/software/",
+     "path": "",
+     "why": "list of distributed bug trackers"
+    },
+    {
+     "kind": "github",
+     "ref": "dspinellis/git-issue",
+     "path": "README.md",
+     "why": "related-work section names similar tools"
+    }
+   ]
+  },
+  {
+   "kind": "trackers of lesser-known, regional and defunct forges",
+   "why": "The sources centre on standalone trackers and large upstream projects, not on the range of code hosts with built-in issues.",
+   "answers": [
+    {
+     "name": "SourceForge Tracker",
+     "aliases": [
+      "SourceForge",
+      "SourceForge tickets"
+     ]
+    },
+    {
+     "name": "Google Code",
+     "aliases": [
+      "Google Code issue tracker",
+      "Google Code Project Hosting"
+     ]
+    },
+    {
+     "name": "CodePlex",
+     "aliases": [
+      "CodePlex issue tracker"
+     ]
+    },
+    {
+     "name": "todo.sr.ht",
+     "aliases": [
+      "SourceHut",
+      "SourceHut todo",
+      "sr.ht"
+     ]
+    },
+    {
+     "name": "Pagure",
+     "aliases": [
+      "Pagure issues"
+     ]
+    },
+    {
+     "name": "Forgejo Issues",
+     "aliases": [
+      "Forgejo",
+      "Codeberg Issues"
+     ]
+    },
+    {
+     "name": "Gogs",
+     "aliases": [
+      "Gogs issues"
+     ]
+    },
+    {
+     "name": "OneDev",
+     "aliases": [
+      "OneDev issues"
+     ]
+    },
+    {
+     "name": "Gitee Issues",
+     "aliases": [
+      "Gitee"
+     ]
+    },
+    {
+     "name": "GForge",
+     "aliases": [
+      "FusionForge"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_source-code-hosting_facilities",
+     "path": "",
+     "why": "forge table with a bug-tracking feature column"
+    },
+    {
+     "kind": "github",
+     "ref": "awesome-selfhosted/awesome-selfhosted",
+     "path": "README.md",
+     "why": "lists self-hosted forges"
+    }
+   ]
+  },
+  {
+   "kind": "self-hosted open-source trackers outside the big names",
+   "why": "Only Trac and Mantis are read directly, so other PHP, .NET and Java trackers surface only by chance.",
+   "answers": [
+    {
+     "name": "BugTracker.NET",
+     "aliases": [
+      "BugTracker NET",
+      "btnet"
+     ]
+    },
+    {
+     "name": "The Bug Genie",
+     "aliases": [
+      "Bug Genie",
+      "Pachno"
+     ]
+    },
+    {
+     "name": "phpBugTracker",
+     "aliases": [
+      "php Bug Tracker"
+     ]
+    },
+    {
+     "name": "WebIssues",
+     "aliases": [
+      "Web Issues"
+     ]
+    },
+    {
+     "name": "BugNET",
+     "aliases": [
+      "Bug NET"
+     ]
+    },
+    {
+     "name": "Request Tracker",
+     "aliases": [
+      "RT",
+      "Best Practical RT"
+     ]
+    },
+    {
+     "name": "Tuleap",
+     "aliases": [
+      "Tuleap Tracker"
+     ]
+    },
+    {
+     "name": "OpenProject",
+     "aliases": [
+      "Open Project"
+     ]
+    },
+    {
+     "name": "JTrac",
+     "aliases": []
+    },
+    {
+     "name": "Eventum",
+     "aliases": [
+      "MySQL Eventum"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_issue-tracking_systems",
+     "path": "",
+     "why": "includes many open-source trackers"
+    },
+    {
+     "kind": "github",
+     "ref": "awesome-selfhosted/awesome-selfhosted",
+     "path": "README.md",
+     "why": "ticketing and project-management sections"
+    }
+   ]
+  },
+  {
+   "kind": "recent and non-English-market issue trackers",
+   "why": "Long-lived Western codebases do not refer to trackers launched lately or used mainly in China, Japan or Russia.",
+   "answers": [
+    {
+     "name": "Plane",
+     "aliases": [
+      "plane.so",
+      "makeplane"
+     ]
+    },
+    {
+     "name": "Huly",
+     "aliases": [
+      "Huly Platform"
+     ]
+    },
+    {
+     "name": "ZenTao",
+     "aliases": [
+      "Zen Tao",
+      "Chandao"
+     ]
+    },
+    {
+     "name": "TAPD",
+     "aliases": [
+      "Tencent TAPD"
+     ]
+    },
+    {
+     "name": "PingCode",
+     "aliases": [
+      "Ping Code"
+     ]
+    },
+    {
+     "name": "Backlog",
+     "aliases": [
+      "Nulab Backlog"
+     ]
+    },
+    {
+     "name": "Yandex Tracker",
+     "aliases": [
+      "Yandex.Tracker"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/issue-tracker",
+     "path": "",
+     "why": "topic page surfaces recent trackers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/bug-tracker",
+     "path": "",
+     "why": "topic page includes regional projects"
+    }
+   ]
+  },
+  {
+   "kind": "visual website-feedback bug trackers",
+   "why": "These are browser-widget products for web agencies and testers, a medium that systems codebases never mention.",
+   "answers": [
+    {
+     "name": "BugHerd",
+     "aliases": [
+      "Bug Herd"
+     ]
+    },
+    {
+     "name": "Marker.io",
+     "aliases": [
+      "Marker"
+     ]
+    },
+    {
+     "name": "Usersnap",
+     "aliases": [
+      "User Snap"
+     ]
+    },
+    {
+     "name": "Userback",
+     "aliases": [
+      "User Back"
+     ]
+    },
+    {
+     "name": "Jam",
+     "aliases": [
+      "jam.dev"
+     ]
+    },
+    {
+     "name": "Gleap",
+     "aliases": [
+      "gleap.io"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://marker.io/blog/bug-tracking-tools",
+     "path": "",
+     "why": "vendor roundup of bug tracking tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.g2.com/categories/bug-tracking",
+     "path": "",
+     "why": "commercial product directory for the category"
+    }
+   ]
+  }
+ ]
+}

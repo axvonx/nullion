@@ -1,0 +1,21 @@
+--- opus call, 41s, exit 0, prompt 9839 chars, stdout 9034 chars
+ses": ["@normy/core"]},
+{"name": "RTK Query", "aliases": ["RTKQ", "Redux Toolkit Query"]}],
+"sources": [
+{"kind": "github", "ref": "chentsulin/awesome-graphql", "path": "README.md", "why": "lists GraphQL clients with caches"},
+{"kind": "url", "ref": "https://registry.npmjs.org/-/v1/search?text=keywords:normalized-cache&size=250", "path": "", "why": "npm normalised caches"}]},
+{"kind": "Pre-React MVC model and data layers", "why": "These date from about 2008-2014 and are known as MVC frameworks, a label the state-management filter does not match.", "answers": [
+{"name": "Backbone.js", "aliases": ["Backbone", "Backbone models"]},
+{"name": "Ember Data", "aliases": ["ember-data", "WarpDrive"]},
+{"name": "Knockout.js", "aliases": ["Knockout", "KnockoutJS", "Knockout observables"]},
+{"name": "Spine.js", "aliases": ["Spine"]},
+{"name": "CanJS", "aliases": ["can.js", "can-observe", "can-define"]},
+{"name": "Ampersand.js", "aliases": ["ampersand-state", "ampersand-model", "AmpersandJS"]},
+{"name": "JSData", "aliases": ["js-data", "angular-data"]},
+{"name": "Knockback.js", "aliases": ["Knockback"]}],
+"sources": [
+{"kind": "github", "ref": "tastejs/todomvc", "path": "learn.json", "why": "enumerates MVC-era frameworks"},
+{"kind": "wiki", "ref": "Category:JavaScript web frameworks", "path": "", "why": "includes historical MVC frameworks"},
+{"kind": "url", "ref": "https://registry.npmjs.org/-/v1/search?text=keywords:backbone&size=250", "path": "", "why": "Backbone-era model packages"}]}
+]}
+stderr: usage: 7070 in, 5525 out

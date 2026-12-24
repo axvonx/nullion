@@ -493,5 +493,1057 @@
    "deplibs",
    "elf"
   ]
+ ],
+ ".note.netbsd.ident": [
+  [
+   ".note.netbsd.ident",
+   null
+  ]
+ ],
+ ".rela.data": [
+  [
+   ".rela.data",
+   null
+  ]
+ ],
+ "__ksymtab_gpl": [
+  [
+   "__ksymtab_gpl",
+   null
+  ]
+ ],
+ ".line": [
+  [
+   ".line",
+   "elf"
+  ]
+ ],
+ ".text.unlikely": [
+  [
+   ".text.unlikely",
+   null
+  ]
+ ],
+ ".fuse": [
+  [
+   ".fuse",
+   "avr"
+  ]
+ ],
+ ".SUNW_capchain": [
+  [
+   ".sunw_capchain",
+   null
+  ]
+ ],
+ ".gptab": [
+  [
+   ".gptab",
+   null
+  ]
+ ],
+ ".gnu.lto_.opts": [
+  [
+   ".gnu.lto_.opts",
+   null
+  ]
+ ],
+ ".isr_vector": [
+  [
+   ".isr_vector",
+   null
+  ],
+  [
+   "isr_vector",
+   null
+  ]
+ ],
+ ".debug_line_str": [
+  [
+   ".debug_line_str",
+   null
+  ]
+ ],
+ ".go.buildinfo": [
+  [
+   ".go.buildinfo",
+   null
+  ]
+ ],
+ ".ccmram": [
+  [
+   ".ccmram",
+   null
+  ]
+ ],
+ ".lrodata": [
+  [
+   ".lrodata",
+   null
+  ]
+ ],
+ ".eeprom": [
+  [
+   ".eeprom",
+   "avr"
+  ],
+  [
+   "eeprom section",
+   "avr"
+  ]
+ ],
+ ".MIPS.options": [
+  [
+   ".mips.options",
+   null
+  ]
+ ],
+ ".gnu.conflict": [
+  [
+   ".gnu.conflict",
+   null
+  ]
+ ],
+ ".dram0.data": [
+  [
+   ".dram0.data",
+   null
+  ]
+ ],
+ ".SUNW_capinfo": [
+  [
+   ".sunw_capinfo",
+   null
+  ]
+ ],
+ ".SUNW_cap": [
+  [
+   ".sunw_cap",
+   null
+  ]
+ ],
+ ".note.android.ident": [
+  [
+   ".note.android.ident",
+   null
+  ]
+ ],
+ "kprobe": [
+  [
+   "kprobe",
+   "bpf"
+  ]
+ ],
+ ".BTF.ext": [
+  [
+   ".btf.ext",
+   null
+  ],
+  [
+   "btf.ext",
+   null
+  ]
+ ],
+ ".orc_unwind": [],
+ ".SUNW_ancillary": [
+  [
+   ".sunw_ancillary",
+   null
+  ]
+ ],
+ ".data.rel.ro": [
+  [
+   ".data.rel.ro",
+   null
+  ],
+  [
+   "data.rel.ro",
+   null
+  ]
+ ],
+ ".noinit": [
+  [
+   ".noinit",
+   null
+  ],
+  [
+   "noinit",
+   "section"
+  ]
+ ],
+ ".opd": [
+  [
+   ".opd",
+   "powerpc"
+  ],
+  [
+   ".opd",
+   "elf"
+  ]
+ ],
+ ".debug_rnglists": [
+  [
+   ".debug_rnglists",
+   null
+  ]
+ ],
+ ".smp_locks": [
+  [
+   ".smp_locks",
+   null
+  ]
+ ],
+ "__bug_table": [],
+ ".data1": [
+  [
+   ".data1",
+   null
+  ]
+ ],
+ ".debug_loc": [
+  [
+   ".debug_loc",
+   null
+  ],
+  [
+   "debug_loc",
+   null
+  ]
+ ],
+ ".debug_pubnames": [
+  [
+   ".debug_pubnames",
+   null
+  ]
+ ],
+ ".SUNW_symtabsort": [
+  [
+   ".sunw_symtabsort",
+   null
+  ]
+ ],
+ "SUNW_ancillary_strtab": [
+  [
+   "sunw_ancillary_strtab",
+   null
+  ]
+ ],
+ ".gnu.build.attributes": [
+  [
+   ".gnu.build.attributes",
+   null
+  ]
+ ],
+ ".AMDGPU.config": [
+  [
+   ".amdgpu.config",
+   null
+  ]
+ ],
+ ".gdb_index": [
+  [
+   ".gdb_index",
+   null
+  ]
+ ],
+ ".preinit_array": [
+  [
+   "preinit_array",
+   null
+  ],
+  [
+   ".preinit_array",
+   null
+  ]
+ ],
+ ".note.openbsd.ident": [
+  [
+   ".note.openbsd.ident",
+   null
+  ]
+ ],
+ ".flash.rodata": [
+  [
+   ".flash.rodata",
+   null
+  ]
+ ],
+ ".SUNW_ldynsym": [
+  [
+   ".sunw_ldynsym",
+   null
+  ]
+ ],
+ ".debug_macro": [
+  [
+   ".debug_macro",
+   null
+  ],
+  [
+   "debug_macro",
+   null
+  ]
+ ],
+ ".gnu.warning": [
+  [
+   ".gnu.warning",
+   null
+  ]
+ ],
+ ".gnu.attributes": [
+  [
+   ".gnu.attributes",
+   null
+  ]
+ ],
+ ".SUNW_symtlssort": [
+  [
+   ".sunw_symtlssort",
+   null
+  ]
+ ],
+ ".SUNW_dynsymnsort": [
+  [
+   ".sunw_dynsymnsort",
+   null
+  ]
+ ],
+ ".vectors": [
+  [
+   ".vectors",
+   "section"
+  ],
+  [
+   ".vectors",
+   "elf"
+  ]
+ ],
+ ".stabstr": [
+  [
+   ".stabstr",
+   null
+  ]
+ ],
+ "__versions": [
+  [
+   "__versions",
+   "module"
+  ]
+ ],
+ ".sdata": [
+  [
+   ".sdata",
+   null
+  ]
+ ],
+ ".igot.plt": [
+  [
+   ".igot.plt",
+   null
+  ]
+ ],
+ ".ldata": [
+  [
+   ".ldata",
+   "elf"
+  ]
+ ],
+ ".SUNW_dyntlssort": [
+  [
+   ".sunw_dyntlssort",
+   null
+  ]
+ ],
+ ".debug_types": [
+  [
+   ".debug_types",
+   null
+  ]
+ ],
+ ".symtab_shndx": [
+  [
+   ".symtab_shndx",
+   null
+  ],
+  [
+   "symtab_shndx",
+   null
+  ]
+ ],
+ ".plt.sec": [
+  [
+   ".plt.sec",
+   null
+  ],
+  [
+   "plt.sec",
+   null
+  ]
+ ],
+ ".maps": [
+  [
+   ".maps",
+   "bpf"
+  ],
+  [
+   "maps section",
+   "bpf"
+  ]
+ ],
+ ".altinstructions": [
+  [
+   ".altinstructions",
+   null
+  ],
+  [
+   "altinstructions",
+   null
+  ]
+ ],
+ ".tdata1": [
+  [
+   ".tdata1",
+   null
+  ]
+ ],
+ ".sframe": [
+  [
+   ".sframe",
+   null
+  ],
+  [
+   "sframe",
+   null
+  ]
+ ],
+ ".IA_64.unwind": [
+  [
+   ".ia_64.unwind",
+   null
+  ]
+ ],
+ ".note.gnu.gold-version": [
+  [
+   ".note.gnu.gold-version",
+   null
+  ]
+ ],
+ ".rodata1": [
+  [
+   ".rodata1",
+   null
+  ]
+ ],
+ "SUNW_phname": [
+  [
+   "sunw_phname",
+   null
+  ]
+ ],
+ ".gnu_debugdata": [
+  [
+   ".gnu_debugdata",
+   null
+  ]
+ ],
+ ".gopclntab": [
+  [
+   ".gopclntab",
+   null
+  ],
+  [
+   "gopclntab",
+   null
+  ]
+ ],
+ ".rela.eh_frame": [
+  [
+   ".rela.eh_frame",
+   null
+  ]
+ ],
+ ".static_call_sites": [
+  [
+   ".static_call_sites",
+   null
+  ]
+ ],
+ ".PPC.EMB.apuinfo": [
+  [
+   ".ppc.emb.apuinfo",
+   null
+  ]
+ ],
+ ".debug": [
+  [
+   ".debug section",
+   "elf"
+  ]
+ ],
+ ".gnu.version_d": [
+  [
+   "verdef",
+   "elf"
+  ]
+ ],
+ ".ARM.exidx": [
+  [
+   ".arm.exidx",
+   null
+  ],
+  [
+   "exidx",
+   "arm"
+  ]
+ ],
+ ".stack": [
+  [
+   ".stack section",
+   "elf"
+  ]
+ ],
+ "SUNW_version": [
+  [
+   "sunw_version",
+   null
+  ]
+ ],
+ ".SUNW_ctf": [
+  [
+   ".sunw_ctf",
+   null
+  ],
+  [
+   "ctf section",
+   "elf"
+  ]
+ ],
+ ".gnu.prelink_undo": [
+  [
+   ".gnu.prelink_undo",
+   null
+  ]
+ ],
+ ".ARM.extab": [
+  [
+   ".arm.extab",
+   null
+  ],
+  [
+   "extab",
+   "arm"
+  ]
+ ],
+ ".conflict": [
+  [
+   ".conflict",
+   "elf"
+  ]
+ ],
+ ".SUNW_dynsymsort": [
+  [
+   ".sunw_dynsymsort",
+   null
+  ]
+ ],
+ ".data.rel.ro.local": [
+  [
+   ".data.rel.ro.local",
+   null
+  ]
+ ],
+ ".llvm_addrsig": [
+  [
+   ".llvm_addrsig",
+   null
+  ]
+ ],
+ ".head.text": [
+  [
+   ".head.text",
+   null
+  ]
+ ],
+ ".exit.text": [
+  [
+   ".exit.text",
+   null
+  ]
+ ],
+ ".note.go.buildid": [
+  [
+   ".note.go.buildid",
+   null
+  ]
+ ],
+ ".sbss": [
+  [
+   ".sbss",
+   null
+  ]
+ ],
+ ".MIPS.abiflags": [
+  [
+   ".mips.abiflags",
+   null
+  ],
+  [
+   "abiflags",
+   "mips"
+  ]
+ ],
+ "__kcrctab": [
+  [
+   "__kcrctab",
+   null
+  ]
+ ],
+ ".lbss": [
+  [
+   ".lbss",
+   null
+  ]
+ ],
+ ".debug_str_offsets": [
+  [
+   ".debug_str_offsets",
+   null
+  ]
+ ],
+ ".SUNW_syminfo": [
+  [
+   ".sunw_syminfo",
+   null
+  ]
+ ],
+ ".lit8": [
+  [
+   ".lit8",
+   null
+  ]
+ ],
+ ".progmem.data": [
+  [
+   ".progmem.data",
+   null
+  ]
+ ],
+ ".text.hot": [
+  [
+   ".text.hot",
+   null
+  ]
+ ],
+ ".iplt": [
+  [
+   ".iplt",
+   null
+  ]
+ ],
+ ".SUNW_symsort": [
+  [
+   ".sunw_symsort",
+   null
+  ]
+ ],
+ ".debug_loclists": [
+  [
+   ".debug_loclists",
+   null
+  ]
+ ],
+ ".text.startup": [
+  [
+   ".text.startup",
+   null
+  ]
+ ],
+ "__libc_atexit": [
+  [
+   "__libc_atexit",
+   null
+  ]
+ ],
+ ".note.package": [
+  [
+   ".note.package",
+   null
+  ]
+ ],
+ "license": [
+  [
+   "license section",
+   "bpf"
+  ],
+  [
+   "license",
+   "bpf"
+  ]
+ ],
+ ".jcr": [
+  [
+   ".jcr",
+   "elf"
+  ]
+ ],
+ "SUNW_reloc": [
+  [
+   "sunw_reloc",
+   null
+  ]
+ ],
+ "tracepoint": [
+  [
+   "tracepoint",
+   "bpf"
+  ]
+ ],
+ ".note": [
+  [
+   "note section",
+   "elf"
+  ],
+  [
+   ".note",
+   "elf"
+  ]
+ ],
+ ".SUNW_signature": [
+  [
+   ".sunw_signature",
+   null
+  ]
+ ],
+ "SUNW_heap": [
+  [
+   "sunw_heap",
+   null
+  ]
+ ],
+ ".SUNW_move": [
+  [
+   ".sunw_move",
+   null
+  ]
+ ],
+ ".gnu.liblist": [
+  [
+   ".gnu.liblist",
+   null
+  ]
+ ],
+ ".debug_gdb_scripts": [
+  [
+   ".debug_gdb_scripts",
+   null
+  ],
+  [
+   "debug_gdb_scripts",
+   null
+  ]
+ ],
+ ".SUNW_bss": [
+  [
+   ".sunw_bss",
+   null
+  ]
+ ],
+ ".SUNW_symtabnsort": [
+  [
+   ".sunw_symtabnsort",
+   null
+  ]
+ ],
+ ".group": [
+  [
+   "section group",
+   "elf"
+  ],
+  [
+   ".group",
+   "elf"
+  ]
+ ],
+ ".toc": [
+  [
+   ".toc",
+   "powerpc"
+  ],
+  [
+   ".toc",
+   "elf"
+  ]
+ ],
+ ".riscv.attributes": [
+  [
+   ".riscv.attributes",
+   null
+  ]
+ ],
+ "__mcount_loc": [
+  [
+   "__mcount_loc",
+   null
+  ]
+ ],
+ "xdp": [
+  [
+   "xdp",
+   "bpf"
+  ]
+ ],
+ ".rel.text": [
+  [
+   ".rel.text",
+   null
+  ]
+ ],
+ ".altinstr_replacement": [
+  [
+   ".altinstr_replacement",
+   null
+  ],
+  [
+   "altinstr_replacement",
+   null
+  ]
+ ],
+ ".hipFatBinSegment": [
+  [
+   "hipfatbinsegment",
+   null
+  ]
+ ],
+ ".itablink": [
+  [
+   "itablink",
+   "go"
+  ],
+  [
+   "itablink",
+   "elf"
+  ]
+ ],
+ ".hip_fatbin": [
+  [
+   "hip_fatbin",
+   null
+  ]
+ ],
+ ".iram0.text": [
+  [
+   "iram0.text",
+   null
+  ],
+  [
+   "iram0",
+   "esp32"
+  ]
+ ],
+ ".nv.shared": [
+  [
+   "nv.shared",
+   "cuda"
+  ],
+  [
+   "nv.shared",
+   "elf"
+  ]
+ ],
+ "asan_globals": [
+  [
+   "asan_globals",
+   "section"
+  ],
+  [
+   "asan_globals",
+   "sanitizer"
+  ]
+ ],
+ ".gosymtab": [
+  [
+   "gosymtab",
+   "go"
+  ],
+  [
+   "gosymtab",
+   "elf"
+  ]
+ ],
+ ".nv.global": [
+  [
+   "nv.global",
+   "cuda"
+  ],
+  [
+   "nv.global",
+   "elf"
+  ]
+ ],
+ ".struct_ops": [
+  [
+   "struct_ops",
+   "bpf"
+  ],
+  [
+   "struct_ops",
+   "elf"
+  ]
+ ],
+ "__llvm_prf_data": [
+  [
+   "__llvm_prf_data",
+   null
+  ],
+  [
+   "llvm_prf_data",
+   null
+  ]
+ ],
+ "sk_msg": [
+  [
+   "sk_msg",
+   "bpf"
+  ],
+  [
+   "sk_msg",
+   "section"
+  ]
+ ],
+ "__patchable_function_entries": [
+  [
+   "__patchable_function_entries",
+   null
+  ],
+  [
+   "patchable_function_entries",
+   null
+  ]
+ ],
+ ".nv_fatbin": [
+  [
+   "nv_fatbin",
+   null
+  ]
+ ],
+ "__sancov_guards": [
+  [
+   "__sancov_guards",
+   null
+  ],
+  [
+   "sancov_guards",
+   null
+  ]
+ ],
+ ".noptrdata": [
+  [
+   "noptrdata",
+   null
+  ]
+ ],
+ "__libc_freeres_ptrs": [
+  [
+   "__libc_freeres_ptrs",
+   null
+  ],
+  [
+   "libc_freeres_ptrs",
+   null
+  ]
+ ],
+ ".nv.info": [
+  [
+   "nv.info",
+   "cuda"
+  ],
+  [
+   "nv.info",
+   "elf"
+  ]
+ ],
+ "__llvm_prf_names": [
+  [
+   "__llvm_prf_names",
+   null
+  ],
+  [
+   "llvm_prf_names",
+   null
+  ]
+ ],
+ ".note.dlopen": [
+  [
+   "note.dlopen",
+   null
+  ]
+ ],
+ ".noptrbss": [
+  [
+   "noptrbss",
+   null
+  ]
+ ],
+ "__llvm_prf_cnts": [
+  [
+   "__llvm_prf_cnts",
+   null
+  ],
+  [
+   "llvm_prf_cnts",
+   null
+  ]
+ ],
+ ".nvFatBinSegment": [
+  [
+   "nvfatbinsegment",
+   null
+  ]
+ ],
+ "xray_instr_map": [
+  [
+   "xray_instr_map",
+   null
+  ],
+  [
+   "xray_instr_map",
+   "section"
+  ]
+ ],
+ "__llvm_covmap": [
+  [
+   "__llvm_covmap",
+   null
+  ],
+  [
+   "llvm_covmap",
+   null
+  ]
+ ],
+ "cgroup_skb/ingress": [
+  [
+   "cgroup_skb/ingress",
+   null
+  ],
+  [
+   "cgroup/skb",
+   "ingress"
+  ]
+ ],
+ ".typelink": [
+  [
+   "typelink",
+   "go"
+  ],
+  [
+   "typelink",
+   "elf"
+  ]
+ ],
+ ".nv.constant0": [
+  [
+   "nv.constant0",
+   null
+  ]
  ]
 }

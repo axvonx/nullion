@@ -502,5 +502,707 @@
    "zydis",
    null
   ]
+ ],
+ "Apktool": [
+  [
+   "apktool",
+   null
+  ]
+ ],
+ "dedexer": [
+  [
+   "dedexer",
+   null
+  ]
+ ],
+ "unluac": [
+  [
+   "unluac",
+   null
+  ]
+ ],
+ "z80dasm": [
+  [
+   "z80dasm",
+   null
+  ]
+ ],
+ "Jakstab": [
+  [
+   "jakstab",
+   null
+  ]
+ ],
+ "DREAM": [
+  [
+   "dream",
+   "decompiler"
+  ]
+ ],
+ "Lida": [
+  [
+   "lida",
+   "disassembler"
+  ],
+  [
+   "linux interactive disassembler",
+   null
+  ]
+ ],
+ "wasm2wat": [
+  [
+   "wasm2wat",
+   null
+  ]
+ ],
+ "wasm-decompile": [
+  [
+   "wasm-decompile",
+   null
+  ]
+ ],
+ "BeaEngine": [
+  [
+   "beaengine",
+   null
+  ]
+ ],
+ "dis": [
+  [
+   "dis",
+   "disassembler"
+  ],
+  [
+   "dis",
+   "bytecode"
+  ]
+ ],
+ "LDasm": [
+  [
+   "ldasm",
+   null
+  ]
+ ],
+ "IRA": [
+  [
+   "ira",
+   "disassembler"
+  ]
+ ],
+ "envydis": [
+  [
+   "envydis",
+   null
+  ]
+ ],
+ "JPEXS Free Flash Decompiler": [
+  [
+   "jpexs",
+   null
+  ],
+  [
+   "jpexs free flash decompiler",
+   null
+  ],
+  [
+   "ffdec",
+   null
+  ]
+ ],
+ "DeDe": [
+  [
+   "dede",
+   "delphi"
+  ]
+ ],
+ "luadec": [
+  [
+   "luadec",
+   null
+  ]
+ ],
+ "BeebDis": [
+  [
+   "beebdis",
+   null
+  ]
+ ],
+ "Heimdall": [
+  [
+   "heimdall",
+   "ethereum"
+  ]
+ ],
+ "PyLingual": [
+  [
+   "pylingual",
+   null
+  ]
+ ],
+ "libdisasm": [
+  [
+   "libdisasm",
+   null
+  ]
+ ],
+ "Mocha": [
+  [
+   "mocha",
+   "decompiler"
+  ]
+ ],
+ "dxa": [
+  [
+   "dxa",
+   "disassembler"
+  ]
+ ],
+ "dcc6502": [
+  [
+   "dcc6502",
+   null
+  ]
+ ],
+ "CIASDIS": [
+  [
+   "ciasdis",
+   null
+  ]
+ ],
+ "W32Dasm": [
+  [
+   "w32dasm",
+   null
+  ]
+ ],
+ "SourceGen": [
+  [
+   "sourcegen",
+   "6502"
+  ]
+ ],
+ "HT Editor": [
+  [
+   "ht editor",
+   null
+  ]
+ ],
+ "OllyDbg": [
+  [
+   "ollydbg",
+   null
+  ],
+  [
+   "olly",
+   "debugger"
+  ]
+ ],
+ "VB Decompiler": [
+  [
+   "vb decompiler",
+   null
+  ],
+  [
+   "vbdecompiler",
+   null
+  ]
+ ],
+ "BAP": [
+  [
+   "binary analysis platform",
+   null
+  ],
+  [
+   "bap",
+   "binary"
+  ]
+ ],
+ "UQBT": [
+  [
+   "uqbt",
+   null
+  ],
+  [
+   "queensland binary translator",
+   null
+  ]
+ ],
+ "Phoenix": [
+  [
+   "phoenix",
+   "decompiler"
+  ]
+ ],
+ "libopcodes": [
+  [
+   "libopcodes",
+   null
+  ]
+ ],
+ "PEBrowse Professional": [
+  [
+   "pebrowse",
+   null
+  ]
+ ],
+ "Ddisasm": [
+  [
+   "ddisasm",
+   null
+  ]
+ ],
+ "objconv": [
+  [
+   "objconv",
+   null
+  ]
+ ],
+ "dumpbin": [
+  [
+   "dumpbin",
+   null
+  ]
+ ],
+ "mgbdis": [
+  [
+   "mgbdis",
+   null
+  ]
+ ],
+ "ChunkSpy": [
+  [
+   "chunkspy",
+   null
+  ]
+ ],
+ "rev.ng": [
+  [
+   "rev.ng",
+   null
+  ],
+  [
+   "revng",
+   null
+  ]
+ ],
+ "otool": [
+  [
+   "otool",
+   null
+  ]
+ ],
+ "dewolf": [
+  [
+   "dewolf",
+   null
+  ]
+ ],
+ "Cerbero Profiler": [
+  [
+   "cerbero profiler",
+   null
+  ]
+ ],
+ "SharpDisasm": [
+  [
+   "sharpdisasm",
+   null
+  ]
+ ],
+ "oatdump": [
+  [
+   "oatdump",
+   null
+  ]
+ ],
+ "Gigahorse": [
+  [
+   "gigahorse",
+   "decompiler"
+  ]
+ ],
+ "m2c": [
+  [
+   "m2c",
+   "decompiler"
+  ],
+  [
+   "mips to c",
+   null
+  ]
+ ],
+ "SmartDec": [
+  [
+   "smartdec",
+   null
+  ]
+ ],
+ "LJD": [
+  [
+   "ljd",
+   "luajit"
+  ]
+ ],
+ "nvdisasm": [
+  [
+   "nvdisasm",
+   null
+  ]
+ ],
+ "Metasm": [
+  [
+   "metasm",
+   null
+  ]
+ ],
+ "DCC": [
+  [
+   "dcc",
+   "decompiler"
+  ]
+ ],
+ "Interactive Delphi Reconstructor": [
+  [
+   "interactive delphi reconstructor",
+   null
+  ],
+  [
+   "idr",
+   "delphi"
+  ]
+ ],
+ "Regenerator": [
+  [
+   "regenerator",
+   "disassembler"
+  ]
+ ],
+ "angr": [
+  [
+   "angr",
+   "binary"
+  ]
+ ],
+ "Bastard": [
+  [
+   "bastard",
+   "disassembler"
+  ]
+ ],
+ "ded": [
+  [
+   "ded",
+   "android"
+  ]
+ ],
+ "ReSource": [
+  [
+   "resource",
+   "disassembler"
+  ]
+ ],
+ "PE Explorer": [
+  [
+   "pe explorer",
+   "disassembler"
+  ]
+ ],
+ "Online Disassembler": [
+  [
+   "onlinedisassembler",
+   null
+  ],
+  [
+   "online disassembler",
+   "oda"
+  ]
+ ],
+ "unidasm": [
+  [
+   "unidasm",
+   null
+  ]
+ ],
+ "REC Studio": [
+  [
+   "rec studio",
+   null
+  ],
+  [
+   "rec",
+   "decompiler"
+  ]
+ ],
+ "GDA": [
+  [
+   "gda",
+   "decompiler"
+  ]
+ ],
+ "Relyze": [
+  [
+   "relyze",
+   null
+  ]
+ ],
+ "spirv-dis": [
+  [
+   "spirv-dis",
+   null
+  ]
+ ],
+ "Dare": [
+  [
+   "dare",
+   "android"
+  ]
+ ],
+ "JustDecompile": [
+  [
+   "justdecompile",
+   null
+  ]
+ ],
+ "Hiew": [
+  [
+   "hiew",
+   null
+  ],
+  [
+   "hacker's view",
+   null
+  ]
+ ],
+ "Borg Disassembler": [
+  [
+   "borg disassembler",
+   null
+  ]
+ ],
+ "Medusa": [
+  [
+   "medusa",
+   "disassembler"
+  ]
+ ],
+ "Flasm": [
+  [
+   "flasm",
+   null
+  ]
+ ],
+ "Bytecode Viewer": [
+  [
+   "bytecode viewer",
+   null
+  ],
+  [
+   "bcv",
+   "bytecode"
+  ]
+ ],
+ "LLM4Decompile": [
+  [
+   "llm4decompile",
+   null
+  ]
+ ],
+ "Panoramix": [
+  [
+   "panoramix",
+   "ethereum"
+  ]
+ ],
+ "Sothink SWF Decompiler": [
+  [
+   "sothink swf decompiler",
+   null
+  ],
+  [
+   "sothink",
+   "flash"
+  ]
+ ],
+ "wasm-dis": [
+  [
+   "wasm-dis",
+   null
+  ]
+ ],
+ "yaxpeax": [
+  [
+   "yaxpeax",
+   null
+  ]
+ ],
+ "obj2asm": [
+  [
+   "obj2asm",
+   null
+  ]
+ ],
+ "cuobjdump": [
+  [
+   "cuobjdump",
+   null
+  ]
+ ],
+ "dz80": [
+  [
+   "dz80",
+   null
+  ]
+ ],
+ "unrpyc": [
+  [
+   "unrpyc",
+   null
+  ]
+ ],
+ "Champollion": [
+  [
+   "champollion",
+   "decompiler"
+  ]
+ ],
+ "wasm-objdump": [
+  [
+   "wasm-objdump",
+   null
+  ]
+ ],
+ "d52": [
+  [
+   "d52",
+   "disassembler"
+  ],
+  [
+   "d52",
+   "8052"
+  ]
+ ],
+ "UndertaleModTool": [
+  [
+   "undertalemodtool",
+   null
+  ],
+  [
+   "umt",
+   "undertale"
+  ]
+ ],
+ "Porosity": [
+  [
+   "porosity",
+   "ethereum"
+  ],
+  [
+   "porosity",
+   "decompiler"
+  ]
+ ],
+ "f9dasm": [
+  [
+   "f9dasm",
+   null
+  ],
+  [
+   "f9dasm",
+   "6809"
+  ]
+ ],
+ "spirv-cross": [
+  [
+   "spirv-cross",
+   null
+  ],
+  [
+   "spirv cross",
+   "shader"
+  ]
+ ],
+ "unpyc3": [
+  [
+   "unpyc3",
+   null
+  ],
+  [
+   "unpyc3",
+   "python"
+  ]
+ ],
+ "wdis": [
+  [
+   "wdis",
+   "watcom"
+  ],
+  [
+   "wdis",
+   "disassembler"
+  ]
+ ],
+ "DiztinGUIsh": [
+  [
+   "diztinguish",
+   null
+  ],
+  [
+   "diztinguish",
+   "snes"
+  ]
+ ],
+ "Hacker Disassembler Engine": [
+  [
+   "hacker disassembler engine",
+   null
+  ],
+  [
+   "hde",
+   "disassembler"
+  ],
+  [
+   "hde32",
+   "disassembler"
+  ]
+ ],
+ "SkoolKit": [
+  [
+   "skoolkit",
+   null
+  ],
+  [
+   "skool",
+   "disassembly"
+  ]
+ ],
+ "Dedaub Decompiler": [
+  [
+   "dedaub decompiler",
+   null
+  ],
+  [
+   "dedaub",
+   "decompiler"
+  ]
+ ],
+ "BIEW": [
+  [
+   "biew",
+   "disassembler"
+  ],
+  [
+   "biew",
+   "hex"
+  ]
+ ],
+ "UE Explorer": [
+  [
+   "ue explorer",
+   "unreal"
+  ],
+  [
+   "uexplorer",
+   "unreal"
+  ]
  ]
 }

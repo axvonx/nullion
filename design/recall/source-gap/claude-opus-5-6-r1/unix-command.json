@@ -1,0 +1,513 @@
+{
+ "cid": "unix-command",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "BSD administration commands from sbin and usr.sbin",
+   "why": "Only bin and usr.bin of the FreeBSD tree are listed, so programs that live in sbin and usr.sbin are never seen.",
+   "answers": [
+    {
+     "name": "ifconfig",
+     "aliases": []
+    },
+    {
+     "name": "route",
+     "aliases": []
+    },
+    {
+     "name": "newfs",
+     "aliases": [
+      "newfs_ufs"
+     ]
+    },
+    {
+     "name": "gpart",
+     "aliases": []
+    },
+    {
+     "name": "pfctl",
+     "aliases": []
+    },
+    {
+     "name": "kldload",
+     "aliases": []
+    },
+    {
+     "name": "tunefs",
+     "aliases": []
+    },
+    {
+     "name": "camcontrol",
+     "aliases": []
+    },
+    {
+     "name": "jexec",
+     "aliases": []
+    },
+    {
+     "name": "sysrc",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "freebsd/freebsd-src",
+     "path": "sbin",
+     "why": "one directory per system command"
+    },
+    {
+     "kind": "github",
+     "ref": "freebsd/freebsd-src",
+     "path": "usr.sbin",
+     "why": "one directory per administration command"
+    }
+   ]
+  },
+  {
+   "kind": "Linux process and networking toolsets (procps, psmisc, iproute2, iputils)",
+   "why": "These standard Linux tools ship in their own packages, outside coreutils and util-linux.",
+   "answers": [
+    {
+     "name": "ip",
+     "aliases": []
+    },
+    {
+     "name": "ss",
+     "aliases": []
+    },
+    {
+     "name": "tc",
+     "aliases": []
+    },
+    {
+     "name": "vmstat",
+     "aliases": []
+    },
+    {
+     "name": "pmap",
+     "aliases": []
+    },
+    {
+     "name": "slabtop",
+     "aliases": []
+    },
+    {
+     "name": "pstree",
+     "aliases": []
+    },
+    {
+     "name": "killall",
+     "aliases": []
+    },
+    {
+     "name": "arping",
+     "aliases": []
+    },
+    {
+     "name": "tracepath",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/git/tldr",
+     "path": "pages/linux",
+     "why": "one page per Linux command, across packages"
+    },
+    {
+     "kind": "github",
+     "ref": "iproute2/iproute2",
+     "path": "man/man8",
+     "why": "man pages for the iproute2 tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://gitlab.com/procps-ng/procps/-/tree/master/man",
+     "path": "",
+     "why": "man pages for the procps tools"
+    }
+   ]
+  },
+  {
+   "kind": "Solaris, illumos and System V commands",
+   "why": "The sources cover only GNU, Linux and FreeBSD, so commands from the System V line are absent.",
+   "answers": [
+    {
+     "name": "prstat",
+     "aliases": []
+    },
+    {
+     "name": "svcadm",
+     "aliases": []
+    },
+    {
+     "name": "svcs",
+     "aliases": []
+    },
+    {
+     "name": "zoneadm",
+     "aliases": []
+    },
+    {
+     "name": "zonecfg",
+     "aliases": []
+    },
+    {
+     "name": "dladm",
+     "aliases": []
+    },
+    {
+     "name": "ipadm",
+     "aliases": []
+    },
+    {
+     "name": "pkgadd",
+     "aliases": []
+    },
+    {
+     "name": "psrinfo",
+     "aliases": []
+    },
+    {
+     "name": "prtconf",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "illumos/illumos-gate",
+     "path": "usr/src/man/man8",
+     "why": "administration command man pages"
+    },
+    {
+     "kind": "github",
+     "ref": "illumos/illumos-gate",
+     "path": "usr/src/man/man1",
+     "why": "user command man pages"
+    },
+    {
+     "kind": "local",
+     "ref": "src/illumos-gate",
+     "path": "usr/src/cmd",
+     "why": "command source directories"
+    }
+   ]
+  },
+  {
+   "kind": "macOS-specific commands",
+   "why": "No Apple source is listed, and these programs exist only on macOS.",
+   "answers": [
+    {
+     "name": "pbcopy",
+     "aliases": []
+    },
+    {
+     "name": "pbpaste",
+     "aliases": []
+    },
+    {
+     "name": "sw_vers",
+     "aliases": []
+    },
+    {
+     "name": "diskutil",
+     "aliases": []
+    },
+    {
+     "name": "launchctl",
+     "aliases": []
+    },
+    {
+     "name": "mdfind",
+     "aliases": []
+    },
+    {
+     "name": "ditto",
+     "aliases": []
+    },
+    {
+     "name": "caffeinate",
+     "aliases": []
+    },
+    {
+     "name": "scutil",
+     "aliases": []
+    },
+    {
+     "name": "dscl",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/git/tldr",
+     "path": "pages/osx",
+     "why": "one page per macOS command"
+    },
+    {
+     "kind": "github",
+     "ref": "tldr-pages/tldr",
+     "path": "pages/osx",
+     "why": "upstream copy of the same listing"
+    }
+   ]
+  },
+  {
+   "kind": "util-linux login, disk, terminal and scheduling tools",
+   "why": "Only the sys-utils, misc-utils and text-utils directories are listed, not the sibling directories of the same project.",
+   "answers": [
+    {
+     "name": "sfdisk",
+     "aliases": []
+    },
+    {
+     "name": "cfdisk",
+     "aliases": []
+    },
+    {
+     "name": "mkswap",
+     "aliases": []
+    },
+    {
+     "name": "blockdev",
+     "aliases": []
+    },
+    {
+     "name": "partx",
+     "aliases": []
+    },
+    {
+     "name": "taskset",
+     "aliases": []
+    },
+    {
+     "name": "ionice",
+     "aliases": []
+    },
+    {
+     "name": "chrt",
+     "aliases": []
+    },
+    {
+     "name": "runuser",
+     "aliases": []
+    },
+    {
+     "name": "setterm",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "util-linux/util-linux",
+     "path": "disk-utils",
+     "why": "partition, swap and fsck tools"
+    },
+    {
+     "kind": "github",
+     "ref": "util-linux/util-linux",
+     "path": "login-utils",
+     "why": "login and account tools"
+    },
+    {
+     "kind": "github",
+     "ref": "util-linux/util-linux",
+     "path": "schedutils",
+     "why": "scheduling tools"
+    }
+   ]
+  },
+  {
+   "kind": "Historical Research Unix and early BSD commands",
+   "why": "All sources are current source trees, so commands dropped decades ago no longer appear in them.",
+   "answers": [
+    {
+     "name": "roff",
+     "aliases": []
+    },
+    {
+     "name": "dsw",
+     "aliases": []
+    },
+    {
+     "name": "crypt",
+     "aliases": []
+    },
+    {
+     "name": "learn",
+     "aliases": []
+    },
+    {
+     "name": "spell",
+     "aliases": []
+    },
+    {
+     "name": "ptx",
+     "aliases": []
+    },
+    {
+     "name": "uucp",
+     "aliases": []
+    },
+    {
+     "name": "ncheck",
+     "aliases": []
+    },
+    {
+     "name": "icheck",
+     "aliases": []
+    },
+    {
+     "name": "dcheck",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.tuhs.org/cgi-bin/utree.pl?file=V7/usr/man/man1",
+     "path": "",
+     "why": "Seventh Edition command man pages"
+    },
+    {
+     "kind": "github",
+     "ref": "dspinellis/unix-history-repo",
+     "path": "",
+     "why": "historical Unix source by release, on per-release branches"
+    }
+   ]
+  },
+  {
+   "kind": "Linux account and ext filesystem administration tools",
+   "why": "User management and ext2/3/4 tools come from the separate shadow and e2fsprogs projects.",
+   "answers": [
+    {
+     "name": "useradd",
+     "aliases": []
+    },
+    {
+     "name": "usermod",
+     "aliases": []
+    },
+    {
+     "name": "groupadd",
+     "aliases": []
+    },
+    {
+     "name": "chage",
+     "aliases": []
+    },
+    {
+     "name": "gpasswd",
+     "aliases": []
+    },
+    {
+     "name": "tune2fs",
+     "aliases": []
+    },
+    {
+     "name": "resize2fs",
+     "aliases": []
+    },
+    {
+     "name": "dumpe2fs",
+     "aliases": []
+    },
+    {
+     "name": "chattr",
+     "aliases": []
+    },
+    {
+     "name": "lsattr",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "shadow-maint/shadow",
+     "path": "man",
+     "why": "man page sources for account tools"
+    },
+    {
+     "kind": "github",
+     "ref": "tytso/e2fsprogs",
+     "path": "misc",
+     "why": "sources and man pages for most ext tools"
+    }
+   ]
+  },
+  {
+   "kind": "POSIX optional SCCS and batch utilities",
+   "why": "POSIX itself is not a listed source, and modern GNU and FreeBSD trees do not ship its source-control and batch-queue utilities.",
+   "answers": [
+    {
+     "name": "admin",
+     "aliases": []
+    },
+    {
+     "name": "delta",
+     "aliases": []
+    },
+    {
+     "name": "get",
+     "aliases": []
+    },
+    {
+     "name": "prs",
+     "aliases": []
+    },
+    {
+     "name": "rmdel",
+     "aliases": []
+    },
+    {
+     "name": "sact",
+     "aliases": []
+    },
+    {
+     "name": "unget",
+     "aliases": []
+    },
+    {
+     "name": "qsub",
+     "aliases": []
+    },
+    {
+     "name": "qstat",
+     "aliases": []
+    },
+    {
+     "name": "qdel",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/posix-utilities.txt",
+     "path": "",
+     "why": "POSIX utility list"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_POSIX_commands.json",
+     "path": "",
+     "why": "table of POSIX commands including SCCS and batch"
+    },
+    {
+     "kind": "url",
+     "ref": "https://pubs.opengroup.org/onlinepubs/9699919799/idx/utilities.html",
+     "path": "",
+     "why": "official POSIX.1-2017 utilities index"
+    }
+   ]
+  }
+ ]
+}

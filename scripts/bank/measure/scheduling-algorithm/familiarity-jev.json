@@ -518,5 +518,477 @@
  "Interleaved polling with adaptive cycle time": {
   "score": 0.31,
   "confidence": 0.86
+ },
+ "Surplus Fair Scheduling": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "Windows NT thread scheduler": {
+  "score": 1.33,
+  "confidence": 0.64
+ },
+ "ARINC 653 scheduler": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "Clutch scheduler": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "EASY backfilling": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ "Hadoop Fair Scheduler": {
+  "score": 1.69,
+  "confidence": 0.57
+ },
+ "Omega": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "PD2": {
+  "score": 1.08,
+  "confidence": 0.44
+ },
+ "Parallel iterative matching": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "Pollux": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "RTDS": {
+  "score": 1.82,
+  "confidence": 0.48
+ },
+ "SCAN-EDF": {
+  "score": 1.46,
+  "confidence": 0.6
+ },
+ "SEDF": {
+  "score": 2.22,
+  "confidence": 0.43
+ },
+ "Solaris fair share scheduler": {
+  "score": 1.01,
+  "confidence": 0.7
+ },
+ "Solaris fixed-priority class": {
+  "score": 0.79,
+  "confidence": 0.6
+ },
+ "Staircase scheduler": {
+  "score": 0.97,
+  "confidence": 0.53
+ },
+ "TT scheduler": {
+  "score": 1.03,
+  "confidence": 0.69
+ },
+ "Tiresias": {
+  "score": 0.42,
+  "confidence": 0.78
+ },
+ "Virtual Token Counter": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "Zen I/O scheduler": {
+  "score": 1.05,
+  "confidence": 0.48
+ },
+ "Clustered EDF": {
+  "score": 0.51,
+  "confidence": 0.73
+ },
+ "Conservative backfilling": {
+  "score": 1.32,
+  "confidence": 0.6
+ },
+ "Help-first scheduling": {
+  "score": 0.86,
+  "confidence": 0.57
+ },
+ "iSLIP": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "Interactive class": {
+  "score": 1.75,
+  "confidence": 0.38
+ },
+ "Fixed-priority preemptive": {
+  "score": 2.04,
+  "confidence": 0.43
+ },
+ "BF": {
+  "score": 3.11,
+  "confidence": 0.36
+ },
+ "Tokio scheduler": {
+  "score": 1.13,
+  "confidence": 0.45
+ },
+ "Leaky bucket": {
+  "score": 1.4,
+  "confidence": 0.57
+ },
+ "Processor sharing": {
+  "score": 2.46,
+  "confidence": 0.6
+ },
+ "Affinity scheduling": {
+  "score": 1.48,
+  "confidence": 0.63
+ },
+ "SCHED_BATCH": {
+  "score": 1.07,
+  "confidence": 0.48
+ },
+ "Work sharing": {
+  "score": 1.14,
+  "confidence": 0.62
+ },
+ "CapacityScheduler": {
+  "score": 1.55,
+  "confidence": 0.62
+ },
+ "Continuous batching": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "Max-weight scheduling": {
+  "score": 1.53,
+  "confidence": 0.6
+ },
+ "Null scheduler": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "Shortest positioning time first": {
+  "score": 2.34,
+  "confidence": 0.39
+ },
+ "Solaris time-sharing class": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "Partitioned Rate Monotonic": {
+  "score": 0.69,
+  "confidence": 0.67
+ },
+ "Two-level scheduling": {
+  "score": 1.63,
+  "confidence": 0.58
+ },
+ "4BSD scheduler": {
+  "score": 0.83,
+  "confidence": 0.59
+ },
+ "Aging": {
+  "score": 2.52,
+  "confidence": 0.55
+ },
+ "Generic Cell Rate Algorithm": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "Low-latency queuing": {
+  "score": 1.54,
+  "confidence": 0.57
+ },
+ "z/OS Workload Manager": {
+  "score": 1.02,
+  "confidence": 0.68
+ },
+ "Credit2": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "ForkJoinPool": {
+  "score": 0.95,
+  "confidence": 0.67
+ },
+ "Quincy": {
+  "score": 0.81,
+  "confidence": 0.59
+ },
+ "Sparrow": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "Deferrable server": {
+  "score": 0.97,
+  "confidence": 0.65
+ },
+ "EDF-VD": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "FIOPS": {
+  "score": 2.18,
+  "confidence": 0.0
+ },
+ "FIOS": {
+  "score": 1.69,
+  "confidence": 0.15
+ },
+ "Factoring": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "FastServe": {
+  "score": 0.48,
+  "confidence": 0.79
+ },
+ "Firmament": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ "FlashFQ": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "Gandiva": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Gavel": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "Guided self-scheduling": {
+  "score": 1.05,
+  "confidence": 0.68
+ },
+ "Hyper-V classic scheduler": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "LLREF": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Maple": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ "PARDA": {
+  "score": 1.74,
+  "confidence": 0.12
+ },
+ "PDS": {
+  "score": 1.94,
+  "confidence": 0.32
+ },
+ "Project C": {
+  "score": 1.23,
+  "confidence": 0.38
+ },
+ "ROW": {
+  "score": 2.59,
+  "confidence": 0.12
+ },
+ "RUN": {
+  "score": 1.79,
+  "confidence": 0.39
+ },
+ "SIO": {
+  "score": 1.14,
+  "confidence": 0.43
+ },
+ "SP-PIFO": {
+  "score": 0.87,
+  "confidence": 0.58
+ },
+ "Sarathi-Serve": {
+  "score": 0.38,
+  "confidence": 0.79
+ },
+ "Themis": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "Total bandwidth server": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Trapezoid self-scheduling": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "pFabric": {
+  "score": 0.61,
+  "confidence": 0.72
+ },
+ "Parallel depth-first scheduling": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "Partitioned EDF": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "Sporadic server": {
+  "score": 1.2,
+  "confidence": 0.66
+ },
+ "Start-time fair queueing": {
+  "score": 0.92,
+  "confidence": 0.66
+ },
+ "Work-first": {
+  "score": 1.2,
+  "confidence": 0.6
+ },
+ "CC-EDF": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "EDF-US": {
+  "score": 0.76,
+  "confidence": 0.62
+ },
+ "EDZL": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "EPDF": {
+  "score": 1.31,
+  "confidence": 0.64
+ },
+ "G-FL": {
+  "score": 1.88,
+  "confidence": 0.06
+ },
+ "U-EDF": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "Drift plus penalty": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "DRM scheduler": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "Hilbert curve scheduling": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "Time-driven priority": {
+  "score": 1.61,
+  "confidence": 0.53
+ },
+ "Top-nodes algorithm": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "Transposition-driven scheduling": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Guaranteed scheduling": {
+  "score": 1.34,
+  "confidence": 0.62
+ },
+ "scx_rustland": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "BMQ": {
+  "score": 0.89,
+  "confidence": 0.68
+ },
+ "BORE": {
+  "score": 0.85,
+  "confidence": 0.6
+ },
+ "Blind Equal Throughput": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "CacULE": {
+  "score": 1.11,
+  "confidence": 0.46
+ },
+ "Cello": {
+  "score": 0.94,
+  "confidence": 0.54
+ },
+ "YFQ": {
+  "score": 1.47,
+  "confidence": 0.52
+ },
+ "Core-stateless fair queueing": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "dmClock": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "Frame-based fair queueing": {
+  "score": 0.84,
+  "confidence": 0.6
+ },
+ "Group Ratio Round Robin": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "mClock": {
+  "score": 1.82,
+  "confidence": 0.48
+ },
+ "Relaxed co-scheduling": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "scx_nest": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "DP-WRAP": {
+  "score": 0.69,
+  "confidence": 0.68
+ },
+ "EDCL": {
+  "score": 1.69,
+  "confidence": 0.17
+ },
+ "EDHS": {
+  "score": 1.96,
+  "confidence": 0.28
+ },
+ "EKG": {
+  "score": 0.75,
+  "confidence": 0.67
+ },
+ "ER-PD2": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "LRE-TL": {
+  "score": 2.06,
+  "confidence": 0.0
+ },
+ "LSTR": {
+  "score": 2.32,
+  "confidence": 0.2
+ },
+ "MLLF": {
+  "score": 1.06,
+  "confidence": 0.68
+ },
+ "NVNLF": {
+  "score": 1.5,
+  "confidence": 0.25
+ },
+ "PriD": {
+  "score": 2.92,
+  "confidence": 0.28
  }
 }

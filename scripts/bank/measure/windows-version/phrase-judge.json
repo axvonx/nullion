@@ -3,5 +3,15 @@
   "title": "windows/386",
   "verdict": "namesake",
   "about": "Go's windows/386 build target (32-bit Windows)"
+ },
+ "Windows 9x": {
+  "title": "windows 9x",
+  "verdict": "own",
+  "about": "Windows 95/98/ME family of operating systems"
+ },
+ "Windows 10 IoT": {
+  "title": "windows 10 iot",
+  "verdict": "own",
+  "about": "Windows 10 IoT editions (Enterprise/Core LTSC) for embedded devices"
  }
 }

@@ -10623,6 +10623,13 @@
    "redirect": false,
    "to": null
   },
+  "1801VM1": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "1807VM3": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -11447,6 +11454,13 @@
    "redirect": true,
    "to": "Opteron"
   },
+  "AMD Palomino": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "AMD Phenom FX": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -11499,6 +11513,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Zen 2"
+  },
+  "AMD Thoroughbred": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "AMD Vishera": {
    "disambiguation": false,
@@ -11709,6 +11730,13 @@
    "redirect": true,
    "to": "AMD Am29000"
   },
+  "Apple A14": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Apple A14"
+  },
   "Athlon 64 FX": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -11844,6 +11872,15 @@
    "rcats": [],
    "redirect": false,
    "to": "Bergamo"
+  },
+  "Bristol Ridge": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "AMD APU"
   },
   "Broadwell µarch": {
    "disambiguation": false,
@@ -12348,6 +12385,13 @@
    "redirect": false,
    "to": "Dali"
   },
+  "Dhyana": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Dhyana"
+  },
   "Digital Alpha": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -12355,12 +12399,28 @@
    "redirect": true,
    "to": "DEC Alpha"
   },
+  "Dimensity 9000": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Dragon chip": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Loongson"
+  },
+  "E203": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from E numbers"
+   ],
+   "redirect": true,
+   "to": "Calcium sorbate"
   },
   "E600": {
    "disambiguation": false,
@@ -12636,6 +12696,20 @@
    "redirect": false,
    "to": null
   },
+  "Gaisler LEON": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Gaisler LEON3": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "General Instrument 8000": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -12804,6 +12878,13 @@
    "redirect": true,
    "to": "Hitachi 6309"
   },
+  "HP PA-8800": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "HP PA-RISC 7150": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -12903,6 +12984,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Zen 3"
+  },
+  "I186": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Intel 80186"
   },
   "I188": {
    "disambiguation": false,
@@ -13667,6 +13755,13 @@
    "redirect": true,
    "to": "Tolapai"
   },
+  "Intel Gallatin": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Intel Golden Cove": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -14166,6 +14261,20 @@
    "rcats": [],
    "redirect": true,
    "to": "KR580VM80A"
+  },
+  "Kabini": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kabini River"
+  },
+  "Kaveri": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Kaveri"
   },
   "Keifer": {
    "disambiguation": true,
@@ -15338,12 +15447,26 @@
    "redirect": true,
    "to": "P6 (microarchitecture)"
   },
+  "PA Semi PWRficient": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "PA-RISC 7150": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "PA6T": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "PWRficient"
   },
   "PC Engine CPU": {
    "disambiguation": false,
@@ -15734,6 +15857,23 @@
    "redirect": true,
    "to": "Philips 68070"
   },
+  "Phoenix": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Phoenix"
+  },
+  "Picasso": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from surnames",
+    "Redirects mentioned in hatnotes"
+   ],
+   "redirect": true,
+   "to": "Pablo Picasso"
+  },
   "Piledriver": {
    "disambiguation": true,
    "fetched": "2026-12-21",
@@ -16104,6 +16244,13 @@
    "redirect": false,
    "to": null
   },
+  "Rembrandt": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Rembrandt"
+  },
   "Research OPD Micro Processor": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -16119,6 +16266,13 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "Richland": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Richland"
   },
   "Ricoh 2A07": {
    "disambiguation": false,
@@ -16353,6 +16507,13 @@
   "SX 200": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Samsung Exynos 2100": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -16635,6 +16796,13 @@
    "redirect": false,
    "to": null
   },
+  "T-Head C910": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "TGL": {
    "disambiguation": true,
    "fetched": "2026-12-21",
@@ -16690,6 +16858,16 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "Tensor G3": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from products",
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Google Tensor"
   },
   "The Intel Pentium 4 processor. The center of your digital world": {
    "disambiguation": false,

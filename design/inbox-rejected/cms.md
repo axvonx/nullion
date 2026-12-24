@@ -19,3 +19,15 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - IBM FileNet Content Manager | IBM FileNet Content Management (suggested: race) — Enterprise document management, not a website CMS.
 - AceMedia (suggested: heisenbug) — Multimedia content analysis project, not a site CMS.
 - Quark Publishing Platform NextGen (suggested: heisenbug) — Print and component publishing system, not a website CMS.
+
+## 2026-12-23
+
+- CKAN (suggested: race) — Open data portal software, not a site content manager.
+- Claris Home Page (suggested: race) — Plain WYSIWYG HTML editor, excluded like Dreamweaver.
+- Codeply (suggested: heisenbug) — Codeply is an online code editor/playground, not a CMS.
+- CoffeeCup (suggested: leak) — Software vendor name; its products are mainly HTML editors.
+- OpenSolution Systems (suggested: heisenbug) — Vendor name, not a product (its product is Quick.Cms).
+- Saber (suggested: heisenbug) — Vue static site generator without admin editor; out of scope.
+- Zola (suggested: race) — Zola is a static site generator, out of scope.
+- Front Matter (suggested: race) — VS Code extension; extensions are out of scope.
+- sheetson (suggested: heisenbug) — Google Sheets REST API backend, not a content manager.

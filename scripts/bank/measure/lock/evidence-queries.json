@@ -1158,5 +1158,622 @@
    "fissile",
    "lock"
   ]
+ ],
+ "ReentrantReadWriteLock": [
+  [
+   "reentrantreadwritelock",
+   null
+  ]
+ ],
+ "Remote Core Locking": [
+  [
+   "remote core locking",
+   null
+  ],
+  [
+   "rcl",
+   "lock"
+  ]
+ ],
+ "etcd lock": [
+  [
+   "etcd lock",
+   null
+  ],
+  [
+   "etcd",
+   "lock"
+  ]
+ ],
+ "OSSpinLock": [
+  [
+   "osspinlock",
+   null
+  ]
+ ],
+ "RTNL lock": [
+  [
+   "rtnl lock",
+   null
+  ],
+  [
+   "rtnl_lock",
+   null
+  ],
+  [
+   "rtnl mutex",
+   null
+  ]
+ ],
+ "lck_rw": [
+  [
+   "lck_rw",
+   null
+  ],
+  [
+   "lck_rw",
+   "xnu"
+  ]
+ ],
+ "Folio lock": [
+  [
+   "folio lock",
+   null
+  ],
+  [
+   "folio",
+   "lock"
+  ]
+ ],
+ "schema stability lock": [
+  [
+   "schema stability lock",
+   null
+  ],
+  [
+   "sch-s",
+   null
+  ],
+  [
+   "schema stability",
+   "lock"
+  ]
+ ],
+ "Kernel semaphore": [
+  [
+   "kernel semaphore",
+   null
+  ]
+ ],
+ "timed mutex": [
+  [
+   "timed mutex",
+   null
+  ],
+  [
+   "timed_mutex",
+   null
+  ]
+ ],
+ "Metadata lock": [
+  [
+   "metadata lock",
+   null
+  ],
+  [
+   "metadata locking",
+   null
+  ],
+  [
+   "metadata",
+   "lock"
+  ]
+ ],
+ "Kernel mutex": [
+  [
+   "kernel mutex",
+   null
+  ]
+ ],
+ "Inode lock": [
+  [
+   "inode lock",
+   null
+  ],
+  [
+   "i_rwsem",
+   null
+  ],
+  [
+   "inode",
+   "lock"
+  ]
+ ],
+ "mmap_lock": [
+  [
+   "mmap_lock",
+   null
+  ],
+  [
+   "mmap_sem",
+   null
+  ]
+ ],
+ "RLock": [
+  [
+   "rlock",
+   null
+  ],
+  [
+   "rlock",
+   "python"
+  ]
+ ],
+ "Burns-Lamport algorithm": [
+  [
+   "burns-lamport algorithm",
+   null
+  ],
+  [
+   "burns-lamport",
+   "mutual"
+  ]
+ ],
+ "AHMCS lock": [
+  [
+   "ahmcs",
+   null
+  ],
+  [
+   "ahmcs",
+   "lock"
+  ]
+ ],
+ "SRCU": [
+  [
+   "srcu",
+   null
+  ],
+  [
+   "sleepable rcu",
+   null
+  ],
+  [
+   "sleepable read-copy update",
+   null
+  ]
+ ],
+ "Bulk update lock": [
+  [
+   "bulk update lock",
+   null
+  ],
+  [
+   "bu lock",
+   "sql"
+  ],
+  [
+   "bulk update",
+   "lock"
+  ]
+ ],
+ "Funnel": [
+  [
+   "funnel",
+   "kernel"
+  ],
+  [
+   "funnel",
+   "mutex"
+  ]
+ ],
+ "Robust Mutex": [
+  [
+   "robust mutex",
+   null
+  ],
+  [
+   "pthread_mutex_robust",
+   null
+  ],
+  [
+   "robust",
+   "mutex"
+  ]
+ ],
+ "RH lock": [
+  [
+   "rh lock",
+   null
+  ]
+ ],
+ "tournament lock": [
+  [
+   "tournament lock",
+   null
+  ],
+  [
+   "tournament",
+   "mutual"
+  ],
+  [
+   "tournament algorithm",
+   "lock"
+  ]
+ ],
+ "Open file description lock": [
+  [
+   "ofd lock",
+   null
+  ],
+  [
+   "ofd locks",
+   null
+  ],
+  [
+   "open file description lock",
+   null
+  ],
+  [
+   "f_ofd_setlk",
+   null
+  ]
+ ],
+ "Index locking": [
+  [
+   "index locking",
+   null
+  ],
+  [
+   "index lock",
+   "database"
+  ]
+ ],
+ "Opportunistic lock": [
+  [
+   "opportunistic lock",
+   null
+  ],
+  [
+   "oplock",
+   null
+  ],
+  [
+   "oplocks",
+   null
+  ]
+ ],
+ "ZooKeeper lock": [
+  [
+   "zookeeper lock",
+   null
+  ],
+  [
+   "zookeeper",
+   "lock"
+  ]
+ ],
+ "Suzuki–Kasami algorithm": [
+  [
+   "suzuki-kasami",
+   null
+  ],
+  [
+   "suzuki–kasami algorithm",
+   null
+  ],
+  [
+   "suzuki and kasami",
+   null
+  ]
+ ],
+ "Chubby lock": [
+  [
+   "chubby lock",
+   null
+  ],
+  [
+   "chubby",
+   "lock"
+  ]
+ ],
+ "mtx_pool": [
+  [
+   "mtx_pool",
+   null
+  ],
+  [
+   "mtx_pool",
+   "mutex"
+  ]
+ ],
+ "os_unfair_lock": [],
+ "Fenced lock": [
+  [
+   "fenced lock",
+   null
+  ],
+  [
+   "fencedlock",
+   null
+  ]
+ ],
+ "Code locking": [
+  [
+   "code locking",
+   null
+  ]
+ ],
+ "tasklist_lock": [
+  [
+   "tasklist_lock",
+   null
+  ]
+ ],
+ "Sleeping lock": [
+  [
+   "sleeping lock",
+   null
+  ],
+  [
+   "sleeping locks",
+   null
+  ]
+ ],
+ "Page table lock": [
+  [
+   "page table lock",
+   null
+  ],
+  [
+   "ptl",
+   "page"
+  ]
+ ],
+ "BRAVO lock": [
+  [
+   "bravo lock",
+   null
+  ],
+  [
+   "bravo",
+   "rwlock"
+  ]
+ ],
+ "Batch oplock": [
+  [
+   "batch oplock",
+   null
+  ],
+  [
+   "batch oplocks",
+   null
+  ],
+  [
+   "batch",
+   "oplock"
+  ]
+ ],
+ "C-BO-MCS lock": [
+  [
+   "c-bo-mcs",
+   null
+  ],
+  [
+   "c-bo-mcs",
+   "lock"
+  ]
+ ],
+ "Lockref": [
+  [
+   "lockref",
+   null
+  ],
+  [
+   "lockref",
+   "dentry"
+  ]
+ ],
+ "Yang-Anderson lock": [
+  [
+   "yang-anderson lock",
+   null
+  ],
+  [
+   "yang-anderson",
+   null
+  ],
+  [
+   "yang and anderson",
+   "mutual"
+  ]
+ ],
+ "HCLH lock": [
+  [
+   "hclh",
+   null
+  ],
+  [
+   "hierarchical clh lock",
+   null
+  ],
+  [
+   "hclh",
+   "lock"
+  ]
+ ],
+ "ShedLock": [
+  [
+   "shedlock",
+   null
+  ]
+ ],
+ "K42 lock": [
+  [
+   "k42 lock",
+   null
+  ],
+  [
+   "k42",
+   "lock"
+  ]
+ ],
+ "MicroLock": [
+  [
+   "microlock",
+   null
+  ],
+  [
+   "microlock",
+   "folly"
+  ]
+ ],
+ "Kessels' algorithm": [
+  [
+   "kessels' algorithm",
+   null
+  ],
+  [
+   "kessels algorithm",
+   null
+  ],
+  [
+   "kessels",
+   "mutual"
+  ]
+ ],
+ "Ricart–Agrawala algorithm": [
+  [
+   "ricart-agrawala",
+   null
+  ],
+  [
+   "ricart–agrawala algorithm",
+   null
+  ],
+  [
+   "ricart and agrawala",
+   null
+  ]
+ ],
+ "Wound-Wait": [
+  [
+   "wound-wait",
+   null
+  ],
+  [
+   "wound/wait",
+   null
+  ],
+  [
+   "wait-die",
+   "wound"
+  ]
+ ],
+ "per-VMA lock": [
+  [
+   "per-vma lock",
+   null
+  ],
+  [
+   "per-vma locks",
+   null
+  ],
+  [
+   "per vma lock",
+   null
+  ]
+ ],
+ "Lamport's fast mutex": [
+  [
+   "lamport's fast mutex",
+   null
+  ],
+  [
+   "lamport fast mutual exclusion",
+   null
+  ],
+  [
+   "fast mutex",
+   "lamport"
+  ]
+ ],
+ "MCS-TP lock": [
+  [
+   "mcs-tp",
+   null
+  ],
+  [
+   "mcs-tp",
+   "lock"
+  ]
+ ],
+ "reader-writer spinlock": [
+  [
+   "reader-writer spinlock",
+   null
+  ],
+  [
+   "rwlock",
+   "spinlock"
+  ]
+ ],
+ "Mutexee": [
+  [
+   "mutexee",
+   null
+  ],
+  [
+   "mutexee",
+   "lock"
+  ]
+ ],
+ "Black-white bakery algorithm": [
+  [
+   "black-white bakery",
+   null
+  ],
+  [
+   "black-white bakery algorithm",
+   null
+  ],
+  [
+   "black white bakery",
+   null
+  ]
+ ],
+ "File lease": [
+  [
+   "file lease",
+   null
+  ],
+  [
+   "file leases",
+   null
+  ]
+ ],
+ "DistributedMutex": [
+  [
+   "distributedmutex",
+   null
+  ],
+  [
+   "distributedmutex",
+   "folly"
+  ]
+ ],
+ "Filter oplock": [
+  [
+   "filter oplock",
+   null
+  ],
+  [
+   "filter oplocks",
+   null
+  ],
+  [
+   "filter",
+   "oplock"
+  ]
  ]
 }

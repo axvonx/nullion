@@ -43,6 +43,9 @@ id: web-server · domain: languages-tools · status: approved
 - IBM WebSphere Application Server (auto)
 - Oracle WebLogic Server | WLS (auto)
 - Windows httpd | Windows httpd 1.4 (auto)
+- Lotus Domino (auto)
+- FrankenPHP (auto)
+- MochiWeb (auto)
 
 ## Race condition
 - CivetWeb (auto)
@@ -73,6 +76,9 @@ id: web-server · domain: languages-tools · status: approved
 - Grizzly (auto)
 - Open Liberty (auto)
 - Payara Server (auto)
+- Ferron (auto)
+- Static Web Server (auto)
+- Algernon (auto)
 
 ## Heisenbug
 - micro_httpd (auto)
@@ -102,7 +108,7 @@ id: web-server · domain: languages-tools · status: approved
 - GoAhead WebServer | GoAhead | Embedthis GoAhead (auto)
 - Appweb | Embedthis Appweb (auto)
 - Stronghold | C2Net Stronghold (auto)
-- ZServer (auto)
+- ZServer | Zope ZServer (auto)
 - Oracle Web Listener (auto)
 - Boa | Boa Server | Boa Web Server (auto)
 - Tornado | Tornado Web Server (auto)
@@ -152,6 +158,23 @@ id: web-server · domain: languages-tools · status: approved
 - OmniHTTPd (auto)
 - TinyWeb (auto)
 - publicfile (auto)
+- GN (auto)
+- GoServe (auto)
+- Kangle (auto)
+- OSU DECthreads HTTP server (auto)
+- RWS (auto)
+- WASD (auto)
+- TclHttpd (auto)
+- Adobe JRun (auto)
+- Barracuda Web Server (auto)
+- uhttpd (auto)
+- Bandit (auto)
+- Bjoern (auto)
+- ESPAsyncWebServer (auto)
+- Inets httpd (auto)
+- Lotus Domino Go Webserver (auto)
+- RomPager | Allegro RomPager (auto)
+- lwIP httpd (auto)
 
 ## Bit Flip
 - khttpd
@@ -161,3 +184,5 @@ id: web-server · domain: languages-tools · status: approved
 - OpenLink Virtuoso (suggested: race)
 - Twisted (suggested: race)
 - Copyparty (suggested: race)
+- Falcon (suggested: race)
+- Virata-EmWeb (suggested: heisenbug)

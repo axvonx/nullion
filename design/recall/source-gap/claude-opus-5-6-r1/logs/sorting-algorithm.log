@@ -1,0 +1,21 @@
+--- opus call, 40s, exit 0, prompt 8801 chars, stdout 8644 chars
+", "aliases": ["LCP mergesort", "string mergesort"]},
+{"name": "super scalar string sample sort", "aliases": ["string sample sort", "S5", "pS5"]},
+{"name": "forward radix sort", "aliases": ["forward radixsort"]},
+{"name": "CRadix sort", "aliases": ["CRadix", "cache-efficient radix sort"]}],
+"sources": [
+{"kind": "github", "ref": "bingmann/parallel-string-sorting", "path": "", "why": "collects many string sorters"},
+{"kind": "github", "ref": "rantala/string-sorting", "path": "", "why": "collection of string sorting implementations"}]},
+{"kind": "theoretical integer, oblivious and learned sorts", "why": "These are known mainly from algorithms and database papers, under names a general sorting overview seldom lists.", "answers": [
+{"name": "signature sort", "aliases": ["signature sorting"]},
+{"name": "Kirkpatrick–Reisch sort", "aliases": ["Kirkpatrick-Reisch sorting"]},
+{"name": "packed sorting", "aliases": ["packed sort", "packed merge sort"]},
+{"name": "zig-zag sort", "aliases": ["zigzag sort", "zigzagsort"]},
+{"name": "randomized Shellsort", "aliases": ["randomised shell sort"]},
+{"name": "bucket oblivious sort", "aliases": ["oblivious bucket sort"]},
+{"name": "LearnedSort", "aliases": ["learned sort"]}],
+"sources": [
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Integer_sorting", "path": "", "why": "surveys the theoretical integer sorts"},
+{"kind": "url", "ref": "https://arxiv.org/abs/1403.2777", "path": "", "why": "zig-zag sort paper, compares oblivious sorts"}]}
+]}
+stderr: usage: 6614 in, 5411 out

@@ -402,3 +402,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/unix-shell.md: 0.
 - Left for you in the Inbox: 4 (0 unsure, 0 proposed aliases, 4 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 04:43 UTC (Sonnet; its 14 unsure to Opus, which answered 12; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (11): Inferno sh, SHCL, Zoidberg, Cicada, ksh2020, ksh86, lash, tksh, wksh, xs, Qshell.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/unix-shell.md: 13.
+- Left for you in the Inbox: 10 (2 unsure, 0 proposed aliases, 8 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

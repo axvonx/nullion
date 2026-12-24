@@ -1,7 +1,11 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "ALGOL 60 committee": [
+   "algol 60 committee",
+   1
+  ],
   "Adin Falkoff": [
    "falkoff",
    1
@@ -9,6 +13,10 @@
   "Adriaan van Wijngaarden": [
    "van wijngaarden",
    7
+  ],
+  "Ais523": [
+   "ais523",
+   4
   ],
   "Alain Colmerauer": [
    "colmerauer",
@@ -26,17 +34,45 @@
    "perlis",
    67
   ],
+  "Alex McLean": [
+   "alex mclean",
+   3
+  ],
+  "Alexander Dewdney": [
+   "a. k. dewdney",
+   3
+  ],
   "Alfred Aho": [
    "alfred v. aho",
+   3
+  ],
+  "Allen Newell": [
+   "allen newell",
    3
   ],
   "Anders Hejlsberg": [
    "hejlsberg",
    117
   ],
+  "Andreas Rumpf": [
+   "andreas rumpf",
+   5
+  ],
+  "Andrei Alexandrescu": [
+   "andrei alexandrescu",
+   19
+  ],
   "Barbara Liskov": [
    "liskov",
    83
+  ],
+  "Barry Vercoe": [
+   "barry vercoe",
+   2
+  ],
+  "Benjamin C. Pierce": [
+   "benjamin pierce",
+   10
   ],
   "Benoît Minisini": [
    "minisini",
@@ -50,9 +86,17 @@
    "bertrand meyer",
    14
   ],
+  "Bill Joy": [
+   "bill joy",
+   56
+  ],
   "Bjarne Stroustrup": [
    "stroustrup",
    247
+  ],
+  "Bob Sproull": [
+   "bob sproull",
+   2
   ],
   "Brad Cox": [
    "brad j. cox",
@@ -62,17 +106,37 @@
    "brendan eich",
    169
   ],
+  "Brian Cantwell Smith": [
+   "brian cantwell smith",
+   1
+  ],
   "Brian Kernighan": [
    "kernighan",
    199
+  ],
+  "Butler Lampson": [
+   "butler lampson",
+   7
   ],
   "CODASYL": [
    "codasyl",
    8
   ],
+  "Calvin Mooers": [
+   "calvin mooers",
+   1
+  ],
   "Carl Sassenrath": [
    "sassenrath",
    9
+  ],
+  "Casey Reas": [
+   "casey reas",
+   2
+  ],
+  "Charles E. Leiserson": [
+   "charles leiserson",
+   1
   ],
   "Charles Geschke": [
    "geschke",
@@ -82,6 +146,10 @@
    "lattner",
    156
   ],
+  "Chris Pressey": [
+   "chris pressey",
+   1
+  ],
   "Christophe de Dinechin": [
    "dinechin",
    2
@@ -90,17 +158,49 @@
    "strachey",
    16
   ],
+  "Cleve Moler": [
+   "cleve moler",
+   14
+  ],
   "Conor McBride": [
    "conor mcbride",
    2
+  ],
+  "Corrado Böhm": [
+   "corrado böhm",
+   3
   ],
   "Cynthia Solomon": [
    "cynthia solomon",
    2
   ],
+  "Daan Leijen": [
+   "daan leijen",
+   2
+  ],
+  "Dan Ingalls": [
+   "dan ingalls",
+   22
+  ],
+  "Daniel Jackson": [
+   "daniel jackson",
+   17
+  ],
+  "Daniel Temkin": [
+   "daniel temkin",
+   2
+  ],
+  "David A. Moon": [
+   "david a. moon",
+   2
+  ],
   "David J. Farber": [
    "dave farber",
    6
+  ],
+  "David Madore": [
+   "david madore",
+   2
   ],
   "David Ungar": [
    "david ungar",
@@ -122,12 +222,64 @@
    "knuth",
    819
   ],
+  "Douglas T. Ross": [
+   "douglas t. ross",
+   1
+  ],
+  "Dylan Beattie": [
+   "dylan beattie",
+   11
+  ],
+  "Edgar F. Codd": [
+   "e. f. codd",
+   4
+  ],
   "Edsger W. Dijkstra": [
    "dijkstra",
    611
   ],
+  "Edwin Brady": [
+   "edwin brady",
+   2
+  ],
+  "Eelco Dolstra": [
+   "eelco dolstra",
+   6
+  ],
+  "Elizabeth Rather": [
+   "elizabeth rather",
+   1
+  ],
+  "Emina Torlak": [
+   "emina torlak",
+   1
+  ],
+  "Erik Meijer": [
+   "erik meijer",
+   7
+  ],
+  "Evan Czaplicki": [
+   "evan czaplicki",
+   15
+  ],
+  "Felienne Hermans": [
+   "felienne hermans",
+   8
+  ],
   "Friedrich L. Bauer": [
    "friedrich l. bauer",
+   3
+  ],
+  "Gabriella Gonzalez": [
+   "gabriella gonzalez",
+   1
+  ],
+  "Gary Kildall": [
+   "gary kildall",
+   40
+  ],
+  "Ge Wang": [
+   "ge wang",
    3
   ],
   "Gerald Jay Sussman": [
@@ -138,13 +290,29 @@
    "gerard holzmann",
    3
   ],
+  "Gilad Bracha": [
+   "gilad bracha",
+   6
+  ],
+  "Ginger Bill": [
+   "ginger bill",
+   30
+  ],
   "Grace Hopper": [
    "grace hopper",
    136
   ],
+  "Graham Nelson": [
+   "graham nelson",
+   6
+  ],
   "Graydon Hoare": [
    "graydon hoare",
    32
+  ],
+  "Greg Morrisett": [
+   "greg morrisett",
+   1
   ],
   "Gregor Kiczales": [
    "kiczales",
@@ -162,6 +330,14 @@
    "guy steele",
    47
   ],
+  "Hal Abelson": [
+   "hal abelson",
+   11
+  ],
+  "Hampton Catlin": [
+   "hampton catlin",
+   1
+  ],
   "Heinz Rutishauser": [
    "rutishauser",
    1
@@ -174,9 +350,17 @@
    "hundred rabbits",
    17
   ],
+  "Ian Buck": [
+   "ian buck",
+   8
+  ],
   "Jacob T. Schwartz": [
    "jacob t. schwartz",
    2
+  ],
+  "James Cordy": [
+   "james cordy",
+   1
   ],
   "James Gosling": [
    "james gosling",
@@ -194,6 +378,14 @@
    "bezanson",
    2
   ],
+  "Jeffrey Snover": [
+   "jeffrey snover",
+   12
+  ],
+  "Jens Mönig": [
+   "jens mönig",
+   3
+  ],
   "Jeremy Ashkenas": [
    "ashkenas",
    5
@@ -210,6 +402,10 @@
    "john g. kemeny",
    4
   ],
+  "John Horton Conway": [
+   "john horton conway",
+   3
+  ],
   "John Mauchly": [
    "mauchly",
    22
@@ -225,6 +421,22 @@
   "John Warnock": [
    "john warnock",
    4
+  ],
+  "Jonathan Ragan-Kelley": [
+   "jonathan ragan-kelley",
+   1
+  ],
+  "Joseph Weizenbaum": [
+   "joseph weizenbaum",
+   24
+  ],
+  "José Valim": [
+   "josé valim",
+   40
+  ],
+  "Juan Linietsky": [
+   "juan linietsky",
+   1
   ],
   "Kathleen Booth": [
    "kathleen booth",
@@ -254,6 +466,10 @@
    "nygaard",
    14
   ],
+  "Lambert Meertens": [
+   "lambert meertens",
+   1
+  ],
   "Larry Wall": [
    "larry wall",
    99
@@ -262,9 +478,41 @@
    "lars bak",
    12
   ],
+  "Lars Pensjö": [
+   "lars pensjö",
+   2
+  ],
+  "Lennart Augustsson": [
+   "lennart augustsson",
+   4
+  ],
+  "Leonardo de Moura": [
+   "leo de moura",
+   7
+  ],
+  "Louis Pilfold": [
+   "louis pilfold",
+   3
+  ],
   "Luca Cardelli": [
    "luca cardelli",
    6
+  ],
+  "Mads Tofte": [
+   "mads tofte",
+   2
+  ],
+  "Manfred von Thun": [
+   "manfred von thun",
+   2
+  ],
+  "Mark Overmars": [
+   "mark overmars",
+   2
+  ],
+  "Mark S. Miller": [
+   "mark s. miller",
+   2
   ],
   "Martin Odersky": [
    "odersky",
@@ -278,13 +526,33 @@
    "matthias felleisen",
    10
   ],
+  "Michael Kölling": [
+   "michael kölling",
+   1
+  ],
   "Mike Cowlishaw": [
    "mike cowlishaw",
+   2
+  ],
+  "Miller Puckette": [
+   "miller puckette",
+   6
+  ],
+  "Mitchel Resnick": [
+   "mitchel resnick",
+   2
+  ],
+  "Nicolas Cannasse": [
+   "nicolas cannasse",
    2
   ],
   "Niklaus Wirth": [
    "niklaus wirth",
    63
+  ],
+  "Ola Bini": [
+   "ola bini",
+   2
   ],
   "Ole-Johan Dahl": [
    "ole-johan dahl",
@@ -297,6 +565,10 @@
   "Per Brinch Hansen": [
    "brinch hansen",
    8
+  ],
+  "Peter J. Landin": [
+   "peter landin",
+   2
   ],
   "Peter J. Weinberger": [
    "peter j. weinberger",
@@ -322,6 +594,10 @@
    "lerdorf",
    15
   ],
+  "Raymond Boyce": [
+   "raymond boyce",
+   2
+  ],
   "Rich Hickey": [
    "rich hickey",
    229
@@ -329,6 +605,10 @@
   "Rob Pike": [
    "rob pike",
    359
+  ],
+  "Robby Findler": [
+   "robby findler",
+   1
   ],
   "Robert Griesemer": [
    "griesemer",
@@ -362,9 +642,21 @@
    "papert",
    46
   ],
+  "Shriram Krishnamurthi": [
+   "shriram krishnamurthi",
+   8
+  ],
   "Simon Peyton Jones": [
    "peyton jones",
    44
+  ],
+  "Slava Pestov": [
+   "slava pestov",
+   3
+  ],
+  "Stephen Dolan": [
+   "stephen dolan",
+   8
   ],
   "Stephen R. Bourne": [
    "stephen bourne",
@@ -373,6 +665,14 @@
   "Stephen Wolfram": [
    "stephen wolfram",
    152
+  ],
+  "Steven Pemberton": [
+   "steven pemberton",
+   4
+  ],
+  "Sylvan Clebsch": [
+   "sylvan clebsch",
+   5
   ],
   "Terry A. Davis": [
    "terry a. davis",
@@ -390,9 +690,25 @@
    "tony hoare",
    98
   ],
+  "Urban Müller": [
+   "urban müller",
+   1
+  ],
+  "Victor Yngve": [
+   "victor yngve",
+   1
+  ],
   "Wally Feurzeig": [
    "feurzeig",
    4
+  ],
+  "Warren Teitelman": [
+   "warren teitelman",
+   3
+  ],
+  "Wayne Ratliff": [
+   "wayne ratliff",
+   2
   ],
   "Why the lucky stiff": [
    "why the lucky stiff",
@@ -401,6 +717,10 @@
   "William Wulf": [
    "william wulf",
    1
+  ],
+  "Wouter van Oortmerssen": [
+   "wouter van oortmerssen",
+   6
   ],
   "Xavier Leroy": [
    "xavier leroy",

@@ -1,0 +1,321 @@
+{
+ "cid": "linux-boot-parameter",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "removed x86 CPU-feature switches",
+   "why": "The harvest reads only the current kernel-parameters.txt, so switches deleted in later releases (some replaced by clearcpuid) are gone from it even though older kernel docs named them.",
+   "answers": [
+    {
+     "name": "nosmap",
+     "aliases": []
+    },
+    {
+     "name": "nosmep",
+     "aliases": []
+    },
+    {
+     "name": "nofxsr",
+     "aliases": []
+    },
+    {
+     "name": "noxsave",
+     "aliases": []
+    },
+    {
+     "name": "noxsaveopt",
+     "aliases": []
+    },
+    {
+     "name": "noxsaves",
+     "aliases": []
+    },
+    {
+     "name": "nompx",
+     "aliases": []
+    },
+    {
+     "name": "no-hlt",
+     "aliases": [
+      "nohlt"
+     ]
+    },
+    {
+     "name": "no387",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.kernel.org/doc/Documentation/kernel-parameters.txt",
+     "path": "",
+     "why": "frozen pre-move copy of the parameter list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://man7.org/linux/man-pages/man7/bootparam.7.html",
+     "path": "",
+     "why": "lists legacy general boot arguments"
+    }
+   ]
+  },
+  {
+   "kind": "ISA-era CD-ROM and SCSI driver parameters",
+   "why": "The drivers and their parameters were removed during 2.6, so a current-tree harvest never sees them.",
+   "answers": [
+    {
+     "name": "aztcd",
+     "aliases": []
+    },
+    {
+     "name": "cdu31a",
+     "aliases": []
+    },
+    {
+     "name": "cm206",
+     "aliases": []
+    },
+    {
+     "name": "gscd",
+     "aliases": []
+    },
+    {
+     "name": "mcd",
+     "aliases": []
+    },
+    {
+     "name": "mcdx",
+     "aliases": []
+    },
+    {
+     "name": "optcd",
+     "aliases": []
+    },
+    {
+     "name": "sbpcd",
+     "aliases": []
+    },
+    {
+     "name": "sjcd",
+     "aliases": []
+    },
+    {
+     "name": "sonycd535",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/git/man-pages",
+     "path": "man/man7/bootparam.7",
+     "why": "bootparam(7) enumerates legacy device boot arguments; older layout is man7/bootparam.7"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.kernel.org/doc/Documentation/kernel-parameters.txt",
+     "path": "",
+     "why": "old parameter list"
+    }
+   ]
+  },
+  {
+   "kind": "module parameters documented in admin-guide subsystem pages",
+   "why": "The admin-guide was checked out, but entries were extracted only from kernel-parameters.txt, so module.param options documented on other admin-guide pages are skipped.",
+   "answers": [
+    {
+     "name": "zswap.enabled",
+     "aliases": []
+    },
+    {
+     "name": "zswap.compressor",
+     "aliases": []
+    },
+    {
+     "name": "zswap.max_pool_percent",
+     "aliases": []
+    },
+    {
+     "name": "ramoops.mem_address",
+     "aliases": []
+    },
+    {
+     "name": "ramoops.mem_size",
+     "aliases": []
+    },
+    {
+     "name": "ramoops.record_size",
+     "aliases": []
+    },
+    {
+     "name": "ramoops.ecc",
+     "aliases": []
+    },
+    {
+     "name": "pstore_blk.blkdev",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/linux-admin-guide",
+     "path": "Documentation/admin-guide/mm/zswap.rst",
+     "why": "zswap boot parameters"
+    },
+    {
+     "kind": "local",
+     "ref": "src/linux-admin-guide",
+     "path": "Documentation/admin-guide/ramoops.rst",
+     "why": "ramoops module parameters"
+    },
+    {
+     "kind": "local",
+     "ref": "src/linux-admin-guide",
+     "path": "Documentation/admin-guide/pstore-blk.rst",
+     "why": "pstore_blk parameters"
+    }
+   ]
+  },
+  {
+   "kind": "GPU driver module parameters",
+   "why": "Driver options such as amdgpu.* are documented in the GPU docs and driver kernel-doc, which lie outside the admin-guide checkout.",
+   "answers": [
+    {
+     "name": "amdgpu.dc",
+     "aliases": []
+    },
+    {
+     "name": "amdgpu.ppfeaturemask",
+     "aliases": []
+    },
+    {
+     "name": "amdgpu.runpm",
+     "aliases": []
+    },
+    {
+     "name": "amdgpu.gpu_recovery",
+     "aliases": []
+    },
+    {
+     "name": "amdgpu.sg_display",
+     "aliases": []
+    },
+    {
+     "name": "amdgpu.aspm",
+     "aliases": []
+    },
+    {
+     "name": "amdgpu.dcdebugmask",
+     "aliases": []
+    },
+    {
+     "name": "amdgpu.audio",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/gpu/drm/amd/amdgpu/amdgpu_drv.c",
+     "why": "DOC: blocks rendered into Documentation/gpu/amdgpu/module-parameters.rst"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "Documentation/gpu/amdgpu/module-parameters.rst",
+     "why": "doc page that includes them"
+    }
+   ]
+  },
+  {
+   "kind": "dev-tools debug module parameters",
+   "why": "KASAN and KFENCE boot options are documented under Documentation/dev-tools, which the sparse checkout excluded.",
+   "answers": [
+    {
+     "name": "kasan.mode",
+     "aliases": []
+    },
+    {
+     "name": "kasan.fault",
+     "aliases": []
+    },
+    {
+     "name": "kasan.stacktrace",
+     "aliases": []
+    },
+    {
+     "name": "kasan.vmalloc",
+     "aliases": []
+    },
+    {
+     "name": "kfence.sample_interval",
+     "aliases": []
+    },
+    {
+     "name": "kfence.deferrable",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "Documentation/dev-tools/kasan.rst",
+     "why": "boot parameters section"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "Documentation/dev-tools/kfence.rst",
+     "why": "kfence parameters"
+    }
+   ]
+  },
+  {
+   "kind": "arch-specific boot options documented under Documentation/arch",
+   "why": "x86-64 boot options are documented in an arch doc outside the admin-guide checkout.",
+   "answers": [
+    {
+     "name": "noapictimer",
+     "aliases": []
+    },
+    {
+     "name": "nogbpages",
+     "aliases": []
+    },
+    {
+     "name": "gbpages",
+     "aliases": []
+    },
+    {
+     "name": "nohpet",
+     "aliases": []
+    },
+    {
+     "name": "disable_timer_pin_1",
+     "aliases": []
+    },
+    {
+     "name": "nomce",
+     "aliases": []
+    },
+    {
+     "name": "swiotlb",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "Documentation/arch/x86/x86_64/boot-options.rst",
+     "why": "x86-64 boot option list"
+    }
+   ]
+  }
+ ]
+}

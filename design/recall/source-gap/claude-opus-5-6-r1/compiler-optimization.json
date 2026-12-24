@@ -1,0 +1,602 @@
+{
+ "cid": "compiler-optimization",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Backend and machine-level optimizations",
+   "why": "The LLVM listings cover only lib/Transforms (IR passes), while target-independent machine passes live in lib/CodeGen.",
+   "answers": [
+    {
+     "name": "Rematerialization",
+     "aliases": [
+      "remat",
+      "register rematerialization"
+     ]
+    },
+    {
+     "name": "Register coalescing",
+     "aliases": [
+      "copy coalescing",
+      "coalescing"
+     ]
+    },
+    {
+     "name": "Shrink wrapping",
+     "aliases": [
+      "shrink-wrapping"
+     ]
+    },
+    {
+     "name": "Machine outlining",
+     "aliases": [
+      "machine outliner"
+     ]
+    },
+    {
+     "name": "Delay slot filling",
+     "aliases": [
+      "branch delay slot filling",
+      "delayed branch scheduling"
+     ]
+    },
+    {
+     "name": "Live range splitting",
+     "aliases": [
+      "live-range splitting"
+     ]
+    },
+    {
+     "name": "Stack slot coloring",
+     "aliases": [
+      "stack slot sharing",
+      "stack coloring"
+     ]
+    },
+    {
+     "name": "Tail merging",
+     "aliases": [
+      "cross-jumping",
+      "branch folding"
+     ]
+    },
+    {
+     "name": "Tail duplication",
+     "aliases": [
+      "tail block duplication"
+     ]
+    },
+    {
+     "name": "Macro-fusion scheduling",
+     "aliases": [
+      "macro fusion",
+      "instruction fusion"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/llvm/llvm/lib/CodeGen",
+     "path": "",
+     "why": "machine passes, one per file"
+    },
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "llvm/lib/CodeGen",
+     "why": "same listing upstream"
+    },
+    {
+     "kind": "url",
+     "ref": "https://gcc.gnu.org/onlinedocs/gccint/RTL-passes.html",
+     "path": "",
+     "why": "GCC's RTL backend passes described"
+    }
+   ]
+  },
+  {
+   "kind": "Polyhedral and classic loop-nest restructuring",
+   "why": "LLVM's scalar and vectorizer folders hold few loop-nest transformations, which come from supercomputing literature, Polly and MLIR.",
+   "answers": [
+    {
+     "name": "Loop skewing",
+     "aliases": [
+      "skewing",
+      "wavefront transformation"
+     ]
+    },
+    {
+     "name": "Loop tiling",
+     "aliases": [
+      "loop blocking",
+      "cache blocking",
+      "strip mine and interchange"
+     ]
+    },
+    {
+     "name": "Strip mining",
+     "aliases": [
+      "strip-mining",
+      "loop sectioning"
+     ]
+    },
+    {
+     "name": "Loop reversal",
+     "aliases": [
+      "loop inversion of direction"
+     ]
+    },
+    {
+     "name": "Loop coalescing",
+     "aliases": [
+      "loop collapsing",
+      "loop collapse"
+     ]
+    },
+    {
+     "name": "Unroll and jam",
+     "aliases": [
+      "unroll-and-jam",
+      "register tiling"
+     ]
+    },
+    {
+     "name": "Index set splitting",
+     "aliases": [
+      "index-set splitting",
+      "iteration space splitting"
+     ]
+    },
+    {
+     "name": "Scalar expansion",
+     "aliases": [
+      "scalar renaming and expansion"
+     ]
+    },
+    {
+     "name": "Array contraction",
+     "aliases": [
+      "array shrinking"
+     ]
+    },
+    {
+     "name": "Diamond tiling",
+     "aliases": [
+      "diamond-tiling"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Loop_optimization",
+     "path": "",
+     "why": "lists common loop transformations"
+    },
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "mlir/lib/Dialect/Affine/Transforms",
+     "why": "affine loop transforms by file"
+    },
+    {
+     "kind": "url",
+     "ref": "https://gcc.gnu.org/onlinedocs/gcc/Optimize-Options.html",
+     "path": "",
+     "why": "describes GCC and Graphite loop transformations"
+    }
+   ]
+  },
+  {
+   "kind": "Functional-language optimizations",
+   "why": "LLVM works on low-level imperative IR, so transformations on lazy or higher-order code from GHC, ML and Lisp compilers never appear.",
+   "answers": [
+    {
+     "name": "Deforestation",
+     "aliases": [
+      "stream fusion",
+      "shortcut fusion",
+      "foldr/build fusion"
+     ]
+    },
+    {
+     "name": "Let-floating",
+     "aliases": [
+      "let floating",
+      "full laziness",
+      "full-laziness transformation"
+     ]
+    },
+    {
+     "name": "Worker/wrapper transformation",
+     "aliases": [
+      "worker wrapper",
+      "worker-wrapper transformation"
+     ]
+    },
+    {
+     "name": "Lambda lifting",
+     "aliases": [
+      "lambda-lifting"
+     ]
+    },
+    {
+     "name": "Case-of-case",
+     "aliases": [
+      "case of case transformation"
+     ]
+    },
+    {
+     "name": "Case of known constructor",
+     "aliases": [
+      "case-of-known-constructor"
+     ]
+    },
+    {
+     "name": "Constructor specialization",
+     "aliases": [
+      "SpecConstr",
+      "call-pattern specialisation"
+     ]
+    },
+    {
+     "name": "Eta expansion",
+     "aliases": [
+      "eta-expansion",
+      "arity raising"
+     ]
+    },
+    {
+     "name": "Supercompilation",
+     "aliases": [
+      "supercompiling"
+     ]
+    },
+    {
+     "name": "Static argument transformation",
+     "aliases": [
+      "SAT"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://downloads.haskell.org/ghc/latest/docs/users_guide/using-optimisation.html",
+     "path": "",
+     "why": "GHC's optimizations, each described"
+    },
+    {
+     "kind": "github",
+     "ref": "ghc/ghc",
+     "path": "compiler/GHC/Core/Opt",
+     "why": "GHC Core optimization passes"
+    }
+   ]
+  },
+  {
+   "kind": "JIT and managed-runtime optimizations",
+   "why": "LLVM's folders reflect ahead-of-time C-family compilation, not speculative or object-heavy code in Java and JavaScript JITs.",
+   "answers": [
+    {
+     "name": "Lock elision",
+     "aliases": [
+      "lock elimination",
+      "synchronization elimination"
+     ]
+    },
+    {
+     "name": "Lock coarsening",
+     "aliases": [
+      "lock merging"
+     ]
+    },
+    {
+     "name": "Bounds-check elimination",
+     "aliases": [
+      "range check elimination",
+      "array bounds check elimination",
+      "BCE"
+     ]
+    },
+    {
+     "name": "Null check elimination",
+     "aliases": [
+      "implicit null checks",
+      "null-check elimination"
+     ]
+    },
+    {
+     "name": "Inline caching",
+     "aliases": [
+      "polymorphic inline caching",
+      "inline cache"
+     ]
+    },
+    {
+     "name": "Guarded devirtualization",
+     "aliases": [
+      "speculative devirtualization",
+      "guarded inlining"
+     ]
+    },
+    {
+     "name": "On-stack replacement",
+     "aliases": [
+      "OSR"
+     ]
+    },
+    {
+     "name": "Allocation sinking",
+     "aliases": [
+      "partial escape analysis",
+      "allocation removal"
+     ]
+    },
+    {
+     "name": "Write barrier elimination",
+     "aliases": [
+      "write barrier elision",
+      "barrier elision"
+     ]
+    },
+    {
+     "name": "Autobox elimination",
+     "aliases": [
+      "box elimination",
+      "unboxing optimization"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/openjdk/src/hotspot/share/opto",
+     "path": "",
+     "why": "C2 optimizer phases and options"
+    },
+    {
+     "kind": "url",
+     "ref": "https://wiki.openjdk.org/display/HotSpot/PerformanceTechniques",
+     "path": "",
+     "why": "enumerates HotSpot JIT techniques"
+    },
+    {
+     "kind": "github",
+     "ref": "v8/v8",
+     "path": "src/compiler",
+     "why": "TurboFan reductions and eliminations"
+    }
+   ]
+  },
+  {
+   "kind": "Global scheduling and VLIW/EPIC techniques",
+   "why": "These come from 1980s-90s VLIW and Itanium research compilers, which LLVM's IR transform folders largely leave out.",
+   "answers": [
+    {
+     "name": "Trace scheduling",
+     "aliases": [
+      "trace-scheduling"
+     ]
+    },
+    {
+     "name": "Superblock scheduling",
+     "aliases": [
+      "superblock formation"
+     ]
+    },
+    {
+     "name": "Hyperblock formation",
+     "aliases": [
+      "hyperblock scheduling"
+     ]
+    },
+    {
+     "name": "Modulo scheduling",
+     "aliases": [
+      "iterative modulo scheduling",
+      "swing modulo scheduling"
+     ]
+    },
+    {
+     "name": "Percolation scheduling",
+     "aliases": [
+      "percolation"
+     ]
+    },
+    {
+     "name": "Modulo variable expansion",
+     "aliases": [
+      "MVE"
+     ]
+    },
+    {
+     "name": "List scheduling",
+     "aliases": [
+      "list instruction scheduling"
+     ]
+    },
+    {
+     "name": "Treegion scheduling",
+     "aliases": [
+      "treegion formation"
+     ]
+    },
+    {
+     "name": "Reverse if-conversion",
+     "aliases": [
+      "reverse if conversion"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Instruction scheduling algorithms",
+     "path": "",
+     "why": "scheduling articles, if the category is populated"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Instruction_scheduling",
+     "path": "",
+     "why": "lists types of instruction scheduling"
+    }
+   ]
+  },
+  {
+   "kind": "Data layout and locality optimizations",
+   "why": "These reorganise data or whole-binary code placement and are mostly described in papers, GCC and post-link tools rather than LLVM IR passes.",
+   "answers": [
+    {
+     "name": "Structure splitting",
+     "aliases": [
+      "struct splitting",
+      "structure peeling",
+      "hot/cold structure splitting"
+     ]
+    },
+    {
+     "name": "Field reordering",
+     "aliases": [
+      "structure field reordering",
+      "struct field reordering"
+     ]
+    },
+    {
+     "name": "Array padding",
+     "aliases": [
+      "inter-array padding",
+      "intra-array padding"
+     ]
+    },
+    {
+     "name": "AoS to SoA conversion",
+     "aliases": [
+      "array of structures to structure of arrays",
+      "AoS-to-SoA"
+     ]
+    },
+    {
+     "name": "Array regrouping",
+     "aliases": [
+      "array interleaving",
+      "array merging"
+     ]
+    },
+    {
+     "name": "Software prefetching",
+     "aliases": [
+      "prefetch insertion",
+      "data prefetching",
+      "loop data prefetching"
+     ]
+    },
+    {
+     "name": "Function reordering",
+     "aliases": [
+      "procedure reordering",
+      "function layout",
+      "Pettis-Hansen function ordering"
+     ]
+    },
+    {
+     "name": "Matrix transposition of arrays",
+     "aliases": [
+      "array transposition",
+      "dimension reordering"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://gcc.gnu.org/onlinedocs/gcc/Optimize-Options.html",
+     "path": "",
+     "why": "describes struct reorg, prefetch and function reordering"
+    },
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "bolt/lib/Passes",
+     "why": "post-link layout passes"
+    }
+   ]
+  },
+  {
+   "kind": "Tensor and machine-learning compiler optimizations",
+   "why": "Graph-level compilers such as XLA, TVM and MLIR are recent and sit outside LLVM's lib/Transforms.",
+   "answers": [
+    {
+     "name": "Operator fusion",
+     "aliases": [
+      "op fusion",
+      "kernel fusion",
+      "layer fusion"
+     ]
+    },
+    {
+     "name": "Layout assignment",
+     "aliases": [
+      "data layout transformation",
+      "layout optimization"
+     ]
+    },
+    {
+     "name": "Bufferization",
+     "aliases": [
+      "one-shot bufferization"
+     ]
+    },
+    {
+     "name": "Multi-output fusion",
+     "aliases": [
+      "sibling fusion"
+     ]
+    },
+    {
+     "name": "Batch normalization folding",
+     "aliases": [
+      "batchnorm folding",
+      "conv-bn fusion"
+     ]
+    },
+    {
+     "name": "Transpose folding",
+     "aliases": [
+      "transpose elimination",
+      "transpose sinking"
+     ]
+    },
+    {
+     "name": "All-reduce combining",
+     "aliases": [
+      "all-reduce combiner",
+      "collective combining"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openxla/xla",
+     "path": "xla/hlo/transforms",
+     "why": "XLA graph transformations by file"
+    },
+    {
+     "kind": "github",
+     "ref": "apache/tvm",
+     "path": "src/relax/transform",
+     "why": "TVM graph transformations by file"
+    },
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "mlir/lib/Dialect/Linalg/Transforms",
+     "why": "tensor-level transforms"
+    }
+   ]
+  }
+ ]
+}

@@ -48,5 +48,45 @@
   "title": "i960",
   "verdict": "own",
   "about": "Intel i960 embedded RISC processor"
+ },
+ "i960": {
+  "title": "i960",
+  "verdict": "own",
+  "about": "Intel i960 embedded RISC processor"
+ },
+ "IBM 704": {
+  "title": "ibm 704",
+  "verdict": "own",
+  "about": "IBM 704 mainframe computer, early Lisp and Fortran machine"
+ },
+ "CDC 6000": {
+  "title": "cdc 6600",
+  "verdict": "parent",
+  "about": "CDC 6600 supercomputer, a CDC 6000 series model"
+ },
+ "PDP-7": {
+  "title": "pdp-7",
+  "verdict": "own",
+  "about": "DEC PDP-7 minicomputer, early Unix machine"
+ },
+ "eZ80": {
+  "title": "ez80",
+  "verdict": "own",
+  "about": "Zilog eZ80 8-bit microprocessor"
+ },
+ "Intel i860": {
+  "title": "i860",
+  "verdict": "own",
+  "about": "Intel i860 RISC processor"
+ },
+ "SSEM": {
+  "title": "manchester baby",
+  "verdict": "own",
+  "about": "Manchester Baby, first stored-program computer"
+ },
+ "PDP-6": {
+  "title": "pdp-6",
+  "verdict": "own",
+  "about": "DEC PDP-6 mainframe computer"
  }
 }

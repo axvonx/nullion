@@ -26,6 +26,15 @@
    "why": "ARM PMU event br_mis_pred, named in ARM docs"
   }
  ],
+ "BUS_ACCESS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "ARM PMU event bus_access, in perf list"
+  }
+ ],
  "CPU_CLK_UNHALTED.REF_TSC": [
   {
    "outcome": "accepted",
@@ -42,6 +51,78 @@
    "verdict": "accept",
    "when": "2026-12-22 05:37 UTC",
    "why": "Intel PMU event in perf list"
+  }
+ ],
+ "CYCLE_ACTIVITY.STALLS_L3_MISS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "Intel event cycle_activity.stalls_l3_miss"
+  }
+ ],
+ "DTLB_LOAD_MISSES.WALK_COMPLETED": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "Intel dtlb_load_misses.walk_completed"
+  }
+ ],
+ "EXC_TAKEN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "ARM exc_taken PMU event"
+  }
+ ],
+ "FW_ILLEGAL_INSN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "RISC-V SBI firmware event in perf pmu-events"
+  }
+ ],
+ "FW_IPI_SENT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "RISC-V SBI firmware event"
+  }
+ ],
+ "FW_MISALIGNED_LOAD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "RISC-V SBI firmware event"
+  }
+ ],
+ "FW_SET_TIMER": [
+  {
+   "outcome": "left: the precision guard flagged it (Not a perf event I know of; no source. Unsure it exists.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "RISC-V SBI firmware event"
+  }
+ ],
+ "IDQ_UOPS_NOT_DELIVERED.CORE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "Intel idq_uops_not_delivered.core"
   }
  ],
  "INST_RETIRED.ANY": [
@@ -80,6 +161,15 @@
    "why": "Intel PMU event in perf list"
   }
  ],
+ "L1D_PEND_MISS.PENDING": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "Intel l1d_pend_miss.pending"
+  }
+ ],
  "L1I_CACHE_REFILL": [
   {
    "outcome": "accepted",
@@ -87,6 +177,132 @@
    "verdict": "accept",
    "when": "2026-12-22 05:37 UTC",
    "why": "ARM PMU event l1i_cache_refill"
+  }
+ ],
+ "L2D_CACHE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "ARM l2d_cache event"
+  }
+ ],
+ "LD_BLOCKS.STORE_FORWARD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "Intel ld_blocks.store_forward"
+  }
+ ],
+ "LL_CACHE_MISS_RD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "ARM ll_cache_miss_rd event"
+  }
+ ],
+ "MACHINE_CLEARS.COUNT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "Intel machine_clears.count"
+  }
+ ],
+ "MACHINE_CLEARS.MEMORY_ORDERING": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "Intel machine_clears.memory_ordering"
+  }
+ ],
+ "MEM_ACCESS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "ARM mem_access event"
+  }
+ ],
+ "OFFCORE_REQUESTS.ALL_DATA_RD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "Intel offcore_requests.all_data_rd"
+  }
+ ],
+ "PM_BR_MPRED_CMPL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "IBM POWER PMU event"
+  }
+ ],
+ "PM_CMPLU_STALL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "IBM POWER PMU event"
+  }
+ ],
+ "PM_INST_CMPL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "IBM POWER PMU event"
+  }
+ ],
+ "PM_LD_MISS_L1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "IBM POWER PMU event"
+  }
+ ],
+ "PM_RUN_CYC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "IBM POWER PMU event"
+  }
+ ],
+ "STALL_BACKEND": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "ARM stall_backend event"
+  }
+ ],
+ "STALL_FRONTEND": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "ARM stall_frontend event"
   }
  ],
  "UOPS_ISSUED.ANY": [
@@ -152,6 +368,24 @@
    "why": "Real cstate_pkg PMU event"
   }
  ],
+ "ex_div_busy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "AMD ex_div_busy event"
+  }
+ ],
+ "ex_div_count": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "AMD ex_div_count event"
+  }
+ ],
  "ex_ret_brn": [
   {
    "outcome": "accepted",
@@ -159,6 +393,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:37 UTC",
    "why": "AMD PMU event"
+  }
+ ],
+ "ex_ret_brn_tkn": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "AMD ex_ret_brn_tkn event"
   }
  ],
  "ex_ret_cops": [
@@ -170,6 +413,42 @@
    "why": "AMD Zen PMU event"
   }
  ],
+ "ex_ret_near_ret": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "AMD ex_ret_near_ret event"
+  }
+ ],
+ "ex_ret_ops": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "AMD Zen ex_ret_ops event"
+  }
+ ],
+ "ext4:ext4_da_write_begin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "Real ext4 tracepoint"
+  }
+ ],
+ "ext4:ext4_sync_file_enter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "Real ext4 tracepoint"
+  }
+ ],
  "iTLB-loads": [
   {
    "outcome": "accepted",
@@ -177,6 +456,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:37 UTC",
    "why": "Generic cache event"
+  }
+ ],
+ "ic_tag_hit_miss.instruction_cache_miss": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "AMD Zen ic_tag_hit_miss umask event"
   }
  ],
  "irq:softirq_entry": [
@@ -204,6 +492,105 @@
    "verdict": "accept",
    "when": "2026-12-22 05:37 UTC",
    "why": "Real kmem tracepoint"
+  }
+ ],
+ "kvm:kvm_cpuid": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "Real kvm tracepoint"
+  }
+ ],
+ "kvm:kvm_entry": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "Real kvm tracepoint"
+  }
+ ],
+ "kvm:kvm_exit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "Real kvm tracepoint"
+  }
+ ],
+ "kvm:kvm_hypercall": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "Real kvm tracepoint"
+  }
+ ],
+ "kvm:kvm_inj_virq": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "Real kvm tracepoint"
+  }
+ ],
+ "kvm:kvm_mmio": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "Real kvm tracepoint"
+  }
+ ],
+ "kvm:kvm_msr": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "Real kvm tracepoint"
+  }
+ ],
+ "kvm:kvm_page_fault": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "Real kvm tracepoint in perf list."
+  }
+ ],
+ "kvm:kvm_pio": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "Real kvm tracepoint."
+  }
+ ],
+ "ls_dispatch.ld_dispatch": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "AMD Zen PMU event ls_dispatch.ld_dispatch in perf's event JSON."
+  }
+ ],
+ "ls_not_halted_cyc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "AMD Zen ls_not_halted_cyc event in perf."
   }
  ],
  "msr/aperf/": [
@@ -242,6 +629,15 @@
    "why": "Real msr PMU event"
   }
  ],
+ "net:net_dev_xmit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "Real net tracepoint."
+  }
+ ],
  "net:netif_receive_skb": [
   {
    "outcome": "accepted",
@@ -258,6 +654,33 @@
    "verdict": "accept",
    "when": "2026-12-22 05:37 UTC",
    "why": "Generic cache event"
+  }
+ ],
+ "nvme:nvme_complete_rq": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "Real nvme tracepoint."
+  }
+ ],
+ "nvme:nvme_setup_cmd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "Real nvme tracepoint."
+  }
+ ],
+ "oom:mark_victim": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "Real oom tracepoint."
   }
  ],
  "power/energy-gpu/": [
@@ -296,6 +719,15 @@
    "why": "Real raw_syscalls tracepoint"
   }
  ],
+ "raw_syscalls:sys_exit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "Real raw_syscalls tracepoint."
+  }
+ ],
  "sched:sched_process_exec": [
   {
    "outcome": "accepted",
@@ -332,6 +764,15 @@
    "why": "Real signal tracepoint"
   }
  ],
+ "skb:kfree_skb": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "Real skb tracepoint."
+  }
+ ],
  "slots": [
   {
    "outcome": "accepted",
@@ -348,6 +789,69 @@
    "verdict": "accept",
    "when": "2026-12-22 05:37 UTC",
    "why": "Real sock tracepoint"
+  }
+ ],
+ "sw_incr": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "ARM sw_incr event"
+  }
+ ],
+ "syscalls:sys_enter_connect": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "Real syscalls tracepoint."
+  }
+ ],
+ "syscalls:sys_enter_execve": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "Real syscalls tracepoint."
+  }
+ ],
+ "syscalls:sys_enter_futex": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "Real syscalls tracepoint."
+  }
+ ],
+ "syscalls:sys_enter_mmap": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "Real syscalls tracepoint."
+  }
+ ],
+ "syscalls:sys_enter_write": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "Real syscalls tracepoint."
+  }
+ ],
+ "syscalls:sys_exit_openat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "Real syscalls tracepoint."
   }
  ],
  "task:task_newtask": [
@@ -368,6 +872,15 @@
    "why": "Real tcp tracepoint, listed by perf list."
   }
  ],
+ "timer:hrtimer_expire_entry": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "Real timer tracepoint."
+  }
+ ],
  "timer:timer_start": [
   {
    "outcome": "accepted",
@@ -375,6 +888,60 @@
    "verdict": "accept",
    "when": "2026-12-22 05:37 UTC",
    "why": "Real timer tracepoint, listed by perf list."
+  }
+ ],
+ "tma_backend_bound": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "Top-down metric name perf list prints."
+  }
+ ],
+ "tma_bad_speculation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "Top-down metric name perf list prints."
+  }
+ ],
+ "tma_core_bound": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "Top-down metric name perf list prints."
+  }
+ ],
+ "tma_frontend_bound": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "Top-down metric name perf list prints."
+  }
+ ],
+ "tma_memory_bound": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "Top-down metric name perf list prints."
+  }
+ ],
+ "tma_retiring": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:37 UTC",
+   "why": "Top-down metric name perf list prints."
   }
  ],
  "topdown-br-mispredict": [

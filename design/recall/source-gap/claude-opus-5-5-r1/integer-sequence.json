@@ -1,0 +1,476 @@
+{
+ "cid": "integer-sequence",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "named classes of primes (singular 'X prime' titles)",
+   "why": "The harvested categories do not include Category:Classes of prime numbers, and its article titles use the singular head 'prime', which the head list (plural 'primes') misses.",
+   "answers": [
+    {
+     "name": "Wieferich primes",
+     "aliases": [
+      "Wieferich prime"
+     ]
+    },
+    {
+     "name": "Wilson primes",
+     "aliases": [
+      "Wilson prime"
+     ]
+    },
+    {
+     "name": "Wall–Sun–Sun primes",
+     "aliases": [
+      "Wall-Sun-Sun prime",
+      "Fibonacci-Wieferich prime"
+     ]
+    },
+    {
+     "name": "Chen primes",
+     "aliases": [
+      "Chen prime"
+     ]
+    },
+    {
+     "name": "Pierpont primes",
+     "aliases": [
+      "Pierpont prime"
+     ]
+    },
+    {
+     "name": "Proth primes",
+     "aliases": [
+      "Proth prime"
+     ]
+    },
+    {
+     "name": "Wagstaff primes",
+     "aliases": [
+      "Wagstaff prime"
+     ]
+    },
+    {
+     "name": "Cullen primes",
+     "aliases": [
+      "Cullen prime"
+     ]
+    },
+    {
+     "name": "Woodall primes",
+     "aliases": [
+      "Woodall prime",
+      "Riesel prime"
+     ]
+    },
+    {
+     "name": "Safe primes",
+     "aliases": [
+      "safe prime"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Classes of prime numbers",
+     "path": "",
+     "why": "enumerates every named prime class"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+     "path": "",
+     "why": "lists prime classes with their OEIS terms"
+    }
+   ]
+  },
+  {
+   "kind": "figurate and polyhedral numbers",
+   "why": "Category:Figurate numbers is a subcategory that was not harvested, so the many polyhedral and centered forms it holds never reach the list.",
+   "answers": [
+    {
+     "name": "Star numbers",
+     "aliases": [
+      "star number"
+     ]
+    },
+    {
+     "name": "Stella octangula numbers",
+     "aliases": [
+      "stella octangula number"
+     ]
+    },
+    {
+     "name": "Centered triangular numbers",
+     "aliases": [
+      "centered triangular number"
+     ]
+    },
+    {
+     "name": "Square pyramidal numbers",
+     "aliases": [
+      "square pyramidal number",
+      "pyramidal numbers"
+     ]
+    },
+    {
+     "name": "Octahedral numbers",
+     "aliases": [
+      "octahedral number"
+     ]
+    },
+    {
+     "name": "Dodecahedral numbers",
+     "aliases": [
+      "dodecahedral number"
+     ]
+    },
+    {
+     "name": "Icosahedral numbers",
+     "aliases": [
+      "icosahedral number"
+     ]
+    },
+    {
+     "name": "Pentatope numbers",
+     "aliases": [
+      "pentatope number",
+      "4-simplex numbers"
+     ]
+    },
+    {
+     "name": "Centered octahedral numbers",
+     "aliases": [
+      "centered octahedral number",
+      "Haüy octahedral numbers"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Figurate numbers",
+     "path": "",
+     "why": "enumerates the figurate number articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Figurate_number",
+     "path": "",
+     "why": "lists the figurate families with their links"
+    }
+   ]
+  },
+  {
+   "kind": "arithmetic functions read as sequences ('X function')",
+   "why": "These articles are titled with the head 'function', not 'numbers' or 'sequence', and they sit in Category:Arithmetic functions, which was not harvested.",
+   "answers": [
+    {
+     "name": "Möbius function",
+     "aliases": [
+      "Mobius function",
+      "mu(n)"
+     ]
+    },
+    {
+     "name": "Liouville function",
+     "aliases": [
+      "Liouville lambda"
+     ]
+    },
+    {
+     "name": "Mertens function",
+     "aliases": [
+      "M(n)"
+     ]
+    },
+    {
+     "name": "Carmichael function",
+     "aliases": [
+      "reduced totient function",
+      "lambda(n)"
+     ]
+    },
+    {
+     "name": "Prime-counting function",
+     "aliases": [
+      "pi(n)",
+      "prime counting function"
+     ]
+    },
+    {
+     "name": "Ramanujan tau function",
+     "aliases": [
+      "tau function",
+      "Ramanujan's tau"
+     ]
+    },
+    {
+     "name": "Jordan's totient function",
+     "aliases": [
+      "Jordan totient"
+     ]
+    },
+    {
+     "name": "Dedekind psi function",
+     "aliases": [
+      "Dedekind psi"
+     ]
+    },
+    {
+     "name": "Divisor function",
+     "aliases": [
+      "sigma function",
+      "sum of divisors"
+     ]
+    },
+    {
+     "name": "Partition function",
+     "aliases": [
+      "p(n)",
+      "partition numbers"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Arithmetic functions",
+     "path": "",
+     "why": "enumerates the named arithmetic functions"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Multiplicative functions",
+     "path": "",
+     "why": "enumerates the multiplicative functions"
+    }
+   ]
+  },
+  {
+   "kind": "pseudoprime classes",
+   "why": "Category:Pseudoprimes is not a harvested category, and its singular 'X pseudoprime' titles match none of the head words.",
+   "answers": [
+    {
+     "name": "Fermat pseudoprimes",
+     "aliases": [
+      "Fermat pseudoprime",
+      "Poulet numbers"
+     ]
+    },
+    {
+     "name": "Euler pseudoprimes",
+     "aliases": [
+      "Euler pseudoprime"
+     ]
+    },
+    {
+     "name": "Euler–Jacobi pseudoprimes",
+     "aliases": [
+      "Euler-Jacobi pseudoprime"
+     ]
+    },
+    {
+     "name": "Strong pseudoprimes",
+     "aliases": [
+      "strong pseudoprime"
+     ]
+    },
+    {
+     "name": "Lucas pseudoprimes",
+     "aliases": [
+      "Lucas pseudoprime"
+     ]
+    },
+    {
+     "name": "Perrin pseudoprimes",
+     "aliases": [
+      "Perrin pseudoprime"
+     ]
+    },
+    {
+     "name": "Frobenius pseudoprimes",
+     "aliases": [
+      "Frobenius pseudoprime"
+     ]
+    },
+    {
+     "name": "Catalan pseudoprimes",
+     "aliases": [
+      "Catalan pseudoprime"
+     ]
+    },
+    {
+     "name": "Elliptic pseudoprimes",
+     "aliases": [
+      "elliptic pseudoprime"
+     ]
+    },
+    {
+     "name": "Somer–Lucas pseudoprimes",
+     "aliases": [
+      "Somer-Lucas pseudoprime"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Pseudoprimes",
+     "path": "",
+     "why": "enumerates the pseudoprime classes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Pseudoprime",
+     "path": "",
+     "why": "lists the pseudoprime types"
+    }
+   ]
+  },
+  {
+   "kind": "number triangles and their combinatorial arrays",
+   "why": "Category:Triangles of numbers was not harvested, and the code trees name few of these arrays, so only Pascal-style entries surface.",
+   "answers": [
+    {
+     "name": "Eulerian numbers",
+     "aliases": [
+      "Eulerian number"
+     ]
+    },
+    {
+     "name": "Lah numbers",
+     "aliases": [
+      "Lah number"
+     ]
+    },
+    {
+     "name": "Narayana numbers",
+     "aliases": [
+      "Narayana number",
+      "Narayana triangle"
+     ]
+    },
+    {
+     "name": "Delannoy numbers",
+     "aliases": [
+      "Delannoy number"
+     ]
+    },
+    {
+     "name": "Bell triangle",
+     "aliases": [
+      "Aitken's array",
+      "Peirce triangle"
+     ]
+    },
+    {
+     "name": "Catalan's triangle",
+     "aliases": [
+      "Catalan triangle"
+     ]
+    },
+    {
+     "name": "Floyd's triangle",
+     "aliases": [
+      "Floyd triangle"
+     ]
+    },
+    {
+     "name": "Lozanić's triangle",
+     "aliases": [
+      "Lozanic triangle"
+     ]
+    },
+    {
+     "name": "Trinomial triangle",
+     "aliases": [
+      "trinomial coefficients"
+     ]
+    },
+    {
+     "name": "Entringer numbers",
+     "aliases": [
+      "Entringer number",
+      "Seidel–Entringer–Arnold triangle"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Triangles of numbers",
+     "path": "",
+     "why": "enumerates the named number triangles"
+    }
+   ]
+  },
+  {
+   "kind": "algorithm-derived sequences (Shellsort gaps, busy beaver)",
+   "why": "These are named in algorithm articles and textbooks rather than in sequence categories, and the code trees use them unnamed as constant tables.",
+   "answers": [
+    {
+     "name": "Knuth's gap sequence",
+     "aliases": [
+      "Knuth sequence",
+      "3x+1 gaps"
+     ]
+    },
+    {
+     "name": "Ciura's gap sequence",
+     "aliases": [
+      "Ciura sequence",
+      "Ciura gaps"
+     ]
+    },
+    {
+     "name": "Sedgewick's gap sequence",
+     "aliases": [
+      "Sedgewick sequence"
+     ]
+    },
+    {
+     "name": "Pratt's gap sequence",
+     "aliases": [
+      "Pratt sequence",
+      "3-smooth numbers"
+     ]
+    },
+    {
+     "name": "Hibbard's gap sequence",
+     "aliases": [
+      "Hibbard sequence"
+     ]
+    },
+    {
+     "name": "Tokuda's gap sequence",
+     "aliases": [
+      "Tokuda sequence"
+     ]
+    },
+    {
+     "name": "Busy beaver function",
+     "aliases": [
+      "busy beaver numbers",
+      "Radó's sigma function"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Shellsort",
+     "path": "",
+     "why": "its gap-sequence table names each sequence"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Busy_beaver",
+     "path": "",
+     "why": "defines the busy beaver sequences"
+    }
+   ]
+  }
+ ]
+}

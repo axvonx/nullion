@@ -1,7 +1,87 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "Agent-oriented programming": [
+   "agent-oriented programming",
+   5
+  ],
+  "Ambient calculus": [
+   "ambient calculus",
+   1
+  ],
+  "Applicative programming": [
+   "applicative programming",
+   1
+  ],
+  "Bayesian programming": [
+   "bayesian programming",
+   2
+  ],
+  "Bidirectional programming": [
+   "bidirectional programming",
+   2
+  ],
+  "Block-based programming": [
+   "block-based programming",
+   12
+  ],
+  "Class-based": [
+   "class-based programming",
+   2
+  ],
+  "Concurrent computing": [
+   "concurrent programming",
+   85
+  ],
+  "Context-oriented programming": [
+   "context-oriented programming",
+   4
+  ],
+  "Data parallelism": [
+   "data parallel",
+   61
+  ],
+  "Data-oriented design": [
+   "data-oriented design",
+   83
+  ],
+  "Data-oriented programming": [
+   "data-oriented programming",
+   50
+  ],
+  "Distributed programming": [
+   "distributed computing",
+   330
+  ],
+  "Expression-oriented programming": [
+   "expression-oriented language",
+   2
+  ],
+  "Fork-join model": [
+   "fork/join",
+   27
+  ],
+  "Higher-order programming": [
+   "higher-order programming",
+   10
+  ],
+  "Intentional programming": [
+   "intentional programming",
+   8
+  ],
+  "Interaction nets": [
+   "interaction nets",
+   60
+  ],
+  "Interactive programming": [
+   "interactive programming",
+   40
+  ],
+  "Join calculus": [
+   "join calculus",
+   3
+  ],
   "Kahn process networks": [
    "kahn process networks",
    2
@@ -9,6 +89,102 @@
   "Linda coordination model": [
    "linda coordination",
    3
+  ],
+  "MapReduce": [
+   "map-reduce",
+   175
+  ],
+  "Message passing": [
+   "message passing",
+   495
+  ],
+  "Natural language programming": [
+   "natural-language programming",
+   80
+  ],
+  "Object-based programming": [
+   "object-based programming",
+   1
+  ],
+  "Origami programming": [
+   "origami programming",
+   1
+  ],
+  "Parallel computing": [
+   "parallel programming",
+   111
+  ],
+  "Parallel programming model": [
+   "parallel programming models",
+   1
+  ],
+  "Partitioned global address space": [
+   "partitioned global address space",
+   1
+  ],
+  "Pattern calculus": [
+   "pattern calculus",
+   1
+  ],
+  "Petri net": [
+   "petri nets",
+   25
+  ],
+  "Point-free style": [
+   "point-free style",
+   20
+  ],
+  "Programming by demonstration": [
+   "programming by demonstration",
+   5
+  ],
+  "Programming by example": [
+   "programming by example",
+   8
+  ],
+  "Rule-based programming": [
+   "rule-based programming",
+   5
+  ],
+  "SKI combinator calculus": [
+   "ski combinators",
+   9
+  ],
+  "SPMD": [
+   "spmd",
+   23
+  ],
+  "Self-adjusting computation": [
+   "self-adjusting computation",
+   2
+  ],
+  "Service-oriented programming": [
+   "service-oriented programming",
+   1
+  ],
+  "Spreadsheet programming": [
+   "spreadsheet programming",
+   2
+  ],
+  "Structured concurrency": [
+   "structured concurrency",
+   179
+  ],
+  "Task parallelism": [
+   "task parallelism",
+   13
+  ],
+  "Transaction logic": [
+   "transaction logic",
+   10
+  ],
+  "Unstructured programming": [
+   "unstructured programming",
+   6
+  ],
+  "Visual programming": [
+   "visual programming",
+   222
   ],
   "actor model": [
    "actor model",
@@ -257,6 +433,10 @@
   "total functional programming": [
    "total functional programming",
    5
+  ],
+  "von Neumann languages": [
+   "von neumann languages",
+   1
   ]
  },
  "since": "2024-12-01"

@@ -1,4 +1,36 @@
 {
+ "ANT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ANT cipher",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ballet": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Ballet cipher",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BelT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Belt, STB 34.101.31",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BipBip": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BipBip cipher",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "CHAM": [
   {
    "source": "model memory",
@@ -7,12 +39,112 @@
    "when": "2026-12-21"
   }
  ],
+ "CRAFT": [
+  {
+   "source": "github:sagemath/sage src/sage/crypto/sboxes.py",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called CRAFT cipher",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CRAX": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CRAX-S-10",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Chaghri": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Chaghri cipher",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Clyde-128": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Clyde",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "DES": [
   {
    "source": "https://en.wikipedia.org/wiki/SDES",
    "text": "SDES",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "DST40": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Deoxys": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Deoxys-BC-256, Deoxys-BC-384, Deoxys-TBC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FESH": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called FESH cipher",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Fantomas": [
+  {
+   "source": "github:sagemath/sage src/sage/crypto/sboxes.py",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Fantomas cipher",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "GIFT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called TweGIFT-64",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "GMiMC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Generalized MiMC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hierocrypt-L1": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Intel Cascade Cipher": [
@@ -31,12 +163,102 @@
    "when": "2026-12-07"
   }
  ],
+ "Jarvis": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called JARVIS cipher",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Joltik-BC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Joltik",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "KATAN": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "KLEIN": [
+  {
+   "source": "github:sagemath/sage src/sage/crypto/sboxes.py",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called KLEIN cipher",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kiasu-BC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called KIASU",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LBlock": [
+  {
+   "source": "github:sagemath/sage src/sage/crypto/sboxes.py",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called L-Block",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Lilliput-TBC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Lilliput",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LowMC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Low MC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MANTIS": [
+  {
+   "source": "github:sagemath/sage src/sage/crypto/sboxes.py",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MANTIS cipher",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MiMC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MiMC cipher",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Midori": [
@@ -47,12 +269,78 @@
    "when": "2026-12-21"
   }
  ],
+ "PICARO": [
+  {
+   "source": "github:sagemath/sage src/sage/crypto/sboxes.py",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PICARO cipher",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PIPO": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PIPO cipher",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PRINCE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PRINCE v2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Piccolo": [
+  {
+   "source": "github:sagemath/sage src/sage/crypto/sboxes.py",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Piccolo cipher",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pyjamask": [
+  {
+   "source": "url:https://csrc.nist.gov/projects/lightweight-cryptography/round-2-candidates",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Pyjamask-128, Pyjamask-96",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "RECTANGLE": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Robin": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Robin cipher",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "S-1 block cipher": [
@@ -63,12 +351,156 @@
    "when": "2026-12-07"
   }
  ],
+ "SCARF": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SCARF cipher",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SIMECK": [
+  {
+   "source": "github:weidai11/cryptopp",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Simeck cipher",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SPACE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SPACE cipher, SPACE-16",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SPARX": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "SPEEDY": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SPEEDY cipher",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SPNbox": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SPNbox-16",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Saturnin": [
+  {
+   "source": "url:https://csrc.nist.gov/projects/lightweight-cryptography/round-2-candidates",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Saturnin cipher",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "TANGRAM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called TANGRAM cipher",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "TWINE": [
+  {
+   "source": "github:sagemath/sage src/sage/crypto/sboxes.py",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called TWINE cipher",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Vision": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Vision cipher",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "WARX": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called WARX cipher",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "WEM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called WEM cipher",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "WhiteBlock": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called White Block",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Yoroi": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Yoroi cipher",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Zorro": [
+  {
+   "source": "github:sagemath/sage src/sage/crypto/sboxes.py",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Zorro cipher",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "mCrypton": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called mCrypton cipher",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

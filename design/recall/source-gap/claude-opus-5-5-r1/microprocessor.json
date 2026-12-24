@@ -1,0 +1,437 @@
+{
+ "cid": "microprocessor",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Mobile and Arm application SoCs by marketing name",
+   "why": "The Linux arch dirs and LLVM -mcpu tables name architectures and cores such as cortex-a76 and apple-a14, not the marketed phone, tablet and laptop SoCs built on them.",
+   "answers": [
+    {
+     "name": "Snapdragon 8 Gen 2",
+     "aliases": [
+      "SM8550"
+     ]
+    },
+    {
+     "name": "Snapdragon X Elite",
+     "aliases": [
+      "X Elite"
+     ]
+    },
+    {
+     "name": "Exynos 2100",
+     "aliases": []
+    },
+    {
+     "name": "Kirin 9000",
+     "aliases": [
+      "HiSilicon Kirin 9000"
+     ]
+    },
+    {
+     "name": "Google Tensor G3",
+     "aliases": [
+      "Tensor G3"
+     ]
+    },
+    {
+     "name": "MediaTek Dimensity 9000",
+     "aliases": [
+      "Dimensity 9000"
+     ]
+    },
+    {
+     "name": "Nvidia Tegra X1",
+     "aliases": [
+      "Tegra X1"
+     ]
+    },
+    {
+     "name": "MediaTek Helio X20",
+     "aliases": [
+      "Helio X20"
+     ]
+    },
+    {
+     "name": "Apple A14 Bionic",
+     "aliases": [
+      "A14 Bionic"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
+     "path": "",
+     "why": "Enumerates every Snapdragon SoC"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Exynos",
+     "path": "",
+     "why": "Lists Exynos SoCs by generation"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_MediaTek_systems_on_chips",
+     "path": "",
+     "why": "Lists Helio and Dimensity chips"
+    }
+   ]
+  },
+  {
+   "kind": "Older Intel chip codenames (P6/NetBurst/Core era)",
+   "why": "Compiler and assembler tables carry only a few march names, such as prescott and penryn, and miss the die codenames people use for 1990s and 2000s Intel chips.",
+   "answers": [
+    {
+     "name": "Willamette",
+     "aliases": []
+    },
+    {
+     "name": "Northwood",
+     "aliases": []
+    },
+    {
+     "name": "Tualatin",
+     "aliases": []
+    },
+    {
+     "name": "Coppermine",
+     "aliases": []
+    },
+    {
+     "name": "Katmai",
+     "aliases": []
+    },
+    {
+     "name": "Klamath",
+     "aliases": []
+    },
+    {
+     "name": "Banias",
+     "aliases": []
+    },
+    {
+     "name": "Dothan",
+     "aliases": []
+    },
+    {
+     "name": "Conroe",
+     "aliases": []
+    },
+    {
+     "name": "Wolfdale",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Intel_CPU_microarchitectures",
+     "path": "",
+     "why": "Enumerates Intel codenames"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Intel microprocessors",
+     "path": "",
+     "why": "Per-chip articles"
+    }
+   ]
+  },
+  {
+   "kind": "Russian, Soviet and Chinese domestic processors",
+   "why": "Western emulator and kernel trees rarely carry national-program CPUs, which appear mostly in non-English datasheets.",
+   "answers": [
+    {
+     "name": "Elbrus-8S",
+     "aliases": [
+      "Elbrus-8C",
+      "Эльбрус-8С"
+     ]
+    },
+    {
+     "name": "Elbrus-16S",
+     "aliases": [
+      "Эльбрус-16С"
+     ]
+    },
+    {
+     "name": "MCST R1000",
+     "aliases": [
+      "R1000"
+     ]
+    },
+    {
+     "name": "Baikal-M",
+     "aliases": [
+      "Baikal-M1000"
+     ]
+    },
+    {
+     "name": "KR580VM80A",
+     "aliases": [
+      "КР580ВМ80А"
+     ]
+    },
+    {
+     "name": "Sunway SW26010",
+     "aliases": [
+      "SW26010",
+      "ShenWei SW26010"
+     ]
+    },
+    {
+     "name": "Loongson 3A5000",
+     "aliases": [
+      "Godson 3A5000"
+     ]
+    },
+    {
+     "name": "Hygon Dhyana",
+     "aliases": [
+      "Dhyana"
+     ]
+    },
+    {
+     "name": "Zhaoxin KX-6000",
+     "aliases": [
+      "KaiXian KX-6000"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Elbrus_2000",
+     "path": "",
+     "why": "Lists the Elbrus chip family"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Loongson",
+     "path": "",
+     "why": "Lists Loongson chips"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Soviet_integrated_circuit_designation",
+     "path": "",
+     "why": "Names Soviet CPU clones"
+    }
+   ]
+  },
+  {
+   "kind": "Open-source RISC-V and soft cores",
+   "why": "Kernel arch dirs and compiler targets name the ISA, while individual open cores are named only in their own repos and papers.",
+   "answers": [
+    {
+     "name": "VexRiscv",
+     "aliases": []
+    },
+    {
+     "name": "CVA6",
+     "aliases": [
+      "Ariane"
+     ]
+    },
+    {
+     "name": "XiangShan",
+     "aliases": [
+      "香山"
+     ]
+    },
+    {
+     "name": "SERV",
+     "aliases": []
+    },
+    {
+     "name": "NEORV32",
+     "aliases": []
+    },
+    {
+     "name": "SweRV EH1",
+     "aliases": [
+      "SweRV",
+      "VeeR EH1"
+     ]
+    },
+    {
+     "name": "XuanTie C910",
+     "aliases": [
+      "C910"
+     ]
+    },
+    {
+     "name": "Hummingbird E203",
+     "aliases": [
+      "E203"
+     ]
+    },
+    {
+     "name": "mor1kx",
+     "aliases": []
+    },
+    {
+     "name": "LEON3",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/RISC-V.links.txt",
+     "path": "",
+     "why": "Links to named RISC-V cores"
+    },
+    {
+     "kind": "github",
+     "ref": "riscv/riscv-cores-list",
+     "path": "README.md",
+     "why": "Community list of RISC-V cores"
+    },
+    {
+     "kind": "url",
+     "ref": "https://riscv.org/exchange/cores-socs/",
+     "path": "",
+     "why": "RISC-V International core directory"
+    }
+   ]
+  },
+  {
+   "kind": "Mainframe and proprietary server chips",
+   "why": "Arch dirs such as s390, powerpc and sparc name the ISA, not the single-chip generations IBM, Fujitsu and Oracle ship.",
+   "answers": [
+    {
+     "name": "IBM Telum",
+     "aliases": [
+      "Telum"
+     ]
+    },
+    {
+     "name": "IBM Telum II",
+     "aliases": [
+      "Telum II"
+     ]
+    },
+    {
+     "name": "POWER10",
+     "aliases": [
+      "Power10",
+      "IBM POWER10"
+     ]
+    },
+    {
+     "name": "POWER9",
+     "aliases": [
+      "Power9"
+     ]
+    },
+    {
+     "name": "Fujitsu A64FX",
+     "aliases": [
+      "A64FX"
+     ]
+    },
+    {
+     "name": "SPARC64 XII",
+     "aliases": []
+    },
+    {
+     "name": "SPARC M8",
+     "aliases": [
+      "Oracle SPARC M8"
+     ]
+    },
+    {
+     "name": "Fujitsu Monaka",
+     "aliases": [
+      "Monaka"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/IBM_Z",
+     "path": "",
+     "why": "Lists the z processor generations"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/SPARC64",
+     "path": "",
+     "why": "Lists the SPARC64 family"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/IBM_Power_microprocessors",
+     "path": "",
+     "why": "Lists the POWER generations"
+    }
+   ]
+  },
+  {
+   "kind": "Academic and research processor chips",
+   "why": "Research chips were never emulated or targeted by production compilers, so they appear only in papers.",
+   "answers": [
+    {
+     "name": "RISC II",
+     "aliases": [
+      "RISC-II"
+     ]
+    },
+    {
+     "name": "SOAR",
+     "aliases": [
+      "Smalltalk on a RISC"
+     ]
+    },
+    {
+     "name": "SPUR",
+     "aliases": []
+    },
+    {
+     "name": "MIPS-X",
+     "aliases": []
+    },
+    {
+     "name": "TRIPS",
+     "aliases": []
+    },
+    {
+     "name": "Raw",
+     "aliases": [
+      "MIT Raw"
+     ]
+    },
+    {
+     "name": "Intel Teraflops Research Chip",
+     "aliases": [
+      "Polaris"
+     ]
+    },
+    {
+     "name": "Celerity",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Berkeley_RISC",
+     "path": "",
+     "why": "Covers RISC-I, RISC II, SOAR and SPUR"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/TRIPS_architecture",
+     "path": "",
+     "why": "Describes the TRIPS research chip"
+    }
+   ]
+  }
+ ]
+}

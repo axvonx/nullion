@@ -1,0 +1,528 @@
+{
+ "cid": "linux-tracing-tool",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "standalone tracing toolkits and eBPF front-ends outside the kernel tree",
+   "why": "The harvest lists files inside bcc, bpftrace, perf-tools and the kernel, so separately hosted tracing projects and their front-ends never appear as file names.",
+   "answers": [
+    {
+     "name": "LTTng",
+     "aliases": [
+      "lttng",
+      "Linux Trace Toolkit next generation"
+     ]
+    },
+    {
+     "name": "SystemTap",
+     "aliases": [
+      "stap"
+     ]
+    },
+    {
+     "name": "sysdig",
+     "aliases": [
+      "Sysdig"
+     ]
+    },
+    {
+     "name": "ply",
+     "aliases": []
+    },
+    {
+     "name": "retsnoop",
+     "aliases": []
+    },
+    {
+     "name": "Tracee",
+     "aliases": [
+      "tracee"
+     ]
+    },
+    {
+     "name": "Inspektor Gadget",
+     "aliases": [
+      "inspektor-gadget",
+      "ig"
+     ]
+    },
+    {
+     "name": "kubectl-trace",
+     "aliases": [
+      "kubectl trace"
+     ]
+    },
+    {
+     "name": "ktap",
+     "aliases": []
+    },
+    {
+     "name": "DTrace for Linux",
+     "aliases": [
+      "dtrace",
+      "DTrace"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.brendangregg.com/linuxperf.html",
+     "path": "",
+     "why": "Gregg's Linux tracing tool map"
+    },
+    {
+     "kind": "github",
+     "ref": "zoidyzoidzoid/awesome-ebpf",
+     "path": "README.md",
+     "why": "lists eBPF tracing front-ends"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/git/tldr",
+     "path": "pages/linux",
+     "why": "tldr pages per Linux tool"
+    }
+   ]
+  },
+  {
+   "kind": "user-space and language-runtime execution tracers",
+   "why": "None of the harvested trees ship user-space or runtime tracers, so syscall, library and VM-level tracers are outside every listing.",
+   "answers": [
+    {
+     "name": "strace",
+     "aliases": []
+    },
+    {
+     "name": "ltrace",
+     "aliases": []
+    },
+    {
+     "name": "uftrace",
+     "aliases": []
+    },
+    {
+     "name": "rr",
+     "aliases": [
+      "rr-debugger",
+      "Mozilla rr"
+     ]
+    },
+    {
+     "name": "latrace",
+     "aliases": []
+    },
+    {
+     "name": "go tool trace",
+     "aliases": [
+      "Go execution tracer",
+      "runtime/trace"
+     ]
+    },
+    {
+     "name": "dotnet-trace",
+     "aliases": []
+    },
+    {
+     "name": "Java Flight Recorder",
+     "aliases": [
+      "JFR"
+     ]
+    },
+    {
+     "name": "VizTracer",
+     "aliases": [
+      "viztracer"
+     ]
+    },
+    {
+     "name": "LTTng-UST",
+     "aliases": [
+      "lttng-ust"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/man-pages-names.txt",
+     "path": "",
+     "why": "man page names include strace, ltrace"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/git/tldr",
+     "path": "pages/common",
+     "why": "cross-platform tracer pages"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Profilers",
+     "path": "",
+     "why": "lists runtime tracers alongside profilers"
+    }
+   ]
+  },
+  {
+   "kind": "GPU and graphics API tracers",
+   "why": "GPU and graphics API tracing comes from vendors and Mesa-adjacent projects, not from the kernel or bcc trees.",
+   "answers": [
+    {
+     "name": "apitrace",
+     "aliases": []
+    },
+    {
+     "name": "GPUVis",
+     "aliases": [
+      "gpuvis"
+     ]
+    },
+    {
+     "name": "NVIDIA Nsight Systems",
+     "aliases": [
+      "Nsight Systems",
+      "nsys"
+     ]
+    },
+    {
+     "name": "ROCProfiler",
+     "aliases": [
+      "rocprof",
+      "rocprofiler"
+     ]
+    },
+    {
+     "name": "rocprofiler-systems",
+     "aliases": [
+      "Omnitrace",
+      "omnitrace"
+     ]
+    },
+    {
+     "name": "GFXReconstruct",
+     "aliases": [
+      "gfxreconstruct"
+     ]
+    },
+    {
+     "name": "RenderDoc",
+     "aliases": [
+      "renderdoc"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mikesart/gpuvis",
+     "path": "README.md",
+     "why": "GPU ftrace viewer, links related tracers"
+    },
+    {
+     "kind": "github",
+     "ref": "zoidyzoidzoid/awesome-ebpf",
+     "path": "README.md",
+     "why": "some GPU tracing entries"
+    }
+   ]
+  },
+  {
+   "kind": "trace viewers, analysers and trace formats",
+   "why": "The sources are tool scripts and kernel code, so the separate GUIs, converters and file formats that read traces are never listed.",
+   "answers": [
+    {
+     "name": "KernelShark",
+     "aliases": [
+      "kernelshark"
+     ]
+    },
+    {
+     "name": "Trace Compass",
+     "aliases": [
+      "Eclipse Trace Compass",
+      "TraceCompass"
+     ]
+    },
+    {
+     "name": "Perfetto",
+     "aliases": [
+      "Perfetto UI",
+      "ui.perfetto.dev"
+     ]
+    },
+    {
+     "name": "Babeltrace",
+     "aliases": [
+      "babeltrace2",
+      "babeltrace"
+     ]
+    },
+    {
+     "name": "Common Trace Format",
+     "aliases": [
+      "CTF"
+     ]
+    },
+    {
+     "name": "LTTng Scope",
+     "aliases": []
+    },
+    {
+     "name": "Tracy",
+     "aliases": [
+      "Tracy Profiler"
+     ]
+    },
+    {
+     "name": "OTF2",
+     "aliases": [
+      "Open Trace Format 2"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.brendangregg.com/linuxperf.html",
+     "path": "",
+     "why": "names trace viewers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://diamon.org/ctf/",
+     "path": "",
+     "why": "CTF spec and tool links"
+    }
+   ]
+  },
+  {
+   "kind": "HPC and memory-allocation tracers",
+   "why": "HPC instrumentation suites and allocation tracers come from research labs and independent authors, and no harvested repo carries them.",
+   "answers": [
+    {
+     "name": "Score-P",
+     "aliases": [
+      "scorep"
+     ]
+    },
+    {
+     "name": "Scalasca",
+     "aliases": []
+    },
+    {
+     "name": "Vampir",
+     "aliases": []
+    },
+    {
+     "name": "Extrae",
+     "aliases": []
+    },
+    {
+     "name": "Paraver",
+     "aliases": []
+    },
+    {
+     "name": "TAU",
+     "aliases": [
+      "TAU Performance System"
+     ]
+    },
+    {
+     "name": "heaptrack",
+     "aliases": []
+    },
+    {
+     "name": "memray",
+     "aliases": []
+    },
+    {
+     "name": "Bytehound",
+     "aliases": [
+      "memory-profiler"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.vi-hps.org/tools/",
+     "path": "",
+     "why": "VI-HPS tools guide enumerates HPC tracers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Profilers",
+     "path": "",
+     "why": "lists TAU, Vampir, heaptrack"
+    }
+   ]
+  },
+  {
+   "kind": "kernel tracing facilities outside kernel/trace and tools/perf",
+   "why": "Probe and event code lives in kernel/kprobes.c, kernel/events and tools/tracing, which the listings skip, and a file-name listing misses the facility names in any case.",
+   "answers": [
+    {
+     "name": "kprobes",
+     "aliases": [
+      "kprobe"
+     ]
+    },
+    {
+     "name": "kretprobes",
+     "aliases": [
+      "kretprobe"
+     ]
+    },
+    {
+     "name": "uprobes",
+     "aliases": [
+      "uprobe"
+     ]
+    },
+    {
+     "name": "uretprobes",
+     "aliases": [
+      "uretprobe"
+     ]
+    },
+    {
+     "name": "perf_events",
+     "aliases": [
+      "perf events",
+      "perf_event_open"
+     ]
+    },
+    {
+     "name": "USDT",
+     "aliases": [
+      "user statically defined tracing",
+      "SDT probes"
+     ]
+    },
+    {
+     "name": "fentry",
+     "aliases": [
+      "fexit",
+      "BPF trampoline"
+     ]
+    },
+    {
+     "name": "raw tracepoints",
+     "aliases": [
+      "raw_tracepoint"
+     ]
+    },
+    {
+     "name": "rtla",
+     "aliases": [
+      "rtla osnoise",
+      "rtla timerlat",
+      "rtla hwnoise"
+     ]
+    },
+    {
+     "name": "latency-collector",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src",
+     "path": "tools/tracing",
+     "why": "rtla and latency-collector live here"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src",
+     "path": "kernel/events",
+     "why": "perf_events and uprobes code"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src",
+     "path": "Documentation/trace/kprobes.rst",
+     "why": "kprobe and kretprobe docs"
+    }
+   ]
+  },
+  {
+   "kind": "hardware execution tracing and its tools",
+   "why": "Hardware trace units and the tools that decode them are named mostly in CPU vendor documentation, not in tool or kernel file names.",
+   "answers": [
+    {
+     "name": "Intel PT",
+     "aliases": [
+      "Intel Processor Trace",
+      "intel_pt"
+     ]
+    },
+    {
+     "name": "CoreSight",
+     "aliases": [
+      "ARM CoreSight"
+     ]
+    },
+    {
+     "name": "ETM",
+     "aliases": [
+      "Embedded Trace Macrocell"
+     ]
+    },
+    {
+     "name": "TRBE",
+     "aliases": [
+      "Trace Buffer Extension"
+     ]
+    },
+    {
+     "name": "Intel Trace Hub",
+     "aliases": [
+      "intel_th"
+     ]
+    },
+    {
+     "name": "Branch Trace Store",
+     "aliases": [
+      "BTS"
+     ]
+    },
+    {
+     "name": "magic-trace",
+     "aliases": []
+    },
+    {
+     "name": "libipt",
+     "aliases": [
+      "Intel PT decoder library"
+     ]
+    },
+    {
+     "name": "simple-pt",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src",
+     "path": "Documentation/trace/coresight",
+     "why": "CoreSight, ETM, TRBE docs"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src",
+     "path": "tools/perf/Documentation/perf-intel-pt.txt",
+     "why": "Intel PT and BTS in perf"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src",
+     "path": "Documentation/trace/intel_th.rst",
+     "why": "Intel Trace Hub"
+    }
+   ]
+  }
+ ]
+}

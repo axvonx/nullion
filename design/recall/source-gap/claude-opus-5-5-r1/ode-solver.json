@@ -1,0 +1,596 @@
+{
+ "cid": "ode-solver",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Named Runge-Kutta tableaux and classical one-step methods",
+   "why": "The harvested repos expose implementation files and family directories such as rk, rosw and arkimex, not the individual published methods people name.",
+   "answers": [
+    {
+     "name": "Heun's method",
+     "aliases": [
+      "Heun",
+      "improved Euler",
+      "modified Euler"
+     ]
+    },
+    {
+     "name": "Ralston's method",
+     "aliases": [
+      "Ralston"
+     ]
+    },
+    {
+     "name": "Gill's method",
+     "aliases": [
+      "Runge-Kutta-Gill",
+      "RKG"
+     ]
+    },
+    {
+     "name": "Bogacki-Shampine",
+     "aliases": [
+      "BS3",
+      "Bogacki-Shampine method",
+      "RK23"
+     ]
+    },
+    {
+     "name": "Verner's method",
+     "aliases": [
+      "Verner",
+      "Verner RK"
+     ]
+    },
+    {
+     "name": "Kutta's 3/8 rule",
+     "aliases": [
+      "3/8 rule",
+      "Runge-Kutta 3/8"
+     ]
+    },
+    {
+     "name": "Midpoint method",
+     "aliases": [
+      "explicit midpoint",
+      "modified Euler midpoint"
+     ]
+    },
+    {
+     "name": "Runge-Kutta-Nyström",
+     "aliases": [
+      "RKN",
+      "Nyström method"
+     ]
+    },
+    {
+     "name": "Lobatto IIIA",
+     "aliases": [
+      "Lobatto method",
+      "Lobatto IIIC"
+     ]
+    },
+    {
+     "name": "Radau IIA",
+     "aliases": [
+      "Radau method"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Runge%E2%80%93Kutta_methods",
+     "path": "",
+     "why": "enumerates named RK tableaux"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_algorithms.links.txt",
+     "path": "",
+     "why": "links to named ODE methods"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Runge–Kutta methods",
+     "path": "",
+     "why": "category of RK variants"
+    }
+   ]
+  },
+  {
+   "kind": "Fortran-era research codes (Hairer, Netlib, ODEPACK)",
+   "why": "The sources are modern C, Python and C++ trees plus one EPEL repo, so standalone Fortran codes distributed from Netlib or author pages never appear.",
+   "answers": [
+    {
+     "name": "DOPRI5",
+     "aliases": [
+      "dopri5"
+     ]
+    },
+    {
+     "name": "DOP853",
+     "aliases": [
+      "dop853"
+     ]
+    },
+    {
+     "name": "RADAU5",
+     "aliases": [
+      "radau5"
+     ]
+    },
+    {
+     "name": "RODAS",
+     "aliases": [
+      "rodas"
+     ]
+    },
+    {
+     "name": "SEULEX",
+     "aliases": [
+      "seulex"
+     ]
+    },
+    {
+     "name": "ODEX",
+     "aliases": [
+      "odex"
+     ]
+    },
+    {
+     "name": "DIFSUB",
+     "aliases": []
+    },
+    {
+     "name": "EPISODE",
+     "aliases": []
+    },
+    {
+     "name": "LSODES",
+     "aliases": [
+      "lsodes"
+     ]
+    },
+    {
+     "name": "LSODAR",
+     "aliases": [
+      "lsodar"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.unige.ch/~hairer/software.html",
+     "path": "",
+     "why": "Hairer-Wanner code list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.netlib.org/ode/",
+     "path": "",
+     "why": "Netlib ODE code index"
+    },
+    {
+     "kind": "url",
+     "ref": "https://computing.llnl.gov/projects/odepack",
+     "path": "",
+     "why": "ODEPACK solver variants"
+    }
+   ]
+  },
+  {
+   "kind": "Modern Julia SciML solvers",
+   "why": "No Julia repository was harvested, and its solver names are recent and specific to that ecosystem.",
+   "answers": [
+    {
+     "name": "DifferentialEquations.jl",
+     "aliases": [
+      "DifferentialEquations"
+     ]
+    },
+    {
+     "name": "OrdinaryDiffEq.jl",
+     "aliases": [
+      "OrdinaryDiffEq"
+     ]
+    },
+    {
+     "name": "Tsit5",
+     "aliases": [
+      "Tsitouras 5/4",
+      "Tsitouras"
+     ]
+    },
+    {
+     "name": "Vern7",
+     "aliases": []
+    },
+    {
+     "name": "Vern9",
+     "aliases": []
+    },
+    {
+     "name": "Rodas5",
+     "aliases": [
+      "Rodas5P"
+     ]
+    },
+    {
+     "name": "Rosenbrock23",
+     "aliases": []
+    },
+    {
+     "name": "KenCarp4",
+     "aliases": [
+      "Kennedy-Carpenter"
+     ]
+    },
+    {
+     "name": "TRBDF2",
+     "aliases": [
+      "TR-BDF2"
+     ]
+    },
+    {
+     "name": "FBDF",
+     "aliases": [
+      "QNDF"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "SciML/OrdinaryDiffEq.jl",
+     "path": "lib",
+     "why": "one subpackage per solver family"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.sciml.ai/DiffEqDocs/stable/solvers/ode_solve/",
+     "path": "",
+     "why": "full solver list"
+    }
+   ]
+  },
+  {
+   "kind": "Proprietary MATLAB solver routines",
+   "why": "Octave reimplements only part of MATLAB's suite, and closed MATLAB code is not in any harvested repo.",
+   "answers": [
+    {
+     "name": "ode113",
+     "aliases": []
+    },
+    {
+     "name": "ode23t",
+     "aliases": []
+    },
+    {
+     "name": "ode23tb",
+     "aliases": []
+    },
+    {
+     "name": "ode78",
+     "aliases": []
+    },
+    {
+     "name": "ode89",
+     "aliases": []
+    },
+    {
+     "name": "dde23",
+     "aliases": []
+    },
+    {
+     "name": "ddesd",
+     "aliases": []
+    },
+    {
+     "name": "ddensd",
+     "aliases": []
+    },
+    {
+     "name": "bvp4c",
+     "aliases": []
+    },
+    {
+     "name": "bvp5c",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.mathworks.com/help/matlab/math/choose-an-ode-solver.html",
+     "path": "",
+     "why": "lists MATLAB ODE solvers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.mathworks.com/help/matlab/ordinary-differential-equations.html",
+     "path": "",
+     "why": "ODE, DDE and BVP function index"
+    }
+   ]
+  },
+  {
+   "kind": "Symplectic and geometric integrators",
+   "why": "These are usually hand-coded in physics and molecular-dynamics code rather than shipped as library files, so directory listings miss them.",
+   "answers": [
+    {
+     "name": "Störmer-Verlet",
+     "aliases": [
+      "Verlet integration",
+      "Stormer-Verlet",
+      "Verlet"
+     ]
+    },
+    {
+     "name": "Velocity Verlet",
+     "aliases": []
+    },
+    {
+     "name": "Leapfrog",
+     "aliases": [
+      "leapfrog integration",
+      "leap-frog"
+     ]
+    },
+    {
+     "name": "Beeman's algorithm",
+     "aliases": [
+      "Beeman"
+     ]
+    },
+    {
+     "name": "Yoshida integrator",
+     "aliases": [
+      "Yoshida"
+     ]
+    },
+    {
+     "name": "Forest-Ruth",
+     "aliases": [
+      "Forest-Ruth integrator"
+     ]
+    },
+    {
+     "name": "Ruth's method",
+     "aliases": [
+      "Ruth third-order"
+     ]
+    },
+    {
+     "name": "Implicit midpoint method",
+     "aliases": [
+      "implicit midpoint"
+     ]
+    },
+    {
+     "name": "Boris pusher",
+     "aliases": [
+      "Boris method",
+      "Boris algorithm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Symplectic_integrator",
+     "path": "",
+     "why": "names symplectic schemes"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Numerical differential equations",
+     "path": "",
+     "why": "method articles"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_algorithms.links.txt",
+     "path": "",
+     "why": "Verlet, Beeman and leapfrog links"
+    }
+   ]
+  },
+  {
+   "kind": "Computer-algebra symbolic solvers",
+   "why": "Every source is a numerical library, so symbolic dsolve-type solvers in CAS packages are absent.",
+   "answers": [
+    {
+     "name": "DSolve",
+     "aliases": [
+      "Mathematica DSolve"
+     ]
+    },
+    {
+     "name": "NDSolve",
+     "aliases": [
+      "Mathematica NDSolve"
+     ]
+    },
+    {
+     "name": "Maple dsolve",
+     "aliases": [
+      "dsolve"
+     ]
+    },
+    {
+     "name": "SymPy dsolve",
+     "aliases": [
+      "sympy.dsolve"
+     ]
+    },
+    {
+     "name": "Maxima ode2",
+     "aliases": [
+      "ode2"
+     ]
+    },
+    {
+     "name": "contrib_ode",
+     "aliases": []
+    },
+    {
+     "name": "desolve",
+     "aliases": [
+      "Sage desolve",
+      "desolve_rk4"
+     ]
+    },
+    {
+     "name": "ODESolve",
+     "aliases": [
+      "REDUCE ODESolve"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "sympy/sympy",
+     "path": "sympy/solvers/ode",
+     "why": "SymPy ODE solver hints"
+    },
+    {
+     "kind": "url",
+     "ref": "https://reference.wolfram.com/language/ref/DSolve.html",
+     "path": "",
+     "why": "Mathematica solver"
+    },
+    {
+     "kind": "url",
+     "ref": "https://doc.sagemath.org/html/en/reference/calculus/sage/calculus/desolvers.html",
+     "path": "",
+     "why": "Sage desolve functions"
+    }
+   ]
+  },
+  {
+   "kind": "Boundary-value collocation codes",
+   "why": "The listed repos cover initial-value solvers, apart from scipy's solve_bvp, so specialist BVP codes are missing.",
+   "answers": [
+    {
+     "name": "COLSYS",
+     "aliases": []
+    },
+    {
+     "name": "COLNEW",
+     "aliases": []
+    },
+    {
+     "name": "COLDAE",
+     "aliases": []
+    },
+    {
+     "name": "BVP_SOLVER",
+     "aliases": [
+      "BVP_SOLVER-2"
+     ]
+    },
+    {
+     "name": "MIRKDC",
+     "aliases": []
+    },
+    {
+     "name": "TWPBVP",
+     "aliases": [
+      "TWPBVPC"
+     ]
+    },
+    {
+     "name": "ACDC",
+     "aliases": []
+    },
+    {
+     "name": "BVPSOL",
+     "aliases": []
+    },
+    {
+     "name": "Shooting method",
+     "aliases": [
+      "multiple shooting",
+      "single shooting"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.netlib.org/ode/",
+     "path": "",
+     "why": "Netlib BVP codes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Boundary_value_problem",
+     "path": "",
+     "why": "BVP method links"
+    }
+   ]
+  },
+  {
+   "kind": "Python, R and machine-learning ODE packages",
+   "why": "Only scipy was harvested, so third-party and differentiable solver packages are not covered.",
+   "answers": [
+    {
+     "name": "deSolve",
+     "aliases": [
+      "R deSolve"
+     ]
+    },
+    {
+     "name": "diffrax",
+     "aliases": []
+    },
+    {
+     "name": "torchdiffeq",
+     "aliases": []
+    },
+    {
+     "name": "Assimulo",
+     "aliases": []
+    },
+    {
+     "name": "JiTCODE",
+     "aliases": [
+      "jitcode"
+     ]
+    },
+    {
+     "name": "scikits.odes",
+     "aliases": [
+      "scikits-odes"
+     ]
+    },
+    {
+     "name": "PyDSTool",
+     "aliases": []
+    },
+    {
+     "name": "odespy",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://cran.r-project.org/web/views/DifferentialEquations.html",
+     "path": "",
+     "why": "R ODE package task view"
+    },
+    {
+     "kind": "github",
+     "ref": "patrick-kidger/diffrax",
+     "path": "diffrax/_solver",
+     "why": "named solvers in diffrax"
+    }
+   ]
+  }
+ ]
+}

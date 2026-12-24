@@ -1,0 +1,31 @@
+{
+ "since": "dfcdb507",
+ "new": 163,
+ "flags": [
+  {
+   "name": "Advanced Randomization System",
+   "v": "same",
+   "why": "Expansion of the ARS abbreviation from Random123",
+   "of": "ARS"
+  },
+  {
+   "name": "Jenkins small PRNG",
+   "v": "same",
+   "why": "Same Bob Jenkins JSF generator under another name",
+   "of": "Jenkins small fast generator"
+  },
+  {
+   "name": "MS_DRBG",
+   "v": "same",
+   "why": "MS_DRBG is the Micali-Schnorr generator",
+   "of": "Micali-Schnorr generator"
+  },
+  {
+   "name": "SuperDuper73",
+   "v": "same",
+   "why": "Marsaglia's 1973 Super-Duper under a dated label",
+   "of": "Super-Duper"
+  }
+ ],
+ "applied": true
+}

@@ -1,6 +1,6 @@
 # Recency: classic-ai-program (Name an AI program from before 2012)
 
-173 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
+403 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
 
 ## 1. Lifted one tier by a confirmed rise (0; 0 would move in the bank)
 
@@ -20,18 +20,21 @@
 - **Procedural reasoning system** (Heisenbug today) — hn "prs + agent": 55 in the two years to 2024-12, 1,788 since (1,492 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **Radiant AI** (Heisenbug today) — hn "radiant ai": 2 in the two years to 2024-12, 20 since (4 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 
-## 4. Fallen (report only, by the owner's rule) (5)
+## 4. Fallen (report only, by the owner's rule) (8)
 
 - **LIBSVM** (Memory leak today) — wiki LIBSVM: 344 -> 76 readers a month
 - **Dlib** (Memory leak today) — wiki Dlib: 573 -> 113 readers a month
 - **RapidMiner** (Memory leak today) — wiki RapidMiner: 2,174 -> 494 readers a month
+- **WolframAlpha** (Memory leak today) — hn "wolfram alpha": 503 -> 177
+- **NLTK** (Memory leak today) — hn "nltk": 163 -> 60
+- **Hydra** (Race condition today) — wiki Hydra_(software): 2,749 -> 616 readers a month
 - **INTERNIST-1** (Heisenbug today) — wiki Internist-I: 393 -> 110 readers a month
 - **Virtual Woman** (Heisenbug today) — wiki Virtual_Woman: 323 -> 89 readers a month
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 
 
-## 6. Answers no query can find (0)
+## 6. Answers no query can find (1)
 
-(none)
+The Eureka
 

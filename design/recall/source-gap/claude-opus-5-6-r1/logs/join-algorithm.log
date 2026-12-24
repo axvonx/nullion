@@ -1,0 +1,20 @@
+--- opus call, 40s, exit 0, prompt 10013 chars, stdout 8335 chars
+es algorithm"]},
+{"name": "BiGJoin", "aliases": ["BigJoin"]},
+{"name": "Hash trie join", "aliases": ["hash-trie join"]},
+{"name": "Cached Leapfrog Triejoin", "aliases": ["CLFTJ", "cached trie join"]}],
+"sources": [
+{"kind": "url", "ref": "https://dblp.org/search/publ/api?q=optimal%20join&h=1000&format=json", "path": "", "why": "titles of worst-case optimal join papers"},
+{"kind": "url", "ref": "https://dblp.org/search/publ/api?q=multiway%20join&h=1000&format=json", "path": "", "why": "titles of multiway join papers"}]},
+{"kind": "Interval and temporal overlap joins", "why": "Mainstream engines rarely ship a dedicated overlap operator, so the named algorithms sit in temporal database papers.", "answers": [
+{"name": "Overlap Interval Partition Join", "aliases": ["OIPJoin", "OIP join"]},
+{"name": "Disjoint Interval Partitioning join", "aliases": ["DIPMerge", "DIP join"]},
+{"name": "Endpoint-Based Interval Join", "aliases": ["EBI join", "EBI"]},
+{"name": "Lazy Endpoint-Based Interval Join", "aliases": ["LEBI join", "LEBI"]},
+{"name": "Timeline join", "aliases": ["Timeline Index join"]},
+{"name": "Forward scan join", "aliases": ["forward scan plane sweep", "FS join"]}],
+"sources": [
+{"kind": "url", "ref": "https://dblp.org/search/publ/api?q=interval%20join&h=1000&format=json", "path": "", "why": "titles of interval join papers"},
+{"kind": "url", "ref": "https://dblp.org/search/publ/api?q=temporal%20join&h=1000&format=json", "path": "", "why": "titles of temporal join papers"}]}
+]}
+stderr: usage: 7070 in, 5423 out

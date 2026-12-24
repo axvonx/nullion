@@ -23,5 +23,10 @@
   "title": "ML-KEM",
   "verdict": "namesake",
   "about": "lattice-based key encapsulation cryptography standard, not the I/O scheduler"
+ },
+ "Leaky bucket": {
+  "title": "Leaky_bucket",
+  "verdict": "own",
+  "about": "Leaky bucket algorithm for network traffic shaping"
  }
 }

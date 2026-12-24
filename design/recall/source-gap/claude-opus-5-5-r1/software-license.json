@@ -1,0 +1,391 @@
+{
+ "cid": "software-license",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Distinct SPDX licenses filed under MIT-/BSD-/HPND-/OLDAP- prefixes",
+   "why": "The harvest regex drops every SPDX id that starts with MIT-, BSD-, HPND- or OLDAP- unless it is MIT-0 or BSD-N-Clause, which removes standalone licenses that only share a prefix, including the whole OpenLDAP family.",
+   "answers": [
+    {
+     "name": "OpenLDAP Public License",
+     "aliases": [
+      "OLDAP",
+      "OLDAP-2.8",
+      "OpenLDAP License"
+     ]
+    },
+    {
+     "name": "BSD Protection License",
+     "aliases": [
+      "BSD-Protection"
+     ]
+    },
+    {
+     "name": "CMU License",
+     "aliases": [
+      "MIT-CMU",
+      "Carnegie Mellon License"
+     ]
+    },
+    {
+     "name": "BSD Source Code Attribution",
+     "aliases": [
+      "BSD-Source-Code"
+     ]
+    },
+    {
+     "name": "feh License",
+     "aliases": [
+      "MIT-feh"
+     ]
+    },
+    {
+     "name": "enna License",
+     "aliases": [
+      "MIT-enna"
+     ]
+    },
+    {
+     "name": "Festival License",
+     "aliases": [
+      "MIT-Festival"
+     ]
+    },
+    {
+     "name": "Markus Kuhn License",
+     "aliases": [
+      "HPND-Markus-Kuhn"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/spdx-licenses.json",
+     "path": "",
+     "why": "Full SPDX list, including the ids the regex excluded"
+    },
+    {
+     "kind": "github",
+     "ref": "spdx/license-list-data",
+     "path": "json/details",
+     "why": "Per-license detail files for the excluded prefixes"
+    }
+   ]
+  },
+  {
+   "kind": "Source-available and fair-code licenses outside SPDX",
+   "why": "SPDX adds vendor source-available licenses slowly and the Wikipedia FOSS comparison covers only open-source licenses, so most open-core and fair-code licenses are in neither source.",
+   "answers": [
+    {
+     "name": "Commons Clause",
+     "aliases": [
+      "Commons Clause License Condition"
+     ]
+    },
+    {
+     "name": "Confluent Community License",
+     "aliases": [
+      "CCL"
+     ]
+    },
+    {
+     "name": "Redis Source Available License",
+     "aliases": [
+      "RSAL",
+      "RSALv2"
+     ]
+    },
+    {
+     "name": "Sustainable Use License",
+     "aliases": [
+      "n8n Sustainable Use License"
+     ]
+    },
+    {
+     "name": "Timescale License",
+     "aliases": [
+      "TSL"
+     ]
+    },
+    {
+     "name": "CockroachDB Community License",
+     "aliases": [
+      "CCL (CockroachDB)"
+     ]
+    },
+    {
+     "name": "PolyForm Shield License",
+     "aliases": [
+      "PolyForm-Shield-1.0.0"
+     ]
+    },
+    {
+     "name": "PolyForm Perimeter License",
+     "aliases": [
+      "PolyForm-Perimeter-1.0.0"
+     ]
+    },
+    {
+     "name": "PolyForm Strict License",
+     "aliases": [
+      "PolyForm-Strict-1.0.0"
+     ]
+    },
+    {
+     "name": "PolyForm Internal Use License",
+     "aliases": [
+      "PolyForm-Internal-Use-1.0.0"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "polyformproject/polyform-licenses",
+     "path": "",
+     "why": "All PolyForm license texts"
+    },
+    {
+     "kind": "url",
+     "ref": "https://faircode.io/",
+     "path": "",
+     "why": "Fair-code license roster (Commons Clause, SUL and others)"
+    }
+   ]
+  },
+  {
+   "kind": "Ethical-source licenses",
+   "why": "Ethical licenses are not OSI-approved, so the FOSS comparison omits them and SPDX lists only a few, such as Hippocratic.",
+   "answers": [
+    {
+     "name": "Anti-996 License",
+     "aliases": [
+      "996.ICU License",
+      "Anti-996"
+     ]
+    },
+    {
+     "name": "Do No Harm License",
+     "aliases": [
+      "DNH"
+     ]
+    },
+    {
+     "name": "Atmosphere License",
+     "aliases": []
+    },
+    {
+     "name": "Cooperative Non-Violent Public License",
+     "aliases": [
+      "CNPL"
+     ]
+    },
+    {
+     "name": "Anticapitalist Software License",
+     "aliases": [
+      "ACSL"
+     ]
+    },
+    {
+     "name": "Nonviolent Public License",
+     "aliases": [
+      "NVPL"
+     ]
+    },
+    {
+     "name": "Peer Production License",
+     "aliases": [
+      "PPL"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ethicalsource.dev/licenses/",
+     "path": "",
+     "why": "The Organization for Ethical Source's list of ethical licenses"
+    },
+    {
+     "kind": "github",
+     "ref": "996icu/996.ICU",
+     "path": "LICENSE",
+     "why": "Anti-996 License text"
+    }
+   ]
+  },
+  {
+   "kind": "Joke and novelty licenses not in SPDX",
+   "why": "SPDX admits only joke licenses in real use, such as WTFPL and Beerware, and Wikipedia's comparison skips joke licenses entirely.",
+   "answers": [
+    {
+     "name": "Good Luck With That Public License",
+     "aliases": [
+      "GLWTPL",
+      "GLWT"
+     ]
+    },
+    {
+     "name": "Don't Be a Dick Public License",
+     "aliases": [
+      "DBAD",
+      "DBAD Public License"
+     ]
+    },
+    {
+     "name": "Do What The Fuck You Want To But It's Not My Fault Public License",
+     "aliases": [
+      "WTFNMFPL"
+     ]
+    },
+    {
+     "name": "Chicken Dance License",
+     "aliases": []
+    },
+    {
+     "name": "Coffeeware",
+     "aliases": [
+      "Coffeeware License"
+     ]
+    },
+    {
+     "name": "Fuck Around and Find Out License",
+     "aliases": [
+      "FAFOL"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ErikMcClure/bad-licenses",
+     "path": "",
+     "why": "Collection of joke and novelty licenses"
+    },
+    {
+     "kind": "github",
+     "ref": "me-shaon/GLWTPL",
+     "path": "",
+     "why": "GLWTPL text and variants"
+    }
+   ]
+  },
+  {
+   "kind": "Vendor shared-source and historical community-source licenses",
+   "why": "Many 1998–2008 corporate source licenses were neither open source nor widely reused, so SPDX and the FOSS comparison never picked them up.",
+   "answers": [
+    {
+     "name": "Microsoft Reference Source License",
+     "aliases": [
+      "Ms-RSL"
+     ]
+    },
+    {
+     "name": "Shared Source CLI License",
+     "aliases": [
+      "SSCLI License",
+      "Rotor license"
+     ]
+    },
+    {
+     "name": "Sun Community Source License",
+     "aliases": [
+      "SCSL"
+     ]
+    },
+    {
+     "name": "Java Research License",
+     "aliases": [
+      "JRL"
+     ]
+    },
+    {
+     "name": "Squeak License",
+     "aliases": [
+      "Apple Squeak License"
+     ]
+    },
+    {
+     "name": "Apple Sample Code License",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Shared_Source_Initiative",
+     "path": "",
+     "why": "Lists the Microsoft shared-source licenses"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Software licenses",
+     "path": "",
+     "why": "Article per historical vendor license"
+    }
+   ]
+  },
+  {
+   "kind": "AI model and responsible-AI licenses",
+   "why": "These appeared after 2022 and are mostly absent from SPDX and from the FOSS comparison.",
+   "answers": [
+    {
+     "name": "OpenRAIL-M",
+     "aliases": [
+      "Open RAIL-M",
+      "OpenRAIL"
+     ]
+    },
+    {
+     "name": "CreativeML OpenRAIL-M",
+     "aliases": [
+      "CreativeML Open RAIL-M"
+     ]
+    },
+    {
+     "name": "BigScience RAIL License",
+     "aliases": [
+      "BigScience BLOOM RAIL",
+      "bigscience-bloom-rail-1.0"
+     ]
+    },
+    {
+     "name": "BigScience OpenRAIL-M",
+     "aliases": [
+      "bigscience-openrail-m"
+     ]
+    },
+    {
+     "name": "Llama 2 Community License",
+     "aliases": [
+      "llama2",
+      "Llama 2 License"
+     ]
+    },
+    {
+     "name": "Llama 3 Community License",
+     "aliases": [
+      "llama3",
+      "Meta Llama 3 License"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://huggingface.co/docs/hub/repositories-licenses",
+     "path": "",
+     "why": "License identifiers that Hugging Face Hub accepts, including openrail and llama"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.licenses.ai/ai-licenses",
+     "path": "",
+     "why": "RAIL license family roster"
+    }
+   ]
+  }
+ ]
+}

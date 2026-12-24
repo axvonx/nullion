@@ -1,6 +1,6 @@
 # Recency: unix-daemon (Name a Unix daemon)
 
-1173 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
+1286 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
 
 ## 1. Lifted one tier by a confirmed rise (0; 0 would move in the bank)
 
@@ -18,9 +18,9 @@
 ## 4. Fallen (report only, by the owner's rule) (4)
 
 - **nginx** (Off-by-one today) — wiki Nginx: 189,472 -> 11,004 readers a month
-- **lpd** (Null pointer exception today) — wiki Line_Printer_Daemon_protocol: 1,764 -> 513 readers a month
 - **snapd** (Null pointer exception today) — hn "snapd": 148 -> 47
 - **cups-browsed** (Race condition today) — hn "cups-browsed": 56 -> 1
+- **Fluentd** (Race condition today) — hn "fluentd": 56 -> 20
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 

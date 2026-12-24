@@ -1,0 +1,569 @@
+{
+ "cid": "memory-technology",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "historical main-memory technologies",
+   "why": "Linux MTD and driver trees only cover memory that current hardware still has, so pre-semiconductor main memory never appears in them.",
+   "answers": [
+    {
+     "name": "magnetic-core memory",
+     "aliases": [
+      "core memory",
+      "ferrite core memory",
+      "core"
+     ]
+    },
+    {
+     "name": "drum memory",
+     "aliases": [
+      "magnetic drum"
+     ]
+    },
+    {
+     "name": "delay-line memory",
+     "aliases": [
+      "mercury delay line",
+      "acoustic delay line",
+      "magnetostrictive delay line"
+     ]
+    },
+    {
+     "name": "Williams tube",
+     "aliases": [
+      "Williams-Kilburn tube"
+     ]
+    },
+    {
+     "name": "Selectron tube",
+     "aliases": [
+      "Selectron"
+     ]
+    },
+    {
+     "name": "twistor memory",
+     "aliases": [
+      "twistor"
+     ]
+    },
+    {
+     "name": "plated-wire memory",
+     "aliases": [
+      "plated wire"
+     ]
+    },
+    {
+     "name": "thin-film memory",
+     "aliases": [
+      "magnetic thin-film memory"
+     ]
+    },
+    {
+     "name": "bubble memory",
+     "aliases": [
+      "magnetic bubble memory"
+     ]
+    },
+    {
+     "name": "core rope memory",
+     "aliases": [
+      "core rope",
+      "rope memory"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer memory",
+     "path": "",
+     "why": "lists historical memory technology articles"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "old dictionary with entries for core, drum, bubble and delay-line memory"
+    }
+   ]
+  },
+  {
+   "kind": "emerging non-volatile RAM",
+   "why": "These are research or niche technologies with no mainline kernel driver directory, so a kernel source listing does not name them.",
+   "answers": [
+    {
+     "name": "MRAM",
+     "aliases": [
+      "magnetoresistive RAM"
+     ]
+    },
+    {
+     "name": "STT-RAM",
+     "aliases": [
+      "STT-MRAM",
+      "spin-transfer torque RAM"
+     ]
+    },
+    {
+     "name": "FeRAM",
+     "aliases": [
+      "FRAM",
+      "ferroelectric RAM"
+     ]
+    },
+    {
+     "name": "ReRAM",
+     "aliases": [
+      "RRAM",
+      "resistive RAM"
+     ]
+    },
+    {
+     "name": "phase-change memory",
+     "aliases": [
+      "PCM",
+      "PRAM",
+      "PCRAM"
+     ]
+    },
+    {
+     "name": "CBRAM",
+     "aliases": [
+      "conductive-bridging RAM",
+      "programmable metallization cell"
+     ]
+    },
+    {
+     "name": "racetrack memory",
+     "aliases": [
+      "domain-wall memory"
+     ]
+    },
+    {
+     "name": "NRAM",
+     "aliases": [
+      "nano-RAM"
+     ]
+    },
+    {
+     "name": "memristor",
+     "aliases": []
+    },
+    {
+     "name": "millipede memory",
+     "aliases": [
+      "millipede"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Non-volatile random-access memory",
+     "path": "",
+     "why": "enumerates the NVRAM technologies"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Non-volatile memory",
+     "path": "",
+     "why": "parent category with further emerging kinds"
+    }
+   ]
+  },
+  {
+   "kind": "1980s-90s asynchronous and graphics DRAM variants",
+   "why": "These are obsolete PC and graphics-card memory types that modern kernel and BSD sources no longer name.",
+   "answers": [
+    {
+     "name": "FPM DRAM",
+     "aliases": [
+      "fast page mode DRAM",
+      "FPM RAM"
+     ]
+    },
+    {
+     "name": "EDO DRAM",
+     "aliases": [
+      "EDO RAM",
+      "extended data out RAM"
+     ]
+    },
+    {
+     "name": "BEDO DRAM",
+     "aliases": [
+      "burst EDO",
+      "BEDO RAM"
+     ]
+    },
+    {
+     "name": "VRAM",
+     "aliases": [
+      "video RAM",
+      "dual-ported video RAM"
+     ]
+    },
+    {
+     "name": "WRAM",
+     "aliases": [
+      "window RAM"
+     ]
+    },
+    {
+     "name": "SGRAM",
+     "aliases": [
+      "synchronous graphics RAM"
+     ]
+    },
+    {
+     "name": "MDRAM",
+     "aliases": [
+      "multibank DRAM"
+     ]
+    },
+    {
+     "name": "RDRAM",
+     "aliases": [
+      "Rambus DRAM",
+      "Rambus"
+     ]
+    },
+    {
+     "name": "XDR DRAM",
+     "aliases": [
+      "XDR"
+     ]
+    },
+    {
+     "name": "1T-SRAM",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer memory",
+     "path": "",
+     "why": "contains the DRAM variant articles"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "has entries for EDO, FPM, VRAM and WRAM"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "",
+     "why": "emulated hardware names VRAM and other period memory types"
+    }
+   ]
+  },
+  {
+   "kind": "recent DRAM standard generations",
+   "why": "The MTD and flash sources ignore DRAM, and generations named in the last few years are missing from older text.",
+   "answers": [
+    {
+     "name": "DDR4",
+     "aliases": [
+      "DDR4 SDRAM"
+     ]
+    },
+    {
+     "name": "DDR5",
+     "aliases": [
+      "DDR5 SDRAM"
+     ]
+    },
+    {
+     "name": "LPDDR4",
+     "aliases": [
+      "LPDDR4X"
+     ]
+    },
+    {
+     "name": "LPDDR5",
+     "aliases": [
+      "LPDDR5X"
+     ]
+    },
+    {
+     "name": "GDDR6",
+     "aliases": [
+      "GDDR6 SDRAM"
+     ]
+    },
+    {
+     "name": "GDDR6X",
+     "aliases": []
+    },
+    {
+     "name": "GDDR7",
+     "aliases": []
+    },
+    {
+     "name": "HBM2",
+     "aliases": [
+      "HBM2E"
+     ]
+    },
+    {
+     "name": "HBM3",
+     "aliases": [
+      "HBM3E"
+     ]
+    },
+    {
+     "name": "Hybrid Memory Cube",
+     "aliases": [
+      "HMC"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:SDRAM",
+     "path": "",
+     "why": "lists the DDR, LPDDR, GDDR and HBM generation articles"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux/drivers/edac/edac_mc.c",
+     "path": "",
+     "why": "edac_mem_types string table names DDR generations"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux/include/linux/edac.h",
+     "path": "",
+     "why": "enum mem_type lists the memory standards"
+    }
+   ]
+  },
+  {
+   "kind": "memory module form factors",
+   "why": "Module standards are mechanical and board-level formats, not flash or MTD device drivers, so the harvested listings skip them.",
+   "answers": [
+    {
+     "name": "SIMM",
+     "aliases": [
+      "single in-line memory module"
+     ]
+    },
+    {
+     "name": "DIMM",
+     "aliases": [
+      "dual in-line memory module"
+     ]
+    },
+    {
+     "name": "SO-DIMM",
+     "aliases": [
+      "SODIMM"
+     ]
+    },
+    {
+     "name": "RIMM",
+     "aliases": [
+      "Rambus in-line memory module"
+     ]
+    },
+    {
+     "name": "FB-DIMM",
+     "aliases": [
+      "fully buffered DIMM"
+     ]
+    },
+    {
+     "name": "RDIMM",
+     "aliases": [
+      "registered DIMM",
+      "registered memory"
+     ]
+    },
+    {
+     "name": "LRDIMM",
+     "aliases": [
+      "load-reduced DIMM"
+     ]
+    },
+    {
+     "name": "NVDIMM",
+     "aliases": []
+    },
+    {
+     "name": "MicroDIMM",
+     "aliases": []
+    },
+    {
+     "name": "CAMM",
+     "aliases": [
+      "CAMM2",
+      "compression attached memory module"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer memory form factor",
+     "path": "",
+     "why": "enumerates the module packaging standards"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux/drivers/edac/edac_mc.c",
+     "path": "",
+     "why": "names registered, load-reduced and fully buffered DDR types"
+    }
+   ]
+  },
+  {
+   "kind": "historical ROM and control-store technologies",
+   "why": "Mainframe-era read-only stores and early programmable ROMs predate the Linux MTD subsystem, so they are not in it.",
+   "answers": [
+    {
+     "name": "mask ROM",
+     "aliases": [
+      "MROM"
+     ]
+    },
+    {
+     "name": "PROM",
+     "aliases": [
+      "programmable ROM",
+      "fuse ROM"
+     ]
+    },
+    {
+     "name": "EPROM",
+     "aliases": [
+      "UV-EPROM",
+      "UVEPROM"
+     ]
+    },
+    {
+     "name": "EEPROM",
+     "aliases": [
+      "E2PROM"
+     ]
+    },
+    {
+     "name": "diode matrix ROM",
+     "aliases": [
+      "diode matrix"
+     ]
+    },
+    {
+     "name": "transformer read-only storage",
+     "aliases": [
+      "TROS"
+     ]
+    },
+    {
+     "name": "capacitor read-only storage",
+     "aliases": [
+      "CCROS",
+      "card capacitor read-only storage"
+     ]
+    },
+    {
+     "name": "antifuse",
+     "aliases": [
+      "antifuse PROM"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Non-volatile memory",
+     "path": "",
+     "why": "lists the ROM family articles"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "has entries for the PROM, EPROM and EEPROM kinds"
+    }
+   ]
+  },
+  {
+   "kind": "flash cell bit-density and 3D NAND technologies",
+   "why": "The kernel names flash by bus and device rather than by cell technology, and the newer density levels came after much of the kernel text was written.",
+   "answers": [
+    {
+     "name": "single-level cell",
+     "aliases": [
+      "SLC"
+     ]
+    },
+    {
+     "name": "multi-level cell",
+     "aliases": [
+      "MLC"
+     ]
+    },
+    {
+     "name": "triple-level cell",
+     "aliases": [
+      "TLC"
+     ]
+    },
+    {
+     "name": "quad-level cell",
+     "aliases": [
+      "QLC"
+     ]
+    },
+    {
+     "name": "penta-level cell",
+     "aliases": [
+      "PLC"
+     ]
+    },
+    {
+     "name": "3D NAND",
+     "aliases": [
+      "V-NAND",
+      "vertical NAND"
+     ]
+    },
+    {
+     "name": "charge trap flash",
+     "aliases": [
+      "CTF"
+     ]
+    },
+    {
+     "name": "SONOS",
+     "aliases": []
+    },
+    {
+     "name": "floating-gate MOSFET",
+     "aliases": [
+      "floating gate"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Flash memory",
+     "path": "",
+     "why": "enumerates the flash cell technology articles"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux/drivers/mtd/nand",
+     "path": "",
+     "why": "some MLC and SLC mentions to cross-check"
+    }
+   ]
+  }
+ ]
+}

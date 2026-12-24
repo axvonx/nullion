@@ -1,0 +1,25 @@
+--- opus call, 27s, exit 0, prompt 9164 chars, stdout 7302 chars
+t", "aliases": ["tomat boot"]},
+{"name": "m1n1", "aliases": ["Asahi Linux m1n1"]},
+{"name": "Simpleboot", "aliases": ["simple boot"]}
+], "sources": [
+{"kind": "url", "ref": "https://wiki.osdev.org/Bootloader", "path": "", "why": "hobby-OS loader overview"},
+{"kind": "url", "ref": "https://wiki.archlinux.org/title/Arch_boot_process", "path": "", "why": "loader comparison table"},
+{"kind": "url", "ref": "https://github.com/topics/bootloader", "path": "", "why": "recent projects by topic"}
+]},
+{"kind": "Vendor SoC and board boot stages", "why": "Silicon vendors ship these in board support packages, and kernel docs mention them only in passing.", "answers": [
+{"name": "AT91Bootstrap", "aliases": ["at91 bootstrap"]},
+{"name": "X-Loader", "aliases": ["xloader", "OMAP X-Loader", "MLO"]},
+{"name": "CFE", "aliases": ["Common Firmware Environment", "Broadcom CFE"]},
+{"name": "MiniLoader", "aliases": ["Rockchip miniloader"]},
+{"name": "FSBL", "aliases": ["First Stage Boot Loader", "Zynq FSBL"]},
+{"name": "CBoot", "aliases": ["NVIDIA CBoot"]},
+{"name": "nvtboot", "aliases": ["Tegra nvtboot"]},
+{"name": "PMON", "aliases": ["PMON2000"]}
+], "sources": [
+{"kind": "github", "ref": "buildroot/buildroot", "path": "boot", "why": "one directory per embedded loader"},
+{"kind": "url", "ref": "https://openwrt.org/docs/techref/bootloader", "path": "", "why": "lists router bootloaders"},
+{"kind": "local", "ref": "kernel/linux/Documentation/arch", "path": "", "why": "per-architecture boot notes"}
+]}
+]}
+stderr: usage: 6908 in, 3686 out

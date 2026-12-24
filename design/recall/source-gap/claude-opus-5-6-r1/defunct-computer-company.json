@@ -1,0 +1,592 @@
+{
+ "cid": "defunct-computer-company",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Networking hardware makers",
+   "why": "The Wikipedia categories cover computer makers, and the ethernet driver directory names only NIC chip vendors, not router, switch, hub and remote-access firms.",
+   "answers": [
+    {
+     "name": "Bay Networks",
+     "aliases": [
+      "Bay"
+     ]
+    },
+    {
+     "name": "SynOptics",
+     "aliases": [
+      "SynOptics Communications"
+     ]
+    },
+    {
+     "name": "Wellfleet Communications",
+     "aliases": [
+      "Wellfleet"
+     ]
+    },
+    {
+     "name": "Cabletron Systems",
+     "aliases": [
+      "Cabletron"
+     ]
+    },
+    {
+     "name": "Foundry Networks",
+     "aliases": [
+      "Foundry"
+     ]
+    },
+    {
+     "name": "Ascend Communications",
+     "aliases": [
+      "Ascend"
+     ]
+    },
+    {
+     "name": "Force10 Networks",
+     "aliases": [
+      "Force10",
+      "Force 10"
+     ]
+    },
+    {
+     "name": "Proteon",
+     "aliases": [
+      "Proteon Inc"
+     ]
+    },
+    {
+     "name": "Chipcom",
+     "aliases": [
+      "Chipcom Corporation"
+     ]
+    },
+    {
+     "name": "Xylogics",
+     "aliases": [
+      "Xylogics Inc"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Defunct networking companies",
+     "path": "",
+     "why": "lists dead networking vendors"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Networking hardware companies",
+     "path": "",
+     "why": "broader list including absorbed makers"
+    }
+   ]
+  },
+  {
+   "kind": "Disk, tape, flash and storage array makers",
+   "why": "Storage firms are filed under storage categories and lists rather than computer hardware ones, and their names rarely end in the searched head words.",
+   "answers": [
+    {
+     "name": "MiniScribe",
+     "aliases": [
+      "MiniScribe Corporation"
+     ]
+    },
+    {
+     "name": "Rodime",
+     "aliases": [
+      "Rodime PLC"
+     ]
+    },
+    {
+     "name": "Kalok",
+     "aliases": [
+      "Kalok Corporation"
+     ]
+    },
+    {
+     "name": "Integral Peripherals",
+     "aliases": []
+    },
+    {
+     "name": "Exabyte",
+     "aliases": [
+      "Exabyte Corporation"
+     ]
+    },
+    {
+     "name": "Fusion-io",
+     "aliases": [
+      "Fusion io",
+      "FusionIO"
+     ]
+    },
+    {
+     "name": "SandForce",
+     "aliases": [
+      "Sand Force"
+     ]
+    },
+    {
+     "name": "3PAR",
+     "aliases": [
+      "3PARdata"
+     ]
+    },
+    {
+     "name": "EqualLogic",
+     "aliases": [
+      "Equal Logic"
+     ]
+    },
+    {
+     "name": "Data Domain",
+     "aliases": [
+      "Data Domain Corporation"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_defunct_hard_disk_manufacturers",
+     "path": "",
+     "why": "enumerates dead disk drive makers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer storage companies",
+     "path": "",
+     "why": "covers tape, flash and array vendors"
+    }
+   ]
+  },
+  {
+   "kind": "European mainframe and minicomputer makers",
+   "why": "The sources lean on US naming patterns and generic categories, while European makers sit in country categories and use local or family names.",
+   "answers": [
+    {
+     "name": "International Computers Limited",
+     "aliases": [
+      "ICL"
+     ]
+    },
+    {
+     "name": "LEO Computers",
+     "aliases": [
+      "LEO Computers Ltd"
+     ]
+    },
+    {
+     "name": "Elliott Brothers",
+     "aliases": [
+      "Elliott Automation",
+      "Elliott Brothers (London) Ltd"
+     ]
+    },
+    {
+     "name": "Ferranti",
+     "aliases": [
+      "Ferranti International"
+     ]
+    },
+    {
+     "name": "Norsk Data",
+     "aliases": [
+      "Norsk Data A.S"
+     ]
+    },
+    {
+     "name": "Regnecentralen",
+     "aliases": [
+      "RC",
+      "A/S Regnecentralen"
+     ]
+    },
+    {
+     "name": "Nixdorf Computer",
+     "aliases": [
+      "Nixdorf",
+      "Nixdorf Computer AG"
+     ]
+    },
+    {
+     "name": "Zuse KG",
+     "aliases": [
+      "Zuse"
+     ]
+    },
+    {
+     "name": "Datasaab",
+     "aliases": [
+      "Data Saab"
+     ]
+    },
+    {
+     "name": "Dansk Data Elektronik",
+     "aliases": [
+      "DDE"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Defunct computer companies of the United Kingdom",
+     "path": "",
+     "why": "British makers by country"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Defunct computer companies of Germany",
+     "path": "",
+     "why": "German makers by country"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_computer_system_manufacturers",
+     "path": "",
+     "why": "worldwide list with defunct makers"
+    }
+   ]
+  },
+  {
+   "kind": "Fabless processor startups bought or closed since 2000",
+   "why": "They are filed as semiconductor companies, are recent, and mostly lack the Semiconductor or Microsystems head words.",
+   "answers": [
+    {
+     "name": "P.A. Semi",
+     "aliases": [
+      "PA Semi",
+      "Palo Alto Semiconductor"
+     ]
+    },
+    {
+     "name": "Nuvia",
+     "aliases": [
+      "Nuvia Inc"
+     ]
+    },
+    {
+     "name": "Calxeda",
+     "aliases": [
+      "Smooth-Stone"
+     ]
+    },
+    {
+     "name": "Tilera",
+     "aliases": [
+      "Tilera Corporation"
+     ]
+    },
+    {
+     "name": "Cavium",
+     "aliases": [
+      "Cavium Networks"
+     ]
+    },
+    {
+     "name": "SiByte",
+     "aliases": [
+      "SiByte Inc"
+     ]
+    },
+    {
+     "name": "Intrinsity",
+     "aliases": []
+    },
+    {
+     "name": "Centaur Technology",
+     "aliases": [
+      "Centaur"
+     ]
+    },
+    {
+     "name": "Nervana Systems",
+     "aliases": [
+      "Nervana"
+     ]
+    },
+    {
+     "name": "Soft Machines",
+     "aliases": [
+      "Soft Machines Inc"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Defunct semiconductor companies of the United States",
+     "path": "",
+     "why": "lists dead US chip firms"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Fabless semiconductor companies",
+     "path": "",
+     "why": "includes acquired fabless firms"
+    },
+    {
+     "kind": "local",
+     "ref": "src/linux/Documentation/devicetree/bindings/vendor-prefixes.yaml",
+     "path": "",
+     "why": "chip and board vendor names"
+    }
+   ]
+  },
+  {
+   "kind": "Graphics card, sound card and accelerator makers",
+   "why": "Add-in board and multimedia chip firms sit in graphics and sound categories, and the only driver listing used is for ethernet.",
+   "answers": [
+    {
+     "name": "Number Nine Visual Technology",
+     "aliases": [
+      "Number Nine",
+      "#9"
+     ]
+    },
+    {
+     "name": "Tseng Labs",
+     "aliases": [
+      "Tseng Laboratories",
+      "Tseng"
+     ]
+    },
+    {
+     "name": "STB Systems",
+     "aliases": [
+      "STB"
+     ]
+    },
+    {
+     "name": "Orchid Technology",
+     "aliases": [
+      "Orchid"
+     ]
+    },
+    {
+     "name": "Real3D",
+     "aliases": [
+      "Real 3D"
+     ]
+    },
+    {
+     "name": "Aureal Semiconductor",
+     "aliases": [
+      "Aureal"
+     ]
+    },
+    {
+     "name": "Media Vision",
+     "aliases": [
+      "Media Vision Technology"
+     ]
+    },
+    {
+     "name": "Ageia",
+     "aliases": [
+      "Ageia Technologies"
+     ]
+    },
+    {
+     "name": "BFG Technologies",
+     "aliases": [
+      "BFG",
+      "BFG Tech"
+     ]
+    },
+    {
+     "name": "Trident Microsystems",
+     "aliases": [
+      "Trident"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Graphics hardware companies",
+     "path": "",
+     "why": "lists graphics chip and card makers"
+    },
+    {
+     "kind": "local",
+     "ref": "src/linux/drivers/video/fbdev",
+     "path": "",
+     "why": "drivers named for old graphics vendors"
+    },
+    {
+     "kind": "local",
+     "ref": "src/linux/sound/pci",
+     "path": "",
+     "why": "drivers for old sound chip vendors"
+    }
+   ]
+  },
+  {
+   "kind": "Terminal, printer and modem makers",
+   "why": "Peripheral vendors of the 1970s and 1980s never made whole computers, so computer-maker categories and head words pass over them.",
+   "answers": [
+    {
+     "name": "Centronics",
+     "aliases": [
+      "Centronics Data Computer Corporation"
+     ]
+    },
+    {
+     "name": "Dataproducts",
+     "aliases": [
+      "Data Products",
+      "Dataproducts Corporation"
+     ]
+    },
+    {
+     "name": "Qume",
+     "aliases": [
+      "Qume Corporation"
+     ]
+    },
+    {
+     "name": "Diablo Data Systems",
+     "aliases": [
+      "Diablo Systems",
+      "Diablo"
+     ]
+    },
+    {
+     "name": "Lear Siegler",
+     "aliases": [
+      "Lear Siegler Inc",
+      "LSI"
+     ]
+    },
+    {
+     "name": "Hazeltine Corporation",
+     "aliases": [
+      "Hazeltine"
+     ]
+    },
+    {
+     "name": "Wyse",
+     "aliases": [
+      "Wyse Technology"
+     ]
+    },
+    {
+     "name": "Beehive International",
+     "aliases": [
+      "Beehive"
+     ]
+    },
+    {
+     "name": "Hayes Microcomputer Products",
+     "aliases": [
+      "Hayes",
+      "Hayes Corporation"
+     ]
+    },
+    {
+     "name": "QMS",
+     "aliases": [
+      "Quality Micro Systems"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/freebsd/share/termcap/termcap",
+     "path": "",
+     "why": "terminal entries grouped by manufacturer"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer printer companies",
+     "path": "",
+     "why": "lists printer makers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer terminals",
+     "path": "",
+     "why": "terminal pages name their makers"
+    }
+   ]
+  },
+  {
+   "kind": "Handheld, pen computing and mobile device makers",
+   "why": "PDA, tablet and smart device firms are categorised as mobile or consumer electronics companies, and several closed only recently.",
+   "answers": [
+    {
+     "name": "Palm",
+     "aliases": [
+      "Palm Inc",
+      "Palm Computing",
+      "palmOne"
+     ]
+    },
+    {
+     "name": "Handspring",
+     "aliases": [
+      "Handspring Inc"
+     ]
+    },
+    {
+     "name": "GRiD Systems",
+     "aliases": [
+      "GRiD",
+      "GRiD Systems Corporation"
+     ]
+    },
+    {
+     "name": "Momenta",
+     "aliases": [
+      "Momenta Corporation"
+     ]
+    },
+    {
+     "name": "OQO",
+     "aliases": [
+      "OQO Inc"
+     ]
+    },
+    {
+     "name": "Danger",
+     "aliases": [
+      "Danger Inc",
+      "Danger Incorporated"
+     ]
+    },
+    {
+     "name": "Essential Products",
+     "aliases": [
+      "Essential"
+     ]
+    },
+    {
+     "name": "Humane",
+     "aliases": [
+      "Humane Inc"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Defunct mobile phone manufacturers",
+     "path": "",
+     "why": "lists dead mobile device makers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Personal digital assistants",
+     "path": "",
+     "why": "PDA pages name their makers"
+    }
+   ]
+  }
+ ]
+}

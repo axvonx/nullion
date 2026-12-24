@@ -1,0 +1,712 @@
+{
+ "cid": "process-vm",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Smart-contract VMs and their client implementations",
+   "why": "The Wikipedia categories and OS/language source trees predate or ignore blockchains, and these VMs live as separate GitHub projects named per chain or client.",
+   "answers": [
+    {
+     "name": "evmone",
+     "aliases": [
+      "evm one"
+     ]
+    },
+    {
+     "name": "revm",
+     "aliases": [
+      "Rust EVM"
+     ]
+    },
+    {
+     "name": "Move VM",
+     "aliases": [
+      "MoveVM",
+      "Move virtual machine"
+     ]
+    },
+    {
+     "name": "Solana sBPF",
+     "aliases": [
+      "sBPF",
+      "SBF",
+      "Solana VM",
+      "SVM",
+      "Solana rbpf"
+     ]
+    },
+    {
+     "name": "Algorand Virtual Machine",
+     "aliases": [
+      "AVM",
+      "Algorand AVM",
+      "TEAL VM"
+     ]
+    },
+    {
+     "name": "TON Virtual Machine",
+     "aliases": [
+      "TVM",
+      "Telegram Open Network Virtual Machine"
+     ]
+    },
+    {
+     "name": "FuelVM",
+     "aliases": [
+      "Fuel VM",
+      "Fuel virtual machine"
+     ]
+    },
+    {
+     "name": "Cairo VM",
+     "aliases": [
+      "CairoVM",
+      "Starknet VM",
+      "Cairo virtual machine"
+     ]
+    },
+    {
+     "name": "NeoVM",
+     "aliases": [
+      "Neo VM",
+      "Neo virtual machine"
+     ]
+    },
+    {
+     "name": "Py-EVM",
+     "aliases": [
+      "pyevm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "rust-in-blockchain/awesome-blockchain-rust",
+     "path": "README.md",
+     "why": "lists Rust blockchain projects, including VMs"
+    },
+    {
+     "kind": "github",
+     "ref": "pirapira/awesome-ethereum-virtual-machine",
+     "path": "README.md",
+     "why": "lists EVM implementations and tools"
+    }
+   ]
+  },
+  {
+   "kind": "Standalone WebAssembly runtimes",
+   "why": "They are recent GitHub projects, mostly without Wikipedia articles, and none of the chosen trees or categories enumerates Wasm engines.",
+   "answers": [
+    {
+     "name": "wasm3",
+     "aliases": [
+      "wasm 3"
+     ]
+    },
+    {
+     "name": "wasmi",
+     "aliases": [
+      "wasm interpreter wasmi"
+     ]
+    },
+    {
+     "name": "WebAssembly Micro Runtime",
+     "aliases": [
+      "WAMR",
+      "iwasm"
+     ]
+    },
+    {
+     "name": "WasmEdge",
+     "aliases": [
+      "SSVM",
+      "wasm edge"
+     ]
+    },
+    {
+     "name": "Wasmtime",
+     "aliases": [
+      "wasm time"
+     ]
+    },
+    {
+     "name": "Wasmer",
+     "aliases": []
+    },
+    {
+     "name": "wazero",
+     "aliases": []
+    },
+    {
+     "name": "Chicory",
+     "aliases": [
+      "Chicory Wasm"
+     ]
+    },
+    {
+     "name": "WAVM",
+     "aliases": [
+      "WebAssembly Virtual Machine"
+     ]
+    },
+    {
+     "name": "GraalWasm",
+     "aliases": [
+      "Graal Wasm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "appcypher/awesome-wasm-runtimes",
+     "path": "README.md",
+     "why": "enumerates Wasm runtimes one by one"
+    },
+    {
+     "kind": "github",
+     "ref": "mbasso/awesome-wasm",
+     "path": "README.md",
+     "why": "general Wasm list with a runtimes section"
+    }
+   ]
+  },
+  {
+   "kind": "Small embeddable scripting-language VMs",
+   "why": "Hobby and game-industry languages are named as languages, not VMs, and often lack Wikipedia articles, so VM categories and big source trees skip them.",
+   "answers": [
+    {
+     "name": "Wren",
+     "aliases": [
+      "Wren VM"
+     ]
+    },
+    {
+     "name": "Squirrel",
+     "aliases": [
+      "Squirrel VM"
+     ]
+    },
+    {
+     "name": "AngelScript",
+     "aliases": [
+      "Angel Script"
+     ]
+    },
+    {
+     "name": "Janet",
+     "aliases": [
+      "Janet VM"
+     ]
+    },
+    {
+     "name": "Gravity",
+     "aliases": [
+      "Gravity VM"
+     ]
+    },
+    {
+     "name": "Umka",
+     "aliases": [
+      "Umka VM"
+     ]
+    },
+    {
+     "name": "Pawn Abstract Machine",
+     "aliases": [
+      "Pawn",
+      "AMX",
+      "Pawn AMX",
+      "Small"
+     ]
+    },
+    {
+     "name": "Luau",
+     "aliases": [
+      "Roblox Lua",
+      "Luau VM"
+     ]
+    },
+    {
+     "name": "GameMonkey Script",
+     "aliases": [
+      "GameMonkey",
+      "GameMonkey VM"
+     ]
+    },
+    {
+     "name": "Berry",
+     "aliases": [
+      "Berry script",
+      "Berry VM"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "dbohdan/embedded-scripting-languages",
+     "path": "README.md",
+     "why": "table of embeddable scripting languages and implementations"
+    }
+   ]
+  },
+  {
+   "kind": "VMs hidden in file formats, firmware, databases and tools",
+   "why": "They are components of a font, archive, firmware or database product, so they are rarely categorised as virtual machines or given their own article.",
+   "answers": [
+    {
+     "name": "SQLite VDBE",
+     "aliases": [
+      "VDBE",
+      "Virtual Database Engine",
+      "SQLite virtual machine",
+      "SQLite"
+     ]
+    },
+    {
+     "name": "RarVM",
+     "aliases": [
+      "RAR VM",
+      "WinRAR VM",
+      "RAR virtual machine"
+     ]
+    },
+    {
+     "name": "TrueType bytecode interpreter",
+     "aliases": [
+      "TrueType VM",
+      "TrueType hinting VM",
+      "TrueType interpreter"
+     ]
+    },
+    {
+     "name": "EFI Byte Code virtual machine",
+     "aliases": [
+      "EBC",
+      "EFI Byte Code",
+      "EBC VM",
+      "EBC interpreter"
+     ]
+    },
+    {
+     "name": "AML interpreter",
+     "aliases": [
+      "ACPI Machine Language interpreter",
+      "ACPICA",
+      "ACPI AML"
+     ]
+    },
+    {
+     "name": "DTrace DIF virtual machine",
+     "aliases": [
+      "DIF",
+      "DTrace Intermediate Format",
+      "DTrace VM"
+     ]
+    },
+    {
+     "name": "GDB agent expressions",
+     "aliases": [
+      "GDB agent bytecode",
+      "agent expression bytecode"
+     ]
+    },
+    {
+     "name": "DWARF expression evaluator",
+     "aliases": [
+      "DWARF expressions",
+      "DWARF stack machine"
+     ]
+    },
+    {
+     "name": "Bitcoin Script interpreter",
+     "aliases": [
+      "Bitcoin Script",
+      "Bitcoin Script VM"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://dubroy.com/blog/bytecode-vms-in-surprising-places/",
+     "path": "",
+     "why": "article collecting bytecode VMs in unexpected software"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Bytecode",
+     "path": "",
+     "why": "its examples list includes product-internal bytecodes"
+    }
+   ]
+  },
+  {
+   "kind": "Game-engine script VMs and fantasy computers",
+   "why": "The interactive-fiction category covers text adventures, not graphic-adventure engines, 3D engine script VMs or hobby fantasy machines.",
+   "answers": [
+    {
+     "name": "SCUMM",
+     "aliases": [
+      "SCUMM VM",
+      "Script Creation Utility for Maniac Mansion"
+     ]
+    },
+    {
+     "name": "Sierra Creative Interpreter",
+     "aliases": [
+      "SCI",
+      "Sierra SCI"
+     ]
+    },
+    {
+     "name": "Adventure Game Interpreter",
+     "aliases": [
+      "AGI",
+      "Sierra AGI"
+     ]
+    },
+    {
+     "name": "QuakeC VM",
+     "aliases": [
+      "QuakeC",
+      "progs.dat VM",
+      "QCVM"
+     ]
+    },
+    {
+     "name": "Quake III VM",
+     "aliases": [
+      "Q3VM",
+      "QVM",
+      "Quake 3 virtual machine"
+     ]
+    },
+    {
+     "name": "UnrealScript VM",
+     "aliases": [
+      "UnrealScript",
+      "Unreal VM",
+      "Blueprint VM"
+     ]
+    },
+    {
+     "name": "Papyrus VM",
+     "aliases": [
+      "Papyrus",
+      "Skyrim Papyrus"
+     ]
+    },
+    {
+     "name": "GDScript VM",
+     "aliases": [
+      "GDScript",
+      "Godot script VM"
+     ]
+    },
+    {
+     "name": "Uxn",
+     "aliases": [
+      "Varvara",
+      "uxn VM"
+     ]
+    },
+    {
+     "name": "SUPER-CHIP",
+     "aliases": [
+      "SCHIP",
+      "Super Chip-48",
+      "S-CHIP"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "scummvm/scummvm",
+     "path": "engines",
+     "why": "one directory per reimplemented adventure engine"
+    },
+    {
+     "kind": "github",
+     "ref": "paladin-t/fantasy",
+     "path": "README.md",
+     "why": "list of fantasy consoles and computers"
+    },
+    {
+     "kind": "local",
+     "ref": "src/quake",
+     "path": "",
+     "why": "contains the QuakeC progs interpreter"
+    }
+   ]
+  },
+  {
+   "kind": "Microcontroller and small-device language VMs",
+   "why": "The microcontroller category lists mostly firmware and RTOSes, while tiny ports of Java, Ruby, Erlang, .NET and JavaScript are niche projects without articles.",
+   "answers": [
+    {
+     "name": "mruby",
+     "aliases": [
+      "RiteVM",
+      "Rite VM",
+      "embedded Ruby mruby"
+     ]
+    },
+    {
+     "name": "mruby/c",
+     "aliases": [
+      "mrubyc",
+      "mruby c"
+     ]
+    },
+    {
+     "name": "AtomVM",
+     "aliases": [
+      "Atom VM"
+     ]
+    },
+    {
+     "name": ".NET nanoFramework",
+     "aliases": [
+      "nanoFramework",
+      "nanoCLR"
+     ]
+    },
+    {
+     "name": ".NET Micro Framework",
+     "aliases": [
+      "NETMF",
+      "TinyCLR"
+     ]
+    },
+    {
+     "name": "JerryScript",
+     "aliases": [
+      "Jerry Script"
+     ]
+    },
+    {
+     "name": "Moddable XS",
+     "aliases": [
+      "XS",
+      "XS JavaScript engine"
+     ]
+    },
+    {
+     "name": "Squawk",
+     "aliases": [
+      "Squawk VM",
+      "Squawk virtual machine"
+     ]
+    },
+    {
+     "name": "leJOS",
+     "aliases": [
+      "leJOS NXJ",
+      "lejos VM"
+     ]
+    },
+    {
+     "name": "CircuitPython",
+     "aliases": [
+      "Circuit Python"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Java_virtual_machines",
+     "path": "",
+     "why": "includes embedded and small-device JVMs"
+    },
+    {
+     "kind": "github",
+     "ref": "dbohdan/embedded-scripting-languages",
+     "path": "README.md",
+     "why": "covers small-footprint language implementations"
+    }
+   ]
+  },
+  {
+   "kind": "Logic and functional-language abstract machines",
+   "why": "They are known from papers or as the unnamed core of a Prolog, ML or Lisp system, so they are filed under the language rather than under virtual machines.",
+   "answers": [
+    {
+     "name": "Warren Abstract Machine",
+     "aliases": [
+      "WAM"
+     ]
+    },
+    {
+     "name": "SECD machine",
+     "aliases": [
+      "SECD"
+     ]
+    },
+    {
+     "name": "Categorical Abstract Machine",
+     "aliases": [
+      "CAM"
+     ]
+    },
+    {
+     "name": "ZINC Abstract Machine",
+     "aliases": [
+      "ZINC",
+      "ZAM",
+      "ZINC machine"
+     ]
+    },
+    {
+     "name": "G-machine",
+     "aliases": [
+      "G machine",
+      "Graph reduction machine"
+     ]
+    },
+    {
+     "name": "SWI-Prolog",
+     "aliases": [
+      "SWI-Prolog VM",
+      "swipl"
+     ]
+    },
+    {
+     "name": "YAP",
+     "aliases": [
+      "YAP Prolog",
+      "YAAM",
+      "Yet Another Prolog"
+     ]
+    },
+    {
+     "name": "CLISP",
+     "aliases": [
+      "GNU CLISP",
+      "CLISP bytecode VM"
+     ]
+    },
+    {
+     "name": "Mozart",
+     "aliases": [
+      "Mozart Programming System",
+      "Mozart/Oz",
+      "Oz VM"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Implementation of functional programming languages",
+     "path": "",
+     "why": "collects functional abstract machines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Abstract_machine",
+     "path": "",
+     "why": "discusses and links named abstract machines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_Prolog_implementations",
+     "path": "",
+     "why": "table of Prolog systems"
+    }
+   ]
+  },
+  {
+   "kind": "Historical p-code and business-language runtimes",
+   "why": "Pre-1995 proprietary products called their bytecode p-code, O-code or pseudo-code, so searches on 'bytecode' and 'VM' and open-source trees miss them.",
+   "answers": [
+    {
+     "name": "UCSD p-machine",
+     "aliases": [
+      "p-code machine",
+      "UCSD p-System",
+      "p-System",
+      "UCSD Pascal"
+     ]
+    },
+    {
+     "name": "Microsoft P-Code",
+     "aliases": [
+      "Visual Basic P-code",
+      "VB P-code",
+      "MSVBVM60",
+      "VBA P-code"
+     ]
+    },
+    {
+     "name": "Cintcode",
+     "aliases": [
+      "BCPL Cintcode",
+      "Cintcode interpreter"
+     ]
+    },
+    {
+     "name": "INTCODE",
+     "aliases": [
+      "BCPL INTCODE",
+      "INTCODE interpreter"
+     ]
+    },
+    {
+     "name": "SWEET16",
+     "aliases": [
+      "Sweet 16",
+      "Wozniak SWEET16"
+     ]
+    },
+    {
+     "name": "Visual FoxPro",
+     "aliases": [
+      "FoxPro",
+      "VFP runtime"
+     ]
+    },
+    {
+     "name": "Harbour",
+     "aliases": [
+      "Harbour VM",
+      "HVM",
+      "Harbour virtual machine"
+     ]
+    },
+    {
+     "name": "Clipper",
+     "aliases": [
+      "CA-Clipper",
+      "Clipper VM"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/P-code_machine",
+     "path": "",
+     "why": "covers p-code systems and their predecessors"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Bytecode",
+     "path": "",
+     "why": "examples list includes historical commercial bytecodes"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "dictionary with many pre-1995 language and p-code entries"
+    }
+   ]
+  }
+ ]
+}

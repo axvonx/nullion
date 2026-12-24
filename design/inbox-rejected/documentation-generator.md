@@ -24,3 +24,16 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-22
 
 - coreapi 1 (suggested: leak) — Fragment from an awesome list; Core API schema/client, not a doc generator by this name.
+
+## 2026-12-22
+
+- Quarkdown (suggested: heisenbug) — General Markdown typesetting for papers, books and slides; no documentation focus.
+
+## 2026-12-23, taken out of play by accepted-audit.py
+
+- API Extractor — API analysis and .d.ts rollup tool; API Documenter renders the docs
+
+## 2026-12-24
+
+- Docsify-This (suggested: heisenbug) — Docsify plugin/feature phrase, not a distinct generator; Docsify itself is the answer.
+- Dr.Explain (suggested: heisenbug) — Help-authoring tool for manuals written by hand, not generated from source or a docs tree

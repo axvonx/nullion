@@ -1,0 +1,494 @@
+{
+ "cid": "hispanic-latino-computing-pioneer",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Brazilian computer scientists and language designers",
+   "why": "Lists built on 'Hispanic' or Spanish-speaking classifications skip Portuguese-speaking Brazilians, who are Latino and filed only under Brazilian categories.",
+   "answers": [
+    {
+     "name": "Roberto Ierusalimschy",
+     "aliases": [
+      "Ierusalimschy"
+     ]
+    },
+    {
+     "name": "Luiz Henrique de Figueiredo",
+     "aliases": [
+      "Luiz de Figueiredo"
+     ]
+    },
+    {
+     "name": "Waldemar Celes",
+     "aliases": [
+      "Waldemar Celes Filho"
+     ]
+    },
+    {
+     "name": "Imre Simon",
+     "aliases": []
+    },
+    {
+     "name": "Jayme Luiz Szwarcfiter",
+     "aliases": [
+      "Jayme Szwarcfiter"
+     ]
+    },
+    {
+     "name": "Nivio Ziviani",
+     "aliases": [
+      "Nívio Ziviani"
+     ]
+    },
+    {
+     "name": "Virgílio Almeida",
+     "aliases": [
+      "Virgilio Almeida",
+      "Virgilio A. F. Almeida"
+     ]
+    },
+    {
+     "name": "Claudia Bauzer Medeiros",
+     "aliases": [
+      "Claudia Medeiros"
+     ]
+    },
+    {
+     "name": "Yoshiko Wakabayashi",
+     "aliases": []
+    },
+    {
+     "name": "Juliana Freire",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Brazilian computer scientists",
+     "path": "",
+     "why": "direct national list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.lua.org/authors.html",
+     "path": "",
+     "why": "names the Lua authors"
+    }
+   ]
+  },
+  {
+   "kind": "Open-source and programming-tool developers",
+   "why": "Academic and ethnicity-based lists cover researchers, while programmers known for free software are filed under software categories.",
+   "answers": [
+    {
+     "name": "Miguel de Icaza",
+     "aliases": [
+      "de Icaza"
+     ]
+    },
+    {
+     "name": "Federico Mena Quintero",
+     "aliases": [
+      "Federico Mena",
+      "Federico Mena-Quintero"
+     ]
+    },
+    {
+     "name": "José Valim",
+     "aliases": [
+      "Jose Valim"
+     ]
+    },
+    {
+     "name": "Guillermo Rauch",
+     "aliases": [
+      "rauchg"
+     ]
+    },
+    {
+     "name": "Fernando Pérez",
+     "aliases": [
+      "Fernando Perez"
+     ]
+    },
+    {
+     "name": "Marcelo Tosatti",
+     "aliases": []
+    },
+    {
+     "name": "Arnaldo Carvalho de Melo",
+     "aliases": [
+      "acme"
+     ]
+    },
+    {
+     "name": "Gustavo Niemeyer",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Free software programmers",
+     "path": "",
+     "why": "open-source developers, needs nationality filter"
+    },
+    {
+     "kind": "local",
+     "ref": "src/linux",
+     "path": "CREDITS",
+     "why": "kernel contributors with countries"
+    }
+   ]
+  },
+  {
+   "kind": "Early computing and cybernetics figures in Latin America",
+   "why": "Lists centred on US Hispanic scientists or modern research miss the people who ran the region's first computers and projects.",
+   "answers": [
+    {
+     "name": "Manuel Sadosky",
+     "aliases": [
+      "Sadosky"
+     ]
+    },
+    {
+     "name": "Cecilia Berdichevsky",
+     "aliases": [
+      "Cecilia Tuwjasz de Berdichevsky"
+     ]
+    },
+    {
+     "name": "Rebeca Guber",
+     "aliases": [
+      "Rebeca Cherep de Guber"
+     ]
+    },
+    {
+     "name": "Sergio Beltrán",
+     "aliases": [
+      "Sergio Beltrán López",
+      "Sergio Beltran"
+     ]
+    },
+    {
+     "name": "Fernando Flores",
+     "aliases": [
+      "Carlos Fernando Flores"
+     ]
+    },
+    {
+     "name": "Raúl Espejo",
+     "aliases": [
+      "Raul Espejo"
+     ]
+    },
+    {
+     "name": "Arturo Rosenblueth",
+     "aliases": [
+      "Arturo Rosenblueth Stearns"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Argentine computer scientists",
+     "path": "",
+     "why": "Clementina-era figures"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Project_Cybersyn",
+     "path": "",
+     "why": "names the Chilean team"
+    }
+   ]
+  },
+  {
+   "kind": "Internet and networking pioneers of Latin America",
+   "why": "Computer scientist lists leave out people known for building national networks and internet governance rather than for papers.",
+   "answers": [
+    {
+     "name": "Ida Holz",
+     "aliases": [
+      "Ida Holz Bard"
+     ]
+    },
+    {
+     "name": "Demi Getschko",
+     "aliases": []
+    },
+    {
+     "name": "Tadao Takahashi",
+     "aliases": []
+    },
+    {
+     "name": "Florencio Utreras",
+     "aliases": [
+      "Florencio Utreras Díaz"
+     ]
+    },
+    {
+     "name": "Carlos Afonso",
+     "aliases": [
+      "Carlos Alberto Afonso"
+     ]
+    },
+    {
+     "name": "Ermanno Pietrosemoli",
+     "aliases": []
+    },
+    {
+     "name": "Julián Dunayevich",
+     "aliases": [
+      "Julian Dunayevich"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.internethalloffame.org/inductees/",
+     "path": "",
+     "why": "enumerates inductees worldwide"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Internet_Hall_of_Fame",
+     "path": "",
+     "why": "inductee list on one page"
+    }
+   ]
+  },
+  {
+   "kind": "Security researchers and cryptographers",
+   "why": "Exploit researchers and cipher designers are listed by security field or conference, rarely by Hispanic or Latino background.",
+   "answers": [
+    {
+     "name": "Paulo S. L. M. Barreto",
+     "aliases": [
+      "Paulo Barreto"
+     ]
+    },
+    {
+     "name": "Hugo Scolnik",
+     "aliases": [
+      "Hugo Daniel Scolnik"
+     ]
+    },
+    {
+     "name": "Juliano Rizzo",
+     "aliases": []
+    },
+    {
+     "name": "César Cerrudo",
+     "aliases": [
+      "Cesar Cerrudo"
+     ]
+    },
+    {
+     "name": "Iván Arce",
+     "aliases": [
+      "Ivan Arce"
+     ]
+    },
+    {
+     "name": "Gerardo Richarte",
+     "aliases": [
+      "gera"
+     ]
+    },
+    {
+     "name": "Ariel Futoransky",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Modern cryptographers",
+     "path": "",
+     "why": "cryptographers, needs nationality filter"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.ekoparty.org/",
+     "path": "",
+     "why": "Argentine security conference speakers"
+    }
+   ]
+  },
+  {
+   "kind": "AI, vision and evolutionary computing researchers",
+   "why": "Emigrant researchers are usually filed under machine learning or their US or European employer, not under a Hispanic or Latino list.",
+   "answers": [
+    {
+     "name": "Carlos Guestrin",
+     "aliases": []
+    },
+    {
+     "name": "Raúl Rojas",
+     "aliases": [
+      "Raul Rojas",
+      "Raúl Rojas González"
+     ]
+    },
+    {
+     "name": "Guillermo Sapiro",
+     "aliases": []
+    },
+    {
+     "name": "Carlos A. Coello Coello",
+     "aliases": [
+      "Carlos Coello",
+      "Carlos Coello Coello"
+     ]
+    },
+    {
+     "name": "René Vidal",
+     "aliases": [
+      "Rene Vidal"
+     ]
+    },
+    {
+     "name": "Pedro Felipe Felzenszwalb",
+     "aliases": [
+      "Pedro Felzenszwalb"
+     ]
+    },
+    {
+     "name": "Juan Carlos Niebles",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Mexican computer scientists",
+     "path": "",
+     "why": "covers Rojas and Coello"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Machine learning researchers",
+     "path": "",
+     "why": "field list, needs nationality filter"
+    }
+   ]
+  },
+  {
+   "kind": "Industry engineers and technology executives",
+   "why": "Academic sources miss people notable for chips, datacentres and products inside companies.",
+   "answers": [
+    {
+     "name": "Luiz André Barroso",
+     "aliases": [
+      "Luiz Barroso",
+      "Luiz Andre Barroso"
+     ]
+    },
+    {
+     "name": "Hector Ruiz",
+     "aliases": [
+      "Héctor Ruiz",
+      "Hector de Jesus Ruiz"
+     ]
+    },
+    {
+     "name": "Mike Krieger",
+     "aliases": [
+      "Michel Krieger"
+     ]
+    },
+    {
+     "name": "Ricardo Bianchini",
+     "aliases": []
+    },
+    {
+     "name": "Jean Paul Jacob",
+     "aliases": []
+    },
+    {
+     "name": "Laura I. Gómez",
+     "aliases": [
+      "Laura Gómez",
+      "Laura Gomez"
+     ]
+    },
+    {
+     "name": "Dilma Da Silva",
+     "aliases": [
+      "Dilma M. Da Silva"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Brazilian computer programmers",
+     "path": "",
+     "why": "industry programmers by nationality"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:American technology chief executives",
+     "path": "",
+     "why": "executives, needs background filter"
+    }
+   ]
+  },
+  {
+   "kind": "Video game and computer art pioneers",
+   "why": "Creative computing people are listed as game designers or artists, so computer scientist sources never reach them.",
+   "answers": [
+    {
+     "name": "John Romero",
+     "aliases": [
+      "Alfonso John Romero"
+     ]
+    },
+    {
+     "name": "Gonzalo Frasca",
+     "aliases": []
+    },
+    {
+     "name": "Waldemar Cordeiro",
+     "aliases": []
+    },
+    {
+     "name": "Manuel Felguérez",
+     "aliases": [
+      "Manuel Felguerez",
+      "Manuel Felguérez Barra"
+     ]
+    },
+    {
+     "name": "Rafael Lozano-Hemmer",
+     "aliases": [
+      "Rafael Lozano Hemmer"
+     ]
+    },
+    {
+     "name": "Eduardo Kac",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game programmers",
+     "path": "",
+     "why": "game programmers, needs background filter"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Digital artists",
+     "path": "",
+     "why": "computer and electronic artists"
+    }
+   ]
+  }
+ ]
+}

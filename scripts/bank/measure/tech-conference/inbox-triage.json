@@ -1,4 +1,40 @@
 {
+ "AI Engineer World's Fair": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Recurring AI Engineer conference series, real and well known."
+  }
+ ],
+ "Ai4": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Ai4 is a recurring AI industry conference in Las Vegas."
+  }
+ ],
+ "All Systems Go!": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Annual systemd-focused conference in Berlin."
+  }
+ ],
+ "AmiWest": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Recurring Amiga show in the US West."
+  }
+ ],
  "Arse Elektronika": [
   {
    "first_why": "Recurring sex-and-technology conference; computing subject borderline.",
@@ -11,6 +47,24 @@
    "why": "Recurring monochrom conference on sex and technology; in Technology conferences."
   }
  ],
+ "AsiaBSDCon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Annual BSD conference in Tokyo."
+  }
+ ],
+ "Assembly": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Long-running Finnish demoparty and computer festival."
+  }
+ ],
  "BETT": [
   {
    "outcome": "accepted",
@@ -18,6 +72,33 @@
    "verdict": "accept",
    "when": "2026-12-18 01:47 UTC",
    "why": "BETT is a recurring major educational technology trade show in London."
+  }
+ ],
+ "Blender Conference": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Annual Blender community conference in Amsterdam."
+  }
+ ],
+ "Breakpoint": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Well-known demoparty series (2003-2010), recurring."
+  }
+ ],
+ "CEDEC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Japan's major annual game developers conference."
   }
  ],
  "CIFSTCon": [
@@ -30,6 +111,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:47 UTC",
    "why": "Unknown name, no source or article found to confirm it."
+  },
+  {
+   "first_why": "CIFSTCon unclear; possibly a forensic science/tech conference, no source identified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Unknown name, no source or article found to confirm it."
   }
  ],
  "CNBloggerCon": [
@@ -39,6 +130,51 @@
    "verdict": "accept",
    "when": "2026-12-18 01:47 UTC",
    "why": "CNBloggerCon is a recurring Chinese blogger conference about internet technology."
+  }
+ ],
+ "CSSconf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Recurring CSS-focused developer conference."
+  }
+ ],
+ "Clojure/conj": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Annual Clojure community conference."
+  }
+ ],
+ "Collision": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Recurring tech conference, later Web Summit Vancouver."
+  }
+ ],
+ "Commodore Vegas Expo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Recurring Commodore user show in Las Vegas."
+  }
+ ],
+ "Config": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Figma's annual design and product conference; tech program."
   }
  ],
  "CyberArts International": [
@@ -53,6 +189,36 @@
    "why": "Technology conference series on computer art and computing culture."
   }
  ],
+ "DevOps Enterprise Summit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Recurring DevOps conference series."
+  }
+ ],
+ "Developers Summit": [
+  {
+   "first_why": "Generic name; Devsumi is Japanese, but Linux Kernel Developers Summit is different.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Shoeisha's annual Japanese developer conference (Devsumi), running since 2003; real recurring series."
+  }
+ ],
+ "DrupalCon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Recurring Drupal community conference."
+  }
+ ],
  "ER (International Conference on Conceptual Modeling)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
@@ -60,6 +226,31 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:47 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 01:04 UTC",
+   "why": ""
+  }
+ ],
+ "ElixirConf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Annual Elixir conference."
+  }
+ ],
+ "EmberConf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Annual Ember.js conference."
   }
  ],
  "Eurographics": [
@@ -78,6 +269,24 @@
    "verdict": "accept",
    "when": "2026-12-18 01:47 UTC",
    "why": "EuroDIG is a recurring named internet governance conference."
+  }
+ ],
+ "Evoke": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Annual German demoparty."
+  }
+ ],
+ "GOTO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "GOTO is a recurring software developer conference series, formerly JAOO."
   }
  ],
  "GikII": [
@@ -99,6 +308,69 @@
    "verdict": "accept",
    "when": "2026-12-18 01:47 UTC",
    "why": "Recurring ITU ICT standards conference; networks and telecom technology."
+  }
+ ],
+ "GopherChina": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Recurring Go conference in China."
+  }
+ ],
+ "HITCON": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Taiwan's major annual hacker conference."
+  }
+ ],
+ "HashiConf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "HashiCorp's annual vendor conference."
+  }
+ ],
+ "Heisenbug": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Heisenbug is a recurring JUG.ru/JUG Ru Group testing and debugging conference."
+  }
+ ],
+ "Hexacon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Annual offensive security conference in Paris."
+  }
+ ],
+ "HighLoad++": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Major Russian conference on high-load systems."
+  }
+ ],
+ "HolyJS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Recurring JavaScript conference by JUG Ru Group."
   }
  ],
  "IEEE International Frequency Control Symposium": [
@@ -149,6 +421,60 @@
    "why": "IBC is a broadcast technology trade show, like the NAB Show ruling."
   }
  ],
+ "JJUG CCC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Twice-yearly Japanese Java user group conference."
+  }
+ ],
+ "JPoint": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Recurring Java conference by JUG Ru Group."
+  }
+ ],
+ "Kafka Summit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Confluent's recurring Kafka conference series."
+  }
+ ],
+ "KotlinConf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "JetBrains' annual Kotlin conference."
+  }
+ ],
+ "LEAP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Annual tech conference in Riyadh."
+  }
+ ],
+ "Laracon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Recurring Laravel conference series."
+  }
+ ],
  "MWC Barcelona": [
   {
    "of": "MWC (Mobile World Congress)",
@@ -157,6 +483,14 @@
    "verdict": "alias",
    "when": "2026-12-18 01:47 UTC",
    "why": "MWC Barcelona is the main edition of Mobile World Congress."
+  },
+  {
+   "of": "Mobile World Congress",
+   "outcome": "aliased to MWC",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "MWC Barcelona is the Barcelona edition/location of MWC; same series."
   }
  ],
  "Macworld Australia": [
@@ -166,6 +500,51 @@
    "verdict": "accept",
    "when": "2026-12-18 01:47 UTC",
    "why": "Macworld Australia was a branded regional Macworld expo, defunct allowed."
+  }
+ ],
+ "Monitorama": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Recurring monitoring and observability conference."
+  }
+ ],
+ "NDC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Norwegian Developers Conference, a recurring developer event series."
+  }
+ ],
+ "Next.js Conf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Vercel's annual Next.js conference."
+  }
+ ],
+ "NixCon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Annual Nix community conference."
+  }
+ ],
+ "ODSC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Recurring data science conference series."
   }
  ],
  "Open Angel Forum": [
@@ -180,6 +559,24 @@
    "why": "Recurring tech-startup pitch event, listed in Computer conferences."
   }
  ],
+ "Outline": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Outline is a recurring Rust/dev conference? uncertain; actually Outline is a security conference by Outline Foundation."
+  }
+ ],
+ "P99 CONF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "P99 CONF is a recurring performance-focused developer conference by ScyllaDB."
+  }
+ ],
  "Pirate Security Conference": [
   {
    "outcome": "accepted",
@@ -187,6 +584,42 @@
    "verdict": "accept",
    "when": "2026-12-18 01:47 UTC",
    "why": "Pirate Security Conference is a recurring named security conference in Munich."
+  }
+ ],
+ "PyCon JP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "PyCon JP is a named regional variant, explicitly listed in scope."
+  }
+ ],
+ "PyTorch Conference": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "PyTorch Conference is a recurring Linux Foundation/PyTorch Foundation developer conference."
+  }
+ ],
+ "Ray Summit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Ray Summit is Anyscale's recurring annual conference."
+  }
+ ],
+ "Revision": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Revision is a major recurring demoscene party in Germany."
   }
  ],
  "RightsCon": [
@@ -207,6 +640,15 @@
    "why": "Russian Internet Forum is a recurring named internet conference."
   }
  ],
+ "Rust Nation UK": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Rust Nation UK is a recurring Rust developer conference in London."
+  }
+ ],
  "S4 (SCADA Security Scientific Symposium)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
@@ -214,6 +656,22 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:47 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 01:04 UTC",
+   "why": ""
+  }
+ ],
+ "SAP Sapphire": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "SAP Sapphire is SAP's recurring annual vendor event."
   }
  ],
  "SIN (ACM Symposium on Information, Computer and Communications Security)": [
@@ -223,6 +681,40 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:47 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 01:04 UTC",
+   "why": ""
+  }
+ ],
+ "SREcon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "SREcon is USENIX's recurring site reliability engineering conference series."
+  }
+ ],
+ "Security Analyst Summit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Kaspersky's recurring Security Analyst Summit is a security conference."
+  }
+ ],
+ "ServerlessConf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "ServerlessConf is a recurring serverless developer conference series."
   }
  ],
  "SiliCon": [
@@ -234,6 +726,78 @@
    "why": "SiliCon is a recurring technology pop-culture convention."
   }
  ],
+ "Solskogen": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Solskogen is a recurring Norwegian demoscene party."
+  }
+ ],
+ "Splunk .conf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Splunk .conf is Splunk's recurring annual user conference."
+  }
+ ],
+ "Strata Data Conference": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Strata Data Conference was O'Reilly's recurring data conference, now defunct."
+  }
+ ],
+ "The AI Summit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "The AI Summit is a recurring AI industry conference series."
+  }
+ ],
+ "The Gathering": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "The Gathering is a long-running Norwegian demoscene computer party."
+  }
+ ],
+ "The Next Web Conference": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "TNW Conference is a recurring tech conference in Amsterdam."
+  }
+ ],
+ "The Party": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "The Party was a recurring Scandinavian demoscene computer party."
+  }
+ ],
+ "Tokyo Demo Fest": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Tokyo Demo Fest is a recurring demoscene event in Japan."
+  }
+ ],
  "Trinoc*coN": [
   {
    "outcome": "accepted",
@@ -241,6 +805,60 @@
    "verdict": "accept",
    "when": "2026-12-18 01:47 UTC",
    "why": "Trinoc*coN is a recurring science fiction and gaming convention."
+  }
+ ],
+ "VCF East": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "VCF East is a recurring vintage computing festival."
+  }
+ ],
+ "VCF Midwest": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "VCF Midwest is a recurring vintage computing festival in Illinois."
+  }
+ ],
+ "VCF West": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "VCF West is a recurring vintage computing festival in California."
+  }
+ ],
+ "Velocity": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Velocity was O'Reilly's recurring web performance and operations conference."
+  }
+ ],
+ "VivaTech": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "VivaTech is a recurring Paris tech trade show."
+  }
+ ],
+ "VueConf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "VueConf is a recurring Vue.js developer conference series."
   }
  ],
  "X": [
@@ -252,6 +870,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): X (Bare 'X' is the short form of the Xbox show 'X (Xbox show)'; too short (under 3 characters) and generic as an answer. The entry would need the descriptive name such as 'XO' or 'Xbox Showcase' form.)",
    "verdict": "accept",
    "when": "2026-12-18 01:47 UTC",
+   "why": "Microsoft's recurring Xbox trade show, named X."
+  },
+  {
+   "first_why": "Microsoft's Xbox show X; is a vendor event, but the name 'X' is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
    "why": "Microsoft's recurring Xbox trade show, named X."
   }
  ]

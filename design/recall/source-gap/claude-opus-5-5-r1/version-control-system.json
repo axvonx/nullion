@@ -1,0 +1,394 @@
+{
+ "cid": "version-control-system",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "PC and client-server commercial SCM, 1985-2005",
+   "why": "openSUSE packages only free software, and the Wikipedia categories hold only products with their own articles, so defunct DOS/Windows-era commercial tools fall through both.",
+   "answers": [
+    {
+     "name": "TLIB",
+     "aliases": [
+      "Burton TLIB"
+     ]
+    },
+    {
+     "name": "QVCS",
+     "aliases": [
+      "QVCS-Enterprise",
+      "Quma Version Control System"
+     ]
+    },
+    {
+     "name": "Razor",
+     "aliases": [
+      "Visible Razor"
+     ]
+    },
+    {
+     "name": "Sourcerer's Apprentice",
+     "aliases": []
+    },
+    {
+     "name": "MKS Source Integrity",
+     "aliases": [
+      "Source Integrity",
+      "PTC Integrity",
+      "MKS Integrity"
+     ]
+    },
+    {
+     "name": "Serena Dimensions CM",
+     "aliases": [
+      "PVCS Dimensions",
+      "Dimensions CM"
+     ]
+    },
+    {
+     "name": "CA Harvest",
+     "aliases": [
+      "CCC/Harvest",
+      "AllFusion Harvest"
+     ]
+    },
+    {
+     "name": "Rational Synergy",
+     "aliases": [
+      "Continuus",
+      "CM Synergy",
+      "Telelogic Synergy"
+     ]
+    },
+    {
+     "name": "Alienbrain",
+     "aliases": [
+      "NXN alienbrain"
+     ]
+    },
+    {
+     "name": "Rational Team Concert",
+     "aliases": [
+      "RTC",
+      "Jazz SCM"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_version-control_software",
+     "path": "",
+     "why": "proprietary section lists defunct commercial tools without own articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_version-control_software",
+     "path": "",
+     "why": "tables include commercial systems"
+    }
+   ]
+  },
+  {
+   "kind": "mainframe source library managers",
+   "why": "z/OS and CDC mainframe tools are never packaged for Linux and are filed under change management, not under the version-control categories.",
+   "answers": [
+    {
+     "name": "Endevor",
+     "aliases": [
+      "CA Endevor",
+      "Broadcom Endevor"
+     ]
+    },
+    {
+     "name": "ChangeMan ZMF",
+     "aliases": [
+      "ChangeMan",
+      "Serena ChangeMan"
+     ]
+    },
+    {
+     "name": "Panvalet",
+     "aliases": [
+      "CA Panvalet"
+     ]
+    },
+    {
+     "name": "CA Librarian",
+     "aliases": [
+      "Librarian"
+     ]
+    },
+    {
+     "name": "SCLM",
+     "aliases": [
+      "ISPF SCLM",
+      "Software Configuration and Library Manager"
+     ]
+    },
+    {
+     "name": "ISPW",
+     "aliases": [
+      "Compuware ISPW",
+      "BMC ISPW"
+     ]
+    },
+    {
+     "name": "UPDATE",
+     "aliases": [
+      "CDC UPDATE",
+      "MODIFY"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_version-control_software",
+     "path": "",
+     "why": "lists some mainframe SCM products"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Endevor",
+     "path": "",
+     "why": "article names competing mainframe library managers"
+    }
+   ]
+  },
+  {
+   "kind": "1980s-90s workstation and research systems",
+   "why": "Pre-web systems from Apollo, DEC, Sun and IBM, and academic toolkits, are no longer distributed and often lack the category tag.",
+   "answers": [
+    {
+     "name": "DSEE",
+     "aliases": [
+      "Domain Software Engineering Environment"
+     ]
+    },
+    {
+     "name": "DEC CMS",
+     "aliases": [
+      "CMS",
+      "Code Management System",
+      "VAX DEC/CMS"
+     ]
+    },
+    {
+     "name": "shapeTools",
+     "aliases": [
+      "Shape",
+      "shape toolkit"
+     ]
+    },
+    {
+     "name": "NSE",
+     "aliases": [
+      "Network Software Environment",
+      "Sun NSE"
+     ]
+    },
+    {
+     "name": "PRCS",
+     "aliases": [
+      "Project Revision Control System"
+     ]
+    },
+    {
+     "name": "CMVC",
+     "aliases": [
+      "IBM CMVC",
+      "Configuration Management Version Control"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_version-control_software",
+     "path": "",
+     "why": "history section and tables cover early systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_version-control_software",
+     "path": "",
+     "why": "historical entries"
+    }
+   ]
+  },
+  {
+   "kind": "in-house systems at large companies",
+   "why": "Internal tools such as Google's and Microsoft's were never released as packages and appear only in articles about the companies or about monorepos.",
+   "answers": [
+    {
+     "name": "Piper",
+     "aliases": [
+      "Google Piper"
+     ]
+    },
+    {
+     "name": "Source Depot",
+     "aliases": [
+      "SD"
+     ]
+    },
+    {
+     "name": "SLM",
+     "aliases": [
+      "Source Library Manager",
+      "Slime"
+     ]
+    },
+    {
+     "name": "Mononoke",
+     "aliases": []
+    },
+    {
+     "name": "TeamWare",
+     "aliases": [
+      "Sun WorkShop TeamWare",
+      "Forte TeamWare"
+     ]
+    },
+    {
+     "name": "Sablime",
+     "aliases": [
+      "Bell Labs Sablime"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Monorepo",
+     "path": "",
+     "why": "names Piper and other internal systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_version-control_software",
+     "path": "",
+     "why": "lists TeamWare and Source Depot"
+    }
+   ]
+  },
+  {
+   "kind": "data and dataset version control",
+   "why": "These tools are filed under data engineering or ML, not under version control, and openSUSE seldom packages them.",
+   "answers": [
+    {
+     "name": "DVC",
+     "aliases": [
+      "Data Version Control"
+     ]
+    },
+    {
+     "name": "lakeFS",
+     "aliases": []
+    },
+    {
+     "name": "Dolt",
+     "aliases": [
+      "DoltHub"
+     ]
+    },
+    {
+     "name": "Oxen",
+     "aliases": [
+      "Oxen.ai"
+     ]
+    },
+    {
+     "name": "Pachyderm",
+     "aliases": []
+    },
+    {
+     "name": "Project Nessie",
+     "aliases": [
+      "Nessie"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "iterative/dvc",
+     "path": "README.rst",
+     "why": "DVC project and comparisons"
+    },
+    {
+     "kind": "github",
+     "ref": "treeverse/lakeFS",
+     "path": "README.md",
+     "why": "lakeFS and related data VCS"
+    }
+   ]
+  },
+  {
+   "kind": "2017-2026 new-wave and fork systems",
+   "why": "Recent projects lag behind distro packaging and Wikipedia article creation, so a 15.6 repo and the category tags miss them.",
+   "answers": [
+    {
+     "name": "Breezy",
+     "aliases": [
+      "brz"
+     ]
+    },
+    {
+     "name": "Game of Trees",
+     "aliases": [
+      "got"
+     ]
+    },
+    {
+     "name": "Grace",
+     "aliases": [
+      "Grace Version Control"
+     ]
+    },
+    {
+     "name": "Xit",
+     "aliases": [
+      "xit"
+     ]
+    },
+    {
+     "name": "Diversion",
+     "aliases": []
+    },
+    {
+     "name": "Sturdy",
+     "aliases": []
+    },
+    {
+     "name": "Jujutsu",
+     "aliases": [
+      "jj"
+     ]
+    },
+    {
+     "name": "Sapling",
+     "aliases": [
+      "sl",
+      "Sapling SCM"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_version-control_software",
+     "path": "",
+     "why": "open-source section adds newer systems"
+    },
+    {
+     "kind": "github",
+     "ref": "jj-vcs/jj",
+     "path": "docs/related-work.md",
+     "why": "surveys contemporary VCS projects"
+    }
+   ]
+  }
+ ]
+}

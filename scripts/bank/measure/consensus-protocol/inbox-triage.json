@@ -1,4 +1,34 @@
 {
+ "ABCAST": [
+  {
+   "first_why": "Isis atomic broadcast; broadcast vs consensus boundary unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source line; Atlas is not a known consensus protocol (Atlas is a leaderless EPaxos-like SMR protocol, but evidence here only shows a namesake and a 'None' line). Unsure it is the named protocol; reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Isis fault-tolerant atomic broadcast; agrees on a total delivery order, equivalent to consensus."
+  }
+ ],
+ "Accord": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source line; Atlas is not a known consensus protocol (Atlas is a leaderless EPaxos-like SMR protocol, but evidence here only shows a namesake and a 'None' line). Unsure it is the named protocol; reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Cassandra Accord leaderless consensus protocol."
+  }
+ ],
+ "Alpenglow": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source line; Atlas is not a known consensus protocol (Atlas is a leaderless EPaxos-like SMR protocol, but evidence here only shows a namesake and a 'None' line). Unsure it is the named protocol; reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Solana's Alpenglow consensus protocol."
+  }
+ ],
  "Atlas": [
   {
    "outcome": "left: the precision guard flagged it (No source; Wikipedia 'Atlas' is a namesake. I know of no consensus protocol named Atlas (Atlas is a leaderless EPaxos-like SMR protocol from Enes et al., but unsure; not confident enough). Reject.)",
@@ -6,6 +36,25 @@
    "verdict": "accept",
    "when": "2026-12-22 05:18 UTC",
    "why": "Atlas: leaderless SMR protocol (Enes et al., EuroSys 2020), EPaxos relative."
+  },
+  {
+   "outcome": "left: the precision guard flagged it (No source line; Atlas is not a known consensus protocol (Atlas is a leaderless EPaxos-like SMR protocol, but evidence here only shows a namesake and a 'None' line). Unsure it is the named protocol; reject.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source line; Atlas is not a known consensus protocol (Atlas is a leaderless EPaxos-like SMR protocol, but evidence here only shows a namesake and a 'None' line). Unsure it is the named protocol; reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Atlas: leaderless EPaxos-style SMR protocol (Enes et al. 2020)."
+  }
+ ],
+ "BABE": [
+  {
+   "first_why": "Block production mechanism in Polkadot, not clearly a full consensus protocol.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source line; Atlas is not a known consensus protocol (Atlas is a leaderless EPaxos-like SMR protocol, but evidence here only shows a namesake and a 'None' line). Unsure it is the named protocol; reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Polkadot's named Ouroboros-Praos-style block consensus, called a consensus engine in Substrate."
   }
  ],
  "Blockmania": [
@@ -15,6 +64,36 @@
    "verdict": "accept",
    "when": "2026-12-22 05:18 UTC",
    "why": "Blockmania: DAG-based BFT consensus (Danezis, Hrycyszyn)."
+  }
+ ],
+ "Bracha's randomized consensus": [
+  {
+   "first_why": "Bracha's async Byzantine agreement is real, but name is descriptive and overlaps Bracha broadcast.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source line; Atlas is not a known consensus protocol (Atlas is a leaderless EPaxos-like SMR protocol, but evidence here only shows a namesake and a 'None' line). Unsure it is the named protocol; reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Bracha's 1987 asynchronous randomized Byzantine agreement protocol; a real named protocol."
+  }
+ ],
+ "CRaft": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source line; Atlas is not a known consensus protocol (Atlas is a leaderless EPaxos-like SMR protocol, but evidence here only shows a namesake and a 'None' line). Unsure it is the named protocol; reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Coded Raft, a named Raft variant."
+  }
+ ],
+ "Cachin-Kursawe-Shoup": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source line; Atlas is not a known consensus protocol (Atlas is a leaderless EPaxos-like SMR protocol, but evidence here only shows a namesake and a 'None' line). Unsure it is the named protocol; reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "CKS asynchronous Byzantine agreement protocol, named by authors."
   }
  ],
  "Canetti-Rabin": [
@@ -44,6 +123,15 @@
    "why": "Cartoon ghost, not a protocol."
   }
  ],
+ "Clique": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source line; Atlas is not a known consensus protocol (Atlas is a leaderless EPaxos-like SMR protocol, but evidence here only shows a namesake and a 'None' line). Unsure it is the named protocol; reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Clique PoA consensus engine in geth, EIP-225."
+  }
+ ],
  "Clock-RSM": [
   {
    "outcome": "accepted",
@@ -65,6 +153,24 @@
    "why": "Public blockchain system; its protocol is Tree-Graph/GHAST, products are out"
   }
  ],
+ "Damysus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source line; Atlas is not a known consensus protocol (Atlas is a leaderless EPaxos-like SMR protocol, but evidence here only shows a namesake and a 'None' line). Unsure it is the named protocol; reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Damysus: BFT with trusted components."
+  }
+ ],
+ "Dumbo-NG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source line; Atlas is not a known consensus protocol (Atlas is a leaderless EPaxos-like SMR protocol, but evidence here only shows a namesake and a 'None' line). Unsure it is the named protocol; reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Dumbo-NG asynchronous BFT protocol."
+  }
+ ],
  "EIG": [
   {
    "of": "Exponential Information Gathering",
@@ -73,6 +179,13 @@
    "verdict": "alias",
    "when": "2026-12-22 05:18 UTC",
    "why": "EIG is the abbreviation."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source line; Atlas is not a known consensus protocol (Atlas is a leaderless EPaxos-like SMR protocol, but evidence here only shows a namesake and a 'None' line). Unsure it is the named protocol; reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Exponential Information Gathering, a classic Byzantine agreement algorithm."
   }
  ],
  "Exponential Information Gathering": [
@@ -84,6 +197,24 @@
    "why": "Exponential Information Gathering: classic Byzantine agreement algorithm."
   }
  ],
+ "FaB Paxos": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source line; Atlas is not a known consensus protocol (Atlas is a leaderless EPaxos-like SMR protocol, but evidence here only shows a namesake and a 'None' line). Unsure it is the named protocol; reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Fast Byzantine Paxos variant."
+  }
+ ],
+ "Fast-HotStuff": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source line; Atlas is not a known consensus protocol (Atlas is a leaderless EPaxos-like SMR protocol, but evidence here only shows a namesake and a 'None' line). Unsure it is the named protocol; reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Fast-HotStuff, a named HotStuff variant."
+  }
+ ],
  "FloodSet": [
   {
    "outcome": "accepted",
@@ -91,6 +222,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:18 UTC",
    "why": "FloodSet: synchronous crash-fault consensus algorithm from Lynch."
+  }
+ ],
+ "FruitChains": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source line; Atlas is not a known consensus protocol (Atlas is a leaderless EPaxos-like SMR protocol, but evidence here only shows a namesake and a 'None' line). Unsure it is the named protocol; reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "FruitChains blockchain protocol (Pass and Shi)."
   }
  ],
  "GHOSTDAG": [
@@ -102,6 +242,15 @@
    "why": "GHOSTDAG: Kaspa's blockDAG ordering consensus protocol."
   }
  ],
+ "GRANDPA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source line; Atlas is not a known consensus protocol (Atlas is a leaderless EPaxos-like SMR protocol, but evidence here only shows a namesake and a 'None' line). Unsure it is the named protocol; reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "GRANDPA finality gadget in Polkadot."
+  }
+ ],
  "Garay-Moses": [
   {
    "outcome": "accepted",
@@ -109,6 +258,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:18 UTC",
    "why": "Garay-Moses: named polynomial Byzantine agreement protocol."
+  }
+ ],
+ "HotStuff-2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source line; Atlas is not a known consensus protocol (Atlas is a leaderless EPaxos-like SMR protocol, but evidence here only shows a namesake and a 'None' line). Unsure it is the named protocol; reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "HotStuff-2 two-phase BFT protocol."
+  }
+ ],
+ "HovercRaft": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source line; Atlas is not a known consensus protocol (Atlas is a leaderless EPaxos-like SMR protocol, but evidence here only shows a namesake and a 'None' line). Unsure it is the named protocol; reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "HovercRaft, a Raft variant for SMR scalability."
   }
  ],
  "Hurfin-Raynal": [
@@ -120,6 +287,19 @@
    "why": "Hurfin-Raynal: failure-detector-based consensus algorithm."
   }
  ],
+ "KRaft": [
+  {
+   "first_why": "Kafka's Raft implementation; product versus protocol.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Raft",
+   "outcome": "aliased to Raft",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source line; Atlas is not a known consensus protocol (Atlas is a leaderless EPaxos-like SMR protocol, but evidence here only shows a namesake and a 'None' line). Unsure it is the named protocol; reject.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Kafka's Raft variant for its metadata quorum."
+  }
+ ],
  "Lachesis": [
   {
    "outcome": "accepted",
@@ -127,6 +307,33 @@
    "verdict": "accept",
    "when": "2026-12-22 05:18 UTC",
    "why": "Lachesis: aBFT DAG consensus protocol used by Fantom."
+  }
+ ],
+ "Mahi-Mahi": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source line; Atlas is not a known consensus protocol (Atlas is a leaderless EPaxos-like SMR protocol, but evidence here only shows a namesake and a 'None' line). Unsure it is the named protocol; reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Mahi-Mahi DAG-based BFT protocol."
+  }
+ ],
+ "MonadBFT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source line; Atlas is not a known consensus protocol (Atlas is a leaderless EPaxos-like SMR protocol, but evidence here only shows a namesake and a 'None' line). Unsure it is the named protocol; reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "MonadBFT, pipelined BFT protocol."
+  }
+ ],
+ "Mostefaoui-Moumen-Raynal": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source line; Atlas is not a known consensus protocol (Atlas is a leaderless EPaxos-like SMR protocol, but evidence here only shows a namesake and a 'None' line). Unsure it is the named protocol; reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "MMR signature-free asynchronous Byzantine agreement."
   }
  ],
  "Mostefaoui-Raynal": [
@@ -150,6 +357,27 @@
    "why": "NOPaxos: network-ordered Paxos, named in a paper."
   }
  ],
+ "Narwhal": [
+  {
+   "first_why": "Narwhal is a DAG mempool; consensus is Tusk.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source line; Atlas is not a known consensus protocol (Atlas is a leaderless EPaxos-like SMR protocol, but evidence here only shows a namesake and a 'None' line). Unsure it is the named protocol; reject.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "DAG mempool for data dissemination; the consensus is Tusk or Bullshark."
+  }
+ ],
+ "Narwhal and Tusk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source line; Atlas is not a known consensus protocol (Atlas is a leaderless EPaxos-like SMR protocol, but evidence here only shows a namesake and a 'None' line). Unsure it is the named protocol; reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Narwhal and Tusk, a named consensus protocol."
+  }
+ ],
  "OmniLedger": [
   {
    "first_why": "Sharded ledger design; its consensus is ByzCoinX, so it may be a system, not a protocol.",
@@ -171,6 +399,54 @@
    "why": "PHANTOM: named blockDAG consensus protocol."
   }
  ],
+ "PaLa": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source line; Atlas is not a known consensus protocol (Atlas is a leaderless EPaxos-like SMR protocol, but evidence here only shows a namesake and a 'None' line). Unsure it is the named protocol; reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "PaLa, a partially synchronous BFT protocol."
+  }
+ ],
+ "Physical DAG": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source line; Atlas is not a known consensus protocol (Atlas is a leaderless EPaxos-like SMR protocol, but evidence here only shows a namesake and a 'None' line). Unsure it is the named protocol; reject.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Generic design category, not a named protocol."
+  }
+ ],
+ "Prime": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source line; Atlas is not a known consensus protocol (Atlas is a leaderless EPaxos-like SMR protocol, but evidence here only shows a namesake and a 'None' line). Unsure it is the named protocol; reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Prime, Byzantine replication under attack."
+  }
+ ],
+ "Prism": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source line; Atlas is not a known consensus protocol (Atlas is a leaderless EPaxos-like SMR protocol, but evidence here only shows a namesake and a 'None' line). Unsure it is the named protocol; reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Prism, a blockchain consensus protocol."
+  }
+ ],
+ "Psync": [
+  {
+   "first_why": "Psync is a group communication protocol; consensus status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source line; Atlas is not a known consensus protocol (Atlas is a leaderless EPaxos-like SMR protocol, but evidence here only shows a namesake and a 'None' line). Unsure it is the named protocol; reject.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Psync is a context-graph IPC mechanism, not a consensus protocol."
+  }
+ ],
  "QBFT": [
   {
    "outcome": "accepted",
@@ -187,6 +463,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:18 UTC",
    "why": "Rabia: named SMR consensus protocol (SOSP 2021)."
+  }
+ ],
+ "Rabin's randomized Byzantine agreement": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source line; Atlas is not a known consensus protocol (Atlas is a leaderless EPaxos-like SMR protocol, but evidence here only shows a namesake and a 'None' line). Unsure it is the named protocol; reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Rabin's randomized Byzantine agreement, classic."
   }
  ],
  "Rabin's randomized consensus": [
@@ -207,6 +492,27 @@
    "why": "Ring Paxos: named Paxos variant."
   }
  ],
+ "S-Paxos": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source line; Atlas is not a known consensus protocol (Atlas is a leaderless EPaxos-like SMR protocol, but evidence here only shows a namesake and a 'None' line). Unsure it is the named protocol; reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "S-Paxos, a Paxos variant."
+  }
+ ],
+ "SINTRA": [
+  {
+   "first_why": "SINTRA is a toolkit of protocols, not clearly one protocol.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source line; Atlas is not a known consensus protocol (Atlas is a leaderless EPaxos-like SMR protocol, but evidence here only shows a namesake and a 'None' line). Unsure it is the named protocol; reject.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Intrusion-tolerant replication toolkit or architecture, not one protocol."
+  }
+ ],
  "SPECTRE": [
   {
    "outcome": "accepted",
@@ -214,6 +520,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:18 UTC",
    "why": "SPECTRE: named blockDAG consensus protocol."
+  }
+ ],
+ "Sailfish": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source line; Atlas is not a known consensus protocol (Atlas is a leaderless EPaxos-like SMR protocol, but evidence here only shows a namesake and a 'None' line). Unsure it is the named protocol; reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Sailfish DAG-based BFT protocol."
   }
  ],
  "SecureRing": [
@@ -226,6 +541,36 @@
    "verdict": "accept",
    "when": "2026-12-18 01:26 UTC",
    "why": "Named Byzantine-tolerant total-order protocol (Kihlstrom, Moser, Melliar-Smith), cited among BFT consensus protocols"
+  }
+ ],
+ "Shoal": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source line; Atlas is not a known consensus protocol (Atlas is a leaderless EPaxos-like SMR protocol, but evidence here only shows a namesake and a 'None' line). Unsure it is the named protocol; reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Shoal, DAG BFT framework enhancing Bullshark."
+  }
+ ],
+ "Shoal++": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source line; Atlas is not a known consensus protocol (Atlas is a leaderless EPaxos-like SMR protocol, but evidence here only shows a namesake and a 'None' line). Unsure it is the named protocol; reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Shoal++, named DAG BFT protocol."
+  }
+ ],
+ "Skeen's algorithm": [
+  {
+   "first_why": "Skeen's algorithm is atomic multicast ordering; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source line; Atlas is not a known consensus protocol (Atlas is a leaderless EPaxos-like SMR protocol, but evidence here only shows a namesake and a 'None' line). Unsure it is the named protocol; reject.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Failure-free atomic multicast ordering; no agreement despite crashes."
   }
  ],
  "Snow White": [
@@ -244,6 +589,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:18 UTC",
    "why": "Speculative Paxos: named Paxos variant (NSDI 2015)."
+  }
+ ],
+ "Speeding Dumbo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source line; Atlas is not a known consensus protocol (Atlas is a leaderless EPaxos-like SMR protocol, but evidence here only shows a namesake and a 'None' line). Unsure it is the named protocol; reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Speeding Dumbo asynchronous BFT protocol."
   }
  ],
  "Stoppable Paxos": [
@@ -282,6 +636,18 @@
    "why": "Thunderella: named optimistic blockchain consensus protocol."
   }
  ],
+ "Totem": [
+  {
+   "first_why": "Totem total-order ring protocol; borderline atomic broadcast.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source line; Atlas is not a known consensus protocol (Atlas is a leaderless EPaxos-like SMR protocol, but evidence here only shows a namesake and a 'None' line). Unsure it is the named protocol; reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Fault-tolerant total-order ring protocol; agrees on an ordered log."
+  }
+ ],
  "TowerBFT": [
   {
    "outcome": "accepted",
@@ -291,6 +657,18 @@
    "why": "TowerBFT: Solana's PBFT-derived consensus protocol."
   }
  ],
+ "Trans/Total": [
+  {
+   "first_why": "Trans/Total atomic broadcast protocol; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source line; Atlas is not a known consensus protocol (Atlas is a leaderless EPaxos-like SMR protocol, but evidence here only shows a namesake and a 'None' line). Unsure it is the named protocol; reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Melliar-Smith/Moser fault-tolerant total-order broadcast protocols."
+  }
+ ],
  "Turpin-Coan": [
   {
    "outcome": "accepted",
@@ -298,6 +676,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:18 UTC",
    "why": "Turpin-Coan: named multivalued-to-binary Byzantine agreement reduction."
+  }
+ ],
+ "VABA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Atlas (No source line; Atlas is not a known consensus protocol (Atlas is a leaderless EPaxos-like SMR protocol, but evidence here only shows a namesake and a 'None' line). Unsure it is the named protocol; reject.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "VABA asynchronous Byzantine agreement protocol."
   }
  ],
  "WPaxos": [

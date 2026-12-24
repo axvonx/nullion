@@ -1,0 +1,572 @@
+{
+ "cid": "window-manager",
+ "model": "claude-opus-5-6",
+ "run": "fresh",
+ "gaps": [
+  {
+   "kind": "Recent Wayland compositors that manage windows",
+   "why": "The sources list X window managers and older distro package groups, while most of these are post-2018 projects usually filed as compositors.",
+   "answers": [
+    {
+     "name": "niri",
+     "aliases": [
+      "niri-wm"
+     ]
+    },
+    {
+     "name": "dwl",
+     "aliases": [
+      "dwm for Wayland"
+     ]
+    },
+    {
+     "name": "Wayfire",
+     "aliases": [
+      "wayfire-wm"
+     ]
+    },
+    {
+     "name": "MangoWC",
+     "aliases": [
+      "mango",
+      "mangowm"
+     ]
+    },
+    {
+     "name": "miracle-wm",
+     "aliases": [
+      "miracle"
+     ]
+    },
+    {
+     "name": "Cagebreak",
+     "aliases": []
+    },
+    {
+     "name": "hikari",
+     "aliases": []
+    },
+    {
+     "name": "SwayFX",
+     "aliases": [
+      "sway fx"
+     ]
+    },
+    {
+     "name": "Pinnacle",
+     "aliases": [
+      "pinnacle-comp"
+     ]
+    },
+    {
+     "name": "Jay",
+     "aliases": [
+      "jay compositor"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "gentoo/gentoo",
+     "path": "gui-wm",
+     "why": "package category for Wayland window managers"
+    },
+    {
+     "kind": "github",
+     "ref": "natpen/awesome-wayland",
+     "path": "README.md",
+     "why": "curated list with a compositors section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://wiki.archlinux.org/title/Wayland",
+     "path": "",
+     "why": "compositor lists split by tiling, stacking and other"
+    }
+   ]
+  },
+  {
+   "kind": "macOS window managers",
+   "why": "The package groups cover Linux distributions and the Wikipedia categories centre on X, so Mac apps from Homebrew, GitHub or the App Store are missed.",
+   "answers": [
+    {
+     "name": "AeroSpace",
+     "aliases": [
+      "aerospace wm"
+     ]
+    },
+    {
+     "name": "yabai",
+     "aliases": []
+    },
+    {
+     "name": "Amethyst",
+     "aliases": []
+    },
+    {
+     "name": "Rectangle",
+     "aliases": [
+      "Rectangle Pro"
+     ]
+    },
+    {
+     "name": "Magnet",
+     "aliases": []
+    },
+    {
+     "name": "Moom",
+     "aliases": []
+    },
+    {
+     "name": "Spectacle",
+     "aliases": []
+    },
+    {
+     "name": "chunkwm",
+     "aliases": [
+      "chunk wm"
+     ]
+    },
+    {
+     "name": "Loop",
+     "aliases": []
+    },
+    {
+     "name": "Slate",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "jaywcjlove/awesome-mac",
+     "path": "README.md",
+     "why": "has a window management section"
+    },
+    {
+     "kind": "github",
+     "ref": "serhii-londar/open-source-mac-os-apps",
+     "path": "README.md",
+     "why": "open-source Mac apps, including window tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/window-manager?l=swift",
+     "path": "",
+     "why": "Swift projects tagged window-manager"
+    }
+   ]
+  },
+  {
+   "kind": "Windows third-party tiling window managers",
+   "why": "The win32 tree documents Microsoft's API rather than third-party programs, and the package sources are all Linux distributions.",
+   "answers": [
+    {
+     "name": "GlazeWM",
+     "aliases": [
+      "glaze"
+     ]
+    },
+    {
+     "name": "komorebi",
+     "aliases": []
+    },
+    {
+     "name": "bug.n",
+     "aliases": [
+      "bugn"
+     ]
+    },
+    {
+     "name": "workspacer",
+     "aliases": []
+    },
+    {
+     "name": "FancyWM",
+     "aliases": [
+      "fancy wm"
+     ]
+    },
+    {
+     "name": "Whim",
+     "aliases": []
+    },
+    {
+     "name": "dwm-win32",
+     "aliases": [
+      "dwm win32"
+     ]
+    },
+    {
+     "name": "HashTWM",
+     "aliases": [
+      "hashtwm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/tiling-window-manager?q=windows",
+     "path": "",
+     "why": "tiling projects tagged on GitHub"
+    },
+    {
+     "kind": "github",
+     "ref": "0PandaDEV/awesome-windows",
+     "path": "README.md",
+     "why": "curated Windows apps, including window management"
+    }
+   ]
+  },
+  {
+   "kind": "Minimalist and hobby X11 window managers",
+   "why": "Tiny personal projects rarely have Wikipedia articles, and the chosen distro groups package only a few of them.",
+   "answers": [
+    {
+     "name": "2bwm",
+     "aliases": [
+      "mcwm-beast"
+     ]
+    },
+    {
+     "name": "sowm",
+     "aliases": []
+    },
+    {
+     "name": "TinyWM",
+     "aliases": [
+      "tiny wm"
+     ]
+    },
+    {
+     "name": "catwm",
+     "aliases": []
+    },
+    {
+     "name": "monsterwm",
+     "aliases": [
+      "monster wm"
+     ]
+    },
+    {
+     "name": "FrankenWM",
+     "aliases": [
+      "franken wm"
+     ]
+    },
+    {
+     "name": "berry",
+     "aliases": [
+      "berrywm"
+     ]
+    },
+    {
+     "name": "windowchef",
+     "aliases": []
+    },
+    {
+     "name": "mcwm",
+     "aliases": []
+    },
+    {
+     "name": "katriawm",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://wiki.archlinux.org/title/Window_manager",
+     "path": "",
+     "why": "long lists by stacking, tiling and dynamic type"
+    },
+    {
+     "kind": "github",
+     "ref": "freebsd/freebsd-ports",
+     "path": "x11-wm",
+     "why": "ports category holding many small window managers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/x11-window-manager",
+     "path": "",
+     "why": "small X11 projects tagged on GitHub"
+    }
+   ]
+  },
+  {
+   "kind": "Historical and proprietary Unix vendor window managers",
+   "why": "1980s and 1990s managers shipped with workstations or on X contrib tapes, predating the distro groups and mostly lacking their own Wikipedia article.",
+   "answers": [
+    {
+     "name": "dtwm",
+     "aliases": [
+      "CDE window manager",
+      "Desktop Window Manager (CDE)"
+     ]
+    },
+    {
+     "name": "vuewm",
+     "aliases": [
+      "HP VUE window manager"
+     ]
+    },
+    {
+     "name": "olvwm",
+     "aliases": [
+      "OpenLook Virtual Window Manager"
+     ]
+    },
+    {
+     "name": "swm",
+     "aliases": [
+      "Solbourne window manager"
+     ]
+    },
+    {
+     "name": "gwm",
+     "aliases": [
+      "Generic Window Manager"
+     ]
+    },
+    {
+     "name": "awm",
+     "aliases": [
+      "Ardent Window Manager"
+     ]
+    },
+    {
+     "name": "rtl",
+     "aliases": [
+      "Siemens RTL",
+      "RTL tiled window manager"
+     ]
+    },
+    {
+     "name": "vtwm",
+     "aliases": [
+      "Virtual Tab Window Manager"
+     ]
+    },
+    {
+     "name": "4Dwm",
+     "aliases": [
+      "4D window manager"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "http://www.xwinman.org/",
+     "path": "",
+     "why": "long-running guide to X window managers, including old ones"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_X_window_managers",
+     "path": "",
+     "why": "comparison table including historical managers"
+    }
+   ]
+  },
+  {
+   "kind": "Desktop-bundled managers and their forks",
+   "why": "These are usually documented inside their desktop's article or packaged under the desktop's group, so window-manager categories and groups skip them.",
+   "answers": [
+    {
+     "name": "Muffin",
+     "aliases": [
+      "Cinnamon window manager"
+     ]
+    },
+    {
+     "name": "Marco",
+     "aliases": [
+      "MATE window manager"
+     ]
+    },
+    {
+     "name": "Gala",
+     "aliases": [
+      "Pantheon window manager"
+     ]
+    },
+    {
+     "name": "cosmic-comp",
+     "aliases": [
+      "COSMIC compositor"
+     ]
+    },
+    {
+     "name": "TWin",
+     "aliases": [
+      "Trinity window manager"
+     ]
+    },
+    {
+     "name": "deepin-kwin",
+     "aliases": [
+      "dde-kwin"
+     ]
+    },
+    {
+     "name": "ukui-kwin",
+     "aliases": [
+      "UKUI window manager"
+     ]
+    },
+    {
+     "name": "Magpie",
+     "aliases": [
+      "Budgie window manager"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://wiki.archlinux.org/title/Desktop_environment",
+     "path": "",
+     "why": "lists desktops, whose entries lead to the bundled managers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_X_Window_System_desktop_environments",
+     "path": "",
+     "why": "table names each desktop's window manager"
+    }
+   ]
+  },
+  {
+   "kind": "Window managers written in or scripted with a general-purpose language",
+   "why": "They are often distributed through language ecosystems such as Lisp, Emacs, Python, Rust or Go rather than a distro window-manager group.",
+   "answers": [
+    {
+     "name": "EXWM",
+     "aliases": [
+      "Emacs X Window Manager"
+     ]
+    },
+    {
+     "name": "StumpWM",
+     "aliases": [
+      "stump"
+     ]
+    },
+    {
+     "name": "Qtile",
+     "aliases": []
+    },
+    {
+     "name": "CLFSWM",
+     "aliases": [
+      "Common Lisp FullScreen Window Manager"
+     ]
+    },
+    {
+     "name": "Scwm",
+     "aliases": [
+      "Scheme Constraints Window Manager"
+     ]
+    },
+    {
+     "name": "guile-wm",
+     "aliases": [
+      "guile wm"
+     ]
+    },
+    {
+     "name": "Penrose",
+     "aliases": [
+      "penrose wm"
+     ]
+    },
+    {
+     "name": "LeftWM",
+     "aliases": [
+      "left wm"
+     ]
+    },
+    {
+     "name": "Wingo",
+     "aliases": [
+      "wingo wm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://wiki.archlinux.org/title/Comparison_of_tiling_window_managers",
+     "path": "",
+     "why": "table gives implementation and configuration language"
+    },
+    {
+     "kind": "github",
+     "ref": "gentoo/gentoo",
+     "path": "x11-wm",
+     "why": "X11 window manager package category across languages"
+    }
+   ]
+  },
+  {
+   "kind": "Embedded, mobile, kiosk and gaming window managers",
+   "why": "They ship inside devices or single-purpose sessions and are filed under embedded, phone or gaming software, not desktop window managers.",
+   "answers": [
+    {
+     "name": "Matchbox",
+     "aliases": [
+      "matchbox-window-manager"
+     ]
+    },
+    {
+     "name": "gamescope",
+     "aliases": [
+      "steamcompmgr"
+     ]
+    },
+    {
+     "name": "Cage",
+     "aliases": [
+      "cage kiosk"
+     ]
+    },
+    {
+     "name": "phoc",
+     "aliases": [
+      "Phosh compositor"
+     ]
+    },
+    {
+     "name": "Weston",
+     "aliases": [
+      "Wayland reference compositor"
+     ]
+    },
+    {
+     "name": "sxmo-dwm",
+     "aliases": [
+      "sxmo dwm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://gitlab.freedesktop.org/wlroots/wlroots/-/wikis/Projects-which-use-wlroots",
+     "path": "",
+     "why": "lists wlroots compositors, including kiosk and phone ones"
+    },
+    {
+     "kind": "github",
+     "ref": "gentoo/gentoo",
+     "path": "gui-wm",
+     "why": "packages gamescope, cage and similar compositors"
+    }
+   ]
+  }
+ ]
+}

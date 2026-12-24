@@ -1082,6 +1082,13 @@
    "redirect": true,
    "to": "Automatic parallelization"
   },
+  "BN folding": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Branch Predication": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -1157,6 +1164,13 @@
    "rcats": [],
    "redirect": false,
    "to": "DAE"
+  },
+  "DVNT": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Dead assignment": {
    "disambiguation": false,
@@ -1245,6 +1259,13 @@
    "rcats": [],
    "redirect": false,
    "to": "ICF"
+  },
+  "ICP": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "ICP"
   },
   "IPCP": {
    "disambiguation": true,
@@ -1383,6 +1404,13 @@
    "redirect": false,
    "to": null
   },
+  "MVE": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "MVE"
+  },
   "Megamorphic": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -1396,6 +1424,22 @@
    "rcats": [],
    "redirect": true,
    "to": "Inline expansion"
+  },
+  "NRVO": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects to related topics"
+   ],
+   "redirect": true,
+   "to": "Copy elision"
+  },
+  "OSR": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "OSR"
   },
   "PDF": {
    "disambiguation": false,
@@ -1448,6 +1492,15 @@
    "redirect": true,
    "to": "Predication (computer architecture)"
   },
+  "RVO": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from initialisms"
+   ],
+   "redirect": true,
+   "to": "Royal Victorian Order"
+  },
   "Redundant code elimination": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -1477,6 +1530,20 @@
    ],
    "redirect": true,
    "to": "Santa Rosa Airport (Bolivia)"
+  },
+  "SMS": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "SMS"
+  },
+  "SWP": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "SWP"
   },
   "Speculative evaluation": {
    "disambiguation": false,
@@ -1574,6 +1641,13 @@
    "redirect": false,
    "to": null
   },
+  "array of structures to structure of arrays": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "auto-parallelisation": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -1609,6 +1683,13 @@
   "autovectorisation": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "batch norm folding": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -1698,6 +1779,13 @@
    "redirect": false,
    "to": null
   },
+  "foldr/build fusion": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "general constant expressions": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -1730,6 +1818,13 @@
    "redirect": false,
    "to": null
   },
+  "lock coalescing": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "loop fusion and fission": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -1746,6 +1841,13 @@
    "redirect": true,
    "to": "Loop optimization"
   },
+  "loop sectioning": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Loop sectioning"
+  },
   "loop vectorisation": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -1761,6 +1863,13 @@
    ],
    "redirect": true,
    "to": "Instruction scheduling"
+  },
+  "niche filling": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "operator strength reduction": {
    "disambiguation": false,
@@ -1801,6 +1910,13 @@
    "redirect": true,
    "to": "Profile-guided optimization"
   },
+  "redundant load elimination": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "scalar promotion": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -1809,6 +1925,20 @@
    ],
    "redirect": true,
    "to": "Loop-invariant code motion"
+  },
+  "stack coloring": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "store combining": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "store forwarding": {
    "disambiguation": false,

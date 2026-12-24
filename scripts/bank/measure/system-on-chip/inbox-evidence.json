@@ -1,4 +1,112 @@
 {
+ "16-bit AM2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "16-bit AM2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "68HC08": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "68HC08",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Motorola 68HC08",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called 68HC08, HC08, MC68HC08",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "Motorola 68HC08",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "68HC12": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "68HC12",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "Motorola 68HC12",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "68HC16": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "68HC16",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "Motorola 68HC16",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "78K0": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "8-bit microcontrollers 78K0",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "8-bit 87XL": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "8-bit 87XL",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "8-bit MN1870": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "8-bit MN1870",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "87AD": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "87AD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ADSP-21xx": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "ADSP-21xx digital signal processor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "AIoT i300A": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_MediaTek_systems_on_chips",
@@ -42,6 +150,36 @@
    "under": "List of MediaTek systems on chips; it has no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
+  }
+ ],
+ "AMD Pensando Elba": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Elba, Pensando Elba",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AMD Élan SC400": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AMD Elan SC400, Elan SC400, SC400",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AMD Élan SC520": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/AMD_%C3%89lan",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AMD Elan SC520, Elan SC520, SC520",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "APL0098": [
@@ -209,6 +347,14 @@
    "when": "2026-12-06"
   }
  ],
+ "AT89 series": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "AT89 series",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "AT91CAP": [
   {
    "source": "https://en.wikipedia.org/wiki/AT91CAP",
@@ -233,6 +379,14 @@
    "when": "2026-12-06"
   }
  ],
+ "AT91SAM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "AT91SAM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "AT91SAM7L": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
@@ -255,6 +409,36 @@
    "text": "ATM702 x",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ATmega169": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "ATmega169",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ATmega88": [
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "ATmega88",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "AVR32": [
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "AVR32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "AVR32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "AWS Graviton2": [
@@ -541,6 +725,14 @@
    "text": "Altera Stratix 10",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "American Microsystems S2000": [
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "American Microsystems S2000",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Amlogic A111": [
@@ -994,6 +1186,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Annapurna Labs Alpine v2": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called AL-324, Alpine v2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Apple A12X Bionic": [
   {
    "source": "https://en.wikipedia.org/wiki/Apple_silicon",
@@ -1009,6 +1209,14 @@
    "text": "A12X/A12Z",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Apple A15": [
+  {
+   "source": "model memory",
+   "under": "a simulated player's guess, called a bank gap: Apple A15 is in scope and in the bank (Apple A15); the matcher missed the 'Bionic' suffix variant.",
+   "via": "gap-finds.py vet",
+   "when": "2026-12-22"
   }
  ],
  "Apple A18 Pro": [
@@ -1299,11 +1507,57 @@
    "when": "2026-12-21"
   }
  ],
+ "Atheros AR7161": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AR7161",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Atheros AR9331": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called AR9331, Qualcomm Atheros AR9331",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Atmel AT91SAM9260": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called AT91SAM9260, SAM9260",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Atmel ATmega328P": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "ATmega328",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Atmel AVR": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "AT90",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Atmel SAM": [
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "Atmel ARM based processors",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Atmel SAM D21": [
@@ -1352,11 +1606,47 @@
    "when": "2026-12-07"
   }
  ],
+ "Bestechnic BES2300": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BES2300",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "BlackParrot": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Blackfin": [
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "Blackfin",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "Blackfin",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Briey": [
+  {
+   "source": "github:riscv/riscv-cores-list README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Briey SoC, VexRiscv Briey",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Broadcom BCM21xxx": [
@@ -1391,11 +1681,235 @@
    "when": "2026-12-06"
   }
  ],
+ "Broadcom BCM6358": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called BCM6358",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Broadcom STB SoC": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "C2000": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "C2000",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "C8051F": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "8-bit C8051",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "C8051",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CH32F103": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "Arm based chips CH32F103",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CH32F203": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "CH32F203",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CH32F205": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "CH32F205",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CH32F207": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "CH32F207",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CH32F208": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "CH32F208",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CH32V103": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "CH32V103",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CH32V203": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "CH32V203",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CH32V208": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "CH32V208",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CH32V303": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "CH32V303",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CH32V305": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "CH32V305",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CH32V307": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "CH32V307",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CH56X": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "CH56X",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CH57X": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "CH57X",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "COP400": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "4-bit COP400",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called COP400",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "COP8": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "8-bit COP8",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called COP8",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CPU AGB": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called AGB CPU, Game Boy Advance CPU",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CPU CGB": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CGB CPU, Game Boy Color CPU",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CPU NTR": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called NTR CPU, Nintendo DS CPU",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CR16": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "CR16",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "16-bit CR16",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CR16C": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "CR16/C",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Carfield": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PULP Carfield",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Carry I": [
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "Carry I",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Cavium CNS3xxx": [
@@ -1404,6 +1918,14 @@
    "text": "Cavium CNS3xxx",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Celerity": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Celerity SoC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Cheshire": [
@@ -1428,6 +1950,34 @@
    "text": "Cirrus Logic PS7xxx",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Columbia ESP": [
+  {
+   "source": "github:riscv/riscv-cores-list README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ESP, Embedded Scalable Platform",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Croc": [
+  {
+   "source": "url:https://github.com/orgs/pulp-platform/repositories",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Croc SoC, PULP Croc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Cypress PSoC 4000": [
@@ -2016,6 +2566,22 @@
    "when": "2026-12-06"
   }
  ],
+ "EFM32 Wonder": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "ARM Cortex-M4 EFM32 Wonder",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "EFM32 Zero Gecko": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "32-bit ARM Cortex-M0+ EFM32 Zero",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "ELVEES Multicore": [
   {
    "source": "https://en.wikipedia.org/wiki/ELVEES_Multicore",
@@ -2077,12 +2643,52 @@
    "when": "2026-12-06"
   }
  ],
+ "Elan EM78P ADC-type MCU family": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "EM78PXXXN ADC Type MCU Family",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Elan EM78P GPIO-type MCU family": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "EM78PXXX GPIO Type MCU Family",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Elan EM78P low pin-count MCU family": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "EM78PXXX Low Pin-Count MCU Family",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Emotion Engine": [
   {
    "source": "https://en.wikipedia.org/wiki/Emotion_Engine",
    "text": "Central processing unit by Sony Computer Entertainment and Toshiba",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Esperanto ET-SoC-1": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ET-SoC-1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Essex SX 200": [
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "Essex SX 200",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Exynos 1080": [
@@ -2505,12 +3111,120 @@
    "when": "2026-12-21"
   }
  ],
+ "FCR4": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "FCR4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FM4": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "FM4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FR": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "FR",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FR Family": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "FR Family",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Freescale 683XX": [
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "Freescale 683XX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "Freescale 683XX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Freescale ColdFire": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "MCF5xxx",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Freescale DSP56800": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "Freescale DSP56800",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Freescale Kinetis": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "32-bit Freescale Kinetis",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Freescale MPC8548": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called MPC8548, PowerQUICC III MPC8548",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Freescale P2020": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called P2020, QorIQ P2020",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Freescale S12": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "16-bit Freescale S12",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called 68HC12, 68HCS12, HCS12, MC9S12, S12",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Freescale i.MX1x": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
    "text": "Freescale i.MX1x",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Freescale i.MX28": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called i.MX28, imx28",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Freescale i.MX3x": [
@@ -2543,6 +3257,44 @@
    "text": "Fujitsu FM3",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "FM3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Fujitsu FR": [
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "Fujitsu FR",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Fungible F1": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Fungible F1 DPU",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "F²MC Family": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "F²MC Family",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GPSI": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "GPSI",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Genio 1200": [
@@ -2570,6 +3322,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Geode SC1100": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called National Semiconductor Geode SC1100, SC1100",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "GigaDevice GD32E2xx": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
@@ -2584,6 +3344,20 @@
    "text": "GigaDevice GD32E5",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Goke GK7205V200": [
+  {
+   "source": "url:https://openipc.org/supported-hardware/featured",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GK7205, GK7205V200",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Google Tensor G2": [
@@ -2626,12 +3400,116 @@
    "when": "2026-12-06"
   }
  ],
+ "Grain Media GM8136": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GM8136",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Graviton5": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
    "text": "Graviton5",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "HK32 series": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "HK32XX 32-bit ARM core series",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "HT46RXX A/D type series": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "HT46RXX A/D type series",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "HT48FXX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "HT48FXX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "HT48FXX Flash I/O type series": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "HT48FXX Flash I/O type series",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "HT48RXX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "HT48RXX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "HT48RXX I/O type series": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "HT48RXX I/O type series",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "HT49RXX LCD type series": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "HT49RXX LCD type series",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "HT66FXX A/D Type Flash series": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "HT66FXX A/D Type Flash series",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "HT68FXX I/O Type Flash series": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "HT68FXX I/O Type Flash series",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "HT82XX Computer Peripheral series": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "HT82XX Computer Peripheral series",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "HT85FXX 8051 Core based microcontroller series": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "HT85FXX 8051 Core based microcontroller series",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "HT95XX Telecom Peripheral series": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "HT95XX Telecom Peripheral series",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Helio G99+": [
@@ -2666,6 +3544,44 @@
    "under": "HiSilicon; it has no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
+  }
+ ],
+ "HiSilicon Hi3516": [
+  {
+   "source": "url:https://openipc.org/supported-hardware/featured",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Hi3516, Hi3516CV300",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "HiSilicon Hi3518": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Hi3518, Hi3518EV200",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "HiSilicon Hi3798CV200": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Hi3798, Hi3798CV200",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "HiSilicon Hi3861": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Hi3861",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "HiSilicon K3V2": [
@@ -2809,6 +3725,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Hitachi SH7091": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Dreamcast SH-4, SH7091",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Holtek HT32F": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
@@ -2834,12 +3758,78 @@
    "when": "2026-12-21"
   }
  ],
+ "Hudson Soft HuC6280": [
+  {
+   "source": "wiki:Hudson Soft HuC6280",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called HuC6280",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "IXP1200": [
   {
    "source": "https://en.wikipedia.org/wiki/IXP1200",
    "text": "IXP1200",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Infineon AURIX": [
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Infineon AURIX",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called AURIX, TriCore AURIX",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "Infineon AURIX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Infineon C166": [
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "C166 family",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "C166 family",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "C167 family",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "16-bit ST10",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Infineon PSoC Edge": [
@@ -2890,6 +3880,60 @@
    "when": "2026-12-06"
   }
  ],
+ "Ingenic JZ4740": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called JZ4740",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ingenic JZ4780": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called JZ4780",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ingenic T31": [
+  {
+   "source": "url:https://openipc.org/supported-hardware/featured",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called T31",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Intel 80186": [
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "Intel 80186",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Intel 80386EX": [
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "Intel 80386EX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Intel 8061": [
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "Intel 8061",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Intel Atom": [
   {
    "source": "https://en.wikipedia.org/wiki/Atom_%28system_on_a_chip%29",
@@ -2898,12 +3942,108 @@
    "when": "2026-12-07"
   }
  ],
+ "Intel Bay Trail": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Bay Trail, Valleyview",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Intel CE4100": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Atom CE4100, Sodaville",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Intel Denverton": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Atom C3000, Denverton",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Intel Gemini Lake": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Gemini Lake",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Intel Jasper Lake": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Jasper Lake",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Intel MCS-296": [
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "Intel MCS 296",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Intel Merrifield": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Merrifield, Tangier",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Intel Mount Evans": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Intel IPU E2000, Mount Evans",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Intel Snow Ridge": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Atom P5900, Snow Ridge",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Intel Timna": [
   {
    "source": "https://en.wikipedia.org/wiki/Intel_Timna",
    "text": "Intel Timna",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "KM101 MCUs": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "KM101 MCUs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "KM103 MCUs": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "KM103 MCUs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kalray MPPA": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MPPA, MPPA-256",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Kirin": [
@@ -3480,12 +4620,34 @@
    "when": "2026-12-06"
   }
  ],
+ "LPC700": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "LPC700",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "8-bit LPC700",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "LPC800": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
    "text": "LPC800",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "LYS 16": [
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "LYS 16",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Leadcore LC1810": [
@@ -3520,12 +4682,198 @@
    "when": "2026-12-06"
   }
  ],
+ "Loongson 2K1000": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called 2K1000, LS2K1000",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "M32C": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "M32C",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "M32R": [
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "M32R",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "M32R",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MARC4": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "MARC4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MAXQ": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "MAXQ RISC Family",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MCS-151": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "MCS-151",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MCS-251": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "MCS-251",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "MCST-R500S": [
   {
    "source": "https://en.wikipedia.org/wiki/MCST-R500S",
    "text": "MCST-R500S",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "MELPS 740": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "MELPS 740",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MN103": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "MN103",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MN1030": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "MN1030",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MN1400": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "4-bit MN1400",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MN1500": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "MN1500",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MN1700": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "MN1700",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MN1880": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "MN1880",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MPC500": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "MPC500",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MPC5554/MPC5566": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "MPC 5554/5566",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MPC5777": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "MPC 5777",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MPC5xx": [
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "MPC5xx",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "MPC5xx",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "PowerPC MPC5xx",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MPC8240/MPC8250": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "MPC 8240/8250",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MPC8540/MPC8555/MPC8560": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "MPC 8540/8555/8560",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MPC860": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "MPC 860",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "MSM2300": [
@@ -5218,6 +6566,14 @@
    "when": "2026-12-06"
   }
  ],
+ "MagicEyes MP2520F": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MMSP2, MP2520F",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Marvell Armada 1500 Mini": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
@@ -5234,12 +6590,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Marvell Armada 3700": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Armada 3720, Armada 37xx",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Marvell Armada 8040": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Armada 8040, Armada 8K",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Marvell Armada PXA1928": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
    "text": "Marvell Armada PXA1928",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Marvell Kirkwood": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called 88F6281, Kirkwood",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Marvell ThunderX3": [
@@ -6312,6 +7692,14 @@
    "when": "2026-12-21"
   }
  ],
+ "MicroConverter": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "MicroConverter Family",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Microchip CEC1302": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
@@ -6320,11 +7708,43 @@
    "when": "2026-12-06"
   }
  ],
+ "Microchip PIC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "PIC10 and PIC12",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "PIC10/12/16/17/18",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "PICAXE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Microchip PIC32": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "PIC32MM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "PIC32MX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Microsoft Azure Cobalt 200": [
@@ -6357,6 +7777,112 @@
    "text": "Mindspeed Comcerto 1000",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Mitsubishi 740": [
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "Mitsubishi 740",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Mongoose V": [
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "Mongoose V",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Motorola 6805": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "68HC05",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "Motorola 68HC05",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "M·CORE": [
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "M·CORE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "M·CORE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "NEC 17K": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "4-bit 17K",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "NEC 75X": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "75X",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "NEC 75XL": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "75XL",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "NEC 78K": [
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "78K",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "78K",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "NEC 78K0R": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "78K0R",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "NEC 78K0S": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "78K0S",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "NEC V830": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "V810/V830",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "NVIDIA BlueField": [
@@ -6471,6 +7997,14 @@
    "when": "2026-12-06"
   }
  ],
+ "NetLogic XLP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Broadcom XLP, XLP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Nexperia PNX4008": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
@@ -6525,6 +8059,20 @@
    "text": "Nordic nRF91",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "32-bit Cellular IoT SIP NRF91 Series",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Novatek NT96650": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called NT96650",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Nufront NuSmart 2816M": [
@@ -6928,6 +8476,14 @@
    "when": "2026-12-06"
   }
  ],
+ "OMAP4430": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called OMAP 4430",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "OMAP5": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
@@ -7025,6 +8581,118 @@
    "when": "2026-12-06"
   }
  ],
+ "OpenSPARC": [
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "OpenSPARC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PIC16F84": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "PIC16F84",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PIC16x84": [
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "PIC16x84",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PIC24": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "PIC24",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PIC24/dsPIC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "PIC24/dsPIC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PIC32MZ": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "PIC32MZ",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PPS-4": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "PPS-4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PS4 Liverpool": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Liverpool, PS4 SoC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PS5 Oberon": [
+  {
+   "source": "model memory",
+   "under": "a simulated player's guess, called a bank gap: Refers to the PS5's SoC (Oberon), which is in the bank; just an alias miss.",
+   "via": "gap-finds.py vet",
+   "when": "2026-12-22"
+  }
+ ],
+ "PSoC 1": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "PSoC1",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PSoC 3": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "PSoC3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PSoC 5": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "PSoC5",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Parallax SX": [
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "Parallax SX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Philips 68070": [
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "Philips 68070",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Philips Nexperia PNX4008": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
@@ -7033,12 +8701,90 @@
    "when": "2026-12-06"
   }
  ],
+ "Philips XA": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "16-bit XA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PicoSoC": [
+  {
+   "source": "github:riscv/riscv-cores-list README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called picosoc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PowerPC 5000": [
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "PowerPC 5000",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "PowerQUICC": [
   {
    "source": "https://en.wikipedia.org/wiki/PowerQUICC",
    "text": "Name of several microcontrollers",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "PowerQUICC II": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "PowerQUICC II",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PowerQUICC III": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "PowerQUICC III",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Propeller": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "Propeller",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Parallax Propeller",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called P8X32A, Propeller",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "Parallax Propeller",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "QCC3001": [
@@ -7371,6 +9117,14 @@
    "when": "2026-12-06"
   }
  ],
+ "QIP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "QIP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "QM215": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
@@ -7629,6 +9383,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Qorivva": [
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "Qorivva",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Qualcomm APQ8017": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
@@ -7691,6 +9453,22 @@
    "text": "APQ8060A [ 32 ]",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Qualcomm Atheros QCA9558": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called QCA9558",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Qualcomm CSR8675": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CSR8675",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Qualcomm Lemans": [
@@ -8220,6 +9998,22 @@
    "when": "2026-12-06"
   }
  ],
+ "R32C": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "R32C",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "R8070": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "R8070",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "RDA RDA8810PL": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
@@ -8266,6 +10060,36 @@
    "when": "2026-12-21"
   }
  ],
+ "RS08": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "RS08",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "Freescale RS08",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "RS13100": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "RS13100",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "RS14100": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "RS14100",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "RZ1717": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Samsung_systems_on_a_chip",
@@ -8282,6 +10106,62 @@
    "when": "2026-12-07"
   }
  ],
+ "Rabbit 3000": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "Rabbit 3000",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Rabbit 4000": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "Rabbit 4000",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Rabbit 5000": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "Rabbit 5000",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Rabbit 6000": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "Rabbit 6000",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ralink RT3052": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called RT3052, RT305x",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ralink RT5350": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called RT5350",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Realtek RTD1295": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called RTD1295",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Renesas EMMA EV2": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
@@ -8290,12 +10170,46 @@
    "when": "2026-12-06"
   }
  ],
+ "Renesas H8": [
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "H8 Family",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "H8/Super Low Power",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "H8S",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "H8SX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Renesas R-Car H2": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
    "text": "Renesas R-Car H2",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Renesas R8C": [
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "R8C Tiny",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Renesas RA4": [
@@ -8544,6 +10458,74 @@
    "under": "Rockchip; it has no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
+  }
+ ],
+ "Rockwell R6501": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "R6501",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Rockwell R6511": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "R6511",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "S08": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "S08",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called HCS08, S08",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "Freescale S08",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "Motorola S08",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "S1C6x": [
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "S1C6x",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "S1C6x",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "4-bit S1C6x family",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "S3C2410": [
@@ -8887,6 +10869,86 @@
    "when": "2026-12-06"
   }
  ],
+ "SHAKTI": [
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "SHAKTI",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SHARC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "Super Harvard Architecture Single-Chip Computer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SM2XX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "SM2XX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SM321": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "SM321",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SM323": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "SM323",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SM325": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "SM325",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SM330": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "SM330",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SM340": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "SM340",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SM350": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "SM350",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SM370": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "SM370",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "SM4250-AA": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
@@ -9120,6 +11182,46 @@
    "when": "2026-12-06"
   }
  ],
+ "SPARClite": [
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "SPARClite",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SPC5": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "SPC5",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SPC900 series": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "SPC900 series",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SPC970 series": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "SPC970 series",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SR110 series": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "SR110 series",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "ST-NXP Wireless Nomadik STn8820": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
@@ -9134,6 +11236,34 @@
    "text": "STMicroelectronics ST33K",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ST6": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "8-bit ST6",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ST6, ST62",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ST7": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "ST7",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ST7",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "STM32 MP2": [
@@ -9336,6 +11466,60 @@
    "when": "2026-12-21"
   }
  ],
+ "STM8": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:STM8",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ST STM8",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "STM8",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "STM8",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "STMicroelectronics STPC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called STPC, STPC Consumer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "STMicroelectronics STi7105": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called STi7105",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "STR7": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
@@ -9415,12 +11599,66 @@
    "when": "2026-12-06"
   }
  ],
+ "Seiko Epson S1C17": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "16-bit S1C17 family",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Seiko Epson S1C33": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "32-bit S1C33 family",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Seiko Epson S1C88": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "8-bit S1C88 family",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "SiRFstarIII": [
   {
    "source": "https://en.wikipedia.org/wiki/SiRFstarIII",
    "text": "Range of GPS microcontroller chips",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Sigma Designs SMP8635": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SMP8635",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SigmaStar SSC335": [
+  {
+   "source": "url:https://openipc.org/supported-hardware/featured",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SSC335",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Silicon Labs EFM8 series": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "EFM8 series",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Silicon Labs Precision32": [
@@ -10617,6 +12855,52 @@
    "when": "2026-12-06"
   }
  ],
+ "Stellaris": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "Stellaris",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Stellaris and Tiva families": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "Stellaris and Tiva families",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sunplus SPG243": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SPG243",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sunway SW26010": [
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "Sunway SW26010",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SuperH": [
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "SuperH",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "SuperH",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "TCC8803": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
@@ -10633,6 +12917,14 @@
    "when": "2026-12-06"
   }
  ],
+ "TI AM335x": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called AM3358, Sitara AM335x",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "TI DM38x": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
@@ -10647,6 +12939,20 @@
    "text": "DaVinci",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "TI MSPM0": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "32-bit MSPM0 series",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "MSPM0 series",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "TI Sitara AM3xxx": [
@@ -10705,12 +13011,118 @@
    "when": "2026-12-07"
   }
  ],
+ "TLCS-47": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "TLCS-47",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TLCS-870": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "TLCS-870",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TLCS-900": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "TLCS-900",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TLE984x": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "TLE984x",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TLE986x": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "TLE986x",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TLE987x": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "TLE987x",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TMS1000": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "4-bit TMS1000",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called TMS 1000, TMS1000",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "Texas Instruments TMS1000",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TMS320": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "TMS320",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "TMS320F28xx": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
    "text": "Texas Instruments F28",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "TMS370": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "8-bit TMS370",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called TMS370",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "TMS7000": [
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "TMS7000",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TX19A": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "TX19A",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Tegra 600": [
@@ -10789,6 +13201,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Tenstorrent Blackhole": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Blackhole",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Texas Instruments AR7": [
   {
    "source": "https://en.wikipedia.org/wiki/Texas_Instruments_AR7",
@@ -10803,6 +13223,36 @@
    "text": "Family of system-on-a-chip processors",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Texas Instruments TMS1100": [
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "Texas Instruments TMS1100",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TigerSHARC": [
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "TigerSHARC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "TigerSHARC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Tiva C Series": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "Tiva™ C Series",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Tiva TM4C": [
@@ -10821,6 +13271,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Toshiba TLCS": [
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "Toshiba TLCS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Toshiba TX03": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
@@ -10835,6 +13293,20 @@
    "text": "Toshiba TX04",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "TriCore": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "TriCore",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "Infineon TriCore",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "UNISOC SC7731": [
@@ -10861,6 +13333,22 @@
    "when": "2026-12-06"
   }
  ],
+ "V.R. Technology VT02": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called VT02",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "V.R. Technology VT03": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called VT03",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "VIA WonderMedia WM87x0": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
@@ -10877,12 +13365,34 @@
    "when": "2026-12-06"
   }
  ],
+ "Vikram 32": [
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "Vikram 32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Vorago VA108x0": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
    "text": "Vorago VA108x0",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Vortex86EX": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Vortex86",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DM&P Vortex86EX",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Vybrid": [
@@ -10893,11 +13403,65 @@
    "when": "2026-12-07"
   }
  ],
+ "W65C134": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "65C134",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "W65C265": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "65C265",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "WCH CH32V003": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CH32V003",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "WCH CH582": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CH582, CH582F",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Wii U Latte": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "WinnerMicro W800": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called W800, WinnerMicro W800",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "X-HEEP": [
+  {
+   "source": "github:esl-epfl/x-heep README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called XHEEP, eXtendible Heterogeneous Energy-Efficient Platform, x-heep",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "X1-26-101": [
@@ -10928,6 +13492,72 @@
    "under": "Wikipedia page: List of Qualcomm Snapdragon systems on chips (list entries)",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "XC2000 family": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "XC 2000 family",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "XC800": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "XC800",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "XCore XS1": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "XCore XS1",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "XE166": [
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "XE166 family",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "XE166 family",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "XE8000": [
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "XE8000",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "XE8000",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "XMC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "XMC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "Infineon XMC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Xiaomi XRING O1": [
@@ -10978,6 +13608,30 @@
    "when": "2026-12-07"
   }
  ],
+ "Z80182": [
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "Z80182",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ZFx86": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ZF Micro ZFx86",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Zhaoxin KX-6000": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called KX-6000, KaiXian KX-6000",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "ZiiLABS ZMS-05": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
@@ -11000,6 +13654,44 @@
    "text": "ZiiLABS ZMS-20",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Zilog Z180": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "Zilog Z180",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Zilog Z280": [
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "Zilog Z280",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Zilog eZ8 Encore!": [
+  {
+   "source": "wiki:Category:Microcontrollers",
+   "text": "Z8 Encore!",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "dsPIC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "dsPIC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called dsPIC30F, dsPIC33",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "i.MX 6 Dual": [
@@ -11662,6 +14354,22 @@
    "text": "iMAPx912",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "μCOM-4": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "μCOM-4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "μPSD": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "text": "μPSD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ]
 }

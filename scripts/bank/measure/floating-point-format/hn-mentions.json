@@ -1,10 +1,30 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "AMD Am9511 floating point": [
+   "am9511",
+   1
+  ],
   "Cray floating point": [
    "cray floating-point",
    1
+  ],
+  "E8M0": [
+   "e8m0",
+   1
+  ],
+  "FP4": [
+   "float4",
+   12
+  ],
+  "FP6 E2M3": [
+   "e2m3",
+   1
+  ],
+  "FP6 E3M2": [
+   "e3m2",
+   2
   ],
   "FP8": [
    "8-bit floating point",
@@ -21,6 +41,10 @@
   "IBM HFP": [
    "hexadecimal floating point",
    2
+  ],
+  "IEEE 754-2008 binary256": [
+   "octuple-precision",
+   1
   ],
   "Intel 8087 80-bit extended": [
    "80-bit extended precision",
@@ -41,6 +65,10 @@
   "MXFP8": [
    "mxfp8",
    26
+  ],
+  "Minifloat": [
+   "float8",
+   10
   ],
   "NVFP4": [
    "nvfp4",
@@ -82,6 +110,10 @@
    "decimal128",
    5
   ],
+  "decimal256": [
+   "decimal256",
+   1
+  ],
   "decimal32": [
    "decimal32",
    4
@@ -108,6 +140,10 @@
   ],
   "posit64": [
    "posit64",
+   1
+  ],
+  "takum": [
+   "takum arithmetic",
    1
   ],
   "unum": [

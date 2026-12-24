@@ -1,22 +1,58 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  ".NET Micro Framework": [
+   ".net micro framework",
+   4
+  ],
+  ".NET nanoFramework": [
+   "nanoframework",
+   5
+  ],
   "AML interpreter": [
    "aml interpreter",
    4
+  ],
+  "Adobe Flash Player": [
+   "adobe flash",
+   102
+  ],
+  "Adventure Game Interpreter": [
+   "adventure game interpreter",
+   2
+  ],
+  "Algorand AVM": [
+   "algorand virtual machine",
+   1
   ],
   "Android Runtime": [
    "android runtime",
    24
   ],
+  "AngelScript": [
+   "angelscript",
+   14
+  ],
   "Apache Harmony": [
    "apache harmony",
    4
   ],
+  "Apple SWEET16": [
+   "sweet16",
+   22
+  ],
+  "AtomVM": [
+   "atomvm",
+   20
+  ],
   "BEAM": [
    "erlang vm",
    77
+  ],
+  "Bitcoin Script interpreter": [
+   "bitcoin script",
+   5
   ],
   "CHIP-8": [
    "chip-8",
@@ -33,6 +69,10 @@
   "CPython": [
    "cpython",
    731
+  ],
+  "Categorical Abstract Machine": [
+   "categorical abstract machine",
+   1
   ],
   "Chakra": [
    "chakracore",
@@ -58,13 +98,29 @@
    "dis virtual machine",
    3
   ],
+  "Duktape": [
+   "duktape",
+   25
+  ],
+  "EFI Byte Code": [
+   "efi bytecode",
+   1
+  ],
   "EVM": [
    "ethereum virtual machine",
    11
   ],
+  "Emacs Lisp bytecode": [
+   "emacs lisp bytecode",
+   1
+  ],
   "Espruino": [
    "espruino",
    21
+  ],
+  "G-machine": [
+   "g-machine",
+   13
   ],
   "GHCi bytecode interpreter": [
    "ghci",
@@ -74,6 +130,10 @@
    "gnu guile",
    24
   ],
+  "GameMonkey Script": [
+   "gamemonkey",
+   2
+  ],
   "Glulx": [
    "glulx",
    4
@@ -82,17 +142,33 @@
    "graalvm",
    238
   ],
+  "GraalWasm": [
+   "graalwasm",
+   2
+  ],
   "HHVM": [
    "hhvm",
    46
+  ],
+  "HashLink": [
+   "hashlink",
+   2
   ],
   "HotSpot": [
    "java hotspot",
    12
   ],
+  "IJVM": [
+   "ijvm",
+   1
+  ],
   "IKVM": [
    "ikvm",
    8
+  ],
+  "Intcode": [
+   "intcode",
+   7
   ],
   "JRockit": [
    "jrockit",
@@ -110,6 +186,10 @@
    "jamaicavm",
    1
   ],
+  "Java Card VM": [
+   "jcvm",
+   2
+  ],
   "JavaScriptCore": [
    "javascriptcore",
    122
@@ -122,6 +202,10 @@
    "jikes",
    17
   ],
+  "Jython": [
+   "jython",
+   40
+  ],
   "K virtual machine": [
    "k virtual machine",
    1
@@ -130,9 +214,17 @@
    "kaffe",
    3
   ],
+  "LLInt": [
+   "llint",
+   1
+  ],
   "LeJOS": [
    "lejos",
    6
+  ],
+  "LibJS": [
+   "libjs",
+   22
   ],
   "Lua": [
    "lua vm",
@@ -141,6 +233,14 @@
   "LuaJIT": [
    "luajit",
    292
+  ],
+  "Luau": [
+   "luau",
+   114
+  ],
+  "MSJVM": [
+   "msjvm",
+   7
   ],
   "Maxine Virtual Machine": [
    "maxine vm",
@@ -162,13 +262,57 @@
    "mono runtime",
    8
   ],
+  "Nashorn": [
+   "nashorn",
+   8
+  ],
+  "NeoVM": [
+   "neovm",
+   1
+  ],
   "OpenJ9": [
    "openj9",
    23
   ],
+  "Pharo": [
+   "pharo",
+   113
+  ],
+  "Portable.NET": [
+   "portable.net",
+   3
+  ],
   "PyPy": [
    "pypy",
    341
+  ],
+  "QtScript": [
+   "qtscript",
+   2
+  ],
+  "Quake III VM": [
+   "q3vm",
+   1
+  ],
+  "QuakeC VM": [
+   "quakec",
+   21
+  ],
+  "QuickJS": [
+   "quickjs",
+   219
+  ],
+  "QuickJS-NG": [
+   "quickjs-ng",
+   21
+  ],
+  "Racket BC": [
+   "racket bc",
+   4
+  ],
+  "RarVM": [
+   "rarvm",
+   2
   ],
   "Rhino": [
    "mozilla rhino",
@@ -178,6 +322,10 @@
    "rubinius",
    6
   ],
+  "SCI": [
+   "sierra creative interpreter",
+   1
+  ],
   "SCUMM": [
    "scumm",
    21
@@ -186,13 +334,45 @@
    "secd",
    4
   ],
+  "SQLite VDBE": [
+   "vdbe",
+   8
+  ],
+  "SUPER-CHIP": [
+   "super-chip",
+   4
+  ],
+  "SWI-Prolog": [
+   "swi-prolog",
+   53
+  ],
+  "Scheme 48": [
+   "scheme48",
+   3
+  ],
+  "Smalltalk-80": [
+   "smalltalk-80",
+   45
+  ],
   "SpiderMonkey": [
    "spidermonkey",
    127
   ],
+  "Squeak": [
+   "squeak vm",
+   4
+  ],
   "Stackless Python": [
    "stackless python",
    17
+  ],
+  "Strongtalk": [
+   "strongtalk",
+   11
+  ],
+  "TIMI": [
+   "technology independent machine interface",
+   5
   ],
   "TakaTuka": [
    "takatuka",
@@ -202,21 +382,57 @@
    "tcl interpreter",
    20
   ],
+  "UCSD Pascal P-machine": [
+   "ucsd pascal",
+   34
+  ],
   "Unladen Swallow": [
    "unladen swallow",
    20
+  ],
+  "UnrealScript VM": [
+   "unrealscript",
+   8
   ],
   "V8": [
    "v8 engine",
    78
   ],
+  "VMKit": [
+   "vmkit",
+   1
+  ],
+  "WAMR": [
+   "wamr",
+   9
+  ],
+  "WAVM": [
+   "wavm",
+   1
+  ],
   "Warren Abstract Machine": [
    "warren abstract machine",
    8
   ],
+  "WasmEdge": [
+   "wasmedge",
+   11
+  ],
+  "Wasmer": [
+   "wasmer",
+   61
+  ],
   "WebAssembly": [
    "wasm",
    4356
+  ],
+  "XS": [
+   "moddable xs",
+   2
+  ],
+  "YAP": [
+   "yap prolog",
+   1
   ],
   "YARV": [
    "ruby vm",
@@ -230,6 +446,10 @@
    "zend engine",
    9
   ],
+  "Zing": [
+   "azul zing",
+   3
+  ],
   "classic BPF": [
    "cbpf",
    8
@@ -237,6 +457,18 @@
   "eBPF": [
    "ebpf",
    722
+  ],
+  "eBPF for Windows": [
+   "ebpf-for-windows",
+   1
+  ],
+  "mruby": [
+   "mruby",
+   50
+  ],
+  "mruby/c": [
+   "mruby/c",
+   6
   ],
   "ocamlrun": [
    "ocaml bytecode",
@@ -246,9 +478,29 @@
    "p-code",
    88
   ],
+  "revm": [
+   "revm",
+   3
+  ],
+  "uBPF": [
+   "userspace bpf",
+   1
+  ],
+  "wasm3": [
+   "wasm3",
+   7
+  ],
+  "wasmi": [
+   "wasmi",
+   16
+  ],
   "wasmtime": [
    "wasmtime",
    138
+  ],
+  "wazero": [
+   "wazero",
+   32
   ]
  },
  "since": "2024-12-01"

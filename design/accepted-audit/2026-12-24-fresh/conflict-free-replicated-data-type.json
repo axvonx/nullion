@@ -1,0 +1,19 @@
+{
+ "since": "e4d86daa402eb551b51c156c3549f92fb2de24f1",
+ "new": 5,
+ "flags": [
+  {
+   "name": "EMCounter",
+   "v": "same",
+   "why": "Riak's embedded multi-actor counter, riak_dt_emcntr, under another spelling",
+   "of": "Riak EMCNTR"
+  },
+  {
+   "name": "Pure operation-based CRDT",
+   "v": "same",
+   "why": "Same design; op-based is the abbreviation of operation-based",
+   "of": "Pure op-based CRDT"
+  }
+ ],
+ "applied": true
+}

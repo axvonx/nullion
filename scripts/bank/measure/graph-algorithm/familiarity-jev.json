@@ -318,5 +318,501 @@
  "Leiden algorithm": {
   "score": 0.94,
   "confidence": 0.74
+ },
+ "Best-first search": {
+  "score": 2.73,
+  "confidence": 0.5
+ },
+ "Gale–Shapley algorithm": {
+  "score": 1.49,
+  "confidence": 0.68
+ },
+ "DAG shortest paths": {
+  "score": 2.06,
+  "confidence": 0.6
+ },
+ "Flood fill": {
+  "score": 3.43,
+  "confidence": 0.24
+ },
+ "Biconnected components": {
+  "score": 1.71,
+  "confidence": 0.62
+ },
+ "Chaitin's algorithm": {
+  "score": 0.85,
+  "confidence": 0.57
+ },
+ "K-core decomposition": {
+  "score": 1.25,
+  "confidence": 0.76
+ },
+ "Hubs and authorities": {
+  "score": 1.8,
+  "confidence": 0.56
+ },
+ "Hyperlink-Induced Topic Search": {
+  "score": 1.98,
+  "confidence": 0.41
+ },
+ "Stable marriage algorithm": {
+  "score": 1.75,
+  "confidence": 0.6
+ },
+ "Critical path method": {
+  "score": 1.92,
+  "confidence": 0.52
+ },
+ "Yen's k-shortest paths": {
+  "score": 0.92,
+  "confidence": 0.78
+ },
+ "Connected-component labeling": {
+  "score": 1.73,
+  "confidence": 0.61
+ },
+ "HITS": {
+  "score": 1.58,
+  "confidence": 0.63
+ },
+ "Shortest Augmenting Path": {
+  "score": 1.59,
+  "confidence": 0.6
+ },
+ "Transitive reduction": {
+  "score": 0.86,
+  "confidence": 0.78
+ },
+ "Augmenting path algorithm": {
+  "score": 1.73,
+  "confidence": 0.6
+ },
+ "Label propagation algorithm": {
+  "score": 1.62,
+  "confidence": 0.65
+ },
+ "Bridges": {
+  "score": 1.77,
+  "confidence": 0.52
+ },
+ "Color-coding": {
+  "score": 0.82,
+  "confidence": 0.73
+ },
+ "Greedy coloring": {
+  "score": 1.56,
+  "confidence": 0.66
+ },
+ "Euler tour technique": {
+  "score": 0.92,
+  "confidence": 0.78
+ },
+ "GYO algorithm": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "K shortest path routing": {
+  "score": 1.44,
+  "confidence": 0.68
+ },
+ "Label propagation": {
+  "score": 1.54,
+  "confidence": 0.68
+ },
+ "Malhotra-Kumar-Maheshwari blocking flow algorithm": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "MaxCliqueDyn": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Transit node routing": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "B*": {
+  "score": 4.1,
+  "confidence": 0.0
+ },
+ "Deutsch–Schorr–Waite algorithm": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "BMRST": {
+  "score": 3.83,
+  "confidence": 0.16
+ },
+ "Karger–Klein–Tarjan algorithm": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "Image foresting transform": {
+  "score": 0.26,
+  "confidence": 0.89
+ },
+ "Left-right planarity test": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "Maximum cardinality search": {
+  "score": 0.69,
+  "confidence": 0.73
+ },
+ "MENTOR routing algorithm": {
+  "score": 0.38,
+  "confidence": 0.8
+ },
+ "Mega-Merger": {
+  "score": 0.21,
+  "confidence": 0.92
+ },
+ "SALSA": {
+  "score": 0.87,
+  "confidence": 0.76
+ },
+ "PANTHER": {
+  "score": 0.2,
+  "confidence": 0.91
+ },
+ "Collaborative diffusion": {
+  "score": 0.17,
+  "confidence": 0.93
+ },
+ "Hoshen–Kopelman algorithm": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "Kleene's algorithm": {
+  "score": 0.75,
+  "confidence": 0.72
+ },
+ "Eades-Lin-Smyth algorithm": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "Micali-Vazirani algorithm": {
+  "score": 0.3,
+  "confidence": 0.85
+ },
+ "Afforest": {
+  "score": 1.45,
+  "confidence": 0.29
+ },
+ "Bernstein-Nanongkai-Wulff-Nilsen algorithm": {
+  "score": 0.08,
+  "confidence": 0.98
+ },
+ "Chazelle's algorithm": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "Chen-Kyng-Liu-Peng-Probst Gutenberg-Sachdeva algorithm": {
+  "score": 0.18,
+  "confidence": 0.94
+ },
+ "Customizable contraction hierarchies": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "Customizable route planning": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "0-1 BFS": {
+  "score": 1.47,
+  "confidence": 0.7
+ },
+ "AHU algorithm": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "ALT algorithm": {
+  "score": 2.72,
+  "confidence": 0.0
+ },
+ "Anytime Repairing A*": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "Arc flags": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "Binary lifting": {
+  "score": 1.08,
+  "confidence": 0.76
+ },
+ "Clauset-Newman-Moore algorithm": {
+  "score": 0.51,
+  "confidence": 0.75
+ },
+ "Connection Scan Algorithm": {
+  "score": 0.71,
+  "confidence": 0.65
+ },
+ "Cooper-Harvey-Kennedy algorithm": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ "Delta-stepping": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Field D*": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "Fredman-Tarjan algorithm": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "Heavy-light decomposition": {
+  "score": 1.1,
+  "confidence": 0.77
+ },
+ "Hierarchical Pathfinding A*": {
+  "score": 0.75,
+  "confidence": 0.74
+ },
+ "Infomap": {
+  "score": 0.93,
+  "confidence": 0.76
+ },
+ "Iterated register coalescing": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "Karger-Stein algorithm": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "Luby's algorithm": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ "Markov Cluster Algorithm": {
+  "score": 0.87,
+  "confidence": 0.8
+ },
+ "Reach-based routing": {
+  "score": 0.87,
+  "confidence": 0.72
+ },
+ "Shiloach-Vishkin algorithm": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "Walktrap": {
+  "score": 0.73,
+  "confidence": 0.76
+ },
+ "Centroid decomposition": {
+  "score": 1.02,
+  "confidence": 0.78
+ },
+ "Euler tour LCA": {
+  "score": 0.95,
+  "confidence": 0.76
+ },
+ "Fluid Communities": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "Recursive Largest First algorithm": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "Schorr-Waite algorithm": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "SimRank": {
+  "score": 0.75,
+  "confidence": 0.76
+ },
+ "Hub labeling": {
+  "score": 0.77,
+  "confidence": 0.75
+ },
+ "Moore's algorithm": {
+  "score": 1.73,
+  "confidence": 0.42
+ },
+ "VoteRank": {
+  "score": 0.77,
+  "confidence": 0.7
+ },
+ "Chain decomposition": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "Boykov-Kolmogorov": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "Weisfeiler-Lehman graph hash": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "Stoer-Wagner minimum cut": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "VF2++": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "Amnesiac flooding": {
+  "score": 1.26,
+  "confidence": 0.62
+ },
+ "Anytime A*": {
+  "score": 0.77,
+  "confidence": 0.74
+ },
+ "Constrained Shortest Path First": {
+  "score": 0.89,
+  "confidence": 0.68
+ },
+ "Gallager–Humblet–Spira algorithm": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "Lee's algorithm": {
+  "score": 1.15,
+  "confidence": 0.71
+ },
+ "Lifelong Planning A*": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ "Out-of-kilter algorithm": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "Capacity Scaling Minimum Cost Flow": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "Auction algorithm": {
+  "score": 0.84,
+  "confidence": 0.72
+ },
+ "Prüfer coding": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "Boyer-Myrvold planarity test": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "Lengauer-Tarjan dominator algorithm": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "Successive shortest path algorithm": {
+  "score": 0.93,
+  "confidence": 0.73
+ },
+ "Johnson's algorithm for elementary circuits": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Cytron's dominance frontier algorithm": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "D'Esopo-Pape algorithm": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "Diffusing Update Algorithm": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "Direction-optimizing BFS": {
+  "score": 0.46,
+  "confidence": 0.77
+ },
+ "FastSV": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "Goldberg-Rao algorithm": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Hao-Orlin algorithm": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "Havlak's algorithm": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "Highway hierarchies": {
+  "score": 0.54,
+  "confidence": 0.75
+ },
+ "Hopcroft-Wong algorithm": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "King-Rao-Tarjan algorithm": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "LAD": {
+  "score": 1.02,
+  "confidence": 0.5
+ },
+ "Luks's algorithm": {
+  "score": 1.8,
+  "confidence": 0.1
+ },
+ "McGregor's algorithm": {
+  "score": 0.29,
+  "confidence": 0.85
+ },
+ "McSplit": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ "Orlin's algorithm": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "Pettie-Ramachandran algorithm": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "Semi-NCA": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "Speaker-listener Label Propagation Algorithm": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "Thorup's algorithm": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "TurboISO": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "VF3": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "gSpan": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "Farach-Colton–Bender LCA algorithm": {
+  "score": 0.25,
+  "confidence": 0.88
  }
 }

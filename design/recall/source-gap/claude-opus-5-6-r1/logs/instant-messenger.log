@@ -1,0 +1,26 @@
+--- opus call, 30s, exit 0, prompt 8824 chars, stdout 8823 chars
+},
+{"name": "Cryptocat", "aliases": ["Crypto.cat"]},
+{"name": "Olvid", "aliases": []},
+{"name": "SimpleX Chat", "aliases": ["SimpleX"]},
+{"name": "Keybase", "aliases": ["Keybase Chat"]}
+], "sources": [
+{"kind": "wiki", "ref": "Category:Secure communication", "path": "", "why": "groups encrypted communication tools"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Comparison_of_cross-platform_instant_messaging_clients", "path": "", "why": "has security comparison of these apps"}
+]},
+{"kind": "Pre-internet and terminal-era chat programs", "why": "Host-based and LAN messaging tools came with operating systems or time-sharing machines, so no package category or XMPP/IRC list names them.", "answers": [
+{"name": "talk", "aliases": ["Unix talk"]},
+{"name": "ntalk", "aliases": ["new talk"]},
+{"name": "ytalk", "aliases": ["YTalk"]},
+{"name": "write", "aliases": ["Unix write"]},
+{"name": "Talkomatic", "aliases": ["PLATO Talkomatic"]},
+{"name": "TERM-talk", "aliases": ["PLATO term-talk"]},
+{"name": "BITNET Relay", "aliases": ["Bitnet Relay Chat", "Relay"]},
+{"name": "WinPopup", "aliases": ["Win Popup"]}
+], "sources": [
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Instant_messaging", "path": "", "why": "history section names early systems"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Talk_(software)", "path": "", "why": "covers talk and its variants"},
+{"kind": "local", "ref": "refs/foldoc-Dictionary.txt", "path": "", "why": "defines early chat programs"}
+]}
+]}
+stderr: usage: 6627 in, 4195 out

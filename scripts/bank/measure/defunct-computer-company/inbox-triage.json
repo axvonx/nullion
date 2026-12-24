@@ -11,6 +11,18 @@
    "why": "AT&T computer-making company, disestablished 1989."
   }
  ],
+ "AdvanSys": [
+  {
+   "first_why": "AdvanSys made SCSI host adapters; unclear if defunct or absorbed; uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Data Domain (Data Domain was deduplication storage appliance maker, acquired by EMC 2009, brand now Dell EMC Data Domain still sold; listed in defunct hardware category, but the article is about the product line. Borderline; rejecting as a still-sold product brand.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "SCSI host adapter maker, acquired by ConnectCom in 1998, no longer independent."
+  }
+ ],
  "Alchemy Semiconductor": [
   {
    "outcome": "accepted",
@@ -53,6 +65,15 @@
    "why": "Korean sound card maker that ceased operations in the early 2010s."
   }
  ],
+ "Beehive International": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Data Domain (Data Domain was deduplication storage appliance maker, acquired by EMC 2009, brand now Dell EMC Data Domain still sold; listed in defunct hardware category, but the article is about the product line. Borderline; rejecting as a still-sold product brand.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "Beehive International made terminals; company defunct/absorbed."
+  }
+ ],
  "CMS Computers": [
   {
    "first_why": "Obscure; unclear.",
@@ -72,6 +93,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 05:20 UTC",
+   "why": "UK computer maker; cannot confirm whether it still trades"
+  },
+  {
+   "first_why": "Obscure; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Data Domain (Data Domain was deduplication storage appliance maker, acquired by EMC 2009, brand now Dell EMC Data Domain still sold; listed in defunct hardware category, but the article is about the product line. Borderline; rejecting as a still-sold product brand.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:03 UTC",
    "why": "UK computer maker; cannot confirm whether it still trades"
   }
  ],
@@ -115,6 +146,16 @@
    "run": "precision check 10/10",
    "verdict": "accept",
    "when": "2026-12-22 05:20 UTC",
+   "why": "Made floppy/CD-ROM drives and scanners; absorbed by Kodak 2004"
+  },
+  {
+   "first_why": "Camera maker; also made drives; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Data Domain (Data Domain was deduplication storage appliance maker, acquired by EMC 2009, brand now Dell EMC Data Domain still sold; listed in defunct hardware category, but the article is about the product line. Borderline; rejecting as a still-sold product brand.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
    "why": "Made floppy/CD-ROM drives and scanners; absorbed by Kodak 2004"
   }
  ],
@@ -226,6 +267,18 @@
    "why": "Successor firms still trade under the Daewoo name."
   }
  ],
+ "Dansk Data Elektronik": [
+  {
+   "first_why": "German Unix computer maker DDE; status uncertain, little evidence.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Data Domain (Data Domain was deduplication storage appliance maker, acquired by EMC 2009, brand now Dell EMC Data Domain still sold; listed in defunct hardware category, but the article is about the product line. Borderline; rejecting as a still-sold product brand.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "Danish Supermax Unix computer maker, no longer operating as itself."
+  }
+ ],
  "Daqri": [
   {
    "outcome": "left: the precision guard flagged it (Daqri was an AR headset/software company, defunct (assets to Snap), but it is not primarily a computer hardware maker in the category list; Wikipedia lists it generally. Borderline, though it made AR smart helmets (hardware). Evidence is weak for the defunct-hardware category.)",
@@ -243,6 +296,27 @@
    "verdict": "accept",
    "when": "2026-12-22 05:20 UTC",
    "why": "Defunct AR headset hardware maker, shut down 2019; head-mounted displays are peripherals."
+  }
+ ],
+ "Data Domain": [
+  {
+   "outcome": "left: the precision guard flagged it (Data Domain was deduplication storage appliance maker, acquired by EMC 2009, brand now Dell EMC Data Domain still sold; listed in defunct hardware category, but the article is about the product line. Borderline; rejecting as a still-sold product brand.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Data Domain (Data Domain was deduplication storage appliance maker, acquired by EMC 2009, brand now Dell EMC Data Domain still sold; listed in defunct hardware category, but the article is about the product line. Borderline; rejecting as a still-sold product brand.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "Data Domain made storage appliances; acquired by EMC, now defunct as a company."
+  }
+ ],
+ "Data Technology Corporation": [
+  {
+   "first_why": "DTC made disk controllers; defunct status not confirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Data Domain (Data Domain was deduplication storage appliance maker, acquired by EMC 2009, brand now Dell EMC Data Domain still sold; listed in defunct hardware category, but the article is about the product line. Borderline; rejecting as a still-sold product brand.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "DTC, disk controller maker of the MFM era, long defunct."
   }
  ],
  "Davidge Data Systems": [
@@ -265,6 +339,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:20 UTC",
    "why": "Electronic trading firm; hardware role unclear"
+  },
+  {
+   "first_why": "Obscure; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Data Domain (Data Domain was deduplication storage appliance maker, acquired by EMC 2009, brand now Dell EMC Data Domain still sold; listed in defunct hardware category, but the article is about the product line. Borderline; rejecting as a still-sold product brand.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "Electronic trading firm; hardware role unclear"
   }
  ],
  "Dehomag": [
@@ -286,6 +370,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:20 UTC",
    "why": "Denelcor made HEP supercomputer; went defunct 1985."
+  }
+ ],
+ "Didaktik": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Data Domain (Data Domain was deduplication storage appliance maker, acquired by EMC 2009, brand now Dell EMC Data Domain still sold; listed in defunct hardware category, but the article is about the product line. Borderline; rejecting as a still-sold product brand.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "Didaktik Skalica made Czechoslovak Spectrum clones; company ceased."
   }
  ],
  "Edge Tech Corp": [
@@ -326,6 +419,25 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:20 UTC",
    "why": "Soviet brand across many factories; company status unclear"
+  },
+  {
+   "first_why": "Elektronika is a Soviet/Russian brand and electronics firm; existence status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Data Domain (Data Domain was deduplication storage appliance maker, acquired by EMC 2009, brand now Dell EMC Data Domain still sold; listed in defunct hardware category, but the article is about the product line. Borderline; rejecting as a still-sold product brand.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "Soviet brand across many factories; company status unclear"
+  }
+ ],
+ "Elwro": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Data Domain (Data Domain was deduplication storage appliance maker, acquired by EMC 2009, brand now Dell EMC Data Domain still sold; listed in defunct hardware category, but the article is about the product line. Borderline; rejecting as a still-sold product brand.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "Elwro was a Polish computer maker, dissolved after 1990s."
   }
  ],
  "Energy Micro": [
@@ -347,6 +459,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:55 UTC",
    "why": "Telecom wireless module maker, not computer hardware"
+  }
+ ],
+ "Essential Products": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Data Domain (Data Domain was deduplication storage appliance maker, acquired by EMC 2009, brand now Dell EMC Data Domain still sold; listed in defunct hardware category, but the article is about the product line. Borderline; rejecting as a still-sold product brand.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "Essential Products made Essential Phone; defunct; listed in Wikipedia defunct hardware category."
   }
  ],
  "Eurocom Corporation": [
@@ -381,6 +502,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:20 UTC",
    "why": "UK Amiga hardware firm; whether it still trades is unclear from evidence."
+  },
+  {
+   "first_why": "Small UK Amiga hardware firm; current status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Data Domain (Data Domain was deduplication storage appliance maker, acquired by EMC 2009, brand now Dell EMC Data Domain still sold; listed in defunct hardware category, but the article is about the product line. Borderline; rejecting as a still-sold product brand.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "UK Amiga hardware firm; whether it still trades is unclear from evidence."
   }
  ],
  "Facit": [
@@ -402,6 +533,16 @@
    "run": "precision check 10/10",
    "verdict": "accept",
    "when": "2026-12-22 05:20 UTC",
+   "why": "Made calculators, computers and printers; defunct Swedish firm"
+  },
+  {
+   "first_why": "Facit made calculators and computers, but is an industrial conglomerate; status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Data Domain (Data Domain was deduplication storage appliance maker, acquired by EMC 2009, brand now Dell EMC Data Domain still sold; listed in defunct hardware category, but the article is about the product line. Borderline; rejecting as a still-sold product brand.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
    "why": "Made calculators, computers and printers; defunct Swedish firm"
   }
  ],
@@ -437,6 +578,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:20 UTC",
    "why": "Defunct BAE unit; unclear whether it made computer hardware"
+  },
+  {
+   "first_why": "Fairchild Systems unclear what it made.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Data Domain (Data Domain was deduplication storage appliance maker, acquired by EMC 2009, brand now Dell EMC Data Domain still sold; listed in defunct hardware category, but the article is about the product line. Borderline; rejecting as a still-sold product brand.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "Defunct BAE unit; unclear whether it made computer hardware"
   }
  ],
  "Finisar": [
@@ -470,6 +621,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 05:20 UTC",
+   "why": "Lookup is First Class Peripherals; unclear this name refers to it."
+  },
+  {
+   "first_why": "Obscure; evidence points to a namesake.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Data Domain (Data Domain was deduplication storage appliance maker, acquired by EMC 2009, brand now Dell EMC Data Domain still sold; listed in defunct hardware category, but the article is about the product line. Borderline; rejecting as a still-sold product brand.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:03 UTC",
    "why": "Lookup is First Class Peripherals; unclear this name refers to it."
   }
  ],
@@ -513,6 +674,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 05:20 UTC",
+   "why": "Fujitsu subsidiary; whether it still operates is unclear"
+  },
+  {
+   "first_why": "Fujitsu Computer Products of America was a Fujitsu storage subsidiary; likely defunct, unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Data Domain (Data Domain was deduplication storage appliance maker, acquired by EMC 2009, brand now Dell EMC Data Domain still sold; listed in defunct hardware category, but the article is about the product line. Borderline; rejecting as a still-sold product brand.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:03 UTC",
    "why": "Fujitsu subsidiary; whether it still operates is unclear"
   }
  ],
@@ -611,6 +782,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:20 UTC",
    "why": "Unclear which Hyundai entity is meant or whether it exists."
+  },
+  {
+   "first_why": "Unclear entity.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Data Domain (Data Domain was deduplication storage appliance maker, acquired by EMC 2009, brand now Dell EMC Data Domain still sold; listed in defunct hardware category, but the article is about the product line. Borderline; rejecting as a still-sold product brand.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "Unclear which Hyundai entity is meant or whether it exists."
   }
  ],
  "Information Control Systems": [
@@ -642,6 +823,25 @@
    "verdict": "accept",
    "when": "2026-12-22 05:20 UTC",
    "why": "Chip maker absorbed by Renesas 2017"
+  },
+  {
+   "first_why": "Intersil made semiconductors; acquired by Renesas, and the brand is retired.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Data Domain (Data Domain was deduplication storage appliance maker, acquired by EMC 2009, brand now Dell EMC Data Domain still sold; listed in defunct hardware category, but the article is about the product line. Borderline; rejecting as a still-sold product brand.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "Chip maker absorbed by Renesas 2017"
+  }
+ ],
+ "LEO Computers": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Data Domain (Data Domain was deduplication storage appliance maker, acquired by EMC 2009, brand now Dell EMC Data Domain still sold; listed in defunct hardware category, but the article is about the product line. Borderline; rejecting as a still-sold product brand.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "LEO Computers built early British mainframes; merged into English Electric."
   }
  ],
  "Lear Siegler": [
@@ -663,6 +863,16 @@
    "run": "precision check 10/10",
    "verdict": "accept",
    "when": "2026-12-22 05:20 UTC",
+   "why": "Made ADM terminals; conglomerate broken up"
+  },
+  {
+   "first_why": "Lear Siegler is a conglomerate that made ADM terminals; mostly not a computer company.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Data Domain (Data Domain was deduplication storage appliance maker, acquired by EMC 2009, brand now Dell EMC Data Domain still sold; listed in defunct hardware category, but the article is about the product line. Borderline; rejecting as a still-sold product brand.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
    "why": "Made ADM terminals; conglomerate broken up"
   }
  ],
@@ -715,6 +925,18 @@
    "verdict": "accept",
    "when": "2026-12-22 05:20 UTC",
    "why": "Micron Electronics PC maker, merged into Interland 2002; name gone."
+  }
+ ],
+ "Momenta": [
+  {
+   "first_why": "Momenta made pen computers; defunct, but mostly known; uncertain fit.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Data Domain (Data Domain was deduplication storage appliance maker, acquired by EMC 2009, brand now Dell EMC Data Domain still sold; listed in defunct hardware category, but the article is about the product line. Borderline; rejecting as a still-sold product brand.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "Momenta Corporation pen computer maker folded around 1992; Wikipedia hit is a namesake."
   }
  ],
  "Monroe Systems for Business": [
@@ -807,6 +1029,18 @@
    "why": "Defunct maker of the Noval 760 computer."
   }
  ],
+ "Nuvia": [
+  {
+   "first_why": "Nuvia was a CPU startup acquired by Qualcomm; hardware fit plausible.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Data Domain (Data Domain was deduplication storage appliance maker, acquired by EMC 2009, brand now Dell EMC Data Domain still sold; listed in defunct hardware category, but the article is about the product line. Borderline; rejecting as a still-sold product brand.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "CPU design startup absorbed by Qualcomm in 2021."
+  }
+ ],
  "Octagon Systems": [
   {
    "outcome": "accepted",
@@ -893,6 +1127,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:20 UTC",
    "why": "Dutch graphics card maker; unclear whether it still trades."
+  },
+  {
+   "first_why": "Point of View is a graphics card maker; it may still trade.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Data Domain (Data Domain was deduplication storage appliance maker, acquired by EMC 2009, brand now Dell EMC Data Domain still sold; listed in defunct hardware category, but the article is about the product line. Borderline; rejecting as a still-sold product brand.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "Dutch graphics card maker; unclear whether it still trades."
   }
  ],
  "PrimeSense": [
@@ -926,6 +1170,16 @@
    "run": "precision check 10/10",
    "verdict": "accept",
    "when": "2026-12-22 05:20 UTC",
+   "why": "Absorbed by Turtle Beach; brand retired in 2024."
+  },
+  {
+   "first_why": "Absorbed by Turtle Beach; brand status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Data Domain (Data Domain was deduplication storage appliance maker, acquired by EMC 2009, brand now Dell EMC Data Domain still sold; listed in defunct hardware category, but the article is about the product line. Borderline; rejecting as a still-sold product brand.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
    "why": "Absorbed by Turtle Beach; brand retired in 2024."
   }
  ],
@@ -961,6 +1215,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:20 UTC",
    "why": "Obscure French Thomson-related firm; status and nature unclear."
+  },
+  {
+   "first_why": "Obscure Thomson-related entity.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Data Domain (Data Domain was deduplication storage appliance maker, acquired by EMC 2009, brand now Dell EMC Data Domain still sold; listed in defunct hardware category, but the article is about the product line. Borderline; rejecting as a still-sold product brand.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "Obscure French Thomson-related firm; status and nature unclear."
   }
  ],
  "SOHOware Incorporated": [
@@ -982,6 +1246,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 05:20 UTC",
+   "why": "Networking products maker; defunct status and hardware role unclear."
+  },
+  {
+   "first_why": "SOHOware made network adapters, a networking firm; details unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Data Domain (Data Domain was deduplication storage appliance maker, acquired by EMC 2009, brand now Dell EMC Data Domain still sold; listed in defunct hardware category, but the article is about the product line. Borderline; rejecting as a still-sold product brand.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:03 UTC",
    "why": "Networking products maker; defunct status and hardware role unclear."
   }
  ],
@@ -1005,6 +1279,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:20 UTC",
    "why": "XML appliance vendor, but Wikipedia classes it as a software company."
+  },
+  {
+   "first_why": "Sarvega made XML appliances, acquired by Intel; borderline hardware.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Data Domain (Data Domain was deduplication storage appliance maker, acquired by EMC 2009, brand now Dell EMC Data Domain still sold; listed in defunct hardware category, but the article is about the product line. Borderline; rejecting as a still-sold product brand.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "XML appliance vendor, but Wikipedia classes it as a software company."
   }
  ],
  "Schneider Rundfunkwerke": [
@@ -1026,6 +1310,16 @@
    "run": "precision check 10/10",
    "verdict": "accept",
    "when": "2026-12-22 05:20 UTC",
+   "why": "Sold Schneider CPC and PC computers; absorbed by TCL in 2002."
+  },
+  {
+   "first_why": "Schneider Rundfunkwerke made audio gear and Amstrad-style PCs; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Data Domain (Data Domain was deduplication storage appliance maker, acquired by EMC 2009, brand now Dell EMC Data Domain still sold; listed in defunct hardware category, but the article is about the product line. Borderline; rejecting as a still-sold product brand.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
    "why": "Sold Schneider CPC and PC computers; absorbed by TCL in 2002."
   }
  ],
@@ -1086,6 +1380,15 @@
    "why": "Indian hardware company, still trading."
   }
  ],
+ "Soft Machines": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Data Domain (Data Domain was deduplication storage appliance maker, acquired by EMC 2009, brand now Dell EMC Data Domain still sold; listed in defunct hardware category, but the article is about the product line. Borderline; rejecting as a still-sold product brand.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "Soft Machines was a CPU startup acquired by Intel; no longer exists."
+  }
+ ],
  "Solectron": [
   {
    "first_why": "Electronics contract manufacturer, acquired by Flextronics; in defunct computer hardware category but not clearly a hardware maker",
@@ -1138,6 +1441,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 05:20 UTC",
+   "why": "Tablet maker; no evidence it has closed."
+  },
+  {
+   "first_why": "Status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Data Domain (Data Domain was deduplication storage appliance maker, acquired by EMC 2009, brand now Dell EMC Data Domain still sold; listed in defunct hardware category, but the article is about the product line. Borderline; rejecting as a still-sold product brand.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:03 UTC",
    "why": "Tablet maker; no evidence it has closed."
   }
  ],
@@ -1193,6 +1506,18 @@
    "verdict": "accept",
    "when": "2026-12-18 01:55 UTC",
    "why": "Taiwanese notebook maker, absorbed into Getac; no longer independent"
+  }
+ ],
+ "UltraStor": [
+  {
+   "first_why": "UltraStor made disk controllers; defunct status not confirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Data Domain (Data Domain was deduplication storage appliance maker, acquired by EMC 2009, brand now Dell EMC Data Domain still sold; listed in defunct hardware category, but the article is about the product line. Borderline; rejecting as a still-sold product brand.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "Disk and SCSI controller maker that went out of business in the 1990s."
   }
  ],
  "Umax": [
@@ -1295,6 +1620,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:55 UTC",
    "why": "Still exists as an LG subsidiary under its own name."
+  }
+ ],
+ "Zuse KG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Data Domain (Data Domain was deduplication storage appliance maker, acquired by EMC 2009, brand now Dell EMC Data Domain still sold; listed in defunct hardware category, but the article is about the product line. Borderline; rejecting as a still-sold product brand.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:03 UTC",
+   "why": "Zuse KG built early computers; absorbed by Siemens/Henschel."
   }
  ]
 }

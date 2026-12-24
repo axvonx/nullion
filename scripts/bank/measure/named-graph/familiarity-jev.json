@@ -1498,5 +1498,2153 @@
  "ancestral graph": {
   "score": 1.06,
   "confidence": 0.64
+ },
+ "Optimal binary search tree": {
+  "score": 1.49,
+  "confidence": 0.55
+ },
+ "R-tree": {
+  "score": 2.09,
+  "confidence": 0.41
+ },
+ "Random binary tree": {
+  "score": 2.35,
+  "confidence": 0.38
+ },
+ "Spatial network": {
+  "score": 1.21,
+  "confidence": 0.62
+ },
+ "Weight-balanced tree": {
+  "score": 1.71,
+  "confidence": 0.52
+ },
+ "Zero-suppressed decision diagram": {
+  "score": 0.88,
+  "confidence": 0.76
+ },
+ "line digraph": {
+  "score": 1.02,
+  "confidence": 0.68
+ },
+ "transitive closure graph": {
+  "score": 2.03,
+  "confidence": 0.43
+ },
+ "transitive tournament": {
+  "score": 0.98,
+  "confidence": 0.74
+ },
+ "Cayley digraph": {
+  "score": 1.17,
+  "confidence": 0.72
+ },
+ "dragonfly topology": {
+  "score": 1.42,
+  "confidence": 0.6
+ },
+ "omega network": {
+  "score": 1.85,
+  "confidence": 0.48
+ },
+ "crossbar network": {
+  "score": 2.42,
+  "confidence": 0.56
+ },
+ "C24 fullerene": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "C70 fullerene": {
+  "score": 0.69,
+  "confidence": 0.68
+ },
+ "Alkane graph": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ "Bicubic graph": {
+  "score": 0.76,
+  "confidence": 0.63
+ },
+ "Bishop graph": {
+  "score": 0.85,
+  "confidence": 0.73
+ },
+ "Goldberg graph": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ "Hadamard graph": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "Harary graph": {
+  "score": 1.23,
+  "confidence": 0.69
+ },
+ "Icosidodecahedral graph": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "Keller graphs": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "Knödel graphs": {
+  "score": 0.57,
+  "confidence": 0.74
+ },
+ "Laman graphs": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "Simplex graph": {
+  "score": 0.73,
+  "confidence": 0.66
+ },
+ "Spider graph": {
+  "score": 0.94,
+  "confidence": 0.74
+ },
+ "Sun graph": {
+  "score": 0.78,
+  "confidence": 0.72
+ },
+ "Tetrahedral graph": {
+  "score": 1.17,
+  "confidence": 0.76
+ },
+ "Truncated cubical graph": {
+  "score": 0.92,
+  "confidence": 0.74
+ },
+ "Complete multipartite graph": {
+  "score": 1.88,
+  "confidence": 0.64
+ },
+ "Bridgeless Graph": {
+  "score": 1.34,
+  "confidence": 0.64
+ },
+ "Dutch Windmill Graph": {
+  "score": 0.5,
+  "confidence": 0.75
+ },
+ "Generalized Petersen Graphs": {
+  "score": 1.04,
+  "confidence": 0.75
+ },
+ "Hamiltonian graphs": {
+  "score": 2.83,
+  "confidence": 0.48
+ },
+ "Hexagonal grid graphs": {
+  "score": 1.9,
+  "confidence": 0.66
+ },
+ "Irregular Graphs": {
+  "score": 0.8,
+  "confidence": 0.6
+ },
+ "Path complement graph": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Perfect matching graph": {
+  "score": 1.2,
+  "confidence": 0.64
+ },
+ "Projective planar graph": {
+  "score": 1.06,
+  "confidence": 0.74
+ },
+ "Pseudotree Graphs": {
+  "score": 0.89,
+  "confidence": 0.78
+ },
+ "Self-Complementary Graphs": {
+  "score": 1.4,
+  "confidence": 0.71
+ },
+ "Torus Grid Graph": {
+  "score": 1.45,
+  "confidence": 0.65
+ },
+ "Traceable Graph": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "Transposition Graph": {
+  "score": 1.36,
+  "confidence": 0.6
+ },
+ "Trapezohedral Graph": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "Triangular Graph": {
+  "score": 1.16,
+  "confidence": 0.62
+ },
+ "Triangular Grid Graph": {
+  "score": 1.38,
+  "confidence": 0.7
+ },
+ "Triangular Lattice": {
+  "score": 1.83,
+  "confidence": 0.68
+ },
+ "2-Regular Graph": {
+  "score": 1.72,
+  "confidence": 0.56
+ },
+ "complete binary tree": {
+  "score": 4.48,
+  "confidence": 0.52
+ },
+ "Ladder graphs": {
+  "score": 1.39,
+  "confidence": 0.72
+ },
+ "Octahedron graph": {
+  "score": 1.51,
+  "confidence": 0.67
+ },
+ "Binomial tree": {
+  "score": 2.29,
+  "confidence": 0.64
+ },
+ "Disconnected Graph": {
+  "score": 3.04,
+  "confidence": 0.29
+ },
+ "Geometric Graphs": {
+  "score": 1.59,
+  "confidence": 0.62
+ },
+ "Möbius ladder graph": {
+  "score": 1.03,
+  "confidence": 0.78
+ },
+ "Nonplanar graphs": {
+  "score": 2.15,
+  "confidence": 0.51
+ },
+ "Square lattice": {
+  "score": 2.77,
+  "confidence": 0.52
+ },
+ "Scene graph": {
+  "score": 2.8,
+  "confidence": 0.53
+ },
+ "Binary heap": {
+  "score": 3.45,
+  "confidence": 0.12
+ },
+ "Decision tree": {
+  "score": 3.83,
+  "confidence": 0.2
+ },
+ "Octree": {
+  "score": 2.13,
+  "confidence": 0.32
+ },
+ "Parse tree": {
+  "score": 3.03,
+  "confidence": 0.24
+ },
+ "Phylogenetic tree": {
+  "score": 1.87,
+  "confidence": 0.5
+ },
+ "Search tree": {
+  "score": 3.31,
+  "confidence": 0.1
+ },
+ "Self-balancing binary search tree": {
+  "score": 2.59,
+  "confidence": 0.08
+ },
+ "Ternary tree": {
+  "score": 3.84,
+  "confidence": 0.3
+ },
+ "Triangle mesh": {
+  "score": 2.0,
+  "confidence": 0.56
+ },
+ "Kronecker product graph": {
+  "score": 0.88,
+  "confidence": 0.76
+ },
+ "Cubical graph": {
+  "score": 2.11,
+  "confidence": 0.62
+ },
+ "King's graphs": {
+  "score": 1.06,
+  "confidence": 0.73
+ },
+ "Knight's graphs": {
+  "score": 2.31,
+  "confidence": 0.6
+ },
+ "Lollipop graphs": {
+  "score": 0.98,
+  "confidence": 0.74
+ },
+ "Platonic graph": {
+  "score": 1.32,
+  "confidence": 0.64
+ },
+ "Unicyclic Graphs": {
+  "score": 1.67,
+  "confidence": 0.64
+ },
+ "Unit-Distance Graphs": {
+  "score": 1.1,
+  "confidence": 0.75
+ },
+ "Vertex-Transitive Graphs": {
+  "score": 1.42,
+  "confidence": 0.69
+ },
+ "bipartite hypergraph": {
+  "score": 1.02,
+  "confidence": 0.7
+ },
+ "causal graph": {
+  "score": 1.98,
+  "confidence": 0.64
+ },
+ "H-tree": {
+  "score": 1.84,
+  "confidence": 0.54
+ },
+ "Temporal network": {
+  "score": 1.22,
+  "confidence": 0.7
+ },
+ "balanced tree": {
+  "score": 3.88,
+  "confidence": 0.24
+ },
+ "Nonhamiltonian graphs": {
+  "score": 1.23,
+  "confidence": 0.65
+ },
+ "Bayesian network": {
+  "score": 2.72,
+  "confidence": 0.59
+ },
+ "Delaunay triangulation": {
+  "score": 1.9,
+  "confidence": 0.66
+ },
+ "Fenwick tree": {
+  "score": 2.44,
+  "confidence": 0.43
+ },
+ "Leaf-spine": {
+  "score": 2.54,
+  "confidence": 0.65
+ },
+ "Markov random field": {
+  "score": 1.71,
+  "confidence": 0.6
+ },
+ "Semantic network": {
+  "score": 2.45,
+  "confidence": 0.54
+ },
+ "Splay tree": {
+  "score": 2.52,
+  "confidence": 0.46
+ },
+ "Binary decision diagram": {
+  "score": 2.04,
+  "confidence": 0.62
+ },
+ "Data-flow graph": {
+  "score": 2.98,
+  "confidence": 0.66
+ },
+ "Interference graph": {
+  "score": 2.33,
+  "confidence": 0.55
+ },
+ "Quadtree": {
+  "score": 2.98,
+  "confidence": 0.5
+ },
+ "Segment tree": {
+  "score": 3.36,
+  "confidence": 0.12
+ },
+ "Suffix tree": {
+  "score": 2.09,
+  "confidence": 0.62
+ },
+ "d-ary heap": {
+  "score": 2.34,
+  "confidence": 0.44
+ },
+ "Enfilade": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "Graphical model": {
+  "score": 1.78,
+  "confidence": 0.54
+ },
+ "hexagonal lattice graph": {
+  "score": 1.74,
+  "confidence": 0.6
+ },
+ "house graph": {
+  "score": 1.28,
+  "confidence": 0.68
+ },
+ "polyhedral graph": {
+  "score": 1.32,
+  "confidence": 0.71
+ },
+ "Powerlaw cluster graph": {
+  "score": 1.1,
+  "confidence": 0.67
+ },
+ "k-out graph": {
+  "score": 1.04,
+  "confidence": 0.67
+ },
+ "Relaxed caveman graph": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "Ring of cliques": {
+  "score": 1.1,
+  "confidence": 0.62
+ },
+ "Soft random geometric graph": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "Thresholded random geometric graph": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "Triangular lattice graph": {
+  "score": 1.23,
+  "confidence": 0.74
+ },
+ "Trivial graph": {
+  "score": 1.53,
+  "confidence": 0.5
+ },
+ "Uniform random intersection graph": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ "Visibility graph": {
+  "score": 1.79,
+  "confidence": 0.56
+ },
+ "Waxman graph": {
+  "score": 1.54,
+  "confidence": 0.56
+ },
+ "1-Tree": {
+  "score": 1.35,
+  "confidence": 0.58
+ },
+ "120-cell graph": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "2-Tree": {
+  "score": 1.35,
+  "confidence": 0.58
+ },
+ "3-Tree": {
+  "score": 1.45,
+  "confidence": 0.58
+ },
+ "4-Tree": {
+  "score": 1.06,
+  "confidence": 0.47
+ },
+ "Alternating Group Cayley Graph": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "Alternating Group Graph": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "Antipodal Graph": {
+  "score": 0.86,
+  "confidence": 0.73
+ },
+ "Banana Tree Graph": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "Caterpillar Graph": {
+  "score": 0.97,
+  "confidence": 0.75
+ },
+ "Centipede Graph": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Chordless Graphs": {
+  "score": 1.06,
+  "confidence": 0.7
+ },
+ "Cocktail Party Graph": {
+  "score": 1.12,
+  "confidence": 0.72
+ },
+ "Complete Tree Graph": {
+  "score": 2.31,
+  "confidence": 0.22
+ },
+ "Complete Tripartite Graph": {
+  "score": 1.33,
+  "confidence": 0.7
+ },
+ "Cyclic Group Graph": {
+  "score": 1.08,
+  "confidence": 0.62
+ },
+ "Dihedral Group Graph": {
+  "score": 0.82,
+  "confidence": 0.72
+ },
+ "Dipyramid Graph": {
+  "score": 1.0,
+  "confidence": 0.77
+ },
+ "Duplication-Divergence Model": {
+  "score": 1.37,
+  "confidence": 0.6
+ },
+ "Firecracker Graph": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "Grassmann graphs": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "Half-arc-transitive graphs": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "Halved cube graphs": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "Hamilton-connected graphs": {
+  "score": 0.95,
+  "confidence": 0.74
+ },
+ "Honeycomb Toroidal Graphs": {
+  "score": 0.76,
+  "confidence": 0.71
+ },
+ "Hypohamiltonian Graphs": {
+  "score": 0.47,
+  "confidence": 0.77
+ },
+ "Incidence Graphs": {
+  "score": 1.38,
+  "confidence": 0.67
+ },
+ "Kuratowski Graphs": {
+  "score": 1.46,
+  "confidence": 0.64
+ },
+ "Matchstick Graphs": {
+  "score": 0.69,
+  "confidence": 0.72
+ },
+ "Middle layer graph": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "Outer-Cylindrical Graphs": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "Perfect Group Graphs": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "Perfectly Hamiltonian Graphs": {
+  "score": 0.51,
+  "confidence": 0.75
+ },
+ "Permutation star graph": {
+  "score": 0.95,
+  "confidence": 0.66
+ },
+ "Petersen Colorable Graphs": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "Pineapple Graphs": {
+  "score": 0.34,
+  "confidence": 0.83
+ },
+ "Leaper graphs": {
+  "score": 0.84,
+  "confidence": 0.59
+ },
+ "Lobster graphs": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "Map graphs": {
+  "score": 1.07,
+  "confidence": 0.7
+ },
+ "Necklace graph": {
+  "score": 0.85,
+  "confidence": 0.72
+ },
+ "Pan graph": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "Polyhex graph": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "Quintic graph": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ "Rhombicosidodecahedral graph": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "Rhombicuboctahedral graph": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "Septic graph": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "Sextic graph": {
+  "score": 0.81,
+  "confidence": 0.69
+ },
+ "Snub cube graph": {
+  "score": 0.82,
+  "confidence": 0.76
+ },
+ "Snub dodecahedron graph": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "Sunlet graph": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "Taylor graph": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "Theta graph": {
+  "score": 1.2,
+  "confidence": 0.75
+ },
+ "Truncated cuboctahedral graph": {
+  "score": 0.46,
+  "confidence": 0.77
+ },
+ "Truncated dodecahedral graph": {
+  "score": 0.68,
+  "confidence": 0.72
+ },
+ "Truncated icosidodecahedral graph": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "Truncated octahedral graph": {
+  "score": 0.82,
+  "confidence": 0.71
+ },
+ "Truncated tetrahedral graph": {
+  "score": 0.71,
+  "confidence": 0.73
+ },
+ "Tutte fragment": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "Weak snark": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "Wreath graph": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "Circular ladder graph": {
+  "score": 0.96,
+  "confidence": 0.74
+ },
+ "Ptolemaic Graphs": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Schrijver Graphs": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "Self-Dual Graphs": {
+  "score": 1.04,
+  "confidence": 0.73
+ },
+ "Semisymmetric Graphs": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "Sierpiński Carpet Graphs": {
+  "score": 0.82,
+  "confidence": 0.72
+ },
+ "Sierpiński Gasket Graphs": {
+  "score": 0.96,
+  "confidence": 0.76
+ },
+ "Strongly perfect graph": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "K4-free graph": {
+  "score": 0.69,
+  "confidence": 0.72
+ },
+ "Topological graph": {
+  "score": 1.73,
+  "confidence": 0.52
+ },
+ "Transmission-Regular Graph": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "Triangular Honeycomb Bishop Graph": {
+  "score": 0.21,
+  "confidence": 0.92
+ },
+ "Triangular Honeycomb King Graph": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Triangular Honeycomb Queen Graph": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "Triangular Honeycomb Rook Graph": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "Triangular Snake Graph": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "Truncated Square Tiling Graph": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "Ungraceful Graphs": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "Uniform Skeleton Graphs": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "Uniquely Colorable Graphs": {
+  "score": 0.8,
+  "confidence": 0.6
+ },
+ "Uniquely Embeddable Graphs": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "Uniquely Hamiltonian Graphs": {
+  "score": 0.91,
+  "confidence": 0.72
+ },
+ "Untraceable Graphs": {
+  "score": 0.61,
+  "confidence": 0.68
+ },
+ "Weakly Perfect Graphs": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "Well-Covered Graphs": {
+  "score": 0.82,
+  "confidence": 0.73
+ },
+ "Wheel Complement Graphs": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "AA tree": {
+  "score": 0.95,
+  "confidence": 0.72
+ },
+ "Abstract semantic graph": {
+  "score": 1.11,
+  "confidence": 0.46
+ },
+ "Adaptive k-d tree": {
+  "score": 0.97,
+  "confidence": 0.53
+ },
+ "Algebraic decision diagram": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ "AND–OR tree": {
+  "score": 1.71,
+  "confidence": 0.58
+ },
+ "Ball tree": {
+  "score": 1.53,
+  "confidence": 0.53
+ },
+ "Binomial heap": {
+  "score": 1.72,
+  "confidence": 0.49
+ },
+ "Cardinal tree": {
+  "score": 0.91,
+  "confidence": 0.57
+ },
+ "Causal map": {
+  "score": 1.82,
+  "confidence": 0.5
+ },
+ "Constrained Delaunay triangulation": {
+  "score": 0.9,
+  "confidence": 0.75
+ },
+ "Cover tree": {
+  "score": 1.04,
+  "confidence": 0.66
+ },
+ "Decision stump": {
+  "score": 1.54,
+  "confidence": 0.49
+ },
+ "Dendrogram": {
+  "score": 2.23,
+  "confidence": 0.57
+ },
+ "Dependency network": {
+  "score": 2.26,
+  "confidence": 0.41
+ },
+ "Deterministic acyclic finite state automaton": {
+  "score": 1.25,
+  "confidence": 0.68
+ },
+ "Dynamic Bayesian network": {
+  "score": 1.24,
+  "confidence": 0.71
+ },
+ "Exponential tree": {
+  "score": 1.81,
+  "confidence": 0.46
+ },
+ "Fast-and-frugal tree": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "Finger search tree": {
+  "score": 0.87,
+  "confidence": 0.57
+ },
+ "Finger tree": {
+  "score": 1.17,
+  "confidence": 0.64
+ },
+ "Fusion tree": {
+  "score": 0.88,
+  "confidence": 0.58
+ },
+ "GADDAG": {
+  "score": 0.94,
+  "confidence": 0.53
+ },
+ "Generalized suffix tree": {
+  "score": 1.17,
+  "confidence": 0.65
+ },
+ "Hash trie": {
+  "score": 1.13,
+  "confidence": 0.63
+ },
+ "Hilbert R-tree": {
+  "score": 1.0,
+  "confidence": 0.52
+ },
+ "BK-tree": {
+  "score": 1.17,
+  "confidence": 0.7
+ },
+ "Banyan network": {
+  "score": 1.93,
+  "confidence": 0.48
+ },
+ "C. elegans connectome": {
+  "score": 1.04,
+  "confidence": 0.75
+ },
+ "Cartesian tree": {
+  "score": 1.48,
+  "confidence": 0.7
+ },
+ "CiteSeer": {
+  "score": 1.21,
+  "confidence": 0.57
+ },
+ "Conceptual graph": {
+  "score": 1.56,
+  "confidence": 0.6
+ },
+ "Cora": {
+  "score": 2.11,
+  "confidence": 0.35
+ },
+ "DCell": {
+  "score": 1.17,
+  "confidence": 0.58
+ },
+ "Dolphin social network": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "Enron email network": {
+  "score": 2.22,
+  "confidence": 0.59
+ },
+ "Erdős collaboration graph": {
+  "score": 2.02,
+  "confidence": 0.45
+ },
+ "Euclidean minimum spanning tree": {
+  "score": 1.41,
+  "confidence": 0.64
+ },
+ "Hierarchical navigable small world": {
+  "score": 1.51,
+  "confidence": 0.57
+ },
+ "Hollywood graph": {
+  "score": 1.81,
+  "confidence": 0.09
+ },
+ "HyperX": {
+  "score": 1.56,
+  "confidence": 0.21
+ },
+ "Influence diagram": {
+  "score": 1.51,
+  "confidence": 0.64
+ },
+ "LiveJournal social network": {
+  "score": 0.94,
+  "confidence": 0.54
+ },
+ "Precedence graph": {
+  "score": 2.61,
+  "confidence": 0.62
+ },
+ "PubMed citation network": {
+  "score": 1.42,
+  "confidence": 0.63
+ },
+ "R-MAT": {
+  "score": 1.71,
+  "confidence": 0.56
+ },
+ "Scapegoat tree": {
+  "score": 1.3,
+  "confidence": 0.7
+ },
+ "Van Emde Boas tree": {
+  "score": 1.32,
+  "confidence": 0.53
+ },
+ "k-d tree": {
+  "score": 2.68,
+  "confidence": 0.44
+ },
+ "Points-to graph": {
+  "score": 1.87,
+  "confidence": 0.4
+ },
+ "Sea of nodes": {
+  "score": 1.88,
+  "confidence": 0.37
+ },
+ "Imperfect Graphs": {
+  "score": 0.88,
+  "confidence": 0.56
+ },
+ "1-planar graph": {
+  "score": 0.93,
+  "confidence": 0.76
+ },
+ "β-skeleton": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "biclique-free graph": {
+  "score": 0.72,
+  "confidence": 0.72
+ },
+ "clique graph": {
+  "score": 1.59,
+  "confidence": 0.57
+ },
+ "covering graph": {
+  "score": 0.8,
+  "confidence": 0.61
+ },
+ "Gabriel graph": {
+  "score": 0.96,
+  "confidence": 0.68
+ },
+ "geometric spanner": {
+  "score": 1.14,
+  "confidence": 0.7
+ },
+ "Homogeneous tree": {
+  "score": 1.5,
+  "confidence": 0.54
+ },
+ "k-outerplanar graph": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "Levi graph": {
+  "score": 0.89,
+  "confidence": 0.74
+ },
+ "Moral graph": {
+  "score": 1.07,
+  "confidence": 0.46
+ },
+ "Nearest neighbor graph": {
+  "score": 1.71,
+  "confidence": 0.58
+ },
+ "Recursive tree": {
+  "score": 2.23,
+  "confidence": 0.28
+ },
+ "Relative neighborhood graph": {
+  "score": 1.08,
+  "confidence": 0.73
+ },
+ "Shortest-path tree": {
+  "score": 2.15,
+  "confidence": 0.37
+ },
+ "Smith graph": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "Uniquely colorable graph": {
+  "score": 0.88,
+  "confidence": 0.55
+ },
+ "Unit distance graph": {
+  "score": 1.15,
+  "confidence": 0.74
+ },
+ "Fully Reconstructible C1 Graphs": {
+  "score": 0.18,
+  "confidence": 0.9
+ },
+ "Fully Reconstructible C2 Graphs": {
+  "score": 0.19,
+  "confidence": 0.9
+ },
+ "Fully Reconstructible C3 Graphs": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "Non-Cayley graphs": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "Not Determined by Spectrum Graphs": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "American college football network": {
+  "score": 1.55,
+  "confidence": 0.26
+ },
+ "Implicit k-d tree": {
+  "score": 1.05,
+  "confidence": 0.49
+ },
+ "Ingredient flavor network": {
+  "score": 0.51,
+  "confidence": 0.78
+ },
+ "K-D-B tree": {
+  "score": 2.01,
+  "confidence": 0.0
+ },
+ "Left-child right-sibling binary tree": {
+  "score": 2.0,
+  "confidence": 0.6
+ },
+ "Left-leaning red–black tree": {
+  "score": 1.83,
+  "confidence": 0.52
+ },
+ "Leftist tree": {
+  "score": 1.83,
+  "confidence": 0.53
+ },
+ "Link/cut tree": {
+  "score": 1.43,
+  "confidence": 0.65
+ },
+ "Min-max heap": {
+  "score": 1.2,
+  "confidence": 0.65
+ },
+ "Ordinal tree": {
+  "score": 0.61,
+  "confidence": 0.71
+ },
+ "PQ tree": {
+  "score": 0.77,
+  "confidence": 0.72
+ },
+ "Palindrome tree": {
+  "score": 0.8,
+  "confidence": 0.78
+ },
+ "Periodic graph": {
+  "score": 0.87,
+  "confidence": 0.7
+ },
+ "Planar straight-line graph": {
+  "score": 1.1,
+  "confidence": 0.74
+ },
+ "Pollination network": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "Priority search tree": {
+  "score": 1.03,
+  "confidence": 0.7
+ },
+ "R*-tree": {
+  "score": 1.99,
+  "confidence": 0.41
+ },
+ "R+ tree": {
+  "score": 1.83,
+  "confidence": 0.41
+ },
+ "Range tree": {
+  "score": 1.51,
+  "confidence": 0.58
+ },
+ "Rectilinear minimum spanning tree": {
+  "score": 0.82,
+  "confidence": 0.57
+ },
+ "Relational dependency network": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "Rose tree": {
+  "score": 1.48,
+  "confidence": 0.62
+ },
+ "Simplex tree": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "Skip graph": {
+  "score": 1.6,
+  "confidence": 0.57
+ },
+ "Stern–Brocot tree": {
+  "score": 1.18,
+  "confidence": 0.74
+ },
+ "T-tree": {
+  "score": 1.63,
+  "confidence": 0.43
+ },
+ "Tango tree": {
+  "score": 0.86,
+  "confidence": 0.6
+ },
+ "Term graph": {
+  "score": 1.01,
+  "confidence": 0.64
+ },
+ "Threaded binary tree": {
+  "score": 1.8,
+  "confidence": 0.5
+ },
+ "Treap": {
+  "score": 1.85,
+  "confidence": 0.51
+ },
+ "Triangulated irregular network": {
+  "score": 1.26,
+  "confidence": 0.7
+ },
+ "UB-tree": {
+  "score": 0.67,
+  "confidence": 0.69
+ },
+ "Wavelet tree": {
+  "score": 1.0,
+  "confidence": 0.68
+ },
+ "X-fast trie": {
+  "score": 0.91,
+  "confidence": 0.67
+ },
+ "maximum-entropy random graph model": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "Les Misérables co-appearance network": {
+  "score": 1.91,
+  "confidence": 0.5
+ },
+ "lobster graph": {
+  "score": 0.34,
+  "confidence": 0.85
+ },
+ "Kleinberg small-world graph": {
+  "score": 1.79,
+  "confidence": 0.54
+ },
+ "Chung–Lu model": {
+  "score": 1.22,
+  "confidence": 0.69
+ },
+ "Holme–Kim graph": {
+  "score": 0.96,
+  "confidence": 0.66
+ },
+ "Slim Fly": {
+  "score": 0.8,
+  "confidence": 0.61
+ },
+ "Jellyfish topology": {
+  "score": 1.43,
+  "confidence": 0.53
+ },
+ "BCube": {
+  "score": 1.65,
+  "confidence": 0.52
+ },
+ "strong product of graphs": {
+  "score": 0.46,
+  "confidence": 0.77
+ },
+ "lexicographic product of graphs": {
+  "score": 0.71,
+  "confidence": 0.72
+ },
+ "subdivision graph": {
+  "score": 0.91,
+  "confidence": 0.72
+ },
+ "Coates graph": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "contact graph": {
+  "score": 1.15,
+  "confidence": 0.76
+ },
+ "bound graph": {
+  "score": 0.58,
+  "confidence": 0.7
+ },
+ "Beineke graphs": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "Biplanar graph": {
+  "score": 0.83,
+  "confidence": 0.73
+ },
+ "Bouwer graph": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "Bridged graph": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "Bruhat graph": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "Caveman graph": {
+  "score": 0.82,
+  "confidence": 0.62
+ },
+ "Coprime graph": {
+  "score": 0.7,
+  "confidence": 0.73
+ },
+ "Cuboctahedral graph": {
+  "score": 0.84,
+  "confidence": 0.74
+ },
+ "Domination perfect graph": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "Doob graph": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "Fritsch graph": {
+  "score": 0.3,
+  "confidence": 0.85
+ },
+ "Giraffe graph": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "Haar graph": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "Harborth graph": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "Hexagonal truncated trapezohedral graph": {
+  "score": 0.16,
+  "confidence": 0.94
+ },
+ "Jahangir graph": {
+  "score": 0.26,
+  "confidence": 0.89
+ },
+ "Peisert graph": {
+  "score": 0.26,
+  "confidence": 0.86
+ },
+ "Pell graph": {
+  "score": 0.51,
+  "confidence": 0.75
+ },
+ "Schurian graph": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "Chordal cycle graph": {
+  "score": 1.02,
+  "confidence": 0.49
+ },
+ "Connected caveman graph": {
+  "score": 0.81,
+  "confidence": 0.62
+ },
+ "Davis Southern women graph": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "Dorogovtsev–Goltsev–Mendes graph": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "Duplication–divergence graph": {
+  "score": 0.97,
+  "confidence": 0.72
+ },
+ "Expected degree graph": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "house X graph": {
+  "score": 1.22,
+  "confidence": 0.42
+ },
+ "random intersection graph": {
+  "score": 0.84,
+  "confidence": 0.69
+ },
+ "Chromatically Unique Graph": {
+  "score": 0.5,
+  "confidence": 0.75
+ },
+ "Complete Tripartite Minus Perfect Matching Graph": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "Completely Regular Graph": {
+  "score": 0.9,
+  "confidence": 0.7
+ },
+ "Conformally Rigid Graph": {
+  "score": 0.17,
+  "confidence": 0.93
+ },
+ "Controllable Graph": {
+  "score": 0.42,
+  "confidence": 0.82
+ },
+ "Cossidente-Penttila Graph": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "Critical Nonplanar Graph": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "Crossed Prism Graph": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "Cycle Complement Graph": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "Cyclotomic Graph": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "Determined by Spectrum Graph": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "Double Cone Graphs": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "Double Toroidal Graphs": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "Doublecross Graphs": {
+  "score": 0.49,
+  "confidence": 0.74
+ },
+ "Erected Polygon Graphs": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "Fiveleaper Graph": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Fully Forested Graphs": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "Generalized Keller Graphs": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "Generalized Polygon Graphs": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "Goethals–Seidel block design graphs": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "Hamilton-decomposable graphs": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "Hamilton-laceable graphs": {
+  "score": 0.7,
+  "confidence": 0.64
+ },
+ "Highly irregular graphs": {
+  "score": 0.73,
+  "confidence": 0.65
+ },
+ "Hypotraceable Graphs": {
+  "score": 0.25,
+  "confidence": 0.89
+ },
+ "Intrinsically Linked Graphs": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "Les Misérables graph": {
+  "score": 1.91,
+  "confidence": 0.49
+ },
+ "Margulis–Gabber–Galil graph": {
+  "score": 0.72,
+  "confidence": 0.65
+ },
+ "navigable small-world graph": {
+  "score": 1.16,
+  "confidence": 0.68
+ },
+ "Newman–Watts–Strogatz graph": {
+  "score": 1.21,
+  "confidence": 0.72
+ },
+ "partial duplication graph": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "planted partition graph": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "Sedgewick maze graph": {
+  "score": 0.8,
+  "confidence": 0.6
+ },
+ "Mathon Graphs": {
+  "score": 0.82,
+  "confidence": 0.58
+ },
+ "Meringer 5-5-cage graph": {
+  "score": 0.18,
+  "confidence": 0.93
+ },
+ "Metelsky Graphs": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "Ore Graphs": {
+  "score": 0.58,
+  "confidence": 0.7
+ },
+ "Paulus Graphs": {
+  "score": 0.42,
+  "confidence": 0.78
+ },
+ "Abelian Group Graphs": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "Accordion Graphs": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "Almost Controllable Graphs": {
+  "score": 0.23,
+  "confidence": 0.91
+ },
+ "Almost Hamiltonian Graphs": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "Almost Hypohamiltonian Graphs": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "Almost Planar Graphs": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "Archimedean Dual Graph": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "Bi-Cayley Graph": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "Bicirculant Graph": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "Bipartite Kneser Graph": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "Black Bishop Graphs": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "Braced Polygon Graphs": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "Chromatically Nonunique Graphs": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "Johnson Skeleton Graphs": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "Kayak Paddle Graphs": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Kempe Counterexample Graphs": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "Ladder Rung Graphs": {
+  "score": 0.97,
+  "confidence": 0.72
+ },
+ "Lindgren Sousselier Graphs": {
+  "score": 0.15,
+  "confidence": 0.93
+ },
+ "Linklessly Embeddable Graphs": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "Locally Petersen Graphs": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "Lucas Cube Graphs": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "Maximally nonhamiltonian graph": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "Menger Sponge Graphs": {
+  "score": 0.76,
+  "confidence": 0.72
+ },
+ "Minimally Curvy Graphs": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "Mongolian Tent Graphs": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "Outer-Cylindrical Forbidden Minor Graphs": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "Pasechnik graph": {
+  "score": 0.16,
+  "confidence": 0.94
+ },
+ "Perihamiltonian Graphs": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "Petersen Uncolorable Graphs": {
+  "score": 1.08,
+  "confidence": 0.6
+ },
+ "Plummer-Toft graph": {
+  "score": 0.17,
+  "confidence": 0.94
+ },
+ "Polyiamond graph": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "Polyomino graph": {
+  "score": 0.86,
+  "confidence": 0.75
+ },
+ "Quadratically Embeddable Graphs": {
+  "score": 0.3,
+  "confidence": 0.85
+ },
+ "Quasi-Regular Graphs": {
+  "score": 0.68,
+  "confidence": 0.65
+ },
+ "Reconstructible Graphs": {
+  "score": 0.49,
+  "confidence": 0.78
+ },
+ "Regular Polychoron Graphs": {
+  "score": 0.38,
+  "confidence": 0.83
+ },
+ "Rook Complement Graphs": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "Series Reduced Graphs": {
+  "score": 0.7,
+  "confidence": 0.65
+ },
+ "Series-Reduced Trees": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "Sierpiński Tetrahedron Graphs": {
+  "score": 0.73,
+  "confidence": 0.73
+ },
+ "Simple Group Graphs": {
+  "score": 0.58,
+  "confidence": 0.7
+ },
+ "Singlecross Graphs": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "Solvable Group Graphs": {
+  "score": 0.41,
+  "confidence": 0.79
+ },
+ "Sporadic Group Graphs": {
+  "score": 0.27,
+  "confidence": 0.89
+ },
+ "Square-Free Graphs": {
+  "score": 1.18,
+  "confidence": 0.74
+ },
+ "Stacked book graph": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "Stacked prism graph": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "Switchable Graphs": {
+  "score": 0.54,
+  "confidence": 0.77
+ },
+ "Symmetric Group Graphs": {
+  "score": 1.2,
+  "confidence": 0.64
+ },
+ "Torus Triangulation Graph": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "Transmission-Minimal Cubic Graph": {
+  "score": 0.19,
+  "confidence": 0.91
+ },
+ "Transmission-Minimal Quartic Graph": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "Triangular Honeycomb Acute Knight Graph": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "Triangular Honeycomb Obtuse Knight Graph": {
+  "score": 0.21,
+  "confidence": 0.91
+ },
+ "Twisted Isaacs Graph": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "Unigraphic Graphs": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "Uniquely Graceful Graphs": {
+  "score": 0.5,
+  "confidence": 0.77
+ },
+ "Uniquely Pancyclic Graphs": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "Unswitchable Graphs": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "Weakly Regular Graphs": {
+  "score": 0.74,
+  "confidence": 0.71
+ },
+ "White Bishop Graphs": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "Zero-Symmetric Graphs": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "Determined by Resistance Graph": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "Diagonal Intersection Graph": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "H-star connected graphs": {
+  "score": 0.73,
+  "confidence": 0.66
+ },
+ "Aperiodic graph": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "BF-graph": {
+  "score": 0.89,
+  "confidence": 0.57
+ },
+ "bounded expansion graph class": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "Calkin–Wilf tree": {
+  "score": 0.84,
+  "confidence": 0.78
+ },
+ "Cantor tree": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "centered tree": {
+  "score": 1.34,
+  "confidence": 0.66
+ },
+ "χ-bounded graph class": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "d-interval hypergraph": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "deterministic scale-free network": {
+  "score": 1.13,
+  "confidence": 0.64
+ },
+ "Erdős–Diophantine graph": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "Games graph": {
+  "score": 0.87,
+  "confidence": 0.57
+ },
+ "Hypertree network": {
+  "score": 1.4,
+  "confidence": 0.6
+ },
+ "Kramer graph": {
+  "score": 0.86,
+  "confidence": 0.54
+ },
+ "Line graph of a hypergraph": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "M22 graph": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "Magic graph": {
+  "score": 0.76,
+  "confidence": 0.64
+ },
+ "Marked graph": {
+  "score": 1.16,
+  "confidence": 0.62
+ },
+ "Matchstick graph": {
+  "score": 0.83,
+  "confidence": 0.74
+ },
+ "Penny graph": {
+  "score": 1.2,
+  "confidence": 0.76
+ },
+ "Prime graph": {
+  "score": 0.8,
+  "confidence": 0.6
+ },
+ "Propositional directed acyclic graph": {
+  "score": 1.8,
+  "confidence": 0.5
+ },
+ "Pseudorandom graph": {
+  "score": 0.73,
+  "confidence": 0.66
+ },
+ "Quantum graph": {
+  "score": 0.5,
+  "confidence": 0.77
+ },
+ "Quasi-median networks": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "Semi-Yao graph": {
+  "score": 0.34,
+  "confidence": 0.86
+ },
+ "Sequence graph": {
+  "score": 0.98,
+  "confidence": 0.5
+ },
+ "Shift graph": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "st-planar graph": {
+  "score": 0.76,
+  "confidence": 0.7
+ },
+ "Stepwise irregular graph": {
+  "score": 0.33,
+  "confidence": 0.83
+ },
+ "Thrackle": {
+  "score": 0.62,
+  "confidence": 0.71
+ },
+ "Berggren tree": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "Urquhart graph": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "Yao graph": {
+  "score": 0.88,
+  "confidence": 0.57
+ },
+ "Dominating Nonunique Graphs": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "Dominating Unique Graphs": {
+  "score": 0.38,
+  "confidence": 0.83
+ },
+ "Noneulerian Graphs": {
+  "score": 0.85,
+  "confidence": 0.56
+ },
+ "Nongeometric Graphs": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "Not Determined By Resistance Graphs": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "Not Uniquely Embeddable Graphs": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "Grünbaum–Rigby graph": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "Price's model": {
+  "score": 1.23,
+  "confidence": 0.6
+ },
+ "Ribbon graph": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "System dependence graph": {
+  "score": 1.23,
+  "confidence": 0.62
+ },
+ "Vantage-point tree": {
+  "score": 1.03,
+  "confidence": 0.68
+ },
+ "Western US power grid network": {
+  "score": 0.7,
+  "confidence": 0.65
+ },
+ "Xpander": {
+  "score": 1.63,
+  "confidence": 0.18
+ },
+ "E-graph": {
+  "score": 1.42,
+  "confidence": 0.57
+ },
+ "Exponential random graph model": {
+  "score": 0.9,
+  "confidence": 0.7
+ },
+ "Flattened butterfly": {
+  "score": 1.31,
+  "confidence": 0.57
+ },
+ "Hyperbolic geometric graph": {
+  "score": 1.23,
+  "confidence": 0.72
+ },
+ "2-3 heap": {
+  "score": 1.14,
+  "confidence": 0.59
+ },
+ "AF heap": {
+  "score": 0.92,
+  "confidence": 0.58
+ },
+ "Anatree": {
+  "score": 1.43,
+  "confidence": 0.26
+ },
+ "B-heap": {
+  "score": 2.06,
+  "confidence": 0.26
+ },
+ "Beap": {
+  "score": 1.57,
+  "confidence": 0.2
+ },
+ "Binary moment diagram": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ "Bratteli–Vershik diagram": {
+  "score": 0.15,
+  "confidence": 0.93
+ },
+ "Descendant tree": {
+  "score": 2.75,
+  "confidence": 0.04
+ },
+ "Doubly logarithmic tree": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "Fieldtree": {
+  "score": 0.66,
+  "confidence": 0.66
+ },
+ "Graph-structured stack": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "Greedy geometric spanner": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ "Greedy triangulation": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "M-tree": {
+  "score": 1.23,
+  "confidence": 0.57
+ },
+ "Metric tree": {
+  "score": 1.33,
+  "confidence": 0.62
+ },
+ "Min/max k-d tree": {
+  "score": 1.85,
+  "confidence": 0.42
+ },
+ "Noncommutative signal flow graph": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "Nonobtuse mesh": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "PH-tree": {
+  "score": 0.75,
+  "confidence": 0.63
+ },
+ "Pitteway triangulation": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "Priority R-tree": {
+  "score": 1.08,
+  "confidence": 0.66
+ },
+ "Program structure tree": {
+  "score": 2.38,
+  "confidence": 0.19
+ },
+ "Quasi triangulation": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "Relaxed k-d tree": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "SPQR tree": {
+  "score": 0.72,
+  "confidence": 0.73
+ },
+ "Semantic resolution tree": {
+  "score": 0.9,
+  "confidence": 0.54
+ },
+ "Sentential decision diagram": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "Top tree": {
+  "score": 0.71,
+  "confidence": 0.65
+ },
+ "Trace tree": {
+  "score": 1.72,
+  "confidence": 0.44
+ },
+ "Trinomial tree": {
+  "score": 0.88,
+  "confidence": 0.69
+ },
+ "Variable order Bayesian network": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "WAVL tree": {
+  "score": 1.04,
+  "confidence": 0.69
+ },
+ "Weak heap": {
+  "score": 0.89,
+  "confidence": 0.55
+ },
+ "X-tree": {
+  "score": 2.36,
+  "confidence": 0.15
+ },
+ "Y-fast trie": {
+  "score": 0.8,
+  "confidence": 0.62
  }
 }

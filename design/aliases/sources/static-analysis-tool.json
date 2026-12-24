@@ -726,7 +726,28 @@
    "redirect": false,
    "to": null
   },
+  "Asynchronous Lint Engine": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Automizer": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Axivion": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Azure Secure DevOps Kit": {
    "disambiguation": false,
    "fetched": "2026-12-22",
    "rcats": [],
@@ -789,9 +810,23 @@
    "redirect": false,
    "to": null
   },
+  "Chidamber and Kemerer Java Metrics": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Clang TSA": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CloudFormation Linter": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -816,6 +851,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Weeder"
+  },
+  "DCM": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "DCM"
   },
   "Dawn": {
    "disambiguation": false,
@@ -862,6 +904,13 @@
   "GHAS": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GitLab Static Application Security Testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -929,12 +978,29 @@
    "redirect": false,
    "to": null
   },
+  "OSA": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Osa"
+  },
   "Oxidation Compiler": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "PAL": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "PAL"
   },
   "PHP Code Analyzer": {
    "disambiguation": false,
@@ -951,6 +1017,13 @@
    "to": null
   },
   "PHP SemVer Checker": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PHP Static Analysis Tool": {
    "disambiguation": false,
    "fetched": "2026-12-22",
    "rcats": [],
@@ -974,6 +1047,13 @@
   "Pyre Check": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Quick Android Review Kit": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -1027,6 +1107,13 @@
    "redirect": false,
    "to": null
   },
+  "Secure Programming Lint": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Splint (programming tool)"
+  },
   "SecurityCodeScan": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1044,6 +1131,13 @@
   "Semgrep CLI": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Semmle LGTM": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -1081,6 +1175,20 @@
   "SonarAnalyzer": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Synopsys SpyGlass": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Terraform Lint": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -1128,6 +1236,13 @@
    "to": "Why"
   },
   "checkpatch.pl": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "gjslint": {
    "disambiguation": false,
    "fetched": "2026-12-22",
    "rcats": [],

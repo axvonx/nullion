@@ -1,0 +1,402 @@
+{
+ "cid": "timekeeping-bug",
+ "model": "claude-opus-5-5",
+ "run": "fresh",
+ "gaps": [
+  {
+   "kind": "year-named future and past rollovers",
+   "why": "The wiki categories cover clocks and timekeeping history, not storage-format bugs, and kernel trees name few year problems outside time_t.",
+   "answers": [
+    {
+     "name": "Year 2036 problem",
+     "aliases": [
+      "NTP era rollover",
+      "Y2036",
+      "NTP 2036"
+     ]
+    },
+    {
+     "name": "Year 2106 problem",
+     "aliases": [
+      "Y2106",
+      "unsigned 32-bit time_t rollover"
+     ]
+    },
+    {
+     "name": "Year 2042 problem",
+     "aliases": [
+      "IBM TOD clock rollover",
+      "Y2042"
+     ]
+    },
+    {
+     "name": "Year 10,000 problem",
+     "aliases": [
+      "Y10K",
+      "Y10K problem"
+     ]
+    },
+    {
+     "name": "Year 292,277,026,596 problem",
+     "aliases": [
+      "Y292B",
+      "64-bit time_t overflow"
+     ]
+    },
+    {
+     "name": "DATE75 bug",
+     "aliases": [
+      "DATE75",
+      "TOPS-10 1975 bug"
+     ]
+    },
+    {
+     "name": "Unix billennium",
+     "aliases": [
+      "billennium",
+      "time_t 1 billion",
+      "S1G"
+     ]
+    },
+    {
+     "name": "Y2K10",
+     "aliases": [
+      "Year 2010 problem",
+      "2010 bug"
+     ]
+    },
+    {
+     "name": "9/9/99 bug",
+     "aliases": [
+      "9999 bug",
+      "September 9 1999 bug"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Time_formatting_and_storage_bugs",
+     "path": "",
+     "why": "lists year-named bugs by date"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Year_2038_problem",
+     "path": "",
+     "why": "related rollovers"
+    }
+   ]
+  },
+  {
+   "kind": "uptime and power-on counter overflows in firmware",
+   "why": "Avionics, SSD and appliance firmware is closed and absent from the OS source trees.",
+   "answers": [
+    {
+     "name": "Boeing 787 248-day bug",
+     "aliases": [
+      "787 generator control unit bug",
+      "Boeing 787 reboot bug"
+     ]
+    },
+    {
+     "name": "Airbus A350 149-hour bug",
+     "aliases": [
+      "A350 reboot bug"
+     ]
+    },
+    {
+     "name": "HPE SSD 32,768-hour bug",
+     "aliases": [
+      "HPE SSD bug",
+      "32768 hour bug"
+     ]
+    },
+    {
+     "name": "HPE SSD 40,000-hour bug",
+     "aliases": [
+      "40000 hour SSD bug"
+     ]
+    },
+    {
+     "name": "Windows 95 49.7-day bug",
+     "aliases": [
+      "Windows 98 49.7-day crash",
+      "GetTickCount overflow"
+     ]
+    },
+    {
+     "name": "Linux 208-day bug",
+     "aliases": [
+      "sched_clock overflow",
+      "208 day uptime bug"
+     ]
+    },
+    {
+     "name": "Linux 497-day uptime bug",
+     "aliases": [
+      "jiffies wraparound",
+      "497 days"
+     ]
+    },
+    {
+     "name": "Patriot missile failure",
+     "aliases": [
+      "Dhahran Patriot bug",
+      "Patriot clock drift"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Time_formatting_and_storage_bugs",
+     "path": "",
+     "why": "counter-overflow section"
+    },
+    {
+     "kind": "local",
+     "ref": "src/post-mortems",
+     "path": "",
+     "why": "incident write-ups"
+    }
+   ]
+  },
+  {
+   "kind": "cloud and service leap-time outages",
+   "why": "The pipeline does not read the post-mortems corpus, where vendor outage reports are the only record of these.",
+   "answers": [
+    {
+     "name": "Cloudflare 2017 leap second",
+     "aliases": [
+      "Cloudflare leap second outage",
+      "Cloudflare DNS leap second"
+     ]
+    },
+    {
+     "name": "2012 leap second",
+     "aliases": [
+      "leap second 2012",
+      "Reddit leap second outage"
+     ]
+    },
+    {
+     "name": "2015 leap second",
+     "aliases": [
+      "leap second 2015"
+     ]
+    },
+    {
+     "name": "Azure leap day outage",
+     "aliases": [
+      "Azure February 29 2012",
+      "Windows Azure leap year bug"
+     ]
+    },
+    {
+     "name": "2024 leap day bugs",
+     "aliases": [
+      "leap day 2024",
+      "New Zealand fuel pump leap day bug"
+     ]
+    },
+    {
+     "name": "Y2K22 bug",
+     "aliases": [
+      "Exchange Y2K22",
+      "Microsoft Exchange 2022 bug"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/postmortems.txt",
+     "path": "",
+     "why": "outage index"
+    },
+    {
+     "kind": "local",
+     "ref": "src/post-mortems",
+     "path": "",
+     "why": "full post-mortem list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Leap_second",
+     "path": "",
+     "why": "incident section"
+    }
+   ]
+  },
+  {
+   "kind": "consumer device date bugs",
+   "why": "Console, phone and media-player firmware is not in any of the harvested source trees.",
+   "answers": [
+    {
+     "name": "Zune leap-year freeze",
+     "aliases": [
+      "Zune 30 bug",
+      "Zune 2008 freeze"
+     ]
+    },
+    {
+     "name": "PlayStation 3 leap year bug",
+     "aliases": [
+      "PS3 clock bug",
+      "PS3 2010 bug"
+     ]
+    },
+    {
+     "name": "iPhone 1970 bug",
+     "aliases": [
+      "January 1 1970 iOS bug",
+      "1970 brick bug"
+     ]
+    },
+    {
+     "name": "Garmin GPS week rollover",
+     "aliases": [
+      "Garmin 2019 bug"
+     ]
+    },
+    {
+     "name": "Excel 1900 leap year bug",
+     "aliases": [
+      "Lotus 1-2-3 leap year bug",
+      "1900 leap year bug"
+     ]
+    },
+    {
+     "name": "Y2K",
+     "aliases": [
+      "Year 2000 problem",
+      "millennium bug"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Time_formatting_and_storage_bugs",
+     "path": "",
+     "why": "device incidents"
+    }
+   ]
+  },
+  {
+   "kind": "GPS and navigation week rollovers",
+   "why": "GNSS receiver firmware and its rollovers appear in neither the kernel trees nor the clock categories.",
+   "answers": [
+    {
+     "name": "1999 GPS week rollover",
+     "aliases": [
+      "GPS WNRO 1999",
+      "GPS week rollover 1999"
+     ]
+    },
+    {
+     "name": "2019 GPS week rollover",
+     "aliases": [
+      "GPS WNRO 2019",
+      "Y2K19"
+     ]
+    },
+    {
+     "name": "2038 GPS week rollover",
+     "aliases": [
+      "GPS week rollover 2038"
+     ]
+    },
+    {
+     "name": "GPS week number rollover",
+     "aliases": [
+      "GPS WNRO",
+      "GPS 1024 week rollover"
+     ]
+    },
+    {
+     "name": "Year 2137 problem",
+     "aliases": [
+      "GPS 13-bit week rollover"
+     ]
+    },
+    {
+     "name": "Year 2036 problem",
+     "aliases": [
+      "NTP era 1 rollover"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/GPS_week_number_rollover",
+     "path": "",
+     "why": "rollover list"
+    }
+   ]
+  },
+  {
+   "kind": "non-Gregorian calendar and era rollovers",
+   "why": "The sources are English-language and Western-vendor, so they miss bugs from Asian national calendar systems.",
+   "answers": [
+    {
+     "name": "Year 2011 problem",
+     "aliases": [
+      "Minguo 100 problem",
+      "Y1C",
+      "Taiwan Y1C"
+     ]
+    },
+    {
+     "name": "Japanese era change problem",
+     "aliases": [
+      "Reiwa problem",
+      "Heisei 31 problem",
+      "2019 era change"
+     ]
+    },
+    {
+     "name": "Shōwa 100 problem",
+     "aliases": [
+      "Showa 100",
+      "Showa 100 problem"
+     ]
+    },
+    {
+     "name": "Heisei problem",
+     "aliases": [
+      "1989 era change"
+     ]
+    },
+    {
+     "name": "Y2K",
+     "aliases": [
+      "Year 2000 problem"
+     ]
+    },
+    {
+     "name": "Y2K22 bug",
+     "aliases": [
+      "Y2K22"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Time_formatting_and_storage_bugs",
+     "path": "",
+     "why": "regional calendar bugs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Japanese_calendar",
+     "path": "",
+     "why": "era-change problems"
+    }
+   ]
+  }
+ ]
+}

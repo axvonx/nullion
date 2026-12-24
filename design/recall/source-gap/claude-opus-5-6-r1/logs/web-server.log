@@ -1,0 +1,25 @@
+--- opus call, 27s, exit 0, prompt 9776 chars, stdout 7879 chars
+ses": ["GWS"]},
+{"name": "BFE", "aliases": ["Baidu Front End"]},
+{"name": "LiteSpeed Web Server", "aliases": ["LiteSpeed", "LSWS"]},
+{"name": "Kangle", "aliases": ["kangle web server"]}
+], "sources": [
+{"kind": "url", "ref": "https://w3techs.com/technologies/overview/web_server", "path": "", "why": "Usage survey listing servers seen in the wild, including regional ones"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Nginx", "path": "", "why": "Has a section on forks"}
+]},
+{"kind": "Recent Rust, Go, Zig and Erlang servers from GitHub", "why": "They are new or installed through cargo, go install, Hex or containers, so older distro snapshots and Wikipedia's notability rules exclude them.", "answers": [
+{"name": "Static Web Server", "aliases": ["static-web-server", "SWS"]},
+{"name": "miniserve", "aliases": []},
+{"name": "Ferron", "aliases": []},
+{"name": "RWS", "aliases": ["Rust Web Server"]},
+{"name": "Cowboy", "aliases": ["Erlang Cowboy"]},
+{"name": "Bandit", "aliases": ["Elixir Bandit"]},
+{"name": "algernon", "aliases": ["Algernon web server"]},
+{"name": "Jetzig", "aliases": []}
+], "sources": [
+{"kind": "url", "ref": "https://github.com/topics/web-server", "path": "", "why": "GitHub topic page listing current server projects"},
+{"kind": "github", "ref": "rust-unofficial/awesome-rust", "path": "README.md", "why": "Has a web server section"},
+{"kind": "github", "ref": "awesome-selfhosted/awesome-selfhosted", "path": "README.md", "why": "Has a web servers section"}
+]}
+]}
+stderr: usage: 7060 in, 3703 out

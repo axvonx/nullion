@@ -1,0 +1,532 @@
+{
+ "cid": "programming-language",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "esoteric languages documented only on the esolang wiki",
+   "why": "Category:Esoteric programming languages only holds the few esolangs notable enough for a Wikipedia article; thousands more live only on esolangs.org.",
+   "answers": [
+    {
+     "name": "Chef",
+     "aliases": [
+      "Chef language"
+     ]
+    },
+    {
+     "name": "Ook!",
+     "aliases": [
+      "Ook"
+     ]
+    },
+    {
+     "name": "ArnoldC",
+     "aliases": []
+    },
+    {
+     "name": "Rockstar",
+     "aliases": [
+      "Rockstar language"
+     ]
+    },
+    {
+     "name": "Deadfish",
+     "aliases": []
+    },
+    {
+     "name": "HQ9+",
+     "aliases": [
+      "HQ9"
+     ]
+    },
+    {
+     "name": "Thue",
+     "aliases": []
+    },
+    {
+     "name": "FALSE",
+     "aliases": [
+      "False language"
+     ]
+    },
+    {
+     "name": "Glass",
+     "aliases": []
+    },
+    {
+     "name": "Emmental",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://esolangs.org/wiki/Language_list",
+     "path": "",
+     "why": "enumerates every esolang on the wiki"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "PLDB catalogues many esolangs"
+    }
+   ]
+  },
+  {
+   "kind": "languages released in the 2020s",
+   "why": "New languages often lack a Wikipedia article or category tag, so the category harvests and curated lists lag behind them.",
+   "answers": [
+    {
+     "name": "Mojo",
+     "aliases": []
+    },
+    {
+     "name": "Carbon",
+     "aliases": [
+      "Carbon Language"
+     ]
+    },
+    {
+     "name": "Gleam",
+     "aliases": []
+    },
+    {
+     "name": "Roc",
+     "aliases": []
+    },
+    {
+     "name": "Odin",
+     "aliases": []
+    },
+    {
+     "name": "Hare",
+     "aliases": []
+    },
+    {
+     "name": "Vale",
+     "aliases": []
+    },
+    {
+     "name": "Unison",
+     "aliases": []
+    },
+    {
+     "name": "Grain",
+     "aliases": []
+    },
+    {
+     "name": "Jakt",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "PLDB tracks recent languages with creation years"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/linguist-languages.yml",
+     "path": "",
+     "why": "GitHub Linguist adds languages once repos use them"
+    }
+   ]
+  },
+  {
+   "kind": "pure functional and ML-family languages",
+   "why": "No functional-language category was harvested, and the OO, scripting and systems categories skip languages without objects or a scripting role.",
+   "answers": [
+    {
+     "name": "Miranda",
+     "aliases": []
+    },
+    {
+     "name": "Hope",
+     "aliases": []
+    },
+    {
+     "name": "KRC",
+     "aliases": [
+      "Kent Recursive Calculator"
+     ]
+    },
+    {
+     "name": "SASL",
+     "aliases": [
+      "St Andrews Static Language"
+     ]
+    },
+    {
+     "name": "Clean",
+     "aliases": [
+      "Concurrent Clean"
+     ]
+    },
+    {
+     "name": "Idris",
+     "aliases": [
+      "Idris2"
+     ]
+    },
+    {
+     "name": "Agda",
+     "aliases": []
+    },
+    {
+     "name": "Futhark",
+     "aliases": []
+    },
+    {
+     "name": "PureScript",
+     "aliases": []
+    },
+    {
+     "name": "Elm",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Functional languages",
+     "path": "",
+     "why": "Wikipedia's enumeration of functional languages"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:ML programming language family",
+     "path": "",
+     "why": "ML lineage members"
+    }
+   ]
+  },
+  {
+   "kind": "vendor 4GL and business-platform languages",
+   "why": "Proprietary enterprise languages tied to one vendor's platform are rarely tagged as systems, scripting or OO languages.",
+   "answers": [
+    {
+     "name": "ABAP",
+     "aliases": []
+    },
+    {
+     "name": "RPG",
+     "aliases": [
+      "IBM RPG",
+      "RPG IV",
+      "RPGLE"
+     ]
+    },
+    {
+     "name": "Natural",
+     "aliases": [
+      "Software AG Natural"
+     ]
+    },
+    {
+     "name": "Clarion",
+     "aliases": []
+    },
+    {
+     "name": "OpenEdge ABL",
+     "aliases": [
+      "Progress 4GL",
+      "ABL"
+     ]
+    },
+    {
+     "name": "Uniface",
+     "aliases": []
+    },
+    {
+     "name": "X++",
+     "aliases": []
+    },
+    {
+     "name": "LotusScript",
+     "aliases": []
+    },
+    {
+     "name": "Apex",
+     "aliases": [
+      "Salesforce Apex"
+     ]
+    },
+    {
+     "name": "FOCUS",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Fourth-generation programming languages",
+     "path": "",
+     "why": "enumerates 4GLs"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/linguist-languages.yml",
+     "path": "",
+     "why": "lists ABAP, RPGLE, X++, Apex and others"
+    }
+   ]
+  },
+  {
+   "kind": "educational and visual block-based languages",
+   "why": "Visual and teaching languages fall outside the systems, scripting and OO categories and are thin in the text-centric lists.",
+   "answers": [
+    {
+     "name": "Scratch",
+     "aliases": []
+    },
+    {
+     "name": "Snap!",
+     "aliases": [
+      "Snap",
+      "Build Your Own Blocks",
+      "BYOB"
+     ]
+    },
+    {
+     "name": "Alice",
+     "aliases": []
+    },
+    {
+     "name": "NetLogo",
+     "aliases": []
+    },
+    {
+     "name": "StarLogo",
+     "aliases": []
+    },
+    {
+     "name": "Kodu",
+     "aliases": [
+      "Kodu Game Lab"
+     ]
+    },
+    {
+     "name": "LabVIEW",
+     "aliases": [
+      "G"
+     ]
+    },
+    {
+     "name": "Hopscotch",
+     "aliases": []
+    },
+    {
+     "name": "ToonTalk",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Educational programming languages",
+     "path": "",
+     "why": "teaching languages"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Visual programming languages",
+     "path": "",
+     "why": "block and dataflow languages"
+    }
+   ]
+  },
+  {
+   "kind": "non-English-based languages",
+   "why": "Languages with keywords in Russian, Tamil, Arabic, Chinese, Japanese and others are seldom in the English-centric categories that were harvested.",
+   "answers": [
+    {
+     "name": "Rapira",
+     "aliases": []
+    },
+    {
+     "name": "Ezhil",
+     "aliases": []
+    },
+    {
+     "name": "Qalb",
+     "aliases": [
+      "قلب"
+     ]
+    },
+    {
+     "name": "Linotte",
+     "aliases": []
+    },
+    {
+     "name": "Wenyan",
+     "aliases": [
+      "wenyan-lang",
+      "文言"
+     ]
+    },
+    {
+     "name": "Fjölnir",
+     "aliases": [
+      "Fjolnir"
+     ]
+    },
+    {
+     "name": "1C:Enterprise",
+     "aliases": [
+      "1C"
+     ]
+    },
+    {
+     "name": "Produire",
+     "aliases": []
+    },
+    {
+     "name": "Dolittle",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Non-English-based programming languages",
+     "path": "",
+     "why": "direct enumeration"
+    }
+   ]
+  },
+  {
+   "kind": "audio and music programming languages",
+   "why": "Sound-synthesis and live-coding languages are a niche medium that the systems, scripting and OO categories do not cover.",
+   "answers": [
+    {
+     "name": "SuperCollider",
+     "aliases": [
+      "sclang"
+     ]
+    },
+    {
+     "name": "ChucK",
+     "aliases": []
+    },
+    {
+     "name": "Csound",
+     "aliases": []
+    },
+    {
+     "name": "Faust",
+     "aliases": []
+    },
+    {
+     "name": "Pure Data",
+     "aliases": [
+      "Pd"
+     ]
+    },
+    {
+     "name": "Max",
+     "aliases": [
+      "Max/MSP"
+     ]
+    },
+    {
+     "name": "Nyquist",
+     "aliases": []
+    },
+    {
+     "name": "TidalCycles",
+     "aliases": [
+      "Tidal"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Audio programming languages",
+     "path": "",
+     "why": "direct enumeration"
+    }
+   ]
+  },
+  {
+   "kind": "Unix shell command languages",
+   "why": "Wikipedia titles shell articles after the program and files them under shells rather than languages, so most shells miss the language categories.",
+   "answers": [
+    {
+     "name": "Zsh",
+     "aliases": [
+      "Z shell"
+     ]
+    },
+    {
+     "name": "fish",
+     "aliases": [
+      "friendly interactive shell"
+     ]
+    },
+    {
+     "name": "tcsh",
+     "aliases": []
+    },
+    {
+     "name": "C shell",
+     "aliases": [
+      "csh"
+     ]
+    },
+    {
+     "name": "KornShell",
+     "aliases": [
+      "ksh",
+      "Korn shell"
+     ]
+    },
+    {
+     "name": "Nushell",
+     "aliases": [
+      "nu"
+     ]
+    },
+    {
+     "name": "Elvish",
+     "aliases": []
+    },
+    {
+     "name": "rc",
+     "aliases": [
+      "rc shell"
+     ]
+    },
+    {
+     "name": "Xonsh",
+     "aliases": []
+    },
+    {
+     "name": "Oils",
+     "aliases": [
+      "Oil shell",
+      "YSH",
+      "OSH"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Unix shells",
+     "path": "",
+     "why": "enumerates shells"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/linguist-languages.yml",
+     "path": "",
+     "why": "lists shell languages"
+    }
+   ]
+  }
+ ]
+}

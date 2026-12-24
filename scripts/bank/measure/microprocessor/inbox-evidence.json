@@ -710,6 +710,12 @@
    "text": "AMD Élan",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_AMD_Athlon_XP_processors",
+   "text": "AMD Élan",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "ARM Cortex-A57": [
@@ -1153,6 +1159,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Apple A14 Bionic": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called A14 Bionic",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Apple M3": [
   {
    "source": "https://en.wikipedia.org/wiki/Microprocessor_chronology",
@@ -1286,6 +1300,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Baikal-M": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Baikal-M1000",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Banias": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
@@ -1356,6 +1378,14 @@
    "text": "CDP 1801",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "CM601": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SM601, СМ601",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "CSG 65CE02": [
@@ -1832,6 +1862,20 @@
    "when": "2026-12-06"
   }
  ],
+ "Elbrus-16S": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Elbrus_2000",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Эльбрус-16С",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Elbrus-2000": [
   {
    "source": "https://en.wikipedia.org/wiki/Elbrus_2000",
@@ -1926,6 +1970,32 @@
    "when": "2026-12-06"
   }
  ],
+ "Exynos 2100": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Exynos",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_MediaTek_systems_on_chips",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "FOCUS": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_microprocessors",
@@ -1965,6 +2035,14 @@
    "under": "Fairchild F8; no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
+  }
+ ],
+ "Fairchild F9450": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called F9450",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "FeiTeng": [
@@ -2024,12 +2102,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Fujitsu Monaka": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Monaka",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "GA144": [
   {
    "source": "https://en.wikipedia.org/wiki/GA144",
    "text": "Asynchronous 144-core microprocessor by GreenArrays",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "GR740": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Gaisler GR740",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Gainestown": [
@@ -2078,6 +2172,32 @@
    "text": "Geode",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Google Tensor G3": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Exynos",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_MediaTek_systems_on_chips",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Tensor G3",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Granite Rapids": [
@@ -2451,6 +2571,22 @@
    "under": "Hudson Soft HuC6280; no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
+  }
+ ],
+ "Hummingbird E203": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called E203",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hygon Dhyana": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Dhyana",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "HyperSPARC": [
@@ -3467,6 +3603,14 @@
    "when": "2026-12-06"
   }
  ],
+ "K1801VM1": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 1801VM1, К1801ВМ1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "K1810VM86": [
   {
    "source": "https://en.wikipedia.org/wiki/K1810VM86",
@@ -3533,6 +3677,14 @@
    "when": "2026-12-06"
   }
  ],
+ "LEON3": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "LSI Logic CW4003": [
   {
    "source": "https://en.wikipedia.org/wiki/R3000",
@@ -3596,6 +3748,20 @@
    "text": "Godson/Loongson",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Loongson 3A5000": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Loongson",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Godson 3A5000",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Lynnfield": [
@@ -4169,6 +4335,40 @@
    "text": "Series of x86-compatible processor",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "MediaTek Dimensity 9000": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Exynos",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_MediaTek_systems_on_chips",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Dimensity 9000",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MediaTek Helio X20": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Helio X20",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Mendocino": [
@@ -4898,6 +5098,32 @@
    "when": "2026-12-21"
   }
  ],
+ "Nvidia Tegra X1": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Exynos",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_MediaTek_systems_on_chips",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Tegra X1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "OPD Mini Processor": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_microprocessors",
@@ -5043,6 +5269,14 @@
    "text": "PA-8700",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "PA-8800": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called HP PA-8800, Mako",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "PA-8900": [
@@ -5229,6 +5463,14 @@
    "when": "2026-12-06"
   }
  ],
+ "PWRficient": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PA6T, PWRficient PA6T-1682M",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "PWRficient PA6T-1682M": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_PowerPC_processors",
@@ -5236,6 +5478,20 @@
    "under": "List of PowerPC processors; no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
+  }
+ ],
+ "Palomino": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_AMD_Athlon_XP_processors",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AMD Palomino",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Panasonic MN1800A": [
@@ -6558,6 +6814,14 @@
    "when": "2026-12-21"
   }
  ],
+ "SPARC M8": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Oracle SPARC M8",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SPARC T series": [
   {
    "source": "https://en.wikipedia.org/wiki/SPARC_T_series",
@@ -6674,6 +6938,14 @@
    "text": "SPARC64 X",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SPARC64 XII": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "SPARClite": [
@@ -6859,6 +7131,46 @@
    "text": "Smithfield",
    "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Snapdragon 8 Gen 2": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Exynos",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_MediaTek_systems_on_chips",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called SM8550",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Snapdragon X Elite": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called X Elite",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Snow Ridge": [
@@ -7101,6 +7413,20 @@
    "when": "2026-12-21"
   }
  ],
+ "TMX 1795": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Microprocessor_chronology",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called TI TMX 1795, TMX1795",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Temash": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_AMD_processors",
@@ -7115,6 +7441,20 @@
    "text": "Texas Instruments TMS9900",
    "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Thoroughbred": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_AMD_Athlon_XP_processors",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AMD Thoroughbred, Athlon XP Thoroughbred",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Tiger Lake": [
@@ -7280,6 +7620,14 @@
    "under": "MicroVAX 78032; own article: U80701",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
+  }
+ ],
+ "U808": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MME U808, U808D",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "U880": [
@@ -7506,6 +7854,26 @@
    "when": "2026-12-06"
   }
  ],
+ "Willamette": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_Intel_CPU_microarchitectures",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_Intel_codenames",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Intel Willamette",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "WinChip": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_microprocessors",
@@ -7574,6 +7942,20 @@
    "text": "Xeon \"Nehalem-EX\"",
    "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "XuanTie C910": [
+  {
+   "source": "github:riscv/riscv-cores-list README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called C910",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Yorkfield": [
@@ -7782,6 +8164,14 @@
    "text": "Zen 6",
    "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Zhaoxin KX-6000": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called KaiXian KX-6000",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Zilog Z280": [

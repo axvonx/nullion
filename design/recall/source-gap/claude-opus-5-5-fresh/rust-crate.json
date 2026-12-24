@@ -1,0 +1,429 @@
+{
+ "cid": "rust-crate",
+ "model": "claude-opus-5-5",
+ "run": "fresh",
+ "gaps": [
+  {
+   "kind": "embedded and no_std microcontroller crates",
+   "why": "Distro repos package crates only as build dependencies of desktop or server software they ship, so bare-metal HALs and firmware frameworks never get packaged.",
+   "answers": [
+    {
+     "name": "embedded-hal",
+     "aliases": [
+      "embedded_hal"
+     ]
+    },
+    {
+     "name": "cortex-m",
+     "aliases": [
+      "cortex_m"
+     ]
+    },
+    {
+     "name": "cortex-m-rt",
+     "aliases": [
+      "cortex_m_rt"
+     ]
+    },
+    {
+     "name": "rtic",
+     "aliases": [
+      "cortex-m-rtic",
+      "RTIC"
+     ]
+    },
+    {
+     "name": "embassy-executor",
+     "aliases": [
+      "embassy",
+      "Embassy"
+     ]
+    },
+    {
+     "name": "defmt",
+     "aliases": []
+    },
+    {
+     "name": "esp-hal",
+     "aliases": [
+      "esp_hal"
+     ]
+    },
+    {
+     "name": "stm32f4xx-hal",
+     "aliases": [
+      "stm32f4xx_hal"
+     ]
+    },
+    {
+     "name": "nrf52840-hal",
+     "aliases": [
+      "nrf52840_hal"
+     ]
+    },
+    {
+     "name": "riscv-rt",
+     "aliases": [
+      "riscv_rt"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "rust-embedded/awesome-embedded-rust",
+     "path": "README.md",
+     "why": "enumerates HALs, runtimes and embedded frameworks"
+    },
+    {
+     "kind": "github",
+     "ref": "embassy-rs/embassy",
+     "path": "",
+     "why": "top-level dirs are embassy-* sub-crates"
+    }
+   ]
+  },
+  {
+   "kind": "game engines and game-dev crates",
+   "why": "Few packaged desktop apps depend on game engines, ECS or physics crates, so distros rarely package them.",
+   "answers": [
+    {
+     "name": "bevy",
+     "aliases": [
+      "Bevy"
+     ]
+    },
+    {
+     "name": "bevy_ecs",
+     "aliases": [
+      "bevy-ecs"
+     ]
+    },
+    {
+     "name": "macroquad",
+     "aliases": []
+    },
+    {
+     "name": "ggez",
+     "aliases": []
+    },
+    {
+     "name": "fyrox",
+     "aliases": [
+      "rg3d",
+      "Fyrox"
+     ]
+    },
+    {
+     "name": "piston",
+     "aliases": [
+      "Piston"
+     ]
+    },
+    {
+     "name": "hecs",
+     "aliases": []
+    },
+    {
+     "name": "legion",
+     "aliases": []
+    },
+    {
+     "name": "rapier3d",
+     "aliases": [
+      "rapier",
+      "Rapier"
+     ]
+    },
+    {
+     "name": "bevy_rapier3d",
+     "aliases": [
+      "bevy-rapier"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "rust-gamedev/arewegameyet",
+     "path": "content",
+     "why": "per-category crate listings for Rust game dev"
+    },
+    {
+     "kind": "github",
+     "ref": "bevyengine/bevy",
+     "path": "crates",
+     "why": "one dir per bevy_* sub-crate"
+    }
+   ]
+  },
+  {
+   "kind": "blockchain and smart-contract SDK crates",
+   "why": "Cryptocurrency node and contract toolchains are not shipped by Linux distros, so their crates never enter distro Rust repos.",
+   "answers": [
+    {
+     "name": "solana-program",
+     "aliases": [
+      "solana_program"
+     ]
+    },
+    {
+     "name": "anchor-lang",
+     "aliases": [
+      "anchor_lang",
+      "Anchor"
+     ]
+    },
+    {
+     "name": "ethers",
+     "aliases": [
+      "ethers-rs"
+     ]
+    },
+    {
+     "name": "alloy",
+     "aliases": [
+      "Alloy"
+     ]
+    },
+    {
+     "name": "revm",
+     "aliases": []
+    },
+    {
+     "name": "frame-support",
+     "aliases": [
+      "frame_support"
+     ]
+    },
+    {
+     "name": "sp-core",
+     "aliases": [
+      "sp_core"
+     ]
+    },
+    {
+     "name": "near-sdk",
+     "aliases": [
+      "near_sdk"
+     ]
+    },
+    {
+     "name": "ink",
+     "aliases": [
+      "ink!",
+      "ink_lang"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "rust-in-blockchain/awesome-blockchain-rust",
+     "path": "README.md",
+     "why": "lists blockchain Rust libraries and SDKs"
+    },
+    {
+     "kind": "github",
+     "ref": "paritytech/polkadot-sdk",
+     "path": "substrate/frame",
+     "why": "one dir per FRAME pallet/support crate"
+    }
+   ]
+  },
+  {
+   "kind": "machine learning and tensor crates",
+   "why": "ML frameworks are recent, GPU-heavy and used by Python-facing or research code that distros do not package as Rust apps.",
+   "answers": [
+    {
+     "name": "candle-core",
+     "aliases": [
+      "candle",
+      "Candle"
+     ]
+    },
+    {
+     "name": "burn",
+     "aliases": [
+      "Burn"
+     ]
+    },
+    {
+     "name": "tch",
+     "aliases": [
+      "tch-rs"
+     ]
+    },
+    {
+     "name": "ort",
+     "aliases": []
+    },
+    {
+     "name": "linfa",
+     "aliases": []
+    },
+    {
+     "name": "tokenizers",
+     "aliases": []
+    },
+    {
+     "name": "smartcore",
+     "aliases": []
+    },
+    {
+     "name": "dfdx",
+     "aliases": []
+    },
+    {
+     "name": "polars",
+     "aliases": [
+      "Polars"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "vaaaaanquish/Awesome-Rust-MachineLearning",
+     "path": "README.md",
+     "why": "enumerates Rust ML crates"
+    },
+    {
+     "kind": "github",
+     "ref": "tracel-ai/burn",
+     "path": "crates",
+     "why": "one dir per burn-* sub-crate"
+    }
+   ]
+  },
+  {
+   "kind": "WebAssembly frontend frameworks",
+   "why": "Browser-side UI frameworks build web apps, not distro binaries, so only low-level wasm-bindgen pieces get packaged.",
+   "answers": [
+    {
+     "name": "yew",
+     "aliases": [
+      "Yew"
+     ]
+    },
+    {
+     "name": "leptos",
+     "aliases": [
+      "Leptos"
+     ]
+    },
+    {
+     "name": "dioxus",
+     "aliases": [
+      "Dioxus"
+     ]
+    },
+    {
+     "name": "sycamore",
+     "aliases": [
+      "Sycamore"
+     ]
+    },
+    {
+     "name": "gloo",
+     "aliases": []
+    },
+    {
+     "name": "seed",
+     "aliases": []
+    },
+    {
+     "name": "wasm-bindgen-futures",
+     "aliases": [
+      "wasm_bindgen_futures"
+     ]
+    },
+    {
+     "name": "stylist",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "flosse/rust-web-framework-comparison",
+     "path": "README.md",
+     "why": "lists frontend and backend Rust web frameworks"
+    },
+    {
+     "kind": "github",
+     "ref": "rust-unofficial/awesome-rust",
+     "path": "README.md",
+     "why": "web programming and wasm sections"
+    }
+   ]
+  },
+  {
+   "kind": "GUI toolkits beyond packaged apps",
+   "why": "Distros package only the GUI crates their shipped apps pull in, missing most toolkits and their sub-crates.",
+   "answers": [
+    {
+     "name": "iced",
+     "aliases": [
+      "Iced"
+     ]
+    },
+    {
+     "name": "slint",
+     "aliases": [
+      "Slint",
+      "sixtyfps"
+     ]
+    },
+    {
+     "name": "druid",
+     "aliases": [
+      "Druid"
+     ]
+    },
+    {
+     "name": "tauri",
+     "aliases": [
+      "Tauri"
+     ]
+    },
+    {
+     "name": "fltk",
+     "aliases": [
+      "fltk-rs"
+     ]
+    },
+    {
+     "name": "eframe",
+     "aliases": []
+    },
+    {
+     "name": "xilem",
+     "aliases": [
+      "Xilem"
+     ]
+    },
+    {
+     "name": "relm4",
+     "aliases": [
+      "Relm4"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://areweguiyet.com/",
+     "path": "",
+     "why": "catalogue of Rust GUI crates"
+    },
+    {
+     "kind": "github",
+     "ref": "rust-unofficial/awesome-rust",
+     "path": "README.md",
+     "why": "GUI section lists toolkits"
+    }
+   ]
+  }
+ ]
+}

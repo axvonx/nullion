@@ -1,7 +1,19 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "8-bit Adam": [
+   "8-bit adam",
+   1
+  ],
+  "ALI-G": [
+   "ali-g",
+   10
+  ],
+  "AdaGC": [
+   "adagc",
+   1
+  ],
   "Adafactor": [
    "adafactor",
    1
@@ -22,8 +34,24 @@
    "bfgs",
    10
   ],
+  "Delta-bar-delta": [
+   "delta-bar-delta",
+   1
+  ],
+  "Extragradient method": [
+   "extragradient",
+   1
+  ],
+  "FISTA": [
+   "fista",
+   1
+  ],
   "Frank-Wolfe": [
    "frank-wolfe",
+   1
+  ],
+  "Full-matrix Adagrad": [
+   "full-matrix adagrad",
    1
   ],
   "Gauss-Newton": [
@@ -34,9 +62,17 @@
    "k-fac",
    3
   ],
+  "Katyusha": [
+   "katyusha",
+   5
+  ],
   "L-BFGS": [
    "l-bfgs",
    3
+  ],
+  "LaProp": [
+   "laprop",
+   2
   ],
   "Levenberg-Marquardt": [
    "levenberg-marquardt",
@@ -44,6 +80,10 @@
   ],
   "Lion": [
    "evolved sign momentum",
+   1
+  ],
+  "Local SGD": [
+   "local sgd",
    1
   ],
   "NAdam": [
@@ -58,13 +98,33 @@
    "newton's method",
    59
   ],
+  "Padam": [
+   "padam",
+   1
+  ],
+  "Projected gradient descent": [
+   "projected gradient descent",
+   1
+  ],
+  "Quickprop": [
+   "quick propagation",
+   2
+  ],
   "RMSProp": [
    "rmsprop",
    7
   ],
+  "SAG": [
+   "stochastic average gradient",
+   1
+  ],
   "SGD": [
    "gradient descent",
    590
+  ],
+  "SWATS": [
+   "swats",
+   19
   ],
   "Schedule-Free AdamW": [
    "schedule-free",
@@ -85,6 +145,10 @@
   "coordinate descent": [
    "coordinate descent",
    4
+  ],
+  "exadam": [
+   "exadam",
+   1
   ],
   "mirror descent": [
    "mirror descent",

@@ -19,3 +19,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Sendmail security bug | The Sendmail security bug. Story (suggested: race) — Generic description; not a named failure
 - Universal Credit (suggested: race) — Welfare benefit and project, not a named software failure
 - Guru Meditation (suggested: race) — Amiga error notice display; error code, not a specific failure
+
+## 2026-12-23
+
+- 1982 Soviet gas pipeline explosion (suggested: race) — Alleged CIA sabotage, an attack story, likely apocryphal; not a named software defect
+- Beresheet (suggested: race) — Spacecraft name; the crash followed a manual command, closer to operator error

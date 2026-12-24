@@ -251,3 +251,15 @@ Bit Flip:
 | links | done | 95 |
 | precision | done | 22 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-23 04:35 UTC (Sonnet; its 1 unsure to Opus, which answered 1; precision check 1/1)
+
+- Accepted into their suggested tiers as (auto), no source names them (1): EIOCBRETRY.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/linux-errno.md: 1.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -254,5 +254,317 @@
  "PALO": {
   "score": 0.56,
   "confidence": 0.74
+ },
+ "EFIDroid": {
+  "score": 1.01,
+  "confidence": 0.64
+ },
+ "Hekate": {
+  "score": 0.96,
+  "confidence": 0.72
+ },
+ "LLB": {
+  "score": 0.74,
+  "confidence": 0.66
+ },
+ "Micronucleus": {
+  "score": 0.8,
+  "confidence": 0.62
+ },
+ "OS2LDR": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "S-Boot": {
+  "score": 0.95,
+  "confidence": 0.54
+ },
+ "tboot": {
+  "score": 0.82,
+  "confidence": 0.72
+ },
+ "XBL": {
+  "score": 0.98,
+  "confidence": 0.52
+ },
+ "XeLL": {
+  "score": 0.54,
+  "confidence": 0.72
+ },
+ "fusée": {
+  "score": 0.89,
+  "confidence": 0.58
+ },
+ "iBEC": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "iBSS": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "Ataboot": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "MXS Bootlets": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "YAMON": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "Little Kernel": {
+  "score": 1.09,
+  "confidence": 0.68
+ },
+ "AT91Bootstrap": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "GAG": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "boot-132": {
+  "score": 0.72,
+  "confidence": 0.62
+ },
+ "kexecboot": {
+  "score": 0.79,
+  "confidence": 0.7
+ },
+ "winresume.exe": {
+  "score": 0.94,
+  "confidence": 0.67
+ },
+ "zfsboot": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "9boot": {
+  "score": 0.95,
+  "confidence": 0.55
+ },
+ "APB": {
+  "score": 0.64,
+  "confidence": 0.64
+ },
+ "Air-Boot": {
+  "score": 0.4,
+  "confidence": 0.78
+ },
+ "SIBYL": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "sash": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "towboot": {
+  "score": 1.04,
+  "confidence": 0.46
+ },
+ "EMILE": {
+  "score": 0.89,
+  "confidence": 0.56
+ },
+ "Easyboot": {
+  "score": 1.38,
+  "confidence": 0.7
+ },
+ "Enoch": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "Hyper": {
+  "score": 0.81,
+  "confidence": 0.6
+ },
+ "Katapult": {
+  "score": 0.73,
+  "confidence": 0.65
+ },
+ "Lanzaboote": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "MINIX boot monitor": {
+  "score": 0.61,
+  "confidence": 0.71
+ },
+ "OpenBLT": {
+  "score": 0.53,
+  "confidence": 0.73
+ },
+ "PMON": {
+  "score": 0.89,
+  "confidence": 0.7
+ },
+ "Pure64": {
+  "score": 0.83,
+  "confidence": 0.7
+ },
+ "Simpleboot": {
+  "score": 0.84,
+  "confidence": 0.72
+ },
+ "Sprout": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "TILO": {
+  "score": 1.15,
+  "confidence": 0.43
+ },
+ "TinyUF2": {
+  "score": 1.13,
+  "confidence": 0.76
+ },
+ "TomatBoot": {
+  "score": 0.34,
+  "confidence": 0.86
+ },
+ "USBaspLoader": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "VMB": {
+  "score": 0.73,
+  "confidence": 0.65
+ },
+ "XPC Bootloader": {
+  "score": 0.66,
+  "confidence": 0.66
+ },
+ "hpux.efi": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "kboot": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "lk2nd": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "nvtboot": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "AFBoot-STM32": {
+  "score": 0.34,
+  "confidence": 0.82
+ },
+ "DELO": {
+  "score": 0.83,
+  "confidence": 0.58
+ },
+ "Gumboot": {
+  "score": 0.92,
+  "confidence": 0.56
+ },
+ "Acronis OS Selector": {
+  "score": 0.91,
+  "confidence": 0.74
+ },
+ "Grub2Win": {
+  "score": 1.03,
+  "confidence": 0.74
+ },
+ "FreeBSD loader": {
+  "score": 1.64,
+  "confidence": 0.6
+ },
+ "ABL": {
+  "score": 1.15,
+  "confidence": 0.41
+ },
+ "BootIt Next Generation": {
+  "score": 0.99,
+  "confidence": 0.7
+ },
+ "BootMii": {
+  "score": 0.95,
+  "confidence": 0.76
+ },
+ "Caterina": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ "FSBL": {
+  "score": 0.91,
+  "confidence": 0.7
+ },
+ "HBOOT": {
+  "score": 1.29,
+  "confidence": 0.73
+ },
+ "Optiboot": {
+  "score": 1.19,
+  "confidence": 0.74
+ },
+ "haiku_loader": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "OpenBSD boot": {
+  "score": 1.22,
+  "confidence": 0.6
+ },
+ "Ranish Partition Manager": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "osloader": {
+  "score": 0.68,
+  "confidence": 0.7
+ },
+ "OpeniBoot": {
+  "score": 0.84,
+  "confidence": 0.7
+ },
+ "System Commander": {
+  "score": 1.25,
+  "confidence": 0.7
+ },
+ "wolfBoot": {
+  "score": 0.66,
+  "confidence": 0.73
+ },
+ "MLO": {
+  "score": 0.9,
+  "confidence": 0.55
+ },
+ "zipl": {
+  "score": 0.86,
+  "confidence": 0.72
+ },
+ "9load": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "Amiboot": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "BOOTBOOT": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "CBoot": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "Chimera": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "CoLo": {
+  "score": 0.86,
+  "confidence": 0.58
  }
 }

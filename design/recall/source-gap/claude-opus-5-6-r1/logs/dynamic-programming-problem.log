@@ -1,0 +1,20 @@
+--- opus call, 42s, exit 0, prompt 9716 chars, stdout 10332 chars
+, "ref": "Category:Computer vision", "path": "", "why": "vision methods including stereo matching"},
+{"kind": "wiki", "ref": "Category:Geometric algorithms", "path": "", "why": "triangulation and related algorithms"}
+]},
+{"kind": "database and compiler optimization problems", "why": "The source trees implement these under internal function names, so harvesting by head words such as algorithm or problem misses the names used in papers.", "answers": [
+{"name": "join order optimization", "aliases": ["join ordering", "join ordering problem"]},
+{"name": "Selinger algorithm", "aliases": ["Selinger optimizer", "System R join ordering"]},
+{"name": "DPccp", "aliases": ["DPccp algorithm"]},
+{"name": "DPhyp", "aliases": ["DPhyp algorithm"]},
+{"name": "DPsize", "aliases": ["DPsize algorithm"]},
+{"name": "DPsub", "aliases": ["DPsub algorithm"]},
+{"name": "Aho–Johnson algorithm", "aliases": ["Aho-Johnson", "optimal code generation for expression trees"]},
+{"name": "BURS instruction selection", "aliases": ["BURS", "bottom-up rewrite system", "tree-pattern instruction selection"]}
+], "sources": [
+{"kind": "local", "ref": "src/postgres/src/backend/optimizer/README", "path": "", "why": "describes the DP join search"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Query_optimization", "path": "", "why": "covers join ordering and Selinger's DP"},
+{"kind": "github", "ref": "duckdb/duckdb", "path": "src/optimizer/join_order", "why": "join order enumeration code citing DP algorithms"}
+]}
+]}
+stderr: usage: 6938 in, 5669 out

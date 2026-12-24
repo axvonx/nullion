@@ -25,6 +25,7 @@ id: dns-record-type · domain: os-systems · status: approved
 - EUI48 | MAC address (auto)
 - TLSA | TLS association | DANE | DNS-based Authentication of Named Entities (auto)
 - URI | uniform resource identifier | URI record (auto)
+- IPN (auto)
 
 ## Race condition
 - CAA | certification authority authorization | CA authorization | CAA record | DNS Certification Authority Authorization | Certificate Authority Authorization | DNS CAA (auto)
@@ -80,7 +81,7 @@ id: dns-record-type · domain: os-systems · status: approved
 - TALINK | Trust Anchor Link (auto)
 - UINFO (auto)
 - GID | Group Identifier (auto)
-- DOA (auto)
+- DOA | Distributed Object Address (auto)
 - TA | DNSSEC Trust Authorities (auto)
 - NBSTAT (auto)
 - HINFO | host info | host information (auto)
@@ -108,7 +109,13 @@ id: dns-record-type · domain: os-systems · status: approved
 - X25 (auto)
   note: RFC 1183's record mapping a name to an X.25 packet-switched network address.
 - DELEG (auto)
+- CLA (auto)
 
 ## Bit Flip
 - NULL
   note: The experimental NULL record (type 10, RFC 1035) can carry arbitrary binary data up to 65535 bytes, so the iodine DNS-tunnelling tool uses it by default to smuggle IP traffic through DNS.
+
+## Inbox
+- AIDISCA (suggested: heisenbug)
+- AIINDEX (suggested: heisenbug)
+- NXNAME | NXNAME/nxname-completed-template (suggested: heisenbug)

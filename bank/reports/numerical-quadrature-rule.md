@@ -194,3 +194,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/numerical-quadrature-rule.md: 1.
 - Left for you in the Inbox: 5 (5 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 23:11 UTC (Sonnet; its 9 unsure to Opus, which answered 9; precision check 9/10; flagged (stayed in the Inbox): unscented transform (A method for propagating mean and covariance through nonlinear maps (Kalman filtering). Related to Gaussian quadrature but not named as an integral rule for definite integrals; the scope is quadrature rules, so it's a neighbouring concept.))
+
+- Accepted into their suggested tiers as (auto), no source names them (20): Ooura–Mori quadrature, Alpert quadrature, Bažant–Oh rules, Filon–Clenshaw–Curtis rule, Duffy transformation quadrature, Durand's rule, Gauss–Turán quadrature, Kapur–Rokhlin quadrature, Longman's method, McLaren's rule, Milne's rule, Padua points cubature, Shovelton's rule, Telles quadrature, WSABI, adaptive Gauss–Hermite quadrature, kernel herding, kernel quadrature, polynomial lattice rule, spherical-radial cubature rule.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/numerical-quadrature-rule.md: 3.
+- Left for you in the Inbox: 6 (6 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

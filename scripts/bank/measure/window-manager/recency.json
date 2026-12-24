@@ -1,10 +1,15 @@
 {
  "measured": "2026-12-01",
  "since": "2024-12-01",
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "tide": {
-  "wiki": 0.587,
-  "hn": 0.84
+  "wiki": 0.582,
+  "hn": 0.831
  },
- "rises": {}
+ "rises": {
+  "Niri": {
+   "how": "both",
+   "signals": "hn \"niri + wayland\": 7 in the two years to 2024-12, 123 since (66 of them in the last 12 months), by 6 people before and 89 since in 77 threads; wiki Niri: no recorded readers in 2024-11 under this or a former title, 655 a month now"
+  }
+ }
 }

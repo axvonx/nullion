@@ -77,3 +77,142 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - Cydra-5 (suggested: race) — Single minisupercomputer machine; its ISA has no separate name.
 - IBM System/38 (suggested: race) — Computer system; programmer-visible MI is a virtual ISA, IMPI hidden.
+
+## 2026-12-23
+
+- TeraScale (suggested: leak) — GPU microarchitecture name, not an ISA.
+- picoChip (suggested: heisenbug) — Company and chip name, not an ISA.
+- CDC Cyber (suggested: leak) — Product line spanning several distinct ISAs, not one ISA
+- CII Iris 50 (suggested: heisenbug) — Specific mainframe model, not a named ISA.
+- CII Iris 80 (suggested: heisenbug) — Specific mainframe model, not a named ISA.
+- Clary DE 60 (suggested: heisenbug) — Single computer model, not an ISA.
+- D 17B (suggested: heisenbug) — Single computer model, not an ISA.
+- DATANET 30 (suggested: heisenbug) — Single computer model, not an ISA.
+- DDP-24 (suggested: race) — Single computer model, not an ISA.
+- DRTE Computer (suggested: heisenbug) — One-off research computer, not a named ISA.
+- Datasaab D2 (suggested: heisenbug) — Single computer model, not an ISA.
+- EMIDEC 1100 (suggested: heisenbug) — Single computer model, not an ISA.
+- ETA10 (suggested: heisenbug) — Supercomputer product, not a named ISA.
+- Electrologica X1 (suggested: heisenbug) — Single computer model, not an ISA.
+- Electrologica X8 (suggested: heisenbug) — Single computer model, not an ISA.
+- Electronic Recording Machine, Accounting (suggested: heisenbug) — Single computer model, not an ISA.
+- Elektronika 60 (suggested: heisenbug) — Machine model; its ISA is PDP-11 compatible.
+- Elliott 900 | Elliot 900 (suggested: race) — Single computer model, not an ISA.
+- Elliott 503 (suggested: heisenbug) — Single computer model, not an ISA.
+- English Electric KDF8 (suggested: heisenbug) — Single computer model, not an ISA.
+- English Electric System 4 (suggested: heisenbug) — Computer family compatible with S/360, not its own ISA.
+- Felix C (suggested: heisenbug) — Single computer model, not an ISA.
+- Ferranti Orion (suggested: heisenbug) — Single computer model, not an ISA.
+- Ferranti Packard 6000 (suggested: heisenbug) — Single computer model, not an ISA.
+- Ferranti Sirius (suggested: heisenbug) — Single computer model, not an ISA.
+- Flex machine (suggested: heisenbug) — Single research machine, not a named ISA.
+- Focus (suggested: heisenbug) — Disambiguation page, not an ISA.
+- GE-200 series (suggested: race) — Computer series, not a named ISA.
+- GE-400 series (suggested: heisenbug) — Computer series, not a named ISA.
+- GE/PAC 4000 (suggested: heisenbug) — Single computer model, not an ISA.
+- GEC 2050 (suggested: heisenbug) — Single computer model, not an ISA.
+- GEC Series 63 (suggested: heisenbug) — Computer series, not a named ISA.
+- HITAC S-3000 (suggested: heisenbug) — Mainframe model line, not a named ISA.
+- HLH Orion (suggested: heisenbug) — Single computer model, not an ISA.
+- Harwell CADET (suggested: heisenbug) — Single computer model, not an ISA.
+- Honeywell 200 (suggested: leak) — Computer model, not a named ISA.
+- Honeywell 800 (suggested: leak) — Single computer model, not an ISA.
+- IBM 1800 | IBM 1800 Data Acquisition and Control System (suggested: race) — A single machine/product, not a named ISA.
+- IBM 4020 Military Computer (suggested: heisenbug) — Single military computer model, not a named ISA.
+- IBM 700/7000 series (suggested: race) — Umbrella for several incompatible ISAs, not one ISA
+- IBM 7030 Stretch (suggested: race) — Single machine, not a named ISA.
+- IBM 7040 (suggested: race) — Single machine model, not a named ISA.
+- IBM 7080 (suggested: heisenbug) — Single machine model, not a named ISA.
+- IBM 7090/7094 | IBM 7090/94 IBSYS (suggested: race) — Machine models, not a named ISA.
+- IBM 7950 Harvest (suggested: heisenbug) — Single special-purpose machine, not a named ISA.
+- IBM 8000 (suggested: heisenbug) — Single machine model, not a named ISA.
+- IBM 8100 (suggested: heisenbug) — Machine product line, not a named ISA.
+- IBM M44/44X (suggested: heisenbug) — Experimental machine, not a named ISA.
+- IBM System/32 (suggested: heisenbug) — Machine model, not a named ISA.
+- IBM System/34 (suggested: race) — Machine model, not a named ISA.
+- ICL Distributed Array Processor (suggested: heisenbug) — Array processor machine, not a named ISA.
+- ICT 1301 (suggested: race) — Single machine model, not a named ISA.
+- ILLIAC II (suggested: heisenbug) — Single research machine, not a named ISA.
+- K 202 (suggested: heisenbug) — Single machine model, not a named ISA.
+- LEO (suggested: race) — Machine/computer series name, not an ISA.
+- LINC 8 (suggested: heisenbug) — Machine model, not a named ISA.
+- Lockheed MAC 16 (suggested: heisenbug) — Single machine model, not a named ISA.
+- MAGSTEC (suggested: heisenbug) — Single machine, not a named ISA.
+- MANIAC III (suggested: heisenbug) — Single machine, not a named ISA.
+- MDS 2400 (suggested: heisenbug) — Machine product, not a named ISA.
+- MERA 300 (suggested: heisenbug) — Machine product, not a named ISA.
+- MIR (suggested: race) — Machine model, not a named ISA.
+- MOBIDIC (suggested: heisenbug) — Single machine, not a named ISA.
+- Mailüfterl (suggested: race) — Single machine, not a named ISA.
+- Metrovick 950 (suggested: heisenbug) — Single machine, not a named ISA.
+- Minsk family of computers (suggested: race) — Machine family name, not a named ISA.
+- Mitra 15 (suggested: leak) — Machine model, not a named ISA.
+- Model 109 (suggested: heisenbug) — Machine model, not a named ISA.
+- Monrobot XI (suggested: heisenbug) — Single machine, not a named ISA.
+- NCR 304 (suggested: heisenbug) — Single machine model, not a named ISA.
+- NCR 315 (suggested: race) — Single machine model, not a named ISA.
+- NCR Century 100 (suggested: race) — A specific computer model, not an ISA.
+- ND-812 (suggested: heisenbug) — A specific minicomputer model.
+- NOMAD (suggested: heisenbug) — A database and language product, not an ISA.
+- Nairi (suggested: heisenbug) — A specific computer model.
+- Nicolet 1080 (suggested: race) — A specific instrument computer model.
+- Nord-1 (suggested: race) — A specific minicomputer model.
+- Nord-10 (suggested: race) — A specific minicomputer model.
+- Nord-100 (suggested: race) — A specific minicomputer model.
+- Nord-5 (suggested: race) — A specific computer model.
+- PB 250 (suggested: heisenbug) — A specific computer model.
+- PC12 minicomputer (suggested: heisenbug) — A specific minicomputer model.
+- PDP-16 (suggested: race) — A register-transfer module system, not a processor ISA.
+- Patinho Feio (suggested: heisenbug) — A specific computer model.
+- Powernode 9080 (suggested: heisenbug) — A specific computer model.
+- Programmed Data Processor (suggested: npe) — A product line name, not one ISA.
+- RCA 1600 (suggested: race) — A specific minicomputer model.
+- Raytheon 704 (suggested: race) — A specific computer model.
+- ReserVec (suggested: heisenbug) — A specific computer model.
+- Robotron K 1820 (suggested: race) — A specific computer model.
+- Robotron K 1840 (suggested: race) — A specific computer model.
+- Royal Radar Establishment Automatic Computer (suggested: heisenbug) — A specific computer model.
+- SDS 9 Series (suggested: race) — A computer product line.
+- SDS 930 (suggested: race) — A specific computer model.
+- SDS 940 (suggested: race) — A specific computer model.
+- SM 1420 (suggested: heisenbug) — A specific computer model.
+- SM 4 (suggested: heisenbug) — A specific computer model.
+- SM EVM (suggested: race) — A computer family name, not an ISA.
+- SOLIDAC (suggested: heisenbug) — A specific computer model.
+- Sbase (suggested: heisenbug) — A specific computer model.
+- Selenia GP 16 (suggested: heisenbug) — A specific computer model.
+- Shc (suggested: heisenbug) — A specific computer model or a namesake.
+- Singer System Ten (suggested: heisenbug) — A specific computer model.
+- Siris 8 (suggested: heisenbug) — A specific computer model.
+- Strela | Strela computer (suggested: race) — A specific computer model.
+- TDV 2200 (suggested: heisenbug) — A specific computer model.
+- TENET 210 (suggested: heisenbug) — A single mainframe model, not a named ISA.
+- TRADIC (suggested: heisenbug) — A single transistorized machine, not an ISA.
+- Ternac (suggested: heisenbug) — An experimental one-off ternary machine, not a named ISA.
+- Tinlib (suggested: heisenbug) — Library automation software, not an ISA
+- Titan (suggested: race) — A disambiguation page, not an ISA.
+- UNIVAC 1101 (suggested: heisenbug) — A single machine model, not a named ISA.
+- UNIVAC 1102 (suggested: heisenbug) — A single machine model, not a named ISA.
+- UNIVAC 1103 (suggested: race) — A single machine model, not a named ISA.
+- UNIVAC 1105 (suggested: heisenbug) — A single machine model, not a named ISA.
+- UNIVAC 490 (suggested: heisenbug) — A single machine model, not a named ISA.
+- UNIVAC 9000 series (suggested: heisenbug) — A product line of IBM System/360-compatible machines, not an ISA name.
+- UNIVAC BP (suggested: heisenbug) — A single minicomputer model, not a named ISA.
+- UNIVAC I (suggested: leak) — A single machine, not a named ISA.
+- UNIVAC II (suggested: race) — A single machine model, not a named ISA.
+- UNIVAC III (suggested: heisenbug) — A single machine model, not a named ISA.
+- UNIVAC LARC (suggested: race) — A single machine model, not a named ISA.
+- UNIVAC Series 70 (suggested: heisenbug) — A product line compatible with IBM System/360, not its own ISA.
+- UNIVAC Series 90 (suggested: heisenbug) — A product line compatible with IBM System/360, not its own ISA.
+- UNIVAC Solid State (suggested: heisenbug) — A single machine model, not a named ISA.
+- VP/CSS (suggested: heisenbug) — An operating system, not an ISA.
+- Xilp (suggested: heisenbug) — A disambiguation page, not an ISA.
+- Z23 (suggested: heisenbug) — A disambiguation page for a single machine model, not an ISA.
+- Z25 (suggested: heisenbug) — A disambiguation page for a single machine model, not an ISA.
+- Alto II | alto2 (suggested: race) — Workstation with microcoded emulation, not a named ISA
+- ARM7 (suggested: leak) — A core implementation, not an ISA name.
+- cubeqcpu (suggested: heisenbug) — One-off arcade bit-slice microcode engine, not a named ISA
+- esrip (suggested: heisenbug) — One-off arcade bit-slice graphics engine, not a named ISA
+- IE-15 (suggested: heisenbug) — Soviet terminal; its discrete-logic CPU has no named ISA
+- mpk1839 (suggested: heisenbug) — Soviet K1839 kit implementing VAX-compatible architecture; an implementation, not own ISA
+- RSP (suggested: race) — N64 coprocessor chip implementing a MIPS subset; an implementation

@@ -1,0 +1,671 @@
+{
+ "cid": "error-code",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "quantum error-correcting codes",
+   "why": "The sources are classical: kernel code, a classical FEC toolbox and general error-correction categories, while quantum codes are filed under quantum computing.",
+   "answers": [
+    {
+     "name": "Surface code",
+     "aliases": [
+      "planar code",
+      "rotated surface code"
+     ]
+    },
+    {
+     "name": "Toric code",
+     "aliases": [
+      "Kitaev toric code",
+      "Kitaev code"
+     ]
+    },
+    {
+     "name": "Shor code",
+     "aliases": [
+      "nine-qubit code",
+      "9-qubit Shor code"
+     ]
+    },
+    {
+     "name": "Steane code",
+     "aliases": [
+      "seven-qubit code",
+      "7-qubit code"
+     ]
+    },
+    {
+     "name": "Five-qubit code",
+     "aliases": [
+      "five-qubit perfect code",
+      "5-qubit code"
+     ]
+    },
+    {
+     "name": "Bacon-Shor code",
+     "aliases": [
+      "Bacon–Shor code"
+     ]
+    },
+    {
+     "name": "GKP code",
+     "aliases": [
+      "Gottesman-Kitaev-Preskill code"
+     ]
+    },
+    {
+     "name": "Color code",
+     "aliases": [
+      "colour code",
+      "topological color code"
+     ]
+    },
+    {
+     "name": "CSS code",
+     "aliases": [
+      "Calderbank-Shor-Steane code"
+     ]
+    },
+    {
+     "name": "Bivariate bicycle code",
+     "aliases": [
+      "BB code",
+      "gross code"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "errorcorrectionzoo/eczoo_data",
+     "path": "codes/quantum",
+     "why": "one file per quantum code"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Quantum_error_correction",
+     "path": "",
+     "why": "names the main quantum codes"
+    }
+   ]
+  },
+  {
+   "kind": "catalogued CRC parameter variants",
+   "why": "Kernel trees hold only the CRCs an OS needs, and wiki categories have one article for the whole CRC family.",
+   "answers": [
+    {
+     "name": "CRC-16/MODBUS",
+     "aliases": [
+      "Modbus CRC",
+      "CRC-16-MODBUS"
+     ]
+    },
+    {
+     "name": "CRC-16/XMODEM",
+     "aliases": [
+      "XMODEM CRC",
+      "CRC-16-XMODEM"
+     ]
+    },
+    {
+     "name": "CRC-32/BZIP2",
+     "aliases": [
+      "bzip2 CRC",
+      "CRC-32-BZIP2"
+     ]
+    },
+    {
+     "name": "CRC-24/OPENPGP",
+     "aliases": [
+      "CRC-24",
+      "OpenPGP CRC-24"
+     ]
+    },
+    {
+     "name": "CRC-15/CAN",
+     "aliases": [
+      "CRC-15-CAN",
+      "CAN CRC"
+     ]
+    },
+    {
+     "name": "CRC-5/USB",
+     "aliases": [
+      "CRC-5-USB"
+     ]
+    },
+    {
+     "name": "CRC-8/MAXIM-DOW",
+     "aliases": [
+      "CRC-8/MAXIM",
+      "Dallas 1-Wire CRC"
+     ]
+    },
+    {
+     "name": "CRC-16/DNP",
+     "aliases": [
+      "CRC-16-DNP",
+      "DNP3 CRC"
+     ]
+    },
+    {
+     "name": "CRC-8/AUTOSAR",
+     "aliases": [
+      "CRC-8-AUTOSAR"
+     ]
+    },
+    {
+     "name": "CRC-64/XZ",
+     "aliases": [
+      "CRC-64-XZ"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://reveng.sourceforge.io/crc-catalogue/all.htm",
+     "path": "",
+     "why": "the standard catalogue of named CRCs"
+    },
+    {
+     "kind": "github",
+     "ref": "mrhooray/crc-catalog",
+     "path": "src",
+     "why": "RevEng catalogue as constants"
+    }
+   ]
+  },
+  {
+   "kind": "identifier check-digit schemes from standards and national registries",
+   "why": "The sources are systems code and theory categories, while these schemes live in ISO, banking, vehicle, health and tax numbering rules.",
+   "answers": [
+    {
+     "name": "ISO 7064 Mod 97-10",
+     "aliases": [
+      "MOD 97-10",
+      "mod 97"
+     ]
+    },
+    {
+     "name": "ISO 7064 Mod 11-2",
+     "aliases": [
+      "MOD 11-2"
+     ]
+    },
+    {
+     "name": "ISO 7064 Mod 11,10",
+     "aliases": [
+      "MOD 11,10",
+      "Mod 11-10"
+     ]
+    },
+    {
+     "name": "ISO 7064 Mod 37,36",
+     "aliases": [
+      "MOD 37,36",
+      "Mod 37-36"
+     ]
+    },
+    {
+     "name": "IBAN check digits",
+     "aliases": [
+      "IBAN checksum"
+     ]
+    },
+    {
+     "name": "VIN check digit",
+     "aliases": [
+      "vehicle identification number check digit"
+     ]
+    },
+    {
+     "name": "ABA routing number check digit",
+     "aliases": [
+      "routing number checksum",
+      "ABA checksum"
+     ]
+    },
+    {
+     "name": "EAN-13 check digit",
+     "aliases": [
+      "GTIN check digit",
+      "GS1 check digit"
+     ]
+    },
+    {
+     "name": "UPC check digit",
+     "aliases": [
+      "UPC-A check digit"
+     ]
+    },
+    {
+     "name": "ISSN check digit",
+     "aliases": [
+      "ISSN checksum"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "arthurdejong/python-stdnum",
+     "path": "stdnum",
+     "why": "one module per identifier, plus iso7064"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Check_digit",
+     "path": "",
+     "why": "lists check-digit schemes by identifier"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/ISO/IEC_7064",
+     "path": "",
+     "why": "lists the ISO 7064 systems"
+    }
+   ]
+  },
+  {
+   "kind": "storage-array and distributed-storage erasure codes",
+   "why": "Kernel lib and a channel-coding toolbox cover RAID 6 and telecom FEC, not the array and repair-efficient codes from storage papers and cloud systems.",
+   "answers": [
+    {
+     "name": "EVENODD",
+     "aliases": [
+      "EVENODD code",
+      "even-odd code"
+     ]
+    },
+    {
+     "name": "Row-Diagonal Parity",
+     "aliases": [
+      "RDP",
+      "RDP code"
+     ]
+    },
+    {
+     "name": "X-Code",
+     "aliases": [
+      "X-code array code"
+     ]
+    },
+    {
+     "name": "STAR code",
+     "aliases": [
+      "STAR"
+     ]
+    },
+    {
+     "name": "Locally repairable code",
+     "aliases": [
+      "LRC",
+      "local reconstruction code"
+     ]
+    },
+    {
+     "name": "Regenerating code",
+     "aliases": [
+      "regenerating codes",
+      "MSR code"
+     ]
+    },
+    {
+     "name": "Clay code",
+     "aliases": [
+      "coupled-layer code",
+      "Clay codes"
+     ]
+    },
+    {
+     "name": "Cauchy Reed-Solomon",
+     "aliases": [
+      "Cauchy Reed-Solomon code",
+      "CRS code"
+     ]
+    },
+    {
+     "name": "Liberation code",
+     "aliases": [
+      "Liberation codes"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ceph/ceph",
+     "path": "src/erasure-code",
+     "why": "Jerasure, LRC, SHEC and Clay plugins"
+    },
+    {
+     "kind": "github",
+     "ref": "errorcorrectionzoo/eczoo_data",
+     "path": "codes/classical",
+     "why": "includes array and distributed-storage codes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Erasure_code",
+     "path": "",
+     "why": "names erasure code families"
+    }
+   ]
+  },
+  {
+   "kind": "algebraic and combinatorial codes from coding-theory literature",
+   "why": "The encoder library and kernels list only deployed codes, and the wiki categories only those with their own article filed there.",
+   "answers": [
+    {
+     "name": "Kerdock code",
+     "aliases": [
+      "Kerdock codes"
+     ]
+    },
+    {
+     "name": "Preparata code",
+     "aliases": [
+      "Preparata codes"
+     ]
+    },
+    {
+     "name": "Nordstrom-Robinson code",
+     "aliases": [
+      "Nordstrom–Robinson code"
+     ]
+    },
+    {
+     "name": "Gabidulin code",
+     "aliases": [
+      "rank-metric code",
+      "Gabidulin codes"
+     ]
+    },
+    {
+     "name": "Quadratic residue code",
+     "aliases": [
+      "QR code (coding theory)"
+     ]
+    },
+    {
+     "name": "Goppa code",
+     "aliases": [
+      "binary Goppa code"
+     ]
+    },
+    {
+     "name": "Simplex code",
+     "aliases": [
+      "simplex codes"
+     ]
+    },
+    {
+     "name": "Ternary Golay code",
+     "aliases": [
+      "perfect ternary Golay code"
+     ]
+    },
+    {
+     "name": "Alternant code",
+     "aliases": [
+      "alternant codes"
+     ]
+    },
+    {
+     "name": "Hermitian code",
+     "aliases": [
+      "Hermitian codes"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Coding theory",
+     "path": "",
+     "why": "parent category with codes filed outside error correction"
+    },
+    {
+     "kind": "github",
+     "ref": "errorcorrectionzoo/eczoo_data",
+     "path": "codes/classical",
+     "why": "one file per classical code"
+    },
+    {
+     "kind": "url",
+     "ref": "https://errorcorrectionzoo.org/all",
+     "path": "",
+     "why": "index of all named codes"
+    }
+   ]
+  },
+  {
+   "kind": "optical-transport and high-speed Ethernet FEC",
+   "why": "These codes are named in ITU-T, IEEE 802.3 and OIF documents and run in hardware, so they rarely appear as software encoders or wiki articles.",
+   "answers": [
+    {
+     "name": "Staircase code",
+     "aliases": [
+      "staircase codes",
+      "staircase FEC"
+     ]
+    },
+    {
+     "name": "Zipper code",
+     "aliases": [
+      "zipper codes"
+     ]
+    },
+    {
+     "name": "oFEC",
+     "aliases": [
+      "open FEC",
+      "OpenROADM FEC"
+     ]
+    },
+    {
+     "name": "cFEC",
+     "aliases": [
+      "concatenated FEC",
+      "400ZR CFEC"
+     ]
+    },
+    {
+     "name": "KP4 FEC",
+     "aliases": [
+      "RS(544,514)",
+      "KP-FEC"
+     ]
+    },
+    {
+     "name": "KR4 FEC",
+     "aliases": [
+      "RS(528,514)",
+      "KR-FEC"
+     ]
+    },
+    {
+     "name": "BASE-R FEC",
+     "aliases": [
+      "Firecode FEC",
+      "FC-FEC"
+     ]
+    },
+    {
+     "name": "G.709 FEC",
+     "aliases": [
+      "GFEC",
+      "RS(255,239)"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "",
+     "why": "ethtool and NIC drivers name the BASE-R and RS FEC modes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://errorcorrectionzoo.org/all",
+     "path": "",
+     "why": "indexes staircase and related product-like codes"
+    }
+   ]
+  },
+  {
+   "kind": "telegraph, radio and early-computer codes",
+   "why": "The sources lean to modern software, so pre-1980 hardware codes and radioteletype alphabets fall outside them.",
+   "answers": [
+    {
+     "name": "Two-out-of-five code",
+     "aliases": [
+      "2-out-of-5 code",
+      "2 of 5 code"
+     ]
+    },
+    {
+     "name": "Bi-quinary coded decimal",
+     "aliases": [
+      "biquinary code",
+      "bi-quinary code"
+     ]
+    },
+    {
+     "name": "CCIR 476",
+     "aliases": [
+      "SITOR code",
+      "AMTOR code"
+     ]
+    },
+    {
+     "name": "Moore code",
+     "aliases": [
+      "Moore ARQ code",
+      "van Duuren code"
+     ]
+    },
+    {
+     "name": "Hagelbarger code",
+     "aliases": [
+      "Hagelbarger codes"
+     ]
+    },
+    {
+     "name": "Fire code",
+     "aliases": [
+      "Fire codes"
+     ]
+    },
+    {
+     "name": "Longitudinal redundancy check",
+     "aliases": [
+      "LRC",
+      "horizontal redundancy check"
+     ]
+    },
+    {
+     "name": "Vertical redundancy check",
+     "aliases": [
+      "VRC",
+      "transverse redundancy check"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "older computing terms, including redundancy checks"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Constant-weight_code",
+     "path": "",
+     "why": "covers m-of-n codes and their historical uses"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/CCIR_476",
+     "path": "",
+     "why": "the radioteletype code and its relatives"
+    }
+   ]
+  },
+  {
+   "kind": "insertion/deletion and DNA-storage codes",
+   "why": "The sources assume bit flips and erasures, while codes for lost or inserted symbols appear mainly in papers, many of them recent.",
+   "answers": [
+    {
+     "name": "Varshamov-Tenengolts code",
+     "aliases": [
+      "VT code",
+      "Varshamov–Tenengolts code"
+     ]
+    },
+    {
+     "name": "Tenengolts code",
+     "aliases": [
+      "non-binary VT code",
+      "q-ary VT code"
+     ]
+    },
+    {
+     "name": "Helberg code",
+     "aliases": [
+      "Helberg codes"
+     ]
+    },
+    {
+     "name": "Marker code",
+     "aliases": [
+      "marker codes"
+     ]
+    },
+    {
+     "name": "Watermark code",
+     "aliases": [
+      "Davey-MacKay code",
+      "Davey-MacKay watermark code"
+     ]
+    },
+    {
+     "name": "HEDGES",
+     "aliases": [
+      "HEDGES code"
+     ]
+    },
+    {
+     "name": "DNA Fountain",
+     "aliases": [
+      "DNA Fountain code"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://errorcorrectionzoo.org/all",
+     "path": "",
+     "why": "indexes insertion-deletion and DNA storage codes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Deletion_channel",
+     "path": "",
+     "why": "entry point for deletion-correcting codes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/DNA_digital_data_storage",
+     "path": "",
+     "why": "describes DNA storage coding schemes"
+    }
+   ]
+  }
+ ]
+}

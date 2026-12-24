@@ -1,0 +1,18 @@
+{
+ "since": "dfcdb507",
+ "new": 51,
+ "flags": [
+  {
+   "name": "Byte-range lock",
+   "v": "same",
+   "why": "POSIX record locks are byte-range locks; two names for one thing",
+   "of": "record lock"
+  },
+  {
+   "name": "turnstile",
+   "v": "out",
+   "why": "Solaris turnstile is a sleep queue for blocked threads, not a lock"
+  }
+ ],
+ "applied": true
+}

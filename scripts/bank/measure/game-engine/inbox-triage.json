@@ -1,4 +1,16 @@
 {
+ "ADLENGINE": [
+  {
+   "first_why": "Obscure itch.io entry; unclear whether it is a runtime engine.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "Unknown itch.io listing; cannot verify"
+  }
+ ],
  "Adventure Creator": [
   {
    "outcome": "rejected",
@@ -6,6 +18,36 @@
    "verdict": "reject",
    "when": "2026-12-22 05:27 UTC",
    "why": "Unity asset plugin for adventure games, a tool not an engine"
+  }
+ ],
+ "Amulet": [
+  {
+   "first_why": "Lua 2D toolkit; may be a library rather than an engine.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "Lua game toolkit/framework, like LÖVE (out)"
+  }
+ ],
+ "Arcade Game Designer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "AGD is a real Spectrum arcade game creation engine/tool by Jonathan Cauldwell"
+  }
+ ],
+ "Asura": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "Asura is Rebellion's proprietary engine (Sniper Elite, Zombie Army)"
   }
  ],
  "Avalanche Engine": [
@@ -17,6 +59,45 @@
    "why": "Avalanche Studios' in-house engine (Just Cause), publicly named"
   }
  ],
+ "BGI/Ethornell": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "BGI/Ethornell is a real visual novel engine by Shiina (Buriko)"
+  }
+ ],
+ "Bezel Engine": [
+  {
+   "first_why": "Bezel Engine is obscure; unsure it is a real named engine",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "Unknown engine name; no source behind it"
+  }
+ ],
+ "Bitsy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "Bitsy is a real minimal game-making engine, listed on itch.io"
+  }
+ ],
+ "Blam Engine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "Blam is Bungie's Halo engine, a real proprietary engine"
+  }
+ ],
  "CHASM": [
   {
    "outcome": "rejected",
@@ -24,6 +105,28 @@
    "verdict": "reject",
    "when": "2026-12-18 01:29 UTC",
    "why": "CHASM is a game, not an engine."
+  }
+ ],
+ "CatSystem2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "CatSystem2 is a real Japanese visual novel engine"
+  }
+ ],
+ "Clickteam Fusion 2.5": [
+  {
+   "first_why": "Version and URL form of Clickteam Fusion; canonical answer unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Clickteam Fusion",
+   "outcome": "aliased to Clickteam Fusion",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "Version of Clickteam Fusion"
   }
  ],
  "Daedalic Engine": [
@@ -38,6 +141,43 @@
    "why": "Daedalic used Visionaire Studio and Unity; no engine publicly named Daedalic Engine"
   }
  ],
+ "DarkPlaces": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "DarkPlaces is a real Quake engine fork with a public name"
+  }
+ ],
+ "Dragon Engine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "Dragon Engine is RGG Studio's proprietary engine"
+  }
+ ],
+ "DragonRuby": [
+  {
+   "of": "DragonRuby Game Toolkit",
+   "outcome": "left: alias of 'DragonRuby Game Toolkit', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "Short name and site of DragonRuby Game Toolkit."
+  }
+ ],
+ "DragonRuby Game Toolkit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "Real, named Ruby game engine/toolkit, publicly licensable."
+  }
+ ],
  "Druid": [
   {
    "first_why": "Druid listed on awesome list; unverified, namesake ambiguity.",
@@ -48,6 +188,30 @@
    "verdict": "reject",
    "when": "2026-12-18 01:29 UTC",
    "why": "Druid is a UI component library, not a game engine."
+  }
+ ],
+ "EDuke32": [
+  {
+   "first_why": "EDuke32 is a Build engine source port; port versus engine unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "Build-derived engine; standalone games such as Ion Fury build on it"
+  }
+ ],
+ "EasyRPG": [
+  {
+   "first_why": "Reimplements the RPG Maker 2000/2003 runtime; could count as an interpreter.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "Interpreter of RPG Maker games; interpreters are out"
   }
  ],
  "Echo": [
@@ -62,6 +226,57 @@
    "why": "Echo is an open-source C++ 3D game engine with an editor."
   }
  ],
+ "Enfusion": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "Enfusion is Bohemia Interactive's engine (Arma Reforger)"
+  }
+ ],
+ "Evolution Engine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "Evolution Engine is Digital Extremes' engine used for Warframe"
+  }
+ ],
+ "FTEQW": [
+  {
+   "first_why": "FTEQW is a Quake engine source port; port versus engine unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "Quake-derived engine used for standalone games"
+  }
+ ],
+ "Flickgame": [
+  {
+   "first_why": "Simple web tool for making games; engine status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "Stephen Lavelle's small web game-making engine"
+  }
+ ],
+ "ForzaTech": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "ForzaTech is Turn 10/Playground's proprietary engine"
+  }
+ ],
  "Foundation Engine": [
   {
    "first_why": "Several unrelated engines called Foundation; unclear which, if any, is meant",
@@ -72,6 +287,36 @@
    "verdict": "accept",
    "when": "2026-12-22 05:27 UTC",
    "why": "Crystal Dynamics' in-house Foundation engine, used for Tomb Raider (2013)"
+  }
+ ],
+ "GZDoom": [
+  {
+   "first_why": "GZDoom is a Doom source port; port versus engine unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "Doom-derived engine powering standalone games like Hedon"
+  }
+ ],
+ "Graphic Adventure Creator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "Graphic Adventure Creator is a real adventure game engine/authoring system"
+  }
+ ],
+ "Hedgehog Engine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "Hedgehog Engine is Sonic Team's proprietary engine"
   }
  ],
  "Hydra Engine": [
@@ -98,6 +343,15 @@
    "why": "Inferno game engine project on an engine-dev list; Wikipedia hit is a namesake."
   }
  ],
+ "Isogenic Engine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "Isogenic Engine is a real JavaScript game engine"
+  }
+ ],
  "JNGL": [
   {
    "first_why": "JNGL is a C++ 2D game library; framework versus engine unclear.",
@@ -108,6 +362,18 @@
    "verdict": "reject",
    "when": "2026-12-18 01:29 UTC",
    "why": "JNGL is 'Just a Neat Game Library': a library, which is out."
+  }
+ ],
+ "KAPLAY": [
+  {
+   "first_why": "JavaScript game library (formerly Kaboom.js); library versus engine unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "JavaScript game library (formerly Kaboom.js)"
   }
  ],
  "Limitless Engine": [
@@ -155,6 +421,15 @@
    "why": "MOLEK-SYNTEZ is a game, not an engine."
   }
  ],
+ "Magma Engine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "Magma Engine is Square Enix's proprietary engine, though obscure"
+  }
+ ],
  "Medium Engine": [
   {
    "first_why": "Medium Engine unclear; possibly Bloober's engine, not confirmed",
@@ -165,6 +440,15 @@
    "verdict": "reject",
    "when": "2026-12-22 05:27 UTC",
    "why": "The Medium is a Bloober game built on Unreal Engine 4"
+  }
+ ],
+ "MegaZeux": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "MegaZeux is a real game creation system/engine"
   }
  ],
  "Mesekai": [
@@ -191,6 +475,37 @@
    "why": "Small game engine listed on a curated engine-dev list."
   }
  ],
+ "Monogatari": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "Monogatari is a real web visual novel engine"
+  }
+ ],
+ "Multimedia Fusion 2": [
+  {
+   "first_why": "Older Clickteam product in URL form; canonical answer unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Clickteam Fusion",
+   "outcome": "aliased to Clickteam Fusion",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "Earlier name of Clickteam Fusion"
+  }
+ ],
+ "NESmaker": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "NESmaker is a real NES game-making engine/toolkit"
+  }
+ ],
  "NME": [
   {
    "first_why": "NME was a Haxe framework/engine; likely framework, owner should decide.",
@@ -203,6 +518,18 @@
    "why": "NME is a Haxe media framework, OpenFL's predecessor; frameworks are out."
   }
  ],
+ "Naninovel": [
+  {
+   "first_why": "Naninovel is a Unity visual novel plugin, not standalone engine",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "Visual novel framework plugin for Unity, not an engine"
+  }
+ ],
  "Naughty Dog Engine": [
   {
    "first_why": "Naughty Dog's in-house engine lacks an official public name; generic label",
@@ -213,6 +540,85 @@
    "verdict": "accept",
    "when": "2026-12-22 05:27 UTC",
    "why": "Naughty Dog Game Engine is the public name for its Uncharted/Last of Us engine"
+  },
+  {
+   "first_why": "Naughty Dog's in-house engine lacks an official public name; generic label",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "Naughty Dog Game Engine is the public name for its Uncharted/Last of Us engine"
+  }
+ ],
+ "OGRE": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "OGRE is a rendering library, which the scope excludes; the line is also a URL."
+  }
+ ],
+ "Orochi": [
+  {
+   "first_why": "Orochi is Koei Tecmo's engine, but names vary and obscure",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "May be confused with the Warriors Orochi games; Koei Tecmo uses Katana"
+  }
+ ],
+ "Pixel Vision 8": [
+  {
+   "first_why": "Fantasy console and game engine; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "Fantasy console engine for making games"
+  }
+ ],
+ "Professional Adventure Writer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "Professional Adventure Writer is a real adventure game engine"
+  }
+ ],
+ "PuzzleScript": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "PuzzleScript is a real puzzle game engine, listed on itch.io"
+  }
+ ],
+ "Quest": [
+  {
+   "outcome": "left: the precision guard flagged it (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "Quest is a real text adventure engine by Alex Warren"
+  }
+ ],
+ "RealLive": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "RealLive is a real Key/Visual Arts visual novel engine"
   }
  ],
  "Rebel Fork Framework": [
@@ -235,6 +641,70 @@
    "verdict": "accept",
    "when": "2026-12-22 05:27 UTC",
    "why": "Urho3D fork that bills itself as a 2D/3D game engine."
+  },
+  {
+   "first_why": "Rebel Fork Framework: named framework, may be outside scope; unverified.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "Urho3D fork that bills itself as a 2D/3D game engine."
+  }
+ ],
+ "Recoil": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "Recoil is a real open-source RTS engine, formerly Spring"
+  }
+ ],
+ "ScummVM": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "ScummVM is an interpreter, which the scope excludes."
+  }
+ ],
+ "SiglusEngine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "SiglusEngine is a real visual novel engine by VisualArt's"
+  }
+ ],
+ "Slipspace Engine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "Slipspace Engine is 343 Industries' proprietary Halo engine"
+  }
+ ],
+ "Swarm Engine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "Swarm Engine is Stardock/Oxide's engine used in Ashes of the Singularity"
+  }
+ ],
+ "TADS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "TADS is a real text adventure authoring system and engine"
   }
  ],
  "Telltale Tool": [
@@ -244,6 +714,42 @@
    "verdict": "accept",
    "when": "2026-12-22 05:27 UTC",
    "why": "Telltale Tool is Telltale Games' proprietary engine, publicly named"
+  }
+ ],
+ "The Games Factory": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "The Games Factory is a real Clickteam game creation engine"
+  }
+ ],
+ "The Quill": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "The Quill is a real adventure game authoring system"
+  }
+ ],
+ "Tiger Engine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "Tiger Engine is Bungie's Destiny engine"
+  }
+ ],
+ "Torque 2D": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "Torque 2D is a real, named game engine."
   }
  ],
  "Trinity": [
@@ -266,6 +772,28 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:27 UTC",
    "why": "Generic name; this list also includes libraries, so I can't confirm an engine."
+  },
+  {
+   "first_why": "Trinity listed on awesome list; unverified, namesake ambiguity.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "Generic name; this list also includes libraries, so I can't confirm an engine."
+  }
+ ],
+ "TyranoBuilder": [
+  {
+   "first_why": "Visual novel builder over TyranoScript; tool versus engine unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "Visual novel maker engine, like RPG Maker or GameMaker"
   }
  ],
  "TyranoScript": [
@@ -289,6 +817,39 @@
    "why": "Listed as a game engine on two curated engine lists."
   }
  ],
+ "Wolf RPG Editor": [
+  {
+   "first_why": "Wolf RPG Editor is an editor, though also the runtime engine",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "RPG creation engine with its own runtime, like RPG Maker"
+  }
+ ],
+ "Wonderland Engine": [
+  {
+   "first_why": "Wonderland Engine is a WebXR engine, real but obscure",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "Real WebXR/web 3D game engine"
+  }
+ ],
+ "X-Ray Engine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "X-Ray Engine is GSC Game World's S.T.A.L.K.E.R. engine"
+  }
+ ],
  "Xash3D": [
   {
    "outcome": "accepted",
@@ -296,6 +857,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:27 UTC",
    "why": "Xash3D is a real GoldSrc-compatible engine reimplementation"
+  }
+ ],
+ "YU-RIS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "YU-RIS is a real Japanese visual novel engine"
   }
  ],
  "Zero Engine": [
@@ -342,6 +912,44 @@
    "verdict": "accept",
    "when": "2026-12-22 05:27 UTC",
    "why": "jle is an open-source C++ game engine on two engine lists."
+  },
+  {
+   "first_why": "jle (Jorge's Little Engine?) listed on two lists; unverified.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "jle is an open-source C++ game engine on two engine lists."
+  }
+ ],
+ "libGDX": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "libGDX is a framework, which the scope excludes; the line is also a URL."
+  }
+ ],
+ "www.flickgame.org": [
+  {
+   "of": "Flickgame",
+   "outcome": "left: alias of 'Flickgame', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "URL of Flickgame."
+  }
+ ],
+ "www.scummvm.org": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:04 UTC",
+   "why": "URL for ScummVM, an interpreter, which the scope excludes."
   }
  ]
 }

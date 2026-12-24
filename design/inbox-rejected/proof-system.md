@@ -32,3 +32,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Modulo Zero (suggested: heisenbug) — Zero-knowledge project from a ZK list, not a logic proof calculus
 - PLONK (suggested: leak) — Cryptographic SNARK, not a formal logic calculus; the binding scope excludes it
 - RISC Zero (suggested: race) — STARK-based zkVM, not a formal logic proof calculus under the scope
+
+## 2026-12-22
+
+- Heap Hop (suggested: heisenbug) — Heap Hop is a separation-logic verification tool, not a proof system; tools are out.

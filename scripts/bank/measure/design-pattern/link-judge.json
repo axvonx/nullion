@@ -98,5 +98,30 @@
   "title": "Write-ahead_logging",
   "verdict": "own",
   "about": "Write-ahead logging in databases"
+ },
+ "Command Query Responsibility Segregation": {
+  "title": "Command_Query_Responsibility_Segregation",
+  "verdict": "own",
+  "about": "CQRS design pattern itself"
+ },
+ "Entity component system": {
+  "title": "Entity_component_system",
+  "verdict": "own",
+  "about": "Entity component system architectural pattern"
+ },
+ "Mock Object": {
+  "title": "Mock_object",
+  "verdict": "own",
+  "about": "Mock objects used in unit testing"
+ },
+ "Sharding": {
+  "title": "Shard_(database_architecture)",
+  "verdict": "own",
+  "about": "Database sharding, horizontal partitioning of data"
+ },
+ "Mixin": {
+  "title": "Mixin",
+  "verdict": "own",
+  "about": "Mixin, class providing methods for reuse"
  }
 }

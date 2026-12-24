@@ -33,3 +33,18 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - #oldOpenLDAP (suggested: heisenbug) — Page anchor fragment; OpenLDAP license belongs under its real name
 - Greenware (suggested: heisenbug) — Licensing model like careware, no single published license text
 - Mozilla Open Software Patent License (suggested: race) — Patent grant; patent licenses are out of scope
+
+## 2026-12-23
+
+- Community Data License Agreement (suggested: race) — Family name covering separate Permissive and Sharing licenses, like Creative Commons.
+- DeepFloyd IF Research License Agreement (suggested: heisenbug) — Single-company license pinned to one model.
+- FAIR Noncommercial Research License (suggested: heisenbug) — Single-company research license, not SPDX or broadly published.
+- Gemma Terms of Use (suggested: race) — Company terms of use for one product.
+- Grok 2 Community License Agreement (suggested: heisenbug) — Single-company license pinned to one model.
+- H Research License (suggested: heisenbug) — Single-company research license, not SPDX.
+- Intel Research Use License Agreement (suggested: heisenbug) — Single-company research license, not SPDX.
+- Llama 2 Community License Agreement (suggested: leak) — Meta license pinned to one model version.
+- Llama 3 Community License Agreement (suggested: race) — Meta license pinned to one model version.
+- Llama 3.1 Community License Agreement (suggested: race) — Meta license pinned to one model version.
+- Llama 3.2 Community License Agreement (suggested: race) — Meta license pinned to one model version.
+- OpenRAIL | OpenRAIL license family (suggested: race) — A license family, not one specific license

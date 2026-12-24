@@ -1,4 +1,43 @@
 {
+ "ANT": [
+  {
+   "first_why": "ANT lightweight cipher plausible but not confident of the paper.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "ANT lightweight block cipher family from China's 2019 cipher design competition."
+  }
+ ],
+ "Ballet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "Ballet is a published lightweight block cipher from the Chinese competition."
+  }
+ ],
+ "BelT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "BelT is the Belarusian block cipher standard STB 34.101.31."
+  }
+ ],
+ "BipBip": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "BipBip is a published low-latency tweakable block cipher."
+  }
+ ],
  "CHAM": [
   {
    "outcome": "accepted",
@@ -8,6 +47,123 @@
    "why": "CHAM is a real lightweight ARX block cipher family published by Korean researchers (2017)."
   }
  ],
+ "CRAFT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "CRAFT is a published lightweight tweakable block cipher."
+  }
+ ],
+ "CRAX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "CRAX is a published ARX block cipher from the Sparkle designers."
+  }
+ ],
+ "Chaghri": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "Chaghri is a published FHE-friendly block cipher."
+  }
+ ],
+ "Clyde-128": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "Clyde-128 is the tweakable block cipher used in Spook."
+  }
+ ],
+ "DST40": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "DST40 is a Feistel block cipher with a 40-bit key, reverse-engineered and published."
+  }
+ ],
+ "Deoxys-BC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "Deoxys-BC is the tweakable block cipher inside Deoxys, a CAESAR candidate."
+  }
+ ],
+ "FESH": [
+  {
+   "first_why": "FESH cipher is not confidently identified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "FESH lightweight block cipher, also from China's cipher design competition."
+  }
+ ],
+ "Fantomas": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "Fantomas is a published LS-design block cipher."
+  }
+ ],
+ "GMiMC": [
+  {
+   "first_why": "GMiMC is a permutation primitive; block cipher status is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "GMiMC (Albrecht et al. 2019) defines a Feistel block cipher family."
+  }
+ ],
+ "Hierocrypt-L1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "Hierocrypt-L1 is a CRYPTREC and NESSIE block cipher."
+  }
+ ],
+ "Jarvis": [
+  {
+   "first_why": "Jarvis is an MPC/STARK-oriented primitive; cipher status is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "Jarvis block cipher, from Ashur and Dhooghe's 2018 paper Jarvis and Friday."
+  }
+ ],
+ "Joltik-BC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "Joltik-BC is a published tweakable block cipher."
+  }
+ ],
  "KATAN": [
   {
    "outcome": "accepted",
@@ -15,6 +171,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:11 UTC",
    "why": "KATAN is a real lightweight block cipher family (KATAN/KTANTAN, CHES 2009), named in the scope examples."
+  }
+ ],
+ "KLEIN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "KLEIN is a published lightweight block cipher."
   }
  ],
  "Khufu and Khafre": [
@@ -27,6 +192,60 @@
    "verdict": "reject",
    "when": "2026-12-18 01:51 UTC",
    "why": "Combined title naming two ciphers; Khufu and Khafre are separate answers."
+  }
+ ],
+ "Kiasu-BC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "Kiasu-BC is a published tweakable block cipher."
+  }
+ ],
+ "LBlock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "LBlock is a published lightweight Feistel block cipher."
+  }
+ ],
+ "Lilliput-TBC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "Lilliput-TBC is a published tweakable block cipher."
+  }
+ ],
+ "LowMC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "LowMC is a published block cipher for MPC and FHE."
+  }
+ ],
+ "MANTIS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "MANTIS is a published low-latency tweakable block cipher."
+  }
+ ],
+ "MiMC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "MiMC is a published block cipher designed for SNARKs."
   }
  ],
  "Midori": [
@@ -50,6 +269,52 @@
    "why": "Pukall's PC1 encrypts byte by byte with a keystream, so it is a stream cipher."
   }
  ],
+ "PICARO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "PICARO is a published block cipher designed for masking."
+  }
+ ],
+ "PIPO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "PIPO is a published lightweight block cipher."
+  }
+ ],
+ "PRINCEv2": [
+  {
+   "of": "PRINCE",
+   "outcome": "aliased to PRINCE",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "PRINCEv2 is a revised version of PRINCE."
+  }
+ ],
+ "Piccolo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "Piccolo is a published lightweight block cipher."
+  }
+ ],
+ "Pyjamask": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "Pyjamask is a NIST lightweight candidate block cipher."
+  }
+ ],
  "RECTANGLE": [
   {
    "outcome": "accepted",
@@ -57,6 +322,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:11 UTC",
    "why": "RECTANGLE is a real lightweight SPN block cipher (2014/2015)."
+  }
+ ],
+ "Robin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "Robin is a published LS-design block cipher."
+  }
+ ],
+ "SCARF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "SCARF is a published low-latency tweakable block cipher."
   }
  ],
  "SDES": [
@@ -79,6 +362,24 @@
    "why": "Simplified DES is a scaled-down teaching variant of DES; Wikipedia SDES is a namesake protocol"
   }
  ],
+ "SIMECK": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "SIMECK is a published lightweight block cipher."
+  }
+ ],
+ "SPACE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "SPACE is a published white-box block cipher family."
+  }
+ ],
  "SPARX": [
   {
    "outcome": "accepted",
@@ -86,6 +387,142 @@
    "verdict": "accept",
    "when": "2026-12-22 05:11 UTC",
    "why": "SPARX is a real ARX-based lightweight block cipher family (Asiacrypt 2016)."
+  }
+ ],
+ "SPEEDY": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "SPEEDY is a published low-latency block cipher."
+  }
+ ],
+ "SPNbox": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "SPNbox is a published block cipher design."
+  }
+ ],
+ "Saturnin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "Saturnin is a NIST lightweight candidate block cipher."
+  }
+ ],
+ "TANGRAM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "TANGRAM is a published lightweight block cipher."
+  }
+ ],
+ "TWINE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "TWINE is a published lightweight block cipher."
+  }
+ ],
+ "TweGIFT": [
+  {
+   "first_why": "TweGIFT is a tweakable GIFT variant; standalone status is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "GIFT",
+   "outcome": "aliased to GIFT",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "Tweakable variant of GIFT-64, used in NIST lightweight-crypto entries."
+  }
+ ],
+ "Vision": [
+  {
+   "first_why": "Vision is an arithmetization-oriented hash; block cipher status is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "Vision block cipher from the Marvellous designs (Aly et al. 2019)."
+  }
+ ],
+ "WARX": [
+  {
+   "first_why": "WARX is not confidently identified as a published cipher.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "Possibly a white-box ARX cipher paper; cannot confirm, lookup is a radio station."
+  }
+ ],
+ "WEM": [
+  {
+   "first_why": "WEM may be a wide-block mode or a namesake; unclear it is a named cipher.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "WEM white-box block ciphers based on Even-Mansour (CT-RSA 2017)."
+  }
+ ],
+ "WhiteBlock": [
+  {
+   "first_why": "Possibly a lightweight block cipher, but I can't confirm it from memory.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "Possibly a white-box block cipher design; cannot confirm the paper."
+  }
+ ],
+ "Yoroi": [
+  {
+   "first_why": "Yoroi may be a real cipher, but the evidence is only a namesake page.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "Yoroi updatable white-box block cipher (Koike and Isobe, TCHES 2021)."
+  }
+ ],
+ "Zorro": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "Zorro is a lightweight block cipher from CHES 2013 (Gérard et al.)."
+  }
+ ],
+ "mCrypton": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "mCrypton is a lightweight block cipher by Lim and Korkishko (2005)."
   }
  ]
 }

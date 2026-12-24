@@ -1,4 +1,43 @@
 {
+ "1by1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "1by1 is a real Windows audio player."
+  }
+ ],
+ "5KPlayer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "5KPlayer is a real media player app."
+  }
+ ],
+ "ActiveMovie": [
+  {
+   "first_why": "ActiveMovie was a streaming media architecture/control, later DirectShow; not clearly a player app.",
+   "found_n": 5,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "Multimedia framework (DirectShow predecessor), not a player app; engines are out."
+  }
+ ],
+ "AmigaAmp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "AmigaAmp is a Winamp-style audio player for Amiga."
+  }
+ ],
  "AntennaPod": [
   {
    "outcome": "rejected",
@@ -6,6 +45,51 @@
    "verdict": "reject",
    "when": "2026-12-18 01:43 UTC",
    "why": "Podcast app, not general media player; arguably but podcast client"
+  }
+ ],
+ "Audirvana": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "Audirvana is a real Mac/Windows audio player app."
+  }
+ ],
+ "BZR Player": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "BZR Player is a Windows audio/video player."
+  }
+ ],
+ "Baofeng Storm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "Baofeng Storm is a real Chinese video player."
+  }
+ ],
+ "BlackPlayer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "BlackPlayer is a real Android music player app."
+  }
+ ],
+ "CD Player": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "Windows CD Player was a real audio CD player application."
   }
  ],
  "CinePlayer": [
@@ -17,6 +101,18 @@
    "why": "CinePlayer is a media player application for DCP"
   }
  ],
+ "Colibri": [
+  {
+   "first_why": "Colibri player is obscure; unclear what software this is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "Colibri is a native macOS lossless audio player; the bird article is a namesake."
+  }
+ ],
  "DVD Player": [
   {
    "outcome": "rejected",
@@ -26,6 +122,54 @@
    "why": "Generic DVD player term/hardware; Windows DVD Player ambiguous; namesake page is hardware"
   }
  ],
+ "DeliPlayer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "DeliPlayer is a real module/audio player for Windows."
+  }
+ ],
+ "DeliTracker": [
+  {
+   "first_why": "DeliTracker is an Amiga player for module files; plausible but also tracker-like.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "Amiga module and music player application."
+  }
+ ],
+ "Dopamine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "Dopamine is a real Windows audio player."
+  }
+ ],
+ "Doppler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "Doppler is a real Android music player app."
+  }
+ ],
+ "EaglePlayer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "EaglePlayer is a real Amiga multi-format music player."
+  }
+ ],
  "Freemake Music Box": [
   {
    "outcome": "accepted",
@@ -33,6 +177,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:43 UTC",
    "why": "Freemake Music Box is a desktop music player app"
+  }
+ ],
+ "GStreamer": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "GStreamer is a multimedia framework, out of scope."
   }
  ],
  "Gnash": [
@@ -47,6 +200,15 @@
    "why": "Free SWF player app, listed in Wikipedia's media players categories"
   }
  ],
+ "GoneMAD Music Player": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "GoneMAD Music Player is a real Android player."
+  }
+ ],
  "Herrie": [
   {
    "first_why": "Herrie is a web-based/Python audio streaming player, but not confirmed; may be a server-style tool.",
@@ -57,6 +219,54 @@
    "verdict": "accept",
    "when": "2026-12-22 05:40 UTC",
    "why": "Herrie is Ed Schouten's minimalist terminal music player for Unix-like systems."
+  }
+ ],
+ "HippoPlayer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "HippoPlayer is a real Amiga module player."
+  }
+ ],
+ "HoustonTracker": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "HoustonTracker is a tracker (music editor), not a player."
+  }
+ ],
+ "Infuse": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "Infuse is a real video player app for Apple devices."
+  }
+ ],
+ "JSIDPlay2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "JSIDPlay2 is a real SID music player."
+  }
+ ],
+ "JavaMod": [
+  {
+   "first_why": "JavaMod is a Java mod player/library; app-versus-library status is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "Standalone Java GUI player for module files."
   }
  ],
  "Juice Box": [
@@ -71,6 +281,42 @@
    "why": "Mattel Juice Box is a hardware handheld media player toy"
   }
  ],
+ "K-Jöfol": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "K-Jöfol is a real skinnable audio player."
+  }
+ ],
+ "Leawo Blu-ray Player": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "Leawo Blu-ray Player is a real software player."
+  }
+ ],
+ "Light Alloy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "Light Alloy is a real Windows video player."
+  }
+ ],
+ "MPC-BE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "MPC-BE is a real Media Player Classic fork."
+  }
+ ],
  "MX Player": [
   {
    "outcome": "accepted",
@@ -80,6 +326,39 @@
    "why": "MX Player is a well-known video player app; page describes streaming platform"
   }
  ],
+ "Marvis Pro": [
+  {
+   "first_why": "Marvis Pro is an Apple Music client front-end; unclear if a player.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "Third-party music player app for the iOS music library."
+  }
+ ],
+ "MilkyTracker": [
+  {
+   "first_why": "MilkyTracker is a tracker (editor) that also plays modules.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "Tracker, a music editor; editors are out."
+  }
+ ],
+ "Mod4Win": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "Mod4Win is a Windows module player."
+  }
+ ],
  "ModPlug Player": [
   {
    "outcome": "accepted",
@@ -87,6 +366,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:43 UTC",
    "why": "ModPlug Player is a tracker music player application"
+  }
+ ],
+ "Modo Computer Music Player": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "Modo Computer Music Player is a player application."
   }
  ],
  "Music": [
@@ -107,6 +395,57 @@
    "why": "Music MiniPlayer is a macOS music player app"
   }
  ],
+ "Neutron Music Player": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "Neutron Music Player is a real Android player."
+  }
+ ],
+ "NoiseTracker": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "NoiseTracker is a tracker (editor), not a player."
+  }
+ ],
+ "OZMod": [
+  {
+   "first_why": "OZMod is a Java mod-playing library, not clearly an app.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "Java mod-playing library; libraries are out."
+  }
+ ],
+ "OctaMED": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "OctaMED is a tracker/music editor, not a player."
+  }
+ ],
+ "OpenMPT": [
+  {
+   "first_why": "OpenMPT is a tracker/editor that also plays modules.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "Tracker and module editor; editors are out."
+  }
+ ],
  "OverDrive Media Console": [
   {
    "outcome": "accepted",
@@ -114,6 +453,45 @@
    "verdict": "accept",
    "when": "2026-12-18 01:43 UTC",
    "why": "OverDrive Media Console is a Windows media player for audiobooks"
+  }
+ ],
+ "Pine Player": [
+  {
+   "first_why": "Pine Player unclear; could be obscure or made up.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "Possibly a Mac media player; cannot verify."
+  }
+ ],
+ "PlayerPro": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "PlayerPro is a real Android music player."
+  }
+ ],
+ "Poweramp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "Poweramp is a real Android music player."
+  }
+ ],
+ "ProTracker": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "ProTracker is a tracker (editor), not a player."
   }
  ],
  "ProgDVB": [
@@ -128,6 +506,25 @@
    "why": "Windows app for viewing and playing digital TV streams"
   }
  ],
+ "Pulsar": [
+  {
+   "of": "Pulsar Music Player",
+   "outcome": "left: alias of 'Pulsar Music Player', which is no tiered answer",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "alias",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "Pulsar is short name for Pulsar Music Player."
+  }
+ ],
+ "Pulsar Music Player": [
+  {
+   "outcome": "left: the precision guard flagged it (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.)",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "Pulsar Music Player is a real Android music player."
+  }
+ ],
  "QLab": [
   {
    "outcome": "rejected",
@@ -135,6 +532,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:43 UTC",
    "why": "QLab is live show control software, not a media player"
+  }
+ ],
+ "QQPlayer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "QQPlayer is a real Tencent video player."
   }
  ],
  "QuickTime Alternative": [
@@ -149,6 +555,24 @@
    "why": "Codec pack, not a player application itself"
   }
  ],
+ "Radium": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "Radium is a tracker/editor, not a player."
+  }
+ ],
+ "Rocket Player": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "Rocket Player is a real Android music player."
+  }
+ ],
  "SageTV": [
   {
    "outcome": "accepted",
@@ -156,6 +580,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:43 UTC",
    "why": "SageTV is a media center application"
+  }
+ ],
+ "Screenbox": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "Screenbox is a real open-source UWP media player."
   }
  ],
  "SonicStage": [
@@ -203,6 +636,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:40 UTC",
    "why": "Software audio player that renders streams itself, not a remote-control front-end"
+  },
+  {
+   "first_why": "Squeezelite is a headless player client for Logitech Media Server",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "Software audio player that renders streams itself, not a remote-control front-end"
   }
  ],
  "Style Jukebox": [
@@ -214,6 +657,63 @@
    "why": "Style Jukebox is a Windows music player app"
   }
  ],
+ "Swinsian": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "Swinsian is a real macOS music player."
+  }
+ ],
+ "Tizonia": [
+  {
+   "first_why": "Tizonia is a terminal cloud-music player, but streams services; borderline.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "Command-line music player that plays local files and streams."
+  }
+ ],
+ "TraxWeekly": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "TraxWeekly is a module diskmag, not a player."
+  }
+ ],
+ "UADE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "UADE is a real Amiga music player/emulator for Unix."
+  }
+ ],
+ "VGMPlay": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "VGMPlay is a real video game music player."
+  }
+ ],
+ "VOX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "VOX is a real macOS music player."
+  }
+ ],
  "Video Disk Recorder": [
   {
    "outcome": "rejected",
@@ -221,6 +721,18 @@
    "verdict": "reject",
    "when": "2026-12-18 01:43 UTC",
    "why": "VDR is a DVR/recording server, not a player"
+  }
+ ],
+ "XMMS / XMMS2": [
+  {
+   "first_why": "Combined entry: XMMS is a player; XMMS2 is a daemon with clients.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.)",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "XMMS is a classic Linux audio player; XMMS2 is its successor."
   }
  ],
  "Xawtv": [
@@ -235,6 +747,15 @@
    "why": "X11 TV and video viewer, packaged under video players"
   }
  ],
+ "XingMPEG Player": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "XingMPEG Player was a real 1990s MPEG player."
+  }
+ ],
  "aplay": [
   {
    "outcome": "accepted",
@@ -242,6 +763,54 @@
    "verdict": "accept",
    "when": "2026-12-18 01:43 UTC",
    "why": "aplay is a command-line ALSA audio file player"
+  }
+ ],
+ "cplay": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "cplay is a real terminal audio player."
+  }
+ ],
+ "gomu": [
+  {
+   "first_why": "gomu is a terminal music player in Go, but obscure; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "Real terminal music player written in Go."
+  }
+ ],
+ "nPlayer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "nPlayer is a real mobile video player app."
+  }
+ ],
+ "termusic": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "termusic is a real terminal music player written in Rust."
+  }
+ ],
+ "uFMOD": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:59 UTC",
+   "why": "uFMOD is a library for playing XM, not a player app."
   }
  ],
  "xwax": [

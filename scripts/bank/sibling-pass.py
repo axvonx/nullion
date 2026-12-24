@@ -229,7 +229,9 @@ def main() -> None:
 
 def unplayed(res: dict[str, dict[str, list[dict]]]) -> dict[str, dict[str, list[dict]]]:
     """Without the names the game's own matcher already accepts: "AMD Zen 2" is Zen 2 in play, and comparing whole
-    names alone sent it to the judges. A typo correction is not acceptance (a sibling corrected to its sibling)."""
+    names alone sent it to the judges. A typo correction is not acceptance (a sibling corrected to its sibling).
+    Nor is being read as another thing: DIPS was taken as the plural of DIP(-DOS) and never judged (2026-12-22), so a
+    name accepted by a looser rule than its own spelling is left out only when Sonnet says it is that answer."""
     with tempfile.TemporaryDirectory(prefix="nullion-siblings-") as d:
         i, o = pathlib.Path(d) / "in.json", pathlib.Path(d) / "out.json"
         i.write_text(json.dumps({c: sorted(v) for c, v in res.items() if v}, ensure_ascii=False))
@@ -238,9 +240,39 @@ def unplayed(res: dict[str, dict[str, list[dict]]]) -> dict[str, dict[str, list[
         if r.returncode or not o.exists():
             raise SystemExit(f"the game's matcher failed:\n{r.stdout[-1500:]}{r.stderr[-800:]}")
         got = json.loads(o.read_text())
+    for c, v in res.items():
+        known = misses.playable_keys(P.bank_path(c).read_text()) if v else set()
+        loose = [(n, got[c][n].removeprefix("accepted:")) for n in v
+                 if got[c][n].startswith("accepted:") and misses.norm(n) not in known]
+        for n in different(c, loose):
+            print(f"{c}: {n} is read as {got[c][n].removeprefix('accepted:')}, a different thing: sent to the judges")
+            got[c][n] = "rejected"
     gone = [f"{c}: {n}" for c, v in res.items() for n in v if got[c][n].startswith("accepted")]
     print(f"{len(gone)} left out, the game accepts them: {', '.join(gone[:40])}{' ...' if len(gone) > 40 else ''}")
     return {c: {n: recs for n, recs in v.items() if not got[c][n].startswith("accepted")} for c, v in res.items() if v}
+
+
+def different(cid: str, pairs: list[tuple[str, str]]) -> list[str]:
+    """Of (name, the bank answer the game reads it as), the names that are not that answer."""
+    if not pairs:
+        return []
+    prompt, out = P.parse_bank(P.bank_path(cid))["prompt"], []
+    for i in range(0, len(pairs), 40):
+        part = pairs[i:i + 40]
+
+        def check(o: object, n: int = len(part)) -> None:
+            if not isinstance(o, list) or [x.get("n") for x in o if isinstance(x, dict)] != list(range(1, n + 1)):
+                raise ValueError(f"need a JSON list with n from 1 to {n}, in order")
+            if any(x.get("same") not in (True, False, None) or "same" not in x for x in o):
+                raise ValueError("same must be true, false or null")
+        got = llm.call("sonnet", f"""A computing-trivia game asks: "{prompt}". Each line has a name from a source, then the listed answer
+the game reads it as. Is the name that same thing (another spelling, its fuller or shorter name), or a different
+thing that only looks alike (DIPS, a Japanese mainframe OS, read as DIP-DOS)?
+{chr(10).join(f"{j}. {n} -> {e}" for j, (n, e) in enumerate(part, 1))}
+Reply with ONLY a JSON list, one object per line, in order: [{{"n": 1, "same": true}}, ...]. same is true, false, or null
+when you cannot tell.""", check)
+        out += [n for (n, _), x in zip(part, got, strict=True) if x["same"] is not True]
+    return out
 
 
 def write_paste(out: pathlib.Path, title: str, res: dict[str, dict[str, list[dict]]]) -> None:

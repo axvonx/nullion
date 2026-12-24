@@ -1,4 +1,72 @@
 {
+ "ABC Extended": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called US Extended",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AFNOR": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Keyboard_layout",
+   "text": "AFNOR",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "APL keyboard": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called APL layout",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "APTv3": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called APT, APT v3",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://cyanophage.github.io/",
+   "text": "aptV3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ARTS": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "ARTS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ASETNIOP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ATOMIK": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Keyboard_layout",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ATOMIK layout",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "AZERTY": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Latin-script_keyboard_layouts",
@@ -17,6 +85,12 @@
    "text": "French",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "azerty_AFNOR",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "AdNW": [
@@ -49,6 +123,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Ahnmatae": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Ahn Matae, 안마태",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Albanian": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Latin-script_keyboard_layouts",
@@ -69,6 +151,44 @@
    "when": "2026-12-06"
   }
  ],
+ "Anymak": [
+  {
+   "source": "https://getreuer.info/posts/keyboards/alt-layouts/index.html",
+   "text": "Anymak:END",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Arabic (Mac)": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "arabic_mac",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Arabic 101": [
+  {
+   "source": "url:https://learn.microsoft.com/en-us/globalization/windows-keyboard-layouts",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Arabic (101)",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Arabic 102": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "arabic_102",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Arabic Intellark": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Latin-script_keyboard_layouts",
@@ -85,6 +205,34 @@
    "when": "2026-12-07"
   }
  ],
+ "Ardux": [
+  {
+   "source": "https://getreuer.info/posts/keyboards/alt-layouts/index.html",
+   "text": "Ardux",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Arensito": [
+  {
+   "source": "github:monkeytypegame/monkeytype frontend/static/layouts",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Arensito layout",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "arensito",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Armenian": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Latin-script_keyboard_layouts",
@@ -99,12 +247,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Armenian Dvorak": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Keyboard_layout",
+   "text": "Armenian keyboard layout inspired by Dvorak",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Armenian Eastern": [
   {
    "source": "https://learn.microsoft.com/en-us/globalization/windows-keyboard-layouts",
    "text": "Armenian Eastern",
    "via": "authority-finds.py (keyboard-layout.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Armenian HM QWERTY": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "armenian_hm_qwerty",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Armenian Phonetic": [
@@ -147,6 +311,22 @@
    "when": "2026-12-21"
   }
  ],
+ "Asuka layout": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Asuka, 飛鳥配列",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Avro Easy": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Avro",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Azerbaijani Cyrillic": [
   {
    "source": "https://learn.microsoft.com/en-us/globalization/windows-keyboard-layouts",
@@ -163,12 +343,60 @@
    "when": "2026-12-07"
   }
  ],
+ "BEAKL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BEAKL 15",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BEAKL 15": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "beakl_15",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BEAKL 19": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "beakl_19",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BEAKL 19 bis": [
+  {
+   "source": "https://cyanophage.github.io/",
+   "text": "beakl19bis",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BEAKL Zi": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "BEAKL_Zi",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Bangla Phonetic": [
   {
    "source": "model memory",
    "under": "memory.json (?)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Belarusian": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "belarusian",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Belgian": [
@@ -193,6 +421,62 @@
    "text": "Belgian French",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Bijoy": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Bangla Bijoy, Bijoy Bayanno, Bijoy keyboard",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bone": [
+  {
+   "source": "github:monkeytypegame/monkeytype frontend/static/layouts",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://neo-layout.org/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://neo-layout.org/Layouts/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Bone layout, Neo Bone",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "bone",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bopomofo": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Keyboard_layout",
+   "text": "bopomofo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Brasileiro Nativo": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "brasileiro_nativo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "British English": [
@@ -233,6 +517,44 @@
    "when": "2026-12-21"
   }
  ],
+ "Bulgarian phonetic (traditional)": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "bulgarian_phonetic_traditional",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Burmese (Myanmar)": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "burmese",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BÉPO": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "bepo_AFNOR",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CTGAP": [
+  {
+   "source": "https://cyanophage.github.io/",
+   "text": "ctgap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "ctgap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Canadian Multilingual Standard": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_QWERTY_keyboard_language_variants",
@@ -241,12 +563,26 @@
    "when": "2026-12-06"
   }
  ],
+ "Canaria": [
+  {
+   "source": "https://getreuer.info/posts/keyboards/alt-layouts/index.html",
+   "text": "Canaria",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Canary": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "canary_matrix",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Catalan": [
@@ -289,12 +625,78 @@
    "when": "2026-12-07"
   }
  ],
+ "Colemak": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "persian_farsi_colemak",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "persian_standard_colemak",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "colemak_wide",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Colemak-DH": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_QWERTY_keyboard_language_variants",
    "text": "EurKEY Colemak-DH",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "colemak_dh_iso",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "colemak_dh_iso_wide",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "colemak_dh_matrix",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "colemak_dh_wide",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "colemak_dhv",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Colemak-DHk": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "colemak_dhk",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Colemak-DHk ISO": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "colemak_dhk_iso",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "CyKey": [
@@ -333,6 +735,22 @@
    "when": "2026-12-07"
   }
  ],
+ "DSTHK": [
+  {
+   "source": "https://cyanophage.github.io/",
+   "text": "dsthk",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dachen": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Daqian, Standard Zhuyin layout, 大千",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Danish": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_QWERTY_keyboard_language_variants",
@@ -345,6 +763,36 @@
    "text": "Danish",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "danish_qwerty",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dhorf": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "dhorf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Diktor": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "Diktor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Diktor VoronovMod": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "Diktor_VoronovMod",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Divehi Phonetic": [
@@ -361,6 +809,14 @@
    "text": "Divehi Typewriter",
    "via": "authority-finds.py (keyboard-layout.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Dusk": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "dusk",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Dutch": [
@@ -395,6 +851,46 @@
    "text": "United States-Dvorak for right hand",
    "via": "authority-finds.py (keyboard-layout.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "capewell_dvorak",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "dvorak_fr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "german_dvorak_imp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "prog_dvorak_prime",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dwarf": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "dwarf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ES PEVM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Keyboard_layout",
+   "text": "ES PEVM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "ETAOI keyboard": [
@@ -403,6 +899,54 @@
    "text": "Text input software",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "ETen": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Eten 41, 倚天",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ekverto B": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "ekverto_b",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Engram": [
+  {
+   "source": "https://getreuer.info/posts/keyboards/alt-layouts/index.html",
+   "text": "Engram-es",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Engrammer": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "engrammer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Enthium": [
+  {
+   "source": "https://cyanophage.github.io/",
+   "text": "enthium",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ergopti": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "ergopti",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Esperanto": [
@@ -433,6 +977,14 @@
    "text": "Ethiopic",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Fahller": [
+  {
+   "source": "https://getreuer.info/posts/keyboards/alt-layouts/index.html",
+   "text": "Fahller",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Faroese": [
@@ -487,6 +1039,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Foalmak": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "Foalmak",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Focal": [
+  {
+   "source": "https://cyanophage.github.io/",
+   "text": "focal",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "focal",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GKOS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Galician": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_QWERTY_keyboard_language_variants",
@@ -495,12 +1077,188 @@
    "when": "2026-12-06"
   }
  ],
+ "Gallaya Angle ANSI": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "gallaya_angle_ansi",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gallaya Angle ISO": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "gallaya_angle_iso",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gallaya Matrix": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "gallaya_matrix",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Gallium": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "github:monkeytypegame/monkeytype frontend/static/layouts",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://cyanophage.github.io/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://getreuer.info/posts/keyboards/alt-layouts/index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Gallium layout",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://cyanophage.github.io/",
+   "text": "gallium",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "gallium",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gallium Angle": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "gallium_angle",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gallium v2": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "gallium_v2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gallium-NL": [
+  {
+   "source": "https://getreuer.info/posts/keyboards/alt-layouts/index.html",
+   "text": "Gallium-NL",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "German Dvorak": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "german_dvorak",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gin-Yieh": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Ginyieh, 精業",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gold": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Keyboard_layout",
+   "text": "Gold",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gralmak": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "Gralmak",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GralmakS": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "GralmakS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Graphite": [
+  {
+   "source": "github:monkeytypegame/monkeytype frontend/static/layouts",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://cyanophage.github.io/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://getreuer.info/posts/keyboards/alt-layouts/index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Graphite (software)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Graphite layout",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://cyanophage.github.io/",
+   "text": "graphite",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "graphite",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Graphite Angle": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "graphite_angle",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Greek": [
@@ -551,12 +1309,60 @@
    "when": "2026-12-06"
   }
  ],
+ "Half-QWERTY": [
+  {
+   "source": "url:https://www.yorku.ca/mack/hci3.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Half QWERTY",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hall typewriter": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Hands Down": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "handsdown_alt",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "handsdown_promethium",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://cyanophage.github.io/",
+   "text": "hd-promethium",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Handsdown Neu": [
+  {
+   "source": "https://cyanophage.github.io/",
+   "text": "handsdown-neu",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Hangul 390": [
@@ -583,12 +1389,28 @@
    "when": "2026-12-06"
   }
  ],
+ "HiYou": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "HiYou",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Hindi Traditional": [
   {
    "source": "https://learn.microsoft.com/en-us/globalization/windows-keyboard-layouts",
    "text": "Hindi Traditional",
    "via": "authority-finds.py (keyboard-layout.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Hsu": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Hsu's layout, 許氏",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Hungarian": [
@@ -613,6 +1435,20 @@
    "when": "2026-12-07"
   }
  ],
+ "HyperRoll": [
+  {
+   "source": "https://cyanophage.github.io/",
+   "text": "hyperroll",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "hyperroll",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "ISIRI 9147": [
   {
    "source": "https://en.wikipedia.org/wiki/ISIRI_9147",
@@ -621,12 +1457,52 @@
    "when": "2026-12-07"
   }
  ],
+ "ISRT": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "ISRT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ISRT_Angle": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "ISRT_Angle",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Igbo": [
   {
    "source": "https://learn.microsoft.com/en-us/globalization/windows-keyboard-layouts",
    "text": "Igbo",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "InScript": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "hindi_inscript",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ina": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "ina",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Inqwerted": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "inqwerted",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Irish": [
@@ -723,6 +1599,38 @@
    "when": "2026-12-06"
   }
  ],
+ "Kong Byung Woo": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Keyboard_layout",
+   "text": "Kong Byung Woo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kordos": [
+  {
+   "source": "https://getreuer.info/posts/keyboards/alt-layouts/index.html",
+   "text": "Kordos",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Korean (Dubeolsik)": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "korean",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kuntem": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "Kuntem",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Kyrgyz Cyrillic": [
   {
    "source": "https://learn.microsoft.com/en-us/globalization/windows-keyboard-layouts",
@@ -737,6 +1645,12 @@
    "text": "Latin American Spanish",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "latam_qwerty",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Lisu": [
@@ -793,6 +1707,20 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "MTGAP_full",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MTGAP_ASRT": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "MTGAP_ASRT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Macedonian": [
@@ -803,12 +1731,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Magic Roll": [
+  {
+   "source": "https://getreuer.info/posts/keyboards/alt-layouts/index.html",
+   "text": "Magic Roll",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Magic Romak": [
+  {
+   "source": "https://getreuer.info/posts/keyboards/alt-layouts/index.html",
+   "text": "Magic Romak",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Malayalam": [
   {
    "source": "https://learn.microsoft.com/en-us/globalization/windows-keyboard-layouts",
    "text": "Malayalam",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Malt": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Keyboard_layout",
+   "text": "Malt",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Maltese": [
@@ -856,6 +1808,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Manoonchai (Thai)": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "thai_manoonchai",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Marathi": [
   {
    "source": "https://learn.microsoft.com/en-us/globalization/windows-keyboard-layouts",
@@ -876,6 +1836,74 @@
    "text": "Meitei",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Metropolis": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Keyboard_layout",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://www.yorku.ca/mack/hci3.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Metropolis keyboard",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Middlemak-NH": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "middlemak-nh",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Mine": [
+  {
+   "source": "url:https://neo-layout.org/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Neo Mine",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "mine",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Minimak": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "minimak_12k",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "minimak_4k",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "minimak_8k",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Mongolian": [
@@ -918,12 +1946,46 @@
    "when": "2026-12-07"
   }
  ],
+ "Naginata-style": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Naginata, Naginata-shiki, 薙刀式",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Nepali": [
   {
    "source": "https://learn.microsoft.com/en-us/globalization/windows-keyboard-layouts",
    "text": "Nepali",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Nerps": [
+  {
+   "source": "github:monkeytypegame/monkeytype frontend/static/layouts",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Nerps layout",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://cyanophage.github.io/",
+   "text": "nerps",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "nerps",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "New Tai Lue": [
@@ -950,6 +2012,38 @@
    "when": "2026-12-07"
   }
  ],
+ "Night Stic": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "night_stic",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Nila": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "nila",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Niro": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "niro",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Noctum": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "noctum",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Nordic": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_QWERTY_keyboard_language_variants",
@@ -966,6 +2060,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Northstar": [
+  {
+   "source": "https://cyanophage.github.io/",
+   "text": "northstar",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Norwegian keyboard layout": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_QWERTY_keyboard_language_variants",
@@ -978,6 +2080,12 @@
    "text": "Norwegian",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "norwegian_qwerty",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Norwegian with Sami": [
@@ -988,12 +2096,112 @@
    "when": "2026-12-07"
   }
  ],
+ "Noted": [
+  {
+   "source": "url:https://neo-layout.org/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://getreuer.info/posts/keyboards/alt-layouts/index.html",
+   "text": "Noted",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "noted",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "OADG 109A (Japanese)": [
   {
    "source": "https://man.archlinux.org/man/xkeyboard-config",
    "text": "apple:jp_oadg109a",
    "via": "authority-finds.py (keyboard-layout.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "OPTI": [
+  {
+   "source": "url:https://www.yorku.ca/mack/hci3.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called OPTI layout",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ORNATE": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "ORNATE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "OXEY": [
+  {
+   "source": "https://getreuer.info/posts/keyboards/alt-layouts/index.html",
+   "text": "O-X-E-Y/oxeylyzer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Onishi layout": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Onishi, Ōnishi, 大西配列",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Optimot": [
+  {
+   "source": "github:monkeytypegame/monkeytype frontend/static/layouts",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Optimot layout",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "optimot",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Opy": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "opy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Oriya (InScript)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Keyboard_layout",
+   "text": "Oriya",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "PC 106 (Japanese)": [
@@ -1004,12 +2212,116 @@
    "when": "2026-12-07"
   }
  ],
+ "PLATO": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Keyboard_layout",
+   "text": "PLATO",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PRSTEN": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "PRSTEN",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Panini": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "panini",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Panini Wide": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "panini_wide",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pashto": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "pashto",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Persian (Farsi)": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "persian_farsi",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Persian Standard": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "persian_standard",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Persian keyboard layout": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Farsi",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pine": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "pine",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pine v1": [
+  {
+   "source": "https://cyanophage.github.io/",
+   "text": "pine v1",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pine v4": [
+  {
+   "source": "https://cyanophage.github.io/",
+   "text": "pine v4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Polish Programmers": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Portuguese (PT) QWERTY ANSI": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "portuguese_pt_qwerty_ansi",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Portuguese (PT) QWERTY ISO": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "portuguese_pt_qwerty_iso",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Portuguese keyboard layout": [
@@ -1034,6 +2346,42 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Q-keyboard": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Keyboard_layout",
+   "text": "Q-keyboard",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "QGMLWB": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "QGMLWB",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "QGMLWY": [
+  {
+   "source": "github:monkeytypegame/monkeytype frontend/static/layouts",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Carpalx, Carpalx QGMLWY",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "QGMLWY",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "QWERTY": [
@@ -1082,6 +2430,34 @@
    "when": "2026-12-06"
   }
  ],
+ "QWERTZ (German)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Keyboard_layout",
+   "text": "QWERTZ German",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "QWPR": [
+  {
+   "source": "github:monkeytypegame/monkeytype frontend/static/layouts",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called qwpr layout",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "qwpr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "QZERTY": [
   {
    "source": "model memory",
@@ -1090,12 +2466,112 @@
    "when": "2026-12-06"
   }
  ],
+ "Qwerty-Lafayette": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Lafayette",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "RSTHD": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "RSTHD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Recurva": [
+  {
+   "source": "github:monkeytypegame/monkeytype frontend/static/layouts",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Recurva layout",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://cyanophage.github.io/",
+   "text": "recurva",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "recurva",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Redaktor": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "Redaktor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Remington": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Remington Devanagari, Remington Gail",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Keyboard_layout",
+   "text": "Remington",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Right-handed Dvorak": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Right-hand Dvorak",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Russian phonetic (YaWERTY)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Keyboard_layout",
+   "text": "Russian phonetic layout",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "SS 1452 (Swedish)": [
   {
    "source": "model memory",
    "under": "memory.json (?)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "url:https://gitlab.freedesktop.org/xkeyboard-config/xkeyboard-config/-/raw/master/rules/base.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Hebrew standard layout, SI 1452",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "STNDC": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "stndc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Sakha": [
@@ -1136,12 +2612,106 @@
    "when": "2026-12-06"
   }
  ],
+ "Scythe": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "scythe",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sebeolsik Noshift": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 3-set Noshift, 세벌식 순아래",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Seht-drai": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "seht-drai",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Semimak": [
+  {
+   "source": "github:monkeytypegame/monkeytype frontend/static/layouts",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:semilin/genkey layouts",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://cyanophage.github.io/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Semimak JQ",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://cyanophage.github.io/",
+   "text": "semimak",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "semimak",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Semimak JQ": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "semimak_jq",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Semimak JQC": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "semimak_jqc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Serbian": [
   {
    "source": "https://learn.microsoft.com/en-us/globalization/windows-keyboard-layouts",
    "text": "Serbian",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Serbian Cyrillic": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Keyboard_layout",
+   "text": "Serbian Cyrillic",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sertain": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "sertain",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Sesotho sa Leboa": [
@@ -1158,6 +2728,22 @@
    "text": "Setswana",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Shingeta": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Shin-geta, 新下駄配列",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sigma": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Keyboard_layout",
+   "text": "sigma",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Sinhala": [
@@ -1210,6 +2796,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Snorkle": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "snorkle",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Snth": [
+  {
+   "source": "https://cyanophage.github.io/",
+   "text": "snth",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Sora": [
   {
    "source": "https://learn.microsoft.com/en-us/globalization/windows-keyboard-layouts",
@@ -1234,6 +2836,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Soul": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "soul",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Southern Sámi": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_QWERTY_keyboard_language_variants",
@@ -1256,6 +2866,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Spanish Dvorak": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "spanish_dvorak",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Spanish Variation": [
   {
    "source": "https://learn.microsoft.com/en-us/globalization/windows-keyboard-layouts",
@@ -1264,12 +2882,38 @@
    "when": "2026-12-07"
   }
  ],
+ "Stenotype": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Keyboard_layout",
+   "text": "Stenotype",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Sturdy": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "sturdy_angle_ansi",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "sturdy_angle_iso",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "sturdy_ortho",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Svorak": [
@@ -1298,6 +2942,28 @@
    "text": "Swedish",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "swedish_qwerty",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Swedish Colemak": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "swedish_colemak",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Swedish Dvorak": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "swedish_dvorak",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Swedish with Sami": [
@@ -1324,6 +2990,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Sword": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "sword",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Syriac": [
   {
    "source": "https://learn.microsoft.com/en-us/globalization/windows-keyboard-layouts",
@@ -1340,6 +3014,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Sámi": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Keyboard_layout",
+   "text": "Sámi",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TRON layout": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called TRON kana layout, TRON配列",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Tai Le": [
   {
    "source": "https://learn.microsoft.com/en-us/globalization/windows-keyboard-layouts",
@@ -1348,12 +3038,28 @@
    "when": "2026-12-07"
   }
  ],
+ "Taipo": [
+  {
+   "source": "https://getreuer.info/posts/keyboards/alt-layouts/index.html",
+   "text": "Taipo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Tajik": [
   {
    "source": "https://learn.microsoft.com/en-us/globalization/windows-keyboard-layouts",
    "text": "Tajik",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Tamazight": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Keyboard_layout",
+   "text": "Tamazight",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Tamil": [
@@ -1390,6 +3096,38 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Tarmak 1": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "tarmak_1",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Tarmak 2": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "tarmak_2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Tarmak 3": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "tarmak_3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Tarmak 4": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "tarmak_4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Tatar": [
@@ -1438,6 +3176,20 @@
    "when": "2026-12-06"
   }
  ],
+ "Thumb-shift": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Oyayubi shift, 親指シフト",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Keyboard_layout",
+   "text": "thumb-shift",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Thumb-shift keyboard": [
   {
    "source": "https://en.wikipedia.org/wiki/Thumb-shift_keyboard",
@@ -1470,6 +3222,22 @@
    "when": "2026-12-07"
   }
  ],
+ "Tsuki layout": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Tsuki, 月配列",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Tuladha Jejeg": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Keyboard_layout",
+   "text": "Tuladha Jejeg",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Turkish": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Latin-script_keyboard_layouts",
@@ -1484,12 +3252,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Turkish E": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "turkish_e",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Turkmen": [
   {
    "source": "https://learn.microsoft.com/en-us/globalization/windows-keyboard-layouts",
    "text": "Turkmen",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "UCIEA": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "uciea",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "UK layout": [
@@ -1538,6 +3322,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Urdu Phonetic": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "urdu_phonetic",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Uyghur": [
   {
    "source": "https://learn.microsoft.com/en-us/globalization/windows-keyboard-layouts",
@@ -1552,6 +3344,14 @@
    "text": "Uzbek Cyrillic",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Vestnik": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "Vestnik",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Vietnamese": [
@@ -1574,6 +3374,38 @@
    "when": "2026-12-06"
   }
  ],
+ "Vitrimak": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "vitrimak",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Vou": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Vylet": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "vylet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Vylet v4": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "vylet_v4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Welsh": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_QWERTY_keyboard_language_variants",
@@ -1582,12 +3414,58 @@
    "when": "2026-12-06"
   }
  ],
+ "Whix2": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "whix2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Whorf": [
+  {
+   "source": "https://cyanophage.github.io/",
+   "text": "whorf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "whorf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Whorf 6": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "whorf6",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Wijesekara": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Sinhala Wijesekara, Wijesekera",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Wolof": [
   {
    "source": "https://learn.microsoft.com/en-us/globalization/windows-keyboard-layouts",
    "text": "Wolof",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Workman": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "prog_workman",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Yoruba": [
@@ -1604,6 +3482,238 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Zubachev": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "Zubachev",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "anishtro": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "anishtro",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "aptmak": [
+  {
+   "source": "https://cyanophage.github.io/",
+   "text": "aptmak",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "boo_mangle": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "boo_mangle",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "gallium_v2_matrix": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "gallium_v2_matrix",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "graphite_angle_kp": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "graphite_angle_kp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "graphite_angle_vc": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "graphite_angle_vc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "graphite_matrix": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "graphite_matrix",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "handsdown_neu_inverted": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "handsdown_neu_inverted",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "haruka": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "haruka",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "hd-vibranium": [
+  {
+   "source": "https://cyanophage.github.io/",
+   "text": "hd-vibranium",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "heart": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "heart",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "klauser": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "klauser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "krai": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "krai",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "kuntem-jq": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "kuntem-jq",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "kuntum": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "kuntum",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "maya": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "maya",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "middlemak": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "middlemak",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "octa8": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "octa8",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "oneproduct": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "oneproduct",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "romak": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "romak",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rulemak": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "rulemak",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "saiga": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "saiga",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "saiga-e": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "saiga-e",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "statica_3x5": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "statica_3x5",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "whorfmax": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "whorfmax",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "whorfmax_ortho": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "whorfmax_ortho",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xenia": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "xenia",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xenia_alt": [
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "xenia_alt",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ]
 }

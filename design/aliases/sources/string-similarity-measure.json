@@ -431,6 +431,13 @@
    "redirect": true,
    "to": "Cosine similarity"
   },
+  "Bilingual Evaluation Understudy": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "BLEU"
+  },
   "Bray–Curtis": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -455,6 +462,27 @@
    ],
    "redirect": true,
    "to": "Needleman–Wunsch algorithm"
+  },
+  "Coefficient of divergence": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Cohen's kappa": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Cohen's kappa"
+  },
+  "Consensus-based Image Description Evaluation": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Critical Success Index": {
    "disambiguation": false,
@@ -504,6 +532,34 @@
    "rcats": [],
    "redirect": true,
    "to": "Longest common subsequence"
+  },
+  "Euclidean distance": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Euclidean distance"
+  },
+  "FFP": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "FFP"
+  },
+  "Generalised Jaccard": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Google-BLEU": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Hamming cube": {
    "disambiguation": false,
@@ -628,9 +684,23 @@
    "redirect": false,
    "to": null
   },
+  "MASI distance": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "MFKC": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MRA comparison": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -641,6 +711,13 @@
    "rcats": [],
    "redirect": false,
    "to": "Manhattan"
+  },
+  "Measuring Agreement on Set-valued Items": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Minimum Hamming distance": {
    "disambiguation": false,
@@ -679,6 +756,13 @@
    "redirect": true,
    "to": "Needleman–Wunsch algorithm"
   },
+  "ONCS": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Rand similarity coefficient": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -689,6 +773,13 @@
   "Ratcliff/Obershelp pattern recognition": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Recall-Oriented Understudy for Gisting Evaluation": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -782,6 +873,16 @@
    "redirect": true,
    "to": "Jaccard index"
   },
+  "Term frequency-inverse document frequency": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from ASCII-only titles",
+    "Redirects from alternative hyphenations"
+   ],
+   "redirect": true,
+   "to": "Tf–idf"
+  },
   "Ukkonen q-gram distance": {
    "disambiguation": false,
    "fetched": "2026-12-22",
@@ -811,6 +912,20 @@
    ],
    "redirect": true,
    "to": "Windows Driver Kit"
+  },
+  "WMD": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "WMD"
+  },
+  "character n-gram F-score": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "edit distance": {
    "disambiguation": false,
@@ -842,6 +957,13 @@
    "redirect": false,
    "to": null
   },
+  "phi coefficient": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Phi coefficient"
+  },
   "ratio of verification": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -862,6 +984,13 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "tetrachoric correlation": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Tetrachoric correlation"
   },
   "weighted Jaccard": {
    "disambiguation": false,

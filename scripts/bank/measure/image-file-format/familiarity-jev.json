@@ -310,5 +310,2773 @@
  "APNG": {
   "score": 1.35,
   "confidence": 0.72
+ },
+ "SAI": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "XISF": {
+  "score": 0.61,
+  "confidence": 0.71
+ },
+ "IEF": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "KTX": {
+  "score": 0.62,
+  "confidence": 0.73
+ },
+ "CUPS Raster": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "NITF": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "Xara": {
+  "score": 0.16,
+  "confidence": 0.93
+ },
+ "MNG": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "Adobe Illustrator (AI)": {
+  "score": 1.88,
+  "confidence": 0.52
+ },
+ "JPEG-HDR": {
+  "score": 0.93,
+  "confidence": 0.64
+ },
+ "TinyVG": {
+  "score": 0.22,
+  "confidence": 0.92
+ },
+ "CALS Type I (MIL-R-28002)": {
+  "score": 0.09,
+  "confidence": 0.97
+ },
+ "PCO B16": {
+  "score": 0.07,
+  "confidence": 0.98
+ },
+ "Valve VTF": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "VTF": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "KTX2": {
+  "score": 0.72,
+  "confidence": 0.76
+ },
+ "FXG": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "MrSID": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "TIFF/EP": {
+  "score": 0.96,
+  "confidence": 0.64
+ },
+ "TIFF/IT": {
+  "score": 0.65,
+  "confidence": 0.7
+ },
+ "XAR": {
+  "score": 0.46,
+  "confidence": 0.77
+ },
+ "G3 fax": {
+  "score": 0.86,
+  "confidence": 0.58
+ },
+ "Karbon": {
+  "score": 0.2,
+  "confidence": 0.91
+ },
+ "OpenDocument Image (ODI)": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "GEM Metafile": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "PFM": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "3FR": {
+  "score": 0.51,
+  "confidence": 0.75
+ },
+ "Aseprite": {
+  "score": 0.97,
+  "confidence": 0.69
+ },
+ "BLP": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "CMX": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "CR3": {
+  "score": 0.82,
+  "confidence": 0.8
+ },
+ "FreeHand": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "Koala Painter": {
+  "score": 0.9,
+  "confidence": 0.57
+ },
+ "MINC": {
+  "score": 0.12,
+  "confidence": 0.95
+ },
+ "NIfTI": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "PKM": {
+  "score": 0.75,
+  "confidence": 0.6
+ },
+ "PVR": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "RW2": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ "SRW": {
+  "score": 0.83,
+  "confidence": 0.76
+ },
+ "Spectrum 512": {
+  "score": 0.3,
+  "confidence": 0.84
+ },
+ "TPL": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "WAL": {
+  "score": 0.19,
+  "confidence": 0.91
+ },
+ "Xfig": {
+  "score": 0.75,
+  "confidence": 0.72
+ },
+ "ARRIRAW": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "GoPro RAW (GPR)": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "Sony SR2": {
+  "score": 0.51,
+  "confidence": 0.75
+ },
+ "Sony SRF": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "ADRG": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "AVS X image": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "Abekas YUV": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "PCPaint CLP": {
+  "score": 0.38,
+  "confidence": 0.84
+ },
+ "PCPaint PIC": {
+  "score": 0.79,
+  "confidence": 0.6
+ },
+ "PDS": {
+  "score": 0.41,
+  "confidence": 0.78
+ },
+ "Plan 9 image": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "SCR": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "TI picture file": {
+  "score": 0.94,
+  "confidence": 0.53
+ },
+ "Xcursor": {
+  "score": 0.38,
+  "confidence": 0.83
+ },
+ "Zoomify ZIF": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "JBIG2": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "AFPhoto": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "ARW": {
+  "score": 0.94,
+  "confidence": 0.8
+ },
+ "CALS": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "CIN": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "CRW": {
+  "score": 1.07,
+  "confidence": 0.72
+ },
+ "DICOM": {
+  "score": 1.21,
+  "confidence": 0.76
+ },
+ "DjVu": {
+  "score": 0.76,
+  "confidence": 0.76
+ },
+ "ECW": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "EPSI": {
+  "score": 0.85,
+  "confidence": 0.73
+ },
+ "ERF": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "HP-GL": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "MPO": {
+  "score": 0.75,
+  "confidence": 0.78
+ },
+ "Palm Pixmap": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "PIK": {
+  "score": 1.76,
+  "confidence": 0.34
+ },
+ "PIX": {
+  "score": 1.07,
+  "confidence": 0.6
+ },
+ "PSB": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "Adobe Illustrator Artwork": {
+  "score": 1.47,
+  "confidence": 0.68
+ },
+ "Photoshop PSD": {
+  "score": 2.02,
+  "confidence": 0.56
+ },
+ "Exif": {
+  "score": 1.87,
+  "confidence": 0.48
+ },
+ "Canvas": {
+  "score": 1.08,
+  "confidence": 0.44
+ },
+ "PIC": {
+  "score": 1.57,
+  "confidence": 0.54
+ },
+ "RAW": {
+  "score": 2.73,
+  "confidence": 0.48
+ },
+ "Sketch": {
+  "score": 1.28,
+  "confidence": 0.68
+ },
+ "CR2": {
+  "score": 1.03,
+  "confidence": 0.8
+ },
+ "CUR": {
+  "score": 1.28,
+  "confidence": 0.64
+ },
+ "JPEG-LS": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "NEF": {
+  "score": 1.13,
+  "confidence": 0.82
+ },
+ "ORF": {
+  "score": 1.0,
+  "confidence": 0.78
+ },
+ "PSP": {
+  "score": 1.26,
+  "confidence": 0.62
+ },
+ "RAF": {
+  "score": 0.68,
+  "confidence": 0.74
+ },
+ "Radiance HDR": {
+  "score": 0.63,
+  "confidence": 0.69
+ },
+ "X3F": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "OpenDocument Graphics (ODG)": {
+  "score": 0.84,
+  "confidence": 0.77
+ },
+ "NEOchrome": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "RISC OS Sprite": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "VectorDrawable": {
+  "score": 1.11,
+  "confidence": 0.76
+ },
+ "GIMP Brush": {
+  "score": 0.61,
+  "confidence": 0.73
+ },
+ "GIMP Pattern": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "HIPS": {
+  "score": 0.85,
+  "confidence": 0.58
+ },
+ "Lossless JPEG": {
+  "score": 1.04,
+  "confidence": 0.64
+ },
+ "NLAPS Data Format": {
+  "score": 0.16,
+  "confidence": 0.94
+ },
+ "ESAT": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "EOSAT FAST": {
+  "score": 0.13,
+  "confidence": 0.95
+ },
+ "GD": {
+  "score": 0.67,
+  "confidence": 0.65
+ },
+ "Gerber": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "HFA": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "Harvard Graphics": {
+  "score": 0.58,
+  "confidence": 0.74
+ },
+ "Hi-Eddi": {
+  "score": 1.81,
+  "confidence": 0.08
+ },
+ "Hi-Pic Creator": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "Hires FLI Designer": {
+  "score": 0.66,
+  "confidence": 0.65
+ },
+ "Hires-Bitmap": {
+  "score": 0.73,
+  "confidence": 0.62
+ },
+ "IBM KIPS bitmap": {
+  "score": 0.58,
+  "confidence": 0.68
+ },
+ "ISIS2": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "ISIS3": {
+  "score": 0.15,
+  "confidence": 0.93
+ },
+ "Image Exchange Format": {
+  "score": 3.27,
+  "confidence": 0.0
+ },
+ "INSP": {
+  "score": 0.1,
+  "confidence": 0.98
+ },
+ "Intergraph Raster": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ "JAXA PALSAR": {
+  "score": 0.14,
+  "confidence": 0.95
+ },
+ "JPEG 360": {
+  "score": 1.04,
+  "confidence": 0.48
+ },
+ "JPEGT": {
+  "score": 1.83,
+  "confidence": 0.11
+ },
+ "Jeff's Image Format": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "KEA": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "KiSS CEL": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "Koala MicroIllustrator": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "MDI": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "MRF": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "Acorn Draw": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "Acorn Sprite": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "Alias PIX": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "Animator PIC/CEL": {
+  "score": 0.81,
+  "confidence": 0.57
+ },
+ "Animator Pro PIC": {
+  "score": 0.47,
+  "confidence": 0.75
+ },
+ "Applixware Bitmap": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "Applixware Graphics": {
+  "score": 0.13,
+  "confidence": 0.95
+ },
+ "Art Director": {
+  "score": 0.61,
+  "confidence": 0.67
+ },
+ "ArtWorx Data Format": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "Arts & Letters graphics file": {
+  "score": 2.52,
+  "confidence": 0.0
+ },
+ "AutoCAD Slide": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "Brunsli": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "CD-I IFF IMAG": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "CD5": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "CDU-Paint": {
+  "score": 0.54,
+  "confidence": 0.72
+ },
+ "CDView encrypted image": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ "CEOS": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "CMP": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "ColoRIX": {
+  "score": 0.84,
+  "confidence": 0.54
+ },
+ "CompuServe RLE": {
+  "score": 0.48,
+  "confidence": 0.79
+ },
+ "Deep Zoom": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "DeltaVision": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "Dia": {
+  "score": 0.85,
+  "confidence": 0.56
+ },
+ "DrawPlus": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "Drazpaint": {
+  "score": 1.42,
+  "confidence": 0.28
+ },
+ "MSP": {
+  "score": 0.94,
+  "confidence": 0.5
+ },
+ "Magick Persistent Cache": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "Maya IFF": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "Nokia Group Graphic (NGG)": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "Nokia Operator Logo (NOL)": {
+  "score": 0.26,
+  "confidence": 0.89
+ },
+ "OS/2 Bitmap Array (BA)": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "OS/2 Icon (ICO)": {
+  "score": 2.06,
+  "confidence": 0.31
+ },
+ "PAX": {
+  "score": 0.86,
+  "confidence": 0.56
+ },
+ "PCIDSK": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "PCPaint BSAVE": {
+  "score": 0.31,
+  "confidence": 0.87
+ },
+ "PCR image": {
+  "score": 1.57,
+  "confidence": 0.21
+ },
+ "PFS": {
+  "score": 0.46,
+  "confidence": 0.74
+ },
+ "PGX": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "PHOTOMOD Raster File": {
+  "score": 0.21,
+  "confidence": 0.92
+ },
+ "PICTRIS PIC": {
+  "score": 0.58,
+  "confidence": 0.68
+ },
+ "Paint Magic": {
+  "score": 1.01,
+  "confidence": 0.5
+ },
+ "Painter RIFF": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Palm Database ImageViewer": {
+  "score": 0.18,
+  "confidence": 0.94
+ },
+ "Palm bitmap": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "PaperPort (MAX)": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ "Pegasus PIC": {
+  "score": 1.26,
+  "confidence": 0.36
+ },
+ "Pegasus PIC2": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "Pixar picture": {
+  "score": 2.69,
+  "confidence": 0.0
+ },
+ "Pixia": {
+  "score": 1.0,
+  "confidence": 0.48
+ },
+ "Pixie": {
+  "score": 1.17,
+  "confidence": 0.39
+ },
+ "Pixlr document": {
+  "score": 0.61,
+  "confidence": 0.72
+ },
+ "Presentation Manager Metafile": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "PrintMaster": {
+  "score": 0.32,
+  "confidence": 0.88
+ },
+ "Psion PIC": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "QTIF": {
+  "score": 0.86,
+  "confidence": 0.77
+ },
+ "RDIB": {
+  "score": 1.02,
+  "confidence": 0.52
+ },
+ "RPF": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "Idrisi Raster Format": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "Arc/Info ASCII Grid": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "Simple Vector Format": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "Softimage PIC": {
+  "score": 0.46,
+  "confidence": 0.77
+ },
+ "Spectrum 512 Extended": {
+  "score": 0.21,
+  "confidence": 0.92
+ },
+ "Sprite Master": {
+  "score": 0.46,
+  "confidence": 0.76
+ },
+ "SpritePad": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "Structured Fax File": {
+  "score": 0.26,
+  "confidence": 0.87
+ },
+ "TIM2": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "TheDraw Save File": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "Top Draw": {
+  "score": 1.41,
+  "confidence": 0.3
+ },
+ "UNIX plot format": {
+  "score": 0.68,
+  "confidence": 0.67
+ },
+ "VIPS": {
+  "score": 0.5,
+  "confidence": 0.75
+ },
+ "WSQ": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "Wigmore Artist 64": {
+  "score": 0.21,
+  "confidence": 0.92
+ },
+ "WinDraw": {
+  "score": 0.58,
+  "confidence": 0.7
+ },
+ "WinMiPS": {
+  "score": 0.34,
+  "confidence": 0.8
+ },
+ "Windows DDB": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "ICER": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "ICS": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "MRC": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "Advanced Art Studio": {
+  "score": 1.03,
+  "confidence": 0.5
+ },
+ "Analyze": {
+  "score": 0.85,
+  "confidence": 0.56
+ },
+ "Andrew Toolkit raster": {
+  "score": 0.22,
+  "confidence": 0.91
+ },
+ "BSB": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "Bennet Yee face": {
+  "score": 0.86,
+  "confidence": 0.58
+ },
+ "Bio-Rad confocal": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "CADRG": {
+  "score": 0.97,
+  "confidence": 0.52
+ },
+ "CMU window manager bitmap": {
+  "score": 1.06,
+  "confidence": 0.47
+ },
+ "Crack Art": {
+  "score": 0.66,
+  "confidence": 0.65
+ },
+ "DRW": {
+  "score": 0.74,
+  "confidence": 0.62
+ },
+ "Doodle": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "ENVI": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "ERDAS IMAGINE": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "IconVG": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "Lisp Machine bitmap": {
+  "score": 0.16,
+  "confidence": 0.93
+ },
+ "MAG": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "MAKI": {
+  "score": 0.46,
+  "confidence": 0.76
+ },
+ "MDP": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "MGR bitmap": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "QRT": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "Sun icon": {
+  "score": 2.1,
+  "confidence": 0.0
+ },
+ "Tiny Stuff": {
+  "score": 2.27,
+  "confidence": 0.0
+ },
+ "JPM": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ "BTIF": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "PWG Raster": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "Microsoft Office Document Imaging (MDI)": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "RIPscrip": {
+  "score": 0.18,
+  "confidence": 0.93
+ },
+ "JPEG Stereo": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "CALS-1840": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "Xara XAR": {
+  "score": 0.13,
+  "confidence": 0.95
+ },
+ "Microsoft Document Imaging (MODI)": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "Tencent TAP": {
+  "score": 0.09,
+  "confidence": 0.97
+ },
+ "AVCI": {
+  "score": 0.39,
+  "confidence": 0.83
+ },
+ "Drawfile": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "MBM": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "OTA": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Segmented Hyper Graphics": {
+  "score": 0.13,
+  "confidence": 0.96
+ },
+ "KDE Kontour": {
+  "score": 0.08,
+  "confidence": 0.98
+ },
+ "DECE graphic": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "EDMICS MMR": {
+  "score": 0.07,
+  "confidence": 0.98
+ },
+ "EDMICS RLC": {
+  "score": 0.05,
+  "confidence": 0.98
+ },
+ "image/vnd.globalgraphics.pgb": {
+  "score": 0.14,
+  "confidence": 0.95
+ },
+ "image/vnd.imgformats.ssimf": {
+  "score": 0.08,
+  "confidence": 0.98
+ },
+ "vnd.3lightssoftware.imagescal": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "Fuji Xerox ART-EX": {
+  "score": 0.06,
+  "confidence": 0.98
+ },
+ "Fuji Xerox ART4": {
+  "score": 0.08,
+  "confidence": 0.98
+ },
+ "Micrografx IGX": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "Zoomify PFF": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "geoPaint": {
+  "score": 0.69,
+  "confidence": 0.67
+ },
+ "iCEDraw": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "CPT": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "DCR": {
+  "score": 0.56,
+  "confidence": 0.75
+ },
+ "DCS": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "DCX": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "DEEP": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "FUIF": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "HVIF": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "JNG": {
+  "score": 0.76,
+  "confidence": 0.71
+ },
+ "JPEG XS": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "KDC": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "KRA": {
+  "score": 0.73,
+  "confidence": 0.6
+ },
+ "MRW": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "MVG": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "NAPLPS": {
+  "score": 0.08,
+  "confidence": 0.97
+ },
+ "NRRD": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "PDN": {
+  "score": 1.08,
+  "confidence": 0.8
+ },
+ "PEF": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "PGML": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "TIM": {
+  "score": 1.65,
+  "confidence": 0.16
+ },
+ "HEJ2K": {
+  "score": 1.78,
+  "confidence": 0.36
+ },
+ "ACES": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "JPH": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ ".bay": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ ".cri": {
+  "score": 0.3,
+  "confidence": 0.88
+ },
+ "Hasselblad FFF": {
+  "score": 0.19,
+  "confidence": 0.91
+ },
+ ".mdc": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "Mamiya MEF": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "Leaf MOS": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ ".pxn": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "Rawzor RWZ": {
+  "score": 0.18,
+  "confidence": 0.93
+ },
+ ".tco": {
+  "score": 0.53,
+  "confidence": 0.72
+ },
+ "2DL": {
+  "score": 0.57,
+  "confidence": 0.7
+ },
+ "ADEX IMG": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "AIPD": {
+  "score": 2.76,
+  "confidence": 0.0
+ },
+ "AMOS Icon Bank": {
+  "score": 0.14,
+  "confidence": 0.96
+ },
+ "AMOS Picture Bank": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "AMOS Sprite Bank": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "AN2": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "ANSI 379": {
+  "score": 0.3,
+  "confidence": 0.84
+ },
+ "ANSI 381": {
+  "score": 0.23,
+  "confidence": 0.88
+ },
+ "AWD": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "Adobe Illustrator Exchange": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "Alpha Microsystems BMP": {
+  "score": 2.4,
+  "confidence": 0.0
+ },
+ "Amber ARR Bitmap Image": {
+  "score": 2.55,
+  "confidence": 0.0
+ },
+ "Amiga Metafile": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ "Amiga Workbench icon": {
+  "score": 0.47,
+  "confidence": 0.79
+ },
+ "Analyze AVW": {
+  "score": 0.37,
+  "confidence": 0.85
+ },
+ "Calamus Raster Graphic": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ "Calamus Vector Graphic": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "Casio CAM": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "CgBI": {
+  "score": 1.25,
+  "confidence": 0.41
+ },
+ "Champions' Interlace": {
+  "score": 1.53,
+  "confidence": 0.19
+ },
+ "Cloé picture": {
+  "score": 1.68,
+  "confidence": 0.18
+ },
+ "Color Exchange Format": {
+  "score": 1.98,
+  "confidence": 0.01
+ },
+ "ColorViewSquash": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "CompuLog": {
+  "score": 0.14,
+  "confidence": 0.95
+ },
+ "Corel Wavelet": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "Cyber Paint Cell": {
+  "score": 0.76,
+  "confidence": 0.62
+ },
+ "D-GRAPH": {
+  "score": 0.61,
+  "confidence": 0.69
+ },
+ "DEGAS Elite brush": {
+  "score": 0.41,
+  "confidence": 0.76
+ },
+ "DEGAS Elite icon": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "DESR VFF": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "DGI": {
+  "score": 0.96,
+  "confidence": 0.5
+ },
+ "DIMAP": {
+  "score": 0.42,
+  "confidence": 0.81
+ },
+ "DIN": {
+  "score": 0.9,
+  "confidence": 0.55
+ },
+ "DM2": {
+  "score": 0.39,
+  "confidence": 0.83
+ },
+ "DM3": {
+  "score": 0.48,
+  "confidence": 0.74
+ },
+ "DM4": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "DOQ1": {
+  "score": 0.67,
+  "confidence": 0.7
+ },
+ "DOQ2": {
+  "score": 0.4,
+  "confidence": 0.78
+ },
+ "DR2D": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "DRAWX": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "Apac3 APP": {
+  "score": 0.52,
+  "confidence": 0.72
+ },
+ "Aperio SVS": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "Apple Preferred": {
+  "score": 1.43,
+  "confidence": 0.27
+ },
+ "ArtMaster88": {
+  "score": 0.21,
+  "confidence": 0.88
+ },
+ "ArtPro": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "ArtWorks": {
+  "score": 0.82,
+  "confidence": 0.6
+ },
+ "Atari Graphics Studio": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "Atari Interlaced Studio": {
+  "score": 0.16,
+  "confidence": 0.96
+ },
+ "AtariGraphics": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "AtariTools-800": {
+  "score": 0.21,
+  "confidence": 0.93
+ },
+ "BEF": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "BFLI": {
+  "score": 1.11,
+  "confidence": 0.48
+ },
+ "BGI image": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "BMI": {
+  "score": 2.65,
+  "confidence": 0.0
+ },
+ "BRS": {
+  "score": 0.66,
+  "confidence": 0.66
+ },
+ "BRender PIX": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "BT": {
+  "score": 0.65,
+  "confidence": 0.69
+ },
+ "BTPC": {
+  "score": 0.82,
+  "confidence": 0.6
+ },
+ "Bob ray tracer bitmap": {
+  "score": 1.37,
+  "confidence": 0.3
+ },
+ "Bugbiter APAC239i": {
+  "score": 0.13,
+  "confidence": 0.97
+ },
+ "CCX": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ "COASP": {
+  "score": 0.53,
+  "confidence": 0.72
+ },
+ "COSAR": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "CPA": {
+  "score": 1.08,
+  "confidence": 0.49
+ },
+ "CPG": {
+  "score": 2.1,
+  "confidence": 0.0
+ },
+ "DUO": {
+  "score": 0.65,
+  "confidence": 0.65
+ },
+ "DXP": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "DataShow GRA": {
+  "score": 0.3,
+  "confidence": 0.87
+ },
+ "DataShow Sprite": {
+  "score": 0.46,
+  "confidence": 0.75
+ },
+ "DelmPaint": {
+  "score": 0.87,
+  "confidence": 0.58
+ },
+ "DeskMate Draw": {
+  "score": 0.34,
+  "confidence": 0.86
+ },
+ "DeskMate Paint": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "DeskPic": {
+  "score": 0.64,
+  "confidence": 0.67
+ },
+ "Diddle sketch": {
+  "score": 0.58,
+  "confidence": 0.74
+ },
+ "DiddleBug sketch": {
+  "score": 0.26,
+  "confidence": 0.87
+ },
+ "Digi Paint": {
+  "score": 1.04,
+  "confidence": 0.49
+ },
+ "Dir Logo Maker": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "Doré Raster": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "Draw256": {
+  "score": 0.92,
+  "confidence": 0.53
+ },
+ "DrawIt": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "DrawStudio": {
+  "score": 0.41,
+  "confidence": 0.79
+ },
+ "Drazlace": {
+  "score": 0.69,
+  "confidence": 0.62
+ },
+ "DuneGraph": {
+  "score": 0.22,
+  "confidence": 0.88
+ },
+ "ECI Graphic Editor": {
+  "score": 0.34,
+  "confidence": 0.86
+ },
+ "EPOC Sketch": {
+  "score": 0.32,
+  "confidence": 0.82
+ },
+ "EPSILON": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ "ER Mapper Raster": {
+  "score": 0.16,
+  "confidence": 0.93
+ },
+ "ER Mapper Vector": {
+  "score": 0.15,
+  "confidence": 0.95
+ },
+ "ERI": {
+  "score": 1.19,
+  "confidence": 0.38
+ },
+ "EZ-Art": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "EZ-Art Professional": {
+  "score": 0.3,
+  "confidence": 0.88
+ },
+ "Eclipse TILE": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "EggPaint": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "Elecard Wavelet Image": {
+  "score": 0.3,
+  "confidence": 0.88
+ },
+ "Embedded Vector Editor": {
+  "score": 0.69,
+  "confidence": 0.65
+ },
+ "Envision": {
+  "score": 0.87,
+  "confidence": 0.57
+ },
+ "Epson Printer Bitmaps": {
+  "score": 0.77,
+  "confidence": 0.64
+ },
+ "ESM Software PIX": {
+  "score": 0.35,
+  "confidence": 0.85
+ },
+ "FAXX": {
+  "score": 1.04,
+  "confidence": 0.5
+ },
+ "FBM": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "FFLI": {
+  "score": 1.27,
+  "confidence": 0.4
+ },
+ "FIASCO": {
+  "score": 0.68,
+  "confidence": 0.7
+ },
+ "FL32": {
+  "score": 0.6,
+  "confidence": 0.69
+ },
+ "FLI Graph": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "FLI Profi": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "FMAC2COM": {
+  "score": 0.15,
+  "confidence": 0.95
+ },
+ "FONTASY graphics": {
+  "score": 1.03,
+  "confidence": 0.48
+ },
+ "FRA": {
+  "score": 0.88,
+  "confidence": 0.56
+ },
+ "FSH": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "FaceSaver": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "Falcon True Color": {
+  "score": 0.31,
+  "confidence": 0.88
+ },
+ "FastSpr sprite file": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ "Fastgraph Pixel Run Format": {
+  "score": 0.1,
+  "confidence": 0.98
+ },
+ "Freelance Graphics Drawing": {
+  "score": 0.53,
+  "confidence": 0.72
+ },
+ "Fullscreen Construction Kit": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "Fun with Art": {
+  "score": 1.14,
+  "confidence": 0.44
+ },
+ "Funpaint": {
+  "score": 0.89,
+  "confidence": 0.53
+ },
+ "G9B": {
+  "score": 1.02,
+  "confidence": 0.48
+ },
+ "GAF": {
+  "score": 0.84,
+  "confidence": 0.58
+ },
+ "GD2": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "GED": {
+  "score": 0.98,
+  "confidence": 0.5
+ },
+ "GEM VDI Metafile": {
+  "score": 0.12,
+  "confidence": 0.95
+ },
+ "GEM-View Dither": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "GFF": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "GFY": {
+  "score": 1.02,
+  "confidence": 0.5
+ },
+ "GIFBLAST": {
+  "score": 0.64,
+  "confidence": 0.66
+ },
+ "GIMP animated brush": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "GRF": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "GRFX": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "GST ART": {
+  "score": 2.2,
+  "confidence": 0.0
+ },
+ "GX1": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "GX2": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "GXA": {
+  "score": 0.66,
+  "confidence": 0.7
+ },
+ "GXF": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "GenBin": {
+  "score": 0.26,
+  "confidence": 0.9
+ },
+ "Gephard Hires Graphics": {
+  "score": 1.38,
+  "confidence": 0.29
+ },
+ "Gifpress": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Gigascreen": {
+  "score": 0.19,
+  "confidence": 0.94
+ },
+ "GlowIcons": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "Graph Saurus": {
+  "score": 0.34,
+  "confidence": 0.82
+ },
+ "Graph2Font": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "Graphic PhotoDefiner": {
+  "score": 1.24,
+  "confidence": 0.38
+ },
+ "Graphic Workshop Thumbnail": {
+  "score": 0.96,
+  "confidence": 0.52
+ },
+ "Graphic Workshop self-displaying picture": {
+  "score": 1.24,
+  "confidence": 0.36
+ },
+ "HF2": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "HLR": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "HMR": {
+  "score": 0.5,
+  "confidence": 0.78
+ },
+ "HP 100LX/200LX icon": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "HR": {
+  "score": 1.1,
+  "confidence": 0.44
+ },
+ "HRU": {
+  "score": 0.46,
+  "confidence": 0.76
+ },
+ "HS2": {
+  "score": 0.52,
+  "confidence": 0.77
+ },
+ "HSI JPEG": {
+  "score": 0.83,
+  "confidence": 0.57
+ },
+ "HSI Raw": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "Hard Interlace Picture": {
+  "score": 1.8,
+  "confidence": 0.12
+ },
+ "Harvard Montage": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ "Hires Manager": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "ICE": {
+  "score": 0.89,
+  "confidence": 0.52
+ },
+ "ICN": {
+  "score": 0.8,
+  "confidence": 0.62
+ },
+ "ICR": {
+  "score": 0.54,
+  "confidence": 0.76
+ },
+ "ILWIS Raster Map": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "IMG Scan": {
+  "score": 1.69,
+  "confidence": 0.36
+ },
+ "IMPACJ": {
+  "score": 1.34,
+  "confidence": 0.31
+ },
+ "ING 15": {
+  "score": 1.61,
+  "confidence": 0.19
+ },
+ "INT95a": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "IPI": {
+  "score": 0.84,
+  "confidence": 0.6
+ },
+ "IPLab": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "IRIS CMYK Front End Processor CT": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "IWC": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "Ikon": {
+  "score": 1.3,
+  "confidence": 0.34
+ },
+ "ImageWise Picture": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "ImageZero": {
+  "score": 0.63,
+  "confidence": 0.66
+ },
+ "Imagic Film/Picture": {
+  "score": 0.89,
+  "confidence": 0.55
+ },
+ "Img Software Set": {
+  "score": 0.77,
+  "confidence": 0.62
+ },
+ "ImgStar": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "In-A-Vision": {
+  "score": 1.86,
+  "confidence": 0.09
+ },
+ "InShape IIM": {
+  "score": 0.69,
+  "confidence": 0.68
+ },
+ "IndyPaint": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Inset PIX": {
+  "score": 0.92,
+  "confidence": 0.55
+ },
+ "Instant Graphics and Sound": {
+  "score": 1.74,
+  "confidence": 0.16
+ },
+ "InterPainter": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "Interlace Graphics Editor": {
+  "score": 1.9,
+  "confidence": 0.06
+ },
+ "Interlace Hires Editor": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "Interlace Logo Designer": {
+  "score": 0.75,
+  "confidence": 0.6
+ },
+ "Interleaf image": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "J Wavelet Image Codec": {
+  "score": 0.94,
+  "confidence": 0.52
+ },
+ "J6I": {
+  "score": 1.07,
+  "confidence": 0.47
+ },
+ "JAM": {
+  "score": 1.25,
+  "confidence": 0.37
+ },
+ "JEDMICS C4": {
+  "score": 0.91,
+  "confidence": 0.54
+ },
+ "JGF5": {
+  "score": 1.05,
+  "confidence": 0.45
+ },
+ "JPEG Pleno": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "Jet Graphics Planner": {
+  "score": 0.44,
+  "confidence": 0.76
+ },
+ "Jovian Logic VI": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "Just Buttons BTN": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "KFX": {
+  "score": 0.25,
+  "confidence": 0.89
+ },
+ "KIFF": {
+  "score": 0.76,
+  "confidence": 0.59
+ },
+ "KQP": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "KRO": {
+  "score": 0.61,
+  "confidence": 0.67
+ },
+ "KSS-Paint": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "KYG": {
+  "score": 0.49,
+  "confidence": 0.78
+ },
+ "Kolor Raw": {
+  "score": 0.98,
+  "confidence": 0.52
+ },
+ "Kompresor do Animatora": {
+  "score": 0.95,
+  "confidence": 0.5
+ },
+ "KwikDraw": {
+  "score": 0.61,
+  "confidence": 0.68
+ },
+ "L1B": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "ERDAS LAN": {
+  "score": 0.22,
+  "confidence": 0.89
+ },
+ "LEONARD's Sketch": {
+  "score": 0.67,
+  "confidence": 0.64
+ },
+ "LIFF": {
+  "score": 0.61,
+  "confidence": 0.69
+ },
+ "LSM": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "LSS16": {
+  "score": 0.39,
+  "confidence": 0.79
+ },
+ "Larka Edytor Obiekt": {
+  "score": 0.77,
+  "confidence": 0.64
+ },
+ "Laughing Dog Screen Maker": {
+  "score": 1.0,
+  "confidence": 0.47
+ },
+ "LdPic": {
+  "score": 0.69,
+  "confidence": 0.68
+ },
+ "Leveller": {
+  "score": 0.53,
+  "confidence": 0.71
+ },
+ "Liberty IM": {
+  "score": 0.28,
+  "confidence": 0.84
+ },
+ "LightWork Image": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "Little Draw": {
+  "score": 2.17,
+  "confidence": 0.0
+ },
+ "Logo-Painter": {
+  "score": 0.87,
+  "confidence": 0.58
+ },
+ "Lotus 1-2-3 Chart": {
+  "score": 0.34,
+  "confidence": 0.86
+ },
+ "Lotus Manuscript graphics": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "Ludek Maker": {
+  "score": 0.61,
+  "confidence": 0.66
+ },
+ "Lumena CEL": {
+  "score": 0.32,
+  "confidence": 0.8
+ },
+ "Lumena PIX/BPX": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "LuraDocument Format": {
+  "score": 0.72,
+  "confidence": 0.61
+ },
+ "LuraWave": {
+  "score": 1.67,
+  "confidence": 0.4
+ },
+ "MCS": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "MDA/MDP": {
+  "score": 0.43,
+  "confidence": 0.82
+ },
+ "MFF": {
+  "score": 0.95,
+  "confidence": 0.54
+ },
+ "MFF2": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "MIG": {
+  "score": 0.85,
+  "confidence": 0.57
+ },
+ "MLDF": {
+  "score": 0.49,
+  "confidence": 0.78
+ },
+ "MPH": {
+  "score": 0.69,
+  "confidence": 0.65
+ },
+ "MSGN": {
+  "score": 0.67,
+  "confidence": 0.65
+ },
+ "MTN": {
+  "score": 1.03,
+  "confidence": 0.48
+ },
+ "MZM": {
+  "score": 0.3,
+  "confidence": 0.82
+ },
+ "Mad Designer": {
+  "score": 1.64,
+  "confidence": 0.19
+ },
+ "Mad Studio": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ "Magic Desk icon": {
+  "score": 0.4,
+  "confidence": 0.84
+ },
+ "Magic Painter": {
+  "score": 0.68,
+  "confidence": 0.63
+ },
+ "Mamut": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "MegaPaint BLD": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "MetaMorph Stack": {
+  "score": 0.34,
+  "confidence": 0.82
+ },
+ "MiraMon Raster": {
+  "score": 0.23,
+  "confidence": 0.92
+ },
+ "Mono Magic": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "Multi Palette Picture": {
+  "score": 2.04,
+  "confidence": 0.01
+ },
+ "Multi-Lace Editor": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "NASA Raster Metafile": {
+  "score": 0.51,
+  "confidence": 0.75
+ },
+ "NETPIC": {
+  "score": 0.46,
+  "confidence": 0.76
+ },
+ "NIST IHead": {
+  "score": 0.31,
+  "confidence": 0.83
+ },
+ "NWT_GRD": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "NXI": {
+  "score": 0.52,
+  "confidence": 0.73
+ },
+ "NeXT 2-bit RLE": {
+  "score": 0.16,
+  "confidence": 0.94
+ },
+ "NeoDesk icon": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "NeoDraw": {
+  "score": 0.47,
+  "confidence": 0.75
+ },
+ "NewIcons": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ "Newsroom": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "Nitrogen Fingers Paint": {
+  "score": 1.39,
+  "confidence": 0.32
+ },
+ "Nitrogen Fingers Text": {
+  "score": 0.27,
+  "confidence": 0.85
+ },
+ "Nokia Startup Logo": {
+  "score": 0.82,
+  "confidence": 0.6
+ },
+ "Nova AEX": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "OLPC 565": {
+  "score": 0.11,
+  "confidence": 0.98
+ },
+ "OPTIKS COM image": {
+  "score": 0.98,
+  "confidence": 0.52
+ },
+ "OS/2 Pointer (PTR)": {
+  "score": 0.21,
+  "confidence": 0.91
+ },
+ "ObjectGraphics OGL": {
+  "score": 0.3,
+  "confidence": 0.84
+ },
+ "P-Screen COM Screen": {
+  "score": 1.24,
+  "confidence": 0.36
+ },
+ "P4I": {
+  "score": 0.93,
+  "confidence": 0.54
+ },
+ "PAux": {
+  "score": 0.48,
+  "confidence": 0.74
+ },
+ "PCIF": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "PCRaster": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "PEP": {
+  "score": 0.93,
+  "confidence": 0.52
+ },
+ "PGC": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "PHM": {
+  "score": 0.93,
+  "confidence": 0.57
+ },
+ "PIC2": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "PICtor": {
+  "score": 0.77,
+  "confidence": 0.7
+ },
+ "PIF": {
+  "score": 1.01,
+  "confidence": 0.52
+ },
+ "PKP": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "PL4": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "PM": {
+  "score": 1.56,
+  "confidence": 0.21
+ },
+ "PTG": {
+  "score": 2.28,
+  "confidence": 0.11
+ },
+ "PWC": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "PWDraw": {
+  "score": 0.3,
+  "confidence": 0.88
+ },
+ "PXM": {
+  "score": 0.87,
+  "confidence": 0.73
+ },
+ "PabloPaint": {
+  "score": 1.28,
+  "confidence": 0.36
+ },
+ "PaintPro": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "Painter PIX": {
+  "score": 0.79,
+  "confidence": 0.58
+ },
+ "Painter's Apprentice": {
+  "score": 0.65,
+  "confidence": 0.66
+ },
+ "Paintworks": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "Palette Master": {
+  "score": 0.29,
+  "confidence": 0.81
+ },
+ "Perfect Pix": {
+  "score": 1.13,
+  "confidence": 0.44
+ },
+ "PhotoChrome": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "Picroma Plasma": {
+  "score": 0.46,
+  "confidence": 0.8
+ },
+ "PowerGraphics": {
+  "score": 0.38,
+  "confidence": 0.8
+ },
+ "PrintPartner": {
+  "score": 0.3,
+  "confidence": 0.85
+ },
+ "Printfox bitmap": {
+  "score": 0.54,
+  "confidence": 0.76
+ },
+ "Prism Paint": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "ProShape": {
+  "score": 0.58,
+  "confidence": 0.69
+ },
+ "Professional Draw": {
+  "score": 0.94,
+  "confidence": 0.52
+ },
+ "Public Painter": {
+  "score": 1.02,
+  "confidence": 0.52
+ },
+ "Q0": {
+  "score": 0.88,
+  "confidence": 0.57
+ },
+ "QDV": {
+  "score": 0.26,
+  "confidence": 0.9
+ },
+ "QOIR": {
+  "score": 2.46,
+  "confidence": 0.03
+ },
+ "Quantel VPB image": {
+  "score": 0.09,
+  "confidence": 0.98
+ },
+ "QuantumPaint": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "RAG-D": {
+  "score": 0.84,
+  "confidence": 0.55
+ },
+ "RAMbrandt": {
+  "score": 0.52,
+  "confidence": 0.77
+ },
+ "REKO Cardset": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "RGFX": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "RIK": {
+  "score": 1.02,
+  "confidence": 0.48
+ },
+ "RIPscrip Icon": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "RK Image": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "RLI": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "RMC": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "RMF": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "ROI_PAC": {
+  "score": 0.17,
+  "confidence": 0.94
+ },
+ "RRASTER": {
+  "score": 1.0,
+  "confidence": 0.52
+ },
+ "RUN Paint": {
+  "score": 1.56,
+  "confidence": 0.22
+ },
+ "Rainbow Painter": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "True Paint I": {
+  "score": 0.95,
+  "confidence": 0.5
+ },
+ "Trzmiel": {
+  "score": 0.32,
+  "confidence": 0.83
+ },
+ "UHIC": {
+  "score": 0.81,
+  "confidence": 0.58
+ },
+ "Unirast": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "V.Flash PTX": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "VBM": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "VEGX": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "VITec": {
+  "score": 0.81,
+  "confidence": 0.62
+ },
+ "VORT": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "Verity Image": {
+  "score": 1.14,
+  "confidence": 0.42
+ },
+ "Vidcom 64": {
+  "score": 0.16,
+  "confidence": 0.95
+ },
+ "Vidig Paint": {
+  "score": 1.51,
+  "confidence": 0.23
+ },
+ "Vista data file": {
+  "score": 0.33,
+  "confidence": 0.82
+ },
+ "Vivid IMG": {
+  "score": 1.35,
+  "confidence": 0.36
+ },
+ "WGT Block": {
+  "score": 0.64,
+  "confidence": 0.66
+ },
+ "WGT Sprite": {
+  "score": 0.58,
+  "confidence": 0.67
+ },
+ "WOBA": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "WPB": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "WhyPic": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "X-Face": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "XBIN": {
+  "score": 0.54,
+  "confidence": 0.76
+ },
+ "XIFF": {
+  "score": 0.79,
+  "confidence": 0.6
+ },
+ "XL-Paint": {
+  "score": 1.18,
+  "confidence": 0.43
+ },
+ "XLD4": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "XNG": {
+  "score": 0.49,
+  "confidence": 0.74
+ },
+ "Raster Master RAW": {
+  "score": 0.54,
+  "confidence": 0.75
+ },
+ "Rocky Interlace Picture": {
+  "score": 3.38,
+  "confidence": 0.0
+ },
+ "SAGA GIS grid": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "SAMAR Hires Interlace": {
+  "score": 1.85,
+  "confidence": 0.1
+ },
+ "SBIG CCDOPS image": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "SCODL": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "SDA": {
+  "score": 0.29,
+  "confidence": 0.84
+ },
+ "SDW": {
+  "score": 0.42,
+  "confidence": 0.79
+ },
+ "SIGDEM": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "SRP": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "SRTM HGT": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "STAD PAC": {
+  "score": 1.93,
+  "confidence": 0.02
+ },
+ "STiNG": {
+  "score": 0.84,
+  "confidence": 0.57
+ },
+ "Saracen Paint": {
+  "score": 0.87,
+  "confidence": 0.56
+ },
+ "Satori Canvas": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "Second Nature Screensaver Graphic": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "Semi-Graphic logos Editor": {
+  "score": 0.67,
+  "confidence": 0.64
+ },
+ "Serious Engine texture file": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ "Signum! Compressed Image": {
+  "score": 1.04,
+  "confidence": 0.47
+ },
+ "Sinbad Slideshow": {
+  "score": 0.72,
+  "confidence": 0.65
+ },
+ "Sinclair QL screen": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "Skencil SK": {
+  "score": 0.26,
+  "confidence": 0.89
+ },
+ "SlideShow for VBXE": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "Smart Zoom Image": {
+  "score": 0.92,
+  "confidence": 0.52
+ },
+ "Somera Graphic Format": {
+  "score": 2.42,
+  "confidence": 0.0
+ },
+ "Spooky Sprites": {
+  "score": 1.32,
+  "confidence": 0.35
+ },
+ "Standard Graphics 3": {
+  "score": 1.28,
+  "confidence": 0.4
+ },
+ "Star Painter": {
+  "score": 0.68,
+  "confidence": 0.64
+ },
+ "Starbase bitmap file": {
+  "score": 0.61,
+  "confidence": 0.71
+ },
+ "Stop Press Canvas": {
+  "score": 1.36,
+  "confidence": 0.3
+ },
+ "Storyboard PIC/CAP": {
+  "score": 1.09,
+  "confidence": 0.44
+ },
+ "StuffIt Image Format": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "Sun TAAC image": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "Super IRG": {
+  "score": 1.13,
+  "confidence": 0.44
+ },
+ "Sxz": {
+  "score": 0.75,
+  "confidence": 0.61
+ },
+ "Syberia Texture": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "SymbOS graphic": {
+  "score": 0.21,
+  "confidence": 0.93
+ },
+ "Synu": {
+  "score": 0.48,
+  "confidence": 0.74
+ },
+ "TG4": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "TLG": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "TUNDRA": {
+  "score": 0.54,
+  "confidence": 0.72
+ },
+ "TXS": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Taquart Interlace Picture": {
+  "score": 1.3,
+  "confidence": 0.34
+ },
+ "TealPaint": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "Technicolor Dream": {
+  "score": 1.11,
+  "confidence": 0.43
+ },
+ "TelePaint/Splash graphics": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "TilePic": {
+  "score": 0.31,
+  "confidence": 0.87
+ },
+ "Tilez texture": {
+  "score": 0.5,
+  "confidence": 0.74
+ },
+ "TkImg RAW": {
+  "score": 0.6,
+  "confidence": 0.69
+ },
+ "ToyBox icon": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "XVT-Draw": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ "Xerox Doodle brush": {
+  "score": 0.27,
+  "confidence": 0.84
+ },
+ "Xim": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "YBM": {
+  "score": 0.53,
+  "confidence": 0.73
+ },
+ "Yale LUX": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "Young Picasso": {
+  "score": 0.98,
+  "confidence": 0.51
+ },
+ "ZBR": {
+  "score": 0.55,
+  "confidence": 0.7
+ },
+ "ZMF": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "ZX Paintbrush": {
+  "score": 0.36,
+  "confidence": 0.86
+ },
+ "ZXpaintyONE": {
+  "score": 0.25,
+  "confidence": 0.89
+ },
+ "ZZ ROUGH": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "Zeiss BIVAS": {
+  "score": 0.17,
+  "confidence": 0.9
+ },
+ "Zpng": {
+  "score": 2.29,
+  "confidence": 0.0
+ },
+ "HiPix": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "iThmb": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "mDraw": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "xRes": {
+  "score": 0.51,
+  "confidence": 0.72
  }
 }

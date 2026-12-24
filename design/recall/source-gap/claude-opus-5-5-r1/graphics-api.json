@@ -1,0 +1,556 @@
+{
+ "cid": "graphics-api",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "GPGPU compute APIs",
+   "why": "The sources are rendering-backend listings for emulators and GUIs, so compute-only GPU interfaces never appear as drivers there.",
+   "answers": [
+    {
+     "name": "CUDA",
+     "aliases": [
+      "Compute Unified Device Architecture"
+     ]
+    },
+    {
+     "name": "OpenCL",
+     "aliases": [
+      "Open Computing Language"
+     ]
+    },
+    {
+     "name": "HIP",
+     "aliases": [
+      "ROCm HIP",
+      "Heterogeneous-compute Interface for Portability"
+     ]
+    },
+    {
+     "name": "SYCL",
+     "aliases": []
+    },
+    {
+     "name": "Level Zero",
+     "aliases": [
+      "oneAPI Level Zero"
+     ]
+    },
+    {
+     "name": "C++ AMP",
+     "aliases": [
+      "C++ Accelerated Massive Parallelism"
+     ]
+    },
+    {
+     "name": "DirectCompute",
+     "aliases": []
+    },
+    {
+     "name": "RenderScript",
+     "aliases": []
+    },
+    {
+     "name": "BrookGPU",
+     "aliases": [
+      "Brook"
+     ]
+    },
+    {
+     "name": "Close to Metal",
+     "aliases": [
+      "CTM",
+      "ATI CTM"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:GPGPU",
+     "path": "",
+     "why": "enumerates GPU compute APIs and libraries"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/General-purpose_computing_on_graphics_processing_units",
+     "path": "",
+     "why": "names the major GPGPU APIs, including historical ones"
+    }
+   ]
+  },
+  {
+   "kind": "1990s vendor-proprietary 3D APIs",
+   "why": "No current emulator, SDL or imgui backend targets dead 1990s accelerator APIs, so only Glide, kept alive through wrappers, might surface.",
+   "answers": [
+    {
+     "name": "Glide",
+     "aliases": [
+      "3dfx Glide"
+     ]
+    },
+    {
+     "name": "IRIS GL",
+     "aliases": [
+      "IrisGL",
+      "GL (SGI)"
+     ]
+    },
+    {
+     "name": "S3 MeTaL",
+     "aliases": [
+      "MeTaL"
+     ]
+    },
+    {
+     "name": "RRedline",
+     "aliases": [
+      "Rendition Redline"
+     ]
+    },
+    {
+     "name": "ATI CIF",
+     "aliases": [
+      "C Interface",
+      "ATI C Interface"
+     ]
+    },
+    {
+     "name": "PowerVR SGL",
+     "aliases": [
+      "SGL"
+     ]
+    },
+    {
+     "name": "QuickDraw 3D",
+     "aliases": [
+      "QD3D",
+      "RAVE",
+      "QuickDraw 3D RAVE"
+     ]
+    },
+    {
+     "name": "Mantle",
+     "aliases": [
+      "AMD Mantle"
+     ]
+    },
+    {
+     "name": "Reality Lab",
+     "aliases": [
+      "RenderMorphics Reality Lab"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Graphics libraries",
+     "path": "",
+     "why": "lists historical 3D APIs such as Glide and QuickDraw 3D"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/3dfx_Interactive",
+     "path": "",
+     "why": "discusses the competing proprietary APIs of the era"
+    }
+   ]
+  },
+  {
+   "kind": "2D vector rendering libraries",
+   "why": "Rendering-backend listings name GPU 3D APIs, not 2D vector libraries like Cairo, which the ruling admits.",
+   "answers": [
+    {
+     "name": "Skia",
+     "aliases": []
+    },
+    {
+     "name": "Quartz 2D",
+     "aliases": [
+      "Core Graphics",
+      "CoreGraphics"
+     ]
+    },
+    {
+     "name": "Blend2D",
+     "aliases": []
+    },
+    {
+     "name": "Anti-Grain Geometry",
+     "aliases": [
+      "AGG"
+     ]
+    },
+    {
+     "name": "OpenVG",
+     "aliases": []
+    },
+    {
+     "name": "NanoVG",
+     "aliases": []
+    },
+    {
+     "name": "Vello",
+     "aliases": []
+    },
+    {
+     "name": "ThorVG",
+     "aliases": []
+    },
+    {
+     "name": "Pathfinder",
+     "aliases": []
+    },
+    {
+     "name": "libart",
+     "aliases": [
+      "libart_lgpl"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Graphics libraries",
+     "path": "",
+     "why": "lists Cairo, Skia, AGG and similar 2D libraries"
+    },
+    {
+     "kind": "github",
+     "ref": "jslee02/awesome-graphics-libraries",
+     "path": "README.md",
+     "why": "lists 2D vector rendering libraries"
+    }
+   ]
+  },
+  {
+   "kind": "Console APIs beyond the RetroArch targets",
+   "why": "RetroArch and SDL cover homebrew-reachable consoles, so NDA SDK APIs of modern consoles and early console SDK libraries are absent.",
+   "answers": [
+    {
+     "name": "GNM",
+     "aliases": [
+      "Gnm"
+     ]
+    },
+    {
+     "name": "GNMX",
+     "aliases": [
+      "Gnmx"
+     ]
+    },
+    {
+     "name": "AGC",
+     "aliases": [
+      "PS5 AGC"
+     ]
+    },
+    {
+     "name": "NVN",
+     "aliases": []
+    },
+    {
+     "name": "deko3d",
+     "aliases": []
+    },
+    {
+     "name": "PSGL",
+     "aliases": []
+    },
+    {
+     "name": "libgcm",
+     "aliases": [
+      "GCM"
+     ]
+    },
+    {
+     "name": "Kamui",
+     "aliases": [
+      "Kamui2"
+     ]
+    },
+    {
+     "name": "gsKit",
+     "aliases": []
+    },
+    {
+     "name": "libultra",
+     "aliases": [
+      "Ultra64 libultra"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game development software",
+     "path": "",
+     "why": "covers console SDKs and their graphics libraries"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Graphics libraries",
+     "path": "",
+     "why": "includes some console graphics APIs"
+    }
+   ]
+  },
+  {
+   "kind": "Cross-API abstraction layers",
+   "why": "The sources are themselves backends over native APIs, so the rendering libraries that wrap them sit outside these listings.",
+   "answers": [
+    {
+     "name": "bgfx",
+     "aliases": []
+    },
+    {
+     "name": "sokol_gfx",
+     "aliases": [
+      "sokol"
+     ]
+    },
+    {
+     "name": "Dawn",
+     "aliases": []
+    },
+    {
+     "name": "Diligent Engine",
+     "aliases": [
+      "Diligent"
+     ]
+    },
+    {
+     "name": "NVRHI",
+     "aliases": []
+    },
+    {
+     "name": "The Forge",
+     "aliases": []
+    },
+    {
+     "name": "LLGL",
+     "aliases": [
+      "Low Level Graphics Library"
+     ]
+    },
+    {
+     "name": "ANGLE",
+     "aliases": [
+      "Almost Native Graphics Layer Engine"
+     ]
+    },
+    {
+     "name": "MoltenVK",
+     "aliases": []
+    },
+    {
+     "name": "Zink",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "jslee02/awesome-graphics-libraries",
+     "path": "README.md",
+     "why": "lists low-level rendering abstraction libraries"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/awesome",
+     "path": "",
+     "why": "awesome lists name graphics abstraction libraries"
+    }
+   ]
+  },
+  {
+   "kind": "Web and managed-runtime graphics APIs",
+   "why": "Native C/C++ backend listings and kernel or Win32 trees do not cover browser, Flash, Java or .NET graphics interfaces.",
+   "answers": [
+    {
+     "name": "WebGL",
+     "aliases": []
+    },
+    {
+     "name": "WebGPU",
+     "aliases": []
+    },
+    {
+     "name": "Canvas API",
+     "aliases": [
+      "HTML5 Canvas",
+      "Canvas 2D"
+     ]
+    },
+    {
+     "name": "Stage3D",
+     "aliases": [
+      "Molehill"
+     ]
+    },
+    {
+     "name": "Java 3D",
+     "aliases": [
+      "Java3D"
+     ]
+    },
+    {
+     "name": "Java 2D",
+     "aliases": [
+      "Java2D"
+     ]
+    },
+    {
+     "name": "XNA Framework",
+     "aliases": [
+      "XNA"
+     ]
+    },
+    {
+     "name": "Managed DirectX",
+     "aliases": [
+      "MDX"
+     ]
+    },
+    {
+     "name": "Win2D",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://developer.mozilla.org/en-US/docs/Web/API",
+     "path": "",
+     "why": "enumerates the browser graphics APIs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Java APIs",
+     "path": "",
+     "why": "lists Java 3D and Java 2D"
+    }
+   ]
+  },
+  {
+   "kind": "Standards-body and safety-critical APIs",
+   "why": "ISO standards and Khronos niche APIs have no emulator or GUI backends, so the sources miss them.",
+   "answers": [
+    {
+     "name": "GKS",
+     "aliases": [
+      "Graphical Kernel System"
+     ]
+    },
+    {
+     "name": "PHIGS",
+     "aliases": [
+      "Programmer's Hierarchical Interactive Graphics System"
+     ]
+    },
+    {
+     "name": "PEX",
+     "aliases": [
+      "PHIGS Extension to X"
+     ]
+    },
+    {
+     "name": "GKS-3D",
+     "aliases": []
+    },
+    {
+     "name": "Computer Graphics Interface",
+     "aliases": [
+      "CGI"
+     ]
+    },
+    {
+     "name": "Core Graphics System",
+     "aliases": [
+      "SIGGRAPH Core",
+      "CORE"
+     ]
+    },
+    {
+     "name": "OpenGL SC",
+     "aliases": []
+    },
+    {
+     "name": "Vulkan SC",
+     "aliases": []
+    },
+    {
+     "name": "ANARI",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Graphics standards",
+     "path": "",
+     "why": "lists GKS, PHIGS and related standards"
+    },
+    {
+     "kind": "url",
+     "ref": "https://registry.khronos.org/",
+     "path": "",
+     "why": "enumerates Khronos APIs, including the SC variants and ANARI"
+    }
+   ]
+  },
+  {
+   "kind": "GPU ray tracing APIs",
+   "why": "Rasterizer backend listings omit dedicated ray tracing interfaces and vendor ray tracing SDKs.",
+   "answers": [
+    {
+     "name": "OptiX",
+     "aliases": [
+      "NVIDIA OptiX"
+     ]
+    },
+    {
+     "name": "DirectX Raytracing",
+     "aliases": [
+      "DXR"
+     ]
+    },
+    {
+     "name": "OpenRL",
+     "aliases": []
+    },
+    {
+     "name": "Radeon Rays",
+     "aliases": [
+      "FireRays"
+     ]
+    },
+    {
+     "name": "HIP RT",
+     "aliases": [
+      "HIPRT"
+     ]
+    },
+    {
+     "name": "OpenRT",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Ray_tracing_(graphics)",
+     "path": "",
+     "why": "names the hardware ray tracing APIs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Ray tracing",
+     "path": "",
+     "why": "lists ray tracing software and APIs"
+    }
+   ]
+  }
+ ]
+}

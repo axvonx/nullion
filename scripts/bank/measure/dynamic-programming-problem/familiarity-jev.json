@@ -242,5 +242,369 @@
  "longest repeating subsequence": {
   "score": 1.94,
   "confidence": 0.66
+ },
+ "Fibonacci sequence": {
+  "score": 6.17,
+  "confidence": 0.8
+ },
+ "Pascal's Triangle": {
+  "score": 3.46,
+  "confidence": 0.18
+ },
+ "House robber problem": {
+  "score": 3.24,
+  "confidence": 0.34
+ },
+ "Longest path problem in a DAG": {
+  "score": 2.14,
+  "confidence": 0.64
+ },
+ "Unique paths": {
+  "score": 4.09,
+  "confidence": 0.44
+ },
+ "Climbing Stairs": {
+  "score": 4.35,
+  "confidence": 0.53
+ },
+ "Unique Binary Search Trees": {
+  "score": 3.1,
+  "confidence": 0.4
+ },
+ "Count Valid Parentheses": {
+  "score": 2.79,
+  "confidence": 0.48
+ },
+ "Minimum Path Sum in a Triangle": {
+  "score": 2.55,
+  "confidence": 0.55
+ },
+ "Minimum Number of Perfect Squares": {
+  "score": 2.37,
+  "confidence": 0.6
+ },
+ "Optimal Strategy for a Game": {
+  "score": 1.75,
+  "confidence": 0.6
+ },
+ "Palindromic Substrings": {
+  "score": 3.13,
+  "confidence": 0.38
+ },
+ "Stock Buy and Sell": {
+  "score": 3.32,
+  "confidence": 0.3
+ },
+ "Weighted Climbing Stairs": {
+  "score": 2.96,
+  "confidence": 0.33
+ },
+ "Multiple sequence alignment": {
+  "score": 1.23,
+  "confidence": 0.74
+ },
+ "Minimum Cost Path": {
+  "score": 2.97,
+  "confidence": 0.41
+ },
+ "Minimum Number of Jumps to Reach End": {
+  "score": 2.94,
+  "confidence": 0.46
+ },
+ "Distinct subsequences": {
+  "score": 2.06,
+  "confidence": 0.66
+ },
+ "Join order optimization": {
+  "score": 1.44,
+  "confidence": 0.62
+ },
+ "Maximum independent set on a tree": {
+  "score": 1.85,
+  "confidence": 0.68
+ },
+ "Minimum vertex cover on a tree": {
+  "score": 1.84,
+  "confidence": 0.55
+ },
+ "Value iteration": {
+  "score": 1.33,
+  "confidence": 0.66
+ },
+ "Min cost to sort strings using Reversals": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "Painting Fence Problem": {
+  "score": 1.62,
+  "confidence": 0.67
+ },
+ "Set Partition Counting": {
+  "score": 1.59,
+  "confidence": 0.66
+ },
+ "Stone game": {
+  "score": 2.19,
+  "confidence": 0.6
+ },
+ "Count derangements": {
+  "score": 1.58,
+  "confidence": 0.67
+ },
+ "Count of Arithmetic Subsequences": {
+  "score": 1.14,
+  "confidence": 0.77
+ },
+ "Jump Game": {
+  "score": 3.03,
+  "confidence": 0.43
+ },
+ "Largest Divisible Subset": {
+  "score": 1.41,
+  "confidence": 0.74
+ },
+ "Longest Common Increasing Subsequence": {
+  "score": 1.4,
+  "confidence": 0.69
+ },
+ "Longest Repeating and Non-Overlapping Substring": {
+  "score": 1.43,
+  "confidence": 0.68
+ },
+ "Permutations with K Inversions": {
+  "score": 1.03,
+  "confidence": 0.72
+ },
+ "Sum over Subsets": {
+  "score": 1.45,
+  "confidence": 0.7
+ },
+ "Painter's Partition Problem": {
+  "score": 1.63,
+  "confidence": 0.65
+ },
+ "Tribonacci Numbers": {
+  "score": 1.66,
+  "confidence": 0.64
+ },
+ "Seam carving": {
+  "score": 0.96,
+  "confidence": 0.78
+ },
+ "Count Number of Ways to Cover a Distance": {
+  "score": 2.17,
+  "confidence": 0.6
+ },
+ "Friends Pairing Problem": {
+  "score": 1.57,
+  "confidence": 0.65
+ },
+ "Gold Mine Problem": {
+  "score": 1.61,
+  "confidence": 0.68
+ },
+ "Maximum Sum Rectangle in a 2D Matrix": {
+  "score": 2.52,
+  "confidence": 0.57
+ },
+ "Minimum Insertions to Form a Palindrome": {
+  "score": 2.44,
+  "confidence": 0.6
+ },
+ "Ruzzo–Tompa algorithm": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "Hunt–Szymanski algorithm": {
+  "score": 0.27,
+  "confidence": 0.86
+ },
+ "Wagner–Whitin algorithm": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "Waterman–Eggert algorithm": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "Zuker algorithm": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "BURS instruction selection": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "DPccp": {
+  "score": 1.74,
+  "confidence": 0.11
+ },
+ "DPhyp": {
+  "score": 0.99,
+  "confidence": 0.51
+ },
+ "Polygon Triangulation Counting": {
+  "score": 1.64,
+  "confidence": 0.66
+ },
+ "Catalan Numbers": {
+  "score": 2.54,
+  "confidence": 0.54
+ },
+ "Shortest path in a DAG": {
+  "score": 2.86,
+  "confidence": 0.46
+ },
+ "Longest Alternating Subsequence": {
+  "score": 1.72,
+  "confidence": 0.61
+ },
+ "Maximum Size Square Sub-matrix with All 1s": {
+  "score": 2.2,
+  "confidence": 0.67
+ },
+ "RNA secondary structure prediction": {
+  "score": 1.23,
+  "confidence": 0.76
+ },
+ "Binomial coefficient": {
+  "score": 3.41,
+  "confidence": 0.2
+ },
+ "Dreyfus–Wagner algorithm": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "Earley parser": {
+  "score": 0.98,
+  "confidence": 0.72
+ },
+ "Inside–outside algorithm": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "Aho–Johnson algorithm": {
+  "score": 0.38,
+  "confidence": 0.8
+ },
+ "Eisner's algorithm": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "Felsenstein's pruning algorithm": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "Hunt–McIlroy algorithm": {
+  "score": 0.51,
+  "confidence": 0.73
+ },
+ "Jenks natural breaks optimization": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "Karp's minimum mean cycle algorithm": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "Kleene's algorithm": {
+  "score": 1.17,
+  "confidence": 0.68
+ },
+ "Selinger algorithm": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "Burst balloons": {
+  "score": 1.87,
+  "confidence": 0.65
+ },
+ "Cherry pickup": {
+  "score": 1.09,
+  "confidence": 0.76
+ },
+ "Cutting stock problem": {
+  "score": 1.69,
+  "confidence": 0.64
+ },
+ "Decode ways": {
+  "score": 3.12,
+  "confidence": 0.4
+ },
+ "Dungeon game": {
+  "score": 2.04,
+  "confidence": 0.58
+ },
+ "Interleaving string": {
+  "score": 2.24,
+  "confidence": 0.66
+ },
+ "Maximal rectangle": {
+  "score": 1.92,
+  "confidence": 0.66
+ },
+ "DPsize": {
+  "score": 0.83,
+  "confidence": 0.57
+ },
+ "DPsub": {
+  "score": 1.62,
+  "confidence": 0.17
+ },
+ "Lawler–Moore algorithm": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "McCaskill algorithm": {
+  "score": 0.19,
+  "confidence": 0.93
+ },
+ "Discrete Fréchet distance": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "Equipment replacement problem": {
+  "score": 1.35,
+  "confidence": 0.7
+ },
+ "Linear–quadratic regulator": {
+  "score": 0.58,
+  "confidence": 0.73
+ },
+ "One-dimensional k-means": {
+  "score": 0.96,
+  "confidence": 0.7
+ },
+ "Semi-global matching": {
+  "score": 0.76,
+  "confidence": 0.73
+ },
+ "Stagecoach problem": {
+  "score": 0.76,
+  "confidence": 0.71
+ },
+ "Arrange Balls with adjacent of different types": {
+  "score": 1.52,
+  "confidence": 0.63
+ },
+ "Largest 1-Bordered Square": {
+  "score": 1.11,
+  "confidence": 0.78
+ },
+ "Longest Subsequence with Adjacent Difference of 1": {
+  "score": 1.17,
+  "confidence": 0.73
+ },
+ "Max A's using Special Keyboard": {
+  "score": 1.6,
+  "confidence": 0.57
+ },
+ "Tile Stacking Problem": {
+  "score": 0.94,
+  "confidence": 0.72
+ },
+ "Water Overflow": {
+  "score": 1.07,
+  "confidence": 0.49
  }
 }

@@ -1,0 +1,22 @@
+--- opus call, 34s, exit 0, prompt 10072 chars, stdout 9889 chars
+ers"},
+{"kind": "wiki", "ref": "Category:Feature detection (computer vision)", "path": "", "why": "edge and feature operators"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Edge_detection", "path": "", "why": "names the classic operators"}
+]},
+{"kind": "Real-time shader and post-processing filters", "why": "GPU anti-aliasing, upscaling and tone-mapping filters ship in game engines and vendor SDKs, often recently, not in image libraries.", "answers": [
+{"name": "FXAA", "aliases": ["fast approximate anti-aliasing"]},
+{"name": "SMAA", "aliases": ["subpixel morphological anti-aliasing", "enhanced subpixel morphological antialiasing"]},
+{"name": "MLAA", "aliases": ["morphological antialiasing"]},
+{"name": "Kawase blur", "aliases": ["dual Kawase blur", "dual Kawase"]},
+{"name": "Bloom", "aliases": ["bloom effect", "light bloom"]},
+{"name": "Contrast Adaptive Sharpening", "aliases": ["CAS", "AMD CAS", "FidelityFX CAS"]},
+{"name": "FidelityFX Super Resolution 1", "aliases": ["FSR 1", "FSR1", "EASU"]},
+{"name": "Anime4K", "aliases": ["Anime 4K"]},
+{"name": "Reinhard tone mapping", "aliases": ["Reinhard", "Reinhard operator"]}
+], "sources": [
+{"kind": "github", "ref": "crosire/reshade-shaders", "path": "Shaders", "why": "one file per post-process effect"},
+{"kind": "github", "ref": "libretro/slang-shaders", "path": "", "why": "shader families by directory"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Tone_mapping", "path": "", "why": "tone-mapping operators"}
+]}
+]}
+stderr: usage: 7168 in, 4671 out

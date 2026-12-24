@@ -244,3 +244,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/microprocessor.md: 1.
 - Left for you in the Inbox: 60 (44 unsure, 0 proposed aliases, 16 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 02:14 UTC (Sonnet; its 4 unsure to Opus, which answered 4; precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 0 more flagged); flagged (stayed in the Inbox): Nvidia Tegra X1 (Tegra X1 is a SoC (Cortex-A57/A53 plus Maxwell GPU) product name; the scope's SoC rule allows application-class CPU SoCs, but the evidence lines are 'None' and the Wikipedia article is the generic Tegra, so existence as a CPU chip answer is unclear; it is an SoC brand-line part, so reject.); Snapdragon 8 Gen 2 (A mobile SoC marketing name/SKU line (SM8550), not a CPU design; SoC marketing name, out per scope.); AMD Élan (Élan (Am386SC/Élan SC400 etc.) is an embedded microcontroller/SoC family, and the evidence lists it on Athlon XP page; a product line, not a clear single CPU chip. Reject.); MediaTek Helio X20 (A smartphone SoC product/SKU name, a part number rather than a named processor design; the scope excludes part numbers and SKUs.); Loongson 3A5000 (Part-number style SKU of the Loongson 3 family (a LoongArch quad-core CPU); it is a specific chip, but the scope excludes part numbers and SKUs, so it is not an entry on its own.))
+
+- Accepted into their suggested tiers as (auto), no source names them (26): Apple A14 Bionic, Baikal-M, CM601, Elbrus-16S, Exynos 2100, Fairchild F9450, Fujitsu Monaka, GR740, Google Tensor G3, Hummingbird E203, Hygon Dhyana, K1801VM1, LEON3, MediaTek Dimensity 9000, PA-8800, PWRficient, Palomino, SPARC M8, SPARC64 XII, Snapdragon X Elite, TMX 1795, Thoroughbred, U808, Willamette, XuanTie C910, Zhaoxin KX-6000.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/microprocessor.md: 75.
+- Left for you in the Inbox: 64 (48 unsure, 0 proposed aliases, 16 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

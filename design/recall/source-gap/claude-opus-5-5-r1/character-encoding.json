@@ -1,0 +1,511 @@
+{
+ "cid": "character-encoding",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "8-bit home computer and console character sets",
+   "why": "Codec libraries (cpython, glibc, ICU, JDK, Perl Encode, Linux NLS) only ship conversions that real text files need, and home-computer ROM sets like PETSCII were never supported as interchange charsets.",
+   "answers": [
+    {
+     "name": "PETSCII",
+     "aliases": [
+      "CBM ASCII",
+      "Commodore character set"
+     ]
+    },
+    {
+     "name": "ATASCII",
+     "aliases": [
+      "Atari ASCII"
+     ]
+    },
+    {
+     "name": "ZX Spectrum character set",
+     "aliases": [
+      "Spectrum character set"
+     ]
+    },
+    {
+     "name": "ZX81 character set",
+     "aliases": [
+      "ZX81 charset"
+     ]
+    },
+    {
+     "name": "Atari ST character set",
+     "aliases": [
+      "Atari ST charset"
+     ]
+    },
+    {
+     "name": "MSX character set",
+     "aliases": [
+      "MSX charset"
+     ]
+    },
+    {
+     "name": "Amstrad CPC character set",
+     "aliases": [
+      "CPC character set"
+     ]
+    },
+    {
+     "name": "TRS-80 character set",
+     "aliases": [
+      "TRS-80 charset"
+     ]
+    },
+    {
+     "name": "Sharp MZ character set",
+     "aliases": [
+      "Sharp MZ ASCII"
+     ]
+    },
+    {
+     "name": "Sinclair QL character set",
+     "aliases": [
+      "QL character set"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Character sets",
+     "path": "",
+     "why": "lists per-platform character set articles"
+    },
+    {
+     "kind": "local",
+     "ref": "src/cc65",
+     "path": "include",
+     "why": "charmap headers for PETSCII and ATASCII targets"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "",
+     "why": "emulated machines name their character ROM sets"
+    }
+   ]
+  },
+  {
+   "kind": "Six-bit mainframe, minicomputer and terminal sets",
+   "why": "Six-bit word-machine codes and DEC terminal graphic sets predate byte-oriented charset registries, so no codec or iconv table covers them.",
+   "answers": [
+    {
+     "name": "DEC SIXBIT",
+     "aliases": [
+      "SIXBIT"
+     ]
+    },
+    {
+     "name": "Radix-50",
+     "aliases": [
+      "RAD50",
+      "RADIX 50"
+     ]
+    },
+    {
+     "name": "FIELDATA",
+     "aliases": [
+      "Fieldata"
+     ]
+    },
+    {
+     "name": "BCDIC",
+     "aliases": [
+      "BCD Interchange Code"
+     ]
+    },
+    {
+     "name": "CDC display code",
+     "aliases": [
+      "Display code"
+     ]
+    },
+    {
+     "name": "GOST 10859",
+     "aliases": [
+      "GOST 10859-64"
+     ]
+    },
+    {
+     "name": "SQUOZE",
+     "aliases": [
+      "Squoze"
+     ]
+    },
+    {
+     "name": "DEC Special Graphics",
+     "aliases": [
+      "DEC line drawing",
+      "VT100 graphics"
+     ]
+    },
+    {
+     "name": "DEC Technical Character Set",
+     "aliases": [
+      "DEC Technical",
+      "TCS"
+     ]
+    },
+    {
+     "name": "DEC Multinational Character Set",
+     "aliases": [
+      "DEC MCS",
+      "DEC Multinational"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Six-bit_character_code",
+     "path": "",
+     "why": "table of six-bit codes by vendor"
+    },
+    {
+     "kind": "local",
+     "ref": "src/vte",
+     "path": "",
+     "why": "implements DEC Special Graphics and Technical sets"
+    },
+    {
+     "kind": "local",
+     "ref": "src/xtermjs",
+     "path": "",
+     "why": "DEC charset designations in the terminal emulator"
+    }
+   ]
+  },
+  {
+   "kind": "Telegraph, teleprinter and punched-card codes",
+   "why": "These are codes for wire, radio and card media with no byte-stream codec, so software charset listings and computing wiki categories skip them.",
+   "answers": [
+    {
+     "name": "Baudot code",
+     "aliases": [
+      "Baudot",
+      "ITA1"
+     ]
+    },
+    {
+     "name": "Murray code",
+     "aliases": [
+      "Baudot-Murray code"
+     ]
+    },
+    {
+     "name": "ITA2",
+     "aliases": [
+      "International Telegraph Alphabet No. 2",
+      "CCITT-2"
+     ]
+    },
+    {
+     "name": "US TTY",
+     "aliases": [
+      "USTTY"
+     ]
+    },
+    {
+     "name": "Moore code",
+     "aliases": [
+      "CCIR 476",
+      "ITA3"
+     ]
+    },
+    {
+     "name": "Morse code",
+     "aliases": [
+      "International Morse code"
+     ]
+    },
+    {
+     "name": "Wabun code",
+     "aliases": [
+      "Japanese Morse code"
+     ]
+    },
+    {
+     "name": "Chinese telegraph code",
+     "aliases": [
+      "Chinese commercial code",
+      "CTC"
+     ]
+    },
+    {
+     "name": "Hollerith code",
+     "aliases": [
+      "Hollerith card code"
+     ]
+    },
+    {
+     "name": "IBM 029 card code",
+     "aliases": [
+      "EBCDIC card code",
+      "029 code"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Telegraph_code",
+     "path": "",
+     "why": "enumerates telegraph codes by era"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Punched_card",
+     "path": "",
+     "why": "lists card codes"
+    }
+   ]
+  },
+  {
+   "kind": "Unofficial national DOS and 7-bit regional code pages",
+   "why": "Grassroots national code pages (Czech, Polish, Persian, Hungarian, Brazilian, Arab, Israeli) never got IBM or IANA numbers, so vendor-numbered codec tables lack them.",
+   "answers": [
+    {
+     "name": "Kamenický",
+     "aliases": [
+      "Kamenicky",
+      "KEYBCS2"
+     ]
+    },
+    {
+     "name": "Mazovia",
+     "aliases": [
+      "Mazovia encoding",
+      "CP667"
+     ]
+    },
+    {
+     "name": "Iran System",
+     "aliases": [
+      "Iran System encoding"
+     ]
+    },
+    {
+     "name": "CWI-2",
+     "aliases": [
+      "CWI",
+      "CP-HU"
+     ]
+    },
+    {
+     "name": "ABICOMP",
+     "aliases": [
+      "ABICOMP character set"
+     ]
+    },
+    {
+     "name": "BraSCII",
+     "aliases": [
+      "Brascii"
+     ]
+    },
+    {
+     "name": "ASMO 449",
+     "aliases": [
+      "ISO 9036",
+      "Arabic 7-bit"
+     ]
+    },
+    {
+     "name": "SI 960",
+     "aliases": [
+      "Hebrew 7-bit"
+     ]
+    },
+    {
+     "name": "VNI",
+     "aliases": [
+      "VNI encoding"
+     ]
+    },
+    {
+     "name": "VSCII",
+     "aliases": [
+      "TCVN 5712"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:DOS code pages",
+     "path": "",
+     "why": "includes unofficial national DOS pages"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Code_page",
+     "path": "",
+     "why": "list of code pages incl. non-IBM ones"
+    }
+   ]
+  },
+  {
+   "kind": "Experimental, compressed and derived Unicode forms",
+   "why": "Codec libraries ship only the standard UTF tables, so drafts, joke RFCs, compression schemes and platform-internal variants fall outside them.",
+   "answers": [
+    {
+     "name": "UTF-1",
+     "aliases": [
+      "UTF1"
+     ]
+    },
+    {
+     "name": "UTF-9",
+     "aliases": [
+      "UTF9"
+     ]
+    },
+    {
+     "name": "UTF-18",
+     "aliases": [
+      "UTF18"
+     ]
+    },
+    {
+     "name": "UTF-5",
+     "aliases": [
+      "UTF5"
+     ]
+    },
+    {
+     "name": "UTF-6",
+     "aliases": [
+      "UTF6"
+     ]
+    },
+    {
+     "name": "SCSU",
+     "aliases": [
+      "Standard Compression Scheme for Unicode"
+     ]
+    },
+    {
+     "name": "BOCU-1",
+     "aliases": [
+      "BOCU"
+     ]
+    },
+    {
+     "name": "WTF-8",
+     "aliases": [
+      "Wobbly Transformation Format"
+     ]
+    },
+    {
+     "name": "Modified UTF-8",
+     "aliases": [
+      "MUTF-8",
+      "Java modified UTF-8"
+     ]
+    },
+    {
+     "name": "UTF-EBCDIC",
+     "aliases": [
+      "UTF EBCDIC"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Unicode Transformation Formats",
+     "path": "",
+     "why": "enumerates UTF variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_Unicode_encodings",
+     "path": "",
+     "why": "covers SCSU, BOCU-1, UTF-1 etc."
+    },
+    {
+     "kind": "local",
+     "ref": "refs/rfc-index.xml",
+     "path": "",
+     "why": "RFC 4042 UTF-9/UTF-18 and UTF-5/6 drafts"
+    }
+   ]
+  },
+  {
+   "kind": "Broadcast, telecom and bibliographic encodings",
+   "why": "These live in GSM, teletext, broadcast and library-cataloguing standards, not in OS or language charset tables.",
+   "answers": [
+    {
+     "name": "GSM 03.38",
+     "aliases": [
+      "GSM 7-bit",
+      "GSM default alphabet",
+      "3GPP 23.038"
+     ]
+    },
+    {
+     "name": "Teletext character set",
+     "aliases": [
+      "Teletext charset",
+      "Ceefax character set"
+     ]
+    },
+    {
+     "name": "ARIB STD-B24",
+     "aliases": [
+      "ARIB character set"
+     ]
+    },
+    {
+     "name": "ANSEL",
+     "aliases": [
+      "ANSI Z39.47"
+     ]
+    },
+    {
+     "name": "MARC-8",
+     "aliases": [
+      "MARC 8"
+     ]
+    },
+    {
+     "name": "ISO 5426",
+     "aliases": [
+      "ISO 5426-1"
+     ]
+    },
+    {
+     "name": "ISO 5428",
+     "aliases": [
+      "Greek bibliographic"
+     ]
+    },
+    {
+     "name": "ISO 6438",
+     "aliases": [
+      "African coded character set"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Character sets",
+     "path": "",
+     "why": "has GSM, teletext, ANSEL articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.loc.gov/marc/specifications/speccharmarc8.html",
+     "path": "",
+     "why": "MARC-8 and its component sets"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+--- opus call, 1s, exit 1, prompt 9994 chars, stdout 82 chars
+You've hit your 5-hour limit · resets 1am (America/Chicago) · out of usage credits
+stderr: CLI error {"subtype": "success", "api_error_status": 429, "terminal_reason": "api_error", "result": "You've hit your 5-hour limit · resets 1am (America/Chicago) · out of usage credits"}; usage: 0 in, 0 out
+!!! attempt 1 failed: opus exited 1: CLI error {"subtype": "success", "api_error_status": 429, "terminal_reason": "api_error", "result": "You've hit your 5-hour limit · resets 1am (America/Chicago) · out of usage credits"}; usage: 0 in, 0 out
+--- opus call, 92s, exit 0, prompt 9994 chars, stdout 7894 chars
+e": "Hansen–Sengupta method", "aliases": ["Hansen-Sengupta operator"]},
+{"name": "Homotopy continuation", "aliases": ["numerical continuation method"]},
+{"name": "Polyhedral homotopy", "aliases": ["Huber–Sturmfels homotopy"]},
+{"name": "Davidenko's method", "aliases": ["Davidenko continuation"]}],
+"sources": [
+{"kind": "github", "ref": "JuliaIntervals/IntervalRootFinding.jl", "path": "src", "why": "Newton, Krawczyk contractors"},
+{"kind": "github", "ref": "JuliaHomotopyContinuation/HomotopyContinuation.jl", "path": "src", "why": "polyhedral and total-degree homotopies"}]},
+{"kind": "Fixed-point iteration schemes", "why": "Fixed-point schemes such as Mann and Ishikawa iteration come from analysis papers, not root-finding library code.", "answers": [
+{"name": "Mann iteration", "aliases": ["Mann iterative process"]},
+{"name": "Ishikawa iteration", "aliases": ["Ishikawa process"]},
+{"name": "Krasnoselskii iteration", "aliases": ["Krasnosel'skii–Mann iteration", "KM iteration"]},
+{"name": "Halpern iteration", "aliases": ["Halpern's method"]},
+{"name": "Picard iteration", "aliases": ["fixed-point iteration"]},
+{"name": "Aitken's delta-squared process", "aliases": ["Aitken acceleration", "Aitken's method"]}],
+"sources": [
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Fixed-point_iteration", "path": "", "why": "names Mann, Krasnoselskii, Ishikawa iterations"},
+{"kind": "wiki", "ref": "Category:Iterative methods", "path": "", "why": "fixed-point and acceleration schemes"}]}
+]}
+stderr: usage: 14626 in, 6527 out

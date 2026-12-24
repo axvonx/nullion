@@ -41,3 +41,21 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Planar Crown connector (suggested: heisenbug) — Test-equipment RF connector, not a computer port or connector.
 - Pogo pin (suggested: leak) — Spring-loaded contact mechanism, not a named port or connector.
 - Zoomed Video port (suggested: heisenbug) — Video bus inside the PC Card slot, not a connector of its own.
+
+## 2026-12-23
+
+- FMC (suggested: heisenbug) — FMC (VITA 57) is an internal board-to-board mezzanine slot.
+- 1-Wire (suggested: leak) — 1-Wire is a signalling protocol, not a connector.
+- AT (suggested: npe) — Bare 'AT' names a form factor, not a specific connector.
+- DTX (suggested: heisenbug) — Motherboard form factor, not a connector.
+- Delon circuit (suggested: heisenbug) — Voltage doubler circuit, not a connector.
+- EPS (suggested: race) — Ambiguous acronym, not a connector name.
+- ESM (suggested: heisenbug) — Module form factor/disambiguation, not a connector.
+- ESMexpress (suggested: heisenbug) — Computer-on-module standard, not a connector.
+- ESMini (suggested: heisenbug) — Module form factor, not a connector.
+- Optical (suggested: npe) — Generic word, not a connector name.
+- Qseven (suggested: race) — Computer-on-module standard, not a connector.
+- SWTX (suggested: heisenbug) — Motherboard form factor, not a connector.
+- Universal Power Adapter for Mobile Devices (suggested: heisenbug) — Standard title, not a typeable connector name.
+- XTX (suggested: heisenbug) — Module form factor, not a connector.
+- link (suggested: leak) — Fragment, not a connector name.

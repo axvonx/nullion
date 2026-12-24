@@ -596,5 +596,333 @@
    "memory topology table",
    "acpi"
   ]
+ ],
+ "CCEL": [
+  [
+   "ccel",
+   "acpi"
+  ],
+  [
+   "cc event log acpi table",
+   null
+  ]
+ ],
+ "KEYP": [
+  [
+   "keyp",
+   "acpi"
+  ]
+ ],
+ "MCHI": [
+  [
+   "mchi",
+   "acpi"
+  ],
+  [
+   "management controller host interface table",
+   null
+  ]
+ ],
+ "IOVT": [
+  [
+   "iovt",
+   "acpi"
+  ]
+ ],
+ "RIMT": [
+  [
+   "rimt",
+   "acpi"
+  ]
+ ],
+ "XENV": [
+  [
+   "xenv",
+   "acpi"
+  ]
+ ],
+ "DRTM": [
+  [
+   "drtm",
+   "acpi"
+  ],
+  [
+   "dynamic root of trust for measurement table",
+   null
+  ]
+ ],
+ "ACPI RAS Feature Table": [
+  [
+   "acpi ras feature table",
+   null
+  ],
+  [
+   "rasf",
+   "acpi"
+  ]
+ ],
+ "IRDT": [
+  [
+   "irdt",
+   "acpi"
+  ]
+ ],
+ "STAO": [
+  [
+   "stao",
+   "acpi"
+  ],
+  [
+   "status override table",
+   null
+  ]
+ ],
+ "ETDT": [
+  [
+   "etdt",
+   "acpi"
+  ],
+  [
+   "event timer description table",
+   null
+  ]
+ ],
+ "S3PT": [
+  [
+   "s3pt",
+   "acpi"
+  ]
+ ],
+ "SVKL": [
+  [
+   "svkl",
+   "acpi"
+  ],
+  [
+   "svkl",
+   "table"
+  ]
+ ],
+ "SDEI": [
+  [
+   "sdei",
+   "acpi"
+  ],
+  [
+   "software delegated exception interface table",
+   null
+  ]
+ ],
+ "ASPT": [
+  [
+   "aspt",
+   "acpi"
+  ]
+ ],
+ "RHCT": [
+  [
+   "rhct",
+   "acpi"
+  ],
+  [
+   "risc-v hart capabilities table",
+   null
+  ]
+ ],
+ "BDAT": [
+  [
+   "bdat",
+   "acpi"
+  ],
+  [
+   "bios data acpi table",
+   null
+  ]
+ ],
+ "ASF!": [
+  [
+   "alert standard format",
+   "acpi"
+  ]
+ ],
+ "MRRM": [
+  [
+   "mrrm",
+   "acpi"
+  ]
+ ],
+ "NBFT": [
+  [
+   "nbft",
+   "nvme"
+  ],
+  [
+   "nvme boot firmware table",
+   null
+  ]
+ ],
+ "SBST": [
+  [
+   "sbst",
+   "acpi"
+  ],
+  [
+   "smart battery specification table",
+   null
+  ]
+ ],
+ "SWFT": [
+  [
+   "swft",
+   "acpi"
+  ]
+ ],
+ "NHLT": [
+  [
+   "nhlt",
+   "acpi"
+  ],
+  [
+   "nhlt",
+   "audio"
+  ],
+  [
+   "non-hda link table",
+   null
+  ]
+ ],
+ "MHSP": [
+  [
+   "mhsp",
+   "acpi"
+  ]
+ ],
+ "CRAT": [
+  [
+   "crat",
+   "acpi"
+  ],
+  [
+   "component resource attribute table",
+   null
+  ]
+ ],
+ "CDIT": [
+  [
+   "cdit",
+   "acpi"
+  ],
+  [
+   "cdit",
+   "numa"
+  ]
+ ],
+ "DTPR": [
+  [
+   "dtpr",
+   "acpi"
+  ]
+ ],
+ "WDDT": [
+  [
+   "wddt",
+   "acpi"
+  ],
+  [
+   "watchdog descriptor table",
+   null
+  ]
+ ],
+ "DBGP": [
+  [
+   "dbgp",
+   "acpi"
+  ]
+ ],
+ "Platform Memory Topology Table": [
+  [
+   "platform memory topology table",
+   null
+  ],
+  [
+   "pmtt",
+   "acpi"
+  ]
+ ],
+ "IERS": [
+  [
+   "iers",
+   "acpi"
+  ]
+ ],
+ "RQSC": [
+  [
+   "rqsc",
+   "acpi"
+  ]
+ ],
+ "TCPA": [
+  [
+   "tcpa",
+   "acpi"
+  ],
+  [
+   "tcpa table",
+   null
+  ]
+ ],
+ "CC Event Log Table": [
+  [
+   "cc event log table",
+   null
+  ]
+ ],
+ "Storage Volume Key Location Table": [
+  [
+   "storage volume key location table",
+   null
+  ]
+ ],
+ "IBFT": [
+  [
+   "ibft",
+   "iscsi"
+  ],
+  [
+   "iscsi boot firmware table",
+   null
+  ]
+ ],
+ "ERDT": [
+  [
+   "erdt",
+   "acpi"
+  ]
+ ],
+ "PRMT": [
+  [
+   "prmt",
+   "acpi"
+  ],
+  [
+   "platform runtime mechanism table",
+   null
+  ]
+ ],
+ "WDRT": [
+  [
+   "wdrt",
+   "acpi"
+  ],
+  [
+   "watchdog resource table",
+   null
+  ]
+ ],
+ "Smart Battery Table": [
+  [
+   "smart battery table",
+   "acpi"
+  ]
  ]
 }

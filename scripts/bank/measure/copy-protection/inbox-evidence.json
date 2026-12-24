@@ -23,6 +23,14 @@
    "when": "2026-12-06"
   }
  ],
+ "ActControl": [
+  {
+   "source": "https://www.pcgamingwiki.com/wiki/Digital_rights_management_(DRM)",
+   "text": "games using ActControl DRM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Activation Lock": [
   {
    "source": "unknown",
@@ -38,6 +46,14 @@
    "when": "2026-12-06"
   }
  ],
+ "ActiveMARK": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "ActiveMARK",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Adobe Content Server": [
   {
    "source": "https://en.wikipedia.org/wiki/Digital_rights_management",
@@ -46,11 +62,77 @@
    "when": "2026-12-06"
   }
  ],
+ "Adobe Primetime DRM": [
+  {
+   "source": "url:https://dashif.org/identifiers/content_protection/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Adobe Access, Flash Access",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AegiSoft": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "AegiSoft",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Alkatraz": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Alkatraz Protection System",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Alpha-DISC": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Alpha-ROM": [
+  {
+   "source": "github:SabreTools/BinaryObjectScanner BinaryObjectScanner/Protection",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:SabreTools/BinaryObjectScanner README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AlphaROM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AlphaAudio": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "AlphaAudio",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "AlphaDVD": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "AlphaDVD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Armadillo": [
@@ -67,6 +149,12 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://www.pcgamingwiki.com/wiki/Digital_rights_management_(DRM)",
+   "text": "Arxan Anti-Tamper",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "AudioLock": [
@@ -83,6 +171,36 @@
    "text": "B-CAS",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Battle.net": [
+  {
+   "source": "https://www.pcgamingwiki.com/wiki/Digital_rights_management_(DRM)",
+   "text": "games using Battle.net DRM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Betacrypt": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Conditional_access",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called BetaCrypt",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bitpool": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "Bitpool",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Burst Cutting Area": [
@@ -114,6 +232,70 @@
    "when": "2026-12-06"
   }
  ],
+ "ByteShield": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "ByteShield",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CD-Cops": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "CDDVDCops",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CDGuard": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "CDGuard",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CDLock": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "CDLock",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CDProtector": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "CDProtector",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CDSHiELD SE": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "CDSHiELDSE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CDX": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "CDX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CEG (Custom Executable Generation)": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "CEG",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "CPPM": [
   {
    "source": "model memory",
@@ -129,12 +311,58 @@
    "when": "2026-12-06"
   }
  ],
+ "Cenega ProtectDVD": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "CenegaProtectDVD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Channelware": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "Channelware",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ChinaDRM": [
+  {
+   "source": "url:https://dashif.org/identifiers/content_protection/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called China DRM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ChosenBytesCodeLock": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "ChosenBytesCodeLock",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Civolution": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Code Virtualizer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Oreans Code Virtualizer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Common Scrambling Algorithm": [
@@ -158,6 +386,52 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "CopyLok": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "CopyLok",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CopyX": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "CopyX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CrypKey": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "CrypKey",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cryptlex": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called LexActivator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cucko": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "Cucko",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://www.pcgamingwiki.com/wiki/Digital_rights_management_(DRM)",
+   "text": "games using EA Cucko DRM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "DIVX": [
@@ -189,12 +463,36 @@
    "when": "2026-12-06"
   }
  ],
+ "DVDCrypt": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "DVDCrypt",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DVDMoviePROTECT": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "DVDMoviePROTECT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "DigiCipher": [
   {
    "source": "https://en.wikipedia.org/wiki/Digital_rights_management",
    "text": "Digicipher",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "DigiGuard": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "DigiGuard",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Digital Entertainment Content Ecosystem": [
@@ -213,12 +511,152 @@
    "when": "2026-12-06"
   }
  ],
+ "DiscAudit": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "DiscAudit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DiscGuard": [
+  {
+   "source": "github:SabreTools/BinaryObjectScanner BinaryObjectScanner/Protection",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:SabreTools/BinaryObjectScanner README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Disc Guard",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "DiscGuard",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DivX DRM": [
+  {
+   "source": "url:https://dashif.org/identifiers/content_protection/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DivX VOD DRM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DocLoc": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "DocLoc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "EA Games Authorization Management": [
+  {
+   "source": "https://www.pcgamingwiki.com/wiki/Digital_rights_management_(DRM)",
+   "text": "EA Games Authorization Management",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "EA Online Pass": [
   {
    "source": "https://en.wikipedia.org/wiki/Online_pass",
    "text": "Digital rights management system",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "EA app": [
+  {
+   "source": "https://www.pcgamingwiki.com/wiki/Digital_rights_management_(DRM)",
+   "text": "games using EA app DRM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "EXECryptor": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Executable_compression",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Exe Cryptor, ExeCryptor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Engine32": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "Engine32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Enigma Protector": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Executable_compression",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Enigma, The Enigma Protector",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Epic Games Launcher": [
+  {
+   "source": "https://www.pcgamingwiki.com/wiki/Digital_rights_management_(DRM)",
+   "text": "games using Epic Games Launcher DRM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FADE": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "FADE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FD1089": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Hitachi FD1089, Sega FD1089",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FD1094": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Hitachi FD1094, Sega FD1094",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "FinalCode": [
@@ -237,11 +675,87 @@
    "when": "2026-12-07"
   }
  ],
+ "FreeLock": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "FreeLock",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GameShield IronWrap": [
+  {
+   "source": "https://www.pcgamingwiki.com/wiki/Digital_rights_management_(DRM)",
+   "text": "games using GameShield IronWrap DRM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Games for Windows": [
+  {
+   "source": "https://www.pcgamingwiki.com/wiki/Digital_rights_management_(DRM)",
+   "text": "Games for Windows",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Games for Windows – Live": [
+  {
+   "source": "url:https://www.pcgamingwiki.com/wiki/Digital_rights_management_(DRM)",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Games for Windows – Live",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called GFWL, Games for Windows Live",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gefest": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "Gefest",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Guardant": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Guardant dongle",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Helix DRM": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "HexalockAutoLock": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "HexalockAutoLock",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "IBM License Use Management": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called IBM LUM, LUM, License Use Management",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "ISMACryp": [
@@ -250,6 +764,36 @@
    "text": "ISMACryp",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "IndyVCD": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "IndyVCD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Intenium": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "Intenium",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "InterLok": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "InterLok",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://www.pcgamingwiki.com/wiki/Digital_rights_management_(DRM)",
+   "text": "games using PACE InterLok DRM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Irdeto": [
@@ -268,11 +812,77 @@
    "when": "2026-12-06"
   }
  ],
+ "KEYLOK": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called KeyLok, Keylok",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kabuki": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Capcom Kabuki, Kabuki Z80",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Key Management Service": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "KeyLock": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "KeyLock",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LM-X License Manager": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/FlexNet_Publisher",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called LM-X, LMX",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/FlexNet_Publisher",
+   "text": "LM-X License Manager",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LibCrypt": [
+  {
+   "source": "url:https://psx-spx.consoledev.net/cdromdrive/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Lib Crypt, PlayStation LibCrypt",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LicenseSpring": [
+  {
+   "source": "https://en.wikipedia.org/wiki/FlexNet_Publisher",
+   "text": "LicenseSpring",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Liquid Audio": [
@@ -282,12 +892,60 @@
    "when": "2026-12-06"
   }
  ],
+ "MGIRegistration": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "MGIRegistration",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Macrovision.CDilla": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "Macrovision.CDilla",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Macrovision.SafeCast": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "Macrovision.SafeCast",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Macrovision.SafeWrap": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "Macrovision.SafeWrap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Marx CrypToken": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called CrypToken",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Media Key Block": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_copy_protection_schemes",
    "text": "Media Key Block",
    "via": "authority-finds.py (copy-protection.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "MediaCloQ": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "MediaCloQ",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Microsoft Product Activation": [
@@ -306,12 +964,52 @@
    "when": "2026-12-06"
   }
  ],
+ "Microsoft Store": [
+  {
+   "source": "https://www.pcgamingwiki.com/wiki/Digital_rights_management_(DRM)",
+   "text": "games using Microsoft Store DRM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Mobipocket DRM": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "MusicGuard": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "MusicGuard",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "NEAC Protect": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "NEACProtect",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Nagra PRM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MediaAccess PRM, Nagra MediaAccess PRM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Nalpeiron": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "NexGuard": [
@@ -329,6 +1027,68 @@
    "when": "2026-12-06"
   }
  ],
+ "Obsidium": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Executable_compression",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Obsidium Software Protection System",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PACE Anti-Piracy": [
+  {
+   "source": "https://en.wikipedia.org/wiki/FlexNet_Publisher",
+   "text": "PACE Anti-Piracy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PELock": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PE Lock",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PSXAntiModchip": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "PSXAntiModchip",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PhenoProtect": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "PhenoProtect",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pirate Slayer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Pirate Slayer, PirateSlayer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PlayJ": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "PlayJ",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "PlayStation wobble groove": [
   {
    "source": "model memory",
@@ -342,6 +1102,28 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ProtectCD": [
+  {
+   "source": "github:SabreTools/BinaryObjectScanner README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Protect CD, VOB ProtectCD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ProtectDVDVideo": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "ProtectDVDVideo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "ProtectDisc": [
@@ -360,6 +1142,20 @@
    "when": "2026-12-07"
   }
  ],
+ "RapidLok": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Copy_protection",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Rapid Lok, Rapidlok",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Regional Playback Control": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Digital_rights_management",
@@ -368,12 +1164,74 @@
    "when": "2026-12-06"
   }
  ],
+ "Reprise License Manager": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/FlexNet_Publisher",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Reprise License Manager",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called RLM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/FlexNet_Publisher",
+   "text": "Reprise License Manager",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ring PROTECH": [
+  {
+   "source": "github:SabreTools/BinaryObjectScanner BinaryObjectScanner/Protection",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:SabreTools/BinaryObjectScanner README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ProRing, Ring Protech",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "RipGuard": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "Macrovision.RipGuard",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Rockey": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Roxxe": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "Roxxe",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "S-63": [
@@ -398,6 +1256,38 @@
    "text": "SECA Mediaguard",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SVKProtector": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "SVKProtector",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SafeAudio": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "SAFEAUDIO",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SafeLock": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "SafeLock",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Safengine": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Safengine Shielden",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Secure Digital Container": [
@@ -428,6 +1318,20 @@
    "when": "2026-12-06"
   }
  ],
+ "SecureMedia": [
+  {
+   "source": "url:https://dashif.org/identifiers/content_protection/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Arris SecureMedia, SecureMedia Encryptonite",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Selectable Output Control": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Digital_rights_management",
@@ -452,12 +1356,26 @@
    "when": "2026-12-07"
   }
  ],
+ "SenseLock": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Sense Lock",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Sentinel HASP": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "RainbowSentinel",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Sentinel LDK": [
@@ -468,12 +1386,116 @@
    "when": "2026-12-06"
   }
  ],
+ "Sentinel RMS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SafeNet Sentinel RMS, Sentinel LM, SentinelLM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SmartE": [
+  {
+   "source": "github:SabreTools/BinaryObjectScanner BinaryObjectScanner/Protection",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:SabreTools/BinaryObjectScanner README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Smart E",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "SmartE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SmartKey": [
+  {
+   "source": "wiki:SmartKey",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Eutron SmartKey",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SoftGuard": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called SoftGuard SuperLok, SuperLok",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SoftLock": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "SoftLock",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Solidshield": [
+  {
+   "source": "github:SabreTools/BinaryObjectScanner BinaryObjectScanner/Protection",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:SabreTools/BinaryObjectScanner README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://www.pcgamingwiki.com/wiki/Digital_rights_management_(DRM)",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Solidshield",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "SolidShield",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Sony ARccOS": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_CD_and_DVD_copy_protection_schemes",
    "text": "Sony ARccOS Protection",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "StarForce": [
+  {
+   "source": "https://www.pcgamingwiki.com/wiki/Digital_rights_management_(DRM)",
+   "text": "StarForce ProActive",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Steam": [
@@ -497,12 +1519,52 @@
    "when": "2026-12-06"
   }
  ],
+ "Steamworks": [
+  {
+   "source": "https://www.pcgamingwiki.com/wiki/Digital_rights_management_(DRM)",
+   "text": "Steam/Steamworks",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SuperLok": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Softguard, Softguard SuperLok",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "System Locked Preinstallation": [
   {
    "source": "https://en.wikipedia.org/wiki/System_Locked_Pre-installation",
    "text": "Product activation mechanism for Microsoft Windows",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "TZCopyProtection": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "TZCopyProtection",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TheBongle": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "TheBongle",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ThreePLock": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "ThreePLock",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "TraceMark": [
@@ -518,6 +1580,22 @@
    "text": "Trymedia",
    "via": "authority-finds.py (copy-protection.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Ubisoft Orbit": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "UbisoftOrbit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Uniloc SoftAnchor": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "UnilocSoftAnchor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Uplay": [
@@ -560,12 +1638,44 @@
    "when": "2026-12-06"
   }
  ],
+ "WMDS": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "WMDS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "WTMCDProtect": [
+  {
+   "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
+   "text": "WTMCDProtect",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Web Environment Integrity": [
   {
    "source": "https://en.wikipedia.org/wiki/Digital_rights_management",
    "text": "Web Environment Integrity",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "WibuKey": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Wibu Key, Wibu-Key",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "WisePlay": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Huawei WisePlay, WisePlay DRM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Xbox security chain": [
@@ -582,6 +1692,30 @@
    "text": "XrML",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "eLicenser": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Steinberg Key, Syncrosoft",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "games using SmarteSECURE DRM": [
+  {
+   "source": "https://www.pcgamingwiki.com/wiki/Digital_rights_management_(DRM)",
+   "text": "games using SmarteSECURE DRM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "games using SoftAnchor DRM": [
+  {
+   "source": "https://www.pcgamingwiki.com/wiki/Digital_rights_management_(DRM)",
+   "text": "games using SoftAnchor DRM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "iLok": [

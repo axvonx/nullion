@@ -1,0 +1,279 @@
+{
+ "cid": "parsing-algorithm",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Dependency parsing algorithms from NLP",
+   "why": "The sources are compiler trees, Bison docs, lark and Hackage, which only cover programming-language parsing, so transition- and graph-based dependency parsers from computational linguistics never show up.",
+   "answers": [
+    {
+     "name": "Eisner's algorithm",
+     "aliases": [
+      "Eisner algorithm",
+      "Eisner parsing"
+     ]
+    },
+    {
+     "name": "arc-eager parsing",
+     "aliases": [
+      "arc-eager",
+      "Nivre's algorithm",
+      "Nivre arc-eager"
+     ]
+    },
+    {
+     "name": "arc-standard parsing",
+     "aliases": [
+      "arc-standard"
+     ]
+    },
+    {
+     "name": "arc-hybrid parsing",
+     "aliases": [
+      "arc-hybrid"
+     ]
+    },
+    {
+     "name": "Covington's algorithm",
+     "aliases": [
+      "Covington parsing",
+      "Covington algorithm"
+     ]
+    },
+    {
+     "name": "Chu-Liu/Edmonds parsing",
+     "aliases": [
+      "MST parsing",
+      "maximum spanning tree parsing",
+      "Chu-Liu-Edmonds"
+     ]
+    },
+    {
+     "name": "easy-first parsing",
+     "aliases": [
+      "easy-first",
+      "easy-first non-directional parsing"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "nltk/nltk",
+     "path": "nltk/parse",
+     "why": "NLTK's parser modules: transition, projective and non-projective dependency parsers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Natural language parsing",
+     "path": "",
+     "why": "Wikipedia category for NLP parsing methods"
+    }
+   ]
+  },
+  {
+   "kind": "Probabilistic and constituency parsers from NLP",
+   "why": "Statistical constituency parsing lives in linguistics papers and toolkits, not in compiler source or parser-generator docs.",
+   "answers": [
+    {
+     "name": "probabilistic CYK",
+     "aliases": [
+      "PCKY",
+      "probabilistic CKY",
+      "Viterbi CKY"
+     ]
+    },
+    {
+     "name": "Viterbi parsing",
+     "aliases": [
+      "Viterbi parser"
+     ]
+    },
+    {
+     "name": "Stolcke's algorithm",
+     "aliases": [
+      "probabilistic Earley parser",
+      "Stolcke parser"
+     ]
+    },
+    {
+     "name": "A* parsing",
+     "aliases": [
+      "A-star parsing"
+     ]
+    },
+    {
+     "name": "coarse-to-fine parsing",
+     "aliases": [
+      "coarse-to-fine"
+     ]
+    },
+    {
+     "name": "head-corner parsing",
+     "aliases": [
+      "head-corner"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "nltk/nltk",
+     "path": "nltk/parse",
+     "why": "viterbi.py, pchart.py and earleychart.py implement these"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Natural language parsing",
+     "path": "",
+     "why": "Lists statistical parsing methods"
+    }
+   ]
+  },
+  {
+   "kind": "Recent general-parsing research (2000s to 2020s)",
+   "why": "Newer algorithms from academic papers are absent from mature compiler trees and older Bison docs, and Wikipedia categories trail the literature.",
+   "answers": [
+    {
+     "name": "GLL parsing",
+     "aliases": [
+      "GLL",
+      "generalized LL"
+     ]
+    },
+    {
+     "name": "RNGLR",
+     "aliases": [
+      "right-nulled GLR"
+     ]
+    },
+    {
+     "name": "BRNGLR",
+     "aliases": [
+      "binary right-nulled GLR"
+     ]
+    },
+    {
+     "name": "parsing with derivatives",
+     "aliases": [
+      "derivative parsing",
+      "Brzozowski derivative parsing"
+     ]
+    },
+    {
+     "name": "ALL(*)",
+     "aliases": [
+      "adaptive LL(*)",
+      "ALL star"
+     ]
+    },
+    {
+     "name": "Leo's algorithm",
+     "aliases": [
+      "Joop Leo's optimization",
+      "Earley-Leo"
+     ]
+    },
+    {
+     "name": "pika parsing",
+     "aliases": [
+      "pika parser"
+     ]
+    },
+    {
+     "name": "SGLR",
+     "aliases": [
+      "scannerless GLR"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_parser_generators",
+     "path": "",
+     "why": "Its algorithm column names GLL, ALL(*), SGLR, Earley and others per tool"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_algorithms.json",
+     "path": "",
+     "why": "Parsing section of the algorithm list"
+    }
+   ]
+  },
+  {
+   "kind": "1960s to 1970s historical parsing methods",
+   "why": "Old precedence and bounded-context schemes appear in early papers and textbooks, not in modern compilers or generator docs.",
+   "answers": [
+    {
+     "name": "simple precedence parsing",
+     "aliases": [
+      "simple precedence parser",
+      "Wirth-Weber precedence"
+     ]
+    },
+    {
+     "name": "weak precedence parsing",
+     "aliases": [
+      "weak precedence"
+     ]
+    },
+    {
+     "name": "mixed-strategy precedence parsing",
+     "aliases": [
+      "mixed strategy precedence"
+     ]
+    },
+    {
+     "name": "bounded-context parsing",
+     "aliases": [
+      "bounded context",
+      "BC(m,n)"
+     ]
+    },
+    {
+     "name": "Unger's method",
+     "aliases": [
+      "Unger parser",
+      "Unger's parsing method"
+     ]
+    },
+    {
+     "name": "Graham-Harrison-Ruzzo algorithm",
+     "aliases": [
+      "GHR algorithm",
+      "Graham-Harrison-Ruzzo"
+     ]
+    },
+    {
+     "name": "Irons' parser",
+     "aliases": [
+      "Irons' algorithm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://dickgrune.com/Books/PTAPG_2nd_Edition/",
+     "path": "",
+     "why": "Grune & Jacobs, Parsing Techniques: annotated bibliography of historical methods"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "FOLDOC entries on precedence and bounded-context parsing"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/dads-terms.tsv",
+     "path": "",
+     "why": "NIST DADS algorithm terms"
+    }
+   ]
+  }
+ ]
+}

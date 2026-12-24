@@ -82,3 +82,19 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/cpu-side-channel-attack.md: 2.
 - Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 02:02 UTC (Sonnet; its 16 unsure to Opus, which answered 14; precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.))
+
+- Accepted into their suggested tiers as (auto), no source names them (36): ARMageddon, AfterImage, Binoculars, BlindSide, CIPHERLEAKS, Cache Games, CacheZoom, Controlled-channel attack, CopyCat, EntryBleed, FLOP, Frontal attack, Hacky Racers, I See Dead µops, KyberSlash, LadderLeak, Leaky Frontends, Leaky Way, Lord of the Ring(s), Medusa, Nemesis, NetCAT, SLAP, SgxPectre, Spook.js, TDXdown, Take A Way, Template attack, The Spy in the Sandbox, TruSpy, Xlate, iLeakage, Cascade, Flushgeist, Speculative Probing, ÆPIC Leak.
+- Folded into an existing answer as an alias (1): High-order differential power analysis -> power analysis.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/cpu-side-channel-attack.md: 23.
+- Left for you in the Inbox: 7 (7 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-24 17:44 UTC (Sonnet; its 4 unsure to Opus, which answered 3; precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Leaky.page (Leaky.page is the website/PoC for browser Spectre exploit demonstration (Google), not a distinct attack name; the attack is Spectre.); DROWN of TLB (No known attack with this name; DROWN is a TLS attack. Unsure it exists, likely invented.); Percival's hyper-threading cache attack (This is a descriptive label built from the author's name, not a name experts use. The paper is titled 'Cache Missing for Fun and Profit', so this reads as a prose description rather than a named attack.))
+
+- Accepted into their suggested tiers as (auto), no source names them (15): AEPIC Leak, Flush+Prefetch, AMD Prefetch Attacks through Power and Time, CacheQuote, Data Bounce, Double Page Fault attack, DrK, EchoLoad, Post-Barrier Spectre, Prefetch+Prefetch, Prefetch+Reload, Prime+Prune+Probe, Simple Branch Prediction Analysis, Speculative interference attack, SysBumps.
+- Folded into an existing answer as an alias (5): Meltdown-BR -> Meltdown, Meltdown-PK -> Meltdown, Meltdown-RW -> Meltdown, Meltdown-US -> Meltdown, Spectre-STL -> Spectre v4.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/cpu-side-channel-attack.md: 1.
+- Left for you in the Inbox: 9 (9 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

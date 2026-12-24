@@ -1,0 +1,21 @@
+--- opus call, 39s, exit 0, prompt 6482 chars, stdout 10605 chars
+"man", "why": "SWI-Prolog manual sources"},
+{"kind": "wiki", "ref": "Category:Logic programming", "path": "", "why": "articles on logic programming concepts"},
+{"kind": "github", "ref": "agda/agda", "path": "doc/user-manual/language", "why": "one file per Agda language feature"}]},
+{"kind": "Array-language features (APL, J, K, BQN)", "why": "These languages use their own vocabulary of operators and trains, documented on community wikis the pipeline does not read.", "answers": [
+{"name": "Tacit programming", "aliases": ["point-free style", "tacit definition"]},
+{"name": "Function trains", "aliases": ["train", "trains"]},
+{"name": "Fork", "aliases": ["fork train", "3-train"]},
+{"name": "Hook", "aliases": ["hook train"]},
+{"name": "Rank operator", "aliases": ["rank conjunction", "function rank"]},
+{"name": "Scalar extension", "aliases": ["singleton extension"]},
+{"name": "Under", "aliases": ["dual", "structural under"]},
+{"name": "Dfns", "aliases": ["dfn", "direct functions"]},
+{"name": "Power operator", "aliases": ["power conjunction"]},
+{"name": "Leading axis theory", "aliases": ["leading axis model", "leading axis convention"]}],
+"sources": [
+{"kind": "url", "ref": "https://aplwiki.com/wiki/Category:Primitive_operators", "path": "", "why": "lists APL operators"},
+{"kind": "url", "ref": "https://code.jsoftware.com/wiki/NuVoc", "path": "", "why": "table of all J primitives"},
+{"kind": "github", "ref": "mlochbaum/BQN", "path": "doc", "why": "BQN docs, one file per feature"}]}
+]}
+stderr: usage: 5661 in, 5530 out

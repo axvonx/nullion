@@ -1,0 +1,504 @@
+{
+ "cid": "hypervisor",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "embedded, automotive and real-time hypervisors",
+   "why": "These are proprietary RTOS-vendor products that never ship in Linux distro package repos, libvirt drivers or Unix kernel trees.",
+   "answers": [
+    {
+     "name": "QNX Hypervisor",
+     "aliases": [
+      "QNX Hypervisor for Safety"
+     ]
+    },
+    {
+     "name": "INTEGRITY Multivisor",
+     "aliases": [
+      "Green Hills Multivisor"
+     ]
+    },
+    {
+     "name": "PikeOS",
+     "aliases": [
+      "SYSGO PikeOS"
+     ]
+    },
+    {
+     "name": "Wind River Helix Virtualization Platform",
+     "aliases": [
+      "Helix Virtualization Platform",
+      "Wind River Hypervisor"
+     ]
+    },
+    {
+     "name": "LynxSecure",
+     "aliases": [
+      "Lynx MOSA.ic"
+     ]
+    },
+    {
+     "name": "OKL4",
+     "aliases": [
+      "OKL4 Microvisor"
+     ]
+    },
+    {
+     "name": "COQOS",
+     "aliases": [
+      "OpenSynergy COQOS"
+     ]
+    },
+    {
+     "name": "Xvisor",
+     "aliases": []
+    },
+    {
+     "name": "VxWorks Hypervisor",
+     "aliases": []
+    },
+    {
+     "name": "Gunyah",
+     "aliases": [
+      "Qualcomm Gunyah"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Embedded_hypervisor",
+     "path": "",
+     "why": "article lists commercial embedded hypervisors"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_platform_virtualization_software",
+     "path": "",
+     "why": "comparison table of named VMMs"
+    }
+   ]
+  },
+  {
+   "kind": "proprietary enterprise and Unix-vendor server hypervisors",
+   "why": "Closed server products from VMware, IBM, Oracle, HP and appliance vendors are not packaged in open repos, and libvirt names only a few of them.",
+   "answers": [
+    {
+     "name": "VMware ESX",
+     "aliases": [
+      "ESX Server"
+     ]
+    },
+    {
+     "name": "Citrix Hypervisor",
+     "aliases": [
+      "XenServer",
+      "Citrix XenServer"
+     ]
+    },
+    {
+     "name": "IBM PowerVM",
+     "aliases": [
+      "PowerVM",
+      "POWER Hypervisor",
+      "PHYP"
+     ]
+    },
+    {
+     "name": "Oracle VM Server for SPARC",
+     "aliases": [
+      "Logical Domains",
+      "LDoms"
+     ]
+    },
+    {
+     "name": "HP Integrity Virtual Machines",
+     "aliases": [
+      "HPVM",
+      "Integrity VM"
+     ]
+    },
+    {
+     "name": "Nutanix AHV",
+     "aliases": [
+      "Acropolis Hypervisor",
+      "AHV"
+     ]
+    },
+    {
+     "name": "Oracle VM Server for x86",
+     "aliases": [
+      "Oracle VM"
+     ]
+    },
+    {
+     "name": "Virtual Iron",
+     "aliases": []
+    },
+    {
+     "name": "Huawei FusionCompute",
+     "aliases": [
+      "FusionCompute",
+      "FusionSphere"
+     ]
+    },
+    {
+     "name": "Microsoft Virtual Server",
+     "aliases": [
+      "Virtual Server 2005"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_platform_virtualization_software",
+     "path": "",
+     "why": "lists proprietary server VMMs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Virtualization software",
+     "path": "",
+     "why": "category enumerating products"
+    }
+   ]
+  },
+  {
+   "kind": "mainframe and historical hypervisors",
+   "why": "Older systems predate the source trees, and IBM firmware hypervisors are never packaged or listed as kernel drivers.",
+   "answers": [
+    {
+     "name": "CP-67",
+     "aliases": [
+      "CP-67/CMS",
+      "CP/CMS"
+     ]
+    },
+    {
+     "name": "VM/370",
+     "aliases": [
+      "VM/CMS"
+     ]
+    },
+    {
+     "name": "z/VM",
+     "aliases": [
+      "zVM"
+     ]
+    },
+    {
+     "name": "PR/SM",
+     "aliases": [
+      "Processor Resource/Systems Manager"
+     ]
+    },
+    {
+     "name": "CP-40",
+     "aliases": []
+    },
+    {
+     "name": "VM/SP",
+     "aliases": [
+      "VM/ESA",
+      "VM/XA"
+     ]
+    },
+    {
+     "name": "Amdahl Multiple Domain Facility",
+     "aliases": [
+      "MDF"
+     ]
+    },
+    {
+     "name": "Disco",
+     "aliases": []
+    },
+    {
+     "name": "Cellular Disco",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:IBM mainframe operating systems",
+     "path": "",
+     "why": "lists CP/CMS, VM/370 and z/VM"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/History_of_CP/CMS",
+     "path": "",
+     "why": "names CP-40, CP-67 and VM variants"
+    }
+   ]
+  },
+  {
+   "kind": "research and verified microhypervisors",
+   "why": "These are research systems that live in papers and university repos rather than in distro packages or kernel trees.",
+   "answers": [
+    {
+     "name": "NOVA",
+     "aliases": [
+      "NOVA microhypervisor"
+     ]
+    },
+    {
+     "name": "Muen",
+     "aliases": [
+      "Muen Separation Kernel"
+     ]
+    },
+    {
+     "name": "Denali",
+     "aliases": []
+    },
+    {
+     "name": "BitVisor",
+     "aliases": []
+    },
+    {
+     "name": "SecVisor",
+     "aliases": []
+    },
+    {
+     "name": "CertiKOS",
+     "aliases": [
+      "mC2"
+     ]
+    },
+    {
+     "name": "TrustVisor",
+     "aliases": []
+    },
+    {
+     "name": "XMHF",
+     "aliases": [
+      "eXtensible and Modular Hypervisor Framework",
+      "uberXMHF"
+     ]
+    },
+    {
+     "name": "SimpleVisor",
+     "aliases": []
+    },
+    {
+     "name": "HyperBench",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Wenzel/awesome-virtualization",
+     "path": "README.md",
+     "why": "curated list including research hypervisors"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_platform_virtualization_software",
+     "path": "",
+     "why": "includes academic VMMs"
+    }
+   ]
+  },
+  {
+   "kind": "recent Rust microVMs and sandbox VMMs",
+   "why": "Projects from 2018 onward ship as single binaries from GitHub and mostly predate packaging, so the repos and libvirt drivers lag behind them.",
+   "answers": [
+    {
+     "name": "Firecracker",
+     "aliases": []
+    },
+    {
+     "name": "Cloud Hypervisor",
+     "aliases": [
+      "cloud-hypervisor"
+     ]
+    },
+    {
+     "name": "crosvm",
+     "aliases": []
+    },
+    {
+     "name": "Dragonball",
+     "aliases": [
+      "Dragonball Sandbox"
+     ]
+    },
+    {
+     "name": "StratoVirt",
+     "aliases": []
+    },
+    {
+     "name": "libkrun",
+     "aliases": []
+    },
+    {
+     "name": "Hyperlight",
+     "aliases": []
+    },
+    {
+     "name": "OpenVMM",
+     "aliases": []
+    },
+    {
+     "name": "solo5",
+     "aliases": [
+      "solo5-hvt",
+      "ukvm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "rust-vmm/community",
+     "path": "README.md",
+     "why": "lists VMMs built on rust-vmm"
+    },
+    {
+     "kind": "github",
+     "ref": "Wenzel/awesome-virtualization",
+     "path": "README.md",
+     "why": "lists microVM projects"
+    }
+   ]
+  },
+  {
+   "kind": "macOS and desktop hosted hypervisors",
+   "why": "These are commercial macOS and Windows desktop apps, or Hypervisor.framework wrappers, that Linux and BSD package repos and kernel trees do not list.",
+   "answers": [
+    {
+     "name": "Parallels Desktop",
+     "aliases": [
+      "Parallels"
+     ]
+    },
+    {
+     "name": "VMware Fusion",
+     "aliases": [
+      "Fusion"
+     ]
+    },
+    {
+     "name": "VMware Workstation",
+     "aliases": [
+      "VMware Player",
+      "Workstation Player"
+     ]
+    },
+    {
+     "name": "Windows Virtual PC",
+     "aliases": [
+      "Virtual PC",
+      "Connectix Virtual PC"
+     ]
+    },
+    {
+     "name": "xhyve",
+     "aliases": []
+    },
+    {
+     "name": "HyperKit",
+     "aliases": []
+    },
+    {
+     "name": "Veertu Desktop",
+     "aliases": [
+      "Veertu",
+      "Anka"
+     ]
+    },
+    {
+     "name": "VMware Server",
+     "aliases": [
+      "VMware GSX Server",
+      "GSX Server"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_platform_virtualization_software",
+     "path": "",
+     "why": "table of hosted VMMs by host OS"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Virtualization software",
+     "path": "",
+     "why": "category enumerating desktop products"
+    }
+   ]
+  },
+  {
+   "kind": "mobile, Arm secure-world and cloud-vendor hypervisors",
+   "why": "Phone firmware and cloud in-house hypervisors are vendor-internal and appear only in vendor docs or papers, never in packages.",
+   "answers": [
+    {
+     "name": "pKVM",
+     "aliases": [
+      "Protected KVM",
+      "protected KVM"
+     ]
+    },
+    {
+     "name": "Hafnium",
+     "aliases": []
+    },
+    {
+     "name": "AWS Nitro hypervisor",
+     "aliases": [
+      "Nitro",
+      "Nitro Hypervisor"
+     ]
+    },
+    {
+     "name": "Gunyah",
+     "aliases": []
+    },
+    {
+     "name": "Samsung RKP",
+     "aliases": [
+      "Real-time Kernel Protection",
+      "uH"
+     ]
+    },
+    {
+     "name": "Qualcomm Hypervisor Execution Environment",
+     "aliases": [
+      "QHEE"
+     ]
+    },
+    {
+     "name": "Azure Hypervisor",
+     "aliases": []
+    },
+    {
+     "name": "ACRN",
+     "aliases": [
+      "Project ACRN"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Wenzel/awesome-virtualization",
+     "path": "README.md",
+     "why": "lists Arm and cloud hypervisors"
+    },
+    {
+     "kind": "url",
+     "ref": "https://source.android.com/docs/core/virtualization/architecture",
+     "path": "",
+     "why": "names pKVM and its context"
+    }
+   ]
+  }
+ ]
+}

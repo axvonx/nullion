@@ -1,4 +1,25 @@
 {
+ "A Compiler Generator": [
+  {
+   "first_why": "A Compiler Generator is a book title (McKeeman), not clearly a tool name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Book title by McKeeman et al., not a tool name"
+  }
+ ],
+ "APaGeD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "APaGeD is a real parser generator listed in Wikipedia's comparison."
+  }
+ ],
  "ASF+SDF": [
   {
    "outcome": "accepted",
@@ -15,6 +36,70 @@
    "verdict": "accept",
    "when": "2026-12-22 05:46 UTC",
    "why": "Accent is a real compiler-compiler by Friedrich Schröer, Yacc-like, handles ambiguous grammars"
+  }
+ ],
+ "AnaGram": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "AnaGram is a real commercial LALR parser generator."
+  }
+ ],
+ "AnnoFlex": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "AnnoFlex is a lexer generator (Flex-like), not a parser generator."
+  }
+ ],
+ "Astir": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Astir is a listed parser generator in Wikipedia's comparison."
+  }
+ ],
+ "Atlas Compiler Compiler": [
+  {
+   "of": "Atlas Compiler Compiler",
+   "outcome": "left: alias of 'Atlas Compiler Compiler', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "alias",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Phrase wraps Brooker's Atlas Compiler Compiler; the tool name is the answer."
+  }
+ ],
+ "Aurochs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Aurochs is a real PEG parser generator."
+  }
+ ],
+ "AustenX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "AustenX is a real parser generator listed in Wikipedia's comparison."
+  }
+ ],
+ "BNFlite": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "BNFlite is a real C++ template-based grammar parser tool listed in Wikipedia."
   }
  ],
  "Bisonc++": [
@@ -51,6 +136,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:46 UTC",
    "why": "Brooker-Morris Compiler Compiler is a real early 1960s compiler-compiler (Atlas)"
+  }
+ ],
+ "C# Flex": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "C# Flex is a lexer generator, out of scope."
+  }
+ ],
+ "C# Lex": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "C# Lex is a lexer generator, out of scope."
   }
  ],
  "CSLY": [
@@ -94,6 +197,136 @@
    "verdict": "accept",
    "when": "2026-12-22 05:46 UTC",
    "why": "Extensible-grammar system that builds OCaml parsers from grammar rules"
+  },
+  {
+   "first_why": "Camlp4 is an OCaml preprocessor with extensible grammars; borderline as a parser generator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Extensible-grammar system that builds OCaml parsers from grammar rules"
+  }
+ ],
+ "Cocktail": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Cocktail toolbox is a real compiler-construction toolkit including parser generators (Lark, Ell)."
+  }
+ ],
+ "Compiler Compiler source code": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Compiler Compiler source code is a descriptive link title, not a tool name."
+  }
+ ],
+ "Compiler-Compiler": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Generic term; scope treats compiler-compiler as alias of the category, not an answer."
+  }
+ ],
+ "Copper": [
+  {
+   "first_why": "Copper is an extensible LR parser generator for attribute grammars (Silver), but is it a standalone answer?",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Copper: Minnesota's context-aware LR parser generator, used by Silver"
+  }
+ ],
+ "Drat!": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Drat! is a real parser generator listed in Wikipedia's comparison."
+  }
+ ],
+ "E3": [
+  {
+   "first_why": "E3 is listed in the comparison but obscure; name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Listed in comparison, but identity and kind unverified"
+  }
+ ],
+ "EPL": [
+  {
+   "first_why": "EPL is listed in the comparison but obscure; name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Listed in comparison, but could be a lexer entry; unverified"
+  }
+ ],
+ "Elegant": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Elegant is a real attribute-grammar-based compiler generator from Philips."
+  }
+ ],
+ "Epsilon Grammar Studio": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Epsilon Grammar Studio is a real parser generator tool."
+  }
+ ],
+ "Frisby": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Frisby is a real Haskell PEG/packrat parser generator."
+  }
+ ],
+ "Frown": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Frown is a real LALR(k) parser generator for Haskell."
+  }
+ ],
+ "GENTLE": [
+  {
+   "first_why": "GENTLE is a compiler-construction system by Schröer; real but uncertain scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "GENTLE compiler-construction system generates parsers from grammar specifications"
   }
  ],
  "Instaparse": [
@@ -105,6 +338,15 @@
    "why": "Instaparse is a real Clojure parser generator from EBNF/ABNF grammars"
   }
  ],
+ "JBurg": [
+  {
+   "outcome": "left: the precision guard flagged it (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "JBurg is a Java bottom-up rewrite generator; code-generator generator, but listed as compiler-compiler. Unsure-ish but real tool."
+  }
+ ],
  "Jacc": [
   {
    "outcome": "accepted",
@@ -112,6 +354,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:46 UTC",
    "why": "Jacc is a real Java LALR parser generator by Mark P. Jones, like yacc"
+  }
+ ],
+ "Kelbt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Kelbt is a backtracking LR parser generator by Adrian Thurston."
   }
  ],
  "LPeg": [
@@ -124,6 +375,33 @@
    "verdict": "accept",
    "when": "2026-12-18 02:48 UTC",
    "why": "Lua PEG tool; its re module builds parsers from PEG grammars; listed by Wikipedia"
+  }
+ ],
+ "LRSTAR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "LRSTAR is a real LALR(*) parser generator."
+  }
+ ],
+ "Labraj.uni-mb.si": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "A website domain fragment, not a tool name."
+  }
+ ],
+ "Laja": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Laja is a real parser generator listed in the comparison."
   }
  ],
  "Lambda PEG": [
@@ -147,6 +425,45 @@
    "why": "Langium is a real language engineering framework generating parsers from grammars, built on Chevrotain"
   }
  ],
+ "META 5": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "META 5 is a real historic Meta-II-style compiler-compiler."
+  }
+ ],
+ "META III": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "META III is a historical compiler-compiler from the Meta II family."
+  }
+ ],
+ "MKS Yacc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "MKS Yacc is a real commercial yacc implementation."
+  }
+ ],
+ "MOL-360": [
+  {
+   "first_why": "MOL-360 is a language/system for IBM 360; compiler-compiler status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Systems programming language, not a parser generator"
+  }
+ ],
  "MSTA": [
   {
    "outcome": "accepted",
@@ -163,6 +480,45 @@
    "verdict": "accept",
    "when": "2026-12-22 05:46 UTC",
    "why": "Marpa is a real Earley-based parser generator, with a Perl and C implementation"
+  }
+ ],
+ "Mercury Autocode": [
+  {
+   "first_why": "Mercury Autocode is a language; its compiler-compiler link is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Programming language, not a parser generator"
+  }
+ ],
+ "MyParser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "MyParser is a listed parser generator in the comparison."
+  }
+ ],
+ "Nemerle": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Nemerle is a programming language, not a parser generator."
+  }
+ ],
+ "Nez": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Nez is a PEG-based parser generator."
   }
  ],
  "Ohm": [
@@ -183,6 +539,24 @@
    "why": "Orlando Hill is a person's or place name, not a parser generator."
   }
  ],
+ "Ox": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Ox is a real attribute grammar extension of yacc/lex."
+  }
+ ],
+ "PCYACC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "PCYACC is a real commercial yacc-compatible parser generator."
+  }
+ ],
  "PLY (Python Lex-Yacc)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
@@ -197,6 +571,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:46 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 03:47 UTC",
+   "why": ""
   }
  ],
  "PQCC": [
@@ -206,6 +587,31 @@
    "verdict": "accept",
    "when": "2026-12-22 05:46 UTC",
    "why": "PQCC, Production Quality Compiler-Compiler, is a real CMU project"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Production Quality Compiler-Compiler, a real historical compiler-compiler project at CMU."
+  }
+ ],
+ "PRECC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "PRECC is a real Prettier Compiler-Compiler, listed in Wikipedia comparison."
+  }
+ ],
+ "Pappy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Pappy is a Haskell packrat parser generator."
   }
  ],
  "Parboiled": [
@@ -236,6 +642,33 @@
    "verdict": "accept",
    "when": "2026-12-18 02:48 UTC",
    "why": "Listed in Wikipedia's comparison of parser generators"
+  }
+ ],
+ "Parsnip": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Parsnip is a listed parser generator."
+  }
+ ],
+ "PlyPlus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "PlyPlus is a Python parser generator on top of PLY."
+  }
+ ],
+ "ProGrammar": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "ProGrammar is a real commercial parser generator by NorKen Technologies."
   }
  ],
  "PyLeri": [
@@ -274,6 +707,15 @@
    "why": "rlib.parsing generates packrat parsers from EBNF-like grammars"
   }
  ],
+ "Q-32": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Q-32 is a computer, not a parser generator."
+  }
+ ],
  "Regulus Grammar Compiler": [
   {
    "first_why": "Regulus Grammar Compiler compiles unification grammars into speech recognizers, not a typical parser generator.",
@@ -286,6 +728,48 @@
    "why": "Compiles grammars into speech-recognition language models, not parsers"
   }
  ],
+ "Rustemo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Rustemo is a real LR/GLR parser generator for Rust."
+  }
+ ],
+ "SID": [
+  {
+   "first_why": "SID is a real LL(1) generator from the TenDRA project, but the name is ambiguous.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "SID: TenDRA's LL(1) parser generator"
+  }
+ ],
+ "SP": [
+  {
+   "first_why": "SP is ambiguous; listed in comparison but identity unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Listed in comparison; identity unclear"
+  }
+ ],
+ "Schneider": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Schneider is a surname fragment, not a tool name."
+  }
+ ],
  "Spoofax": [
   {
    "outcome": "accepted",
@@ -293,6 +777,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:46 UTC",
    "why": "Spoofax is a real language workbench generating parsers via SDF3 and SGLR"
+  }
+ ],
+ "Styx": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Styx is a real LALR(1) parser generator, listed in Wikipedia comparison."
+  }
+ ],
+ "Syntax Improving Device": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Syntax Improving Device (SID) is a historical compiler-compiler."
   }
  ],
  "TXL": [
@@ -307,6 +809,15 @@
    "why": "TXL is a source-transformation language that interprets grammars, not a parser generator"
   }
  ],
+ "TextTransformer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "TextTransformer is a parser generator tool with IDE."
+  }
+ ],
  "Tunnel Parsing": [
   {
    "first_why": "Tunnel Parsing is listed in the comparison, but it is more a technique than a named tool.",
@@ -317,6 +828,75 @@
    "verdict": "reject",
    "when": "2026-12-18 02:48 UTC",
    "why": "Parsing technique; the tool is Tunnel Grammar Studio"
+  }
+ ],
+ "UrchinCC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "UrchinCC is a listed parser generator."
+  }
+ ],
+ "Visual Parse++": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Visual Parse++ is a real commercial parser generator by SandStone."
+  }
+ ],
+ "Whale Calf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Whale Calf is a listed parser generator."
+  }
+ ],
+ "XPL Analyzer": [
+  {
+   "first_why": "XPL analyzer is a real parser generator tool in the XPL system, but obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "ANALYZER: XPL system's parser generator producing MSP tables"
+  }
+ ],
+ "YooParse": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "YooParse is a C++ parser generator library listed."
+  }
+ ],
+ "bnf2xml": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "bnf2xml is a listed tool producing parsers from BNF."
+  }
+ ],
+ "brag": [
+  {
+   "first_why": "brag/ragg is a Racket parser generator, but the name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "brag: Racket parser generator from grammars, successor to ragg"
   }
  ],
  "chilon": [
@@ -331,6 +911,18 @@
    "why": "C++ PEG parser tool listed on Ford's packrat page"
   }
  ],
+ "gelex": [
+  {
+   "first_why": "gelex is a lexer generator in Eiffel; may be out of scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Gobo Eiffel lexer generator; lexers are out of scope"
+  }
+ ],
  "grammar::peg": [
   {
    "first_why": "grammar::peg is a Tcllib module for PEG; mostly a runtime library.",
@@ -341,6 +933,33 @@
    "verdict": "accept",
    "when": "2026-12-18 02:48 UTC",
    "why": "Tcllib PEG grammar tool, part of the parser-tools family"
+  }
+ ],
+ "lalr-scm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "lalr-scm is a real LALR(1) parser generator for Scheme."
+  }
+ ],
+ "langcc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "langcc is a real LR(1) compiler-compiler by Jim Fisher."
+  }
+ ],
+ "lars::Parser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "lars::Parser is a listed C++ parser generator."
   }
  ],
  "lrparsing": [
@@ -363,6 +982,15 @@
    "why": "lrparsing: real Python LR(1) parser generator; the PyPI URL names it"
   }
  ],
+ "ml-antlr": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "ML-ANTLR is a real parser generator for Standard ML."
+  }
+ ],
  "neogeny": [
   {
    "first_why": "Neogeny (Tatsu successor) appears on GitHub topic; unclear identity and scope.",
@@ -375,6 +1003,36 @@
    "why": "GitHub organisation hosting TatSu, not a tool itself"
   }
  ],
+ "olex": [
+  {
+   "first_why": "olex likely a lexer generator; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Lexer generator; lexers are out of scope"
+  }
+ ],
+ "parol": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "parol is a real LL(k) parser generator for Rust."
+  }
+ ],
+ "parsepp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "parsepp is a listed parser generator."
+  }
+ ],
  "peg.rkt": [
   {
    "first_why": "peg.rkt is a Racket PEG implementation; unclear if it generates parsers.",
@@ -385,6 +1043,24 @@
    "verdict": "accept",
    "when": "2026-12-18 02:48 UTC",
    "why": "Racket PEG tool; macros generate parsers from PEG grammars"
+  }
+ ],
+ "tacc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "tacc is a Thinking compiler-compiler listed by Wikipedia."
+  }
+ ],
+ "tsPEG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "tsPEG is a real PEG parser generator for TypeScript."
   }
  ],
  "xtc": [

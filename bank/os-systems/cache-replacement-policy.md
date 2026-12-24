@@ -10,22 +10,23 @@ id: cache-replacement-policy · domain: os-systems · status: approved
 
 ## Null pointer exception
 - MRU | Most Recently Used | MRU eviction (auto)
-- LFU | Least Frequently Used (auto)
+- LFU | Least Frequently Used | In-cache LFU | Perfect LFU (auto)
 - random replacement | random eviction | random (auto)
 - second chance | second chance algorithm (auto)
 - CLOCK | clock algorithm | clock replacement (auto)
 - NRU | Not Recently Used (auto)
 - LFRU | Least Frequently Recently Used (auto)
-- Belady's MIN | Belady's | Bélády's algorithm (auto)
+- Belady's MIN | Belady's | Bélády's algorithm | Bélády's optimal algorithm | the theoretically optimal page replacement algorithm (auto)
 - LIFO | Last In First Out (auto)
 - Round-robin (auto)
+- Aging (auto)
 
 ## Memory leak
 - Working Set (auto)
 
 ## Race condition
 - LFU with dynamic aging (auto)
-- WSClock (auto)
+- WSClock | Working Set Clock (auto)
 
 ## Heisenbug
 - GreedyDual (auto)
@@ -87,11 +88,52 @@ id: cache-replacement-policy · domain: os-systems · status: approved
 - EVA (auto)
 - LNC-R-W3 (auto)
 - Leeway (auto)
+- CLIMB (auto)
+- DULO (auto)
+- FRD (auto)
+- HALP (auto)
+- LB-CLOCK (auto)
+- LRV (auto)
+- LUV (auto)
+- PBM (auto)
+- Parrot (auto)
+- Pitkow/Recker (auto)
+- RLR (auto)
+- Randomized marking (auto)
+- Raven (auto)
+- Scissorhands (auto)
+- SnapKV (auto)
+- UBM (auto)
+- ULC (auto)
+- VMIN (auto)
+- WOW (auto)
+- q-LRU (auto)
+- NFU (auto)
+- Enhanced second chance (auto)
+- Flush When Full (auto)
+- Marking algorithm (auto)
+- AD-LRU (auto)
+- BPLRU | Block Padding LRU (auto)
+- CART (auto)
+- CCF-LRU (auto)
+- CFDC (auto)
+- CFLRU | Clean-First LRU (auto)
+- DBMIN (auto)
+- EAF | Evicted-Address Filter (auto)
+- FAB (auto)
+- H2O | Heavy-Hitter Oracle (auto)
+- LFO (auto)
+- LRU-Threshold (auto)
+- LRU-WSR (auto)
+- Log2-SIZE (auto)
+- Lowest Latency First (auto)
+- S4LRU (auto)
+- SARC | Sequential prefetching in Adaptive Replacement Cache (auto)
+- SEQ (auto)
 
 ## Bit Flip
 - 2Q | Two-Queue | 2-queue
   note: PostgreSQL 8.0.2 replaced its ARC buffer replacement with 2Q because IBM held a patent on ARC, and 8.1 then moved to clock sweep.
 
 ## Inbox
-- Aging (suggested: leak)
-- NFU (suggested: leak)
+- TOVA (suggested: heisenbug)

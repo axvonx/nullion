@@ -234,3 +234,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/build-tool.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 03:35 UTC (Sonnet; its 4 unsure to Opus, which answered 4; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (52): Amper, Bach, Bloop, Broccoli, Brunch, BuildXL, Cook, Earthly, ElectricAccelerator, FTJam, FinalBuilder, FlubuCore, GPRbuild, Genie, Invoke, Invoke-Build, Jake, Kati, Kobalt, Lage, MMK, MMS, NUKE, Opus Make, Paver, PlatformIO, Pynt, Rspack, Rush, Sharpmake, Siso, Snowpack, Soong, Swift Package Manager, Task, Tuist, Tundra, Turbopack, Unreal Build Tool, Vesta, Visual Build, catkin, clearmake, colcon, doit, erlang.mk, jom, makepp, moon, ndk-build, ocamlbuild, psake.
+- Folded into an existing answer as an alias (1): Blaze -> Bazel.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/build-tool.md: 1.
+- Left for you in the Inbox: 4 (3 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

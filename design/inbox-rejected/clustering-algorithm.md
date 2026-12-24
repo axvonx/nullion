@@ -23,3 +23,23 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Conceptual clustering (suggested: race) — Paradigm covering COBWEB and others, not a single algorithm
 - Fuzzy clustering (suggested: npe) — Family of methods; fuzzy c-means is the named algorithm
 - Model-based clustering (suggested: race) — Generic approach; specific algorithms like GMM by EM are answers
+
+## 2026-12-22
+
+- Annulus (suggested: heisenbug) — ELKI outlier detection method, not clustering.
+- Best Of Multiple k-means (suggested: race) — Describes repeated k-means restarts, not a distinct named algorithm
+- COP (suggested: heisenbug) — COP is an outlier detection method.
+- CenterOfMassMetaClustering (suggested: heisenbug) — ELKI meta-clustering helper class name, not a published algorithm name
+- DWOF (suggested: heisenbug) — DWOF is an outlier detection method.
+- DependencyDerivator (suggested: heisenbug) — Correlation dependency analysis tool, not clustering.
+- EMOutlier (suggested: race) — Outlier detector.
+- GaussianModel (suggested: race) — Outlier detection model, not clustering.
+- GaussianUniformMixture (suggested: heisenbug) — Outlier detection method.
+- HySort OD (suggested: heisenbug) — Outlier detection method.
+- KNNDD (suggested: heisenbug) — Outlier detection method.
+- KNNJoin (suggested: heisenbug) — A kNN join operation, not clustering.
+- KNNKernelDensityMinimaClustering (suggested: heisenbug) — ELKI class name for a minor 1D helper, not a canonical name
+- KNNSOS (suggested: heisenbug) — KNNSOS is an outlier detector, out of scope
+- Simplified Hierarchy Extraction (suggested: heisenbug) — Extracts clusters from an existing hierarchy; a post-processing step, not a clustering algorithm
+- TrimmedMeanApproach (suggested: heisenbug) — ELKI spatial outlier detection method, not clustering
+- TrivialAllInOne (suggested: heisenbug) — Trivial baseline putting all points in one cluster, not a real algorithm

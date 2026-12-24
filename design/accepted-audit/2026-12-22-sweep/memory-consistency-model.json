@@ -1,0 +1,13 @@
+{
+ "since": "dfcdb507",
+ "new": 27,
+ "flags": [
+  {
+   "name": ".NET memory model",
+   "v": "same",
+   "why": "The CLI/.NET model is the one C# uses; both names mean one model",
+   "of": "C# memory model"
+  }
+ ],
+ "applied": true
+}

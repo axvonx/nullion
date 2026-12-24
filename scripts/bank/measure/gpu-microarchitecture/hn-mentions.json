@@ -1,10 +1,22 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "AGX": [
+   "apple agx",
+   1
+  ],
+  "ATI Mach": [
+   "ati mach",
+   1
+  ],
   "ATI Rage": [
    "ati rage",
    9
+  ],
+  "ATI Rage 128": [
+   "rage 128",
+   8
   ],
   "Ada Lovelace": [
    "ada lovelace",
@@ -18,9 +30,21 @@
    "nvidia ampere",
    12
   ],
+  "Arctic Islands": [
+   "arctic islands",
+   2
+  ],
+  "Arm Mali": [
+   "arm mali",
+   26
+  ],
   "Bifrost": [
    "arm bifrost",
    2
+  ],
+  "Blackhole": [
+   "tenstorrent blackhole",
+   4
   ],
   "Blackwell": [
    "nvidia blackwell",
@@ -38,12 +62,28 @@
    "nvidia feynman",
    2
   ],
+  "GCN 4": [
+   "gcn4",
+   2
+  ],
+  "GMA": [
+   "intel gma",
+   6
+  ],
+  "GeForce FX": [
+   "geforce fx",
+   7
+  ],
   "Gen11": [
    "intel gen11",
    1
   ],
   "Gen12": [
    "intel gen12",
+   1
+  ],
+  "Glaze3D": [
+   "glaze3d",
    1
   ],
   "Graphics Core Next": [
@@ -58,9 +98,25 @@
    "immortalis",
    5
   ],
+  "InfiniteReality": [
+   "infinitereality",
+   2
+  ],
+  "Intel Graphics Technology": [
+   "intel hd graphics",
+   8
+  ],
+  "Intel Graphics Technology Gen12": [
+   "intel gen12",
+   1
+  ],
   "Intel Xe": [
    "intel xe",
    18
+  ],
+  "Intel740": [
+   "i740",
+   7
   ],
   "Kepler": [
    "nvidia kepler",
@@ -82,6 +138,14 @@
    "nvidia maxwell",
    9
   ],
+  "NV1": [
+   "nvidia nv1",
+   1
+  ],
+  "NV2A": [
+   "nv2a",
+   1
+  ],
   "Navi": [
    "amd navi",
    1
@@ -90,13 +154,29 @@
    "northern islands",
    2
   ],
+  "PICA200": [
+   "pica200",
+   1
+  ],
   "Pascal": [
    "nvidia pascal",
    7
   ],
+  "Permedia": [
+   "permedia",
+   2
+  ],
+  "PixelFlow": [
+   "pixelflow",
+   1
+  ],
   "Polaris": [
    "amd polaris",
    2
+  ],
+  "PowerVR": [
+   "powervr",
+   45
   ],
   "PowerVR Rogue": [
    "powervr rogue",
@@ -118,13 +198,45 @@
    "rdna3",
    46
   ],
+  "RDNA 3.5": [
+   "rdna 3.5",
+   18
+  ],
   "RDNA 4": [
    "rdna4",
    49
   ],
+  "Reality Coprocessor": [
+   "reality coprocessor",
+   3
+  ],
+  "RealityEngine": [
+   "realityengine",
+   2
+  ],
+  "Riva 128": [
+   "riva 128",
+   30
+  ],
+  "Riva TNT": [
+   "riva tnt",
+   19
+  ],
+  "Riva TNT2": [
+   "tnt2",
+   30
+  ],
   "Rubin": [
    "nvidia rubin",
    15
+  ],
+  "S3 Savage": [
+   "savage3d",
+   3
+  ],
+  "S3 ViRGE": [
+   "s3 virge",
+   13
   ],
   "TeraScale": [
    "terascale",
@@ -134,6 +246,10 @@
    "nvidia turing",
    2
   ],
+  "UDNA": [
+   "udna",
+   21
+  ],
   "Valhall": [
    "arm valhall",
    1
@@ -141,6 +257,10 @@
   "Vega": [
    "amd vega",
    6
+  ],
+  "VideoCore": [
+   "videocore",
+   17
   ],
   "Volcanic Islands": [
    "volcanic islands",
@@ -154,6 +274,18 @@
    "3dfx voodoo",
    42
   ],
+  "Vortex": [
+   "vortex gpgpu",
+   1
+  ],
+  "Vérité": [
+   "rendition vérité",
+   13
+  ],
+  "Xe": [
+   "intel xe",
+   18
+  ],
   "Xe-HPC": [
    "xe-hpc",
    1
@@ -166,9 +298,21 @@
    "xe-lp",
    2
   ],
+  "Xe-LPG": [
+   "xe-lpg",
+   2
+  ],
+  "Xe-LPG+": [
+   "xe-lpg+",
+   1
+  ],
   "Xe2": [
    "intel xe2",
    1
+  ],
+  "Xe3P": [
+   "xe3p",
+   12
   ]
  },
  "since": "2024-12-01"

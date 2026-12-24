@@ -93,5 +93,25 @@
   "title": "Inception",
   "verdict": "namesake",
   "about": "2010 Christopher Nolan film, unrelated to the CNN"
+ },
+ "Seq2seq": {
+  "title": "Seq2seq",
+  "verdict": "own",
+  "about": "Seq2seq neural network architecture for sequence transformation"
+ },
+ "Reservoir computing": {
+  "title": "Reservoir_computing",
+  "verdict": "own",
+  "about": "Reservoir computing framework for recurrent neural networks"
+ },
+ "Word2Vec": {
+  "title": "Word2Vec",
+  "verdict": "parent",
+  "about": "Word2vec word embedding technique, not an architecture itself"
+ },
+ "Mamba": {
+  "title": "Mamba_(deep_learning_architecture)",
+  "verdict": "own",
+  "about": "Mamba state-space deep learning architecture"
  }
 }

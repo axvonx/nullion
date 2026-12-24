@@ -7,6 +7,7 @@ state point the module's path globals at a temporary directory. Run: python3 -I 
 import importlib.util
 import io
 import json
+import urllib.error
 import urllib.parse
 import contextlib
 import os
@@ -1681,6 +1682,24 @@ class Recency(unittest.TestCase):
         RC.rise(r, self.TIDE)
         return r
 
+    def test_former_titles_reads_the_redirect_table_once(self):
+        """One pass per 500 titles took a minute each, about an hour a run (2026-12-24)."""
+        import sqlite3
+        RC = load("recency_former", "scripts/bank/recency.py")
+        db = sqlite3.connect(":memory:")
+        db.executescript("CREATE TABLE page(id INTEGER PRIMARY KEY, ns INTEGER, title TEXT, redirect INTEGER);"
+                         "CREATE TABLE redirect(src INTEGER PRIMARY KEY, title TEXT);")
+        db.executemany("INSERT INTO page VALUES (?, ?, ?, 1)", [(i, 0, f"Old_{i}") for i in range(1200)] + [(5000, 1, "Talk_old")])
+        db.executemany("INSERT INTO redirect VALUES (?, ?)", [(i, f"New_{i}") for i in range(1200)] + [(5000, "New_1")])
+        ran: list[str] = []
+        db.set_trace_callback(ran.append)
+        with mock.patch.object(RC.wikilocal, "db", lambda: db):
+            got = RC.former_titles({f"New_{i}" for i in range(1100)})
+            again = RC.former_titles({"New_7"})  # the last call's titles are gone
+        self.assertEqual(got, {f"Old_{i}": f"New_{i}" for i in range(1100)})
+        self.assertEqual(again, {"Old_7": "New_7"})
+        self.assertEqual(sum("FROM redirect" in q for q in ran), 2)
+
     def test_a_bare_phrase_rise_on_hacker_news_is_enough(self):
         series = [("402 payment required", 40, 65, 43), ("http 402", 23, 93, 73)]  # x402: a burst on one query
         r = self.row(series, who={"http 402": (17, 19, 59, 77)})
@@ -3277,6 +3296,42 @@ class ReviewTwoFixes(unittest.TestCase):
         self.assertTrue(MC.FOUND.match(line))
 
 
+class AcceptedAudit(unittest.TestCase):
+    """2026-12-22: "Doc comment" and "Doc comments" both went in play, judged 40 lines apart (accepted-audit.py)."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.A = P.load_module("accepted_audit", P.HERE / "accepted-audit.py")
+
+    def test_a_flag_must_name_a_listed_answer(self):
+        names, known = ["Doc comments", "@sin"], {"Doc comment", "Doc comments", "@sin"}
+        ok = {"flags": [{"n": 0, "v": "same", "of": "Doc comment", "why": "plural"}, {"n": 1, "v": "out", "why": "function"}]}
+        self.assertEqual([f["name"] for f in self.A.flags(ok, names, known)], names)
+        for bad in ({"n": 0, "v": "same", "of": "Doc-comment", "why": "x"}, {"n": 0, "v": "same", "of": "Doc comments", "why": "x"},
+                    {"n": 2, "v": "out", "why": "x"}, {"n": 0, "v": "out", "why": ""}):
+            with self.assertRaises(ValueError):
+                self.A.flags({"flags": [bad]}, names, known)
+
+    def test_chains_and_loops_keep_one_name(self):
+        same = lambda n, of: {"name": n, "v": "same", "of": of, "why": "form"}
+        self.assertEqual([(f["name"], f["of"]) for f in self.A.settle([same("a", "b"), same("b", "c")])], [("a", "c"), ("b", "c")])
+        self.assertEqual([(f["name"], f["of"]) for f in self.A.settle([same("a", "b"), same("b", "a")])], [("b", "a")])
+        got = self.A.settle([same("a", "b"), {"name": "b", "v": "out", "why": "a function"}])
+        self.assertEqual([f["v"] for f in got], ["out", "out"])
+
+    def test_an_alias_of_a_confirmed_line_is_only_proposed(self):
+        bank = BE.Bank(pathlib.Path("thing.md"), "# Name a thing\nid: thing · domain: d · status: approved\n\n## Heisenbug\n"
+                       "- Alpha\n- Beta (auto)\n- Alphas (auto)\n- Betas (auto)\n- Junk (auto)\n")
+        fs = [{"name": "Alphas", "v": "same", "of": "Alpha", "why": "plural"},
+              {"name": "Betas", "v": "same", "of": "Beta", "why": "plural"}, {"name": "Junk", "v": "out", "why": "not one"}]
+        rec = [{"source": PV.UNKNOWN, "via": "test", "when": "2026-12-22"}]
+        with mock.patch.object(self.A.PV, "to_inbox", lambda b, n, via: b.to_inbox(n, rec)):
+            gone, proposed = self.A.move(bank, fs)
+        self.assertEqual((gone, proposed), (["- Junk — not one"], ["Alphas -> Alpha"]))
+        self.assertEqual({e.name: e.names for _, e in bank.tiered()}, {"Alpha": ["Alpha"], "Beta": ["Beta", "Betas"]})
+        self.assertEqual([e.name for e in bank.inbox()], ["Alphas"])
+
+
 class JudgeSplit(unittest.TestCase):
     """2026-12-07: one malformed batch failed a 7,241-item category; a bad batch is halved, a usage limit is not."""
 
@@ -3292,6 +3347,16 @@ class JudgeSplit(unittest.TestCase):
             got = MS.judge_split("p", "a", list("abcde"), pathlib.Path(d) / "log")
         self.assertEqual([v["guess"] for v in got], list("abcde"))
         self.assertEqual(calls[0], 5)
+
+    def test_one_name_the_judge_cannot_answer_goes_to_the_reviewer(self):
+        def fake(prompt, accepts, gs, log, scope=""):
+            if "853D 487D" in gs:
+                raise MS.llm.LLMError("haiku failed after 2 attempts: ValueError: need a JSON list of exactly 1 objects")
+            return [{"guess": g} for g in gs]
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(MS, "judge", fake):
+            got = MS.judge_split("p", "a", ["a", "853D 487D", "b"], pathlib.Path(d) / "log")
+        self.assertEqual([v["guess"] for v in got], ["a", "853D 487D", "b"])
+        self.assertEqual((got[1]["member"], got[1]["unsure"]), (False, True))
 
     def test_usage_limit_not_split(self):
         def fake(prompt, accepts, gs, log, scope=""):
@@ -4482,3 +4547,104 @@ class RefreshClones(unittest.TestCase):
         (self.tmp / "corpora" / "wikipedia").mkdir()
         got = [p.relative_to(self.tmp / "corpora").as_posix() for p in self.FC.corpus_clones(self.tmp / "corpora")]
         self.assertEqual(got, ["kernel/linux", "src/thing"])
+
+
+class JevSurvivesADroppedConnection(unittest.TestCase):
+    """2026-12-22: one connection reset ended win32-api-function's scoring, and every score already paid for was lost."""
+
+    def setUp(self):
+        from unittest import mock
+        self.F = P.load_module("familiarity", ROOT / "scripts" / "sources" / "familiarity.py")
+        self.enterContext(mock.patch.dict(os.environ, {"TYPESAFE_API_KEY": "test"}))
+        self.enterContext(mock.patch.object(self.F.time, "sleep"))
+        self.enterContext(mock.patch.object(self.F, "JEV_JOBS", 1))
+        self.mock = mock
+        self.answers = [{"name": f"a{i}", "aliases": []} for i in range(self.F.JEV_BATCH + 1)]  # two requests
+
+    @staticmethod
+    def reply(req, timeout):
+        qs = json.loads(req.data)["questions"]
+        return io.BytesIO(json.dumps({"answers": {q: {"score": 1.0, "confidence": 0.9} for q in qs}}).encode())
+
+    def test_a_reset_is_retried(self):
+        reset = urllib.error.URLError(ConnectionResetError(54, "reset"))
+        calls = []
+
+        def once(req, timeout):
+            calls.append(1)
+            if len(calls) == 1:
+                raise reset
+            return self.reply(req, timeout)
+        with self.mock.patch.object(self.F.urllib.request, "urlopen", once):
+            self.assertEqual(len(self.F.jev("p", self.answers, {})), len(self.answers))
+        self.assertEqual(len(calls), 3)
+
+    def test_a_lasting_failure_raises_and_keeps_what_was_scored(self):
+        def second_fails(req, timeout):
+            if len(json.loads(req.data)["questions"]) == 1:
+                raise urllib.error.URLError(ConnectionResetError(54, "reset"))
+            return self.reply(req, timeout)
+        with tempfile.TemporaryDirectory() as d:
+            path = pathlib.Path(d) / "jev.json"
+            with self.mock.patch.object(self.F.urllib.request, "urlopen", second_fails):
+                with self.assertRaises(urllib.error.URLError):
+                    self.F.jev("p", self.answers, {}, path)
+            self.assertEqual(len(json.loads(path.read_text())), self.F.JEV_BATCH)
+
+
+class FindsReachTheJudges(unittest.TestCase):
+    """2026-12-22: names found by read-only checks, or read by the game as another thing, were never judged."""
+    SP = load("sibling_pass", "scripts/bank/sibling-pass.py")
+    GF = load("gap_finds", "scripts/bank/gap-finds.py")
+
+    def test_only_the_same_thing_is_left_out(self):
+        from unittest import mock
+        reply = [{"n": 1, "same": True}, {"n": 2, "same": False}, {"n": 3, "same": None}]
+
+        def call(model, prompt, check):
+            check(reply)
+            return reply
+        with mock.patch.object(self.SP.llm, "call", call):
+            got = self.SP.different("operating-system", [("Redox OS", "Redox"), ("DIPS", "DIP-DOS"), ("Unity", "UOS")])
+        self.assertEqual(got, ["DIPS", "Unity"])
+
+    def test_vet_bank_gaps_are_routed(self):
+        with tempfile.TemporaryDirectory() as d:
+            j = pathlib.Path(d) / "run" / "judge"
+            j.mkdir(parents=True)
+            (j / "lock.json").write_text(json.dumps({"rejected": [
+                {"guess": "seqlock", "verdict": "bank-gap", "why": "real"}, {"guess": "door", "verdict": "fair", "why": "no"}]}))
+            self.assertEqual({c: list(v) for c, v in self.GF.vet(pathlib.Path(d)).items()}, {"lock": ["seqlock"]})
+
+    def test_source_gap_keeps_unsure_and_drops_played_and_refused(self):
+        def x(name, match="rejected", via=None, member=True):
+            return {"name": name, "aliases": [], "by": [["m", 0]], "match": match, "via_alias": via, "member": member}
+        got = self.GF.source_gap({"lock": {str(i): v for i, v in enumerate([
+            x("a"), x("b", member="unsure"), x("c", member=False), x("d", "accepted:d"), x("e", via="accepted:f")])}})
+        self.assertEqual(list(got["lock"]), ["a", "b"])
+
+    def test_a_readme_gives_its_items(self):
+        got = self.GF.text_items("# Tools\n- [Coz](https://x) - causal\n* **Tracy** frame profiler\n| [perf](y) | z |\n"
+                                 "  - name: Vitess\nsee [the docs](q)\n")
+        self.assertEqual(got, ["Coz", "Tracy", "perf", "Vitess"])
+
+    def test_only_a_list_of_the_category_is_taken_whole(self):
+        from unittest import mock
+        def src(ref, hits):
+            return {"kind": "url", "ref": ref, "check": {"hits": hits}}
+        runs = [{"cid": "lock", "gaps": [{"sources": [src("good", ["x", "y"]), src("broad", ["x", "y"]), src("one-hit", ["x"])]}]}]
+        pages = {"good": ["a", "b", "c", "new"], "broad": ["a", "b", "c", *(f"junk{i}" for i in range(100))]}
+        with mock.patch.object(self.GF, "list_items", lambda s: pages[s["ref"]]), \
+                mock.patch.object(self.GF.misses, "playable_keys", lambda text: {"a", "b", "c"}):
+            found, notes = self.GF.lists(runs)
+        self.assertEqual({c: list(v) for c, v in found.items()}, {"lock": ["new"]})
+        self.assertEqual(len(notes), 2)
+
+
+class SyscallTables(unittest.TestCase):
+    ST = load("syscall_tables", "scripts/bank/syscall-tables.py")
+
+    def test_rows_without_placeholders(self):
+        text = ("# <number> <abi> <name> <entry point>\n0\tcommon\tosf_syscall\talpha_syscall_zero\n17\tn64\treserved17\t\tsys_ni\n"
+                "137\tcommon\tafs_syscall\n6  o32  close  sys_close\n")
+        self.assertEqual(self.ST.names(text), ["osf_syscall", "afs_syscall", "close"])

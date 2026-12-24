@@ -1,0 +1,574 @@
+{
+ "cid": "linux-kernel-config-option",
+ "model": "claude-opus-5-5",
+ "run": "fresh",
+ "gaps": [
+  {
+   "kind": "Driver subsystem families under drivers/ and sound/",
+   "why": "The listings cover only fs, net, security and mm, so the many families in drivers/ and the ALSA tree in sound/ are never enumerated.",
+   "answers": [
+    {
+     "name": "DRM",
+     "aliases": [
+      "Direct Rendering Manager"
+     ]
+    },
+    {
+     "name": "ALSA",
+     "aliases": [
+      "Advanced Linux Sound Architecture"
+     ]
+    },
+    {
+     "name": "device mapper",
+     "aliases": [
+      "dm",
+      "MD device mapper"
+     ]
+    },
+    {
+     "name": "MD RAID",
+     "aliases": [
+      "md",
+      "software RAID",
+      "multiple devices driver"
+     ]
+    },
+    {
+     "name": "NVMe",
+     "aliases": [
+      "NVM Express"
+     ]
+    },
+    {
+     "name": "virtio",
+     "aliases": []
+    },
+    {
+     "name": "IOMMU",
+     "aliases": [
+      "IOMMU support"
+     ]
+    },
+    {
+     "name": "GPIO",
+     "aliases": [
+      "GPIO support"
+     ]
+    },
+    {
+     "name": "I2C",
+     "aliases": [
+      "I2C support"
+     ]
+    },
+    {
+     "name": "framebuffer",
+     "aliases": [
+      "fbdev",
+      "frame buffer devices"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/Kconfig",
+     "why": "sources every driver family Kconfig"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/md/Kconfig",
+     "why": "MD RAID and device mapper targets"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "sound/Kconfig",
+     "why": "ALSA and OSS options"
+    }
+   ]
+  },
+  {
+   "kind": "Core kernel features in init/ and kernel/",
+   "why": "The core options defined in init/Kconfig and the kernel/ subtrees sit outside the fs/net/security/mm listings, and newer ones such as sched_ext and Rust are absent from the wiki categories.",
+   "answers": [
+    {
+     "name": "eBPF",
+     "aliases": [
+      "BPF",
+      "BPF syscall",
+      "extended BPF"
+     ]
+    },
+    {
+     "name": "BPF JIT",
+     "aliases": [
+      "eBPF JIT"
+     ]
+    },
+    {
+     "name": "io_uring",
+     "aliases": []
+    },
+    {
+     "name": "Rust support",
+     "aliases": [
+      "Rust for Linux",
+      "Rust"
+     ]
+    },
+    {
+     "name": "sched_ext",
+     "aliases": [
+      "extensible scheduler class"
+     ]
+    },
+    {
+     "name": "PSI",
+     "aliases": [
+      "pressure stall information"
+     ]
+    },
+    {
+     "name": "audit",
+     "aliases": [
+      "auditing support"
+     ]
+    },
+    {
+     "name": "kallsyms",
+     "aliases": []
+    },
+    {
+     "name": "IKCONFIG",
+     "aliases": [
+      "/proc/config.gz",
+      "kernel .config support"
+     ]
+    },
+    {
+     "name": "autogroup",
+     "aliases": [
+      "sched autogroup",
+      "automatic process group scheduling"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "init/Kconfig",
+     "why": "cgroups, namespaces, BPF, io_uring, Rust, PSI"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "kernel/bpf/Kconfig",
+     "why": "BPF options"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "kernel/Kconfig.preempt",
+     "why": "preemption models and sched_ext"
+    }
+   ]
+  },
+  {
+   "kind": "Debug, sanitizer and tracing options in lib/ and kernel/trace",
+   "why": "The sanitizers and debug options live in lib/Kconfig.* and kernel/trace/Kconfig, which none of the listed directories cover.",
+   "answers": [
+    {
+     "name": "KCSAN",
+     "aliases": [
+      "kernel concurrency sanitizer"
+     ]
+    },
+    {
+     "name": "KMSAN",
+     "aliases": [
+      "kernel memory sanitizer"
+     ]
+    },
+    {
+     "name": "kmemleak",
+     "aliases": [
+      "kernel memory leak detector"
+     ]
+    },
+    {
+     "name": "DEBUG_PAGEALLOC",
+     "aliases": [
+      "debug page allocation"
+     ]
+    },
+    {
+     "name": "magic SysRq",
+     "aliases": [
+      "SysRq",
+      "magic SysRq key"
+     ]
+    },
+    {
+     "name": "KDB",
+     "aliases": [
+      "kernel debugger"
+     ]
+    },
+    {
+     "name": "fault injection",
+     "aliases": [
+      "fault-injection framework"
+     ]
+    },
+    {
+     "name": "uprobes",
+     "aliases": []
+    },
+    {
+     "name": "hung task detector",
+     "aliases": [
+      "detect hung tasks"
+     ]
+    },
+    {
+     "name": "KUnit",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "lib/Kconfig.debug",
+     "why": "the main kernel hacking menu"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "kernel/trace/Kconfig",
+     "why": "tracers and probes"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "lib/Kconfig.kcsan",
+     "why": "the KCSAN sanitizer"
+    }
+   ]
+  },
+  {
+   "kind": "Architecture-specific CPU and security features",
+   "why": "The arch/ Kconfig files such as arch/x86/Kconfig are never listed, so CPU mitigations and hardware features go unseen.",
+   "answers": [
+    {
+     "name": "page table isolation",
+     "aliases": [
+      "PTI",
+      "KPTI",
+      "KAISER"
+     ]
+    },
+    {
+     "name": "retpoline",
+     "aliases": []
+    },
+    {
+     "name": "Intel SGX",
+     "aliases": [
+      "SGX",
+      "Software Guard Extensions"
+     ]
+    },
+    {
+     "name": "AMD SME",
+     "aliases": [
+      "SME",
+      "Secure Memory Encryption",
+      "AMD memory encryption"
+     ]
+    },
+    {
+     "name": "Intel TDX guest",
+     "aliases": [
+      "TDX"
+     ]
+    },
+    {
+     "name": "user shadow stack",
+     "aliases": [
+      "shadow stack",
+      "CET shadow stack"
+     ]
+    },
+    {
+     "name": "memory protection keys",
+     "aliases": [
+      "pkeys",
+      "MPK"
+     ]
+    },
+    {
+     "name": "UMIP",
+     "aliases": [
+      "user mode instruction prevention"
+     ]
+    },
+    {
+     "name": "x32 ABI",
+     "aliases": [
+      "x32"
+     ]
+    },
+    {
+     "name": "microcode loading",
+     "aliases": [
+      "CPU microcode loading support"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/x86/Kconfig",
+     "why": "x86 features and mitigations"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/arm64/Kconfig",
+     "why": "arm64 features"
+    }
+   ]
+  },
+  {
+   "kind": "Virtualization host and guest options",
+   "why": "The KVM, Xen, Hyper-V and VFIO options sit in virt/, arch/*/kvm and drivers/, all outside the listed directories.",
+   "answers": [
+    {
+     "name": "KVM",
+     "aliases": [
+      "Kernel-based Virtual Machine"
+     ]
+    },
+    {
+     "name": "Xen",
+     "aliases": [
+      "Xen guest support"
+     ]
+    },
+    {
+     "name": "Hyper-V",
+     "aliases": [
+      "Hyper-V guest support"
+     ]
+    },
+    {
+     "name": "VFIO",
+     "aliases": []
+    },
+    {
+     "name": "vhost",
+     "aliases": [
+      "vhost-net"
+     ]
+    },
+    {
+     "name": "paravirtualization",
+     "aliases": [
+      "paravirt",
+      "PARAVIRT"
+     ]
+    },
+    {
+     "name": "KVM guest support",
+     "aliases": [
+      "KVM_GUEST"
+     ]
+    },
+    {
+     "name": "AMD SEV",
+     "aliases": [
+      "SEV",
+      "Secure Encrypted Virtualization"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/x86/kvm/Kconfig",
+     "why": "KVM host options"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/xen/Kconfig",
+     "why": "Xen options"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/vfio/Kconfig",
+     "why": "VFIO options"
+    }
+   ]
+  },
+  {
+   "kind": "Block layer and I/O schedulers",
+   "why": "The block/ directory is not among the listings, so the I/O schedulers and block-layer features are missed.",
+   "answers": [
+    {
+     "name": "BFQ",
+     "aliases": [
+      "Budget Fair Queueing"
+     ]
+    },
+    {
+     "name": "mq-deadline",
+     "aliases": [
+      "deadline scheduler"
+     ]
+    },
+    {
+     "name": "Kyber",
+     "aliases": [
+      "Kyber I/O scheduler"
+     ]
+    },
+    {
+     "name": "zoned block devices",
+     "aliases": [
+      "BLK_DEV_ZONED",
+      "zoned storage"
+     ]
+    },
+    {
+     "name": "blk-throttle",
+     "aliases": [
+      "block IO throttling"
+     ]
+    },
+    {
+     "name": "inline encryption",
+     "aliases": [
+      "BLK_INLINE_ENCRYPTION"
+     ]
+    },
+    {
+     "name": "loop device",
+     "aliases": [
+      "loopback device",
+      "loop"
+     ]
+    },
+    {
+     "name": "blk-iocost",
+     "aliases": [
+      "iocost"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "block/Kconfig.iosched",
+     "why": "I/O schedulers"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "block/Kconfig",
+     "why": "block-layer features"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/I_O_scheduling.links.txt",
+     "path": "",
+     "why": "scheduler names"
+    }
+   ]
+  },
+  {
+   "kind": "Power management and CPU frequency",
+   "why": "The power options in kernel/power/ and the cpufreq and cpuidle drivers are outside the listed directories.",
+   "answers": [
+    {
+     "name": "suspend to RAM",
+     "aliases": [
+      "suspend",
+      "S3"
+     ]
+    },
+    {
+     "name": "runtime PM",
+     "aliases": [
+      "runtime power management"
+     ]
+    },
+    {
+     "name": "cpuidle",
+     "aliases": [
+      "CPU idle"
+     ]
+    },
+    {
+     "name": "schedutil",
+     "aliases": [
+      "schedutil governor"
+     ]
+    },
+    {
+     "name": "ondemand",
+     "aliases": [
+      "ondemand governor"
+     ]
+    },
+    {
+     "name": "intel_pstate",
+     "aliases": [
+      "Intel P-state"
+     ]
+    },
+    {
+     "name": "energy model",
+     "aliases": [
+      "energy-aware scheduling",
+      "EAS"
+     ]
+    },
+    {
+     "name": "devfreq",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "kernel/power/Kconfig",
+     "why": "PM, suspend and hibernation"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/cpufreq/Kconfig",
+     "why": "cpufreq governors"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/cpuidle/Kconfig",
+     "why": "cpuidle options"
+    }
+   ]
+  }
+ ]
+}

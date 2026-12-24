@@ -1,7 +1,11 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "AiSAQ": [
+   "aisaq",
+   2
+  ],
   "CAGRA": [
    "cagra",
    3
@@ -14,6 +18,10 @@
    "faiss",
    157
   ],
+  "FAISS IVF": [
+   "faiss ivf",
+   3
+  ],
   "FANNG": [
    "fanng",
    21
@@ -21,6 +29,10 @@
   "FLANN": [
    "flann",
    9
+  ],
+  "GANNS": [
+   "ganns",
+   5
   ],
   "HNSW": [
    "hnsw",
@@ -38,13 +50,45 @@
    "ivfpq",
    9
   ],
+  "IVFADC": [
+   "ivfadc",
+   1
+  ],
+  "Intel SVS": [
+   "scalable vector search",
+   3
+  ],
+  "JVector": [
+   "jvector",
+   4
+  ],
   "KD-tree": [
    "kd-tree",
    10
   ],
+  "LEANN": [
+   "leann",
+   11
+  ],
   "LSH": [
    "locality-sensitive hashing",
    15
+  ],
+  "LeanVec": [
+   "leanvec",
+   1
+  ],
+  "MRPT": [
+   "mrpt",
+   1
+  ],
+  "MinHash": [
+   "minhash",
+   11
+  ],
+  "NGT-PANNG": [
+   "panng",
+   1
   ],
   "NMSLIB": [
    "nmslib",
@@ -54,13 +98,33 @@
    "navigable small world",
    7
   ],
+  "PANNG": [
+   "panng",
+   1
+  ],
+  "PyNNDescent": [
+   "pynndescent",
+   3
+  ],
   "RaBitQ": [
    "rabitq",
    18
   ],
+  "Residual Quantization": [
+   "residual quantization",
+   1
+  ],
+  "SPFresh": [
+   "spfresh",
+   8
+  ],
   "ScaNN": [
    "scann",
    15
+  ],
+  "Semantic Hashing": [
+   "semantic hashing",
+   4
   ],
   "SimHash": [
    "simhash",
@@ -78,6 +142,14 @@
    "anisotropic vector quantization",
    1
   ],
+  "cuVS": [
+   "cuvs",
+   18
+  ],
+  "datasketch": [
+   "datasketch",
+   2
+  ],
   "hierarchical k-means tree": [
    "hierarchical k-means",
    2
@@ -89,6 +161,10 @@
   "locally-adaptive vector quantization": [
    "locally-adaptive vector quantization",
    1
+  ],
+  "pgvectorscale": [
+   "pgvectorscale",
+   25
   ],
   "product quantization": [
    "product quantization",

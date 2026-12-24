@@ -78,5 +78,100 @@
   "title": "Turtle_(syntax)",
   "verdict": "own",
   "about": "Turtle RDF serialization syntax"
+ },
+ "URL-encoded form data": {
+  "title": "Percent-encoding",
+  "verdict": "parent",
+  "about": "Percent-encoding of URIs, used by form data"
+ },
+ "HL7": {
+  "title": "HL7",
+  "verdict": "parent",
+  "about": "HL7 standards for health information exchange"
+ },
+ "GEDCOM": {
+  "title": "GEDCOM",
+  "verdict": "own",
+  "about": "GEDCOM genealogical data file format"
+ },
+ "Office Open XML": {
+  "title": "Office_Open_XML",
+  "verdict": "own",
+  "about": "Office Open XML document file formats"
+ },
+ "PEM": {
+  "title": "Privacy-Enhanced_Mail",
+  "verdict": "own",
+  "about": "PEM file format for cryptographic data"
+ },
+ "HAR": {
+  "title": "HAR_(file_format)",
+  "verdict": "own",
+  "about": "HAR HTTP Archive file format"
+ },
+ "Well-known text (WKT)": {
+  "title": "Well-known_text_representation_of_geometry",
+  "verdict": "own",
+  "about": "WKT text markup for vector geometry"
+ },
+ "MARC": {
+  "title": "MARC_standards",
+  "verdict": "own",
+  "about": "MARC library cataloging record standards"
+ },
+ "PGN": {
+  "title": "Portable_Game_Notation",
+  "verdict": "own",
+  "about": "PGN chess game notation format"
+ },
+ "USD": {
+  "title": "United_States_dollar",
+  "verdict": "namesake",
+  "about": "United States currency"
+ },
+ "DXF": {
+  "title": "AutoCAD_DXF",
+  "verdict": "own",
+  "about": "AutoCAD DXF drawing exchange file format"
+ },
+ "FASTA": {
+  "title": "FASTA_format",
+  "verdict": "own",
+  "about": "FASTA biological sequence text format"
+ },
+ "FASTQ": {
+  "title": "FASTQ_format",
+  "verdict": "own",
+  "about": "FASTQ sequence and quality text format"
+ },
+ "GGUF": {
+  "title": "GGUF",
+  "verdict": "own",
+  "about": "GGUF file format for LLM models"
+ },
+ "GPS Exchange Format": {
+  "title": "GPS_Exchange_Format",
+  "verdict": "own",
+  "about": "GPX XML format for GPS data"
+ },
+ "Intel HEX": {
+  "title": "Intel_HEX",
+  "verdict": "own",
+  "about": "Intel HEX firmware file format"
+ },
+ "ONNX": {
+  "title": "Open_Neural_Network_Exchange",
+  "verdict": "own",
+  "about": "ONNX open neural network exchange format"
+ },
+ "XFDF": {
+  "title": "PDF",
+  "verdict": "parent",
+  "about": "PDF document format, XFDF's parent format"
+ },
+ "BAML": {
+  "title": "Bank_of_America",
+  "verdict": "namesake",
+  "about": "American bank, Bank of America"
  }
 }

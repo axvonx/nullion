@@ -1,4 +1,13 @@
 {
+ "ARINC 653 scheduler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "ARINC 653 defines partition scheduling; Xen has an ARINC653 scheduler."
+  }
+ ],
  "Activity selection problem": [
   {
    "first_why": "Interval scheduling optimization problem; a problem, not clearly a computing scheduler",
@@ -20,6 +29,36 @@
    "why": "Affinity scheduling is a named multiprocessor scheduling policy."
   }
  ],
+ "BF": [
+  {
+   "first_why": "BF in SimSo is unclear; maybe Bertogna-Fisher or Brandenburg's; ambiguous name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Boundary Fair (BF), a published multiprocessor real-time scheduling algorithm."
+  }
+ ],
+ "BMQ": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "BMQ is a real Linux CPU scheduler (Project C, BitMap Queue)."
+  }
+ ],
+ "BORE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "BORE is a real Linux CFS/EEVDF variant scheduler."
+  }
+ ],
  "Best-fit bin packing": [
   {
    "first_why": "Bin-packing heuristic; scope names bin-packing as in Borg, but this is a generic algorithm",
@@ -39,6 +78,26 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): CapacityScheduler (Hadoop YARN CapacityScheduler is a named scheduler implementation in a real system, but it is a product/plugin name; its algorithm (capacity-based queue sharing) counts, name is borderline. Kept as a named scheduler implementation in a real runtime.)",
    "verdict": "accept",
    "when": "2026-12-22 05:52 UTC",
+   "why": "Named placement heuristic; Borg scores machines best-fit for cluster scheduling"
+  },
+  {
+   "first_why": "Bin-packing heuristic; scope names bin-packing as in Borg, but this is a generic algorithm",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-22 19:20 UTC",
+   "why": "Named placement heuristic; Borg scores machines best-fit for cluster scheduling"
+  },
+  {
+   "first_why": "Bin-packing heuristic; scope names bin-packing as in Borg, but this is a generic algorithm",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
    "why": "Named placement heuristic; Borg scores machines best-fit for cluster scheduling"
   }
  ],
@@ -62,6 +121,53 @@
    "verdict": "accept",
    "when": "2026-12-22 05:52 UTC",
    "why": "Scope explicitly lists bin-packing as in Borg under cluster scheduling"
+  },
+  {
+   "first_why": "Scope lists bin-packing as in Borg; generic name, not a distinct named algorithm",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-22 19:20 UTC",
+   "why": "Scope explicitly lists bin-packing as in Borg under cluster scheduling"
+  },
+  {
+   "first_why": "Scope lists bin-packing as in Borg; generic name, not a distinct named algorithm",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Scope explicitly lists bin-packing as in Borg under cluster scheduling"
+  }
+ ],
+ "Blind Equal Throughput": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Blind Equal Throughput is a real scheduler in the Linux ck/BFS-era community."
+  }
+ ],
+ "CC-EDF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "CC-EDF: real cycle-conserving EDF DVS real-time scheduler (Pillai and Shin)."
+  }
+ ],
+ "CacULE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "CacULE is a real Linux CPU scheduler patchset."
   }
  ],
  "CapacityScheduler": [
@@ -71,6 +177,73 @@
    "verdict": "accept",
    "when": "2026-12-22 05:52 UTC",
    "why": "Hadoop YARN CapacityScheduler is a named job scheduler implementation with a capacity algorithm."
+  },
+  {
+   "first_why": "Real Hadoop YARN scheduler policy, but may count as a product name under scope Out.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-22 19:20 UTC",
+   "why": "Hadoop YARN's pluggable capacity-queue policy: a named scheduler within a real system"
+  }
+ ],
+ "Cello": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Cello is a real disk I/O scheduling framework (Shenoy and Vin)."
+  }
+ ],
+ "Clustered EDF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Clustered EDF: real multiprocessor real-time scheduling algorithm."
+  }
+ ],
+ "Clutch scheduler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Clutch is XNU's real thread scheduler in macOS/iOS."
+  }
+ ],
+ "Conservative backfilling": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Conservative backfilling is a named backfilling variant in batch scheduling."
+  }
+ ],
+ "Continuous batching": [
+  {
+   "first_why": "LLM serving batching scheduler; computing scheduler, but a technique rather than a named algorithm.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Iteration-level request scheduling in LLM serving (Orca, vLLM); a named policy."
+  }
+ ],
+ "Core-stateless fair queueing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "CSFQ: real fair queueing algorithm (Stoica et al.)."
   }
  ],
  "Credit2": [
@@ -80,6 +253,228 @@
    "verdict": "accept",
    "when": "2026-12-22 05:52 UTC",
    "why": "Credit2 is Xen's named CPU scheduler."
+  }
+ ],
+ "DP-WRAP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "DP-WRAP: real multiprocessor real-time scheduling algorithm."
+  }
+ ],
+ "Deferrable server": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Deferrable server is a classic real-time aperiodic task server algorithm."
+  }
+ ],
+ "DualQ scheduler": [
+  {
+   "first_why": "DualQ scheduler could mean DualQ Coupled AQM or an obscure sched_dualq; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Could mean DualQ Coupled AQM or DualPI2; unclear which named scheduler is meant."
+  }
+ ],
+ "EASY backfilling": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "EASY backfilling is a named cluster batch scheduling algorithm."
+  }
+ ],
+ "EDCL": [
+  {
+   "first_why": "EDCL: Earliest Deadline until Critical Laxity, obscure; plausible but unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Earliest Deadline until Critical Laxity, a published global real-time algorithm."
+  }
+ ],
+ "EDF-US": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "EDF-US is a real global multiprocessor EDF variant (Srinivasan and Baruah)."
+  }
+ ],
+ "EDF-VD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "EDF-VD is a real mixed-criticality real-time scheduling algorithm."
+  }
+ ],
+ "EDF2": [
+  {
+   "first_why": "SimSo EDF variant; unclear whether it is a distinct named algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "EDF",
+   "outcome": "aliased to Earliest deadline first",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "SimSo's alternative implementation of EDF."
+  }
+ ],
+ "EDF_mono": [
+  {
+   "of": "earliest deadline first",
+   "outcome": "aliased to Earliest deadline first",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Uniprocessor EDF implementation name in SimSo."
+  }
+ ],
+ "EDHS": [
+  {
+   "first_why": "Obscure SimSo scheduler; the expansion and source are unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "EDHS, a published semi-partitioned EDF algorithm (Kato)."
+  }
+ ],
+ "EDZL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "EDZL, Earliest Deadline until Zero Laxity, is a real multiprocessor real-time algorithm."
+  }
+ ],
+ "EKG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "EKG, EDF with task splitting and K processors in a Group, is a real algorithm."
+  }
+ ],
+ "EPDF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "EPDF, Earliest Pseudo-Deadline First, is a real Pfair algorithm."
+  }
+ ],
+ "ER-PD2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "ER-PD2 is the early-release variant of Pfair PD2, a named algorithm."
+  }
+ ],
+ "FIOPS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "FIOPS is a real fair flash I/O scheduler from research."
+  }
+ ],
+ "FIOS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "FIOS is a real flash I/O scheduler from research (Park and Shen)."
+  }
+ ],
+ "FP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Fixed-priority scheduling is a standard real-time policy, commonly abbreviated FP."
+  }
+ ],
+ "Factoring": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Factoring is a named loop self-scheduling algorithm."
+  }
+ ],
+ "Fair Share Scheduler (Solaris)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 04:41 UTC",
+   "why": ""
+  }
+ ],
+ "FastServe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "FastServe is a real skip-join MLFQ scheduler for LLM serving."
+  }
+ ],
+ "Firmament": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Firmament is a real flow-network-based cluster scheduler."
+  }
+ ],
+ "Fixed_PEDF": [
+  {
+   "of": "P-EDF",
+   "outcome": "left: alias of 'P-EDF', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Partitioned EDF with fixed task-to-processor assignment."
+  }
+ ],
+ "FlashFQ": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "FlashFQ is a real fair-queueing flash I/O scheduler."
   }
  ],
  "ForkJoinPool": [
@@ -106,6 +501,64 @@
    "why": "Operations-research problem class, not a named computing scheduler"
   }
  ],
+ "Frame-based fair queueing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Frame-based fair queueing: real packet scheduler (Stiliadis and Varma)."
+  }
+ ],
+ "G-FL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Global Fair Lateness (G-FL) is a real global scheduler from Erickson and Anderson."
+  }
+ ],
+ "G_FL_ZL": [
+  {
+   "first_why": "G-FL with zero-laxity variant; unclear if it is a separate named algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "G-FL",
+   "outcome": "left: alias of 'G-FL', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Zero-laxity variant of global fair lateness."
+  }
+ ],
+ "Gandiva": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Gandiva is a real GPU cluster scheduler for deep learning."
+  }
+ ],
+ "Gavel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Gavel is a real heterogeneity-aware GPU cluster scheduler."
+  }
+ ],
+ "Group Ratio Round Robin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "GR3: real proportional-share CPU scheduler (Chan et al.)."
+  }
+ ],
  "Guaranteed scheduling": [
   {
    "outcome": "accepted",
@@ -115,6 +568,107 @@
    "why": "Guaranteed scheduling is a textbook fair-share policy (Tanenbaum)."
   }
  ],
+ "Guided self-scheduling": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Guided self-scheduling is a named loop scheduling algorithm."
+  }
+ ],
+ "Hadoop Fair Scheduler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Hadoop Fair Scheduler is a named real job scheduler implementation."
+  }
+ ],
+ "Help-first scheduling": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Help-first: named work-stealing spawn policy in Habanero/X10 research."
+  }
+ ],
+ "Hyper-V classic scheduler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Hyper-V's classic scheduler is a named real hypervisor scheduler."
+  }
+ ],
+ "Interactive class": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Solaris IA scheduling class, an interactive class for windowing."
+  }
+ ],
+ "LB_P_EDF": [
+  {
+   "first_why": "Load-balancing partitioned EDF; obscure, unclear if it is a distinct named algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "P-EDF",
+   "outcome": "left: alias of 'P-EDF', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Load-balanced partitioning variant of partitioned EDF."
+  }
+ ],
+ "LLREF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "LLREF is a real multiprocessor real-time scheduling algorithm."
+  }
+ ],
+ "LLREF2": [
+  {
+   "first_why": "Variant of LLREF; may be a SimSo implementation detail.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "LLREF",
+   "outcome": "left: alias of 'LLREF', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "SimSo's alternative implementation of LLREF."
+  }
+ ],
+ "LRE-TL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "LRE-TL is a real local-remaining-execution-time-based T-L plane algorithm."
+  }
+ ],
+ "LSTR": [
+  {
+   "first_why": "Obscure SimSo scheduler; the expansion is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Least Slack Time Rate first, a published multiprocessor algorithm."
+  }
+ ],
  "Loop scheduling": [
   {
    "outcome": "rejected",
@@ -122,6 +676,36 @@
    "verdict": "reject",
    "when": "2026-12-18 03:02 UTC",
    "why": "Loop scheduling is compiler/parallel loop transformation or iteration distribution, not a named scheduler"
+  }
+ ],
+ "MLLF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "MLLF, Modified Least Laxity First, is a real-time scheduling algorithm."
+  }
+ ],
+ "Maple": [
+  {
+   "first_why": "Maple I/O scheduler is obscure; unclear it exists as named.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Maple is a real Linux I/O scheduler in custom Android kernels."
+  }
+ ],
+ "Max-weight scheduling": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Max-weight scheduling is a named network scheduling algorithm."
   }
  ],
  "Maximum urgency first": [
@@ -146,6 +730,134 @@
    "why": "Job-shop tardiness heuristic; operations research, ruled out like Johnson's rule"
   }
  ],
+ "NVNLF": [
+  {
+   "first_why": "Obscure SimSo scheduler; the expansion and origin are unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "No Virtual Nodal Laxity First, a published optimal multiprocessor algorithm."
+  }
+ ],
+ "Null scheduler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Xen null scheduler is a real named scheduler."
+  }
+ ],
+ "Omega": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Omega is Google's real shared-state cluster scheduler."
+  }
+ ],
+ "P-EDF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Partitioned EDF is a standard multiprocessor real-time scheduling algorithm."
+  }
+ ],
+ "P-EDF-WF": [
+  {
+   "first_why": "Partitioned EDF with worst-fit assignment; might be an alias of P-EDF.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "P-EDF",
+   "outcome": "left: alias of 'P-EDF', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Partitioned EDF using worst-fit task assignment."
+  }
+ ],
+ "PARDA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "PARDA is a real proportional-share storage I/O scheduling algorithm."
+  }
+ ],
+ "PD2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "PD2 is a real Pfair multiprocessor real-time scheduling algorithm."
+  }
+ ],
+ "PDS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "PDS is Con Kolivas's real Linux CPU scheduler (Priority and Deadline Skiplist)."
+  }
+ ],
+ "P_EDF2": [
+  {
+   "first_why": "Variant of partitioned EDF; unclear if it is a distinct named algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "P-EDF",
+   "outcome": "left: alias of 'P-EDF', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "SimSo's alternative implementation of partitioned EDF."
+  }
+ ],
+ "Parallel depth-first scheduling": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Parallel depth-first scheduling: real multithreaded scheduler by Blelloch et al."
+  }
+ ],
+ "Parallel iterative matching": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Parallel iterative matching is a named switch packet scheduling algorithm."
+  }
+ ],
+ "Partitioned EDF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Partitioned EDF: standard multiprocessor real-time policy."
+  }
+ ],
+ "Partitioned Rate Monotonic": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Partitioned rate-monotonic scheduling is a real multiprocessor real-time algorithm."
+  }
+ ],
  "Pilot job": [
   {
    "first_why": "Pilot job is a multilevel scheduling technique in grid computing; not a named algorithm",
@@ -156,6 +868,27 @@
    "verdict": "reject",
    "when": "2026-12-18 03:02 UTC",
    "why": "Names a grid placeholder job and technique, not a scheduling policy"
+  }
+ ],
+ "Pollux": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Pollux is a real goodput-aware deep learning cluster scheduler."
+  }
+ ],
+ "PriD": [
+  {
+   "first_why": "Obscure SimSo scheduler; the expansion is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "PriD, the published priority-driven multiprocessor algorithm by Goossens et al."
   }
  ],
  "Priority inheritance": [
@@ -170,6 +903,15 @@
    "why": "Lock protocol against priority inversion, not a scheduling policy"
   }
  ],
+ "Project C": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Project C is a real Linux scheduler project (BMQ and PDS successor)."
+  }
+ ],
  "Quincy": [
   {
    "outcome": "accepted",
@@ -179,6 +921,54 @@
    "why": "Quincy is Microsoft's min-cost flow cluster scheduler from SOSP 2009."
   }
  ],
+ "ROW": [
+  {
+   "first_why": "ROW is a real Linux I/O scheduler (Read Over Write), but the name is ambiguous.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "ROW (Read Over Write) is a CodeAurora Linux block I/O scheduler."
+  }
+ ],
+ "RTDS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "RTDS is Xen's real real-time deferrable server scheduler."
+  }
+ ],
+ "RUN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "RUN is a real optimal multiprocessor real-time scheduling algorithm."
+  }
+ ],
+ "Relaxed co-scheduling": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Relaxed co-scheduling: real VMware ESX vCPU scheduling policy."
+  }
+ ],
+ "SCAN-EDF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "SCAN-EDF is a real disk scheduling algorithm combining EDF and SCAN."
+  }
+ ],
  "SCHED_BATCH": [
   {
    "outcome": "accepted",
@@ -186,6 +976,45 @@
    "verdict": "accept",
    "when": "2026-12-22 05:52 UTC",
    "why": "SCHED_BATCH is a documented Linux scheduling policy."
+  }
+ ],
+ "SEDF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "SEDF is Xen's real Simple Earliest Deadline First scheduler."
+  }
+ ],
+ "SIO": [
+  {
+   "first_why": "SIO is a real Linux I/O scheduler (Simple I/O) but obscure; check.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "SIO (Simple I/O) is a real Android-kernel I/O scheduler."
+  }
+ ],
+ "SP-PIFO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "SP-PIFO is a real approximate PIFO packet scheduler."
+  }
+ ],
+ "Sarathi-Serve": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Real LLM inference batch scheduler (OSDI 2024), chunked-prefill stall-free scheduling."
   }
  ],
  "Scheduler activations": [
@@ -200,6 +1029,42 @@
    "why": "Kernel-to-user threading mechanism, not a scheduling policy"
   }
  ],
+ "Shortest positioning time first": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Real disk scheduling policy (SPTF/SATF), named in literature."
+  }
+ ],
+ "Solaris fair share scheduler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Real Solaris scheduling class (FSS), fair-share scheduler."
+  }
+ ],
+ "Solaris fixed-priority class": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Real Solaris FX scheduling class with fixed priorities."
+  }
+ ],
+ "Solaris time-sharing class": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Real Solaris TS scheduling class, a multilevel feedback policy."
+  }
+ ],
  "Sparrow": [
   {
    "outcome": "accepted",
@@ -209,6 +1074,55 @@
    "why": "Sparrow is a named decentralized randomized cluster scheduler (Ousterhout et al.)."
   }
  ],
+ "Sporadic server": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Sporadic server: real real-time aperiodic server and POSIX SCHED_SPORADIC."
+  }
+ ],
+ "Staircase Deadline scheduler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Real Linux scheduler by Con Kolivas (SD); Staircase Deadline."
+  }
+ ],
+ "Staircase scheduler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Real Con Kolivas Linux scheduler predecessor to RSDL/SD."
+  }
+ ],
+ "Start-time fair queueing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "SFQ: real start-time fair queueing algorithm (Goyal et al.)."
+  }
+ ],
+ "Static_EDF": [
+  {
+   "first_why": "Static EDF variant; unclear if it is a distinct named algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "EDF",
+   "outcome": "aliased to Earliest deadline first",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Static variant of EDF in SimSo."
+  }
+ ],
  "Surplus Fair Scheduling": [
   {
    "outcome": "accepted",
@@ -216,6 +1130,49 @@
    "verdict": "accept",
    "when": "2026-12-22 05:52 UTC",
    "why": "Surplus Fair Scheduling is a published proportional-share multiprocessor algorithm."
+  }
+ ],
+ "TT scheduler": [
+  {
+   "first_why": "TT scheduler (Task Type) existed as Linux patch; uncertain, obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "TT (Task Type) is a real Linux CPU scheduler patch by Hamad Al Marri."
+  }
+ ],
+ "Themis": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Themis: real GPU cluster finish-time fair scheduler (NSDI 2020)."
+  }
+ ],
+ "Time-sharing class": [
+  {
+   "first_why": "Generic 'time-sharing class' is ambiguous; Solaris TS already listed separately.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "TS",
+   "outcome": "left: alias of 'TS', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Solaris time-sharing class, already listed as TS."
+  }
+ ],
+ "Tiresias": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Tiresias: real GPU cluster DL job scheduler (NSDI 2019)."
   }
  ],
  "Top-nodes algorithm": [
@@ -230,6 +1187,15 @@
    "why": "Named heuristic for scheduling task graphs onto distributed processors"
   }
  ],
+ "Total bandwidth server": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Total bandwidth server: real aperiodic task server for EDF."
+  }
+ ],
  "Transposition-driven scheduling": [
   {
    "first_why": "Parallel search load-balancing technique; real but borderline as a scheduling algorithm",
@@ -240,6 +1206,59 @@
    "verdict": "accept",
    "when": "2026-12-18 03:02 UTC",
    "why": "Named work-distribution scheduling technique for parallel search runtimes"
+  }
+ ],
+ "Trapezoid self-scheduling": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Trapezoid self-scheduling: real loop scheduling algorithm (Tzen and Ni)."
+  }
+ ],
+ "U-EDF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "U-EDF, Unfair EDF, is a real multiprocessor algorithm."
+  }
+ ],
+ "Virtual Token Counter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "VTC: fair LLM serving scheduler from the 'Fairness in Serving LLMs' paper."
+  }
+ ],
+ "WC-RUN": [
+  {
+   "first_why": "Work-conserving variant of RUN; unclear if it counts separately.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "RUN",
+   "outcome": "left: alias of 'RUN', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Work-conserving variant of RUN."
+  }
+ ],
+ "WC-U-EDF": [
+  {
+   "first_why": "Work-conserving variant of U-EDF; unclear if it counts separately.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "U-EDF",
+   "outcome": "left: alias of 'U-EDF', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Work-conserving variant of U-EDF."
   }
  ],
  "Windows NT thread scheduler": [
@@ -258,6 +1277,87 @@
    "verdict": "accept",
    "when": "2026-12-22 05:52 UTC",
    "why": "Work sharing is the named counterpart to work stealing in multiprocessor scheduling."
+  }
+ ],
+ "Work-first": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Work-first: real Cilk work-stealing policy, named alongside help-first."
+  }
+ ],
+ "Xen null scheduler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Real Xen scheduler (null) that assigns one vCPU per pCPU."
+  }
+ ],
+ "YFQ": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "YFQ: real disk fair queueing algorithm (Bruno et al.)."
+  }
+ ],
+ "Zen I/O scheduler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Real Linux I/O scheduler in Zen kernel patchset."
+  }
+ ],
+ "dmClock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "dmClock: real distributed I/O QoS scheduler used in Ceph."
+  }
+ ],
+ "iSLIP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "iSLIP: real crossbar switch scheduling algorithm."
+  }
+ ],
+ "mClock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "mClock: real VMware I/O scheduler (OSDI 2010)."
+  }
+ ],
+ "pFabric": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "pFabric: real datacenter packet scheduling design (SIGCOMM 2013)."
+  }
+ ],
+ "scx_nest": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "scx_nest: real sched_ext scheduler, based on Nest."
   }
  ],
  "scx_rustland": [

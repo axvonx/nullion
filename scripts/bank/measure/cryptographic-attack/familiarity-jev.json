@@ -534,5 +534,261 @@
  "TLBleed": {
   "score": 0.89,
   "confidence": 0.69
+ },
+ "Herivel tip": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "KyberSlash": {
+  "score": 0.3,
+  "confidence": 0.85
+ },
+ "LadderLeak": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "PortSmash": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "TPM-Fail": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "clock method": {
+  "score": 0.62,
+  "confidence": 0.68
+ },
+ "dual attack": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "fault sensitivity analysis": {
+  "score": 0.87,
+  "confidence": 0.72
+ },
+ "Grill method": {
+  "score": 1.24,
+  "confidence": 0.4
+ },
+ "Invisible salamanders": {
+  "score": 0.39,
+  "confidence": 0.79
+ },
+ "Long message second preimage attack": {
+  "score": 0.62,
+  "confidence": 0.68
+ },
+ "Partitioning oracle attack": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "Rodding": {
+  "score": 1.52,
+  "confidence": 0.26
+ },
+ "Statistical ineffective fault attack": {
+  "score": 0.25,
+  "confidence": 0.89
+ },
+ "Grover's algorithm": {
+  "score": 1.47,
+  "confidence": 0.66
+ },
+ "Shor's algorithm": {
+  "score": 2.06,
+  "confidence": 0.59
+ },
+ "ROCA": {
+  "score": 1.08,
+  "confidence": 0.72
+ },
+ "Traffic analysis": {
+  "score": 2.4,
+  "confidence": 0.62
+ },
+ "Bernstein's cache-timing attack": {
+  "score": 1.26,
+  "confidence": 0.67
+ },
+ "Nonce reuse attack": {
+  "score": 2.12,
+  "confidence": 0.66
+ },
+ "EFAIL": {
+  "score": 1.39,
+  "confidence": 0.64
+ },
+ "Frey-Rück attack": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "MOV attack": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "PTW attack": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "Pollard's p-1 algorithm": {
+  "score": 1.04,
+  "confidence": 0.76
+ },
+ "chopchop attack": {
+  "score": 1.05,
+  "confidence": 0.72
+ },
+ "correlation power analysis": {
+  "score": 0.67,
+  "confidence": 0.74
+ },
+ "crib dragging": {
+  "score": 0.87,
+  "confidence": 0.73
+ },
+ "generalized birthday attack": {
+  "score": 0.74,
+  "confidence": 0.76
+ },
+ "Herding attack": {
+  "score": 0.81,
+  "confidence": 0.76
+ },
+ "Identical-prefix collision attack": {
+  "score": 1.03,
+  "confidence": 0.69
+ },
+ "Lattice attack": {
+  "score": 1.19,
+  "confidence": 0.75
+ },
+ "Template attack": {
+  "score": 0.95,
+  "confidence": 0.74
+ },
+ "Smart's attack": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "ALPACA": {
+  "score": 0.85,
+  "confidence": 0.58
+ },
+ "BIAS": {
+  "score": 0.81,
+  "confidence": 0.6
+ },
+ "BLUFFS": {
+  "score": 0.48,
+  "confidence": 0.8
+ },
+ "Castryck-Decru attack": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "Evict+Reload": {
+  "score": 0.69,
+  "confidence": 0.64
+ },
+ "Friedman test": {
+  "score": 0.84,
+  "confidence": 0.73
+ },
+ "KNOB attack": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "Minerva": {
+  "score": 0.5,
+  "confidence": 0.74
+ },
+ "fast correlation attack": {
+  "score": 0.46,
+  "confidence": 0.79
+ },
+ "General number field sieve": {
+  "score": 1.07,
+  "confidence": 0.74
+ },
+ "glitch attack": {
+  "score": 1.51,
+  "confidence": 0.67
+ },
+ "Guess-and-determine attack": {
+  "score": 0.7,
+  "confidence": 0.73
+ },
+ "Ineffective fault attack": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "Information set decoding": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "Persistent fault analysis": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "Primal attack": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "Safe-error attack": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "Flush+Flush": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "HEIST": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "Joux's multicollision attack": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "Kelsey-Schneier second-preimage attack": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "Raccoon attack": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "SLOTH": {
+  "score": 0.76,
+  "confidence": 0.62
+ },
+ "Zombie POODLE": {
+  "score": 0.89,
+  "confidence": 0.57
+ },
+ "expandable message attack": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "forbidden attack": {
+  "score": 0.93,
+  "confidence": 0.54
+ },
+ "Zero-correlation linear cryptanalysis": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "Multicollision attack": {
+  "score": 0.82,
+  "confidence": 0.78
+ },
+ "BHT algorithm": {
+  "score": 0.27,
+  "confidence": 0.87
+ },
+ "Beullens' attack": {
+  "score": 0.21,
+  "confidence": 0.9
  }
 }

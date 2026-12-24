@@ -598,5 +598,533 @@
  "txtpbfmt": {
   "score": 0.72,
   "confidence": 0.62
+ },
+ "Ruff": {
+  "score": 1.9,
+  "confidence": 0.64
+ },
+ "HTML Tidy": {
+  "score": 2.24,
+  "confidence": 0.65
+ },
+ "jsonpp": {
+  "score": 1.58,
+  "confidence": 0.63
+ },
+ "JuliaFormatter.jl": {
+  "score": 0.92,
+  "confidence": 0.78
+ },
+ "refmt": {
+  "score": 1.49,
+  "confidence": 0.68
+ },
+ "conform.nvim": {
+  "score": 1.29,
+  "confidence": 0.75
+ },
+ "dart format": {
+  "score": 2.02,
+  "confidence": 0.68
+ },
+ "deno fmt": {
+  "score": 2.16,
+  "confidence": 0.67
+ },
+ "Terragrunt hclfmt": {
+  "score": 1.05,
+  "confidence": 0.71
+ },
+ "OpenTofu fmt": {
+  "score": 1.4,
+  "confidence": 0.65
+ },
+ "buf": {
+  "score": 1.98,
+  "confidence": 0.28
+ },
+ "isort": {
+  "score": 2.39,
+  "confidence": 0.62
+ },
+ "xmllint": {
+  "score": 1.49,
+  "confidence": 0.67
+ },
+ "BSD indent": {
+  "score": 1.66,
+  "confidence": 0.57
+ },
+ "Rome": {
+  "score": 2.22,
+  "confidence": 0.22
+ },
+ "CodeMaid": {
+  "score": 1.79,
+  "confidence": 0.7
+ },
+ "SQL Prompt": {
+  "score": 1.33,
+  "confidence": 0.68
+ },
+ "PHP_Beautifier": {
+  "score": 1.09,
+  "confidence": 0.78
+ },
+ "Unibeautify": {
+  "score": 1.1,
+  "confidence": 0.8
+ },
+ "blacken-docs": {
+  "score": 1.0,
+  "confidence": 0.76
+ },
+ "bsrefmt": {
+  "score": 1.02,
+  "confidence": 0.47
+ },
+ "CSScomb": {
+  "score": 1.4,
+  "confidence": 0.76
+ },
+ "dartfmt": {
+  "score": 1.52,
+  "confidence": 0.71
+ },
+ "dockfmt": {
+  "score": 1.82,
+  "confidence": 0.5
+ },
+ "Floskell": {
+  "score": 1.22,
+  "confidence": 0.74
+ },
+ "jsfmt": {
+  "score": 0.91,
+  "confidence": 0.57
+ },
+ "prettier-plugin-java": {
+  "score": 1.18,
+  "confidence": 0.72
+ },
+ "prettier-plugin-svelte": {
+  "score": 0.83,
+  "confidence": 0.76
+ },
+ "spring-javaformat": {
+  "score": 0.87,
+  "confidence": 0.78
+ },
+ "prettier-java": {
+  "score": 1.98,
+  "confidence": 0.46
+ },
+ "CockroachDB sqlfmt": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "HTML-CSS-JS Prettify": {
+  "score": 3.16,
+  "confidence": 0.24
+ },
+ "PowerShell-Beautifier": {
+  "score": 0.92,
+  "confidence": 0.73
+ },
+ "SourceFormatX": {
+  "score": 0.66,
+  "confidence": 0.7
+ },
+ "SublimeAStyleFormatter": {
+  "score": 0.96,
+  "confidence": 0.76
+ },
+ "UniversalIndentGUI": {
+  "score": 0.99,
+  "confidence": 0.81
+ },
+ "phpfmt": {
+  "score": 1.28,
+  "confidence": 0.74
+ },
+ "ruby-beautify": {
+  "score": 1.39,
+  "confidence": 0.66
+ },
+ "phpcbf": {
+  "score": 1.63,
+  "confidence": 0.66
+ },
+ "NArrange": {
+  "score": 1.27,
+  "confidence": 0.66
+ },
+ "beancount-black": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "blue": {
+  "score": 2.66,
+  "confidence": 0.02
+ },
+ "brunette": {
+  "score": 1.16,
+  "confidence": 0.41
+ },
+ "c3fmt": {
+  "score": 0.95,
+  "confidence": 0.52
+ },
+ "cabal-gild": {
+  "score": 0.18,
+  "confidence": 0.94
+ },
+ "cabal-prettify": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "djade": {
+  "score": 0.93,
+  "confidence": 0.5
+ },
+ "erb-formatter": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "haxe-formatter": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "hclfmt": {
+  "score": 0.95,
+  "confidence": 0.54
+ },
+ "hfmt": {
+  "score": 1.03,
+  "confidence": 0.46
+ },
+ "json5format": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "mbake": {
+  "score": 0.83,
+  "confidence": 0.57
+ },
+ "nasmfmt": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "nginx-config-formatter": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "nginxbeautifier": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "pindent": {
+  "score": 2.72,
+  "confidence": 0.08
+ },
+ "purty": {
+  "score": 1.23,
+  "confidence": 0.41
+ },
+ "pydocstringformatter": {
+  "score": 0.74,
+  "confidence": 0.78
+ },
+ "SuperHTML": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ "verusfmt": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "vhdl-style-guide": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "VBSBeautifier": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "atsfmt": {
+  "score": 0.62,
+  "confidence": 0.68
+ },
+ "black-macchiato": {
+  "score": 0.91,
+  "confidence": 0.52
+ },
+ "hongdown": {
+  "score": 1.87,
+  "confidence": 0.06
+ },
+ "iStyle": {
+  "score": 1.83,
+  "confidence": 0.48
+ },
+ "jqfmt": {
+  "score": 0.61,
+  "confidence": 0.71
+ },
+ "kdoc-formatter": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "mh_style": {
+  "score": 1.05,
+  "confidence": 0.48
+ },
+ "phpStylist": {
+  "score": 1.24,
+  "confidence": 0.71
+ },
+ "Jalopy": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "JSPPP": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "Jindent": {
+  "score": 2.0,
+  "confidence": 0.29
+ },
+ "Poor Man's T-SQL Formatter": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "qmlfmt": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "formatR": {
+  "score": 1.25,
+  "confidence": 0.76
+ },
+ "stylefmt": {
+  "score": 0.85,
+  "confidence": 0.68
+ },
+ "templ": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "Topiary": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "BCPP": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "CSSTidy": {
+  "score": 1.1,
+  "confidence": 0.82
+ },
+ "add-trailing-comma": {
+  "score": 1.15,
+  "confidence": 0.43
+ },
+ "phpCB": {
+  "score": 1.5,
+  "confidence": 0.7
+ },
+ "sqlformat": {
+  "score": 1.24,
+  "confidence": 0.76
+ },
+ "Atom Beautify": {
+  "score": 1.48,
+  "confidence": 0.7
+ },
+ "Mago": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "toml-sort": {
+  "score": 0.97,
+  "confidence": 0.78
+ },
+ "Pretty Diff": {
+  "score": 1.05,
+  "confidence": 0.77
+ },
+ "pgindent": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "@prettier/plugin-ruby": {
+  "score": 0.94,
+  "confidence": 0.72
+ },
+ "@prettier/plugin-xml": {
+  "score": 0.9,
+  "confidence": 0.71
+ },
+ "ApexSQL Refactor": {
+  "score": 0.73,
+  "confidence": 0.76
+ },
+ "GreatCode": {
+  "score": 0.23,
+  "confidence": 0.92
+ },
+ "Instant SQL Formatter": {
+  "score": 0.99,
+  "confidence": 0.78
+ },
+ "Polystyle": {
+  "score": 1.24,
+  "confidence": 0.56
+ },
+ "Smart Indenter": {
+  "score": 1.3,
+  "confidence": 0.66
+ },
+ "XAML Styler": {
+  "score": 1.0,
+  "confidence": 0.84
+ },
+ "esformatter": {
+  "score": 2.45,
+  "confidence": 0.17
+ },
+ "formatter-maven-plugin": {
+  "score": 1.49,
+  "confidence": 0.62
+ },
+ "prettier-plugin-toml": {
+  "score": 0.86,
+  "confidence": 0.72
+ },
+ "pxp": {
+  "score": 0.74,
+  "confidence": 0.65
+ },
+ "Jacobe": {
+  "score": 1.07,
+  "confidence": 0.46
+ },
+ "JsFormat": {
+  "score": 0.97,
+  "confidence": 0.51
+ },
+ "JxBeauty": {
+  "score": 0.75,
+  "confidence": 0.65
+ },
+ "VHDLFormatter": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "verilog-format": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "Tornado Async Transformer": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "terraform fmt": {
+  "score": 2.4,
+  "confidence": 0.6
+ },
+ "pug-beautify": {
+  "score": 0.82,
+  "confidence": 0.77
+ },
+ "format-all": {
+  "score": 1.11,
+  "confidence": 0.76
+ },
+ "gci": {
+  "score": 1.03,
+  "confidence": 0.46
+ },
+ "goimports-reviser": {
+  "score": 1.05,
+  "confidence": 0.78
+ },
+ "reorder-python-imports": {
+  "score": 1.2,
+  "confidence": 0.78
+ },
+ "usort": {
+  "score": 0.63,
+  "confidence": 0.71
+ },
+ "md-padding": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "shed": {
+  "score": 1.55,
+  "confidence": 0.24
+ },
+ "cb": {
+  "score": 1.85,
+  "confidence": 0.34
+ },
+ "ABAP Pretty Printer": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "ABAP cleaner": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "DelForEx": {
+  "score": 0.42,
+  "confidence": 0.81
+ },
+ "GNATformat": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "GRINDEF": {
+  "score": 2.52,
+  "confidence": 0.05
+ },
+ "JEDI Code Format": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "MBeautifier": {
+  "score": 1.98,
+  "confidence": 0.41
+ },
+ "NEATER2": {
+  "score": 0.72,
+  "confidence": 0.66
+ },
+ "PythonTidy": {
+  "score": 0.76,
+  "confidence": 0.64
+ },
+ "SPAG": {
+  "score": 1.5,
+  "confidence": 0.47
+ },
+ "SQLinForm": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "phptidy": {
+  "score": 1.62,
+  "confidence": 0.66
+ },
+ "prettier-plugin-apex": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ "prettier-plugin-sh": {
+  "score": 0.64,
+  "confidence": 0.68
  }
 }

@@ -68,3 +68,17 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Pivoted Log | colour.models.log_decoding_PivotedLog (suggested: heisenbug) — Log curve decoding function, not a color space.
 - Blackmagic Film Generation 5 OETF | colour.models.oetf_BlackmagicFilmGeneration5 (suggested: heisenbug) — A transfer function (OETF), not a color space itself.
 - Component video (suggested: leak) — Analog video signal format; its color encoding is YPbPr.
+
+## 2026-12-22
+
+- Iab | colour.models.XYZ_to_Iab (suggested: heisenbug) — Generic colour-library conversion function for IPT-like spaces, not a named space.
+- CSS color (suggested: leak) — CSS color is a specification, not a single color space.
+- G–M (suggested: heisenbug) — Fragment of a table heading, not a color space.
+- ICC profile | ICC profiles (suggested: leak) — File format describing color mappings, not itself a color space.
+- Quattron (suggested: heisenbug) — Sharp TV display technology, not a color space.
+- Web colors (suggested: npe) — Set of named colors defined in sRGB, not a color space.
+- X11 (suggested: race) — Ambiguous with the window system; color names are a list, not a space.
+
+## 2026-12-23, taken out of play by accepted-audit.py
+
+- Cubehelix — Cubehelix is a colormap/colour scheme, not a color space

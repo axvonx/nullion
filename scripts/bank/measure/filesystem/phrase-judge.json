@@ -28,5 +28,20 @@
   "title": "winfs",
   "verdict": "own",
   "about": "Microsoft's canceled database-like filesystem for Windows"
+ },
+ "cgroup2": {
+  "title": "cgroups v2",
+  "verdict": "own",
+  "about": "Linux cgroups version 2 resource control"
+ },
+ "UCSD p-System filesystem": {
+  "title": "ucsd p-system",
+  "verdict": "parent",
+  "about": "UCSD Pascal p-System operating system"
+ },
+ "binfmt_misc": {
+  "title": "binfmt_misc",
+  "verdict": "own",
+  "about": "Linux kernel binfmt_misc binary format handler"
  }
 }

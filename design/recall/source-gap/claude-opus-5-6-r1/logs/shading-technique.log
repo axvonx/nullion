@@ -1,0 +1,18 @@
+--- opus call, 43s, exit 0, prompt 8784 chars, stdout 10396 chars
+l", "ref": "https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/hair_principled.html", "path": "", "why": "describes hair scattering models"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Subsurface_scattering", "path": "", "why": "covers diffusion-based methods"}]},
+{"kind": "Stylised and artist-driven shading tricks", "why": "Non-photorealistic methods fall outside the harvested categories, and artist tricks are documented in engine wikis and material libraries.", "answers": [
+{"name": "Gooch shading", "aliases": ["cool-to-warm shading", "Gooch"]},
+{"name": "half Lambert", "aliases": ["half-Lambert", "wrapped diffuse", "wrap lighting"]},
+{"name": "matcap", "aliases": ["material capture", "lit sphere", "MatCap shading"]},
+{"name": "rim lighting", "aliases": ["rim shading", "Fresnel rim"]},
+{"name": "tonal art maps", "aliases": ["TAM", "real-time hatching"]},
+{"name": "hatching", "aliases": ["cross-hatching", "cross-hatch shading"]},
+{"name": "X-Toon", "aliases": ["X-Toon shading"]},
+{"name": "ramp shading", "aliases": ["gradient ramp shading", "toon ramp"]}],
+"sources": [
+{"kind": "wiki", "ref": "Category:Non-photorealistic rendering", "path": "", "why": "stylised rendering articles"},
+{"kind": "github", "ref": "mrdoob/three.js", "path": "src/materials", "why": "one file per material shading model, with matcap and toon"},
+{"kind": "url", "ref": "https://developer.valvesoftware.com/wiki/Half_Lambert", "path": "", "why": "documents half Lambert"}]}
+]}
+stderr: usage: 6283 in, 5876 out

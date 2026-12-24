@@ -107,3 +107,6 @@ id: bluetooth-profile · domain: hardware-security-history · status: approved
 ## Bit Flip
 - ICP | Intercom Profile
   note: The Intercom Profile, from Bluetooth's original 'three-in-one phone' vision, let two phones talk directly as walkie-talkies without any cellular network, and was later withdrawn.
+
+## Inbox
+- Binary Sensor Profile (suggested: race)

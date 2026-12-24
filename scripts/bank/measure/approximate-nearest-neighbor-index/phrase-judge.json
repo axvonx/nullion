@@ -13,5 +13,15 @@
   "title": "fanng",
   "verdict": "namesake",
   "about": "FANNG is the tech stock group (Facebook, Amazon, Netflix, Google)"
+ },
+ "cuVS": {
+  "title": "cuvs",
+  "verdict": "own",
+  "about": "NVIDIA RAPIDS GPU vector search library"
+ },
+ "pgvectorscale": {
+  "title": "pgvectorscale",
+  "verdict": "own",
+  "about": "Timescale's pgvector extension for scalable vector search"
  }
 }

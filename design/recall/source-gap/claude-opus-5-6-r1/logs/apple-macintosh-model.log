@@ -1,0 +1,20 @@
+--- opus call, 40s, exit 0, prompt 10026 chars, stdout 9210 chars
+ine separates the editions"},
+{"kind": "github", "ref": "torvalds/linux", "path": "arch/powerpc/platforms/powermac/feature.c", "why": "names G3 and G4 desktop boards"}
+]},
+{"kind": "Mid-1990s PowerPC portables and all-in-ones", "why": "These sit between MAME's well-covered 68k Macs and the later machines kernel trees support, so few are listed individually.", "answers": [
+{"name": "PowerBook 1400", "aliases": ["PowerBook 1400cs", "PowerBook 1400c", "Macintosh PowerBook 1400"]},
+{"name": "PowerBook 2400c", "aliases": ["PowerBook 2400", "Macintosh PowerBook 2400c"]},
+{"name": "PowerBook 3400c", "aliases": ["PowerBook 3400", "Macintosh PowerBook 3400c"]},
+{"name": "PowerBook 5300", "aliases": ["PowerBook 5300cs", "PowerBook 5300ce", "Macintosh PowerBook 5300"]},
+{"name": "PowerBook Duo 2300c", "aliases": ["Duo 2300c", "PowerBook Duo 2300"]},
+{"name": "Power Macintosh 5260", "aliases": ["Power Mac 5260"]},
+{"name": "Power Macintosh 5500", "aliases": ["Power Mac 5500"]},
+{"name": "Twentieth Anniversary Macintosh", "aliases": ["20th Anniversary Macintosh", "TAM", "20th Anniversary Mac"]}
+], "sources": [
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/List_of_Mac_models", "path": "", "why": "timeline covers 1995-1998 models"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/PowerBook", "path": "", "why": "lists PowerBook models by generation"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Power_Macintosh", "path": "", "why": "lists Power Macintosh models"}
+]}
+]}
+stderr: usage: 7257 in, 5525 out

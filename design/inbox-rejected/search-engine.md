@@ -28,3 +28,14 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - AppleSearch (suggested: heisenbug) — Desktop/server file search for AppleShare, out of scope.
 - Deepfish | Microsoft Live Labs Deepfish (suggested: heisenbug) — Mobile web browser experiment, not a search engine.
 - Scout (suggested: heisenbug) — Travel fare booking search, not a web index.
+
+## 2026-12-23
+
+- Daum and Naver (suggested: race) — Two engines in one phrase.
+- DuckDuckGo and Bing (suggested: off-by-one) — Two engines in one phrase.
+- Finc (suggested: race) — Library consortium, not a search engine
+- Flandrica (suggested: race) — Search inside one digital heritage library site
+
+## 2026-12-23, taken out of play by accepted-audit.py
+
+- Thunderstone — Thunderstone sells enterprise site-search software (Texis, Webinator), not a public engine

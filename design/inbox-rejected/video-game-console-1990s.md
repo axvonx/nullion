@@ -45,3 +45,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - PC-50x family (suggested: heisenbug) — Pong console family from 1977; outside the decade.
 - TeraDrive (suggested: race) — IBM PC-compatible home computer with built-in Mega Drive, not standalone console.
 - Turnir (suggested: heisenbug) — Soviet Pong console from 1978; outside the decade.
+
+## 2026-12-22
+
+- Golden China (suggested: heisenbug) — Taiwanese Famiclone maker or brand with many models, not one console
+- Konami Picno (suggested: race) — Konami's educational console released in Japan in 2000, outside the decade
+- Subor (suggested: leak) — Chinese company or brand, not a single named console

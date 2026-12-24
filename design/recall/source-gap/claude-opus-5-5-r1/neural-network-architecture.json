@@ -1,0 +1,524 @@
+{
+ "cid": "neural-network-architecture",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Transformer language-model architectures",
+   "why": "torchvision and keras applications list only vision backbones, and the wiki categories hold few of the many NLP transformer variants that only have a paper and a codebase module.",
+   "answers": [
+    {
+     "name": "BERT",
+     "aliases": [
+      "Bidirectional Encoder Representations from Transformers"
+     ]
+    },
+    {
+     "name": "Transformer-XL",
+     "aliases": [
+      "TransformerXL"
+     ]
+    },
+    {
+     "name": "XLNet",
+     "aliases": []
+    },
+    {
+     "name": "ALBERT",
+     "aliases": []
+    },
+    {
+     "name": "ELECTRA",
+     "aliases": []
+    },
+    {
+     "name": "Longformer",
+     "aliases": []
+    },
+    {
+     "name": "Reformer",
+     "aliases": []
+    },
+    {
+     "name": "BigBird",
+     "aliases": [
+      "Big Bird"
+     ]
+    },
+    {
+     "name": "Performer",
+     "aliases": []
+    },
+    {
+     "name": "DeBERTa",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "huggingface/transformers",
+     "path": "src/transformers/models",
+     "why": "one directory per architecture"
+    }
+   ]
+  },
+  {
+   "kind": "Object detection and segmentation networks",
+   "why": "The torchvision listing takes only files directly in torchvision/models, so it skips the detection, segmentation and video subpackages, and keras applications has no detectors.",
+   "answers": [
+    {
+     "name": "Faster R-CNN",
+     "aliases": [
+      "FasterRCNN"
+     ]
+    },
+    {
+     "name": "Mask R-CNN",
+     "aliases": [
+      "MaskRCNN"
+     ]
+    },
+    {
+     "name": "R-CNN",
+     "aliases": [
+      "RCNN"
+     ]
+    },
+    {
+     "name": "RetinaNet",
+     "aliases": []
+    },
+    {
+     "name": "SSD",
+     "aliases": [
+      "Single Shot MultiBox Detector"
+     ]
+    },
+    {
+     "name": "YOLO",
+     "aliases": [
+      "You Only Look Once"
+     ]
+    },
+    {
+     "name": "FCOS",
+     "aliases": []
+    },
+    {
+     "name": "DeepLab",
+     "aliases": [
+      "DeepLabV3"
+     ]
+    },
+    {
+     "name": "Fully convolutional network",
+     "aliases": [
+      "FCN"
+     ]
+    },
+    {
+     "name": "DETR",
+     "aliases": [
+      "Detection Transformer"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "pytorch/vision",
+     "path": "torchvision/models/detection",
+     "why": "detector modules"
+    },
+    {
+     "kind": "github",
+     "ref": "pytorch/vision",
+     "path": "torchvision/models/segmentation",
+     "why": "segmentation modules"
+    },
+    {
+     "kind": "github",
+     "ref": "open-mmlab/mmdetection",
+     "path": "configs",
+     "why": "one directory per detector"
+    }
+   ]
+  },
+  {
+   "kind": "GAN variants",
+   "why": "The vision model zoos hold no generators, and the wiki categories rarely give separate pages to named GAN variants.",
+   "answers": [
+    {
+     "name": "DCGAN",
+     "aliases": [
+      "Deep convolutional GAN"
+     ]
+    },
+    {
+     "name": "Wasserstein GAN",
+     "aliases": [
+      "WGAN"
+     ]
+    },
+    {
+     "name": "CycleGAN",
+     "aliases": []
+    },
+    {
+     "name": "Pix2pix",
+     "aliases": []
+    },
+    {
+     "name": "StyleGAN",
+     "aliases": []
+    },
+    {
+     "name": "Conditional GAN",
+     "aliases": [
+      "cGAN"
+     ]
+    },
+    {
+     "name": "BEGAN",
+     "aliases": []
+    },
+    {
+     "name": "BigGAN",
+     "aliases": []
+    },
+    {
+     "name": "InfoGAN",
+     "aliases": []
+    },
+    {
+     "name": "StarGAN",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "eriklindernoren/PyTorch-GAN",
+     "path": "implementations",
+     "why": "one directory per GAN variant"
+    }
+   ]
+  },
+  {
+   "kind": "Graph neural network layers and models",
+   "why": "Graph networks have no place in image model zoos, and their named designs live in GNN library code rather than in wiki categories.",
+   "answers": [
+    {
+     "name": "Graph convolutional network",
+     "aliases": [
+      "GCN"
+     ]
+    },
+    {
+     "name": "GraphSAGE",
+     "aliases": []
+    },
+    {
+     "name": "Graph attention network",
+     "aliases": [
+      "GAT"
+     ]
+    },
+    {
+     "name": "Graph isomorphism network",
+     "aliases": [
+      "GIN"
+     ]
+    },
+    {
+     "name": "ChebNet",
+     "aliases": [
+      "ChebConv"
+     ]
+    },
+    {
+     "name": "Message passing neural network",
+     "aliases": [
+      "MPNN"
+     ]
+    },
+    {
+     "name": "Gated graph neural network",
+     "aliases": [
+      "GGNN",
+      "GatedGraphConv"
+     ]
+    },
+    {
+     "name": "Graph U-Net",
+     "aliases": [
+      "Graph U-Nets"
+     ]
+    },
+    {
+     "name": "SchNet",
+     "aliases": []
+    },
+    {
+     "name": "DimeNet",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "pyg-team/pytorch_geometric",
+     "path": "torch_geometric/nn/conv",
+     "why": "one file per GNN layer"
+    },
+    {
+     "kind": "github",
+     "ref": "pyg-team/pytorch_geometric",
+     "path": "torch_geometric/nn/models",
+     "why": "named GNN models"
+    }
+   ]
+  },
+  {
+   "kind": "Recent state-space and linear-recurrence sequence models",
+   "why": "These are from 2021 or later and are mostly not vision models, so the vision zoos and slow-moving wiki categories miss them.",
+   "answers": [
+    {
+     "name": "S4",
+     "aliases": [
+      "Structured State Space sequence model"
+     ]
+    },
+    {
+     "name": "Mamba",
+     "aliases": []
+    },
+    {
+     "name": "Mamba-2",
+     "aliases": [
+      "Mamba2"
+     ]
+    },
+    {
+     "name": "RWKV",
+     "aliases": []
+    },
+    {
+     "name": "RetNet",
+     "aliases": [
+      "Retentive Network"
+     ]
+    },
+    {
+     "name": "Hyena",
+     "aliases": [
+      "HyenaDNA"
+     ]
+    },
+    {
+     "name": "xLSTM",
+     "aliases": []
+    },
+    {
+     "name": "Griffin",
+     "aliases": [
+      "RecurrentGemma"
+     ]
+    },
+    {
+     "name": "Jamba",
+     "aliases": []
+    },
+    {
+     "name": "H3",
+     "aliases": [
+      "Hungry Hungry Hippos"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "huggingface/transformers",
+     "path": "src/transformers/models",
+     "why": "has mamba, mamba2, rwkv, jamba, recurrent_gemma dirs"
+    },
+    {
+     "kind": "github",
+     "ref": "state-spaces/mamba",
+     "path": "mamba_ssm/modules",
+     "why": "Mamba module files"
+    }
+   ]
+  },
+  {
+   "kind": "Speech and audio architectures",
+   "why": "The sources cover only image classification and general wiki categories, so encoders and vocoders built for speech fall outside them.",
+   "answers": [
+    {
+     "name": "WaveNet",
+     "aliases": []
+    },
+    {
+     "name": "Conformer",
+     "aliases": []
+    },
+    {
+     "name": "Branchformer",
+     "aliases": []
+    },
+    {
+     "name": "E-Branchformer",
+     "aliases": []
+    },
+    {
+     "name": "Tacotron",
+     "aliases": [
+      "Tacotron 2"
+     ]
+    },
+    {
+     "name": "WaveRNN",
+     "aliases": []
+    },
+    {
+     "name": "QuartzNet",
+     "aliases": []
+    },
+    {
+     "name": "Jasper",
+     "aliases": []
+    },
+    {
+     "name": "ContextNet",
+     "aliases": []
+    },
+    {
+     "name": "Squeezeformer",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "espnet/espnet",
+     "path": "espnet2/asr/encoder",
+     "why": "one file per ASR encoder"
+    },
+    {
+     "kind": "github",
+     "ref": "huggingface/transformers",
+     "path": "src/transformers/models",
+     "why": "speech model dirs"
+    }
+   ]
+  },
+  {
+   "kind": "Normalizing flow models",
+   "why": "Flows are a niche generative family that no model zoo lists and that has no dedicated wiki category of its own.",
+   "answers": [
+    {
+     "name": "Normalizing flow",
+     "aliases": [
+      "Flow-based generative model"
+     ]
+    },
+    {
+     "name": "NICE",
+     "aliases": [
+      "Non-linear Independent Components Estimation"
+     ]
+    },
+    {
+     "name": "RealNVP",
+     "aliases": [
+      "Real NVP"
+     ]
+    },
+    {
+     "name": "Glow",
+     "aliases": []
+    },
+    {
+     "name": "Masked autoregressive flow",
+     "aliases": [
+      "MAF"
+     ]
+    },
+    {
+     "name": "Inverse autoregressive flow",
+     "aliases": [
+      "IAF"
+     ]
+    },
+    {
+     "name": "Neural ODE",
+     "aliases": [
+      "Neural ordinary differential equation"
+     ]
+    },
+    {
+     "name": "FFJORD",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Flow-based_generative_model",
+     "path": "",
+     "why": "lists the named flow designs"
+    }
+   ]
+  },
+  {
+   "kind": "Point-cloud and 3D networks",
+   "why": "The 2D image zoos and broad wiki categories do not reach the 3D and point-set designs.",
+   "answers": [
+    {
+     "name": "PointNet",
+     "aliases": []
+    },
+    {
+     "name": "PointNet++",
+     "aliases": [
+      "PointNet2"
+     ]
+    },
+    {
+     "name": "DGCNN",
+     "aliases": [
+      "Dynamic Graph CNN"
+     ]
+    },
+    {
+     "name": "VoxNet",
+     "aliases": []
+    },
+    {
+     "name": "PointCNN",
+     "aliases": []
+    },
+    {
+     "name": "Neural radiance field",
+     "aliases": [
+      "NeRF"
+     ]
+    },
+    {
+     "name": "Point Transformer",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "pyg-team/pytorch_geometric",
+     "path": "examples",
+     "why": "pointnet2, dgcnn and point transformer examples"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,509 @@
+{
+ "cid": "programming-language",
+ "model": "claude-opus-5-5",
+ "run": "fresh",
+ "gaps": [
+  {
+   "kind": "functional and dependently typed languages",
+   "why": "No functional-languages category was harvested, so pure, lazy and proof-oriented languages show up only when they also have an OOP, scripting or systems tag.",
+   "answers": [
+    {
+     "name": "Miranda",
+     "aliases": []
+    },
+    {
+     "name": "Clean",
+     "aliases": [
+      "Concurrent Clean"
+     ]
+    },
+    {
+     "name": "Hope",
+     "aliases": []
+    },
+    {
+     "name": "SASL",
+     "aliases": []
+    },
+    {
+     "name": "Agda",
+     "aliases": []
+    },
+    {
+     "name": "Idris",
+     "aliases": [
+      "Idris 2"
+     ]
+    },
+    {
+     "name": "Lean",
+     "aliases": [
+      "Lean 4"
+     ]
+    },
+    {
+     "name": "Coq",
+     "aliases": [
+      "Rocq"
+     ]
+    },
+    {
+     "name": "Elm",
+     "aliases": []
+    },
+    {
+     "name": "PureScript",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Functional languages",
+     "path": "",
+     "why": "enumerates functional languages"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Dependently typed languages",
+     "path": "",
+     "why": "proof and dependently typed languages"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "broad language database"
+    }
+   ]
+  },
+  {
+   "kind": "game and modding scripting languages",
+   "why": "Engine- and game-specific languages are documented by vendors and modding communities, not in Wikipedia's general language categories.",
+   "answers": [
+    {
+     "name": "GameMaker Language",
+     "aliases": [
+      "GML"
+     ]
+    },
+    {
+     "name": "UnrealScript",
+     "aliases": []
+    },
+    {
+     "name": "QuakeC",
+     "aliases": []
+    },
+    {
+     "name": "Linden Scripting Language",
+     "aliases": [
+      "LSL"
+     ]
+    },
+    {
+     "name": "Papyrus",
+     "aliases": []
+    },
+    {
+     "name": "SourcePawn",
+     "aliases": []
+    },
+    {
+     "name": "Pawn",
+     "aliases": [
+      "Small"
+     ]
+    },
+    {
+     "name": "AngelScript",
+     "aliases": []
+    },
+    {
+     "name": "Squirrel",
+     "aliases": []
+    },
+    {
+     "name": "GDScript",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/linguist-languages.yml",
+     "path": "",
+     "why": "GitHub's language list includes game scripting languages"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "lists niche engine languages"
+    }
+   ]
+  },
+  {
+   "kind": "recent languages (2019 onward)",
+   "why": "New languages often have no Wikipedia article yet, or are not yet sorted into the paradigm categories that were harvested.",
+   "answers": [
+    {
+     "name": "Mojo",
+     "aliases": []
+    },
+    {
+     "name": "Gleam",
+     "aliases": []
+    },
+    {
+     "name": "Odin",
+     "aliases": []
+    },
+    {
+     "name": "Jai",
+     "aliases": []
+    },
+    {
+     "name": "Carbon",
+     "aliases": [
+      "Carbon Language"
+     ]
+    },
+    {
+     "name": "Vale",
+     "aliases": []
+    },
+    {
+     "name": "Hare",
+     "aliases": []
+    },
+    {
+     "name": "C3",
+     "aliases": []
+    },
+    {
+     "name": "Roc",
+     "aliases": []
+    },
+    {
+     "name": "Bend",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "tracks new languages by year"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/linguist-languages.yml",
+     "path": "",
+     "why": "adds languages once they are used on GitHub"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Programming languages created in 2020",
+     "path": "",
+     "why": "year category for recent languages"
+    }
+   ]
+  },
+  {
+   "kind": "shading languages",
+   "why": "GPU shader languages sit under graphics categories, not under the systems, scripting or OOP categories that were harvested.",
+   "answers": [
+    {
+     "name": "GLSL",
+     "aliases": [
+      "OpenGL Shading Language"
+     ]
+    },
+    {
+     "name": "HLSL",
+     "aliases": [
+      "High-Level Shader Language"
+     ]
+    },
+    {
+     "name": "WGSL",
+     "aliases": [
+      "WebGPU Shading Language"
+     ]
+    },
+    {
+     "name": "Metal Shading Language",
+     "aliases": [
+      "MSL"
+     ]
+    },
+    {
+     "name": "Cg",
+     "aliases": [
+      "C for Graphics"
+     ]
+    },
+    {
+     "name": "Open Shading Language",
+     "aliases": [
+      "OSL"
+     ]
+    },
+    {
+     "name": "RenderMan Shading Language",
+     "aliases": [
+      "RSL"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Shading languages",
+     "path": "",
+     "why": "enumerates shader languages"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/linguist-languages.yml",
+     "path": "",
+     "why": "has GLSL, HLSL, WGSL and others"
+    }
+   ]
+  },
+  {
+   "kind": "non-English-based languages",
+   "why": "Languages with keywords in Chinese, Russian, Arabic, French and other languages are rarely listed in English-centric paradigm categories.",
+   "answers": [
+    {
+     "name": "Wenyan",
+     "aliases": [
+      "wenyan-lang"
+     ]
+    },
+    {
+     "name": "Rapira",
+     "aliases": []
+    },
+    {
+     "name": "Qalb",
+     "aliases": []
+    },
+    {
+     "name": "Linotte",
+     "aliases": []
+    },
+    {
+     "name": "1C:Enterprise",
+     "aliases": [
+      "1C"
+     ]
+    },
+    {
+     "name": "Easy Programming Language",
+     "aliases": [
+      "EPL",
+      "Yi Yuyan"
+     ]
+    },
+    {
+     "name": "Fjölnir",
+     "aliases": [
+      "Fjolnir"
+     ]
+    },
+    {
+     "name": "Lexico",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Non-English-based programming languages",
+     "path": "",
+     "why": "direct enumeration"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Non-English-based_programming_languages",
+     "path": "",
+     "why": "list article with a table"
+    }
+   ]
+  },
+  {
+   "kind": "educational and visual languages",
+   "why": "Block-based, teaching and dataflow languages live in the educational and visual categories, which were not harvested.",
+   "answers": [
+    {
+     "name": "Snap!",
+     "aliases": [
+      "Snap",
+      "BYOB"
+     ]
+    },
+    {
+     "name": "Hedy",
+     "aliases": []
+    },
+    {
+     "name": "Alice",
+     "aliases": []
+    },
+    {
+     "name": "Kodu",
+     "aliases": [
+      "Kodu Game Lab"
+     ]
+    },
+    {
+     "name": "Karel",
+     "aliases": [
+      "Karel the Robot"
+     ]
+    },
+    {
+     "name": "LabVIEW",
+     "aliases": [
+      "G"
+     ]
+    },
+    {
+     "name": "Pure Data",
+     "aliases": [
+      "Pd"
+     ]
+    },
+    {
+     "name": "Max",
+     "aliases": [
+      "Max/MSP"
+     ]
+    },
+    {
+     "name": "Scratch",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Educational programming languages",
+     "path": "",
+     "why": "teaching languages"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Visual programming languages",
+     "path": "",
+     "why": "block and dataflow languages"
+    }
+   ]
+  },
+  {
+   "kind": "smart contract languages",
+   "why": "Blockchain contract languages come from a recent domain-specific niche that is outside the harvested paradigm categories.",
+   "answers": [
+    {
+     "name": "Solidity",
+     "aliases": []
+    },
+    {
+     "name": "Vyper",
+     "aliases": []
+    },
+    {
+     "name": "Move",
+     "aliases": []
+    },
+    {
+     "name": "Cairo",
+     "aliases": []
+    },
+    {
+     "name": "Clarity",
+     "aliases": []
+    },
+    {
+     "name": "Michelson",
+     "aliases": []
+    },
+    {
+     "name": "Scilla",
+     "aliases": []
+    },
+    {
+     "name": "LIGO",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/linguist-languages.yml",
+     "path": "",
+     "why": "has Solidity, Vyper, Move, Cairo and others"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "includes blockchain languages"
+    }
+   ]
+  },
+  {
+   "kind": "quantum programming languages",
+   "why": "Quantum languages are grouped under quantum computing pages, not under the general language categories that were harvested.",
+   "answers": [
+    {
+     "name": "Q#",
+     "aliases": [
+      "Q Sharp"
+     ]
+    },
+    {
+     "name": "Quipper",
+     "aliases": []
+    },
+    {
+     "name": "Silq",
+     "aliases": []
+    },
+    {
+     "name": "QCL",
+     "aliases": [
+      "Quantum Computation Language"
+     ]
+    },
+    {
+     "name": "Quil",
+     "aliases": []
+    },
+    {
+     "name": "OpenQASM",
+     "aliases": [
+      "QASM"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Quantum_programming",
+     "path": "",
+     "why": "lists quantum languages"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/linguist-languages.yml",
+     "path": "",
+     "why": "has Q# and OpenQASM"
+    }
+   ]
+  }
+ ]
+}

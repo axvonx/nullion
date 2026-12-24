@@ -1,0 +1,629 @@
+{
+ "cid": "column-encoding-scheme",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Integer codecs from search-engine and SIMD research",
+   "why": "The sources are three database codebases that ship only a few integer codecs, while this family lives in information-retrieval papers and standalone libraries.",
+   "answers": [
+    {
+     "name": "Simple-9",
+     "aliases": [
+      "Simple9",
+      "S9"
+     ]
+    },
+    {
+     "name": "Simple-16",
+     "aliases": [
+      "Simple16",
+      "S16"
+     ]
+    },
+    {
+     "name": "SIMD-BP128",
+     "aliases": [
+      "BP128",
+      "SIMDBP128",
+      "S4-BP128"
+     ]
+    },
+    {
+     "name": "FastPFOR",
+     "aliases": [
+      "SIMD-FastPFOR",
+      "FastPFOR128",
+      "SIMDFastPFor"
+     ]
+    },
+    {
+     "name": "OptPFOR",
+     "aliases": [
+      "OptPFD",
+      "OptPForDelta"
+     ]
+    },
+    {
+     "name": "NewPFOR",
+     "aliases": [
+      "NewPFD",
+      "NewPForDelta"
+     ]
+    },
+    {
+     "name": "SimplePFOR",
+     "aliases": [
+      "SIMD-SimplePFOR",
+      "SimplePFor"
+     ]
+    },
+    {
+     "name": "Varint-G8IU",
+     "aliases": [
+      "VarintG8IU",
+      "G8IU"
+     ]
+    },
+    {
+     "name": "VSEncoding",
+     "aliases": [
+      "Vector of Splits Encoding",
+      "VSE"
+     ]
+    },
+    {
+     "name": "QMX",
+     "aliases": [
+      "Quantities Multipliers and eXtractor"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "lemire/FastPFor",
+     "path": "README.md",
+     "why": "lists the implemented integer codecs"
+    },
+    {
+     "kind": "github",
+     "ref": "powturbo/TurboPFor-Integer-Compression",
+     "path": "README.md",
+     "why": "benchmarks many integer codecs by name"
+    },
+    {
+     "kind": "github",
+     "ref": "pisa-engine/pisa",
+     "path": "include/pisa/codec",
+     "why": "one header per posting-list codec"
+    }
+   ]
+  },
+  {
+   "kind": "Commercial cloud and MPP warehouse encodings",
+   "why": "Redshift and Vertica are closed source, so their encodings appear only in vendor manuals, not in the open-source trees harvested.",
+   "answers": [
+    {
+     "name": "AZ64",
+     "aliases": [
+      "AZ64 encoding",
+      "Amazon AZ64"
+     ]
+    },
+    {
+     "name": "Mostly encoding",
+     "aliases": [
+      "MOSTLY8",
+      "MOSTLY16",
+      "MOSTLY32",
+      "mostlyn"
+     ]
+    },
+    {
+     "name": "Byte-dictionary encoding",
+     "aliases": [
+      "BYTEDICT",
+      "byte dictionary"
+     ]
+    },
+    {
+     "name": "DELTA32K",
+     "aliases": [
+      "delta 32k"
+     ]
+    },
+    {
+     "name": "Text255",
+     "aliases": [
+      "TEXT255 encoding"
+     ]
+    },
+    {
+     "name": "Text32K",
+     "aliases": [
+      "TEXT32K encoding"
+     ]
+    },
+    {
+     "name": "DELTAVAL",
+     "aliases": [
+      "delta value encoding"
+     ]
+    },
+    {
+     "name": "COMMONDELTA_COMP",
+     "aliases": [
+      "common delta",
+      "commondelta"
+     ]
+    },
+    {
+     "name": "DELTARANGE_COMP",
+     "aliases": [
+      "delta range",
+      "deltarange"
+     ]
+    },
+    {
+     "name": "GCDDELTA",
+     "aliases": [
+      "GCD delta"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://docs.aws.amazon.com/redshift/latest/dg/c_Compression_encodings.html",
+     "path": "",
+     "why": "Redshift's table of column encodings"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.vertica.com/latest/en/sql-reference/statements/create-statements/create-projection/encoding-types/",
+     "path": "",
+     "why": "Vertica's list of encoding types"
+    }
+   ]
+  },
+  {
+   "kind": "Encodings of new columnar formats (Vortex, Nimble)",
+   "why": "These formats appeared recently in their own repositories, and the sources cover only Parquet, DuckDB and ClickHouse.",
+   "answers": [
+    {
+     "name": "Run-end encoding",
+     "aliases": [
+      "REE",
+      "run-end encoded",
+      "RunEnd"
+     ]
+    },
+    {
+     "name": "Constant encoding",
+     "aliases": [
+      "constant"
+     ]
+    },
+    {
+     "name": "Mainly constant encoding",
+     "aliases": [
+      "MainlyConstant",
+      "mostly constant encoding"
+     ]
+    },
+    {
+     "name": "Sparse encoding",
+     "aliases": [
+      "sparse"
+     ]
+    },
+    {
+     "name": "Sequence encoding",
+     "aliases": [
+      "sequence"
+     ]
+    },
+    {
+     "name": "Sentinel encoding",
+     "aliases": [
+      "sentinel"
+     ]
+    },
+    {
+     "name": "Sparse bool encoding",
+     "aliases": [
+      "SparseBool",
+      "sparse boolean encoding"
+     ]
+    },
+    {
+     "name": "DateTimeParts",
+     "aliases": [
+      "datetime-parts",
+      "date time parts"
+     ]
+    },
+    {
+     "name": "Decimal byte parts",
+     "aliases": [
+      "DecimalByteParts",
+      "decimal-byte-parts"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "vortex-data/vortex",
+     "path": "encodings",
+     "why": "one directory per Vortex encoding"
+    },
+    {
+     "kind": "github",
+     "ref": "facebookincubator/nimble",
+     "path": "dwio/nimble/encodings",
+     "why": "one file per Nimble encoding"
+    }
+   ]
+  },
+  {
+   "kind": "Floating-point schemes from papers",
+   "why": "The harvested engines adopt only a few float schemes, leaving most published ones in papers and research repositories.",
+   "answers": [
+    {
+     "name": "Chimp128",
+     "aliases": [
+      "Chimp 128",
+      "CHIMP_128"
+     ]
+    },
+    {
+     "name": "Elf",
+     "aliases": [
+      "Elf encoding",
+      "erasing-based lossless floating-point compression"
+     ]
+    },
+    {
+     "name": "Pseudodecimal encoding",
+     "aliases": [
+      "PDE",
+      "pseudo-decimal",
+      "pseudodecimal"
+     ]
+    },
+    {
+     "name": "BUFF",
+     "aliases": [
+      "bounded fast floats"
+     ]
+    },
+    {
+     "name": "FPC",
+     "aliases": [
+      "FPC floating-point compression"
+     ]
+    },
+    {
+     "name": "fpzip",
+     "aliases": [
+      "FPZIP"
+     ]
+    },
+    {
+     "name": "ndzip",
+     "aliases": [
+      "nd-zip"
+     ]
+    },
+    {
+     "name": "ALP-RD",
+     "aliases": [
+      "ALPRD",
+      "ALP real doubles",
+      "ALP_rd"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/2312.10301",
+     "path": "",
+     "why": "FCBench survey of lossless float compressors"
+    },
+    {
+     "kind": "github",
+     "ref": "hpdps-group/FCBench",
+     "path": "README.md",
+     "why": "benchmark suite naming float methods"
+    },
+    {
+     "kind": "github",
+     "ref": "Spatio-Temporal-Lab/elf",
+     "path": "README.md",
+     "why": "Elf and the float baselines it compares with"
+    }
+   ]
+  },
+  {
+   "kind": "Classic column-store literature and in-memory scan layouts",
+   "why": "These names come from C-Store, MonetDB/X100, SAP HANA and SIGMOD papers, and no paper or survey is among the sources.",
+   "answers": [
+    {
+     "name": "Null suppression",
+     "aliases": [
+      "NS",
+      "zero suppression"
+     ]
+    },
+    {
+     "name": "PFOR-DELTA",
+     "aliases": [
+      "PForDelta",
+      "PFD",
+      "patched frame of reference delta"
+     ]
+    },
+    {
+     "name": "PDICT",
+     "aliases": [
+      "patched dictionary",
+      "patched dictionary compression"
+     ]
+    },
+    {
+     "name": "Bit-vector encoding",
+     "aliases": [
+      "bitvector encoding",
+      "bit vector encoding"
+     ]
+    },
+    {
+     "name": "Cluster encoding",
+     "aliases": [
+      "cluster coding",
+      "clustered encoding"
+     ]
+    },
+    {
+     "name": "Indirect encoding",
+     "aliases": [
+      "indirect coding"
+     ]
+    },
+    {
+     "name": "Prefix encoding",
+     "aliases": [
+      "prefix coding"
+     ]
+    },
+    {
+     "name": "BitWeaving",
+     "aliases": [
+      "BitWeaving/V",
+      "BitWeaving/H",
+      "bit weaving"
+     ]
+    },
+    {
+     "name": "ByteSlice",
+     "aliases": [
+      "byte slice"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "http://db.csail.mit.edu/projects/cstore/abadisigmod06.pdf",
+     "path": "",
+     "why": "C-Store paper that sets out its compression schemes"
+    }
+   ]
+  },
+  {
+   "kind": "Time-series database encodings outside ClickHouse",
+   "why": "IoTDB and similar engines define their own encodings in their own documentation, which no listed repository covers.",
+   "answers": [
+    {
+     "name": "TS_2DIFF",
+     "aliases": [
+      "2DIFF",
+      "second-order differential encoding",
+      "TS2DIFF"
+     ]
+    },
+    {
+     "name": "RLBE",
+     "aliases": [
+      "run-length binary encoding"
+     ]
+    },
+    {
+     "name": "RAKE",
+     "aliases": [
+      "RAKE encoding"
+     ]
+    },
+    {
+     "name": "Delta-of-delta encoding",
+     "aliases": [
+      "delta-of-delta",
+      "delta delta",
+      "double delta"
+     ]
+    },
+    {
+     "name": "Sprintz",
+     "aliases": [
+      "SPRINTZ encoding"
+     ]
+    },
+    {
+     "name": "Zigzag encoding",
+     "aliases": [
+      "zigzag",
+      "zig-zag encoding"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://iotdb.apache.org/UserGuide/latest/Technical-Insider/Encoding-and-Compression.html",
+     "path": "",
+     "why": "IoTDB's list of encodings"
+    },
+    {
+     "kind": "github",
+     "ref": "apache/tsfile",
+     "path": "java/tsfile/src/main/java/org/apache/tsfile/encoding/encoder",
+     "why": "one encoder class per TsFile encoding"
+    }
+   ]
+  },
+  {
+   "kind": "String and order-preserving dictionary schemes from research",
+   "why": "Database trees list only the string scheme they ship, while alternatives are published as papers with small standalone repositories.",
+   "answers": [
+    {
+     "name": "OnPair",
+     "aliases": [
+      "OnPair16",
+      "on-pair"
+     ]
+    },
+    {
+     "name": "HOPE",
+     "aliases": [
+      "High-speed Order-Preserving Encoder"
+     ]
+    },
+    {
+     "name": "Re-Pair",
+     "aliases": [
+      "RePair",
+      "recursive pairing"
+     ]
+    },
+    {
+     "name": "Hu-Tucker coding",
+     "aliases": [
+      "Hu-Tucker",
+      "Hu–Tucker code"
+     ]
+    },
+    {
+     "name": "ALM",
+     "aliases": [
+      "Antoshenkov-Lomet-Murray",
+      "ALM compression"
+     ]
+    },
+    {
+     "name": "Order-preserving dictionary encoding",
+     "aliases": [
+      "ordered dictionary encoding",
+      "sorted dictionary encoding"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/2003.02391",
+     "path": "",
+     "why": "HOPE paper comparing order-preserving string schemes"
+    },
+    {
+     "kind": "github",
+     "ref": "efficient/HOPE",
+     "path": "README.md",
+     "why": "HOPE implementation and its schemes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/2508.02280",
+     "path": "",
+     "why": "OnPair paper comparing short-string schemes"
+    }
+   ]
+  },
+  {
+   "kind": "Bit-level universal and entropy codes",
+   "why": "The wiki categories used cover character encodings and number formats, not the compression-theory categories where these codes are filed.",
+   "answers": [
+    {
+     "name": "Elias gamma coding",
+     "aliases": [
+      "Elias gamma",
+      "gamma code"
+     ]
+    },
+    {
+     "name": "Elias delta coding",
+     "aliases": [
+      "Elias delta",
+      "delta code"
+     ]
+    },
+    {
+     "name": "Golomb coding",
+     "aliases": [
+      "Golomb code",
+      "Golomb"
+     ]
+    },
+    {
+     "name": "Rice coding",
+     "aliases": [
+      "Golomb-Rice coding",
+      "Rice code"
+     ]
+    },
+    {
+     "name": "Exponential-Golomb coding",
+     "aliases": [
+      "Exp-Golomb",
+      "exponential Golomb"
+     ]
+    },
+    {
+     "name": "Fibonacci coding",
+     "aliases": [
+      "Fibonacci code"
+     ]
+    },
+    {
+     "name": "Huffman coding",
+     "aliases": [
+      "Huffman encoding",
+      "Huffman"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Entropy coding",
+     "path": "",
+     "why": "lists the entropy and universal codes"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Lossless compression algorithms",
+     "path": "",
+     "why": "wider list of lossless schemes"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_algorithms.links.txt",
+     "path": "",
+     "why": "its compression section links these codes"
+    }
+   ]
+  }
+ ]
+}

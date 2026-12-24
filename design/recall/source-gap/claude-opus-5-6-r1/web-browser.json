@@ -1,0 +1,658 @@
+{
+ "cid": "web-browser",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "proprietary Windows browsers and Internet Explorer shells",
+   "why": "The wiki categories cover iOS, OS/2, macOS, free and discontinued mobile browsers but no Windows-specific one, and the package repos are Linux, Android and Amiga only.",
+   "answers": [
+    {
+     "name": "Maxthon",
+     "aliases": [
+      "MyIE2",
+      "Maxthon Cloud Browser"
+     ]
+    },
+    {
+     "name": "Avant Browser",
+     "aliases": [
+      "Avant"
+     ]
+    },
+    {
+     "name": "SlimBrowser",
+     "aliases": [
+      "Slim Browser"
+     ]
+    },
+    {
+     "name": "NetCaptor",
+     "aliases": [
+      "Net Captor"
+     ]
+    },
+    {
+     "name": "Sleipnir",
+     "aliases": [
+      "Fenrir Sleipnir"
+     ]
+    },
+    {
+     "name": "Lunascape",
+     "aliases": []
+    },
+    {
+     "name": "GreenBrowser",
+     "aliases": [
+      "Green Browser"
+     ]
+    },
+    {
+     "name": "Crazy Browser",
+     "aliases": [
+      "CrazyBrowser"
+     ]
+    },
+    {
+     "name": "Slimjet",
+     "aliases": [
+      "Slimjet Browser"
+     ]
+    },
+    {
+     "name": "Comodo Dragon",
+     "aliases": [
+      "Comodo Dragon Browser"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows web browsers",
+     "path": "",
+     "why": "platform category missing from the plan"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_web_browsers",
+     "path": "",
+     "why": "groups browsers by engine, including Trident shells"
+    },
+    {
+     "kind": "github",
+     "ref": "matomo-org/device-detector",
+     "path": "regexes/client/browsers.yml",
+     "why": "large user-agent browser list"
+    }
+   ]
+  },
+  {
+   "kind": "proprietary Android and phone-vendor browsers",
+   "why": "F-Droid carries only open-source apps, and the mobile wiki categories cover iOS and discontinued products.",
+   "answers": [
+    {
+     "name": "Samsung Internet",
+     "aliases": [
+      "Samsung Internet Browser",
+      "Samsung Browser"
+     ]
+    },
+    {
+     "name": "Mi Browser",
+     "aliases": [
+      "Xiaomi Browser",
+      "MIUI Browser"
+     ]
+    },
+    {
+     "name": "Huawei Browser",
+     "aliases": [
+      "HUAWEI Browser"
+     ]
+    },
+    {
+     "name": "Phoenix Browser",
+     "aliases": [
+      "Phoenix"
+     ]
+    },
+    {
+     "name": "Puffin Browser",
+     "aliases": [
+      "Puffin",
+      "Puffin Web Browser"
+     ]
+    },
+    {
+     "name": "Via Browser",
+     "aliases": [
+      "Via"
+     ]
+    },
+    {
+     "name": "Aloha Browser",
+     "aliases": [
+      "Aloha"
+     ]
+    },
+    {
+     "name": "Kiwi Browser",
+     "aliases": [
+      "Kiwi"
+     ]
+    },
+    {
+     "name": "Boat Browser",
+     "aliases": [
+      "Boat"
+     ]
+    },
+    {
+     "name": "Link Bubble",
+     "aliases": [
+      "Link Bubble Browser"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "matomo-org/device-detector",
+     "path": "regexes/client/browsers.yml",
+     "why": "covers vendor and app-store mobile browsers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Android web browsers",
+     "path": "",
+     "why": "platform category missing from the plan"
+    }
+   ]
+  },
+  {
+   "kind": "regional-market browsers (China, Korea, Vietnam, India, Russia)",
+   "why": "English Wikipedia categories and Western open-source repos under-list closed browsers aimed at one national market.",
+   "answers": [
+    {
+     "name": "QQ Browser",
+     "aliases": [
+      "QQBrowser",
+      "Tencent QQ Browser"
+     ]
+    },
+    {
+     "name": "360 Secure Browser",
+     "aliases": [
+      "360 Browser",
+      "360 Safe Browser",
+      "Qihoo 360 Browser"
+     ]
+    },
+    {
+     "name": "Sogou Explorer",
+     "aliases": [
+      "Sogou Browser",
+      "Sogou High-Speed Browser"
+     ]
+    },
+    {
+     "name": "Baidu Browser",
+     "aliases": [
+      "Baidu Spark Browser",
+      "Spark Browser"
+     ]
+    },
+    {
+     "name": "Cheetah Browser",
+     "aliases": [
+      "Liebao",
+      "Liebao Browser"
+     ]
+    },
+    {
+     "name": "2345 Explorer",
+     "aliases": [
+      "2345 Browser"
+     ]
+    },
+    {
+     "name": "Naver Whale",
+     "aliases": [
+      "Whale",
+      "Whale Browser"
+     ]
+    },
+    {
+     "name": "Cốc Cốc",
+     "aliases": [
+      "Coc Coc",
+      "Coc Coc Browser",
+      "CocCoc"
+     ]
+    },
+    {
+     "name": "Epic Browser",
+     "aliases": [
+      "Epic Privacy Browser",
+      "Epic"
+     ]
+    },
+    {
+     "name": "Yandex Browser",
+     "aliases": [
+      "Yandex",
+      "Yandex.Browser"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "matomo-org/device-detector",
+     "path": "regexes/client/browsers.yml",
+     "why": "detects many Asian and regional browsers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_web_browsers",
+     "path": "",
+     "why": "lists regional Chromium-based browsers"
+    }
+   ]
+  },
+  {
+   "kind": "1990s commercial and early-Web browsers",
+   "why": "Many died before package repos existed and lack their own Wikipedia article, so category harvesting cannot see them.",
+   "answers": [
+    {
+     "name": "Spyglass Mosaic",
+     "aliases": [
+      "Spyglass",
+      "Enhanced Mosaic"
+     ]
+    },
+    {
+     "name": "AIR Mosaic",
+     "aliases": [
+      "Spry Mosaic",
+      "SPRY AIR Mosaic"
+     ]
+    },
+    {
+     "name": "Quarterdeck Mosaic",
+     "aliases": [
+      "QMosaic"
+     ]
+    },
+    {
+     "name": "InternetWorks",
+     "aliases": [
+      "BookLink InternetWorks",
+      "Internetworks"
+     ]
+    },
+    {
+     "name": "NetCruiser",
+     "aliases": [
+      "Netcom NetCruiser"
+     ]
+    },
+    {
+     "name": "WinWeb",
+     "aliases": [
+      "EINet WinWeb"
+     ]
+    },
+    {
+     "name": "MacWeb",
+     "aliases": [
+      "EINet MacWeb"
+     ]
+    },
+    {
+     "name": "SlipKnot",
+     "aliases": [
+      "Slipknot"
+     ]
+    },
+    {
+     "name": "UdiWWW",
+     "aliases": [
+      "Udi WWW"
+     ]
+    },
+    {
+     "name": "tkWWW",
+     "aliases": [
+      "tk WWW"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://browsers.evolt.org/",
+     "path": "",
+     "why": "archive of historical browser downloads"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Timeline_of_web_browsers",
+     "path": "",
+     "why": "early browsers by year"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_web_browsers",
+     "path": "",
+     "why": "includes historical and Mosaic-based browsers"
+    }
+   ]
+  },
+  {
+   "kind": "AI-centred and new-wave browsers",
+   "why": "They launched recently and are mostly proprietary, so the older repo snapshots omit them and category tagging may lag.",
+   "answers": [
+    {
+     "name": "ChatGPT Atlas",
+     "aliases": [
+      "Atlas",
+      "OpenAI Atlas"
+     ]
+    },
+    {
+     "name": "Comet",
+     "aliases": [
+      "Perplexity Comet",
+      "Comet Browser"
+     ]
+    },
+    {
+     "name": "Dia",
+     "aliases": [
+      "Dia Browser"
+     ]
+    },
+    {
+     "name": "Arc",
+     "aliases": [
+      "Arc Browser",
+      "Arc Search"
+     ]
+    },
+    {
+     "name": "Opera Neon",
+     "aliases": [
+      "Neon"
+     ]
+    },
+    {
+     "name": "Fellou",
+     "aliases": [
+      "Fellou Browser"
+     ]
+    },
+    {
+     "name": "BrowserOS",
+     "aliases": [
+      "Browser OS"
+     ]
+    },
+    {
+     "name": "SigmaOS",
+     "aliases": [
+      "Sigma OS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/AI_browser",
+     "path": "",
+     "why": "article on AI browsers with examples"
+    },
+    {
+     "kind": "github",
+     "ref": "matomo-org/device-detector",
+     "path": "regexes/client/browsers.yml",
+     "why": "actively updated with new browsers"
+    }
+   ]
+  },
+  {
+   "kind": "recent open-source desktop forks and indie browsers",
+   "why": "The desktop repos used are a frozen openSUSE Leap release and small Solus, while these ship through GitHub, Flathub, AUR or Homebrew.",
+   "answers": [
+    {
+     "name": "Zen Browser",
+     "aliases": [
+      "Zen"
+     ]
+    },
+    {
+     "name": "Floorp",
+     "aliases": [
+      "Floorp Browser"
+     ]
+    },
+    {
+     "name": "Helium",
+     "aliases": [
+      "Helium Browser"
+     ]
+    },
+    {
+     "name": "Thorium",
+     "aliases": [
+      "Thorium Browser"
+     ]
+    },
+    {
+     "name": "Mullvad Browser",
+     "aliases": [
+      "Mullvad"
+     ]
+    },
+    {
+     "name": "ungoogled-chromium",
+     "aliases": [
+      "Ungoogled Chromium"
+     ]
+    },
+    {
+     "name": "Vieb",
+     "aliases": [
+      "Vim Inspired Electron Browser"
+     ]
+    },
+    {
+     "name": "Nyxt",
+     "aliases": [
+      "Nyxt Browser",
+      "Next Browser"
+     ]
+    },
+    {
+     "name": "Min",
+     "aliases": [
+      "Min Browser"
+     ]
+    },
+    {
+     "name": "Midori",
+     "aliases": [
+      "Midori Browser"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "nerdyslacker/desktop-web-browsers",
+     "path": "README.md",
+     "why": "curated list of desktop browsers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://repology.org/projects/?category=www-client",
+     "path": "",
+     "why": "Gentoo's browser category, wider and rolling"
+    }
+   ]
+  },
+  {
+   "kind": "console, TV and VR headset browsers",
+   "why": "The sources are organised around desktop and phone platforms, so browsers bundled with other devices fall outside them.",
+   "answers": [
+    {
+     "name": "Wolvic",
+     "aliases": [
+      "Wolvic Browser"
+     ]
+    },
+    {
+     "name": "Firefox Reality",
+     "aliases": [
+      "Mozilla Firefox Reality"
+     ]
+    },
+    {
+     "name": "Meta Quest Browser",
+     "aliases": [
+      "Oculus Browser",
+      "Quest Browser"
+     ]
+    },
+    {
+     "name": "Amazon Silk",
+     "aliases": [
+      "Silk",
+      "Silk Browser"
+     ]
+    },
+    {
+     "name": "Internet Channel",
+     "aliases": [
+      "Wii Internet Channel"
+     ]
+    },
+    {
+     "name": "Nintendo DS Browser",
+     "aliases": [
+      "DS Browser",
+      "Nintendo DSi Browser"
+     ]
+    },
+    {
+     "name": "PlanetWeb",
+     "aliases": [
+      "Planetweb",
+      "PlanetWeb Browser"
+     ]
+    },
+    {
+     "name": "NetFront",
+     "aliases": [
+      "NetFront Browser",
+      "ACCESS NetFront"
+     ]
+    },
+    {
+     "name": "TV Bro",
+     "aliases": [
+      "TVBro"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "matomo-org/device-detector",
+     "path": "regexes/client/browsers.yml",
+     "why": "includes TV, console and headset browsers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_web_browsers",
+     "path": "",
+     "why": "covers device and embedded-platform browsers"
+    }
+   ]
+  },
+  {
+   "kind": "browsers for retro and niche systems (DOS, Atari, RISC OS, classic Mac)",
+   "why": "Only OS/2 and AmigaOS 4 have a dedicated source; other minority platforms have none.",
+   "answers": [
+    {
+     "name": "Arachne",
+     "aliases": [
+      "Arachne Browser"
+     ]
+    },
+    {
+     "name": "MicroWeb",
+     "aliases": [
+      "Micro Web"
+     ]
+    },
+    {
+     "name": "CAB",
+     "aliases": [
+      "Crystal Atari Browser"
+     ]
+    },
+    {
+     "name": "HighWire",
+     "aliases": [
+      "Highwire"
+     ]
+    },
+    {
+     "name": "Fresco",
+     "aliases": [
+      "ANT Fresco"
+     ]
+    },
+    {
+     "name": "ArcWeb",
+     "aliases": [
+      "Arcweb"
+     ]
+    },
+    {
+     "name": "WannaBe",
+     "aliases": [
+      "Wannabe"
+     ]
+    },
+    {
+     "name": "Classilla",
+     "aliases": []
+    },
+    {
+     "name": "TenFourFox",
+     "aliases": [
+      "Ten Four Fox"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://browsers.evolt.org/",
+     "path": "",
+     "why": "archive spans minority platforms"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_web_browsers",
+     "path": "",
+     "why": "tables include operating system support"
+    }
+   ]
+  }
+ ]
+}

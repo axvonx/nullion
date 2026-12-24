@@ -265,3 +265,19 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/linux-boot-parameter.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 19:10 UTC (Sonnet; its 0 unsure to Opus, which answered 0; precision check 1/1)
+
+- Accepted into their suggested tiers as (auto), no source names them (1): amdgpu.dc.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/linux-boot-parameter.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 04:35 UTC (Sonnet; its 14 unsure to Opus, which answered 14; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (77): 53c7xx, BusLogic, ad1848, adlib, aha152x, aha1542, aic79xx, aic7xxx, amdgpu.aspm, amdgpu.audio, amdgpu.cik_support, amdgpu.dcdebugmask, amdgpu.dpm, amdgpu.gpu_recovery, amdgpu.ppfeaturemask, amdgpu.runpm, amdgpu.sg_display, amdgpu.si_support, ataflop, atamouse, atascsi, aztcd, cdu31a, cm206, disable_timer_pin_1, dm-mod.waitfor, dmasound, fd_def_df0, gbpages, gscd, gus, gvp11, ips, isp16, kasan.fault, kasan.mode, kasan.stacktrace, kasan.vmalloc, kfence.deferrable, load_ramdisk, mcd, mcdx, md_mod.start_dirty_degraded, md_mod.start_ro, mpu401, no387, noapictimer, nofxsr, nogbpages, nohpet, nomce, nompx, nordrand, nosmep, noxsaveopt, opl3, opl3sa2, optcd, pas2, prompt_ramdisk, pstore_blk.blkdev, raid, ramoops.ecc, ramoops.mem_address, ramoops.mem_size, ramoops.record_size, sb, sbpcd, sim710, sjcd, sonycd535, sscape, stram_pool, switches, wd33c93, zswap.compressor, zswap.max_pool_percent.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/linux-boot-parameter.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

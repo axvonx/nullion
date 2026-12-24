@@ -1,9 +1,25 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "4-Points Congruent Sets": [
+   "4pcs",
+   1
+  ],
   "Andrew's monotone chain": [
    "monotone chain",
+   1
+  ],
+  "As-Rigid-As-Possible deformation (ARAP)": [
+   "as-rigid-as-possible",
+   2
+  ],
+  "Ball-pivoting algorithm": [
+   "ball pivoting",
+   1
+  ],
+  "Beam tracing": [
+   "beam tracing",
    1
   ],
   "Bentley–Ottmann algorithm": [
@@ -14,6 +30,18 @@
    "bowyer-watson",
    1
   ],
+  "Catmull–Clark subdivision": [
+   "catmull-clark",
+   2
+  ],
+  "Chaikin's algorithm": [
+   "chaikin's algorithm",
+   1
+  ],
+  "Coherent point drift": [
+   "coherent point drift",
+   1
+  ],
   "Cyrus–Beck": [
    "cyrus-beck",
    1
@@ -21,6 +49,18 @@
   "De Casteljau's algorithm": [
    "casteljau",
    10
+  ],
+  "Delaunay refinement": [
+   "delaunay refinement",
+   1
+  ],
+  "Dual contouring": [
+   "dual contouring",
+   2
+  ],
+  "Flying edges": [
+   "flying edges",
+   1
   ],
   "Fortune's algorithm": [
    "fortune's algorithm",
@@ -34,8 +74,24 @@
    "graham scan",
    1
   ],
+  "Jump flooding algorithm": [
+   "jump flood",
+   3
+  ],
+  "Kabsch algorithm": [
+   "kabsch algorithm",
+   1
+  ],
   "Martinez–Rueda": [
    "martinez-rueda",
+   1
+  ],
+  "Polylabel": [
+   "polylabel",
+   2
+  ],
+  "Progressive meshes": [
+   "progressive meshes",
    1
   ],
   "Ramer–Douglas–Peucker algorithm": [
@@ -45,6 +101,10 @@
   "Sutherland–Hodgman algorithm": [
    "sutherland-hodgman",
    3
+  ],
+  "Transvoxel algorithm": [
+   "transvoxel",
+   2
   ],
   "Visvalingam–Whyatt algorithm": [
    "visvalingam-whyatt",
@@ -58,8 +118,24 @@
    "earcut",
    5
   ],
+  "marching cubes": [
+   "marching cubes",
+   29
+  ],
+  "marching squares": [
+   "marching squares",
+   6
+  ],
+  "marching tetrahedra": [
+   "marching tetrahedrons",
+   1
+  ],
   "marching triangles": [
    "marching triangles",
+   1
+  ],
+  "separating axis theorem": [
+   "separating axis theorem",
    1
   ]
  },

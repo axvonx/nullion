@@ -202,3 +202,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/image-filter.md: 5.
 - Left for you in the Inbox: 10 (8 unsure, 0 proposed aliases, 2 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 23:06 UTC (Sonnet; its 6 unsure to Opus, which answered 6; precision check 9/10; flagged (stayed in the Inbox): Farid horizontal (scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.))
+
+- Accepted into their suggested tiers as (auto), no source names them (50): Gaussian high-pass filter, feMorphology, Anime4K, B-spline, Blackman, Bloom, Contrast Adaptive Sharpening, Crystallize, Durand bilateral tone mapping, Fattal tone mapping, FidelityFX Super Resolution 1, Frei-Chen, Frost filter, Hann, Jinc, Kawase blur, Kopf-Lischinski, Kuan filter, L0 smoothing, Lee filter, MLAA, Nevatia-Babu, Omniscale, Ostromoukhov dithering, Robidoux, Robidoux Sharp, RotSprite, SABR, SMAA, ScaleFX, Sierra dithering, Spline36, Super Eagle, Super xBR, XDoG, Symmetric nearest neighbour, xBRZ, Deblocking filter, ScaleNx, ArtCNN, cleanEdge, FSR, mwsr, NEDI, NIS, nnEDI3, Sinc interpolation, vectorscale, xSAL, xSoft.
+- Folded into an existing answer as an alias (1): scalehq -> hq2x.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/image-filter.md: 2.
+- Left for you in the Inbox: 9 (7 unsure, 0 proposed aliases, 2 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

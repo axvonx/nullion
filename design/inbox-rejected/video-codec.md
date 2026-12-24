@@ -48,3 +48,73 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - YUV4 | AV_CODEC_ID_YUV4 (suggested: heisenbug) — Uncompressed YUV 4:2:0 format, not compression
 - Sunplus JPEG Codecs (suggested: heisenbug) — Family description, not a single named codec
 - 2D-plus-depth (suggested: heisenbug) — 2D-plus-depth is a stereoscopic 3D representation format, not a compression codec.
+
+## 2026-12-23
+
+- AVCHD (suggested: race) — Recording format specification; the video codec inside is H.264.
+- XF-AVC (suggested: race) — Canon recording format: H.264 inside an MXF wrapper.
+- XF-HEVC (suggested: race) — Canon recording format: HEVC inside an MXF wrapper.
+- AITISA standards (suggested: heisenbug) — Collective of standards, not a single codec.
+- ANIM (suggested: race) — Page-scrape fragment; not a known video codec.
+- ART (suggested: heisenbug) — Fragment from HEVC page; not a codec.
+- Arc (suggested: heisenbug) — Not a codec; AV1 page fragment.
+- Arc [ 154 ] (suggested: heisenbug) — Citation-marked fragment, not a codec.
+- BiM (suggested: heisenbug) — MPEG-7 binary metadata format, not video.
+- CAL (suggested: heisenbug) — Fragment from HEVC page; not a codec.
+- CDF (suggested: heisenbug) — Fragment from HEVC page; not a codec.
+- CIN (suggested: heisenbug) — Fragment from HEVC page; not a codec.
+- DM (suggested: heisenbug) — Delta modulation, a compression method listed in a navbox, not a video codec
+- DMC (suggested: heisenbug) — Dynamic Markov compression, a general lossless method, not a video codec
+- DST (suggested: heisenbug) — Direct Stream Transfer, a lossless audio codec for SACD
+- DXD (suggested: heisenbug) — DXD is an audio format, not video codec.
+- FS-1023 (suggested: heisenbug) — FS-1023 is a speech codec, not video.
+- Flash Video (suggested: npe) — Container format; its codecs are Sorenson Spark and VP6
+- Fractal (suggested: race) — Compression technique, not a named codec
+- GPMI (suggested: heisenbug) — GPMI is an interface, not a video codec.
+- HD VMD (suggested: heisenbug) — HD VMD is a disc format, not a codec
+- Hybrid Digital Coding (suggested: race) — HD Radio audio codec, not video
+- Infobridge Pte. Ltd. (suggested: heisenbug) — A company name, not a codec
+- LPEC (suggested: heisenbug) — Lossless audio compression, not video
+- M3 (suggested: heisenbug) — M3 is a chip/vendor ambiguity, not a codec
+- MOVIE Index (suggested: heisenbug) — MOVIE Index is a quality metric, not a codec
+- MPEG (suggested: off-by-one) — MPEG is a standards group, not a codec
+- MPEG-H (suggested: npe) — MPEG-H is a standards suite, not a single codec
+- MT9 (suggested: heisenbug) — MT9 is a chip family, not a codec
+- MT96XX (suggested: heisenbug) — MT96XX is a chip series, not a codec
+- MT9950 (suggested: heisenbug) — MT9950 is a chip, not a codec
+- MUSE (suggested: race) — MUSE is an analog HDTV system/namesake, not a codec here
+- OSQ (suggested: heisenbug) — Original Sound Quality, a lossless audio codec
+- PICtor (suggested: heisenbug) — PC Paint image file format, not a video codec
+- Pentonic (suggested: heisenbug) — Pentonic is a chip family, not a codec
+- ProCoder (suggested: heisenbug) — ProCoder is transcoding software, not a codec
+- Quadra T2 (suggested: heisenbug) — Quadra T2 is a hardware card, not a codec
+- Quadra T4 (suggested: heisenbug) — Quadra T4 is a hardware card, not a codec
+- RAI (suggested: heisenbug) — RAI is a broadcaster, not a codec
+- RatDVD (suggested: heisenbug) — RatDVD is a DVD-ripping/encoding tool, not a codec
+- SD2 (suggested: heisenbug) — SD2 is an audio file format/namesake, not a video codec
+- SES (suggested: heisenbug) — SES is a satellite company, not a codec
+- SVOPC (suggested: heisenbug) — Skype speech codec
+- Satin (suggested: heisenbug) — Satin is a fabric; the codec-list entry is likely an audio codec or unclear.
+- Skyphone MPLP (suggested: heisenbug) — Skyphone MPLP is a speech/audio codec, not video.
+- Sony LPEC (suggested: heisenbug) — Sony LPEC is an audio codec, not video.
+- Spirit DSP (suggested: heisenbug) — Spirit DSP is a speech codec vendor, not video.
+- Spirit DSP RALCWI (suggested: heisenbug) — RALCWI is a speech codec, not video.
+- Tagivan II (suggested: heisenbug) — HEVC patent licensor entity, not a codec
+- VQuad HD (suggested: heisenbug) — ITU-T video quality measurement model, not a codec
+- WLPC (suggested: race) — WLPC is a speech/audio coding term, not video.
+- XEB (suggested: heisenbug) — XEB is an audio/other format listing, not a video codec.
+- libcgss (suggested: heisenbug) — libcgss is a CRI audio library (HCA), not video.
+
+## 2026-12-23, taken out of play by accepted-audit.py
+
+- APNG | AV_CODEC_ID_APNG — Animated image format, not a video codec
+- GIF | AV_CODEC_ID_GIF — Image format, not a video codec
+- Intel Quick Sync Video | QSV | Quick Sync — Hardware encoding engine, not a codec
+- NVENC | NVIDIA Video Encoder — Nvidia hardware encoder, not a codec
+- PNG | AV_CODEC_ID_PNG — Still image format, not a video codec
+- STANAG 4198 | NATO STANAG 4198 — STANAG 4198 is the LPC-10 speech vocoder standard
+- Video Coding Engine | VCE — AMD hardware encoder block, not a codec
+
+## 2026-12-23, taken out of play by accepted-audit.py
+
+- HDV | High Definition Video — Tape recording format using MPEG-2, not its own codec

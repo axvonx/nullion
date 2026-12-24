@@ -1,5 +1,5 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "Groupjoin": [
@@ -10,6 +10,18 @@
    "ie-join",
    2
   ],
+  "Parallel hash join": [
+   "parallel hash join",
+   2
+  ],
+  "PathStack": [
+   "pathstack",
+   1
+  ],
+  "TreeTracker join": [
+   "treetracker join",
+   1
+  ],
   "Yannakakis algorithm": [
    "yannakakis algorithm",
    2
@@ -19,6 +31,10 @@
    16
   ],
   "hybrid hash join": [
+   "hybrid hash join",
+   1
+  ],
+  "hybrid join": [
    "hybrid hash join",
    1
   ],

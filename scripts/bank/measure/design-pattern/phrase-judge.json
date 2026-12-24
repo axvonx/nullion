@@ -8,5 +8,30 @@
   "title": "load shedding",
   "verdict": "parent",
   "about": "dropping excess requests under overload; also power-grid rolling blackouts"
+ },
+ "High Cohesion": {
+  "title": "high cohesion",
+  "verdict": "own",
+  "about": "software design principle of related responsibilities within a module"
+ },
+ "Strangler Fig pattern": {
+  "title": "strangler fig",
+  "verdict": "own",
+  "about": "Strangler Fig migration pattern for incrementally replacing legacy systems"
+ },
+ "Log Aggregation": {
+  "title": "log aggregation",
+  "verdict": "own",
+  "about": "collecting logs centrally from many services"
+ },
+ "Transactional Inbox/Outbox": {
+  "title": "outbox pattern",
+  "verdict": "own",
+  "about": "transactional outbox pattern for reliable event publishing"
+ },
+ "Materialized View": {
+  "title": "materialized view",
+  "verdict": "own",
+  "about": "database precomputed query result view"
  }
 }

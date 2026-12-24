@@ -9,6 +9,44 @@
    "verdict": "accept",
    "when": "2026-12-22 05:28 UTC",
    "why": "Runtime's named generational mark-compact collector, documented by Microsoft."
+  },
+  {
+   "first_why": ".NET GC is a runtime's collector; generational mark-compact, but generic product name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-22 19:07 UTC",
+   "why": "Runtime's named generational mark-compact collector, documented by Microsoft."
+  },
+  {
+   "first_why": ".NET GC is a runtime's collector; generational mark-compact, but generic product name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:43 UTC",
+   "why": "Runtime's named generational mark-compact collector, documented by Microsoft."
+  }
+ ],
+ "ART Concurrent Copying": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:43 UTC",
+   "why": "Android Runtime's concurrent copying collector, documented in ART."
+  }
+ ],
+ "Age-oriented collection": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:43 UTC",
+   "why": "Age-oriented collection (Paz et al.) is a named GC scheme in the literature."
   }
  ],
  "Automatic Reference Counting": [
@@ -21,6 +59,18 @@
    "verdict": "accept",
    "when": "2026-12-18 02:12 UTC",
    "why": "Apple/Clang's named automatic reference-counting scheme, a documented runtime collector design"
+  }
+ ],
+ "Balanced": [
+  {
+   "first_why": "OpenJ9 balanced policy is a real collector but name is generic.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:43 UTC",
+   "why": "OpenJ9 Balanced policy is a documented region-based generational collector."
   }
  ],
  "Balanced GC": [
@@ -41,6 +91,24 @@
    "why": "Biased reference counting is a published reference counting scheme."
   }
  ],
+ "Brooks's collector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:43 UTC",
+   "why": "Brooks's incremental copying collector with forwarding pointers is a named literature design."
+  }
+ ],
+ "CPython cycle collector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:43 UTC",
+   "why": "CPython's refcount plus cycle collector is explicitly listed as in scope."
+  }
+ ],
  "CPython reference counting with cycle collector": [
   {
    "outcome": "accepted",
@@ -59,6 +127,16 @@
    "why": "Collins's reference counting is listed in scope sub-kinds."
   }
  ],
+ "Deutsch-Bobrow": [
+  {
+   "of": "deferred reference counting",
+   "outcome": "aliased to deferred reference counting",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:43 UTC",
+   "why": "Deutsch-Bobrow is the originating deferred reference counting scheme."
+  }
+ ],
  "Dijkstra on-the-fly collector": [
   {
    "outcome": "accepted",
@@ -66,6 +144,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:28 UTC",
    "why": "Dijkstra et al. on-the-fly concurrent collector is a classic GC literature algorithm."
+  }
+ ],
+ "Dijkstra's on-the-fly collector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:43 UTC",
+   "why": "Dijkstra et al. on-the-fly collector is a classic named concurrent GC."
   }
  ],
  "Doligez-Leroy-Gonthier": [
@@ -86,6 +173,15 @@
    "why": "Fenichel-Yochelson is a known copying collector (1969), semispace."
   }
  ],
+ "GHC nonmoving collector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:43 UTC",
+   "why": "GHC's nonmoving collector is documented runtime GC design."
+  }
+ ],
  "Gencon": [
   {
    "outcome": "accepted",
@@ -103,6 +199,22 @@
    "verdict": "alias",
    "when": "2026-12-22 05:28 UTC",
    "why": "Same algorithm as Ungar's generation scavenging in scope."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-22 19:07 UTC",
+   "why": "Ungar's generation scavenging is a named generational GC algorithm, listed in scope."
+  }
+ ],
+ "Generational Immix": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:43 UTC",
+   "why": "Generational Immix is a named collector variant in the literature and MMTk."
   }
  ],
  "Go's concurrent tri-color collector": [
@@ -112,6 +224,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:28 UTC",
    "why": "Listed explicitly in scope sub-kinds."
+  }
+ ],
+ "Haddon-Waite": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:43 UTC",
+   "why": "Haddon-Waite break table compaction is a named compaction algorithm."
   }
  ],
  "Hickey-Cohen collector": [
@@ -126,6 +247,37 @@
    "why": "Hickey-Cohen is a performance analysis of on-the-fly collectors, not a collector."
   }
  ],
+ "Hughes's algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:43 UTC",
+   "why": "Hughes's timestamp distributed GC is a named literature algorithm."
+  }
+ ],
+ "Indirect reference counting": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:43 UTC",
+   "why": "Piquer's indirect reference counting is a named distributed GC scheme."
+  }
+ ],
+ "Java RMI distributed garbage collection": [
+  {
+   "first_why": "Lease-based RMI DGC; overlaps with lease-based line, a runtime implementation.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Lease-based garbage collection",
+   "outcome": "left: alias of 'Lease-based garbage collection', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:43 UTC",
+   "why": "Java RMI's distributed GC is the canonical lease-based distributed collector implementation."
+  }
+ ],
  "Jonkers compaction": [
   {
    "outcome": "accepted",
@@ -133,6 +285,33 @@
    "verdict": "accept",
    "when": "2026-12-22 05:28 UTC",
    "why": "Jonkers' compaction is a known sliding compaction algorithm in GC literature."
+  }
+ ],
+ "Jonkers's compaction": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:43 UTC",
+   "why": "Jonkers's threaded compaction is a named algorithm in Jones and Lins."
+  }
+ ],
+ "Ladin-Liskov collector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:43 UTC",
+   "why": "Ladin-Liskov is a named distributed GC algorithm in the literature."
+  }
+ ],
+ "Lazy reference counting": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:43 UTC",
+   "why": "Lazy reference counting (Weizenbaum) is a named reference counting variant."
   }
  ],
  "Lazy sweeping": [
@@ -147,6 +326,45 @@
    "why": "Hughes's lazy sweeping, a mark-sweep variant in Jones and Lins."
   }
  ],
+ "Lease-based garbage collection": [
+  {
+   "first_why": "Leasing distributed GC; duplicates Java RMI DGC line, could be alias.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:43 UTC",
+   "why": "Named distributed GC scheme (leasing) from the literature and Java RMI docs."
+  }
+ ],
+ "Lermen-Maurer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:43 UTC",
+   "why": "Lermen-Maurer is a named distributed reference counting algorithm."
+  }
+ ],
+ "Lua incremental collector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:43 UTC",
+   "why": "Lua's incremental mark-sweep collector is documented runtime GC."
+  }
+ ],
+ "MC²": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:43 UTC",
+   "why": "MC² memory-constrained copying is a named collector from the literature."
+  }
+ ],
  "McCarthy's mark-sweep": [
   {
    "of": "mark-sweep",
@@ -157,6 +375,25 @@
    "why": "McCarthy's original mark-sweep is the base mark-sweep scheme."
   }
  ],
+ "Minsky's copying collector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:43 UTC",
+   "why": "Minsky's copying collector is a historic named GC design."
+  }
+ ],
+ "Morris's sliding compaction": [
+  {
+   "of": "Morris sliding compaction",
+   "outcome": "left: alias of 'Morris sliding compaction', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:43 UTC",
+   "why": "Same as Morris sliding compaction listed in scope."
+  }
+ ],
  "Mostly parallel collection": [
   {
    "outcome": "accepted",
@@ -164,6 +401,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:28 UTC",
    "why": "Mostly parallel collection (Boehm et al.) is a named concurrent collector."
+  }
+ ],
+ "Mostly parallel garbage collection": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:43 UTC",
+   "why": "Boehm-Demers-Shenker mostly parallel collection is a named concurrent GC."
   }
  ],
  "Mostly-copying collection": [
@@ -193,6 +439,33 @@
    "why": "ParNew is HotSpot's parallel young generation collector."
   }
  ],
+ "Pauseless": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:43 UTC",
+   "why": "Azul's Pauseless GC is a named concurrent collector."
+  }
+ ],
+ "Perceus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:43 UTC",
+   "why": "Perceus is a named reference counting algorithm used in Koka."
+  }
+ ],
+ "RGenGC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:43 UTC",
+   "why": "RGenGC is Ruby's documented restricted generational GC."
+  }
+ ],
  "Recycler": [
   {
    "outcome": "accepted",
@@ -200,6 +473,69 @@
    "verdict": "accept",
    "when": "2026-12-22 05:28 UTC",
    "why": "Recycler is Bacon and Rajan's concurrent reference counting cycle collector."
+  }
+ ],
+ "Reference listing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:43 UTC",
+   "why": "Reference listing is a named distributed GC scheme in the literature."
+  }
+ ],
+ "RincGC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:43 UTC",
+   "why": "RincGC is Ruby's documented restricted incremental GC."
+  }
+ ],
+ "Riptide": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:43 UTC",
+   "why": "Riptide is WebKit JavaScriptCore's concurrent GC."
+  }
+ ],
+ "SGen": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:43 UTC",
+   "why": "SGen is Mono's generational garbage collector."
+  }
+ ],
+ "Scavenger": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:43 UTC",
+   "why": "V8's Scavenger is a documented generational copying collector for young generation."
+  }
+ ],
+ "Schism": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:43 UTC",
+   "why": "Schism is a named real-time fragmentation-tolerant collector (Pizlo et al.)."
+  }
+ ],
+ "Staccato": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:43 UTC",
+   "why": "Staccato is a named real-time concurrent compacting collector (McCloskey et al.)."
   }
  ],
  "Steele's collector": [
@@ -233,6 +569,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:28 UTC",
    "why": "Demers et al. sticky mark bits: a non-moving generational collection scheme."
+  }
+ ],
+ "Stopless": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:43 UTC",
+   "why": "Stopless is a named lock-free concurrent compacting collector (Pizlo et al.)."
   }
  ],
  "Tracing garbage collection": [
@@ -274,6 +619,19 @@
    "why": "Generational reference counting (Goldberg) is a named literature scheme."
   }
  ],
+ "iCMS": [
+  {
+   "first_why": "Incremental CMS mode of HotSpot; variant of CMS, maybe alias.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "CMS",
+   "outcome": "aliased to Concurrent Mark Sweep",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:43 UTC",
+   "why": "Incremental mode of HotSpot's Concurrent Mark Sweep collector."
+  }
+ ],
  "lazy mark-scan cycle collection": [
   {
    "first_why": "Martinez et al. lazy mark-scan cycle collection; descriptive name, unsure.",
@@ -293,6 +651,30 @@
    "verdict": "accept",
    "when": "2026-12-22 05:28 UTC",
    "why": "Mark-Copy is a named collector design (McGachey and Hosking)."
+  }
+ ],
+ "optavgpause": [
+  {
+   "first_why": "OpenJ9 GC policy flag value; is a policy name, flag-like.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:43 UTC",
+   "why": "OpenJ9 documents optavgpause as a named collector policy (concurrent mark-sweep)."
+  }
+ ],
+ "optthruput": [
+  {
+   "first_why": "OpenJ9 GC policy flag value; is a policy name, flag-like.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:43 UTC",
+   "why": "OpenJ9 documents optthruput as a named collector policy (flat mark-sweep-compact)."
   }
  ]
 }

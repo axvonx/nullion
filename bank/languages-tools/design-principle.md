@@ -55,7 +55,14 @@ id: design-principle · domain: languages-tools · status: approved
 - Favor composition over inheritance (auto)
 - High cohesion | Cohesion (auto)
 - Low Coupling | Coupling (auto)
-- Program to an interface (auto)
+- Program to an interface | Program to an interface, not an implementation (auto)
+- Privacy by default (auto)
+- Simplicity principle (auto)
+- Fitts's Law | Fitts' Law (auto)
+- Secure by default (auto)
+- Zero trust (auto)
+- Visibility of system status (auto)
+- Separation of Privilege (auto)
 
 ## Memory leak
 - Amdahl's law | Amdahl's argument | Amdahl law (auto)
@@ -75,6 +82,7 @@ id: design-principle · domain: languages-tools · status: approved
 - Rule of economy (auto)
 - Rule of modularity (auto)
 - Rule of simplicity (auto)
+- Parse, don't validate (auto)
 
 ## Race condition
 - Gall's law (auto)
@@ -91,6 +99,9 @@ id: design-principle · domain: languages-tools · status: approved
 - Rule of repair (auto)
 - Rule of silence (auto)
 - Zero-overhead principle (auto)
+- Locality of behaviour | Locality of behavior (auto)
+- Make illegal states unrepresentable | Make invalid states unrepresentable (auto)
+- Kernighan's Law (auto)
 
 ## Heisenbug
 - Hollywood principle | Don't call us, we'll call you (auto)
@@ -113,7 +124,7 @@ id: design-principle · domain: languages-tools · status: approved
 - Principle of orthogonal design (auto)
 - PACELC | PACELC design principle (auto)
 - Waterbed theory (auto)
-- Tesler's law | Conservation of complexity | Law of Conservation of Complexity (auto)
+- Tesler's law | Conservation of complexity | Law of Conservation of Complexity | Tesler's Law of Conservation of Complexity | The Law of Conservation of Complexity (Tesler's Law) (auto)
 - Rule of separation (auto)
 - Rule of composition (auto)
 - Natural mapping | Natural mapping (interface design) (auto)
@@ -130,12 +141,26 @@ id: design-principle · domain: languages-tools · status: approved
 - Service statelessness principle (auto)
 - Crash-only software | Crash-only design (auto)
 - Open implementation (auto)
+- Amplification principle (auto)
+- Fate-sharing (auto)
+- Rule of Generation (auto)
+- Law of Common Region (auto)
+- Lehman's laws of software evolution | Lehman's laws (auto)
+- Mooers's law (auto)
+- Doherty Threshold (auto)
+- AHA programming | AHA (auto)
+- Recognition rather than recall (auto)
+- Rule of Extensibility (auto)
+- Rule of Transparency (auto)
+- Single choice principle (auto)
+- Paradox of the Active User (auto)
 
 ## Bit Flip
 - Mechanical sympathy
   note: The term comes from Formula One champion Jackie Stewart, who said drivers need 'mechanical sympathy' with their car; Martin Thompson borrowed it for writing software that works with the hardware.
 
 ## Inbox
-- Avoid premature optimization (suggested: npe)
 - DRY (Don't Repeat Yourself) | Keep things DRY (suggested: npe)
 - Physical data independence (suggested: race)
+- Eliminate Waste (Lean Software Development) | Lean Software Development: Eliminate Waste (suggested: leak)
+- Broken Windows | OpenSource: Joy of Programming - The Broken Window Theory (suggested: leak)

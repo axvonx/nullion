@@ -1,0 +1,664 @@
+{
+ "cid": "display-technology",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "LCD cell modes and passive/active-matrix variants",
+   "why": "The wiki categories stop at article titles, and most LCD modes are only sections or redirects inside the LCD and TFT articles.",
+   "answers": [
+    {
+     "name": "STN",
+     "aliases": [
+      "super-twisted nematic",
+      "STN LCD"
+     ]
+    },
+    {
+     "name": "DSTN",
+     "aliases": [
+      "double super-twisted nematic",
+      "dual-scan STN",
+      "dual scan"
+     ]
+    },
+    {
+     "name": "CSTN",
+     "aliases": [
+      "color super-twisted nematic",
+      "colour STN"
+     ]
+    },
+    {
+     "name": "FSTN",
+     "aliases": [
+      "film compensated STN",
+      "film super-twisted nematic"
+     ]
+    },
+    {
+     "name": "MVA",
+     "aliases": [
+      "multi-domain vertical alignment"
+     ]
+    },
+    {
+     "name": "PVA",
+     "aliases": [
+      "patterned vertical alignment",
+      "S-PVA"
+     ]
+    },
+    {
+     "name": "FFS",
+     "aliases": [
+      "fringe field switching",
+      "AFFS",
+      "advanced fringe field switching"
+     ]
+    },
+    {
+     "name": "PLS",
+     "aliases": [
+      "plane-to-line switching",
+      "Super PLS"
+     ]
+    },
+    {
+     "name": "Blue phase LCD",
+     "aliases": [
+      "blue phase mode LCD"
+     ]
+    },
+    {
+     "name": "Ferroelectric LCD",
+     "aliases": [
+      "FLCD",
+      "ferroelectric liquid crystal display"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Liquid-crystal_display",
+     "path": "",
+     "why": "sections on passive and active matrix modes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Thin-film-transistor_liquid-crystal_display",
+     "path": "",
+     "why": "lists TFT panel types"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Liquid crystal displays",
+     "path": "",
+     "why": "LCD-specific articles"
+    }
+   ]
+  },
+  {
+   "kind": "Vendor-branded panel technologies",
+   "why": "Marketing names usually redirect to a generic technology or sit in company articles, so technology categories omit them.",
+   "answers": [
+    {
+     "name": "Super AMOLED",
+     "aliases": [
+      "sAMOLED",
+      "Super AMOLED Plus"
+     ]
+    },
+    {
+     "name": "Dynamic AMOLED",
+     "aliases": [
+      "Dynamic AMOLED 2X"
+     ]
+    },
+    {
+     "name": "QLED",
+     "aliases": [
+      "Samsung QLED"
+     ]
+    },
+    {
+     "name": "Neo QLED",
+     "aliases": [
+      "Samsung Neo QLED"
+     ]
+    },
+    {
+     "name": "NanoCell",
+     "aliases": [
+      "LG NanoCell",
+      "Nano Cell"
+     ]
+    },
+    {
+     "name": "QNED",
+     "aliases": [
+      "LG QNED"
+     ]
+    },
+    {
+     "name": "ULED",
+     "aliases": [
+      "Hisense ULED"
+     ]
+    },
+    {
+     "name": "Triluminos",
+     "aliases": [
+      "Sony Triluminos"
+     ]
+    },
+    {
+     "name": "P-OLED",
+     "aliases": [
+      "pOLED",
+      "plastic OLED"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/AMOLED",
+     "path": "",
+     "why": "lists AMOLED marketing terms"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Quantum_dot_display",
+     "path": "",
+     "why": "covers quantum dot TV branding"
+    }
+   ]
+  },
+  {
+   "kind": "CRT constructions and tube families",
+   "why": "The sources catalogue the CRT as one device, while its mask types, colour systems and brands are filed under television or older electronics.",
+   "answers": [
+    {
+     "name": "Trinitron",
+     "aliases": [
+      "Sony Trinitron",
+      "FD Trinitron"
+     ]
+    },
+    {
+     "name": "Diamondtron",
+     "aliases": [
+      "Mitsubishi Diamondtron"
+     ]
+    },
+    {
+     "name": "Shadow mask",
+     "aliases": [
+      "shadow mask CRT"
+     ]
+    },
+    {
+     "name": "Aperture grille",
+     "aliases": [
+      "aperture grille CRT"
+     ]
+    },
+    {
+     "name": "CromaClear",
+     "aliases": [
+      "NEC CromaClear",
+      "slot mask"
+     ]
+    },
+    {
+     "name": "Chromatron",
+     "aliases": [
+      "Lawrence tube"
+     ]
+    },
+    {
+     "name": "Penetron",
+     "aliases": [
+      "beam penetration tube",
+      "penetration CRT"
+     ]
+    },
+    {
+     "name": "Beam-index tube",
+     "aliases": [
+      "beam index CRT",
+      "Uniray",
+      "Apple tube"
+     ]
+    },
+    {
+     "name": "Charactron",
+     "aliases": [
+      "shaped beam tube"
+     ]
+    },
+    {
+     "name": "Skiatron",
+     "aliases": [
+      "dark trace tube",
+      "dark-trace CRT"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Cathode-ray_tube",
+     "path": "",
+     "why": "enumerates CRT types and mask designs"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "computing dictionary with period monitor terms"
+    }
+   ]
+  },
+  {
+   "kind": "Recent emitter and backlight technologies",
+   "why": "They are new enough to appear mainly in trade coverage or as sections of OLED and LED articles, not as category members.",
+   "answers": [
+    {
+     "name": "Mini-LED",
+     "aliases": [
+      "miniLED",
+      "mini LED backlight"
+     ]
+    },
+    {
+     "name": "QDEL",
+     "aliases": [
+      "NanoLED",
+      "electroluminescent quantum dot",
+      "QD-EL",
+      "AMQLED"
+     ]
+    },
+    {
+     "name": "Tandem OLED",
+     "aliases": [
+      "stacked OLED",
+      "two-stack OLED"
+     ]
+    },
+    {
+     "name": "WOLED",
+     "aliases": [
+      "white OLED",
+      "WRGB OLED"
+     ]
+    },
+    {
+     "name": "PHOLED",
+     "aliases": [
+      "phosphorescent OLED"
+     ]
+    },
+    {
+     "name": "MLA OLED",
+     "aliases": [
+      "micro lens array OLED",
+      "META OLED"
+     ]
+    },
+    {
+     "name": "LTPO",
+     "aliases": [
+      "LTPO OLED",
+      "low-temperature polycrystalline oxide"
+     ]
+    },
+    {
+     "name": "Dual-cell LCD",
+     "aliases": [
+      "dual layer LCD",
+      "dual-panel LCD"
+     ]
+    },
+    {
+     "name": "OLEDoS",
+     "aliases": [
+      "micro-OLED",
+      "OLED on silicon"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/OLED",
+     "path": "",
+     "why": "sections on OLED structures and materials"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_display_technology",
+     "path": "",
+     "why": "compares display technologies side by side"
+    }
+   ]
+  },
+  {
+   "kind": "Electronic paper generations and low-power reflective displays",
+   "why": "Named e-paper films and reflective technologies are covered inside the E Ink article or under a separate e-paper category.",
+   "answers": [
+    {
+     "name": "E Ink Carta",
+     "aliases": [
+      "Carta"
+     ]
+    },
+    {
+     "name": "E Ink Pearl",
+     "aliases": [
+      "Pearl"
+     ]
+    },
+    {
+     "name": "E Ink Kaleido",
+     "aliases": [
+      "Kaleido",
+      "Kaleido 3"
+     ]
+    },
+    {
+     "name": "E Ink Gallery",
+     "aliases": [
+      "Gallery 3",
+      "ACeP",
+      "Advanced Color ePaper"
+     ]
+    },
+    {
+     "name": "E Ink Triton",
+     "aliases": [
+      "Triton"
+     ]
+    },
+    {
+     "name": "E Ink Spectra",
+     "aliases": [
+      "Spectra 6"
+     ]
+    },
+    {
+     "name": "Mirasol",
+     "aliases": [
+      "IMOD",
+      "interferometric modulator display"
+     ]
+    },
+    {
+     "name": "Memory LCD",
+     "aliases": [
+      "Sharp Memory LCD",
+      "memory-in-pixel",
+      "MIP display"
+     ]
+    },
+    {
+     "name": "Electrochromic display",
+     "aliases": [
+      "ECD"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/E_Ink",
+     "path": "",
+     "why": "lists E Ink film generations"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Electronic_paper",
+     "path": "",
+     "why": "enumerates e-paper technologies"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Electronic paper technology",
+     "path": "",
+     "why": "dedicated e-paper category"
+    }
+   ]
+  },
+  {
+   "kind": "3D, volumetric and near-eye displays",
+   "why": "These are filed under stereoscopy, holography and virtual reality rather than under flat-panel or tube displays.",
+   "answers": [
+    {
+     "name": "Parallax barrier",
+     "aliases": [
+      "parallax barrier display"
+     ]
+    },
+    {
+     "name": "Lenticular display",
+     "aliases": [
+      "lenticular lens display",
+      "lenticular 3D"
+     ]
+    },
+    {
+     "name": "Autostereoscopic display",
+     "aliases": [
+      "glasses-free 3D",
+      "autostereoscopy"
+     ]
+    },
+    {
+     "name": "Volumetric display",
+     "aliases": [
+      "swept-volume display"
+     ]
+    },
+    {
+     "name": "Holographic display",
+     "aliases": [
+      "hologram display",
+      "holography"
+     ]
+    },
+    {
+     "name": "Light field display",
+     "aliases": [
+      "lightfield display"
+     ]
+    },
+    {
+     "name": "Virtual retinal display",
+     "aliases": [
+      "VRD",
+      "retinal projector",
+      "retinal scan display"
+     ]
+    },
+    {
+     "name": "Waveguide display",
+     "aliases": [
+      "optical waveguide display",
+      "holographic waveguide"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Stereoscopy",
+     "path": "",
+     "why": "stereoscopic and glasses-free 3D articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Autostereoscopy",
+     "path": "",
+     "why": "covers glasses-free 3D methods"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Volumetric_display",
+     "path": "",
+     "why": "covers volumetric display types"
+    }
+   ]
+  },
+  {
+   "kind": "Projection light engines and light valves",
+   "why": "Projector imaging systems are categorised under projectors, film or cinema technology, and vendor names hide inside the generic articles.",
+   "answers": [
+    {
+     "name": "SXRD",
+     "aliases": [
+      "Silicon X-tal Reflective Display",
+      "Sony SXRD"
+     ]
+    },
+    {
+     "name": "Eidophor",
+     "aliases": [
+      "Eidophor projector"
+     ]
+    },
+    {
+     "name": "Talaria",
+     "aliases": [
+      "GE Talaria",
+      "General Electric light valve"
+     ]
+    },
+    {
+     "name": "Grating light valve",
+     "aliases": [
+      "GLV"
+     ]
+    },
+    {
+     "name": "Digital micromirror device",
+     "aliases": [
+      "DMD"
+     ]
+    },
+    {
+     "name": "CRT projector",
+     "aliases": [
+      "CRT projection",
+      "three-tube projector"
+     ]
+    },
+    {
+     "name": "Laser phosphor display",
+     "aliases": [
+      "LPD",
+      "Prysm LPD"
+     ]
+    },
+    {
+     "name": "Laser projection",
+     "aliases": [
+      "laser projector",
+      "laser video display",
+      "laser TV"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Projectors",
+     "path": "",
+     "why": "projector types and imaging systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Video_projector",
+     "path": "",
+     "why": "lists projection technologies"
+    }
+   ]
+  },
+  {
+   "kind": "Segment, matrix and incandescent character indicators",
+   "why": "Calculator, clock and instrument readouts are often named by layout or trade name and filed as components, not as display technologies.",
+   "answers": [
+    {
+     "name": "Seven-segment display",
+     "aliases": [
+      "7-segment display",
+      "seven segment LED"
+     ]
+    },
+    {
+     "name": "Fourteen-segment display",
+     "aliases": [
+      "14-segment display",
+      "starburst display"
+     ]
+    },
+    {
+     "name": "Sixteen-segment display",
+     "aliases": [
+      "16-segment display"
+     ]
+    },
+    {
+     "name": "Dot-matrix display",
+     "aliases": [
+      "dot matrix",
+      "LED matrix"
+     ]
+    },
+    {
+     "name": "Numitron",
+     "aliases": [
+      "RCA Numitron",
+      "incandescent filament display"
+     ]
+    },
+    {
+     "name": "Panaplex",
+     "aliases": [
+      "Burroughs Panaplex",
+      "Panaplex display"
+     ]
+    },
+    {
+     "name": "Edge-lit display",
+     "aliases": [
+      "lightguide display",
+      "edge-lit numeric display"
+     ]
+    },
+    {
+     "name": "Eggcrate display",
+     "aliases": [
+      "egg crate display"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Seven-segment_display",
+     "path": "",
+     "why": "describes segment display implementations"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Display_device",
+     "path": "",
+     "why": "lists segment and character display types"
+    }
+   ]
+  }
+ ]
+}

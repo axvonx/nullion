@@ -2775,6 +2775,13 @@
    "redirect": false,
    "to": null
   },
+  "0-walk regular graph": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Walk-regular graph"
+  },
   "0-walk-regular graph": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2802,6 +2809,13 @@
    "rcats": [],
    "redirect": true,
    "to": "N-skeleton"
+  },
+  "1-walk regular graph": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Walk-regular graph"
   },
   "1-walk-regular graph": {
    "disambiguation": false,
@@ -2861,6 +2875,23 @@
    "redirect": false,
    "to": null
   },
+  "ADD": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from initialisms",
+    "Redirects mentioned in hatnotes"
+   ],
+   "redirect": true,
+   "to": "Attention deficit hyperactivity disorder"
+  },
+  "ASG": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "ASG"
+  },
   "AST": {
    "disambiguation": true,
    "fetched": "2026-12-21",
@@ -2912,6 +2943,13 @@
    "redirect": true,
    "to": "Pancyclic graph"
   },
+  "Andersson tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "AA tree"
+  },
   "Arc": {
    "disambiguation": true,
    "fetched": "2026-12-21",
@@ -2926,12 +2964,54 @@
    "redirect": true,
    "to": "BF-graph"
   },
+  "B-graph": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "BF-graph"
+  },
+  "BB tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "BDD": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "BDD"
+  },
+  "BIT": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bit (disambiguation)"
+  },
+  "BMD": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "BMD"
+  },
   "Balanced digraph": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Directed graph"
+  },
+  "Bayes net": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bayesian network"
   },
   "Bi-Varigated graphs": {
    "disambiguation": false,
@@ -3004,6 +3084,27 @@
    "rcats": [],
    "redirect": false,
    "to": "Blossom"
+  },
+  "Burkhard-Keller tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "BK-tree"
+  },
+  "CDT": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "CDT"
+  },
+  "Caenorhabditis elegans connectome": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Cayley diagram": {
    "disambiguation": false,
@@ -3126,6 +3227,13 @@
    "redirect": false,
    "to": null
   },
+  "DAFSA": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Deterministic acyclic finite state automaton"
+  },
   "DAG structure": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -3133,12 +3241,33 @@
    "redirect": true,
    "to": "Directed acyclic graph"
   },
+  "DAWG": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dawg"
+  },
+  "DBN": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "DBN"
+  },
   "DGM graph": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "DRG": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "DRG"
   },
   "De Bruijn diagram": {
    "disambiguation": false,
@@ -3256,12 +3385,26 @@
    "redirect": true,
    "to": "Convex bipartite graph"
   },
+  "EMST": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "EMST"
+  },
   "ER graph": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Erdős–Rényi model"
+  },
+  "ERGM": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Extended Range Guided Munition"
   },
   "Edge graph of a polytope": {
    "disambiguation": false,
@@ -3290,6 +3433,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Null graph"
+  },
+  "Erdős number graph": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Even-cycle-free graph": {
    "disambiguation": false,
@@ -3382,6 +3532,13 @@
    "redirect": true,
    "to": "Pseudoforest"
   },
+  "GSS": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "GSS"
+  },
   "Gabber–Galil graph": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -3431,6 +3588,15 @@
    "redirect": false,
    "to": null
   },
+  "HNSW": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from initialisms"
+   ],
+   "redirect": true,
+   "to": "Hierarchical navigable small world"
+  },
   "HS graph": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -3479,6 +3645,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Critical graph"
+  },
+  "K-dimensional tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "K3311 family": {
    "disambiguation": false,
@@ -3543,6 +3716,27 @@
    "redirect": false,
    "to": null
   },
+  "LCRS tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Left-child right-sibling binary tree"
+  },
+  "LLRB tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Left-leaning red–black tree"
+  },
+  "LSM tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Labeled tree": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -3596,6 +3790,13 @@
    "redirect": true,
    "to": "Tree (graph theory)"
   },
+  "MRF": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "MRF"
+  },
   "Margulis graph": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -3603,12 +3804,26 @@
    "redirect": false,
    "to": null
   },
+  "Markov network": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Markov random field"
+  },
   "Max-cardinality ordering": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Chordal graph"
+  },
+  "MaxEnt graph": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Maximal outerplanar graph": {
    "disambiguation": false,
@@ -3698,6 +3913,13 @@
    "redirect": true,
    "to": "Planar graph"
   },
+  "OBST": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Ordered Tree": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -3753,6 +3975,27 @@
    "rcats": [],
    "redirect": false,
    "to": "PDAG"
+  },
+  "PGM": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "PGM"
+  },
+  "PR-tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PSLG": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Planar straight-line graph"
   },
   "Paley tournament": {
    "disambiguation": false,
@@ -3829,6 +4072,20 @@
    "redirect": true,
    "to": "Squaregraph"
   },
+  "RDN": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "RDN"
+  },
+  "RMST": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "RMST"
+  },
   "Regular directed graph": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -3856,6 +4113,23 @@
    "rcats": [],
    "redirect": true,
    "to": "Tree (graph theory)"
+  },
+  "SDD": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "SDD"
+  },
+  "SDG": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from initialisms",
+    "Redirects mentioned in hatnotes"
+   ],
+   "redirect": true,
+   "to": "Sustainable Development Goals"
   },
   "Scale-free ideal network": {
    "disambiguation": false,
@@ -3983,6 +4257,13 @@
    "redirect": false,
    "to": null
   },
+  "TIN": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "TIN"
+  },
   "Theorem P": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -4066,6 +4347,15 @@
    ],
    "redirect": true,
    "to": "Directed graph"
+  },
+  "VP-tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Vantage-point tree"
   },
   "Vertex-edge graph of a polytope": {
    "disambiguation": false,
@@ -4151,6 +4441,13 @@
    "redirect": true,
    "to": "Directed acyclic graph"
   },
+  "ZDD": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Zero-suppressed decision diagram"
+  },
   "acyclic digraph": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -4207,12 +4504,26 @@
    "redirect": false,
    "to": "Arcs"
   },
+  "belief network": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bayesian network"
+  },
   "binary Hamming graph": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "binary indexed tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fenwick tree"
   },
   "bipartite chordal graph": {
    "disambiguation": false,
@@ -4369,6 +4680,13 @@
    "redirect": true,
    "to": "Critical graph"
   },
+  "decision network": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Influence diagram"
+  },
   "derived graph": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -4410,6 +4728,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Line graph"
+  },
+  "eertree": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "even-cycle-free graphs": {
    "disambiguation": false,
@@ -4488,6 +4813,13 @@
    "redirect": false,
    "to": null
   },
+  "hyperbolic random graph": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "hypohamiltonian": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -4540,6 +4872,13 @@
   "k-nearest neighbour graph": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "kNN graph": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -4621,6 +4960,20 @@
    "redirect": false,
    "to": null
   },
+  "overlap graph": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Intersection graph"
+  },
+  "palindromic tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "pancake network": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -4679,6 +5032,15 @@
    "redirect": false,
    "to": null
   },
+  "probabilistic graphical model": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from long names"
+   ],
+   "redirect": true,
+   "to": "Graphical model"
+  },
   "propositional DAG": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -4705,6 +5067,13 @@
   "quasi-median graph": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "recursive matrix": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -4754,6 +5123,13 @@
   "small rhombicuboctahedral graph": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "spine-leaf": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -4828,6 +5204,13 @@
    "redirect": false,
    "to": null
   },
+  "tree heap": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "tripartite graphs": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -4885,6 +5268,22 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "universal B-tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "UB-tree"
+  },
+  "vEB tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Van Emde Boas tree"
   },
   "vertex-edge graph": {
    "disambiguation": false,

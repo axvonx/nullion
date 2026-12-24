@@ -1,0 +1,448 @@
+{
+ "cid": "intel-microarchitecture",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Atom and E-core core designs beyond the headline ones",
+   "why": "The wiki category holds one article per famous Atom core, so shrinks and successors that live only as article sections or redirects (Saltwell, Airmont, Goldmont Plus, the newer -mont cores) are not listed.",
+   "answers": [
+    {
+     "name": "Saltwell",
+     "aliases": [
+      "Atom Saltwell"
+     ]
+    },
+    {
+     "name": "Airmont",
+     "aliases": [
+      "Atom Airmont"
+     ]
+    },
+    {
+     "name": "Goldmont Plus",
+     "aliases": [
+      "Goldmont+",
+      "goldmont-plus"
+     ]
+    },
+    {
+     "name": "Crestmont",
+     "aliases": []
+    },
+    {
+     "name": "Skymont",
+     "aliases": []
+    },
+    {
+     "name": "Darkmont",
+     "aliases": []
+    },
+    {
+     "name": "Bonnell",
+     "aliases": [
+      "Atom Bonnell"
+     ]
+    },
+    {
+     "name": "Lakemont",
+     "aliases": [
+      "Quark core"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux/arch/x86/include/asm/intel-family.h",
+     "path": "",
+     "why": "enumerates ATOM_SALTWELL, ATOM_AIRMONT, ATOM_GOLDMONT_PLUS, ATOM_CRESTMONT and the other Atom cores"
+    },
+    {
+     "kind": "local",
+     "ref": "src/llvm/llvm/lib/TargetParser/X86TargetParser.cpp",
+     "path": "",
+     "why": "CPU name table: bonnell, saltwell, goldmont-plus, tremont, gracemont"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Intel_CPU_microarchitectures",
+     "path": "",
+     "why": "lists every Atom core generation"
+    }
+   ]
+  },
+  {
+   "kind": "P-core 'Cove' core designs",
+   "why": "Since Ice Lake, Intel names the core separately from the chip, and those core names are mostly redirects or sections rather than category members.",
+   "answers": [
+    {
+     "name": "Sunny Cove",
+     "aliases": []
+    },
+    {
+     "name": "Willow Cove",
+     "aliases": []
+    },
+    {
+     "name": "Cypress Cove",
+     "aliases": []
+    },
+    {
+     "name": "Golden Cove",
+     "aliases": []
+    },
+    {
+     "name": "Raptor Cove",
+     "aliases": []
+    },
+    {
+     "name": "Redwood Cove",
+     "aliases": []
+    },
+    {
+     "name": "Lion Cove",
+     "aliases": []
+    },
+    {
+     "name": "Cougar Cove",
+     "aliases": []
+    },
+    {
+     "name": "Palm Cove",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Intel_CPU_microarchitectures",
+     "path": "",
+     "why": "lists the core names per generation"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Golden_Cove",
+     "path": "",
+     "why": "names predecessor and successor Cove cores"
+    }
+   ]
+  },
+  {
+   "kind": "Recent client and server generation codenames",
+   "why": "These chips launched recently and their articles are often filed under processor or Xeon categories, not the microarchitecture category.",
+   "answers": [
+    {
+     "name": "Meteor Lake",
+     "aliases": [
+      "MTL"
+     ]
+    },
+    {
+     "name": "Arrow Lake",
+     "aliases": [
+      "ARL"
+     ]
+    },
+    {
+     "name": "Lunar Lake",
+     "aliases": [
+      "LNL"
+     ]
+    },
+    {
+     "name": "Panther Lake",
+     "aliases": [
+      "PTL"
+     ]
+    },
+    {
+     "name": "Sapphire Rapids",
+     "aliases": [
+      "SPR"
+     ]
+    },
+    {
+     "name": "Emerald Rapids",
+     "aliases": [
+      "EMR"
+     ]
+    },
+    {
+     "name": "Granite Rapids",
+     "aliases": [
+      "GNR"
+     ]
+    },
+    {
+     "name": "Sierra Forest",
+     "aliases": [
+      "SRF"
+     ]
+    },
+    {
+     "name": "Clearwater Forest",
+     "aliases": [
+      "CWF"
+     ]
+    },
+    {
+     "name": "Cooper Lake",
+     "aliases": [
+      "CPX"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux/arch/x86/include/asm/intel-family.h",
+     "path": "",
+     "why": "defines METEORLAKE, ARROWLAKE, LUNARLAKE, GRANITERAPIDS, SIERRAFOREST and others"
+    },
+    {
+     "kind": "local",
+     "ref": "src/llvm/llvm/lib/TargetParser/X86TargetParser.cpp",
+     "path": "",
+     "why": "CPU names: sapphirerapids, emeraldrapids, arrowlake, lunarlake, pantherlake, clearwaterforest"
+    }
+   ]
+  },
+  {
+   "kind": "Itanium core generations",
+   "why": "The Itanium cores are sections of the Itanium article, not standalone pages in the microarchitecture category.",
+   "answers": [
+    {
+     "name": "Merced",
+     "aliases": [
+      "Itanium Merced"
+     ]
+    },
+    {
+     "name": "McKinley",
+     "aliases": [
+      "Itanium 2 McKinley"
+     ]
+    },
+    {
+     "name": "Madison",
+     "aliases": []
+    },
+    {
+     "name": "Deerfield",
+     "aliases": []
+    },
+    {
+     "name": "Montecito",
+     "aliases": []
+    },
+    {
+     "name": "Montvale",
+     "aliases": []
+    },
+    {
+     "name": "Tukwila",
+     "aliases": []
+    },
+    {
+     "name": "Poulson",
+     "aliases": []
+    },
+    {
+     "name": "Kittson",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Itanium",
+     "path": "",
+     "why": "history section names each core generation"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Intel_Itanium_processors",
+     "path": "",
+     "why": "groups the processors by core codename"
+    }
+   ]
+  },
+  {
+   "kind": "P5 and P6 era core codenames",
+   "why": "The P5 and P6 families are single category pages, while their per-core codenames appear only in tables inside those pages.",
+   "answers": [
+    {
+     "name": "P54C",
+     "aliases": []
+    },
+    {
+     "name": "P55C",
+     "aliases": [
+      "Pentium MMX core"
+     ]
+    },
+    {
+     "name": "Tillamook",
+     "aliases": []
+    },
+    {
+     "name": "Klamath",
+     "aliases": []
+    },
+    {
+     "name": "Deschutes",
+     "aliases": []
+    },
+    {
+     "name": "Mendocino",
+     "aliases": []
+    },
+    {
+     "name": "Covington",
+     "aliases": []
+    },
+    {
+     "name": "Katmai",
+     "aliases": []
+    },
+    {
+     "name": "Coppermine",
+     "aliases": []
+    },
+    {
+     "name": "Tualatin",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/P6_(microarchitecture)",
+     "path": "",
+     "why": "lists the P6 cores"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/P5_(microarchitecture)",
+     "path": "",
+     "why": "lists the P5 cores"
+    }
+   ]
+  },
+  {
+   "kind": "NetBurst and Core 2 core codenames",
+   "why": "The NetBurst and Core articles cover whole families, so per-core codenames such as Foster, Gallatin, Cedar Mill and Penryn appear only inside them.",
+   "answers": [
+    {
+     "name": "Foster",
+     "aliases": []
+    },
+    {
+     "name": "Prestonia",
+     "aliases": []
+    },
+    {
+     "name": "Gallatin",
+     "aliases": []
+    },
+    {
+     "name": "Cedar Mill",
+     "aliases": []
+    },
+    {
+     "name": "Smithfield",
+     "aliases": []
+    },
+    {
+     "name": "Presler",
+     "aliases": []
+    },
+    {
+     "name": "Merom",
+     "aliases": []
+    },
+    {
+     "name": "Conroe",
+     "aliases": []
+    },
+    {
+     "name": "Penryn",
+     "aliases": []
+    },
+    {
+     "name": "Wolfdale",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/NetBurst",
+     "path": "",
+     "why": "lists the NetBurst cores"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Intel_Core_(microarchitecture)",
+     "path": "",
+     "why": "lists the Core cores"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux/arch/x86/include/asm/intel-family.h",
+     "path": "",
+     "why": "defines CORE_YONAH, CORE2_MEROM, CORE2_PENRYN, CORE2_DUNNINGTON"
+    }
+   ]
+  },
+  {
+   "kind": "Cancelled or announced future designs",
+   "why": "Cancelled and not-yet-launched designs rarely get category membership, because their pages are stubs or redirects.",
+   "answers": [
+    {
+     "name": "Larrabee",
+     "aliases": []
+    },
+    {
+     "name": "Knights Hill",
+     "aliases": []
+    },
+    {
+     "name": "Tejas",
+     "aliases": []
+    },
+    {
+     "name": "Diamond Rapids",
+     "aliases": [
+      "DMR"
+     ]
+    },
+    {
+     "name": "Nova Lake",
+     "aliases": [
+      "NVL"
+     ]
+    },
+    {
+     "name": "Timna",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Intel_CPU_microarchitectures",
+     "path": "",
+     "why": "includes cancelled and future rows"
+    },
+    {
+     "kind": "local",
+     "ref": "src/llvm/llvm/lib/TargetParser/X86TargetParser.cpp",
+     "path": "",
+     "why": "includes diamondrapids and novalake targets"
+    }
+   ]
+  }
+ ]
+}

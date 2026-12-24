@@ -1,4 +1,89 @@
 {
+ "AABB": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "AABB is a bounding shape alone, explicitly out of scope."
+  }
+ ],
+ "Adaptive k-d tree": [
+  {
+   "first_why": "Adaptive k-d tree is a geometric structure, not clearly for collision detection.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "k-d tree",
+   "outcome": "aliased to k-d tree",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Variant of the k-d tree"
+  }
+ ],
+ "Additive CCD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Additive CCD is a real continuous collision detection method (Li et al. 2021)."
+  }
+ ],
+ "Automatic box pruning": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Automatic box pruning is a named broad-phase method (Pierre Terdiman, ICE/PhysX)."
+  }
+ ],
+ "BVH in JavaScript": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Wikipedia link title for an implementation, not a method name."
+  }
+ ],
+ "BVTT front tracking": [
+  {
+   "first_why": "BVTT front tracking is real, but the name is niche and unsourced.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Bounding volume test tree front tracking, a known BVH collision method"
+  }
+ ],
+ "Balaban's algorithm": [
+  {
+   "first_why": "Balaban's algorithm is for segment intersection, not clearly collision detection.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Line-segment intersection reporting, not shape collision detection"
+  }
+ ],
+ "Bernstein sign classification": [
+  {
+   "first_why": "Bernstein sign classification is a real CCD technique (Tang et al.), but obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Tang et al. 2014 exact continuous collision detection method"
+  }
+ ],
  "Box pruning": [
   {
    "first_why": "Box pruning is a real broad-phase method (Terdiman), but near sweep-and-prune; owner decides.",
@@ -9,6 +94,18 @@
    "verdict": "accept",
    "when": "2026-12-22 05:14 UTC",
    "why": "Terdiman's named single-axis broad-phase method in OPCODE, distinct from full sweep and prune."
+  }
+ ],
+ "BoxTree": [
+  {
+   "first_why": "BoxTree is a real bounding-volume hierarchy (Zachmann), but the name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Zachmann's BoxTree hierarchy built for collision detection"
   }
  ],
  "Bridson continuous collision detection": [
@@ -23,6 +120,24 @@
    "why": "Bridson–Fedkiw–Anderson robust cloth CCD; 'Bridson's method' is a common name for it."
   }
  ],
+ "C2A": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "C2A, controlled conservative advancement, is a real CCD method (Tang et al.)."
+  }
+ ],
+ "CInDeR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "CInDeR is a real collision detection system from UNC (Cohen, Lin et al.)."
+  }
+ ],
  "Cameron's enhanced GJK": [
   {
    "of": "GJK",
@@ -31,6 +146,42 @@
    "verdict": "alias",
    "when": "2026-12-22 05:14 UTC",
    "why": "Cameron's enhanced GJK is a variant of GJK (hill-climbing/caching)."
+  }
+ ],
+ "Chazelle-Edelsbrunner algorithm": [
+  {
+   "first_why": "Chazelle-Edelsbrunner is for segment intersection; not clearly collision detection.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Segment intersection algorithm, not collision detection between shapes"
+  }
+ ],
+ "DCOL": [
+  {
+   "first_why": "DCOL is a real differentiable collision detection method, but modern and niche.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Differentiable collision detection method for convex primitives (Tracy et al.)"
+  }
+ ],
+ "DEFORMCD": [
+  {
+   "first_why": "DEFORMCD is a UNC deformable-model collision package; real but a package.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "UNC deformable-model collision detection package, like RAPID"
   }
  ],
  "Devillers–Guigue triangle test": [
@@ -45,6 +196,74 @@
    "why": "Named triangle–triangle test; scope lists Möller's triangle–triangle test as in."
   }
  ],
+ "Discrete Voronoi Diagrams (DVD)": [
+  {
+   "first_why": "Discrete Voronoi diagram proximity method is real; scope fit uncertain.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Sud et al. GPU proximity and collision method via discrete Voronoi diagrams"
+  }
+ ],
+ "Dual hierarchies for multi-resolution collision detection": [
+  {
+   "first_why": "Paper title on multi-resolution collision detection; a method but a title.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Paper title, not a method name"
+  }
+ ],
+ "Dynamic BVH": [
+  {
+   "of": "BVH",
+   "outcome": "aliased to AABB tree",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Dynamic BVH in C# is an implementation of bounding volume hierarchy."
+  }
+ ],
+ "Enhanced GJK": [
+  {
+   "of": "GJK",
+   "outcome": "aliased to GJK",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Cameron's enhanced GJK is a variant of GJK."
+  }
+ ],
+ "Fast Continuous Collision Detection for Articulated Models": [
+  {
+   "first_why": "Paper title; a CCD method for articulated models, not a short name.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Paper title, not a method name"
+  }
+ ],
+ "Fieldtree": [
+  {
+   "first_why": "Fieldtree is a spatial data structure, not specifically collision detection.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Database spatial index, not a collision method"
+  }
+ ],
  "Gottschalk OBB overlap test": [
   {
    "of": "separating axis theorem",
@@ -53,6 +272,151 @@
    "verdict": "alias",
    "when": "2026-12-22 05:14 UTC",
    "why": "Gottschalk's OBB overlap test is SAT applied to OBBs (RAPID)."
+  }
+ ],
+ "Growth distance": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Growth distance (Ong-Gilbert) is a real named penetration and distance method."
+  }
+ ],
+ "Guigue-Devillers triangle-triangle test": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Guigue-Devillers triangle-triangle test is a real named test, like Möller's."
+  }
+ ],
+ "H-COLLIDE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "H-COLLIDE is a real UNC package, listed on the UNC collision page."
+  }
+ ],
+ "H-Walk": [
+  {
+   "first_why": "H-Walk is a real hierarchical walk from Dobkin-Kirkpatrick-related work, obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Guibas–Hsu–Zhang hierarchical distance computation for moving convex bodies"
+  }
+ ],
+ "HPCCD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "HPCCD is a real named CCD method (Kim et al.)."
+  }
+ ],
+ "Hierarchical grid": [
+  {
+   "of": "uniform grid",
+   "outcome": "aliased to uniform grid",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Hierarchical grid is a grid-based broad phase variant."
+  }
+ ],
+ "IMMPACT": [
+  {
+   "first_why": "IMMPACT is a UNC collision package; real but unclear scope.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "UNC massive-model interactive collision detection system"
+  }
+ ],
+ "Image-space collision detection": [
+  {
+   "first_why": "Image-space collision detection is a real family of methods, but a generic term.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Established named family of GPU and rasterization collision methods"
+  }
+ ],
+ "Implicit k-d tree": [
+  {
+   "first_why": "Implicit k-d tree is a spatial structure; collision use not established.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "k-d tree",
+   "outcome": "aliased to k-d tree",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Variant of the k-d tree"
+  }
+ ],
+ "InTouch": [
+  {
+   "first_why": "InTouch is a UNC haptic collision package; unclear method.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Haptic painting application, not a collision method"
+  }
+ ],
+ "Incremental sweep and prune": [
+  {
+   "of": "sweep and prune",
+   "outcome": "aliased to sweep and prune",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Incremental SAP is a variant of sweep and prune."
+  }
+ ],
+ "Inner sphere tree": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Inner sphere trees are a real named collision detection structure (Weller)."
+  }
+ ],
+ "Interval root finder": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Interval root finder is a real CCD method (Snyder; Redon)."
+  }
+ ],
+ "Interval root finder CCD": [
+  {
+   "of": "Interval root finder",
+   "outcome": "left: alias of 'Interval root finder', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Same method with CCD appended."
   }
  ],
  "Muller–Preparata algorithm": [
@@ -64,6 +428,15 @@
    "why": "Muller–Preparata is a real convex polyhedra intersection detection algorithm using Dobkin–Kirkpatrick-style hierarchy."
   }
  ],
+ "Multi box pruning": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Multi box pruning is a named broad-phase method (Terdiman, PhysX)."
+  }
+ ],
  "Multi-SAP": [
   {
    "outcome": "accepted",
@@ -71,6 +444,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:14 UTC",
    "why": "Multi-SAP is a real broad-phase method (Bullet's multi sweep and prune)."
+  }
+ ],
+ "NBS contact detection": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Munjiza's NBS is a real named contact detection algorithm."
   }
  ],
  "Nesterov-accelerated GJK": [
@@ -84,6 +466,49 @@
    "verdict": "alias",
    "when": "2026-12-22 05:14 UTC",
    "why": "Montaut et al.'s accelerated variant of GJK."
+  },
+  {
+   "first_why": "Nesterov-accelerated GJK is a real 2023 paper variant of GJK; naming by variant uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Gilbert–Johnson–Keerthi (GJK)",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 0/1; flagged (stayed in the Inbox): O'Rourke convex polygon intersection (O'Rourke's linear-time convex polygon intersection is a real algorithm (Computational Geometry in C), but it computes the intersection region of two polygons, and it is a single pairwise test rather than a named collision detection method. No source line or article supports it, and the evidence is only a model's memory. The scope also excludes single pair tests.)",
+   "verdict": "alias",
+   "when": "2026-12-22 19:03 UTC",
+   "why": "Montaut et al.'s accelerated variant of GJK."
+  },
+  {
+   "first_why": "Nesterov-accelerated GJK is a real 2023 paper (Montaut et al.), but no source here.",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "Gilbert–Johnson–Keerthi (GJK)",
+   "outcome": "left: alias of 'Gilbert–Johnson–Keerthi (GJK)', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Montaut et al. accelerated variant of GJK (GJK++)"
+  }
+ ],
+ "Nolan Walker": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "A person's name, not an algorithm."
+  }
+ ],
+ "Normal cone culling": [
+  {
+   "first_why": "Normal cone culling is a real self-collision technique, but a generic name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Volino–Thalmann self-collision culling technique for deformable meshes"
   }
  ],
  "O'Rourke convex polygon intersection": [
@@ -93,6 +518,29 @@
    "verdict": "accept",
    "when": "2026-12-22 05:14 UTC",
    "why": "O'Rourke's convex polygon intersection is a real named linear-time algorithm."
+  },
+  {
+   "outcome": "left: the precision guard flagged it (O'Rourke's linear-time convex polygon intersection is a real algorithm (Computational Geometry in C), but it computes the intersection region of two polygons, and it is a single pairwise test rather than a named collision detection method. No source line or article supports it, and the evidence is only a model's memory. The scope also excludes single pair tests.)",
+   "run": "precision check 0/1; flagged (stayed in the Inbox): O'Rourke convex polygon intersection (O'Rourke's linear-time convex polygon intersection is a real algorithm (Computational Geometry in C), but it computes the intersection region of two polygons, and it is a single pairwise test rather than a named collision detection method. No source line or article supports it, and the evidence is only a model's memory. The scope also excludes single pair tests.)",
+   "verdict": "accept",
+   "when": "2026-12-22 19:03 UTC",
+   "why": "Real named linear-time convex polygon intersection algorithm (O'Rourke et al.); fits the accepts line."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "O'Rourke et al. linear-time convex polygon intersection is a real named algorithm."
+  }
+ ],
+ "OPCODE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "OPCODE is a real named collision detection library and method (Terdiman)."
   }
  ],
  "Optimized spatial hashing": [
@@ -105,6 +553,186 @@
    "why": "Optimized spatial hashing (Teschner et al.) is a spatial hash variant."
   }
  ],
+ "PIVOT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "PIVOT is a real UNC collision package, listed on UNC pages."
+  }
+ ],
+ "Priority R-tree": [
+  {
+   "first_why": "Priority R-tree is a spatial index, not clearly collision detection.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "R-tree database index variant, not collision detection"
+  }
+ ],
+ "Provot's cubic CCD": [
+  {
+   "first_why": "Provot's cubic coplanarity CCD is real for cloth, but the name is informal.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Provot 1997 cubic coplanarity continuous collision test for cloth"
+  }
+ ],
+ "Q-Collide": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Q-Collide is a real UNC collision detection package."
+  }
+ ],
+ "Quick-CULLIDE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Quick-CULLIDE is a real GPU-based collision detection algorithm (Govindaraju)."
+  }
+ ],
+ "QuickCD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "QuickCD is a real UNC collision detection package."
+  }
+ ],
+ "R*-tree": [
+  {
+   "first_why": "R*-tree is a spatial index; collision use is not its defining purpose.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Database spatial index; collision detection is not its defining purpose."
+  }
+ ],
+ "R+-tree": [
+  {
+   "first_why": "R+-tree is a spatial index; collision use is not its defining purpose.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Database spatial index; collision detection is not its defining purpose."
+  }
+ ],
+ "RECODE": [
+  {
+   "first_why": "RECODE is a real rendering-based method, but little known.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Baciu et al. image-based collision detection algorithm"
+  }
+ ],
+ "RSS tree": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "RSS tree is a real bounding hierarchy used in PQP; named method."
+  }
+ ],
+ "Reliable Continuous Collision Detection": [
+  {
+   "first_why": "Paper title on CCD (Tang et al.); a method but descriptive title.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Descriptive paper title, not a method name a player would type."
+  }
+ ],
+ "Representative triangles": [
+  {
+   "first_why": "Representative triangles is a real technique (Tang), but a generic name.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Curtis–Tamstorf–Manocha deformable collision culling method"
+  }
+ ],
+ "SOLID": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "SOLID is a real collision detection library (van den Bergen), named method."
+  }
+ ],
+ "SWIFT++": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "SWIFT++ is a named UNC collision detection library using hierarchical decomposition."
+  }
+ ],
+ "Self-CCD": [
+  {
+   "first_why": "Self-CCD is a named self-collision CCD method (Tang et al.).",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Named UNC GAMMA method for continuous self-collision detection of deformable meshes."
+  }
+ ],
+ "Signed distance field collision": [
+  {
+   "first_why": "SDF collision is a real approach, but a generic description.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Widely named distance-field collision detection approach"
+  }
+ ],
+ "Signed volumes method": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Signed volumes method is a real GJK subalgorithm variant (Montanari et al.)."
+  }
+ ],
  "Speculative contacts": [
   {
    "outcome": "accepted",
@@ -114,6 +742,15 @@
    "why": "Speculative contacts is a named continuous collision detection technique."
   }
  ],
+ "TightCCD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "TightCCD is a real named CCD method (Wang, Ferguson et al.)."
+  }
+ ],
  "Voxmap-PointShell": [
   {
    "outcome": "accepted",
@@ -121,6 +758,55 @@
    "verdict": "accept",
    "when": "2026-12-22 05:14 UTC",
    "why": "Voxmap-PointShell is a real Boeing collision detection algorithm (McNeely et al.)."
+  }
+ ],
+ "axis-aligned bounding box (AABB) overlap test": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Single AABB overlap test is explicitly out of scope."
+  }
+ ],
+ "collision detection and proximity query packages": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Generic page heading, not an algorithm name."
+  }
+ ],
+ "gProximity": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "g-Proximity is a real GPU collision/proximity query library using BVH."
+  }
+ ],
+ "gSaP": [
+  {
+   "first_why": "gSaP is a real GPU sweep and prune, but could alias Sweep and prune.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Sweep and prune",
+   "outcome": "aliased to sweep and prune",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "GPU parallel variant of sweep and prune"
+  }
+ ],
+ "openGJK": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "openGJK is a named GJK implementation; GJK-family narrow phase."
   }
  ]
 }

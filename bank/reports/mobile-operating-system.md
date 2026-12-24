@@ -216,6 +216,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/mobile-operating-system.md: 1.
 - Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-23 01:00 UTC (Sonnet; its 17 unsure to Opus, which answered 15; precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.))
+
+- Accepted into their suggested tiers as (auto), no source names them (8): China Operating System, H5OS, Indus OS, MOAP, Mobile NixOS, MoCor, Sirin OS, Volla OS.
+- Folded into an existing answer as an alias (9): EPOC16 -> EPOC, SIBO -> EPOC, Smartphone 2002 -> Windows Mobile, Symbian Anna -> Symbian, Symbian Belle -> Symbian, S60 5th Edition -> Symbian, Symbian^1 -> Symbian, Symbian^2 -> Symbian, UBports -> Ubuntu Touch.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/mobile-operating-system.md: 48.
+- Left for you in the Inbox: 8 (8 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Precision sample
 
 20/20 sampled answers are members (100%); 19/20 also have an acceptable tier. Not members: none.

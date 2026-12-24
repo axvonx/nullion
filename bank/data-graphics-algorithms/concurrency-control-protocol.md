@@ -23,6 +23,9 @@ id: concurrency-control-protocol · domain: data-graphics-algorithms · status: 
 - strict timestamp ordering (auto)
 - TLRW (auto)
 
+## Memory leak
+- Janus (auto)
+
 ## Race condition
 - Index locking | Index lock (auto)
 - Altruistic locking (auto)
@@ -79,14 +82,47 @@ id: concurrency-control-protocol · domain: data-graphics-algorithms · status: 
 - Kung–Robinson optimistic concurrency control | Kung-Robinson OCC (auto)
 - commitment ordering | Commit ordering (auto)
 - Cautious waiting (auto)
-- LSA (auto)
+- LSA | Lazy Snapshot Algorithm (auto)
 - MaaT (auto)
 - Orthogonal key-value locking | OKVL (auto)
 - Wait-depth limited (auto)
+- Bamboo (auto)
+- Caracal (auto)
+- Clock-SI (auto)
+- Detock (auto)
+- DrTM (auto)
+- Granola (auto)
+- IC3 (auto)
+- InvalSTM (auto)
+- JVSTM (auto)
+- MDCC (auto)
+- OLFIT | Optimistic Latch-Free Index Traversal (auto)
+- OPT-WAIT (auto)
+- PWV (auto)
+- Plor (auto)
+- RSTM (auto)
+- TAPIR | Transactional Application Protocol for Inconsistent Replication (auto)
+- WAIT-50 (auto)
+- Backward-oriented optimistic concurrency control | BOCC (auto)
+- Forward-oriented optimistic concurrency control | FOCC (auto)
+- Multiversion optimistic concurrency control (auto)
+- Primary copy locking (auto)
+- ARIES/IM | ARIES Index Management (auto)
+- 2PL-HP | two-phase locking high priority (auto)
+- Percolator (auto)
+- Precisely Serializable Snapshot Isolation (auto)
+- Rococo (auto)
+- Read/write priority ceiling protocol | RW-PCP (auto)
+- SLOG (auto)
+- Speculative concurrency control | SCC (auto)
+- Very Lightweight Locking | VLL (auto)
+- Escrow locking (auto)
 
 ## Bit Flip
 - Lehman-Yao B-link protocol
   note: Lehman and Yao's 1981 B-link tree adds right-link pointers so that searches take no locks at all, and PostgreSQL's B-tree indexes (nbtree) implement it to this day.
 
 ## Inbox
-- ARIES/IM (suggested: race)
+- FaRM (suggested: heisenbug)
+- Lanin–Shasha (suggested: heisenbug)
+- OPT-SACRIFICE (suggested: heisenbug)

@@ -1,5 +1,5 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "Chronofold": [
@@ -13,6 +13,14 @@
   "CvRDT": [
    "cvrdt",
    3
+  ],
+  "Eg-walker": [
+   "eg-walker",
+   9
+  ],
+  "FugueMax": [
+   "fuguemax",
+   2
   ],
   "G-Counter": [
    "g-counter",
@@ -29,6 +37,10 @@
   "MV-Register": [
    "multi-value register",
    2
+  ],
+  "Merkle-CRDT": [
+   "merkle-crdt",
+   1
   ],
   "OR-Set": [
    "or-set",
@@ -49,6 +61,10 @@
   "RGA": [
    "replicated growable array",
    2
+  ],
+  "RGASplit": [
+   "rgasplit",
+   1
   ]
  },
  "since": "2024-12-01"

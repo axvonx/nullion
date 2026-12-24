@@ -1,0 +1,49 @@
+{
+ "since": "e4d86daa402eb551b51c156c3549f92fb2de24f1",
+ "new": 26,
+ "flags": [
+  {
+   "name": "2004 Los Angeles air traffic control shutdown",
+   "v": "same",
+   "why": "Same 2004 LA ATC radio system 32-bit countdown failure",
+   "of": "2004 Los Angeles air traffic control outage"
+  },
+  {
+   "name": "2016 GPS 13-microsecond error",
+   "v": "same",
+   "why": "Same January 2016 GPS timing error",
+   "of": "2016 GPS 13-microsecond anomaly"
+  },
+  {
+   "name": "Deep Impact spacecraft time overflow",
+   "v": "same",
+   "why": "Same Deep Impact clock overflow, longer form",
+   "of": "Deep Impact time overflow"
+  },
+  {
+   "name": "gpsd October 2021 rollover bug",
+   "v": "same",
+   "why": "Same gpsd week rollover bug, month added",
+   "of": "gpsd 2021 rollover bug"
+  },
+  {
+   "name": "iPhone New Year alarm bug",
+   "v": "same",
+   "why": "Same 2011 iPhone New Year alarm failure",
+   "of": "iOS New Year's alarm bug"
+  },
+  {
+   "name": "Japanese era change problem",
+   "v": "same",
+   "why": "Same Reiwa era transition date bug",
+   "of": "Japanese calendar era bug"
+  },
+  {
+   "name": "Linux 497-day jiffies wraparound",
+   "v": "same",
+   "why": "Same Linux 32-bit jiffies counter wraparound",
+   "of": "jiffies wraparound"
+  }
+ ],
+ "applied": true
+}

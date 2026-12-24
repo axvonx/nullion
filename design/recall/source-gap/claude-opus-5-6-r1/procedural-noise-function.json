@@ -1,0 +1,543 @@
+{
+ "cid": "procedural-noise-function",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Noise functions from graphics research papers",
+   "why": "The sources are code enums and a small Wikipedia category, which cover what libraries ship rather than what SIGGRAPH, EGSR or CGF papers propose.",
+   "answers": [
+    {
+     "name": "Wavelet noise",
+     "aliases": [
+      "Cook-DeRose noise"
+     ]
+    },
+    {
+     "name": "Gabor noise",
+     "aliases": [
+      "sparse Gabor convolution noise",
+      "Gabor kernel noise"
+     ]
+    },
+    {
+     "name": "Sparse convolution noise",
+     "aliases": [
+      "Lewis noise",
+      "sparse convolution"
+     ]
+    },
+    {
+     "name": "Phasor noise",
+     "aliases": [
+      "procedural phasor noise"
+     ]
+    },
+    {
+     "name": "Anisotropic noise",
+     "aliases": [
+      "Goldberg anisotropic noise"
+     ]
+    },
+    {
+     "name": "Better gradient noise",
+     "aliases": [
+      "Kensler noise"
+     ]
+    },
+    {
+     "name": "Local random-phase noise",
+     "aliases": [
+      "LRP noise",
+      "local random phase noise"
+     ]
+    },
+    {
+     "name": "Spot noise",
+     "aliases": [
+      "van Wijk spot noise"
+     ]
+    },
+    {
+     "name": "Gabor noise by example",
+     "aliases": [
+      "by-example Gabor noise"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.cs.umd.edu/~zwicker/publications/SurveyProceduralNoise-CGF10.pdf",
+     "path": "",
+     "why": "survey of procedural noise functions up to 2010"
+    },
+    {
+     "kind": "url",
+     "ref": "https://graphics.pixar.com/library/WaveletNoise/paper.pdf",
+     "path": "",
+     "why": "wavelet noise paper, cites earlier noises"
+    }
+   ]
+  },
+  {
+   "kind": "Named noises in 3D and VFX packages",
+   "why": "Blender is the only 3D package harvested, so noises named in Houdini, Cinema 4D and Redshift menus never appear.",
+   "answers": [
+    {
+     "name": "Alligator noise",
+     "aliases": [
+      "Houdini alligator noise"
+     ]
+    },
+    {
+     "name": "Blistered turbulence",
+     "aliases": [
+      "blistered turbulence noise"
+     ]
+    },
+    {
+     "name": "Displaced turbulence",
+     "aliases": [
+      "displaced turbulence noise"
+     ]
+    },
+    {
+     "name": "Wavy turbulence",
+     "aliases": [
+      "wavy turbulence noise"
+     ]
+    },
+    {
+     "name": "Buya noise",
+     "aliases": [
+      "Buya"
+     ]
+    },
+    {
+     "name": "Naki noise",
+     "aliases": [
+      "Naki"
+     ]
+    },
+    {
+     "name": "Luka noise",
+     "aliases": [
+      "Luka"
+     ]
+    },
+    {
+     "name": "Stupl noise",
+     "aliases": [
+      "Stupl"
+     ]
+    },
+    {
+     "name": "Nutous noise",
+     "aliases": [
+      "Nutous"
+     ]
+    },
+    {
+     "name": "VL noise",
+     "aliases": [
+      "VL"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://help.maxon.net/r3d/maya/en-us/Content/html/Maxon+Noise.html",
+     "path": "",
+     "why": "lists the Maxon noise types"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.sidefx.com/docs/houdini/nodes/vop/unifiednoise.html",
+     "path": "",
+     "why": "lists Houdini noise types"
+    }
+   ]
+  },
+  {
+   "kind": "Vector, flow and divergence-free noises",
+   "why": "The harvested enums mostly name scalar noise values, not fields built from noise derivatives for fluids and particles.",
+   "answers": [
+    {
+     "name": "Curl noise",
+     "aliases": [
+      "Bridson curl noise"
+     ]
+    },
+    {
+     "name": "Flow noise",
+     "aliases": [
+      "Perlin-Neyret flow noise"
+     ]
+    },
+    {
+     "name": "Bitangent noise",
+     "aliases": [
+      "bitangent curl noise"
+     ]
+    },
+    {
+     "name": "Divergence-free noise",
+     "aliases": [
+      "divergence free noise",
+      "incompressible noise"
+     ]
+    },
+    {
+     "name": "Simplex flow noise",
+     "aliases": [
+      "flow simplex noise"
+     ]
+    },
+    {
+     "name": "Simplex curl noise",
+     "aliases": [
+      "curl simplex noise"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "atyuwen/bitangent_noise",
+     "path": "README.md",
+     "why": "compares bitangent and curl noise"
+    },
+    {
+     "kind": "github",
+     "ref": "stegu/psrdnoise",
+     "path": "README.md",
+     "why": "simplex flow noise and its uses"
+    },
+    {
+     "kind": "github",
+     "ref": "patriciogonzalezvivo/lygia",
+     "path": "generative",
+     "why": "one file per noise, including curl"
+    }
+   ]
+  },
+  {
+   "kind": "Eroded and derivative-warped fractal variants",
+   "why": "libnoise, FastNoiseLite and Blender list the classic Musgrave-style fractals, not later terrain variants published in blogs and game talks.",
+   "answers": [
+    {
+     "name": "Swiss turbulence",
+     "aliases": [
+      "swiss noise"
+     ]
+    },
+    {
+     "name": "Jordan turbulence",
+     "aliases": [
+      "jordan noise"
+     ]
+    },
+    {
+     "name": "IQ turbulence",
+     "aliases": [
+      "IQ noise",
+      "Quilez turbulence"
+     ]
+    },
+    {
+     "name": "Uber noise",
+     "aliases": [
+      "ubernoise"
+     ]
+    },
+    {
+     "name": "Erosion noise",
+     "aliases": [
+      "eroded noise",
+      "erosion fBm"
+     ]
+    },
+    {
+     "name": "Derivative fBm",
+     "aliases": [
+      "fBm with derivatives",
+      "noise derivatives fBm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.decarpentier.nl/scape-procedural-extensions",
+     "path": "",
+     "why": "describes IQ, Swiss and Jordan turbulence"
+    },
+    {
+     "kind": "url",
+     "ref": "https://iquilezles.org/articles/morenoise/",
+     "path": "",
+     "why": "derivative-based fBm terrain"
+    }
+   ]
+  },
+  {
+   "kind": "Shader-community lattice and cell hybrids",
+   "why": "These come from GLSL snippet libraries and Shadertoy, while the only shader repo harvested covers mainly classic, simplex and cellular noise.",
+   "answers": [
+    {
+     "name": "Voronoise",
+     "aliases": [
+      "voro-noise"
+     ]
+    },
+    {
+     "name": "Cubist noise",
+     "aliases": [
+      "cubist"
+     ]
+    },
+    {
+     "name": "Value-Perlin noise",
+     "aliases": [
+      "value perlin",
+      "Perlin-value noise"
+     ]
+    },
+    {
+     "name": "Hermite noise",
+     "aliases": [
+      "Hermite spline noise"
+     ]
+    },
+    {
+     "name": "Polka dot noise",
+     "aliases": [
+      "polkadot noise"
+     ]
+    },
+    {
+     "name": "Simplex cellular noise",
+     "aliases": [
+      "simplex Worley noise"
+     ]
+    },
+    {
+     "name": "Stars noise",
+     "aliases": [
+      "star noise"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "BrianSharpe/GPU-Noise-Lib",
+     "path": "gpu_noise_lib.glsl",
+     "why": "one function per noise type"
+    },
+    {
+     "kind": "github",
+     "ref": "patriciogonzalezvivo/lygia",
+     "path": "generative",
+     "why": "directory of generative noises"
+    },
+    {
+     "kind": "url",
+     "ref": "https://iquilezles.org/articles/voronoise/",
+     "path": "",
+     "why": "defines voronoise"
+    }
+   ]
+  },
+  {
+   "kind": "Spectral and random-field noises",
+   "why": "The sources list lattice functions from code, while these are named in statistics, signal processing and fractal literature.",
+   "answers": [
+    {
+     "name": "Gaussian random field",
+     "aliases": [
+      "GRF",
+      "Gaussian field noise"
+     ]
+    },
+    {
+     "name": "Spectral synthesis",
+     "aliases": [
+      "spectral noise synthesis",
+      "spectral noise"
+     ]
+    },
+    {
+     "name": "Fourier synthesis noise",
+     "aliases": [
+      "Fourier noise",
+      "FFT noise"
+     ]
+    },
+    {
+     "name": "Random phase noise",
+     "aliases": [
+      "random-phase texture"
+     ]
+    },
+    {
+     "name": "Fractional Brownian surface",
+     "aliases": [
+      "fractional Brownian field",
+      "fBm surface"
+     ]
+    },
+    {
+     "name": "Lévy noise",
+     "aliases": [
+      "Levy noise"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Spatial processes",
+     "path": "",
+     "why": "random-field articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.cs.umd.edu/~zwicker/publications/SurveyProceduralNoise-CGF10.pdf",
+     "path": "",
+     "why": "covers spectral and explicit noises"
+    }
+   ]
+  },
+  {
+   "kind": "Simplex descendants and lattice variants",
+   "why": "FastNoiseLite names only the OpenSimplex2 types it ships, so sibling and predecessor variants from separate projects are missed.",
+   "answers": [
+    {
+     "name": "SuperSimplex noise",
+     "aliases": [
+      "Super Simplex",
+      "SuperSimplex"
+     ]
+    },
+    {
+     "name": "OpenSimplex2F",
+     "aliases": [
+      "OpenSimplex2 Fast",
+      "FastSimplex"
+     ]
+    },
+    {
+     "name": "OpenSimplex noise",
+     "aliases": [
+      "OpenSimplex",
+      "original OpenSimplex"
+     ]
+    },
+    {
+     "name": "Tiling simplex noise",
+     "aliases": [
+      "psrdnoise",
+      "periodic simplex noise"
+     ]
+    },
+    {
+     "name": "Perlin surflet noise",
+     "aliases": [
+      "surflet noise",
+      "Perlin surflet"
+     ]
+    },
+    {
+     "name": "Simplectic noise",
+     "aliases": [
+      "simplectic"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Razaekel/noise-rs",
+     "path": "src/core",
+     "why": "one module per base noise"
+    },
+    {
+     "kind": "github",
+     "ref": "KdotJPG/OpenSimplex2",
+     "path": "README.md",
+     "why": "explains the variants and renames"
+    },
+    {
+     "kind": "github",
+     "ref": "Auburn/FastNoise2",
+     "path": "include/FastNoise/Generators",
+     "why": "generator headers by noise family"
+    }
+   ]
+  },
+  {
+   "kind": "Volumetric cloud noise hybrids",
+   "why": "These composites come from game rendering talks and cloud demos, not from general-purpose noise libraries.",
+   "answers": [
+    {
+     "name": "Perlin-Worley noise",
+     "aliases": [
+      "Perlin Worley",
+      "Worley-Perlin noise"
+     ]
+    },
+    {
+     "name": "Curly-Alligator noise",
+     "aliases": [
+      "curly alligator"
+     ]
+    },
+    {
+     "name": "Inverted Worley noise",
+     "aliases": [
+      "inverse Worley noise",
+      "billowy Worley"
+     ]
+    },
+    {
+     "name": "Worley fBm",
+     "aliases": [
+      "fractal Worley noise",
+      "cellular fBm"
+     ]
+    },
+    {
+     "name": "Tileable Worley noise",
+     "aliases": [
+      "tiling Worley noise",
+      "periodic Worley noise"
+     ]
+    },
+    {
+     "name": "Tileable Perlin noise",
+     "aliases": [
+      "periodic Perlin noise",
+      "tiling Perlin noise"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "sebh/TileableVolumeNoise",
+     "path": "README.md",
+     "why": "tileable Perlin, Worley and Perlin-Worley for clouds"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.guerrilla-games.com/read/nubis-cubed",
+     "path": "",
+     "why": "Nubis cloud noise description"
+    }
+   ]
+  }
+ ]
+}

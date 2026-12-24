@@ -1,0 +1,495 @@
+{
+ "cid": "terminal-emulator",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Historical dial-up and serial terminal programs (DOS, classic Mac, Amiga, early Windows)",
+   "why": "Current Linux distro repos and modern project trees do not package 1980s-90s modem and BBS-era terminal software, and the broad Windows and macOS categories bury the few they include.",
+   "answers": [
+    {
+     "name": "Procomm Plus",
+     "aliases": [
+      "ProComm",
+      "Procomm"
+     ]
+    },
+    {
+     "name": "Telix",
+     "aliases": []
+    },
+    {
+     "name": "Qmodem",
+     "aliases": [
+      "QModem Pro"
+     ]
+    },
+    {
+     "name": "HyperTerminal",
+     "aliases": [
+      "Hyper Terminal",
+      "HyperTerm"
+     ]
+    },
+    {
+     "name": "ZTerm",
+     "aliases": []
+    },
+    {
+     "name": "MacTerminal",
+     "aliases": []
+    },
+    {
+     "name": "Crosstalk",
+     "aliases": [
+      "Crosstalk XVI"
+     ]
+    },
+    {
+     "name": "MS-DOS Kermit",
+     "aliases": [
+      "MS-Kermit",
+      "Kermit"
+     ]
+    },
+    {
+     "name": "NComm",
+     "aliases": []
+    },
+    {
+     "name": "SyncTERM",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_terminal_emulators",
+     "path": "",
+     "why": "lists historical and platform-specific emulators"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Terminal emulators",
+     "path": "",
+     "why": "category enumerates emulators across eras"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "old-era program entries such as Kermit and Procomm"
+    }
+   ]
+  },
+  {
+   "kind": "Commercial and proprietary SSH/serial terminal clients for Windows",
+   "why": "The repology plan covers only free Linux repos, so closed-source and shareware Windows terminals from US, Korean and German vendors never appear there.",
+   "answers": [
+    {
+     "name": "SecureCRT",
+     "aliases": []
+    },
+    {
+     "name": "Tera Term",
+     "aliases": [
+      "TeraTerm",
+      "ttermpro"
+     ]
+    },
+    {
+     "name": "ZOC",
+     "aliases": [
+      "ZOC Terminal"
+     ]
+    },
+    {
+     "name": "Xshell",
+     "aliases": [
+      "NetSarang Xshell"
+     ]
+    },
+    {
+     "name": "MobaXterm",
+     "aliases": []
+    },
+    {
+     "name": "KiTTY",
+     "aliases": [
+      "KiTTY (PuTTY fork)"
+     ]
+    },
+    {
+     "name": "WindTerm",
+     "aliases": []
+    },
+    {
+     "name": "Reflection",
+     "aliases": [
+      "Reflection for Windows",
+      "Attachmate Reflection"
+     ]
+    },
+    {
+     "name": "SmarTTY",
+     "aliases": []
+    },
+    {
+     "name": "Cmder",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_terminal_emulators",
+     "path": "",
+     "why": "Windows section lists commercial clients"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_SSH_clients",
+     "path": "",
+     "why": "enumerates SSH terminal clients by platform"
+    }
+   ]
+  },
+  {
+   "kind": "Recent cross-platform terminals from 2020 onward (Electron, Rust, AI-era)",
+   "why": "Distro repos lag new projects and only the listed project trees are mined, so newcomers like Warp, Tabby and Wave are missed.",
+   "answers": [
+    {
+     "name": "Warp",
+     "aliases": [
+      "Warp Terminal"
+     ]
+    },
+    {
+     "name": "Tabby",
+     "aliases": [
+      "Terminus",
+      "Tabby Terminal"
+     ]
+    },
+    {
+     "name": "Wave Terminal",
+     "aliases": [
+      "Wave",
+      "waveterm"
+     ]
+    },
+    {
+     "name": "Ghostty",
+     "aliases": []
+    },
+    {
+     "name": "Extraterm",
+     "aliases": []
+    },
+    {
+     "name": "Termius",
+     "aliases": []
+    },
+    {
+     "name": "Rio",
+     "aliases": [
+      "rio terminal"
+     ]
+    },
+    {
+     "name": "Black Box",
+     "aliases": [
+      "blackbox-terminal"
+     ]
+    },
+    {
+     "name": "Ptyxis",
+     "aliases": []
+    },
+    {
+     "name": "GNOME Console",
+     "aliases": [
+      "kgx",
+      "King's Cross",
+      "Console"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "cdleon/awesome-terminals",
+     "path": "README.md",
+     "why": "curated list of modern terminal emulators"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_terminal_emulators",
+     "path": "",
+     "why": "includes newer entries"
+    }
+   ]
+  },
+  {
+   "kind": "Mobile terminal emulator apps (Android, iOS)",
+   "why": "None of the sources covers mobile app stores, so phone and tablet terminal apps are invisible.",
+   "answers": [
+    {
+     "name": "Termux",
+     "aliases": []
+    },
+    {
+     "name": "ConnectBot",
+     "aliases": []
+    },
+    {
+     "name": "JuiceSSH",
+     "aliases": []
+    },
+    {
+     "name": "Blink Shell",
+     "aliases": [
+      "Blink"
+     ]
+    },
+    {
+     "name": "Prompt",
+     "aliases": [
+      "Prompt 3",
+      "Panic Prompt"
+     ]
+    },
+    {
+     "name": "iSH",
+     "aliases": [
+      "iSH Shell"
+     ]
+    },
+    {
+     "name": "a-Shell",
+     "aliases": []
+    },
+    {
+     "name": "Android Terminal Emulator",
+     "aliases": [
+      "Jack Palevich Terminal Emulator"
+     ]
+    },
+    {
+     "name": "Termius",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_terminal_emulators",
+     "path": "",
+     "why": "has mobile and other-platform entries"
+    },
+    {
+     "kind": "url",
+     "ref": "https://f-droid.org/en/packages/com.termux/",
+     "path": "",
+     "why": "F-Droid hosts open-source Android terminals"
+    }
+   ]
+  },
+  {
+   "kind": "Lesser-known Linux/X11/Wayland desktop terminals outside the three repo categories",
+   "why": "Each of the three repos uses its own terminal category, so terminals filed elsewhere or packaged only in AUR or nixpkgs drop out.",
+   "answers": [
+    {
+     "name": "Terminology",
+     "aliases": [
+      "Enlightenment Terminology"
+     ]
+    },
+    {
+     "name": "Sakura",
+     "aliases": []
+    },
+    {
+     "name": "LXTerminal",
+     "aliases": []
+    },
+    {
+     "name": "QTerminal",
+     "aliases": []
+    },
+    {
+     "name": "ROXTerm",
+     "aliases": []
+    },
+    {
+     "name": "Termite",
+     "aliases": []
+    },
+    {
+     "name": "LilyTerm",
+     "aliases": []
+    },
+    {
+     "name": "Deepin Terminal",
+     "aliases": [
+      "deepin-terminal"
+     ]
+    },
+    {
+     "name": "havoc",
+     "aliases": []
+    },
+    {
+     "name": "pterm",
+     "aliases": [
+      "PuTTY pterm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "cdleon/awesome-terminals",
+     "path": "README.md",
+     "why": "lists niche Linux terminals"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Free terminal emulators",
+     "path": "",
+     "why": "enumerates FOSS emulators"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/git/tldr",
+     "path": "pages/linux",
+     "why": "tldr has pages for many Linux terminals"
+    }
+   ]
+  },
+  {
+   "kind": "Embeddable emulation engines and web terminal servers",
+   "why": "The trees cover xterm.js, VTE and pyte only, and libraries in other languages or IDEs are not mined.",
+   "answers": [
+    {
+     "name": "JediTerm",
+     "aliases": []
+    },
+    {
+     "name": "SwiftTerm",
+     "aliases": []
+    },
+    {
+     "name": "QTermWidget",
+     "aliases": [
+      "qtermwidget"
+     ]
+    },
+    {
+     "name": "libtsm",
+     "aliases": []
+    },
+    {
+     "name": "Shell In A Box",
+     "aliases": [
+      "shellinabox"
+     ]
+    },
+    {
+     "name": "GateOne",
+     "aliases": [
+      "Gate One"
+     ]
+    },
+    {
+     "name": "term.js",
+     "aliases": []
+    },
+    {
+     "name": "termwiz",
+     "aliases": []
+    },
+    {
+     "name": "Butterfly",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "cdleon/awesome-terminals",
+     "path": "README.md",
+     "why": "lists web and embedded terminals"
+    },
+    {
+     "kind": "github",
+     "ref": "JetBrains/jediterm",
+     "path": "README.md",
+     "why": "describes itself as a terminal emulator library"
+    }
+   ]
+  },
+  {
+   "kind": "Terminals of other operating systems (Plan 9, BeOS/Haiku, NeXT, hobby OSes)",
+   "why": "The sources are Linux repos plus broad Windows and macOS categories, so terminals bundled with minority OSes are not listed.",
+   "answers": [
+    {
+     "name": "9term",
+     "aliases": []
+    },
+    {
+     "name": "Haiku Terminal",
+     "aliases": [
+      "BeOS Terminal"
+     ]
+    },
+    {
+     "name": "Stuart",
+     "aliases": [
+      "Stuart (NeXTSTEP terminal)"
+     ]
+    },
+    {
+     "name": "GNUstep Terminal",
+     "aliases": [
+      "Terminal.app (GNUstep)"
+     ]
+    },
+    {
+     "name": "dtterm",
+     "aliases": [
+      "CDE terminal"
+     ]
+    },
+    {
+     "name": "aixterm",
+     "aliases": []
+    },
+    {
+     "name": "hpterm",
+     "aliases": []
+    },
+    {
+     "name": "winterm",
+     "aliases": [
+      "IRIX winterm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_terminal_emulators",
+     "path": "",
+     "why": "other-OS sections"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/man-pages-names.txt",
+     "path": "",
+     "why": "Unix vendor terminals such as dtterm"
+    }
+   ]
+  }
+ ]
+}

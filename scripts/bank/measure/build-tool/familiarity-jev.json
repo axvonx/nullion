@@ -314,5 +314,305 @@
  "icmake": {
   "score": 3.24,
   "confidence": 0.14
+ },
+ "Bach": {
+  "score": 2.67,
+  "confidence": 0.0
+ },
+ "Bloop": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "BuildXL": {
+  "score": 0.98,
+  "confidence": 0.8
+ },
+ "Cook": {
+  "score": 2.08,
+  "confidence": 0.18
+ },
+ "ElectricAccelerator": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "FTJam": {
+  "score": 0.66,
+  "confidence": 0.66
+ },
+ "FlubuCore": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "GPRbuild": {
+  "score": 0.83,
+  "confidence": 0.8
+ },
+ "Genie": {
+  "score": 0.97,
+  "confidence": 0.48
+ },
+ "Invoke-Build": {
+  "score": 0.85,
+  "confidence": 0.78
+ },
+ "Kati": {
+  "score": 2.26,
+  "confidence": 0.15
+ },
+ "Kobalt": {
+  "score": 0.87,
+  "confidence": 0.8
+ },
+ "Lage": {
+  "score": 1.92,
+  "confidence": 0.46
+ },
+ "MMK": {
+  "score": 1.14,
+  "confidence": 0.62
+ },
+ "Sharpmake": {
+  "score": 0.84,
+  "confidence": 0.82
+ },
+ "Siso": {
+  "score": 0.69,
+  "confidence": 0.67
+ },
+ "Tuist": {
+  "score": 0.9,
+  "confidence": 0.82
+ },
+ "Tundra": {
+  "score": 0.78,
+  "confidence": 0.7
+ },
+ "Vesta": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "Visual Build": {
+  "score": 0.76,
+  "confidence": 0.62
+ },
+ "catkin": {
+  "score": 1.1,
+  "confidence": 0.76
+ },
+ "clearmake": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "erlang.mk": {
+  "score": 0.59,
+  "confidence": 0.76
+ },
+ "jom": {
+  "score": 1.01,
+  "confidence": 0.76
+ },
+ "makepp": {
+  "score": 0.72,
+  "confidence": 0.77
+ },
+ "MMS": {
+  "score": 1.38,
+  "confidence": 0.3
+ },
+ "Opus Make": {
+  "score": 1.42,
+  "confidence": 0.26
+ },
+ "Paver": {
+  "score": 1.21,
+  "confidence": 0.72
+ },
+ "Pynt": {
+  "score": 0.87,
+  "confidence": 0.56
+ },
+ "Rspack": {
+  "score": 1.28,
+  "confidence": 0.78
+ },
+ "Rush": {
+  "score": 1.73,
+  "confidence": 0.14
+ },
+ "Snowpack": {
+  "score": 1.87,
+  "confidence": 0.71
+ },
+ "Soong": {
+  "score": 0.79,
+  "confidence": 0.7
+ },
+ "Turbopack": {
+  "score": 1.53,
+  "confidence": 0.68
+ },
+ "Unreal Build Tool": {
+  "score": 0.91,
+  "confidence": 0.82
+ },
+ "colcon": {
+  "score": 1.13,
+  "confidence": 0.76
+ },
+ "doit": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "moon": {
+  "score": 0.83,
+  "confidence": 0.58
+ },
+ "ocamlbuild": {
+  "score": 0.93,
+  "confidence": 0.84
+ },
+ "psake": {
+  "score": 1.02,
+  "confidence": 0.82
+ },
+ "zc.buildout": {
+  "score": 1.03,
+  "confidence": 0.8
+ },
+ "FASTBuild": {
+  "score": 1.2,
+  "confidence": 0.76
+ },
+ "build2": {
+  "score": 0.71,
+  "confidence": 0.65
+ },
+ "Maak": {
+  "score": 3.43,
+  "confidence": 0.18
+ },
+ "Altair FlowTracer": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "OpenMake Meister": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "netsurf-buildsystem": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "Blade": {
+  "score": 0.93,
+  "confidence": 0.52
+ },
+ "LTIB": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "xmkmf": {
+  "score": 0.89,
+  "confidence": 0.66
+ },
+ "Autotools": {
+  "score": 1.89,
+  "confidence": 0.66
+ },
+ "Invoke": {
+  "score": 1.18,
+  "confidence": 0.81
+ },
+ "Swift Package Manager": {
+  "score": 1.94,
+  "confidence": 0.72
+ },
+ "Phing": {
+  "score": 1.2,
+  "confidence": 0.79
+ },
+ "Buildroot": {
+  "score": 1.5,
+  "confidence": 0.62
+ },
+ "Browserify": {
+  "score": 2.09,
+  "confidence": 0.7
+ },
+ "Broccoli": {
+  "score": 1.0,
+  "confidence": 0.76
+ },
+ "Brunch": {
+  "score": 1.4,
+  "confidence": 0.71
+ },
+ "Jake": {
+  "score": 1.98,
+  "confidence": 0.28
+ },
+ "NUKE": {
+  "score": 1.69,
+  "confidence": 0.42
+ },
+ "PlatformIO": {
+  "score": 1.37,
+  "confidence": 0.74
+ },
+ "Task": {
+  "score": 1.45,
+  "confidence": 0.72
+ },
+ "ndk-build": {
+  "score": 1.36,
+  "confidence": 0.74
+ },
+ "BitBake": {
+  "score": 1.1,
+  "confidence": 0.74
+ },
+ "DUB": {
+  "score": 1.46,
+  "confidence": 0.68
+ },
+ "xbuild": {
+  "score": 1.19,
+  "confidence": 0.7
+ },
+ "B2": {
+  "score": 1.09,
+  "confidence": 0.44
+ },
+ "OpenEmbedded": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "melange": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "ASDF": {
+  "score": 0.93,
+  "confidence": 0.71
+ },
+ "Cake": {
+  "score": 1.17,
+  "confidence": 0.56
+ },
+ "FAKE": {
+  "score": 1.41,
+  "confidence": 0.65
+ },
+ "Amper": {
+  "score": 1.5,
+  "confidence": 0.25
+ },
+ "Earthly": {
+  "score": 0.77,
+  "confidence": 0.78
+ },
+ "FinalBuilder": {
+  "score": 0.8,
+  "confidence": 0.8
  }
 }

@@ -1,4 +1,13 @@
 {
+ "Aldon LMi": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Aldon is a real SCM product for IBM i."
+  }
+ ],
  "Alienbrain": [
   {
    "outcome": "accepted",
@@ -17,6 +26,100 @@
    "why": "ArX is a real distributed VCS, a fork/successor of GNU Arch (tla)."
   }
  ],
+ "Arc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Yandex's Arc is a real monorepo VCS."
+  }
+ ],
+ "Ark": [
+  {
+   "first_why": "Ark VCS is unclear; the Wikipedia Ark is an archiver.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "No known Ark VCS; the Wikipedia Ark (software) is KDE's archiver."
+  }
+ ],
+ "CS-RCS": [
+  {
+   "of": "RCS",
+   "outcome": "aliased to RCS",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "ComponentSoftware's Windows port of RCS."
+  }
+ ],
+ "Cliosoft SOS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Cliosoft SOS is a real design-data version control system."
+  }
+ ],
+ "DataLad": [
+  {
+   "first_why": "Data management built on git-annex; borderline as a VCS.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Distributed data version control built on git and git-annex."
+  }
+ ],
+ "Dolt": [
+  {
+   "first_why": "Versioned SQL database with git semantics, not a file tree.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Dolt is a version-controlled SQL database with commits, branches and merges."
+  }
+ ],
+ "ENVY/Developer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "ENVY/Developer is a real Smalltalk versioning system."
+  }
+ ],
+ "Game of Trees": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Game of Trees is OpenBSD's git-compatible VCS."
+  }
+ ],
+ "GeoGig": [
+  {
+   "first_why": "Git-like versioning for geospatial data; borderline.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "GeoGig is a distributed version control system for geospatial data."
+  }
+ ],
  "Got": [
   {
    "first_why": "Got is a small Git-like VCS by Ollie Hadfield?; not certain, name collides with other uses.",
@@ -27,6 +130,61 @@
    "verdict": "accept",
    "when": "2026-12-22 06:07 UTC",
    "why": "Got (Game of Trees), OpenBSD's Git-repository-compatible VCS by Stefan Sperling."
+  },
+  {
+   "first_why": "Got is a small Git-like VCS by Ollie Hadfield?; not certain, name collides with other uses.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Got (Game of Trees), OpenBSD's Git-repository-compatible VCS by Stefan Sperling."
+  }
+ ],
+ "Grace": [
+  {
+   "first_why": "Grace Version Control exists but is obscure; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Grace Version Control System by Scott Arbeit is a real VCS."
+  }
+ ],
+ "ISPW": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "ISPW is a real mainframe source code management system."
+  }
+ ],
+ "Kart": [
+  {
+   "first_why": "Git-based geospatial data versioning tool; borderline.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Kart (formerly Sno) is distributed version control for geospatial data."
+  }
+ ],
+ "Lix": [
+  {
+   "first_why": "Lix version control exists but is obscure; name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Lix by Opral is an embeddable version control system for files."
   }
  ],
  "Meta-CVS": [
@@ -36,6 +194,36 @@
    "verdict": "accept",
    "when": "2026-12-22 06:07 UTC",
    "why": "Meta-CVS is a real CVS wrapper adding directory structure versioning, a named system."
+  }
+ ],
+ "Mononoke": [
+  {
+   "first_why": "Mononoke is a source control server, a component of Sapling.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Server backend component of Sapling, not a separate system."
+  }
+ ],
+ "Monticello": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Monticello is the Smalltalk/Squeak version control system."
+  }
+ ],
+ "NSE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Sun's Network Software Environment was a real version control system."
   }
  ],
  "OSTree": [
@@ -50,6 +238,84 @@
    "why": "Git-like content-addressed system with commits and refs that versions file trees"
   }
  ],
+ "OpenCM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "OpenCM is a real configuration management VCS."
+  }
+ ],
+ "Oxen": [
+  {
+   "first_why": "Data versioning tool; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Oxen is a version control system for large datasets of files."
+  }
+ ],
+ "Pachyderm": [
+  {
+   "first_why": "Data versioning platform; borderline as a VCS.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Pachyderm versions file trees with commits and branches."
+  }
+ ],
+ "Project Nessie": [
+  {
+   "first_why": "Git-like catalog versioning for data lakes; not a file-tree VCS.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Transactional data-lake catalog service, not a file-history VCS."
+  }
+ ],
+ "Quilt": [
+  {
+   "first_why": "Patch-series manager; borderline, though Repology files it under version control.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Quilt manages patch series; filed under version control software."
+  }
+ ],
+ "SCLM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "IBM's SCLM is a real source library manager and SCM tool."
+  }
+ ],
+ "SLM": [
+  {
+   "first_why": "Microsoft's internal Source Library Manager; obscure, unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Microsoft's internal Source Library Manager (Slime) was a real VCS."
+  }
+ ],
  "SRC": [
   {
    "first_why": "SRC (Simple Revision Control, Eric Raymond) is real, but name is ambiguous for players.",
@@ -60,6 +326,96 @@
    "verdict": "accept",
    "when": "2026-12-22 06:07 UTC",
    "why": "SRC, Eric Raymond's Simple Revision Control for single files, is a real VCS."
+  }
+ ],
+ "Sablime": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Sablime is a real Bell Labs configuration management system."
+  }
+ ],
+ "SnowFS": [
+  {
+   "first_why": "Obscure version control for large files; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "SnowFS from Snowtrack is version control for large binary files."
+  }
+ ],
+ "StORE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Cincom VisualWorks Store is a real Smalltalk VCS."
+  }
+ ],
+ "Stellation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Stellation was a real Eclipse version control project."
+  }
+ ],
+ "Sturdy": [
+  {
+   "first_why": "Sturdy is a git-based collaboration VCS; obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Sturdy was a real open-sourced version control system."
+  }
+ ],
+ "TLIB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "TLIB is a real commercial version control system."
+  }
+ ],
+ "Unity Asset Server": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Unity Asset Server was a real version control server."
+  }
+ ],
+ "Xit": [
+  {
+   "first_why": "Xit is an obscure git-like VCS; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "xit is a git-like version control system written in Zig."
+  }
+ ],
+ "shapeTools": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "shapeTools is a real configuration management toolkit with versioning."
   }
  ]
 }

@@ -1,10 +1,142 @@
 {
+ "ADC codec": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "ADC codec",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ALDC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Adaptive Lossless Data Compression",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ALP": [
+  {
+   "source": "github:cwida/ALP README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Adaptive Lossless Floating-Point Compression, Adaptive Lossless floating-Point",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ATRAC Advanced Lossless": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "ATRAC Advanced Lossless",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "AVIzlib LCL": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "AVIzlib LCL",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Alparysoft Lossless Video Codec": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "Alparysoft Lossless Video Codec",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ArithYUV": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "ArithYuv",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Autodesk Animator Codec": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "Autodesk Animator Codec",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BB-ANS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Bits Back with ANS, Bits-back ANS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BBB": [
+  {
+   "source": "https://www.mattmahoney.net/dc/dce.html",
+   "text": "BBB",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "BCIF": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "BCM": [
+  {
+   "source": "https://www.mattmahoney.net/dc/dce.html",
+   "text": "bcm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Base-Delta-Immediate": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BDI, Base-Delta-Immediate compression",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BiM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "BiM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Binary interpolative coding": [
+  {
+   "source": "github:powturbo/TurboPFor-Integer-Compression README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called BIC, Interpolative coding",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BioCompress": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Biocompress-2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "BriefLZ": [
@@ -31,12 +163,36 @@
    "when": "2026-12-21"
   }
  ],
+ "C-Pack": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CPACK",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CAI Format": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "CAI Format",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "CALIC": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "CRI P256": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "CRI P256",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "CSC": [
@@ -47,6 +203,38 @@
    "when": "2026-12-07"
   }
  ],
+ "CTXf": [
+  {
+   "source": "https://www.mattmahoney.net/dc/dce.html",
+   "text": "CTXf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CamStudio lossless codec": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "CamStudio GZIP/LZO FFmpeg",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Chimp": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Chimp128",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Compressia": [
+  {
+   "source": "https://www.mattmahoney.net/dc/dce.html",
+   "text": "Compressia",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Context tree weighting": [
   {
    "source": "https://en.wikipedia.org/wiki/Context_tree_weighting",
@@ -55,12 +243,62 @@
    "when": "2026-12-07"
   }
  ],
+ "CorePNG": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_codecs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "CorePNG",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CorePNG [ de ]": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "CorePNG [ de ]",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Crinkler": [
+  {
+   "source": "https://www.mattmahoney.net/dc/dce.html",
+   "text": "Crinkler",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Crush": [
   {
    "source": "https://github.com/inikep/lzbench",
    "text": "crush 1.0",
    "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "DCLZ": [
+  {
+   "source": "url:https://www.ecma-international.org/publications-and-standards/standards/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "DEFLATE": [
@@ -91,6 +329,50 @@
    "when": "2026-12-21"
   }
  ],
+ "DNACompress": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DSRC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DSRC 2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DURILCA": [
+  {
+   "source": "url:https://www.mattmahoney.net/dc/dce.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://www.mattmahoney.net/dc/text.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DeepZip": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Density": [
   {
    "source": "https://github.com/inikep/lzbench",
@@ -99,12 +381,114 @@
    "when": "2026-12-07"
   }
  ],
+ "Direct Stream Transfer": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "MPEG-4 DST",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Elf": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Elf compression, Erasing-based lossless floating-point compression",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Elias delta coding": [
+  {
+   "source": "https://www.mattmahoney.net/dc/dce.html",
+   "text": "delta code",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Elias-Fano coding": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Elias-Fano coding",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Elias-Fano encoding": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Enhanced G-PCC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "Enhanced G-PCC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Exomizer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FM Screen Capture Codec": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "FM Screen Capture Codec FFmpeg",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FPC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FSST": [
+  {
+   "source": "github:duckdb/duckdb src/storage/compression",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Fast Static Symbol Table",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FastCodec": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "FastCodec",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Flash Screen Video": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "Flash Screen Video",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Fraps codec": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "Fraps codec",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Freeman chain code": [
@@ -123,12 +507,66 @@
    "when": "2026-12-06"
   }
  ],
+ "Frequent Pattern Compression": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "G.711.0": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "G.711.0",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GDeflate": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "GLZA": [
   {
    "source": "https://github.com/inikep/lzbench",
    "text": "glza 0.12",
    "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "GeCo": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Compression_of_genomic_sequencing_data",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GeCo2, GeCo3",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "GenCompress": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Genozip": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_archive_formats",
+   "text": ".genozip",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Gipfeli": [
@@ -139,12 +577,58 @@
    "when": "2026-12-07"
   }
  ],
- "JPEG 2000": [
+ "Gorilla": [
   {
-   "source": "https://en.wikipedia.org/wiki/Lossless_compression",
-   "text": "JPEG 2000",
-   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Gorilla XOR encoding, Gorilla compression",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "GraLIC": [
+  {
+   "source": "url:http://qlic.altervista.org/LPCB.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Grass Valley Lossless": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "Grass Valley Lossless Grass Valley Codec Option",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "IgCodec": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "IgCodec",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Implode": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Imploding, PKWARE DCL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Intel RLE": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "Intel RLE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "JPEG XL": [
@@ -163,12 +647,96 @@
    "when": "2026-12-07"
   }
  ],
+ "JPEG XT": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "JPEG XT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Kanzi": [
   {
    "source": "https://github.com/inikep/lzbench",
    "text": "kanzi 2.5.3 -1",
    "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Kosinski": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Kosinski compression",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kraken": [
+  {
+   "source": "github:powzix/ooz",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Oodle Kraken",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LA": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_codecs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Lossless Audio",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LAR": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "LAR",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LHA": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_archive_formats",
+   "text": "LHA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LLAC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "LLAC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LPAC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "Lossless Predictive Audio Compression",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LPEC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "LPEC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "LZ-End": [
@@ -219,6 +787,14 @@
    "when": "2026-12-07"
   }
  ],
+ "LZH (LHA)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "LHA/LZH",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "LZMA": [
   {
    "source": "https://github.com/inikep/lzbench",
@@ -239,6 +815,20 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "LZNT1": [
+  {
+   "source": "url:https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-xca/a8b7cb0a-92a6-4187-a23b-5e14273b96f8",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "LZO1": [
@@ -321,6 +911,22 @@
    "when": "2026-12-07"
   }
  ],
+ "LZRW1-A": [
+  {
+   "source": "https://www.mattmahoney.net/dc/dce.html",
+   "text": "lzrw1-a",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LZRW3": [
+  {
+   "source": "https://www.mattmahoney.net/dc/dce.html",
+   "text": "lzrw3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "LZSA": [
   {
    "source": "model memory",
@@ -401,12 +1007,42 @@
    "when": "2026-12-21"
   }
  ],
+ "Leviathan": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Oodle Leviathan",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "M03": [
+  {
+   "source": "https://www.mattmahoney.net/dc/dce.html",
+   "text": "M03",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MFCompress": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "MPEG-4 SLS": [
   {
    "source": "https://en.wikipedia.org/wiki/Lossless_compression",
    "text": "MPEG-4 SLS",
    "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "Scalable Lossless Coding",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "MQ-coder": [
@@ -417,12 +1053,102 @@
    "when": "2026-12-21"
   }
  ],
+ "MRP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Minimum Rate Predictors",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MSU Screen Capture Lossless Codec": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "MSU Screen Capture Lossless",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MT9": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "MT9",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MagicYUV": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_codecs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "MemLZ": [
   {
    "source": "https://github.com/inikep/lzbench",
    "text": "memlz 0.5 beta",
    "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Mermaid": [
+  {
+   "source": "wiki:Mermaid (software)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Oodle Mermaid",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Microsoft RLE": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "Microsoft RLE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Motion JPEG 2000 lossless (libopenjpeg)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "Motion JPEG 2000 lossless libopenjpeg",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "NNCP": [
+  {
+   "source": "url:https://www.mattmahoney.net/dc/text.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Neural Network Compression Program",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "NRV": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "BBN NRV",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "NRV2B": [
@@ -449,12 +1175,138 @@
    "when": "2026-12-07"
   }
  ],
+ "Nemesis": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Nemesis compression",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "NewPFD": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called NewPFOR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "NewTek NT25": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "NewTek NT25",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "OSQ": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "OSQ",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "OpenZL": [
   {
    "source": "https://github.com/inikep/lzbench",
    "text": "openzl 0.3.0",
    "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "OptPFD": [
+  {
+   "source": "github:powturbo/TurboPFor-Integer-Compression README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called OptPFOR, OptPFor, OptPForDelta",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PAQ1": [
+  {
+   "source": "https://www.mattmahoney.net/dc/dce.html",
+   "text": "The PAQ1 Data Compression Program",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PAQ6": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_archive_formats",
+   "text": ".paq6",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PAQ7": [
+  {
+   "source": "https://www.mattmahoney.net/dc/dce.html",
+   "text": "PAQ7",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PAQ8HP": [
+  {
+   "source": "https://www.mattmahoney.net/dc/dce.html",
+   "text": "PAQ8HP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PAQ8L": [
+  {
+   "source": "url:https://www.mattmahoney.net/dc/dce.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://www.mattmahoney.net/dc/text.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PAQ8PX": [
+  {
+   "source": "url:https://www.mattmahoney.net/dc/dce.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://www.mattmahoney.net/dc/text.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PAQ9A": [
+  {
+   "source": "https://www.mattmahoney.net/dc/dce.html",
+   "text": "PAQ9A",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "PForDelta": [
@@ -473,12 +1325,50 @@
    "when": "2026-12-21"
   }
  ],
+ "PPMVC": [
+  {
+   "source": "https://www.mattmahoney.net/dc/dce.html",
+   "text": "ppmvc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Pack200": [
   {
    "source": "https://www.iana.org/assignments/http-parameters/http-parameters.xhtml",
    "text": "pack200-gzip",
    "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Patas": [
+  {
+   "source": "github:duckdb/duckdb src/storage/compression",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Patas compression",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pseudodecimal encoding": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PDE, Pseudodecimal",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pucrunch": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Pucrunch",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "QM-coder": [
@@ -489,6 +1379,66 @@
    "when": "2026-12-21"
   }
  ],
+ "Quantum": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "QuickTime Animation": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "QuickTime Animation",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "Apple Animation",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Quip": [
+  {
+   "source": "wiki:Quip (software)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ROLZ": [
+  {
+   "source": "https://www.mattmahoney.net/dc/dce.html",
+   "text": "ROLZ",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "RealAudio Lossless": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "RealAudio Lossless RealPlayer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Rsupport Screen Capture Codec (RSCC)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "innoHeim/Rsupport Screen Capture Codec FFmpeg",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "SDCH": [
   {
    "source": "https://en.wikipedia.org/wiki/SDCH",
@@ -497,12 +1447,64 @@
    "when": "2026-12-07"
   }
  ],
+ "SIMD-BP128": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BP128, SIMDBP128",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SLDC": [
+  {
+   "source": "url:https://www.ecma-international.org/publications-and-standards/standards/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Streaming Lossless Data Compression",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SPDP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SPRING": [
+  {
+   "source": "wiki:SPRING",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Spring",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SQUOZE": [
   {
    "source": "https://en.wikipedia.org/wiki/SQUOZE",
    "text": "Compression scheme",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Selkie": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Oodle Selkie",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Set redundancy compression": [
@@ -521,6 +1523,42 @@
    "when": "2026-12-07"
   }
  ],
+ "Shorten": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "SHN",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Shrinkler": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Simple-16": [
+  {
+   "source": "github:lemire/FastPFor README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:lemire/FastPFor headers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called S16, Simple16",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Simple-8b": [
   {
    "source": "model memory",
@@ -537,12 +1575,74 @@
    "when": "2026-12-21"
   }
  ],
+ "Sony LPEC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "Sony LPEC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sprintz": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Stream VByte": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Substring enumeration": [
+  {
+   "source": "https://www.mattmahoney.net/dc/dce.html",
+   "text": "Lossless data compression via substring enumeration",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Symbol ranking": [
+  {
+   "source": "https://www.mattmahoney.net/dc/dce.html",
+   "text": "Symbol ranking",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TAK": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_codecs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Tom's lossless Audio Kompressor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "TAK (Tom's lossless Audio Kompressor)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "Tom's verlustfreier Audiokompressor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TTA": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "TTA True Audio",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Tamp": [
@@ -561,6 +1661,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Toponoky": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "Toponoky",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Tornado": [
   {
    "source": "https://github.com/inikep/lzbench",
@@ -577,6 +1685,106 @@
    "when": "2026-12-07"
   }
  ],
+ "UHDcode": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "UHDcode",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "V.42bis": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "V.44": [
+  {
+   "source": "local:refs/rfc-index.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "VBLE": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "VBLE [ 60 ] FFmpeg",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "VC-6": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "VC-6",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "WKdm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Wilson-Kaplan direct-mapped",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "WLPC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "WLPC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "WMA Lossless": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "Windows Media Audio Lossless",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "XEB": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "XEB",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "XWRT": [
+  {
+   "source": "https://www.mattmahoney.net/dc/dce.html",
+   "text": "XWRT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Xpress": [
+  {
+   "source": "url:https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-xca/a8b7cb0a-92a6-4187-a23b-5e14273b96f8",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called LZ77 Xpress, LZ77+Huffman, MS-XCA, XPRESS, Xpress Huffman",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Yaz0": [
   {
    "source": "model memory",
@@ -585,12 +1793,78 @@
    "when": "2026-12-21"
   }
  ],
+ "ZMBV": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "ZMBV",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ZRLE": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "ZRLE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ZX0": [
+  {
+   "source": "url:https://github.com/einar-saukas/ZX0",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ZX7": [
+  {
+   "source": "github:emmanuel-marty/lzsa README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://github.com/einar-saukas/ZX0",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ZeroCodec": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "ZeroCodec FFmpeg",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Zling": [
   {
    "source": "https://github.com/inikep/lzbench",
    "text": "zling 2018-10-12",
    "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "aPLib": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called aPLib compression, aPack",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "bsc": [
@@ -609,6 +1883,38 @@
    "when": "2026-12-07"
   }
  ],
+ "context mixing": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "CM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "fpaq0": [
+  {
+   "source": "https://www.mattmahoney.net/dc/dce.html",
+   "text": "fpaq0",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "fpzip": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "fqzcomp": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Fqzcomp",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "gpucompact 1.1": [
   {
    "source": "https://github.com/inikep/lzbench",
@@ -617,12 +1923,34 @@
    "when": "2026-12-07"
   }
  ],
+ "joint frequency encoding": [
+  {
+   "source": "https://www.mattmahoney.net/dc/dce.html",
+   "text": "joint frequency encoding",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "lpaq": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "lstm-compress": [
+  {
+   "source": "url:https://www.mattmahoney.net/dc/text.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called LSTM compress",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "lzmat 1.01 v1.0": [
@@ -657,6 +1985,14 @@
    "when": "2026-12-07"
   }
  ],
+ "ndzip": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "packJPG": [
   {
    "source": "model memory",
@@ -671,6 +2007,22 @@
    "text": "Data compression computer program",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "sfArk": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_archive_formats",
+   "text": ".sfark",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "unary coding": [
+  {
+   "source": "https://www.mattmahoney.net/dc/dce.html",
+   "text": "unary",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "wflz 2015-09-16": [

@@ -1,0 +1,413 @@
+{
+ "cid": "game-engine",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Studio in-house engines named in game articles",
+   "why": "Engines without their own article or list entry show up only as an infobox engine field or a 'games by engine' subcategory, which the list and Category:Video game engines do not enumerate.",
+   "answers": [
+    {
+     "name": "Foundation Engine",
+     "aliases": [
+      "Foundation"
+     ]
+    },
+    {
+     "name": "Northlight Engine",
+     "aliases": [
+      "Northlight"
+     ]
+    },
+    {
+     "name": "Apex Engine",
+     "aliases": [
+      "Avalanche Engine"
+     ]
+    },
+    {
+     "name": "Clausewitz Engine",
+     "aliases": [
+      "Clausewitz"
+     ]
+    },
+    {
+     "name": "Void Engine",
+     "aliases": []
+    },
+    {
+     "name": "Slipspace Engine",
+     "aliases": [
+      "Slipspace"
+     ]
+    },
+    {
+     "name": "Disrupt",
+     "aliases": [
+      "Disrupt engine"
+     ]
+    },
+    {
+     "name": "ForgeLight",
+     "aliases": [
+      "ForgeLight Engine"
+     ]
+    },
+    {
+     "name": "Essence Engine",
+     "aliases": [
+      "Essence"
+     ]
+    },
+    {
+     "name": "Asura",
+     "aliases": [
+      "Asura engine"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Video games by game engine",
+     "path": "",
+     "why": "subcategory per engine, including in-house ones"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Proprietary game engines",
+     "path": "",
+     "why": "names studio-internal engines"
+    }
+   ]
+  },
+  {
+   "kind": "Japanese console studio engines",
+   "why": "English-language lists cover Japanese in-house engines thinly because their documentation sits in Japanese press and ja.wikipedia.",
+   "answers": [
+    {
+     "name": "RE Engine",
+     "aliases": [
+      "Reach for the Moon Engine"
+     ]
+    },
+    {
+     "name": "MT Framework",
+     "aliases": [
+      "MT Engine"
+     ]
+    },
+    {
+     "name": "Luminous Engine",
+     "aliases": [
+      "Luminous Studio"
+     ]
+    },
+    {
+     "name": "Crystal Tools",
+     "aliases": []
+    },
+    {
+     "name": "Fox Engine",
+     "aliases": [
+      "FOX Engine"
+     ]
+    },
+    {
+     "name": "Dragon Engine",
+     "aliases": []
+    },
+    {
+     "name": "PhyreEngine",
+     "aliases": [
+      "Phyre Engine"
+     ]
+    },
+    {
+     "name": "Panta Rhei",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ja.wikipedia.org/wiki/Category:ゲームエンジン",
+     "path": "",
+     "why": "Japanese category of game engines"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Video games by game engine",
+     "path": "",
+     "why": "per-engine subcategories"
+    }
+   ]
+  },
+  {
+   "kind": "Chinese and Eastern European engines",
+   "why": "Engines from Chinese mobile/web studios and from CIS or Polish studios are mostly documented in non-English sources that English Wikipedia covers only in part.",
+   "answers": [
+    {
+     "name": "Cocos Creator",
+     "aliases": [
+      "Cocos"
+     ]
+    },
+    {
+     "name": "LayaAir",
+     "aliases": [
+      "Laya"
+     ]
+    },
+    {
+     "name": "Egret Engine",
+     "aliases": [
+      "Egret"
+     ]
+    },
+    {
+     "name": "Messiah",
+     "aliases": [
+      "Messiah engine",
+      "NeoX"
+     ]
+    },
+    {
+     "name": "X-Ray Engine",
+     "aliases": [
+      "X-Ray"
+     ]
+    },
+    {
+     "name": "4A Engine",
+     "aliases": []
+    },
+    {
+     "name": "Dagor Engine",
+     "aliases": [
+      "Dagor"
+     ]
+    },
+    {
+     "name": "Swarm Engine",
+     "aliases": [
+      "Swarm"
+     ]
+    },
+    {
+     "name": "Chrome Engine",
+     "aliases": []
+    },
+    {
+     "name": "REDengine",
+     "aliases": [
+      "RED Engine"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://zh.wikipedia.org/wiki/Category:游戏引擎",
+     "path": "",
+     "why": "Chinese category of game engines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://ru.wikipedia.org/wiki/Категория:Игровые_движки",
+     "path": "",
+     "why": "Russian category of game engines"
+    }
+   ]
+  },
+  {
+   "kind": "Recent open-source engines on GitHub",
+   "why": "Engines that appeared or matured after about 2018 often have no Wikipedia article yet, so the list and category, which follow articles, lag behind them.",
+   "answers": [
+    {
+     "name": "Bevy",
+     "aliases": [
+      "Bevy Engine"
+     ]
+    },
+    {
+     "name": "Fyrox",
+     "aliases": [
+      "rg3d"
+     ]
+    },
+    {
+     "name": "Flax Engine",
+     "aliases": [
+      "Flax"
+     ]
+    },
+    {
+     "name": "Stride",
+     "aliases": [
+      "Xenko",
+      "Paradox"
+     ]
+    },
+    {
+     "name": "Open 3D Engine",
+     "aliases": [
+      "O3DE"
+     ]
+    },
+    {
+     "name": "Wicked Engine",
+     "aliases": []
+    },
+    {
+     "name": "Defold",
+     "aliases": []
+    },
+    {
+     "name": "Armory",
+     "aliases": [
+      "Armory3D"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ellisonleao/magictools",
+     "path": "README.md",
+     "why": "curated engine section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/game-engine",
+     "path": "",
+     "why": "GitHub topic enumerating engine repos"
+    }
+   ]
+  },
+  {
+   "kind": "Web and HTML5 game engines",
+   "why": "Browser engines are documented on npm and GitHub, not Wikipedia, so few of them reach the article-based list.",
+   "answers": [
+    {
+     "name": "PlayCanvas",
+     "aliases": []
+    },
+    {
+     "name": "GDevelop",
+     "aliases": []
+    },
+    {
+     "name": "Babylon.js",
+     "aliases": [
+      "Babylon"
+     ]
+    },
+    {
+     "name": "Excalibur.js",
+     "aliases": [
+      "Excalibur"
+     ]
+    },
+    {
+     "name": "ct.js",
+     "aliases": [
+      "ctjs"
+     ]
+    },
+    {
+     "name": "KAPLAY",
+     "aliases": [
+      "Kaboom.js",
+      "Kaboom"
+     ]
+    },
+    {
+     "name": "melonJS",
+     "aliases": []
+    },
+    {
+     "name": "Impact",
+     "aliases": [
+      "ImpactJS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ellisonleao/magictools",
+     "path": "README.md",
+     "why": "lists JavaScript/HTML5 engines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/collections/javascript-game-engines",
+     "path": "",
+     "why": "GitHub collection of JS engines"
+    }
+   ]
+  },
+  {
+   "kind": "Hobbyist, retro-homebrew and fantasy-console engines",
+   "why": "Small creator tools from itch.io and the homebrew scene are known through community sites and are rarely written up on Wikipedia or packaged as ScummVM modules.",
+   "answers": [
+    {
+     "name": "GB Studio",
+     "aliases": []
+    },
+    {
+     "name": "NESmaker",
+     "aliases": [
+      "NES Maker"
+     ]
+    },
+    {
+     "name": "Bitsy",
+     "aliases": []
+    },
+    {
+     "name": "PuzzleScript",
+     "aliases": []
+    },
+    {
+     "name": "PICO-8",
+     "aliases": [
+      "Pico8"
+     ]
+    },
+    {
+     "name": "TIC-80",
+     "aliases": [
+      "TIC80"
+     ]
+    },
+    {
+     "name": "Pixel Game Maker MV",
+     "aliases": []
+    },
+    {
+     "name": "Wolf RPG Editor",
+     "aliases": [
+      "WOLF RPG Editor",
+      "Wolf RPG"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://itch.io/game-development/engines",
+     "path": "",
+     "why": "itch.io engine directory"
+    },
+    {
+     "kind": "github",
+     "ref": "ellisonleao/magictools",
+     "path": "README.md",
+     "why": "lists small and fantasy-console engines"
+    }
+   ]
+  }
+ ]
+}

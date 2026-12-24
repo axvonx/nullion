@@ -1,0 +1,492 @@
+{
+ "cid": "git-hosting-service",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Small self-hosted forge software without Wikipedia articles",
+   "why": "The wiki categories list mostly hosted websites and notable projects, so niche installable forges with no article are absent.",
+   "answers": [
+    {
+     "name": "OneDev",
+     "aliases": [
+      "onedev"
+     ]
+    },
+    {
+     "name": "GitBucket",
+     "aliases": [
+      "gitbucket"
+     ]
+    },
+    {
+     "name": "Gitblit",
+     "aliases": [
+      "gitblit"
+     ]
+    },
+    {
+     "name": "SCM-Manager",
+     "aliases": [
+      "scm manager",
+      "scmmanager"
+     ]
+    },
+    {
+     "name": "Soft Serve",
+     "aliases": [
+      "soft-serve",
+      "softserve",
+      "charm soft serve"
+     ]
+    },
+    {
+     "name": "Kallithea",
+     "aliases": [
+      "kallithea"
+     ]
+    },
+    {
+     "name": "Phorge",
+     "aliases": [
+      "phorge"
+     ]
+    },
+    {
+     "name": "Apache Allura",
+     "aliases": [
+      "allura"
+     ]
+    },
+    {
+     "name": "Pagure",
+     "aliases": [
+      "pagure"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "awesome-selfhosted/awesome-selfhosted-data",
+     "path": "software",
+     "why": "one YAML per self-hosted app, tagged by category"
+    },
+    {
+     "kind": "github",
+     "ref": "awesome-selfhosted/awesome-selfhosted",
+     "path": "README.md",
+     "why": "section Software Development - Project Management lists forges"
+    }
+   ]
+  },
+  {
+   "kind": "Regional and non-English git hosts",
+   "why": "English Wikipedia categories under-cover Chinese, Russian and other national forges.",
+   "answers": [
+    {
+     "name": "Gitee",
+     "aliases": [
+      "码云",
+      "mayun",
+      "oschina git"
+     ]
+    },
+    {
+     "name": "GitCode",
+     "aliases": [
+      "gitcode"
+     ]
+    },
+    {
+     "name": "Coding.net",
+     "aliases": [
+      "coding",
+      "腾讯云 coding",
+      "tencent coding"
+     ]
+    },
+    {
+     "name": "JiHu GitLab",
+     "aliases": [
+      "极狐",
+      "jihulab",
+      "gitlab china"
+     ]
+    },
+    {
+     "name": "GitFlic",
+     "aliases": [
+      "gitflic"
+     ]
+    },
+    {
+     "name": "GitVerse",
+     "aliases": [
+      "gitverse",
+      "sber gitverse"
+     ]
+    },
+    {
+     "name": "SourceCraft",
+     "aliases": [
+      "yandex sourcecraft"
+     ]
+    },
+    {
+     "name": "GitCafe",
+     "aliases": [
+      "gitcafe"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_source-code-hosting_facilities",
+     "path": "",
+     "why": "table of hosting facilities including regional ones"
+    },
+    {
+     "kind": "url",
+     "ref": "https://zh.wikipedia.org/wiki/Gitee",
+     "path": "",
+     "why": "Chinese hosts and their competitors"
+    }
+   ]
+  },
+  {
+   "kind": "Commercial and on-premises enterprise products",
+   "why": "Vendor products sold to companies are named by edition or old brand, so a hosting-website category misses them.",
+   "answers": [
+    {
+     "name": "Bitbucket Server",
+     "aliases": [
+      "bitbucket data center",
+      "atlassian stash",
+      "stash"
+     ]
+    },
+    {
+     "name": "GitHub Enterprise Server",
+     "aliases": [
+      "github enterprise",
+      "ghes"
+     ]
+    },
+    {
+     "name": "Azure DevOps Server",
+     "aliases": [
+      "team foundation server",
+      "tfs"
+     ]
+    },
+    {
+     "name": "Helix TeamHub",
+     "aliases": [
+      "perforce helix teamhub",
+      "teamhub"
+     ]
+    },
+    {
+     "name": "Beanstalk",
+     "aliases": [
+      "beanstalkapp"
+     ]
+    },
+    {
+     "name": "Unfuddle",
+     "aliases": [
+      "unfuddle"
+     ]
+    },
+    {
+     "name": "Kiln",
+     "aliases": [
+      "fog creek kiln"
+     ]
+    },
+    {
+     "name": "JetBrains Space",
+     "aliases": [
+      "space",
+      "spacecode"
+     ]
+    },
+    {
+     "name": "Backlog",
+     "aliases": [
+      "nulab backlog"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_source-code-hosting_facilities",
+     "path": "",
+     "why": "lists commercial and on-prem offerings"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_version-control_software",
+     "path": "",
+     "why": "enumerates proprietary VCS servers"
+    }
+   ]
+  },
+  {
+   "kind": "Cloud provider repository services",
+   "why": "Cloud vendors bury git hosting inside DevOps suites that are not categorised as hosting websites.",
+   "answers": [
+    {
+     "name": "AWS CodeCommit",
+     "aliases": [
+      "codecommit",
+      "amazon codecommit"
+     ]
+    },
+    {
+     "name": "Azure Repos",
+     "aliases": [
+      "azure devops repos",
+      "visual studio team services",
+      "vsts"
+     ]
+    },
+    {
+     "name": "Google Cloud Source Repositories",
+     "aliases": [
+      "cloud source repositories",
+      "csr"
+     ]
+    },
+    {
+     "name": "Alibaba Cloud Codeup",
+     "aliases": [
+      "codeup",
+      "云效 codeup"
+     ]
+    },
+    {
+     "name": "Huawei CodeArts Repo",
+     "aliases": [
+      "codearts repo",
+      "codehub",
+      "huawei codehub"
+     ]
+    },
+    {
+     "name": "OCI DevOps Code Repositories",
+     "aliases": [
+      "oracle cloud code repositories"
+     ]
+    },
+    {
+     "name": "IBM Cloud Git Repos and Issue Tracking",
+     "aliases": [
+      "ibm git repos"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_source-code-hosting_facilities",
+     "path": "",
+     "why": "includes cloud vendor repo services"
+    }
+   ]
+  },
+  {
+   "kind": "Defunct and historical project hosts",
+   "why": "Closed services drop out of current categories or sit in defunct-site categories the plan does not read.",
+   "answers": [
+    {
+     "name": "Gitorious",
+     "aliases": [
+      "gitorious"
+     ]
+    },
+    {
+     "name": "Google Code",
+     "aliases": [
+      "code.google.com",
+      "google code project hosting"
+     ]
+    },
+    {
+     "name": "CodePlex",
+     "aliases": [
+      "microsoft codeplex"
+     ]
+    },
+    {
+     "name": "BerliOS",
+     "aliases": [
+      "berlios"
+     ]
+    },
+    {
+     "name": "Alioth",
+     "aliases": [
+      "alioth.debian.org"
+     ]
+    },
+    {
+     "name": "Fedora Hosted",
+     "aliases": [
+      "fedorahosted"
+     ]
+    },
+    {
+     "name": "Gna!",
+     "aliases": [
+      "gna"
+     ]
+    },
+    {
+     "name": "repo.or.cz",
+     "aliases": [
+      "repo or cz"
+     ]
+    },
+    {
+     "name": "NotABug",
+     "aliases": [
+      "notabug.org"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_source-code-hosting_facilities",
+     "path": "",
+     "why": "includes defunct facilities with closure dates"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Forge_(software)",
+     "path": "",
+     "why": "historical forge list"
+    }
+   ]
+  },
+  {
+   "kind": "Decentralised and federated git hosting",
+   "why": "These appeared recently and are peer-to-peer or protocol-based, so they lack mainstream articles and categories.",
+   "answers": [
+    {
+     "name": "Radicle",
+     "aliases": [
+      "radicle"
+     ]
+    },
+    {
+     "name": "Tangled",
+     "aliases": [
+      "tangled.sh",
+      "tangled.org"
+     ]
+    },
+    {
+     "name": "Gitopia",
+     "aliases": [
+      "gitopia"
+     ]
+    },
+    {
+     "name": "git-ssb",
+     "aliases": [
+      "git ssb",
+      "scuttlebutt git"
+     ]
+    },
+    {
+     "name": "Vervis",
+     "aliases": [
+      "vervis"
+     ]
+    },
+    {
+     "name": "Fossil",
+     "aliases": [
+      "chiselapp"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://forgefed.org/",
+     "path": "",
+     "why": "lists federated forge implementations"
+    },
+    {
+     "kind": "github",
+     "ref": "awesome-selfhosted/awesome-selfhosted-data",
+     "path": "software",
+     "why": "some decentralised forges are listed"
+    }
+   ]
+  },
+  {
+   "kind": "Git-only servers with no web UI",
+   "why": "Bare repository servers are command-line tools documented in man pages, not websites.",
+   "answers": [
+    {
+     "name": "Gitolite",
+     "aliases": [
+      "gitolite3"
+     ]
+    },
+    {
+     "name": "Gitosis",
+     "aliases": [
+      "gitosis"
+     ]
+    },
+    {
+     "name": "git-daemon",
+     "aliases": [
+      "git daemon"
+     ]
+    },
+    {
+     "name": "git-http-backend",
+     "aliases": [
+      "git http backend",
+      "smart http"
+     ]
+    },
+    {
+     "name": "Soft Serve",
+     "aliases": [
+      "soft-serve"
+     ]
+    },
+    {
+     "name": "Gitlab Shell",
+     "aliases": [
+      "gitlab-shell"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/man-pages-names.txt",
+     "path": "",
+     "why": "includes git-daemon and git-http-backend pages"
+    },
+    {
+     "kind": "github",
+     "ref": "git/git",
+     "path": "Documentation",
+     "why": "git-daemon.adoc, git-http-backend.adoc"
+    }
+   ]
+  }
+ ]
+}

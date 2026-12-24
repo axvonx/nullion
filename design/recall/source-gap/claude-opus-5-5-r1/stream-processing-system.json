@@ -1,0 +1,476 @@
+{
+ "cid": "stream-processing-system",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "academic research prototypes from papers",
+   "why": "The sources are C/C++ code trees and media-streaming wiki categories, so systems that exist only in VLDB, SIGMOD or NSDI papers never appear in them.",
+   "answers": [
+    {
+     "name": "NiagaraCQ",
+     "aliases": [
+      "Niagara CQ"
+     ]
+    },
+    {
+     "name": "Cayuga",
+     "aliases": []
+    },
+    {
+     "name": "SASE",
+     "aliases": [
+      "SASE+"
+     ]
+    },
+    {
+     "name": "Tribeca",
+     "aliases": []
+    },
+    {
+     "name": "TelegraphCQ",
+     "aliases": [
+      "Telegraph CQ"
+     ]
+    },
+    {
+     "name": "Borealis",
+     "aliases": []
+    },
+    {
+     "name": "Medusa",
+     "aliases": []
+    },
+    {
+     "name": "Drizzle",
+     "aliases": []
+    },
+    {
+     "name": "Noria",
+     "aliases": []
+    },
+    {
+     "name": "Photon",
+     "aliases": [
+      "Google Photon"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Stream_processing",
+     "path": "",
+     "why": "lists research stream systems and their lineage"
+    },
+    {
+     "kind": "github",
+     "ref": "manuzhang/awesome-streaming",
+     "path": "README.md",
+     "why": "curated list including research systems and papers"
+    }
+   ]
+  },
+  {
+   "kind": "commercial proprietary CEP and ESP engines",
+   "why": "Closed-source vendor products have no code in open-source trees and are not filed under streaming media categories.",
+   "answers": [
+    {
+     "name": "IBM Streams",
+     "aliases": [
+      "IBM InfoSphere Streams",
+      "System S"
+     ]
+    },
+    {
+     "name": "TIBCO StreamBase",
+     "aliases": [
+      "StreamBase"
+     ]
+    },
+    {
+     "name": "Oracle CEP",
+     "aliases": [
+      "Oracle Event Processing"
+     ]
+    },
+    {
+     "name": "Apama",
+     "aliases": [
+      "Software AG Apama"
+     ]
+    },
+    {
+     "name": "SAP Event Stream Processor",
+     "aliases": [
+      "Sybase ESP",
+      "SAP ESP"
+     ]
+    },
+    {
+     "name": "Microsoft StreamInsight",
+     "aliases": [
+      "StreamInsight"
+     ]
+    },
+    {
+     "name": "SQLstream",
+     "aliases": [
+      "SQLstream Blaze"
+     ]
+    },
+    {
+     "name": "Striim",
+     "aliases": []
+    },
+    {
+     "name": "Hazelcast Jet",
+     "aliases": [
+      "Jet"
+     ]
+    },
+    {
+     "name": "DataTorrent RTS",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Complex_event_processing",
+     "path": "",
+     "why": "lists commercial CEP products"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Event_stream_processing",
+     "path": "",
+     "why": "names vendor ESP engines"
+    }
+   ]
+  },
+  {
+   "kind": "recent streaming databases and Rust/Python engines",
+   "why": "These appeared after the harvested trees and categories were built and live in their own repos, not in postgres, redis or llvm.",
+   "answers": [
+    {
+     "name": "Arroyo",
+     "aliases": []
+    },
+    {
+     "name": "Feldera",
+     "aliases": [
+      "DBSP"
+     ]
+    },
+    {
+     "name": "Timeplus Proton",
+     "aliases": [
+      "Proton",
+      "Timeplus"
+     ]
+    },
+    {
+     "name": "Bytewax",
+     "aliases": []
+    },
+    {
+     "name": "Pathway",
+     "aliases": []
+    },
+    {
+     "name": "Quix Streams",
+     "aliases": []
+    },
+    {
+     "name": "Estuary Flow",
+     "aliases": []
+    },
+    {
+     "name": "DeltaStream",
+     "aliases": []
+    },
+    {
+     "name": "Epsio",
+     "aliases": []
+    },
+    {
+     "name": "Denormalized",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/stream-processing",
+     "path": "",
+     "why": "enumerates current open-source stream engines"
+    },
+    {
+     "kind": "github",
+     "ref": "manuzhang/awesome-streaming",
+     "path": "README.md",
+     "why": "streaming SQL and new-engine sections"
+    }
+   ]
+  },
+  {
+   "kind": "reactive and embedded stream libraries",
+   "why": "Language-level stream libraries for JVM, JS and Scala are outside the C/C++ trees harvested and are not media systems.",
+   "answers": [
+    {
+     "name": "RxJava",
+     "aliases": [
+      "ReactiveX"
+     ]
+    },
+    {
+     "name": "RxJS",
+     "aliases": []
+    },
+    {
+     "name": "Pekko Streams",
+     "aliases": [
+      "Apache Pekko Streams"
+     ]
+    },
+    {
+     "name": "SmallRye Mutiny",
+     "aliases": [
+      "Mutiny"
+     ]
+    },
+    {
+     "name": "FS2",
+     "aliases": [
+      "Functional Streams for Scala"
+     ]
+    },
+    {
+     "name": "ZIO Streams",
+     "aliases": [
+      "ZStream"
+     ]
+    },
+    {
+     "name": "Monix",
+     "aliases": []
+    },
+    {
+     "name": "Bacon.js",
+     "aliases": [
+      "Bacon"
+     ]
+    },
+    {
+     "name": "Highland.js",
+     "aliases": [
+      "Highland"
+     ]
+    },
+    {
+     "name": "Faust",
+     "aliases": [
+      "faust-streaming"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.reactive-streams.org/",
+     "path": "",
+     "why": "lists Reactive Streams implementations"
+    },
+    {
+     "kind": "local",
+     "ref": "src/awesome-javascript",
+     "path": "",
+     "why": "reactive programming section lists JS stream libraries"
+    }
+   ]
+  },
+  {
+   "kind": "cloud managed streaming services",
+   "why": "Managed services are product names on vendor sites, not code in any harvested tree or media category.",
+   "answers": [
+    {
+     "name": "Azure Stream Analytics",
+     "aliases": [
+      "ASA"
+     ]
+    },
+    {
+     "name": "Google Cloud Dataflow",
+     "aliases": [
+      "Cloud Dataflow"
+     ]
+    },
+    {
+     "name": "Amazon Kinesis Data Analytics",
+     "aliases": [
+      "Kinesis Analytics"
+     ]
+    },
+    {
+     "name": "Amazon Managed Service for Apache Flink",
+     "aliases": [
+      "MSF"
+     ]
+    },
+    {
+     "name": "Confluent Cloud for Apache Flink",
+     "aliases": []
+    },
+    {
+     "name": "Decodable",
+     "aliases": []
+    },
+    {
+     "name": "Aiven for Apache Flink",
+     "aliases": []
+    },
+    {
+     "name": "Alibaba Cloud Realtime Compute for Apache Flink",
+     "aliases": [
+      "Realtime Compute"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "manuzhang/awesome-streaming",
+     "path": "README.md",
+     "why": "lists online/managed streaming services"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Stream_processing",
+     "path": "",
+     "why": "names cloud stream offerings"
+    }
+   ]
+  },
+  {
+   "kind": "named architectures, models and primitives",
+   "why": "The pipeline harvests system names from code heads, so concepts named only in papers and docs never surface.",
+   "answers": [
+    {
+     "name": "Lambda architecture",
+     "aliases": []
+    },
+    {
+     "name": "Kappa architecture",
+     "aliases": []
+    },
+    {
+     "name": "Dataflow model",
+     "aliases": [
+      "the Dataflow model"
+     ]
+    },
+    {
+     "name": "watermarks",
+     "aliases": [
+      "watermark"
+     ]
+    },
+    {
+     "name": "asynchronous barrier snapshotting",
+     "aliases": [
+      "ABS"
+     ]
+    },
+    {
+     "name": "punctuations",
+     "aliases": [
+      "punctuation"
+     ]
+    },
+    {
+     "name": "Discretized Streams",
+     "aliases": [
+      "D-Streams",
+      "DStream"
+     ]
+    },
+    {
+     "name": "Chandy-Lamport snapshot",
+     "aliases": [
+      "Chandy-Lamport algorithm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Lambda_architecture",
+     "path": "",
+     "why": "names Lambda and Kappa architectures"
+    },
+    {
+     "kind": "url",
+     "ref": "https://nightlies.apache.org/flink/flink-docs-stable/docs/concepts/stateful-stream-processing/",
+     "path": "",
+     "why": "names barrier snapshotting and watermarks"
+    }
+   ]
+  },
+  {
+   "kind": "Chinese-origin and edge/IoT stream engines",
+   "why": "Systems from Chinese vendors and edge projects have no presence in the Western C/C++ trees or English media categories harvested.",
+   "answers": [
+    {
+     "name": "JStorm",
+     "aliases": [
+      "Alibaba JStorm"
+     ]
+    },
+    {
+     "name": "Blink",
+     "aliases": [
+      "Alibaba Blink"
+     ]
+    },
+    {
+     "name": "eKuiper",
+     "aliases": [
+      "LF Edge eKuiper",
+      "Kuiper"
+     ]
+    },
+    {
+     "name": "RocketMQ Streams",
+     "aliases": []
+    },
+    {
+     "name": "Tencent Cloud Oceanus",
+     "aliases": [
+      "Oceanus"
+     ]
+    },
+    {
+     "name": "Apache Edgent",
+     "aliases": [
+      "Quarks"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/stream-processing",
+     "path": "",
+     "why": "includes eKuiper, RocketMQ Streams, JStorm"
+    },
+    {
+     "kind": "github",
+     "ref": "manuzhang/awesome-streaming",
+     "path": "README.md",
+     "why": "lists JStorm, Edgent and other engines"
+    }
+   ]
+  }
+ ]
+}

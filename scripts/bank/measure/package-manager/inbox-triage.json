@@ -19,6 +19,15 @@
    "why": "Inqlude is a Qt library archive, a registry; '#' is a markdown artifact"
   }
  ],
+ "Ansible Galaxy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Zebra (Zebra is a routing daemon, not a package manager. The Wikipedia hits are a programming language and namesakes, so this is unsupported by evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Ansible Galaxy installs and manages Ansible roles and collections with dependencies."
+  }
+ ],
  "AppMan": [
   {
    "outcome": "accepted",
@@ -26,6 +35,33 @@
    "verdict": "accept",
    "when": "2026-12-22 05:45 UTC",
    "why": "AppMan manages AppImages, installing and updating them; a real package manager."
+  }
+ ],
+ "Aqua": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Zebra (Zebra is a routing daemon, not a package manager. The Wikipedia hits are a programming language and namesakes, so this is unsupported by evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Aqua (aquaproj) is a declarative CLI version and package manager."
+  }
+ ],
+ "Aura": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Zebra (Zebra is a routing daemon, not a package manager. The Wikipedia hits are a programming language and namesakes, so this is unsupported by evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Aura is an Arch Linux package manager with AUR support."
+  }
+ ],
+ "Berkshelf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Zebra (Zebra is a routing daemon, not a package manager. The Wikipedia hits are a programming language and namesakes, so this is unsupported by evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Berkshelf is a Chef cookbook dependency manager."
   }
  ],
  "Buckaroo": [
@@ -76,6 +112,15 @@
    "why": "A description, not a name; the manager is Cygwin setup."
   }
  ],
+ "Devbox": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Zebra (Zebra is a routing daemon, not a package manager. The Wikipedia hits are a programming language and namesakes, so this is unsupported by evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Devbox installs Nix packages per project; a real package manager front end."
+  }
+ ],
  "EDOS": [
   {
    "outcome": "rejected",
@@ -106,6 +151,33 @@
    "why": "Enstaller is Enthought's real Python package installer."
   }
  ],
+ "Entware": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Zebra (Zebra is a routing daemon, not a package manager. The Wikipedia hits are a programming language and namesakes, so this is unsupported by evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Entware is a package repository and opkg-based manager for embedded devices."
+  }
+ ],
+ "FDNPKG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Zebra (Zebra is a routing daemon, not a package manager. The Wikipedia hits are a programming language and namesakes, so this is unsupported by evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "FDNPKG is the FreeDOS network package manager."
+  }
+ ],
+ "Flox": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Zebra (Zebra is a routing daemon, not a package manager. The Wikipedia hits are a programming language and namesakes, so this is unsupported by evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Flox is a Nix-based package and environment manager."
+  }
+ ],
  "GNOME Software": [
   {
    "first_why": "GNOME Software is a graphical front end to package managers, like an app store.",
@@ -130,6 +202,42 @@
    "why": "Go's built-in dependency management system, commonly named this way"
   }
  ],
+ "HaikuDepot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Zebra (Zebra is a routing daemon, not a package manager. The Wikipedia hits are a programming language and namesakes, so this is unsupported by evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "HaikuDepot is Haiku's package manager GUI."
+  }
+ ],
+ "IRIX inst": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Zebra (Zebra is a routing daemon, not a package manager. The Wikipedia hits are a programming language and namesakes, so this is unsupported by evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "IRIX inst is the IRIX software installation tool with dependencies."
+  }
+ ],
+ "KISS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Zebra (Zebra is a routing daemon, not a package manager. The Wikipedia hits are a programming language and namesakes, so this is unsupported by evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "KISS Linux has its own package manager, commonly called kiss."
+  }
+ ],
+ "Krew": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Zebra (Zebra is a routing daemon, not a package manager. The Wikipedia hits are a programming language and namesakes, so this is unsupported by evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Krew is the kubectl plugin package manager."
+  }
+ ],
  "Leiningen": [
   {
    "first_why": "Clojure build tool with dependency management; scope excludes build systems like Maven.",
@@ -142,6 +250,15 @@
    "why": "Clojure build tool; scope excludes build systems that fetch dependencies."
   }
  ],
+ "Librarian-puppet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Zebra (Zebra is a routing daemon, not a package manager. The Wikipedia hits are a programming language and namesakes, so this is unsupported by evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Librarian-puppet manages Puppet module dependencies."
+  }
+ ],
  "OST": [
   {
    "first_why": "OST on ecosyste.ms registries is probably a registry, not a manager.",
@@ -152,6 +269,36 @@
    "verdict": "reject",
    "when": "2026-12-18 02:17 UTC",
    "why": "Listed as an ecosyste.ms registry; registries are out of scope."
+  }
+ ],
+ "Octopi": [
+  {
+   "first_why": "Octopi is a Pacman GUI front end; likely a front end, borderline.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Zebra (Zebra is a routing daemon, not a package manager. The Wikipedia hits are a programming language and namesakes, so this is unsupported by evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Octopi is a Qt graphical pacman front end for Arch-based distros"
+  }
+ ],
+ "PCSI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Zebra (Zebra is a routing daemon, not a package manager. The Wikipedia hits are a programming language and namesakes, so this is unsupported by evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "PCSI is OpenVMS's software installation utility and package format tool."
+  }
+ ],
+ "PDM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Zebra (Zebra is a routing daemon, not a package manager. The Wikipedia hits are a programming language and namesakes, so this is unsupported by evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "PDM is a Python package and dependency manager."
   }
  ],
  "Paludis": [
@@ -187,6 +334,15 @@
    "why": "Artifact repository server, i.e. a registry; scope excludes registries."
   }
  ],
+ "RiscPkg": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Zebra (Zebra is a routing daemon, not a package manager. The Wikipedia hits are a programming language and namesakes, so this is unsupported by evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "RiscPkg is the RISC OS package manager."
+  }
+ ],
  "Rpmdrake": [
   {
    "outcome": "accepted",
@@ -203,6 +359,33 @@
    "verdict": "accept",
    "when": "2026-12-22 05:45 UTC",
    "why": "Rudix is a real macOS package system installing Unix software."
+  }
+ ],
+ "Rye": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Zebra (Zebra is a routing daemon, not a package manager. The Wikipedia hits are a programming language and namesakes, so this is unsupported by evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Rye is a Python project and package manager from Astral's author."
+  }
+ ],
+ "Sileo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Zebra (Zebra is a routing daemon, not a package manager. The Wikipedia hits are a programming language and namesakes, so this is unsupported by evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Sileo is an iOS jailbreak package manager."
+  }
+ ],
+ "Software Distributor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Zebra (Zebra is a routing daemon, not a package manager. The Wikipedia hits are a programming language and namesakes, so this is unsupported by evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "HP-UX Software Distributor installs and manages software packages."
   }
  ],
  "Software Updater": [
@@ -260,6 +443,24 @@
    "why": "Ultamatix is a real Ubuntu/Debian tool that installs packages and apps."
   }
  ],
+ "VMSINSTAL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Zebra (Zebra is a routing daemon, not a package manager. The Wikipedia hits are a programming language and namesakes, so this is unsupported by evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "VMSINSTAL is the OpenVMS software installation utility, historical."
+  }
+ ],
+ "Wally": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Zebra (Zebra is a routing daemon, not a package manager. The Wikipedia hits are a programming language and namesakes, so this is unsupported by evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Wally is a package manager for Roblox Luau."
+  }
+ ],
  "Web Platform Installer": [
   {
    "outcome": "accepted",
@@ -279,6 +480,18 @@
    "verdict": "accept",
    "when": "2026-12-18 02:17 UTC",
    "why": "xpm, the xPack Package Manager, installs binary dev-tool packages."
+  }
+ ],
+ "Zebra": [
+  {
+   "first_why": "Zebra package manager is unclear; Zebra namesakes abound.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Zebra is a routing daemon, not a package manager. The Wikipedia hits are a programming language and namesakes, so this is unsupported by evidence.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Zebra (Zebra is a routing daemon, not a package manager. The Wikipedia hits are a programming language and namesakes, so this is unsupported by evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Zebra is an APT-based package manager for jailbroken iOS, like Cydia and Sileo"
   }
  ],
  "Zero Install": [
@@ -302,6 +515,25 @@
    "why": "DragonFly BSD ports system, like FreeBSD Ports in scope"
   }
  ],
+ "inst": [
+  {
+   "of": "IRIX inst",
+   "outcome": "left: alias of 'IRIX inst', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Zebra (Zebra is a routing daemon, not a package manager. The Wikipedia hits are a programming language and namesakes, so this is unsupported by evidence.)",
+   "verdict": "alias",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Same IRIX inst tool listed under a shorter name."
+  }
+ ],
+ "ipkg": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Zebra (Zebra is a routing daemon, not a package manager. The Wikipedia hits are a programming language and namesakes, so this is unsupported by evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "ipkg is the Itsy Package Management System for embedded Linux."
+  }
+ ],
  "micromamba": [
   {
    "of": "mamba",
@@ -312,6 +544,15 @@
    "why": "micromamba is a standalone C++ build of mamba."
   }
  ],
+ "nala": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Zebra (Zebra is a routing daemon, not a package manager. The Wikipedia hits are a programming language and namesakes, so this is unsupported by evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "nala is an apt front end with its own package management interface."
+  }
+ ],
  "opkg": [
   {
    "outcome": "accepted",
@@ -319,6 +560,42 @@
    "verdict": "accept",
    "when": "2026-12-22 05:45 UTC",
    "why": "opkg is a real lightweight package manager for embedded Linux."
+  }
+ ],
+ "pacaur": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Zebra (Zebra is a routing daemon, not a package manager. The Wikipedia hits are a programming language and namesakes, so this is unsupported by evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "pacaur is an AUR helper wrapping pacman."
+  }
+ ],
+ "paru": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Zebra (Zebra is a routing daemon, not a package manager. The Wikipedia hits are a programming language and namesakes, so this is unsupported by evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "paru is an AUR helper and pacman wrapper."
+  }
+ ],
+ "pikaur": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Zebra (Zebra is a routing daemon, not a package manager. The Wikipedia hits are a programming language and namesakes, so this is unsupported by evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "pikaur is an AUR helper and pacman wrapper."
+  }
+ ],
+ "pipx": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Zebra (Zebra is a routing daemon, not a package manager. The Wikipedia hits are a programming language and namesakes, so this is unsupported by evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "pipx installs Python applications into isolated environments."
   }
  ],
  "pixi": [
@@ -337,6 +614,33 @@
    "verdict": "accept",
    "when": "2026-12-22 05:45 UTC",
    "why": "pkgcore is a real Gentoo package manager."
+  }
+ ],
+ "pkgman": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Zebra (Zebra is a routing daemon, not a package manager. The Wikipedia hits are a programming language and namesakes, so this is unsupported by evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "pkgman is Haiku's command-line package manager."
+  }
+ ],
+ "pkgutils": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Zebra (Zebra is a routing daemon, not a package manager. The Wikipedia hits are a programming language and namesakes, so this is unsupported by evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "pkgutils is CRUX's package management toolset."
+  }
+ ],
+ "pkgx": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Zebra (Zebra is a routing daemon, not a package manager. The Wikipedia hits are a programming language and namesakes, so this is unsupported by evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "pkgx is a package runner and manager, formerly tea."
   }
  ],
  "portmaster": [
@@ -377,6 +681,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:45 UTC",
    "why": "Code-generation library platform; unclear whether it ships a package manager."
+  },
+  {
+   "first_why": "progsbase is a code-generation platform; unclear whether it counts as a package manager.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Zebra (Zebra is a routing daemon, not a package manager. The Wikipedia hits are a programming language and namesakes, so this is unsupported by evidence.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "Code-generation library platform; unclear whether it ships a package manager."
   }
  ],
  "prt-get": [
@@ -397,6 +711,15 @@
    "why": "sbopkg is a real Slackware SlackBuilds package manager tool."
   }
  ],
+ "setld": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Zebra (Zebra is a routing daemon, not a package manager. The Wikipedia hits are a programming language and namesakes, so this is unsupported by evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "setld is the Ultrix and Tru64 software installer."
+  }
+ ],
  "tdnf": [
   {
    "outcome": "accepted",
@@ -404,6 +727,33 @@
    "verdict": "accept",
    "when": "2026-12-22 05:45 UTC",
    "why": "tdnf is VMware Photon OS's real dnf-based package manager."
+  }
+ ],
+ "vlt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Zebra (Zebra is a routing daemon, not a package manager. The Wikipedia hits are a programming language and namesakes, so this is unsupported by evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "vlt is the vlt package manager for JavaScript."
+  }
+ ],
+ "yaourt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Zebra (Zebra is a routing daemon, not a package manager. The Wikipedia hits are a programming language and namesakes, so this is unsupported by evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "yaourt was a popular AUR helper wrapping pacman."
+  }
+ ],
+ "yay": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Zebra (Zebra is a routing daemon, not a package manager. The Wikipedia hits are a programming language and namesakes, so this is unsupported by evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:47 UTC",
+   "why": "yay is a popular AUR helper and pacman wrapper."
   }
  ]
 }

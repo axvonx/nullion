@@ -726,5 +726,269 @@
    "qrtr",
    "socket"
   ]
+ ],
+ "AF_CNT": [
+  [
+   "af_cnt",
+   null
+  ]
+ ],
+ "AF_INTF": [
+  [
+   "af_intf",
+   null
+  ]
+ ],
+ "AF_NIT": [
+  [
+   "af_nit",
+   null
+  ]
+ ],
+ "AF_DATAKIT": [
+  [
+   "af_datakit",
+   null
+  ],
+  [
+   "pf_datakit",
+   null
+  ]
+ ],
+ "AF_12844": [
+  [
+   "af_12844",
+   null
+  ]
+ ],
+ "AF_GOSIP": [
+  [
+   "af_gosip",
+   null
+  ]
+ ],
+ "AF_RAW": [
+  [
+   "af_raw",
+   null
+  ]
+ ],
+ "AF_OROUTE": [
+  [
+   "af_oroute",
+   null
+  ]
+ ],
+ "AF_INET_OFFLOAD": [
+  [
+   "af_inet_offload",
+   null
+  ]
+ ],
+ "AF_SLOW": [
+  [
+   "af_slow",
+   null
+  ]
+ ],
+ "AF_TCNPROCESS": [
+  [
+   "af_tcnprocess",
+   null
+  ]
+ ],
+ "AF_BRIDGE": [
+  [
+   "af_bridge",
+   null
+  ],
+  [
+   "pf_bridge",
+   null
+  ]
+ ],
+ "AF_COIP": [
+  [
+   "af_coip",
+   null
+  ],
+  [
+   "pf_coip",
+   null
+  ]
+ ],
+ "AF_SECURITY": [
+  [
+   "af_security",
+   null
+  ],
+  [
+   "pf_security",
+   null
+  ]
+ ],
+ "AF_IEEE80211": [
+  [
+   "af_ieee80211",
+   null
+  ]
+ ],
+ "AF_RIF": [
+  [
+   "af_rif",
+   null
+  ]
+ ],
+ "AF_NETDES": [
+  [
+   "af_netdes",
+   null
+  ]
+ ],
+ "AF_POLICY": [
+  [
+   "af_policy",
+   null
+  ]
+ ],
+ "AF_ENCAP": [
+  [
+   "af_encap",
+   null
+  ]
+ ],
+ "AF_NDD": [
+  [
+   "af_ndd",
+   null
+  ]
+ ],
+ "AF_CLUSTER": [
+  [
+   "af_cluster",
+   null
+  ]
+ ],
+ "AF_DIVERT": [
+  [
+   "af_divert",
+   null
+  ]
+ ],
+ "AF_NBS": [
+  [
+   "af_nbs",
+   null
+  ]
+ ],
+ "AF_SCLUSTER": [
+  [
+   "af_sicluster",
+   null
+  ],
+  [
+   "af_sluster",
+   null
+  ],
+  [
+   "af_scluster",
+   null
+  ]
+ ],
+ "AF_MPLS": [
+  [
+   "af_mpls",
+   null
+  ],
+  [
+   "mpls",
+   "socket"
+  ]
+ ],
+ "AF_TELEPHONY": [
+  [
+   "af_telephony",
+   null
+  ]
+ ],
+ "AF_BAN": [
+  [
+   "af_ban",
+   null
+  ]
+ ],
+ "AF_802": [
+  [
+   "af_802",
+   null
+  ]
+ ],
+ "AF_INET6_SDP": [
+  [
+   "af_inet6_sdp",
+   null
+  ]
+ ],
+ "AF_MULTIPATH": [
+  [
+   "af_multipath",
+   null
+  ]
+ ],
+ "AF_NCA": [
+  [
+   "af_nca",
+   null
+  ]
+ ],
+ "AF_SIP": [
+  [
+   "af_sip",
+   "socket"
+  ],
+  [
+   "pf_sip",
+   null
+  ]
+ ],
+ "AF_PPP": [
+  [
+   "af_ppp",
+   null
+  ]
+ ],
+ "AF_INET_SDP": [
+  [
+   "af_inet_sdp",
+   null
+  ]
+ ],
+ "AF_ICLFXBM": [
+  [
+   "af_iclfxbm",
+   null
+  ]
+ ],
+ "AF_OSINET": [
+  [
+   "af_osinet",
+   null
+  ]
+ ],
+ "AF_TRUSTED": [
+  [
+   "af_trusted",
+   null
+  ]
+ ],
+ "AF_TRILL": [
+  [
+   "af_trill",
+   null
+  ],
+  [
+   "trill",
+   "socket"
+  ]
  ]
 }

@@ -38,12 +38,54 @@
    "when": "2026-12-07"
   }
  ],
+ "Arithmetic derivative": [
+  {
+   "source": "wiki:Category:Arithmetic functions",
+   "text": "Arithmetic derivative",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Arrangements": [
   {
    "source": "https://oeis.org/wiki/Template:Sequence/list/names/A000000..A000999",
    "text": "A000522",
    "via": "authority-finds.py (integer-sequence.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Attractive numbers": [
+  {
+   "source": "url:https://rosettacode.org/wiki/Category:Programming_Tasks",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called attractive number sequence",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Balanced primes": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_prime_numbers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called balanced prime sequence",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+   "text": "Balanced prime",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Ban number": [
@@ -61,12 +103,54 @@
    "when": "2026-12-06"
   }
  ],
+ "Bell triangle": [
+  {
+   "source": "wiki:Category:Triangles of numbers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Bell triangle",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Aitken's array, Peirce triangle",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Triangles of numbers",
+   "text": "Bell triangle",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Bernoulli number numerators": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_integer_sequences",
    "text": "A027641",
    "via": "authority-finds.py (integer-sequence.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Bernoulli's triangle": [
+  {
+   "source": "wiki:Category:Triangles of numbers",
+   "text": "Bernoulli's triangle",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bi-twin chain": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+   "text": "Bi-twin chain",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Binary partition numbers of 2n": [
@@ -77,6 +161,26 @@
    "when": "2026-12-07"
   }
  ],
+ "Bit-reversal permutation": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Bit-reversal_permutation",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Bit-reversal permutation",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called bit-reversal sequence, bit-reversed order",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Bracelets with n beads of 2 colors": [
   {
    "source": "https://oeis.org/wiki/Template:Sequence/list/names/A000000..A000999",
@@ -85,12 +189,54 @@
    "when": "2026-12-07"
   }
  ],
+ "Busy beaver function": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Busy_beaver",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Radó's sigma function, busy beaver numbers",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called busy beaver function, busy beaver sequence",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Cabtaxi number": [
   {
    "source": "https://en.wikipedia.org/wiki/Cabtaxi_number",
    "text": "Smallest positive integer written as the sum of two integer cubes in n ways",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Carmichael function": [
+  {
+   "source": "wiki:Carmichael function",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called lambda(n), reduced totient function",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Carmichael function sequence": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Carmichael lambda, reduced totient sequence",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Carol numbers": [
@@ -107,6 +253,14 @@
    "text": "Set of composite numbers",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Catalan pseudoprimes": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Catalan pseudoprime",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Catalan's triangle": [
@@ -148,12 +302,150 @@
    "when": "2026-12-07"
   }
  ],
+ "Chen primes": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+   "text": "Chen",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ciura gap sequence": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Shellsort",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Ciura sequence, Ciura's gaps",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cluster prime": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+   "text": "Cluster prime",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Comma sequence": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called commas sequence",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Connell sequence": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Connell's sequence",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Cousin prime": [
   {
    "source": "https://en.wikipedia.org/wiki/Cousin_prime",
    "text": "Prime numbers which differ by 4",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Cousin primes": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+   "text": "Cousin",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cuban primes": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+   "text": "A002407",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cullen primes": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_prime_numbers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Cullen prime",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cunningham chain": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+   "text": "Cunningham",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dedekind psi function": [
+  {
+   "source": "wiki:Category:Arithmetic functions",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Multiplicative functions",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Dedekind psi function",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Dedekind psi",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Arithmetic functions",
+   "text": "Dedekind psi function",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Multiplicative functions",
+   "text": "Dedekind psi function",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dedekind psi sequence": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Dedekind psi function",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Diagonal Ramsey numbers": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Ramsey numbers",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Divisor function": [
@@ -211,6 +503,30 @@
    "when": "2026-12-07"
   }
  ],
+ "Doudna sequence": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dudley triangle": [
+  {
+   "source": "wiki:Category:Triangles of numbers",
+   "text": "Dudley triangle",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "EKG sequence": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ECG sequence",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Eighth powers": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Integer_sequences",
@@ -224,6 +540,28 @@
    "under": "Wikipedia Category:Integer sequences (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Elliptic pseudoprimes": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called elliptic pseudoprime",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://mathworld.wolfram.com/Pseudoprime.html",
+   "text": "Elliptic Pseudoprime",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Entringer numbers": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Entringer number, Seidel–Entringer–Arnold triangle",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Erdős–Nicolas number": [
@@ -241,6 +579,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Esthetic numbers": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called stepping numbers",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Euler totient function": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_integer_sequences",
@@ -255,12 +601,50 @@
    "when": "2026-12-07"
   }
  ],
+ "Euler–Jacobi pseudoprimes": [
+  {
+   "source": "url:https://mathworld.wolfram.com/Pseudoprime.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Euler-Jacobi pseudoprime, Euler–Jacobi pseudoprimes",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Extra strong Lucas pseudoprimes": [
+  {
+   "source": "https://mathworld.wolfram.com/Pseudoprime.html",
+   "text": "Extra Strong Lucas Pseudoprime",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Fibonacci pseudoprimes": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Fibonacci pseudoprime sequence",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Fibonacci word": [
   {
    "source": "https://en.wikipedia.org/wiki/Fibonacci_word",
    "text": "Binary sequence from Fibonacci recurrence",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Fibonomial coefficients": [
+  {
+   "source": "wiki:Category:Triangles of numbers",
+   "text": "Fibonomial coefficient",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Fifth powers": [
@@ -282,6 +666,32 @@
    "under": "Wikipedia Category:Integer sequences (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Floyd's triangle": [
+  {
+   "source": "wiki:Category:Triangles of numbers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Floyd's triangle",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Floyd triangle",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Triangles of numbers",
+   "text": "Floyd's triangle",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Fourth powers": [
@@ -307,12 +717,34 @@
    "when": "2026-12-07"
   }
  ],
+ "Frobenius pseudoprimes": [
+  {
+   "source": "url:https://mathworld.wolfram.com/Pseudoprime.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Frobenius pseudoprime, Frobenius pseudoprime sequence",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Full reptend prime": [
   {
    "source": "https://en.wikipedia.org/wiki/Full_reptend_prime",
    "text": "Class of prime numbers",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Full reptend primes": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+   "text": "Full reptend",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Fuss–Catalan number": [
@@ -323,6 +755,30 @@
    "when": "2026-12-07"
   }
  ],
+ "Gapful numbers": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called gapful number sequence",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Good prime": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+   "text": "Good prime",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Goodstein sequence": [
+  {
+   "source": "wiki:Category:Arithmetic functions",
+   "text": "Goodstein's theorem",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Granville number": [
   {
    "source": "https://en.wikipedia.org/wiki/Granville_number",
@@ -331,12 +787,52 @@
    "when": "2026-12-07"
   }
  ],
+ "Hankel H2": [
+  {
+   "source": "https://mathworld.wolfram.com/Pseudoprime.html",
+   "text": "Hankel H2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Happy primes": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+   "text": "Happy number § Happy primes",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Harmonic prime": [
   {
    "source": "https://en.wikipedia.org/wiki/Harmonic_prime",
    "text": "Harmonic prime",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Hermite number": [
+  {
+   "source": "wiki:Category:Arithmetic functions",
+   "text": "Hermite number",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hibbard gap sequence": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Hibbard sequence, Hibbard's increments",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Higgs prime": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+   "text": "Higgs prime",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Hilbert numbers": [
@@ -370,6 +866,30 @@
    "when": "2026-12-06"
   }
  ],
+ "Hofstadter-Conway $10,000 sequence": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Conway's $10,000 sequence, Hofstadter-Conway sequence",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hosoya's triangle": [
+  {
+   "source": "wiki:Category:Triangles of numbers",
+   "text": "Hosoya's triangle",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Humble numbers": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 7-smooth numbers",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Integer complexity": [
   {
    "source": "batch-00.txt line 280",
@@ -377,6 +897,14 @@
    "under": "Wikipedia Category:Integer sequences (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Inventory sequence": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Irreducible chord diagrams": [
@@ -387,6 +915,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Isolated primes": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+   "text": "Twin prime § Isolated prime",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "JPL sequence": [
   {
    "source": "https://en.wikipedia.org/wiki/JPL_sequence",
@@ -395,12 +931,58 @@
    "when": "2026-12-07"
   }
  ],
+ "Jordan's totient function": [
+  {
+   "source": "wiki:Category:Arithmetic functions",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Multiplicative functions",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Jordan's totient function",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Jordan totient",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Arithmetic functions",
+   "text": "Jordan's totient function",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Multiplicative functions",
+   "text": "Jordan's totient function",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Josephus numbers": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Knuth gap sequence": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Knuth sequence, Knuth's increments",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "LFSR output sequence": [
@@ -443,12 +1025,94 @@
    "when": "2026-12-07"
   }
  ],
+ "Latin square counts": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called number of Latin squares",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Lesser twin primes": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+   "text": "A001359",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Levine's sequence": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Levine sequence",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Liouville lambda sequence": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Lozanić's triangle": [
+  {
+   "source": "wiki:Category:Triangles of numbers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Lozanić's triangle",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Lozanic triangle",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Triangles of numbers",
+   "text": "Lozanić's triangle",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Luby sequence": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Luby restart sequence",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Lucas primes": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+   "text": "Lucas number § Lucas primes",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ludic numbers": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ludic number sequence",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Magnanimous numbers": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called magnanimous number sequence",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Meander numbers": [
@@ -503,6 +1167,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Minimal prime": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+   "text": "Minimal prime",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Multiplicative digital root": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Integer_sequences",
@@ -525,6 +1197,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Multiplicative partition": [
+  {
+   "source": "wiki:Category:Arithmetic functions",
+   "text": "Multiplicative partition",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Ménage numbers": [
   {
    "source": "unknown",
@@ -538,6 +1218,14 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "N-queens solution counts": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called eight queens sequence, n-queens sequence",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Narayana's cows": [
@@ -561,6 +1249,14 @@
    "text": "A000031",
    "via": "authority-finds.py (integer-sequence.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Newman–Shanks–Williams numbers": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+   "text": "Newman–Shanks–Williams",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Newman–Shanks–Williams prime": [
@@ -687,12 +1383,44 @@
    "when": "2026-12-06"
   }
  ],
+ "Perrin pseudoprimes": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Perrin pseudoprime, Perrin pseudoprime sequence",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pi prime": [
+  {
+   "source": "wiki:Category:Arithmetic functions",
+   "text": "Pi prime",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pierpont numbers": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+   "text": "Pierpont",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Pierpont prime": [
   {
    "source": "https://en.wikipedia.org/wiki/Pierpont_prime",
    "text": "Prime number of the form 2^u × 3^v + 1",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Pillai prime": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+   "text": "Pillai prime",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Pillai sequence": [
@@ -703,12 +1431,50 @@
    "when": "2026-12-07"
   }
  ],
+ "Pillai's arithmetical function": [
+  {
+   "source": "wiki:Category:Arithmetic functions",
+   "text": "Pillai's arithmetical function",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pisano periods": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Pisano period sequence",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Planar partitions": [
   {
    "source": "https://oeis.org/wiki/Template:Sequence/list/names/A000000..A000999",
    "text": "A000219",
    "via": "authority-finds.py (integer-sequence.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Polyomino numbers": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called number of polyominoes, polyomino counts",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Poulet numbers": [
+  {
+   "source": "https://mathworld.wolfram.com/Pseudoprime.html",
+   "text": "A001567",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://mathworld.wolfram.com/Pseudoprime.html",
+   "text": "Poulet Number",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Powers of 3": [
@@ -733,6 +1499,102 @@
    "text": "Powers of three",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Pratt gap sequence": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 3-smooth numbers, Pratt sequence",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Prime omega sequence": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called number of prime factors of n, prime omega function",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Arithmetic functions",
+   "text": "Prime omega function",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Prime quadruplet": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+   "text": "Prime quadruplet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Prime quadruplets": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+   "text": "§ Prime quadruplets",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Prime triplet": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+   "text": "Prime triplet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Prime triplets": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+   "text": "§ Prime triplets",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Prime-counting function": [
+  {
+   "source": "wiki:Category:Arithmetic functions",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Prime-counting function",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called pi(n), prime counting function",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+   "text": "prime-counting function",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Prime-counting sequence": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called pi(n), prime-counting function",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Primes congruent to 3 mod 4": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+   "text": "A002145",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Primitive semiperfect numbers": [
@@ -780,12 +1642,40 @@
    "when": "2026-12-07"
   }
  ],
+ "Quartan primes": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+   "text": "A002645",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Quintan primes": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+   "text": "A002648",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Radical of n": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_integer_sequences",
    "text": "A007947",
    "via": "authority-finds.py (integer-sequence.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "wiki:Category:Arithmetic functions",
+   "text": "Radical of an integer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Multiplicative functions",
+   "text": "Radical of an integer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Ramanujan primes": [
@@ -815,6 +1705,22 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Regular primes": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+   "text": "Regular prime",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Repunit primes": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+   "text": "repunit primes",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Riordan numbers": [
@@ -854,6 +1760,22 @@
    "text": "A000311",
    "via": "authority-finds.py (integer-sequence.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Sedgewick gap sequence": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Sedgewick sequence, Sedgewick's increments",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Self-avoiding walk counts": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called number of self-avoiding walks",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Self-conjugate partitions": [
@@ -918,6 +1840,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Solinas primes": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+   "text": "Solinas",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Somer–Lucas pseudoprimes": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Somer-Lucas pseudoprime",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Sophie Germain primes": [
   {
    "source": "model memory",
@@ -930,6 +1868,12 @@
    "text": "Prime pair of the form (p, 2p+1)",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+   "text": "Sophie Germain/Safe",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Sorting numbers": [
@@ -984,6 +1928,30 @@
    "when": "2026-12-06"
   }
  ],
+ "Strong Frobenius pseudoprimes": [
+  {
+   "source": "https://mathworld.wolfram.com/Pseudoprime.html",
+   "text": "Strong Frobenius Pseudoprime",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Strong Lucas pseudoprimes": [
+  {
+   "source": "https://mathworld.wolfram.com/Pseudoprime.html",
+   "text": "Strong Lucas Pseudoprime",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Strong primes": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+   "text": "Strong",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Subfactorial numbers (derangements)": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_integer_sequences",
@@ -1006,12 +1974,28 @@
    "when": "2026-12-07"
   }
  ],
+ "Sum of squares function (σ₂)": [
+  {
+   "source": "wiki:Category:Arithmetic functions",
+   "text": "Sum of squares function",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Super-primes": [
   {
    "source": "https://en.wikipedia.org/wiki/SuperPrime",
    "text": "SuperPrime",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Supersingular primes": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+   "text": "Supersingular",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Tangent numbers": [
@@ -1046,6 +2030,20 @@
    "when": "2026-12-06"
   }
  ],
+ "Tokuda gap sequence": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Shellsort",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Tokuda sequence, Tokuda's increments",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Toothpick sequence": [
   {
    "source": "https://en.wikipedia.org/wiki/Toothpick_sequence",
@@ -1054,12 +2052,62 @@
    "when": "2026-12-07"
   }
  ],
+ "Totient summatory function": [
+  {
+   "source": "wiki:Category:Arithmetic functions",
+   "text": "Totient summatory function",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Triangle of partition numbers": [
+  {
+   "source": "wiki:Category:Triangles of numbers",
+   "text": "Triangle of partition numbers",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Trinomial triangle": [
+  {
+   "source": "wiki:Category:Triangles of numbers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Trinomial triangle",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called trinomial coefficients",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Triangles of numbers",
+   "text": "Trinomial triangle",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Ulam sequence": [
   {
    "source": "https://oeis.org/wiki/Category:Integer_sequences",
    "text": "Ulam sequences",
    "via": "authority-finds.py (integer-sequence.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Unique primes": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+   "text": "Unique",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Van Eck's sequence": [
@@ -1094,6 +2142,22 @@
    "when": "2026-12-07"
   }
  ],
+ "Williams numbers": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+   "text": "Williams",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Williams primes": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+   "text": "Williams primes",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Wilson primes": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_integer_sequences",
@@ -1102,12 +2166,66 @@
    "when": "2026-12-06"
   }
  ],
+ "Wilson quotient": [
+  {
+   "source": "wiki:Category:Arithmetic functions",
+   "text": "Wilson quotient",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Wolstenholme number": [
+  {
+   "source": "wiki:Category:Arithmetic functions",
+   "text": "Wolstenholme number",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Wolstenholme primes": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_integer_sequences",
    "text": "Wolstenholme primes",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Wolstenholme quotient": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+   "text": "Wolstenholme quotient",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Woodall primes": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_prime_numbers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Riesel prime, Woodall prime",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Wythoff array": [
+  {
+   "source": "wiki:Category:Triangles of numbers",
+   "text": "Wythoff array",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Yellowstone permutation": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Yellowstone sequence",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Zero sequence": [
@@ -1122,6 +2240,46 @@
    "text": "A000004",
    "via": "authority-finds.py (integer-sequence.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Zimmert set": [
+  {
+   "source": "wiki:Category:Arithmetic functions",
+   "text": "Zimmert set",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Zumkeller numbers": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called integer-perfect numbers",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "class 1- primes": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+   "text": "class 1- primes",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "cototient": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+   "text": "cototient",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "cyclic numbers": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+   "text": "cyclic number",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "free polyominoes": [
@@ -1189,6 +2347,50 @@
    "when": "2026-12-07"
   }
  ],
+ "prime gaps": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+   "text": "prime gaps",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+   "text": "Prime gap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Arithmetic functions",
+   "text": "Prime gap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "primeval numbers": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+   "text": "Primeval",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "regular numbers": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+   "text": "Regular",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "spt function (smallest parts function)": [
+  {
+   "source": "wiki:Category:Arithmetic functions",
+   "text": "Spt function",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "sum of divisors (sigma)": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_integer_sequences",
@@ -1207,6 +2409,14 @@
    "text": "A000203",
    "via": "authority-finds.py (integer-sequence.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "tetradic numbers": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+   "text": "Tetradic",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Šindel sequence": [

@@ -1,15 +1,19 @@
 {
  "measured": "2026-12-01",
  "since": "2024-12-01",
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "tide": {
-  "wiki": 0.587,
-  "hn": 0.84
+  "wiki": 0.582,
+  "hn": 0.831
  },
  "rises": {
   "JSON Lines": {
    "how": "solo",
    "signals": "hn \"jsonl\": 150 in the two years to 2024-12, 540 since (417 of them in the last 12 months), by 128 people before and 456 since in 446 threads"
+  },
+  "GGUF": {
+   "how": "both",
+   "signals": "hn \"gguf\": 514 in the two years to 2024-12, 1,443 since (1,027 of them in the last 12 months), by 313 people before and 882 since in 749 threads; wiki GGUF: no recorded readers in 2024-11 under this or a former title, 3,662 a month now"
   }
  }
 }

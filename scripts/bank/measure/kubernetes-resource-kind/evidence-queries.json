@@ -786,5 +786,167 @@
    "flow schema",
    "kubernetes"
   ]
+ ],
+ "ClusterCIDR": [
+  [
+   "clustercidr",
+   null
+  ],
+  [
+   "cluster cidr",
+   "kubernetes"
+  ]
+ ],
+ "AuditSink": [
+  [
+   "auditsink",
+   null
+  ],
+  [
+   "audit sink",
+   "kubernetes"
+  ],
+  [
+   "auditsinks",
+   null
+  ]
+ ],
+ "PodSchedulingContext": [
+  [
+   "podschedulingcontext",
+   null
+  ],
+  [
+   "pod scheduling context",
+   "kubernetes"
+  ]
+ ],
+ "SelfSubjectAccessReview": [
+  [
+   "selfsubjectaccessreview",
+   null
+  ],
+  [
+   "self subject access review",
+   "kubernetes"
+  ]
+ ],
+ "ResourceClassParameters": [
+  [
+   "resourceclassparameters",
+   null
+  ],
+  [
+   "resource class parameters",
+   "kubernetes"
+  ]
+ ],
+ "SelfSubjectReview": [
+  [
+   "selfsubjectreview",
+   null
+  ],
+  [
+   "self subject review",
+   "kubernetes"
+  ]
+ ],
+ "SelfSubjectRulesReview": [
+  [
+   "selfsubjectrulesreview",
+   null
+  ],
+  [
+   "self subject rules review",
+   "kubernetes"
+  ]
+ ],
+ "PodSecurityPolicy": [
+  [
+   "podsecuritypolicy",
+   null
+  ],
+  [
+   "pod security policy",
+   "kubernetes"
+  ],
+  [
+   "psp",
+   "kubernetes"
+  ]
+ ],
+ "EvictionRequest": [
+  [
+   "evictionrequest",
+   null
+  ],
+  [
+   "eviction request",
+   "kubernetes"
+  ]
+ ],
+ "InitializerConfiguration": [
+  [
+   "initializerconfiguration",
+   null
+  ],
+  [
+   "initializer configuration",
+   "kubernetes"
+  ]
+ ],
+ "ThirdPartyResource": [
+  [
+   "thirdpartyresource",
+   null
+  ],
+  [
+   "third party resource",
+   "kubernetes"
+  ],
+  [
+   "tpr",
+   "kubernetes"
+  ]
+ ],
+ "TokenReview": [
+  [
+   "tokenreview",
+   null
+  ],
+  [
+   "token review",
+   "kubernetes"
+  ]
+ ],
+ "LocalSubjectAccessReview": [
+  [
+   "localsubjectaccessreview",
+   null
+  ],
+  [
+   "local subject access review",
+   "kubernetes"
+  ]
+ ],
+ "ResourceClaimParameters": [
+  [
+   "resourceclaimparameters",
+   null
+  ],
+  [
+   "resource claim parameters",
+   "kubernetes"
+  ]
+ ],
+ "SubjectAccessReview": [
+  [
+   "subjectaccessreview",
+   null
+  ],
+  [
+   "subject access review",
+   "kubernetes"
+  ]
  ]
 }

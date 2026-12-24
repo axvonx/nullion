@@ -526,5 +526,445 @@
    "leighton-micali signature",
    null
   ]
+ ],
+ "MIRITH": [
+  [
+   "mirith",
+   null
+  ],
+  [
+   "mirith",
+   "signature"
+  ]
+ ],
+ "Aigis-sig": [
+  [
+   "aigis-sig",
+   null
+  ],
+  [
+   "aigis",
+   "signature"
+  ]
+ ],
+ "MQ-Sign": [
+  [
+   "mq-sign",
+   null
+  ],
+  [
+   "mqsign",
+   null
+  ]
+ ],
+ "CSI-FiSh": [
+  [
+   "csi-fish",
+   null
+  ]
+ ],
+ "Xifrat1-Sign.I": [
+  [
+   "xifrat1-sign",
+   null
+  ],
+  [
+   "xifrat",
+   null
+  ]
+ ],
+ "SOLMAE": [
+  [
+   "solmae",
+   null
+  ]
+ ],
+ "SeaSign": [
+  [
+   "seasign",
+   null
+  ]
+ ],
+ "CMSS": [
+  [
+   "cmss",
+   "merkle"
+  ],
+  [
+   "cmss",
+   "signature"
+  ]
+ ],
+ "HFE": [
+  [
+   "hfe",
+   "multivariate"
+  ],
+  [
+   "hidden field equations",
+   null
+  ]
+ ],
+ "SQIsignHD": [
+  [
+   "sqisignhd",
+   null
+  ]
+ ],
+ "PROV": [
+  [
+   "prov",
+   "signature"
+  ]
+ ],
+ "eMLE-Sig 2.0": [
+  [
+   "emle-sig",
+   null
+  ],
+  [
+   "emle-sig 2.0",
+   null
+  ]
+ ],
+ "CFS": [
+  [
+   "parallel-cfs",
+   null
+  ],
+  [
+   "cfs",
+   "signature"
+  ]
+ ],
+ "HORS": [
+  [
+   "hors",
+   "signature"
+  ]
+ ],
+ "LegRoast": [
+  [
+   "legroast",
+   null
+  ]
+ ],
+ "CSI-SharK": [
+  [
+   "csi-shark",
+   null
+  ]
+ ],
+ "SQIPrime": [
+  [
+   "sqiprime",
+   null
+  ]
+ ],
+ "FORS": [
+  [
+   "fors",
+   "sphincs"
+  ]
+ ],
+ "WalnutDSA": [
+  [
+   "walnutdsa",
+   null
+  ]
+ ],
+ "Banquet": [
+  [
+   "banquet",
+   "signature"
+  ]
+ ],
+ "Antrag": [
+  [
+   "antrag",
+   "falcon"
+  ],
+  [
+   "antrag",
+   "signature"
+  ]
+ ],
+ "FLASH": [
+  [
+   "flash",
+   "multivariate"
+  ]
+ ],
+ "PKP-DSS": [
+  [
+   "pkp-dss",
+   null
+  ]
+ ],
+ "Mitaka": [
+  [
+   "mitaka",
+   "signature"
+  ],
+  [
+   "mitaka",
+   "falcon"
+  ]
+ ],
+ "Durandal": [
+  [
+   "durandal",
+   "signature"
+  ]
+ ],
+ "ModFalcon": [
+  [
+   "modfalcon",
+   null
+  ]
+ ],
+ "PASSSign": [
+  [
+   "passsign",
+   null
+  ]
+ ],
+ "HFEv-": [
+  [
+   "hfev-",
+   null
+  ],
+  [
+   "hfev-",
+   "multivariate"
+  ]
+ ],
+ "KKS": [
+  [
+   "kks",
+   "signature"
+  ]
+ ],
+ "Rainier": [
+  [
+   "rainier",
+   "signature"
+  ],
+  [
+   "rainier",
+   "mpc"
+  ]
+ ],
+ "TTS": [
+  [
+   "tame transformation signature",
+   null
+  ],
+  [
+   "tts",
+   "multivariate"
+  ]
+ ],
+ "PORS": [
+  [
+   "pors",
+   "signature"
+  ],
+  [
+   "pors",
+   "sphincs"
+  ]
+ ],
+ "Limbo": [
+  [
+   "limbo",
+   "zero-knowledge"
+  ],
+  [
+   "limbo",
+   "signature"
+  ]
+ ],
+ "SFLASH": [
+  [
+   "sflash",
+   null
+  ]
+ ],
+ "GPV": [
+  [
+   "gpv",
+   "lattice"
+  ]
+ ],
+ "GMSS": [
+  [
+   "generalized merkle signature scheme",
+   null
+  ],
+  [
+   "gmss",
+   "merkle"
+  ]
+ ],
+ "De Feo-Jao-Plût signature": [
+  [
+   "de feo-jao-plût",
+   null
+  ],
+  [
+   "de feo jao plut signature",
+   null
+  ]
+ ],
+ "GCKSign": [
+  [
+   "gcksign",
+   null
+  ]
+ ],
+ "Loquat": [
+  [
+   "loquat",
+   "signature"
+  ]
+ ],
+ "HORST": [
+  [
+   "horst",
+   "signature"
+  ],
+  [
+   "horst",
+   "sphincs"
+  ]
+ ],
+ "pqNTRUSign": [
+  [
+   "pqntrusign",
+   null
+  ]
+ ],
+ "Peregrine": [
+  [
+   "peregrine",
+   "signature"
+  ],
+  [
+   "peregrine",
+   "falcon"
+  ]
+ ],
+ "VOX": [
+  [
+   "vox",
+   "signature"
+  ],
+  [
+   "vox",
+   "multivariate"
+  ]
+ ],
+ "QUARTZ": [
+  [
+   "quartz",
+   "signature"
+  ]
+ ],
+ "Stern signature scheme": [
+  [
+   "stern signature",
+   null
+  ],
+  [
+   "stern",
+   "signature"
+  ]
+ ],
+ "MQQ-SIG": [
+  [
+   "mqq-sig",
+   null
+  ]
+ ],
+ "AIMer": [
+  [
+   "aimer",
+   "signature"
+  ]
+ ],
+ "Enhanced pqsigRM": [
+  [
+   "enhanced pqsigrm",
+   null
+  ],
+  [
+   "pqsigrm",
+   null
+  ]
+ ],
+ "DRS": [
+  [
+   "diagonal reduction signature",
+   null
+  ],
+  [
+   "drs",
+   "lattice"
+  ]
+ ],
+ "3WISE": [
+  [
+   "3wise",
+   "multivariate"
+  ]
+ ],
+ "TESLA": [
+  [
+   "tesla",
+   "lattice"
+  ],
+  [
+   "tesla",
+   "signature"
+  ]
+ ],
+ "NCC-Sign": [
+  [
+   "ncc-sign",
+   null
+  ]
+ ],
+ "enTTS": [
+  [
+   "entts",
+   null
+  ],
+  [
+   "enhanced tame transformation signature",
+   null
+  ]
+ ],
+ "Véron signature scheme": [
+  [
+   "véron signature",
+   null
+  ],
+  [
+   "veron signature",
+   null
+  ]
+ ],
+ "Ring-TESLA": [
+  [
+   "ring-tesla",
+   null
+  ]
+ ],
+ "HuFu [ 75 ]": [
+  [
+   "hufu",
+   "signature"
+  ]
  ]
 }

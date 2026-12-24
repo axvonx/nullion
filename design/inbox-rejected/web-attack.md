@@ -33,3 +33,12 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Race condition attack (suggested: race) — Generic attack, not web-specific under this name.
 - Session replay attack (suggested: leak) — Generic replay attack; the name is unclear and not an established web term.
 - Watering hole attack (suggested: leak) — Targets users via compromised sites; a campaign tactic, not a web-specific attack class.
+
+## 2026-12-23
+
+- Scalping (suggested: leak) — Scalping is ticket resale, not a web attack name.
+- Bypassing client authentication (suggested: npe) — Section heading describing a smuggling use, not a named attack.
+- Bypassing front-end security controls (suggested: npe) — Section heading describing a smuggling use, not a named attack.
+- Capturing other users' requests (suggested: npe) — Section heading describing a smuggling use, not a named attack.
+- HTTP/2 downgrading (suggested: race) — Proxy translation mechanism enabling smuggling, not itself an attack.
+- Web LLM attacks (suggested: race) — LLM attacks are not web protocol attacks; mis-scraped from nav link.

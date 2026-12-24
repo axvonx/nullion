@@ -474,5 +474,770 @@
    "cas_count_read",
    "perf"
   ]
+ ],
+ "L1D_PEND_MISS.PENDING": [
+  [
+   "l1d_pend_miss.pending",
+   null
+  ]
+ ],
+ "skb:kfree_skb": [
+  [
+   "skb:kfree_skb",
+   null
+  ],
+  [
+   "kfree_skb",
+   "tracepoint"
+  ]
+ ],
+ "LD_BLOCKS.STORE_FORWARD": [
+  [
+   "ld_blocks.store_forward",
+   null
+  ]
+ ],
+ "L1I_CACHE_REFILL": [
+  [
+   "l1i_cache_refill",
+   null
+  ]
+ ],
+ "power/energy-gpu/": [
+  [
+   "power/energy-gpu/",
+   null
+  ]
+ ],
+ "INST_RETIRED.ANY": [
+  [
+   "inst_retired.any",
+   null
+  ]
+ ],
+ "sched:sched_process_exec": [
+  [
+   "sched:sched_process_exec",
+   null
+  ],
+  [
+   "sched_process_exec",
+   null
+  ]
+ ],
+ "kvm:kvm_mmio": [
+  [
+   "kvm:kvm_mmio",
+   null
+  ],
+  [
+   "kvm_mmio",
+   null
+  ]
+ ],
+ "topdown-br-mispredict": [
+  [
+   "topdown-br-mispredict",
+   null
+  ]
+ ],
+ "ic_tag_hit_miss.instruction_cache_miss": [
+  [
+   "ic_tag_hit_miss.instruction_cache_miss",
+   null
+  ]
+ ],
+ "topdown-mem-bound": [
+  [
+   "topdown-mem-bound",
+   null
+  ]
+ ],
+ "power:cpu_idle": [
+  [
+   "power:cpu_idle",
+   null
+  ]
+ ],
+ "tma_memory_bound": [
+  [
+   "tma_memory_bound",
+   null
+  ]
+ ],
+ "cstate_pkg/c2-residency/": [
+  [
+   "cstate_pkg/c2-residency/",
+   null
+  ],
+  [
+   "c2-residency",
+   "cstate"
+  ]
+ ],
+ "timer:timer_start": [],
+ "kvm:kvm_hypercall": [
+  [
+   "kvm:kvm_hypercall",
+   null
+  ],
+  [
+   "kvm_hypercall",
+   null
+  ]
+ ],
+ "FW_ILLEGAL_INSN": [
+  [
+   "fw_illegal_insn",
+   null
+  ]
+ ],
+ "branch-load-misses": [
+  [
+   "branch-load-misses",
+   null
+  ]
+ ],
+ "iTLB-loads": [
+  [
+   "itlb-loads",
+   null
+  ]
+ ],
+ "oom:mark_victim": [
+  [
+   "oom:mark_victim",
+   null
+  ]
+ ],
+ "EXC_TAKEN": [
+  [
+   "exc_taken",
+   null
+  ]
+ ],
+ "syscalls:sys_enter_mmap": [
+  [
+   "syscalls:sys_enter_mmap",
+   null
+  ],
+  [
+   "sys_enter_mmap",
+   null
+  ]
+ ],
+ "node-stores": [
+  [
+   "node-stores",
+   null
+  ]
+ ],
+ "L1-dcache-stores": [
+  [
+   "l1-dcache-stores",
+   null
+  ]
+ ],
+ "PM_RUN_CYC": [
+  [
+   "pm_run_cyc",
+   null
+  ]
+ ],
+ "OFFCORE_REQUESTS.ALL_DATA_RD": [
+  [
+   "offcore_requests.all_data_rd",
+   null
+  ]
+ ],
+ "PM_LD_MISS_L1": [
+  [
+   "pm_ld_miss_l1",
+   null
+  ]
+ ],
+ "kvm:kvm_pio": [
+  [
+   "kvm:kvm_pio",
+   null
+  ],
+  [
+   "kvm_pio",
+   null
+  ]
+ ],
+ "BR_MISP_RETIRED.ALL_BRANCHES": [
+  [
+   "br_misp_retired.all_branches",
+   null
+  ]
+ ],
+ "dTLB-loads": [
+  [
+   "dtlb-loads",
+   null
+  ]
+ ],
+ "syscalls:sys_enter_read": [
+  [
+   "syscalls:sys_enter_read",
+   null
+  ],
+  [
+   "sys_enter_read",
+   null
+  ]
+ ],
+ "UOPS_RETIRED.RETIRE_SLOTS": [
+  [
+   "uops_retired.retire_slots",
+   null
+  ]
+ ],
+ "ext4:ext4_sync_file_enter": [
+  [
+   "ext4:ext4_sync_file_enter",
+   null
+  ],
+  [
+   "ext4_sync_file_enter",
+   null
+  ]
+ ],
+ "CPU_CLK_UNHALTED.THREAD": [
+  [
+   "cpu_clk_unhalted.thread",
+   null
+  ]
+ ],
+ "tma_core_bound": [
+  [
+   "tma_core_bound",
+   null
+  ]
+ ],
+ "slots": [
+  [
+   "slots",
+   "topdown"
+  ],
+  [
+   "slots",
+   "perf"
+  ]
+ ],
+ "UOPS_ISSUED.ANY": [
+  [
+   "uops_issued.any",
+   null
+  ]
+ ],
+ "msr/smi/": [
+  [
+   "msr/smi/",
+   null
+  ]
+ ],
+ "STALL_BACKEND": [
+  [
+   "stall_backend",
+   null
+  ]
+ ],
+ "ex_div_count": [],
+ "BUS_ACCESS": [],
+ "topdown-heavy-ops": [
+  [
+   "topdown-heavy-ops",
+   null
+  ]
+ ],
+ "ext4:ext4_da_write_begin": [
+  [
+   "ext4:ext4_da_write_begin",
+   null
+  ],
+  [
+   "ext4_da_write_begin",
+   null
+  ]
+ ],
+ "raw_syscalls:sys_exit": [
+  [
+   "raw_syscalls:sys_exit",
+   null
+  ]
+ ],
+ "ex_ret_near_ret": [],
+ "sock:inet_sock_set_state": [
+  [
+   "sock:inet_sock_set_state",
+   null
+  ],
+  [
+   "inet_sock_set_state",
+   null
+  ]
+ ],
+ "LL_CACHE_MISS_RD": [
+  [
+   "ll_cache_miss_rd",
+   null
+  ]
+ ],
+ "ls_not_halted_cyc": [
+  [
+   "ls_not_halted_cyc",
+   null
+  ]
+ ],
+ "PM_BR_MPRED_CMPL": [
+  [
+   "pm_br_mpred_cmpl",
+   null
+  ]
+ ],
+ "kvm:kvm_entry": [
+  [
+   "kvm:kvm_entry",
+   null
+  ],
+  [
+   "kvm_entry",
+   null
+  ]
+ ],
+ "nvme:nvme_complete_rq": [
+  [
+   "nvme:nvme_complete_rq",
+   null
+  ],
+  [
+   "nvme_complete_rq",
+   null
+  ]
+ ],
+ "tma_backend_bound": [
+  [
+   "tma_backend_bound",
+   null
+  ]
+ ],
+ "kvm:kvm_inj_virq": [
+  [
+   "kvm:kvm_inj_virq",
+   null
+  ],
+  [
+   "kvm_inj_virq",
+   null
+  ]
+ ],
+ "kmem:kfree": [
+  [
+   "kmem:kfree",
+   null
+  ]
+ ],
+ "CYCLE_ACTIVITY.STALLS_L3_MISS": [
+  [
+   "cycle_activity.stalls_l3_miss",
+   null
+  ]
+ ],
+ "MEM_ACCESS": [],
+ "PM_INST_CMPL": [
+  [
+   "pm_inst_cmpl",
+   null
+  ]
+ ],
+ "FW_IPI_SENT": [
+  [
+   "fw_ipi_sent",
+   null
+  ]
+ ],
+ "task:task_newtask": [
+  [
+   "task:task_newtask",
+   null
+  ],
+  [
+   "task_newtask",
+   null
+  ]
+ ],
+ "tma_frontend_bound": [
+  [
+   "tma_frontend_bound",
+   null
+  ]
+ ],
+ "ls_dispatch.ld_dispatch": [
+  [
+   "ls_dispatch.ld_dispatch",
+   null
+  ]
+ ],
+ "cstate_core/c6-residency/": [
+  [
+   "cstate_core/c6-residency/",
+   null
+  ],
+  [
+   "c6-residency",
+   "cstate"
+  ]
+ ],
+ "ex_ret_brn": [
+  [
+   "ex_ret_brn",
+   null
+  ]
+ ],
+ "kvm:kvm_page_fault": [
+  [
+   "kvm:kvm_page_fault",
+   null
+  ],
+  [
+   "kvm_page_fault",
+   null
+  ]
+ ],
+ "kvm:kvm_exit": [
+  [
+   "kvm:kvm_exit",
+   null
+  ],
+  [
+   "kvm_exit",
+   null
+  ]
+ ],
+ "tma_bad_speculation": [
+  [
+   "tma_bad_speculation",
+   null
+  ]
+ ],
+ "ex_ret_cops": [
+  [
+   "ex_ret_cops",
+   null
+  ]
+ ],
+ "IDQ_UOPS_NOT_DELIVERED.CORE": [
+  [
+   "idq_uops_not_delivered.core",
+   null
+  ]
+ ],
+ "net:netif_receive_skb": [
+  [
+   "net:netif_receive_skb",
+   null
+  ]
+ ],
+ "signal:signal_generate": [],
+ "DTLB_LOAD_MISSES.WALK_COMPLETED": [
+  [
+   "dtlb_load_misses.walk_completed",
+   null
+  ]
+ ],
+ "syscalls:sys_enter_futex": [
+  [
+   "syscalls:sys_enter_futex",
+   null
+  ],
+  [
+   "sys_enter_futex",
+   null
+  ]
+ ],
+ "syscalls:sys_exit_openat": [
+  [
+   "syscalls:sys_exit_openat",
+   null
+  ],
+  [
+   "sys_exit_openat",
+   null
+  ]
+ ],
+ "tma_retiring": [
+  [
+   "tma_retiring",
+   null
+  ]
+ ],
+ "STALL_FRONTEND": [
+  [
+   "stall_frontend",
+   null
+  ]
+ ],
+ "syscalls:sys_enter_write": [
+  [
+   "syscalls:sys_enter_write",
+   null
+  ],
+  [
+   "sys_enter_write",
+   null
+  ]
+ ],
+ "branch-loads": [
+  [
+   "branch-loads",
+   null
+  ]
+ ],
+ "PM_CMPLU_STALL": [
+  [
+   "pm_cmplu_stall",
+   null
+  ]
+ ],
+ "msr/mperf/": [
+  [
+   "msr/mperf/",
+   null
+  ]
+ ],
+ "sched:sched_process_fork": [
+  [
+   "sched:sched_process_fork",
+   null
+  ],
+  [
+   "sched_process_fork",
+   null
+  ]
+ ],
+ "sched:sched_process_exit": [
+  [
+   "sched:sched_process_exit",
+   null
+  ],
+  [
+   "sched_process_exit",
+   null
+  ]
+ ],
+ "L2D_CACHE": [
+  [
+   "l2d_cache",
+   null
+  ]
+ ],
+ "syscalls:sys_enter_execve": [
+  [
+   "syscalls:sys_enter_execve",
+   null
+  ],
+  [
+   "sys_enter_execve",
+   null
+  ]
+ ],
+ "power/energy-psys/": [
+  [
+   "power/energy-psys/",
+   null
+  ],
+  [
+   "energy-psys",
+   null
+  ]
+ ],
+ "syscalls:sys_enter_connect": [
+  [
+   "syscalls:sys_enter_connect",
+   null
+  ]
+ ],
+ "block:block_rq_complete": [
+  [
+   "block:block_rq_complete",
+   null
+  ],
+  [
+   "block_rq_complete",
+   null
+  ]
+ ],
+ "msr/aperf/": [
+  [
+   "msr/aperf/",
+   null
+  ]
+ ],
+ "nvme:nvme_setup_cmd": [
+  [
+   "nvme:nvme_setup_cmd",
+   null
+  ],
+  [
+   "nvme_setup_cmd",
+   null
+  ]
+ ],
+ "msr/tsc/": [
+  [
+   "msr/tsc/",
+   null
+  ]
+ ],
+ "tcp:tcp_retransmit_skb": [
+  [
+   "tcp:tcp_retransmit_skb",
+   null
+  ],
+  [
+   "tcp_retransmit_skb",
+   null
+  ]
+ ],
+ "FW_MISALIGNED_LOAD": [
+  [
+   "fw_misaligned_load",
+   null
+  ]
+ ],
+ "raw_syscalls:sys_enter": [
+  [
+   "raw_syscalls:sys_enter",
+   null
+  ]
+ ],
+ "CPU_CLK_UNHALTED.REF_TSC": [
+  [
+   "cpu_clk_unhalted.ref_tsc",
+   null
+  ]
+ ],
+ "MACHINE_CLEARS.MEMORY_ORDERING": [
+  [
+   "machine_clears.memory_ordering",
+   null
+  ]
+ ],
+ "net:net_dev_xmit": [
+  [
+   "net:net_dev_xmit",
+   null
+  ],
+  [
+   "net_dev_xmit",
+   null
+  ]
+ ],
+ "sw_incr": [
+  [
+   "sw_incr",
+   null
+  ]
+ ],
+ "kvm:kvm_msr": [
+  [
+   "kvm:kvm_msr",
+   null
+  ],
+  [
+   "kvm_msr",
+   null
+  ]
+ ],
+ "ex_div_busy": [],
+ "BR_INST_RETIRED.ALL_BRANCHES": [
+  [
+   "br_inst_retired.all_branches",
+   null
+  ]
+ ],
+ "timer:hrtimer_expire_entry": [
+  [
+   "timer:hrtimer_expire_entry",
+   null
+  ],
+  [
+   "hrtimer_expire_entry",
+   null
+  ]
+ ],
+ "irq:softirq_entry": [
+  [
+   "irq:softirq_entry",
+   null
+  ],
+  [
+   "softirq_entry",
+   null
+  ]
+ ],
+ "ex_ret_brn_tkn": [
+  [
+   "ex_ret_brn_tkn",
+   null
+  ]
+ ],
+ "topdown-fetch-lat": [
+  [
+   "topdown-fetch-lat",
+   null
+  ]
+ ],
+ "ex_ret_ops": [
+  [
+   "ex_ret_ops",
+   null
+  ]
+ ],
+ "MACHINE_CLEARS.COUNT": [
+  [
+   "machine_clears.count",
+   null
+  ]
+ ],
+ "kmem:mm_page_alloc": [
+  [
+   "kmem:mm_page_alloc",
+   null
+  ],
+  [
+   "mm_page_alloc",
+   null
+  ]
+ ],
+ "kvm:kvm_cpuid": [
+  [
+   "kvm:kvm_cpuid",
+   null
+  ],
+  [
+   "kvm_cpuid",
+   null
+  ]
+ ],
+ "L1D.REPLACEMENT": [
+  [
+   "l1d.replacement",
+   null
+  ]
+ ],
+ "L1-dcache-prefetches": [
+  [
+   "l1-dcache-prefetches",
+   null
+  ]
+ ],
+ "BR_MIS_PRED": [
+  [
+   "br_mis_pred",
+   null
+  ]
  ]
 }

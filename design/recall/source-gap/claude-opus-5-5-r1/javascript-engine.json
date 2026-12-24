@@ -1,0 +1,322 @@
+{
+ "cid": "javascript-engine",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Tiny C engines for microcontrollers and embedding",
+   "why": "Wikipedia categories and distro package lists skip small single-repo C engines that ship inside firmware or are vendored into apps.",
+   "answers": [
+    {
+     "name": "MuJS",
+     "aliases": [
+      "mujs"
+     ]
+    },
+    {
+     "name": "Elk",
+     "aliases": [
+      "elk-js",
+      "Cesanta Elk"
+     ]
+    },
+    {
+     "name": "mJS",
+     "aliases": [
+      "mjs",
+      "Cesanta mJS"
+     ]
+    },
+    {
+     "name": "V7",
+     "aliases": [
+      "Cesanta V7"
+     ]
+    },
+    {
+     "name": "Microvium",
+     "aliases": []
+    },
+    {
+     "name": "Escargot",
+     "aliases": [
+      "Samsung Escargot"
+     ]
+    },
+    {
+     "name": "PrimJS",
+     "aliases": []
+    },
+    {
+     "name": "QuickJS-ng",
+     "aliases": [
+      "quickjs-ng"
+     ]
+    },
+    {
+     "name": "TinyJS",
+     "aliases": [
+      "tiny-js",
+      "42tiny-js"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_ECMAScript_engines",
+     "path": "",
+     "why": "table of engines including embedded ones"
+    },
+    {
+     "kind": "github",
+     "ref": "ivankra/javascript-zoo",
+     "path": "",
+     "why": "catalogue of many small JS engines"
+    },
+    {
+     "kind": "local",
+     "ref": "src/awesome-javascript",
+     "path": "",
+     "why": "lists embeddable engines"
+    }
+   ]
+  },
+  {
+   "kind": "Engines hosted on .NET, the JVM or Python",
+   "why": "Repology categories hold JavaScript packages and the openjdk tree holds only Nashorn, so NuGet, Maven and PyPI implementations are never enumerated.",
+   "answers": [
+    {
+     "name": "Jurassic",
+     "aliases": []
+    },
+    {
+     "name": "NiL.JS",
+     "aliases": [
+      "NiLJS"
+     ]
+    },
+    {
+     "name": "YantraJS",
+     "aliases": [
+      "Yantra"
+     ]
+    },
+    {
+     "name": "IronJS",
+     "aliases": []
+    },
+    {
+     "name": "Jint",
+     "aliases": []
+    },
+    {
+     "name": "DynJS",
+     "aliases": []
+    },
+    {
+     "name": "Js2Py",
+     "aliases": [
+      "js2py"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_ECMAScript_engines",
+     "path": "",
+     "why": "lists the .NET and JVM engines"
+    },
+    {
+     "kind": "github",
+     "ref": "ivankra/javascript-zoo",
+     "path": "",
+     "why": "covers the hosted-language engines"
+    }
+   ]
+  },
+  {
+   "kind": "New spec-chasing engines in Rust, Zig, Go and C++",
+   "why": "These appeared recently and live on GitHub without Wikipedia articles or distro packages.",
+   "answers": [
+    {
+     "name": "Nova",
+     "aliases": [
+      "Nova JavaScript engine",
+      "trynova"
+     ]
+    },
+    {
+     "name": "Brimstone",
+     "aliases": []
+    },
+    {
+     "name": "Kiesel",
+     "aliases": []
+    },
+    {
+     "name": "Boa",
+     "aliases": [
+      "boa_engine"
+     ]
+    },
+    {
+     "name": "Sobek",
+     "aliases": []
+    },
+    {
+     "name": "LibJS",
+     "aliases": [
+      "Ladybird LibJS",
+      "SerenityOS LibJS"
+     ]
+    },
+    {
+     "name": "Porffor",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://test262.fyi",
+     "path": "",
+     "why": "conformance dashboard enumerating current engines"
+    },
+    {
+     "kind": "github",
+     "ref": "ivankra/javascript-zoo",
+     "path": "",
+     "why": "tracks new engines"
+    }
+   ]
+  },
+  {
+   "kind": "Defunct vendor and browser engines",
+   "why": "Historical engines from closed vendors (Opera, iCab, Adobe, Digital Mars, Microsoft) are often missing from the categories, and repology and the win32 tree hold no historical packages.",
+   "answers": [
+    {
+     "name": "Linear A",
+     "aliases": []
+    },
+    {
+     "name": "Linear B",
+     "aliases": []
+    },
+    {
+     "name": "Futhark",
+     "aliases": []
+    },
+    {
+     "name": "Carakan",
+     "aliases": []
+    },
+    {
+     "name": "InScript",
+     "aliases": [
+      "iCab InScript"
+     ]
+    },
+    {
+     "name": "Tamarin",
+     "aliases": [
+      "Tamarin VM"
+     ]
+    },
+    {
+     "name": "DMDScript",
+     "aliases": []
+    },
+    {
+     "name": "Managed JScript",
+     "aliases": []
+    },
+    {
+     "name": "JScript .NET",
+     "aliases": [
+      "JScript.NET"
+     ]
+    },
+    {
+     "name": "SEE",
+     "aliases": [
+      "Simple ECMAScript Engine"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_ECMAScript_engines",
+     "path": "",
+     "why": "includes historical engines"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "pldb entries for old implementations"
+    }
+   ]
+  },
+  {
+   "kind": "Metacircular, research and ahead-of-time engines",
+   "why": "Academic and JS-in-JS interpreters appear in papers and npm, not in distro or Wikipedia engine categories.",
+   "answers": [
+    {
+     "name": "Narcissus",
+     "aliases": []
+    },
+    {
+     "name": "Engine262",
+     "aliases": [
+      "engine262"
+     ]
+    },
+    {
+     "name": "JS-Interpreter",
+     "aliases": [
+      "Neil Fraser JS-Interpreter"
+     ]
+    },
+    {
+     "name": "Sval",
+     "aliases": []
+    },
+    {
+     "name": "Tachyon",
+     "aliases": []
+    },
+    {
+     "name": "Higgs",
+     "aliases": []
+    },
+    {
+     "name": "Hop.js",
+     "aliases": [
+      "Hopc"
+     ]
+    },
+    {
+     "name": "Static Hermes",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ivankra/javascript-zoo",
+     "path": "",
+     "why": "includes research and JS-in-JS engines"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/dblp-venues.tsv",
+     "path": "",
+     "why": "venues where research engines appear"
+    }
+   ]
+  }
+ ]
+}

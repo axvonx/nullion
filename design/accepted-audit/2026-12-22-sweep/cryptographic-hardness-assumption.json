@@ -1,0 +1,19 @@
+{
+ "since": "dfcdb507",
+ "new": 49,
+ "flags": [
+  {
+   "name": "Supersingular Decision Diffie-Hellman",
+   "v": "same",
+   "why": "Decision vs decisional: same SSDDH assumption",
+   "of": "Supersingular decisional Diffie-Hellman"
+  },
+  {
+   "name": "Repeated squaring assumption",
+   "v": "same",
+   "why": "Repeated squaring is another name for the RSW time-lock assumption",
+   "of": "Sequential squaring assumption"
+  }
+ ],
+ "applied": true
+}

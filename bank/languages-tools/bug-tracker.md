@@ -46,6 +46,7 @@ id: bug-tracker · domain: languages-tools · status: approved
 - StarTeam | Borland StarTeam | OpenText StarTeam (auto)
 - BugTracker.NET (auto)
 - TestTrack (auto)
+- HP Quality Center | Quality Center | HP ALM | Micro Focus ALM (auto)
 
 ## Race condition
 - Phabricator Maniphest | Maniphest (auto)
@@ -55,7 +56,7 @@ id: bug-tracker · domain: languages-tools · status: approved
 - Debbugs | Debian Bug Tracking System | Debian BTS (auto)
 - Apache Bloodhound | Bloodhound (auto)
 - Axosoft (auto)
-- Fossil (auto)
+- Fossil | Fossil SCM (auto)
 - Assembla Tickets (auto)
 - Gitee (auto)
 - GForge (auto)
@@ -67,9 +68,10 @@ id: bug-tracker · domain: languages-tools · status: approved
 - iTracker (auto)
 - PVCS Tracker | Serena PVCS Tracker (auto)
 - Pagure Issues (auto)
-- SD (auto)
+- SD | App::SD | Simple Defects (auto)
 - TeamTrack (auto)
 - The Bug Genie | Bug Genie (auto)
+- OneDev (auto)
 
 ## Heisenbug
 - GNATS | GNU Problem Report Management System | Gnatsweb (auto)
@@ -114,6 +116,35 @@ id: bug-tracker · domain: languages-tools · status: approved
 - Pitz (auto)
 - Visual Intercept (auto)
 - eTraxis (auto)
+- Countersoft Gemini (auto)
+- JTrac (auto)
+- PingCode (auto)
+- Product Studio (auto)
+- TAPD (auto)
+- git-dit (auto)
+- Bontq (auto)
+- BuGit (auto)
+- BugClipper (auto)
+- PyDitz (auto)
+- dist-bugs (auto)
+- git-case (auto)
+- ssb-issues (auto)
+- Microsoft Connect (auto)
+- Plane (auto)
+- Radar (auto)
+- Yandex Tracker (auto)
+- ZenTao (auto)
+- phpBugTracker (auto)
+- Bugify (auto)
+- Bugster (auto)
+- CDETS | Cisco Defect Tracking System (auto)
+- DoneDone (auto)
+- Huly (auto)
+- Sifter (auto)
+- Taiga (auto)
+- WebIssues (auto)
+- git-issue (auto)
+- Yodiz | Yodiz Bug Tracker (auto)
 
 ## Bit Flip
 - TicGit
@@ -121,6 +152,6 @@ id: bug-tracker · domain: languages-tools · status: approved
 
 ## Inbox
 - Targetprocess (suggested: heisenbug)
-- HP Quality Center (suggested: race)
 - OpenText Quality Center (suggested: race)
 - HP Application Lifecycle Management (suggested: race)
+- TicGit-ng (suggested: heisenbug)

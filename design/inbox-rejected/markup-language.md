@@ -21,3 +21,20 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-22
 
 - Javadoc (suggested: leak) — Javadoc is a documentation tool; its comment tags are not a standalone markup language.
+
+## 2026-12-23
+
+- SILE (suggested: race) — SILE is a typesetting system tool, not itself a markup language
+- YARD (suggested: heisenbug) — Ruby documentation generator tool, not a markup language.
+- CSS (suggested: off-by-one) — Stylesheet language, not markup
+- JSON (suggested: npe) — JSON is a data serialization format, explicitly out of scope.
+- RDF (suggested: race) — Data model framework, not a markup language
+- XPS (suggested: race) — Page description format; scope excludes page description languages
+
+## 2026-12-23, taken out of play by accepted-audit.py
+
+- Curl — Curl is a programming language for web apps, not a markup language
+
+## 2026-12-24
+
+- SubStation Alpha (suggested: leak) — Subtitle file format, INI-like data; override tags are incidental

@@ -1,0 +1,35 @@
+{
+ "since": "dfcdb507",
+ "new": 116,
+ "flags": [
+  {
+   "name": "cAdvisor",
+   "v": "out",
+   "why": "Container metrics agent/exporter feeding Prometheus, not a monitoring system itself"
+  },
+  {
+   "name": "Levitate",
+   "v": "out",
+   "why": "Last9's time-series database: a storage engine on its own"
+  },
+  {
+   "name": "Mezmo",
+   "v": "same",
+   "why": "LogDNA rebranded as Mezmo",
+   "of": "LogDNA"
+  },
+  {
+   "name": "Opsview Core",
+   "v": "same",
+   "why": "Edition of Opsview, not a separate system",
+   "of": "Opsview"
+  },
+  {
+   "name": "ServiceNow Cloud Observability",
+   "v": "same",
+   "why": "Lightstep renamed after ServiceNow acquisition",
+   "of": "Lightstep"
+  }
+ ],
+ "applied": true
+}

@@ -1,0 +1,376 @@
+{
+ "cid": "consensus-protocol",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Blockchain finality and chain consensus protocols",
+   "why": "The TLA+ examples and the postgres/redis trees hold classic crash-fault specs and no cryptocurrency or proof-of-stake chain protocols.",
+   "answers": [
+    {
+     "name": "Gasper",
+     "aliases": [
+      "Casper FFG + LMD-GHOST"
+     ]
+    },
+    {
+     "name": "GRANDPA",
+     "aliases": [
+      "GHOST-based Recursive Ancestor Deriving Prefix Agreement"
+     ]
+    },
+    {
+     "name": "Tower BFT",
+     "aliases": [
+      "TowerBFT"
+     ]
+    },
+    {
+     "name": "Stellar Consensus Protocol",
+     "aliases": [
+      "SCP",
+      "Federated Byzantine Agreement"
+     ]
+    },
+    {
+     "name": "XRP Ledger Consensus Protocol",
+     "aliases": [
+      "Ripple Protocol Consensus Algorithm",
+      "RPCA"
+     ]
+    },
+    {
+     "name": "Ouroboros Praos",
+     "aliases": [
+      "Praos"
+     ]
+    },
+    {
+     "name": "Ouroboros Genesis",
+     "aliases": []
+    },
+    {
+     "name": "Snowman",
+     "aliases": []
+    },
+    {
+     "name": "Bitcoin-NG",
+     "aliases": [
+      "Bitcoin NG"
+     ]
+    },
+    {
+     "name": "Thunderella",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+     "path": "",
+     "why": "names permissionless and blockchain consensus protocols"
+    },
+    {
+     "kind": "github",
+     "ref": "heidihoward/distributed-consensus-reading-list",
+     "path": "README.md",
+     "why": "blockchain and BFT paper list by protocol name"
+    }
+   ]
+  },
+  {
+   "kind": "DAG-based Byzantine consensus (2021 onward)",
+   "why": "These protocols appeared after the classic specs and have no TLA+ example or database code that names them.",
+   "answers": [
+    {
+     "name": "Tusk",
+     "aliases": [
+      "Narwhal and Tusk"
+     ]
+    },
+    {
+     "name": "Bullshark",
+     "aliases": []
+    },
+    {
+     "name": "DAG-Rider",
+     "aliases": [
+      "DAG Rider"
+     ]
+    },
+    {
+     "name": "Mysticeti",
+     "aliases": []
+    },
+    {
+     "name": "Shoal",
+     "aliases": [
+      "Shoal++"
+     ]
+    },
+    {
+     "name": "Aleph",
+     "aliases": [
+      "AlephBFT",
+      "Aleph BFT"
+     ]
+    },
+    {
+     "name": "Cordial Miners",
+     "aliases": []
+    },
+    {
+     "name": "Mahi-Mahi",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "heidihoward/distributed-consensus-reading-list",
+     "path": "README.md",
+     "why": "recent BFT paper list"
+    },
+    {
+     "kind": "github",
+     "ref": "theanalyst/awesome-distributed-systems",
+     "path": "README.md",
+     "why": "consensus paper links"
+    }
+   ]
+  },
+  {
+   "kind": "Research BFT state-machine replication protocols",
+   "why": "Systems-conference BFT protocols after PBFT live in papers, not in TLA+ examples or the postgres and redis code.",
+   "answers": [
+    {
+     "name": "Zyzzyva",
+     "aliases": []
+    },
+    {
+     "name": "Q/U",
+     "aliases": [
+      "Query/Update"
+     ]
+    },
+    {
+     "name": "HQ",
+     "aliases": [
+      "HQ replication"
+     ]
+    },
+    {
+     "name": "Aardvark",
+     "aliases": []
+    },
+    {
+     "name": "MinBFT",
+     "aliases": []
+    },
+    {
+     "name": "SBFT",
+     "aliases": []
+    },
+    {
+     "name": "Prime",
+     "aliases": []
+    },
+    {
+     "name": "Mod-SMaRt",
+     "aliases": [
+      "BFT-SMaRt"
+     ]
+    },
+    {
+     "name": "Jolteon",
+     "aliases": []
+    },
+    {
+     "name": "Fast-HotStuff",
+     "aliases": [
+      "Fast HotStuff"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "heidihoward/distributed-consensus-reading-list",
+     "path": "README.md",
+     "why": "BFT section names these protocols"
+    }
+   ]
+  },
+  {
+   "kind": "Academic Paxos variants",
+   "why": "The TLA+ examples cover only a few canonical Paxos variants, not the long tail of named variants from the literature.",
+   "answers": [
+    {
+     "name": "Flexible Paxos",
+     "aliases": [
+      "FPaxos"
+     ]
+    },
+    {
+     "name": "Generalized Paxos",
+     "aliases": []
+    },
+    {
+     "name": "Vertical Paxos",
+     "aliases": []
+    },
+    {
+     "name": "Cheap Paxos",
+     "aliases": []
+    },
+    {
+     "name": "Disk Paxos",
+     "aliases": []
+    },
+    {
+     "name": "WPaxos",
+     "aliases": []
+    },
+    {
+     "name": "Atlas",
+     "aliases": []
+    },
+    {
+     "name": "CASPaxos",
+     "aliases": []
+    },
+    {
+     "name": "Ring Paxos",
+     "aliases": []
+    },
+    {
+     "name": "Byzantine Paxos",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+     "path": "",
+     "why": "names the Paxos variants"
+    },
+    {
+     "kind": "github",
+     "ref": "heidihoward/distributed-consensus-reading-list",
+     "path": "README.md",
+     "why": "Paxos variants section"
+    }
+   ]
+  },
+  {
+   "kind": "Textbook agreement algorithms (synchronous and randomized)",
+   "why": "Theory-book algorithms from Lynch and Attiya-Welch rarely appear in specs or production code.",
+   "answers": [
+    {
+     "name": "FloodSet",
+     "aliases": [
+      "FloodSet algorithm"
+     ]
+    },
+    {
+     "name": "EIG",
+     "aliases": [
+      "Exponential Information Gathering"
+     ]
+    },
+    {
+     "name": "Rabin's randomized Byzantine agreement",
+     "aliases": [
+      "Rabin's algorithm"
+     ]
+    },
+    {
+     "name": "Bracha's randomized consensus",
+     "aliases": [
+      "Bracha consensus"
+     ]
+    },
+    {
+     "name": "Cachin-Kursawe-Shoup",
+     "aliases": [
+      "CKS"
+     ]
+    },
+    {
+     "name": "Mostefaoui-Moumen-Raynal",
+     "aliases": [
+      "MMR"
+     ]
+    },
+    {
+     "name": "Feldman-Micali",
+     "aliases": []
+    },
+    {
+     "name": "Turpin-Coan",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_algorithms.links.txt",
+     "path": "",
+     "why": "distributed-algorithm links"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Byzantine_fault",
+     "path": "",
+     "why": "names the classic agreement algorithms"
+    }
+   ]
+  },
+  {
+   "kind": "Group-communication total-order protocols",
+   "why": "1980s and 1990s group-communication systems predate the TLA+ example era and are absent from the postgres and redis trees.",
+   "answers": [
+    {
+     "name": "Totem",
+     "aliases": [
+      "Totem single-ring protocol"
+     ]
+    },
+    {
+     "name": "ABCAST",
+     "aliases": [
+      "Isis ABCAST"
+     ]
+    },
+    {
+     "name": "Skeen's algorithm",
+     "aliases": []
+    },
+    {
+     "name": "Trans/Total",
+     "aliases": [
+      "Total protocol"
+     ]
+    },
+    {
+     "name": "Psync",
+     "aliases": []
+    },
+    {
+     "name": "S-Paxos",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Atomic_broadcast",
+     "path": "",
+     "why": "names total-order and atomic broadcast protocols"
+    }
+   ]
+  }
+ ]
+}

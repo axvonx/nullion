@@ -38,5 +38,35 @@
   "title": "sdcc",
   "verdict": "own",
   "about": "SDCC, the Small Device C Compiler"
+ },
+ "High Level Assembly": {
+  "title": "high level assembly",
+  "verdict": "own",
+  "about": "assembly language with high-level constructs (Randall Hyde's HLA)"
+ },
+ "Jakt": {
+  "title": "jakt",
+  "verdict": "own",
+  "about": "SerenityOS's Jakt programming language"
+ },
+ "MoonBit": {
+  "title": "moonbit",
+  "verdict": "own",
+  "about": "MoonBit programming language and toolchain"
+ },
+ "CheerpJ": {
+  "title": "cheerpj",
+  "verdict": "own",
+  "about": "Leaning Technologies' Java-in-browser WebAssembly runtime"
+ },
+ "Porffor": {
+  "title": "porffor",
+  "verdict": "own",
+  "about": "JavaScript to WebAssembly ahead-of-time compiler"
+ },
+ "llvm-mos": {
+  "title": "llvm-mos",
+  "verdict": "own",
+  "about": "LLVM fork targeting MOS 6502 processors"
  }
 }

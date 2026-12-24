@@ -1,10 +1,82 @@
 {
+ "ata_sff": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "bcache_allocator": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called bcache allocator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "bcache_gc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called bcache gc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "bdi-default": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "cifsd": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called cifs daemon",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "dmcrypt_write": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called dm-crypt write",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "edac-poller": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called edac poller",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "f2fs_discard": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called f2fs discard",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "f2fs_gc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called f2fs gc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "hwlatd": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called hwlat detector thread",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "hwrng": [
@@ -15,12 +87,64 @@
    "when": "2026-12-21"
   }
  ],
+ "ipv6_addrconf": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "jffs2_gcd_mtd": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called jffs2_gcd",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "jfsSync": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "kacpi_hotplug": [
+  {
+   "source": "github:torvalds/linux drivers/acpi/osl.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called acpi hotplug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "kacpi_notify": [
+  {
+   "source": "github:torvalds/linux drivers/acpi/osl.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called acpi notify",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "kaluad": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "kapmd": [
@@ -31,12 +155,60 @@
    "when": "2026-12-21"
   }
  ],
+ "kbnepd": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called bnep daemon",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "kflushd": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "khidpd": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called hidp daemon",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "khpsbpkt": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "khvcd": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called hypervisor console daemon",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "kipmi": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "kirqd": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called irq balance thread",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "kmmpd": [
@@ -47,12 +219,52 @@
    "when": "2026-12-21"
   }
  ],
+ "kmpath_handlerd": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "knodemgrd": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "kondemand": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "kpktgend": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called pktgen",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "krdsd": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "kreclaimd": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called reclaim daemon",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "krfcommd": [
@@ -71,6 +283,22 @@
    "when": "2026-12-21"
   }
  ],
+ "kslowd": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called slow work thread",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ksnapd": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "kstopmachine": [
   {
    "source": "model memory",
@@ -79,12 +307,104 @@
    "when": "2026-12-21"
   }
  ],
+ "kstrp": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "ktimersoftd": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "kvm-irqfd-cleanup": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called kvm irqfd cleanup",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "kvm-nx-lpage-recovery": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called kvm-nx-lpage-re, nx huge page recovery",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "kvm-pit": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called kvm pit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "mmcqd": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called mmc queue daemon",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "napi": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called threaded napi",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "nfsiod": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called nfs io daemon",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "nvme-wq": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called nvme_wq",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "pccardd": [
+  {
+   "source": "github:torvalds/linux drivers/pcmcia/cs.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called pcmcia card daemon",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "psimon": [
+  {
+   "source": "github:torvalds/linux kernel/sched/psi.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called psi monitor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "rcub": [
@@ -117,6 +437,82 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "sugov": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called schedutil governor thread",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "sync_supers": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called sync supers",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ubi_bgt": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ubi background thread",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "usb-storage": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called usb storage, usb_storage",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "vhost": [
+  {
+   "source": "github:torvalds/linux drivers/vhost/vhost.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called vhost worker, vhost-net thread",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "xen-balloon": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called xen balloon",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "xenbus": [
+  {
+   "source": "github:torvalds/linux drivers/xen",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called xenbus thread",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "xenwatch": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called xen watch",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

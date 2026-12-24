@@ -7,6 +7,36 @@
    "when": "2026-12-06"
   }
  ],
+ "2LS": [
+  {
+   "source": "url:https://sv-comp.sosy-lab.org/2024/systems.php",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AI Guard": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "AI Guard",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "AST Metrics": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "AST Metrics",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "AWS CloudFormation Guard": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -23,6 +53,40 @@
    "when": "2026-12-06"
   }
  ],
+ "Aderyn": [
+  {
+   "source": "github:smartbugs/smartbugs README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called cyfrin aderyn",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/smartbugs/smartbugs/README.md",
+   "text": "Aderyn",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Amandroid": [
+  {
+   "source": "github:ashishb/android-security-awesome README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Argus-SAF",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Ameba": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -35,6 +99,34 @@
    "text": "ameba",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "AndroBugs": [
+  {
+   "source": "github:ashishb/android-security-awesome README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AndroBugs Framework",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Androguard": [
+  {
+   "source": "github:ashishb/android-security-awesome README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Android Lint": [
@@ -125,6 +217,14 @@
    "when": "2026-12-06"
   }
  ],
+ "AzSK": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "AzSK",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "BOON": [
   {
    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
@@ -155,6 +255,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Betterscan CE": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "Betterscan CE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "BinSkim": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -169,6 +277,14 @@
    "text": "Black Duck",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "BlockWatch": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "BlockWatch",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "BlueClosure BC Detect": [
@@ -199,6 +315,26 @@
    "text": "bootlint",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "grunt-bootlint",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "gulp-bootlint",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BugProve": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "BugProve",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "CAST": [
@@ -223,6 +359,22 @@
    "text": "CAST Highlight",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "CCC (CPG Contract Checker)": [
+  {
+   "source": "https://github.com/smartbugs/smartbugs/README.md",
+   "text": "CCC (CPG Contract Checker)",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CK": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "ck",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "CPD": [
@@ -257,6 +409,22 @@
    "when": "2026-12-06"
   }
  ],
+ "CSharpEssentials": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "CSharpEssentials",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cane": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "cane",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Checkmarx CxSAST": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -273,6 +441,14 @@
    "when": "2026-12-06"
   }
  ],
+ "ChkTeX": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "ChkTeX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Clair": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -287,6 +463,22 @@
    "text": "scan-build",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Clayton": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "Clayton",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Closure Linter": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "ClosureLinter",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Codacy": [
@@ -309,6 +501,14 @@
    "text": "Code Climate",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Code Cracker": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "code-cracker",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Code Dx": [
@@ -357,6 +557,12 @@
    "text": "CodeFlow",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "CodeFlow",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "CodeNarc": [
@@ -365,6 +571,22 @@
    "text": "CodeNarc",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "CodeQue": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "CodeQue",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CodeRabbit": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "CodeRabbit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "CodeScan": [
@@ -399,12 +621,42 @@
    "when": "2026-12-06"
   }
  ],
+ "Codeac": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "Codeac",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Codelyzer": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "Codelyzer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Codesake Dawn": [
   {
    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
    "text": "Codesake Dawn",
    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "dawnscanner",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Codety": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "Codety",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Codiga": [
@@ -427,6 +679,22 @@
    "text": "@coffelint/cli",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "CogniCrypt": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "CogniCrypt",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Conkas": [
+  {
+   "source": "https://github.com/smartbugs/smartbugs/README.md",
+   "text": "Conkas",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Cookstyle": [
@@ -497,12 +765,52 @@
    "when": "2026-12-06"
   }
  ],
+ "DBCritic": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "dbcritic",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dart Code Metrics": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "Dart Code Metrics",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dart linter": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "Linter for dart",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "DatabaseConsistency": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
    "text": "DatabaseConsistency",
    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Datree": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "Datree",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DeepCode": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "DeepCode",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "DeepScan": [
@@ -549,6 +857,12 @@
    "text": "DepWarden",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "DepWarden",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Deptrac": [
@@ -605,6 +919,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Dingo Hunter": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "dingo-hunter",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Dlint": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -619,12 +941,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Docker Label Inspector": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "Docker Label Inspector",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Dockerlint": [
   {
    "source": "https://github.com/caramelomartins/awesome-linters",
    "text": "Dockerlint",
    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Dodgy": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "Dodgy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Doop": [
@@ -643,12 +981,52 @@
    "when": "2026-12-06"
   }
  ],
+ "DroidSafe": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Dylint": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
    "text": "dylint",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ENRE-cpp": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "ENRE-cpp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ENRE-java": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "ENRE-java",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ENRE-py": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "ENRE-py",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ENRE-ts": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "ENRE-ts",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "ERB Lint": [
@@ -683,6 +1061,14 @@
    "when": "2026-12-06"
   }
  ],
+ "EVMLiSA": [
+  {
+   "source": "https://github.com/smartbugs/smartbugs/README.md",
+   "text": "EVMLiSA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "EasyCodingStandard": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -713,6 +1099,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Enforster AI": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "Enforster AI",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Enlightn": [
   {
    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
@@ -729,6 +1123,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Ethainter": [
+  {
+   "source": "https://github.com/smartbugs/smartbugs/README.md",
+   "text": "Ethainter",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Exakat": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -737,12 +1139,28 @@
    "when": "2026-12-07"
   }
  ],
+ "Ezno": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "ezno",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "FSharpLint": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
    "text": "FSharpLint",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Fallow": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "Fallow",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Fasterer": [
@@ -783,6 +1201,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Fixinator": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "Fixinator",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Fixit": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -821,6 +1247,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Foodcritic": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "foodcritic",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Fortify": [
   {
    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
@@ -837,12 +1271,42 @@
    "when": "2026-12-06"
   }
  ],
+ "Fukuzatsu": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "Fukuzatsu",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GPTScan": [
+  {
+   "source": "https://github.com/smartbugs/smartbugs/README.md",
+   "text": "GPTScan",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gendarme": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "Gendarme",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "GitGalaxy": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
    "text": "GitGalaxy",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "GitGalaxy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "GitGuardian": [
@@ -890,6 +1354,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Gixy": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "gixy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GoReporter": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "goreporter",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Goblint": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -918,6 +1398,14 @@
    "text": "Graudit",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "GuardLink": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "GuardLink",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "HCL AppScan": [
@@ -956,6 +1444,14 @@
    "text": "HP Code Advisor",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "HTML Inspector": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "HTML Inspector",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "HTML-Validate": [
@@ -1008,12 +1504,28 @@
    "when": "2026-12-06"
   }
  ],
+ "HuntBugs": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "HuntBugs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "ITS4": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "IccTA": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Imagix 4D": [
@@ -1038,12 +1550,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Imhotep": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "imhotep",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Infer#": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "Infer#",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Inkog": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
    "text": "Inkog",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "InspectorTiger": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "InspectorTiger",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Ionide.Analyzers": [
@@ -1078,6 +1614,38 @@
    "when": "2026-12-06"
   }
  ],
+ "JLiSA": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "JLiSA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "JSONLint": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "jsonlint",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "JSPrime": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "JSPrime",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Jakstab": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "Jakstab",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Java Pathfinder": [
   {
    "source": "https://en.wikipedia.org/wiki/Java_Pathfinder",
@@ -1100,6 +1668,22 @@
    "text": "kics",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Kimün": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "Kimün",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kin": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "Kin",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Kiuwan": [
@@ -1166,6 +1750,22 @@
    "when": "2026-12-06"
   }
  ],
+ "LLMSmartAudit": [
+  {
+   "source": "https://github.com/smartbugs/smartbugs/README.md",
+   "text": "LLMSmartAudit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LangLint": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "LangLint",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Larastan": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -1196,6 +1796,12 @@
    "text": "LintLang",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "LintLang",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Lintian": [
@@ -1236,12 +1842,28 @@
    "when": "2026-12-06"
   }
  ],
+ "MATE": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "MATE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "MIRAI": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "MISS_HIT": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "MISS_HIT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "MOPSA": [
@@ -1260,12 +1882,70 @@
    "when": "2026-12-21"
   }
  ],
+ "MadMax": [
+  {
+   "source": "github:smartbugs/smartbugs README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/smartbugs/smartbugs/README.md",
+   "text": "MadMax",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Mago": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
    "text": "mago",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Maian": [
+  {
+   "source": "https://github.com/smartbugs/smartbugs/README.md",
+   "text": "Maian",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Mando": [
+  {
+   "source": "https://github.com/smartbugs/smartbugs/README.md",
+   "text": "Mando",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Mando HGT": [
+  {
+   "source": "https://github.com/smartbugs/smartbugs/README.md",
+   "text": "Mando HGT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Mariana Trench": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called mariana-trench",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "Mariana Trench",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "MegaLinter": [
@@ -1276,12 +1956,42 @@
    "when": "2026-12-06"
   }
  ],
+ "MetricFu": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "MetricFu",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Meziantou.Analyzer": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
    "text": "Meziantou.Analyzer",
    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "MobSF": [
+  {
+   "source": "github:ashishb/android-security-awesome README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Mobile Security Framework",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Mondrian": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "Mondrian",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Moose": [
@@ -1308,6 +2018,44 @@
    "when": "2026-12-06"
   }
  ],
+ "Mythril": [
+  {
+   "source": "github:analysis-tools-dev/static-analysis data/tools",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:crytic/awesome-ethereum-security README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:smartbugs/smartbugs README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called myth",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/smartbugs/smartbugs/README.md",
+   "text": "Mythril",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "mythril",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "NET Security Guard": [
   {
    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
@@ -1330,6 +2078,14 @@
    "text": "Neurolint-CLI",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "NilAway": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called uber nilaway",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "NodeJsScan": [
@@ -1360,6 +2116,14 @@
    "text": "oclint",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "OWASP Dependency-Check": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "OWASP Dependency Check",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "OWASP LAPSE": [
@@ -1394,6 +2158,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Offensive360": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "Offensive 360",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "OpenJML": [
   {
    "source": "model memory",
@@ -1418,6 +2190,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Osiris": [
+  {
+   "source": "https://github.com/smartbugs/smartbugs/README.md",
+   "text": "Osiris",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Oversecured": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -1440,6 +2220,20 @@
    "when": "2026-12-06"
   }
  ],
+ "Oyente": [
+  {
+   "source": "github:smartbugs/smartbugs README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "PC-lint Plus": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
@@ -1456,6 +2250,14 @@
    "when": "2026-12-06"
   }
  ],
+ "PHP Assumptions": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "PHP Assumptions",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "PHP Insights": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -1470,6 +2272,14 @@
    "text": "Php Inspections",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "PHP Inspections (EA Extended)": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "Php Inspections (EA Extended)",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "PHP Mess Detector": [
@@ -1572,6 +2382,14 @@
    "when": "2026-12-07"
   }
  ],
+ "PT.PM": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "PT.PM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Packj": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -1616,12 +2434,52 @@
    "when": "2026-12-06"
   }
  ],
+ "Parker": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "Parker",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Pascal Analyzer": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
    "text": "Pascal Analyzer",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Pascal Expert": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "Pascal Expert",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Perfloop": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "Perfloop",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Periphery": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Perl::Analyzer": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "Perl::Analyzer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "PhASAR": [
@@ -1638,6 +2496,22 @@
    "text": "phan",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "PhpDependencyAnalysis": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "PhpDependencyAnalysis",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PhpDeprecationDetector": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "PhpDeprecationDetector",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "PhpMetrics": [
@@ -1694,6 +2568,22 @@
    "text": "Polyspace for Ada",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Precaution": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "Precaution",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Primitive Erlang Security Tool (PEST)": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "Primitive Erlang Security Tool (PEST)",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Progpilot": [
@@ -1776,12 +2666,28 @@
    "when": "2026-12-06"
   }
  ],
+ "PyT (Python Taint)": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "PyT - Python Taint",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Pyflakes": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
    "text": "pyflakes",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Pyra": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "Pyra",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Pyre": [
@@ -1800,6 +2706,50 @@
    "when": "2026-12-06"
   }
  ],
+ "QARK": [
+  {
+   "source": "github:ashishb/android-security-awesome README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Quick Android Review Kit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "qark",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Qafoo Quality Analyzer": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "Qafoo Quality Analyzer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "QuantifiedCode": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "QuantifiedCode",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Querly": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "Querly",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Qulice": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -1816,12 +2766,28 @@
    "when": "2026-12-06"
   }
  ],
+ "REA": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "REA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "RELAY": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "RSLint": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "RSLint",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "RacerX": [
@@ -1840,6 +2806,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Railroader": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "Railroader",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "ReSharper": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -1856,6 +2830,22 @@
    "when": "2026-12-06"
   }
  ],
+ "RefactorFirst": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "RefactorFirst",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Refactoring Essentials": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "Refactoring Essentials",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Regal": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -1868,6 +2858,14 @@
    "text": "regal",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Repowise": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "Repowise",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Resource Standard Metrics": [
@@ -1884,6 +2882,22 @@
    "text": "retire.js",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Rev-dep": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "Rev-dep",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Roodi": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "Roodi",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Roslyn Security Guard": [
@@ -1932,12 +2946,28 @@
    "when": "2026-12-06"
   }
  ],
+ "SAST Online": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "SAST Online",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "SLAM": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
    "text": "SLAM project",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SMACK": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called smack verifier",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "SPARK Examiner": [
@@ -1978,12 +3008,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Safety": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "Safety",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Saikuro": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
    "text": "Saikuro ⚠️",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SandiMeter": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "SandiMeter",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Scalastyle": [
@@ -2016,6 +3062,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Scrutinizer": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "Scrutinizer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "SeaHorn": [
   {
    "source": "model memory",
@@ -2030,6 +3084,46 @@
    "text": "SecureAssist",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Securify": [
+  {
+   "source": "github:crytic/awesome-ethereum-security README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:smartbugs/smartbugs README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Securify2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/smartbugs/smartbugs/README.md",
+   "text": "Securify",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/smartbugs/smartbugs/README.md",
+   "text": "Securify2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Semgrep": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "Semgrep Supply Chain",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Semmle": [
@@ -2048,6 +3142,14 @@
    "when": "2026-12-07"
   }
  ],
+ "ShipShape": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "shipshape",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Sider": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
@@ -2064,6 +3166,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Similarity Tester": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "Similarity Tester",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Sink Tank": [
   {
    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
@@ -2072,12 +3182,40 @@
    "when": "2026-12-07"
   }
  ],
+ "Skunk": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "Skunk",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Skylos": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
    "text": "Skylos",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SmartCheck": [
+  {
+   "source": "github:smartbugs/smartbugs README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called smart check",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/smartbugs/smartbugs/README.md",
+   "text": "Smartcheck",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "SmartDec Scanner": [
@@ -2096,12 +3234,42 @@
    "when": "2026-12-06"
   }
  ],
+ "Sobelow": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "sobelow",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SolAST": [
+  {
+   "source": "https://github.com/smartbugs/smartbugs/README.md",
+   "text": "SolAST",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Solhint": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
    "text": "solhint",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Solium": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "solium",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Solium",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "SonarAnalyzer.CSharp": [
@@ -2140,6 +3308,12 @@
    "text": "SonarQube for IDE",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "SonarQube Server",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Sorbet": [
@@ -2148,6 +3322,14 @@
    "text": "Sorbet",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Soto Platform": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "Soto Platform",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Source Patrol": [
@@ -2224,6 +3406,14 @@
    "when": "2026-12-06"
   }
  ],
+ "SpyGlass": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SpyGlass Lint, Synopsys SpyGlass",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Squale": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
@@ -2270,6 +3460,14 @@
    "text": "StaticLint",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "StaticReviewer": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "StaticReviewer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Steampunk Spotter": [
@@ -2372,6 +3570,34 @@
    "when": "2026-12-06"
   }
  ],
+ "TSqlRules": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "TSqlRules",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Tailor": [
+  {
+   "source": "github:analysis-tools-dev/static-analysis data/tools",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "Tailor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "TangleGuard": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -2388,12 +3614,52 @@
    "when": "2026-12-06"
   }
  ],
+ "Tencent Code Analysis": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "TencentCodeAnalysis",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Tern": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
    "text": "tern",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Terrascan": [
+  {
+   "source": "github:analysis-tools-dev/static-analysis README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:analysis-tools-dev/static-analysis data/tools",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:shuaibiyy/awesome-terraform README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "terrascan",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Thunderscan SAST": [
@@ -2433,6 +3699,12 @@
    "text": "trunk",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "trunk",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "TrustInSoft Analyzer": [
@@ -2449,12 +3721,34 @@
    "when": "2026-12-06"
   }
  ],
+ "TscanCode": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "TscanCode",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Tuli": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
    "text": "Tuli ⚠️",
    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "Tuli",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TypL": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "TypL",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Ultimate Automizer": [
@@ -2493,6 +3787,42 @@
    "when": "2026-12-06"
   }
  ],
+ "VSDiagnostics": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "VSDiagnostics",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Vandal": [
+  {
+   "source": "github:smartbugs/smartbugs README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/smartbugs/smartbugs/README.md",
+   "text": "Vandal",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Vera++": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "vera++",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Veracode Static Analysis": [
   {
    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
@@ -2509,12 +3839,48 @@
    "when": "2026-12-06"
   }
  ],
+ "Verible": [
+  {
+   "source": "github:analysis-tools-dev/static-analysis README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:dense-analysis/ale supported-tools.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called verible-verilog-lint",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Verible linter action": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "verible-linter-action",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Verilator": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
    "text": "Verilator",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Vint": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "vint",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Violations Lib": [
@@ -2565,6 +3931,14 @@
    "text": "VisualCodeGrepper",
    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "VulHunter": [
+  {
+   "source": "https://github.com/smartbugs/smartbugs/README.md",
+   "text": "VulHunter",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Vulture": [
@@ -2629,14 +4003,6 @@
    "when": "2026-12-06"
   }
  ],
- "WhiteHat Sentinel": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis",
-   "text": "WhiteHat Application Security Platform",
-   "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Why3": [
   {
    "source": "model memory",
@@ -2653,12 +4019,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Wintellect.Analyzers": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "Wintellect.Analyzers",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Wotan": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
    "text": "Wotan ⚠️",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "XO": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "xo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Xanitizer": [
@@ -2691,6 +4073,14 @@
    "when": "2026-12-06"
   }
  ],
+ "ZPA": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "ZPA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "abapOpenChecks": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -2713,6 +4103,14 @@
    "text": "actionlint",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "aether": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "aether",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "aiT": [
@@ -2777,6 +4175,14 @@
    "when": "2026-12-06"
   }
  ],
+ "bellybutton": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "bellybutton",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "bodyclose": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -2809,6 +4215,22 @@
    "when": "2026-12-06"
   }
  ],
+ "cargo-breaking": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "cargo-breaking",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "cargo-call-stack": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "cargo-call-stack",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "cargo-geiger": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -2831,6 +4253,14 @@
    "text": "cargo udeps",
    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "cargo-unused-features": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "cargo-unused-features",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "cfn-lint": [
@@ -2857,6 +4287,38 @@
    "when": "2026-12-21"
   }
  ],
+ "churn-php": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "churn-php",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ciocheck": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "ciocheck",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ckjm": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "ckjm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "clusterlint": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "clusterlint",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "codespell": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -2877,6 +4339,36 @@
    "under": "Repology opensuse_leap_15_5 category Development/Tools/Other (package names)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "codespell",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "cohesion": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "cohesion",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "complexity-report": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "complexity-report",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "compose-lint": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "compose-lint",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "composer-dependency-analyser": [
@@ -2885,6 +4377,14 @@
    "text": "composer-dependency-analyser",
    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "cqc": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "cqc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "cqmetrics ⚠️": [
@@ -2903,6 +4403,14 @@
    "when": "2026-12-06"
   }
  ],
+ "cyclocomp": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "cyclocomp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "deadcode": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -2917,6 +4425,14 @@
    "text": "deadnix",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "deal": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "deal",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "deno_lint": [
@@ -2935,12 +4451,28 @@
    "when": "2026-12-07"
   }
  ],
+ "deprecation-detector": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "deprecation-detector",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "detect-secrets": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
    "text": "detect-secrets",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "diKTat": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "diktat",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "diesel-guard": [
@@ -2975,6 +4507,14 @@
    "when": "2026-12-06"
   }
  ],
+ "dogsled": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "dogsled",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "dotTEST": [
   {
    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
@@ -3003,6 +4543,22 @@
    "text": "dupl",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "eThor": [
+  {
+   "source": "https://github.com/smartbugs/smartbugs/README.md",
+   "text": "eThor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "elm-analyse": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "elm-analyse",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "elm-review": [
@@ -3035,6 +4591,14 @@
    "when": "2026-12-06"
   }
  ],
+ "errwrap": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "errwrap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "es6-plato": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -3043,12 +4607,44 @@
    "when": "2026-12-07"
   }
  ],
+ "escomplex": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "escomplex",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "flakeheaven": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "flakeheaven",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "flay": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
    "text": "flay",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "flen": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "flen",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "flint++": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "flint++",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "flog": [
@@ -3075,12 +4671,42 @@
    "when": "2026-12-06"
   }
  ],
+ "fta": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "fta",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "ggshield": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
    "text": "GitGuardian ggshield",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "GitGuardian ggshield",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "gherkin-lint": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "gherkin-lint",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "glsec": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "glsec",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "go vet": [
@@ -3089,6 +4715,20 @@
    "text": "Vet",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "go tool vet --shadow",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "go-consistent": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "go-consistent",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "go-critic": [
@@ -3097,6 +4737,14 @@
    "text": "go-critic",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "goast": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "goast",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "gochecknoglobals": [
@@ -3121,6 +4769,14 @@
    "text": "gocyclo",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "gokart": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "gokart",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "golint": [
@@ -3153,6 +4809,14 @@
    "when": "2026-12-06"
   }
  ],
+ "goone": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "goone",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "gotype": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -3177,12 +4841,60 @@
    "when": "2026-12-06"
   }
  ],
+ "hegel": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "hegel",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "holistic": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "holistic",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "i-Code CNES for Fortran": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "i-Code CNES for Fortran",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "i-Code CNES for Shell": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "i-Code CNES for Shell",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "iblessing": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "iblessing",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "ineffassign": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
    "text": "ineffassign ⚠️",
    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "interfacer": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "interfacer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "jQAssistant": [
@@ -3215,6 +4927,14 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "krane": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "krane",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "ktlint": [
@@ -3253,6 +4973,12 @@
    "text": "laser ⚠️",
    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "laser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "lintr": [
@@ -3307,6 +5033,22 @@
    "when": "2026-12-06"
   }
  ],
+ "lualint": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "lualint",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "maligned": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "maligned",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "markdownlint": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -3359,6 +5101,14 @@
    "when": "2026-12-06"
   }
  ],
+ "multilint": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "multilint",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "nakedret": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -3373,6 +5123,14 @@
    "text": "nargs ⚠️",
    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "nestjs-doctor": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "nestjs-doctor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "njsscan": [
@@ -3407,12 +5165,28 @@
    "when": "2026-12-06"
   }
  ],
+ "paprika": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "paprika",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "parallel-lint": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
    "text": "parallel-lint",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "pelusa": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "pelusa",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "pfff": [
@@ -3437,6 +5211,14 @@
    "text": "php7cc ⚠️",
    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "php7mar": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "php7mar",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "phpcpd": [
@@ -3511,12 +5293,28 @@
    "when": "2026-12-07"
   }
  ],
+ "prae": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "prae",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "prealloc": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
    "text": "prealloc",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "promval": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "promval",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "protolint": [
@@ -3543,12 +5341,60 @@
    "when": "2026-12-06"
   }
  ],
+ "pure": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "pure",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "py-find-injection": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "py-find-injection",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "pyanalyze": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
    "text": "pyanalyze",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "pydocstyle": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "pydocstyle",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pylama": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "pylama",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pylyzers": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "pylyzers",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pyroma": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "pyroma",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "pyscn": [
@@ -3599,6 +5445,14 @@
    "when": "2026-12-06"
   }
  ],
+ "relint": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "relint",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "remark-lint": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -3621,6 +5475,14 @@
    "when": "2026-12-06"
   }
  ],
+ "rhabdomancer": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "rhabdomancer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "rpmlint": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
@@ -3641,6 +5503,14 @@
    "text": "ruby-lint ⚠️",
    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "safesql": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "safesql",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "salt-lint": [
@@ -3667,6 +5537,14 @@
    "when": "2026-12-06"
   }
  ],
+ "scythe": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "scythe",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "shellharden": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -3675,12 +5553,48 @@
    "when": "2026-12-06"
   }
  ],
+ "shisho": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "shisho",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "skillsaw": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "skillsaw",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "slim-lint": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
    "text": "slim-lint",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "sqlcheck": [
+  {
+   "source": "github:analysis-tools-dev/static-analysis README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called sql check",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "sqlcheck",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "sqlint": [
@@ -3731,12 +5645,52 @@
    "when": "2026-12-07"
   }
  ],
+ "steady": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "steady",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "structcheck": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "structcheck",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "svlint": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called sv lint",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "svls": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
    "text": "svls",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "tclchecker": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "tclchecker",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "teEther": [
+  {
+   "source": "https://github.com/smartbugs/smartbugs/README.md",
+   "text": "teEther",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "terraform-compliance": [
@@ -3753,6 +5707,22 @@
    "text": "tfsec",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "thai-lint": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "thailint",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "todocheck": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "todocheck",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "tsqllint": [
@@ -3819,6 +5789,38 @@
    "when": "2026-12-06"
   }
  ],
+ "vestige": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "vestige",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "warnalyzer": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "warnalyzer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "weave": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "weave",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "weggli": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "weggli",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "wemake-python-styleguide": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -3853,6 +5855,28 @@
    "text": "yardstick ⚠️",
    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "yardstick",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "zanadir": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "zanadir",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "zarn": [
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "zarn",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ]
 }

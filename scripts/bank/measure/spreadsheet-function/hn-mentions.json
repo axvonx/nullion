@@ -1,14 +1,26 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "AI": [
+   "ai function",
+   29
+  ],
   "AVERAGEIF": [
    "averageif",
+   1
+  ],
+  "BIN2HEX": [
+   "bin2hex",
    1
   ],
   "CHOOSECOLS": [
    "choosecols",
    2
+  ],
+  "CHOOSEROWS": [
+   "chooserows",
+   1
   ],
   "CORREL": [
    "correl",
@@ -30,6 +42,10 @@
    "datevalue",
    2
   ],
+  "DB": [
+   "db function",
+   2
+  ],
   "DGET": [
    "dget",
    1
@@ -40,6 +56,26 @@
   ],
   "EDATE": [
    "edate",
+   1
+  ],
+  "FILTERXML": [
+   "filterxml",
+   1
+  ],
+  "FORECAST.ETS": [
+   "forecast.ets",
+   1
+  ],
+  "FORMULATEXT": [
+   "formulatext",
+   1
+  ],
+  "GEOMEAN": [
+   "geomean",
+   17
+  ],
+  "GETPIVOTDATA": [
+   "getpivotdata",
    1
   ],
   "GOOGLEFINANCE": [
@@ -62,6 +98,18 @@
    "ifna",
    2
   ],
+  "IMPORTDATA": [
+   "importdata",
+   1
+  ],
+  "IMPORTHTML": [
+   "importhtml",
+   2
+  ],
+  "IMPORTXML": [
+   "importxml",
+   3
+  ],
   "IPMT": [
    "ipmt",
    1
@@ -70,12 +118,36 @@
    "isblank",
    7
   ],
+  "ISERROR": [
+   "iserror",
+   11
+  ],
+  "ISEVEN": [
+   "iseven",
+   41
+  ],
   "ISNUMBER": [
    "isnumber",
    10
   ],
+  "ISODD": [
+   "isodd",
+   28
+  ],
   "ISREF": [
    "isref",
+   1
+  ],
+  "ISTEXT": [
+   "istext",
+   2
+  ],
+  "LEFTB": [
+   "leftb",
+   1
+  ],
+  "MAKEARRAY": [
+   "makearray",
    1
   ],
   "MIRR": [
@@ -86,17 +158,37 @@
    "or function",
    352
   ],
+  "PIVOTBY": [
+   "pivotby",
+   1
+  ],
   "PPMT": [
    "ppmt",
+   1
+  ],
+  "PV": [
+   "pv function",
    1
   ],
   "REGEXEXTRACT": [
    "regexextract",
    1
   ],
+  "REGEXMATCH": [
+   "regexmatch",
+   2
+  ],
   "REGEXREPLACE": [
    "regexreplace",
    1
+  ],
+  "RIGHTB": [
+   "rightb",
+   1
+  ],
+  "SORTBY": [
+   "sortby",
+   102
   ],
   "SQRTPI": [
    "sqrtpi",
@@ -114,9 +206,33 @@
    "sumproduct",
    2
   ],
+  "T.TEST": [
+   "t.test",
+   2
+  ],
+  "TEXTAFTER": [
+   "textafter",
+   1
+  ],
+  "TEXTBEFORE": [
+   "textbefore",
+   1
+  ],
   "TEXTJOIN": [
    "textjoin",
    3
+  ],
+  "TEXTSPLIT": [
+   "textsplit",
+   2
+  ],
+  "TOCOL": [
+   "tocol",
+   2
+  ],
+  "TOROW": [
+   "torow",
+   2
   ],
   "UNICHAR": [
    "unichar",
@@ -125,6 +241,18 @@
   "VLOOKUP": [
    "vlookup",
    51
+  ],
+  "VSTACK": [
+   "vstack",
+   21
+  ],
+  "WRAPCOLS": [
+   "wrapcols",
+   2
+  ],
+  "WRAPROWS": [
+   "wraprows",
+   1
   ],
   "XIRR": [
    "xirr",
@@ -137,6 +265,10 @@
   "XMATCH": [
    "xmatch",
    4
+  ],
+  "Z.TEST": [
+   "z.test",
+   1
   ]
  },
  "since": "2024-12-01"

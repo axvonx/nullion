@@ -1,5 +1,5 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "2-3-4 tree": [
@@ -17,6 +17,14 @@
   "AVL tree": [
    "avl tree",
    20
+  ],
+  "Abstract semantic graph": [
+   "abstract semantic graph",
+   1
+  ],
+  "Associative container": [
+   "associative containers",
+   6
   ],
   "B+ tree": [
    "b+ tree",
@@ -38,6 +46,30 @@
    "bk-tree",
    1
   ],
+  "Bidirectional map": [
+   "bimap",
+   2
+  ],
+  "Binary fuse filter": [
+   "binary fuse filters",
+   12
+  ],
+  "Bitmap index": [
+   "bitmap index",
+   8
+  ],
+  "Blockchain": [
+   "blockchain",
+   3162
+  ],
+  "Blocked Bloom filter": [
+   "blocked bloom filters",
+   7
+  ],
+  "Bucket queue": [
+   "bucket queue",
+   2
+  ],
   "Bw-tree": [
    "bw-tree",
    1
@@ -54,6 +86,34 @@
    "chainmap",
    2
   ],
+  "Chase-Lev deque": [
+   "chase-lev",
+   3
+  ],
+  "Code property graph": [
+   "code property graph",
+   1
+  ],
+  "Complete binary tree": [
+   "complete binary tree",
+   3
+  ],
+  "Compressed data structure": [
+   "compressed data structure",
+   1
+  ],
+  "Compressed sparse row": [
+   "compressed sparse row",
+   1
+  ],
+  "Conflict-free replicated data type": [
+   "crdt",
+   420
+  ],
+  "Cons cell": [
+   "cons cell",
+   23
+  ],
   "Ctrie": [
    "ctrie",
    1
@@ -62,9 +122,25 @@
    "directed acyclic word graph",
    1
   ],
+  "Data cube": [
+   "data cube",
+   4
+  ],
+  "Database index": [
+   "database index",
+   38
+  ],
   "DenseMap": [
    "densemap",
    3
+  ],
+  "Dynamic hash table": [
+   "dynamic hash table",
+   1
+  ],
+  "Elias-Fano": [
+   "elias-fano",
+   4
   ],
   "FM-index": [
    "fm-index",
@@ -78,6 +154,18 @@
    "fibonacci heap",
    4
   ],
+  "Fibonacci tree": [
+   "fibonacci tree",
+   1
+  ],
+  "Forwarding information base": [
+   "forwarding information base",
+   1
+  ],
+  "G-Counter": [
+   "grow-only counter",
+   1
+  ],
   "GADDAG": [
    "gaddag",
    2
@@ -86,25 +174,85 @@
    "generalized inverted index",
    1
   ],
+  "Generalized map": [
+   "generalized map",
+   1
+  ],
+  "HNSW": [
+   "hnsw",
+   195
+  ],
   "HyperLogLog": [
    "hyperloglog",
    40
+  ],
+  "IBLT": [
+   "iblt",
+   2
+  ],
+  "IVF index": [
+   "ivf index",
+   2
+  ],
+  "Implicit data structure": [
+   "implicit data structure",
+   2
+  ],
+  "Inode": [
+   "inode",
+   151
+  ],
+  "Interference graph": [
+   "interference graph",
+   4
+  ],
+  "Interrupt vector table": [
+   "interrupt vector table",
+   7
   ],
   "Judy array": [
    "judy arrays",
    3
   ],
+  "LCRS binary tree": [
+   "left-child right-sibling",
+   1
+  ],
+  "LMAX Disruptor": [
+   "lmax disruptor",
+   20
+  ],
   "LPM trie": [
    "lpm trie",
    4
+  ],
+  "LRU cache": [
+   "lru cache",
+   74
   ],
   "LSM tree": [
    "lsm-tree",
    55
   ],
+  "Labeled graph": [
+   "labeled graph",
+   2
+  ],
+  "MPSC queue": [
+   "mpsc queue",
+   9
+  ],
   "MapVector": [
    "mapvector",
    1
+  ],
+  "Masstree": [
+   "masstree",
+   2
+  ],
+  "Memtable": [
+   "memtable",
+   16
   ],
   "Merkle tree": [
    "merkle tree",
@@ -114,6 +262,50 @@
    "minhash",
    11
   ],
+  "Navigation mesh": [
+   "navmesh",
+   6
+  ],
+  "OLAP cube": [
+   "olap cube",
+   3
+  ],
+  "Order-preserving minimal perfect hashing": [
+   "order-preserving minimal perfect hashing",
+   1
+  ],
+  "Ordered Binary Decision Diagram": [
+   "obdd",
+   2
+  ],
+  "Persistent array": [
+   "persistent array",
+   2
+  ],
+  "Persistent vector": [
+   "persistent vector",
+   6
+  ],
+  "Postings list": [
+   "posting list",
+   10
+  ],
+  "Process control block": [
+   "process control block",
+   1
+  ],
+  "Program dependence graph": [
+   "program dependence graph",
+   1
+  ],
+  "Purely functional data structure": [
+   "functional data structure",
+   6
+  ],
+  "Quaject": [
+   "quaject",
+   2
+  ],
   "R-tree": [
    "r-tree",
    23
@@ -122,13 +314,53 @@
    "rrb vector",
    4
   ],
+  "Reduced Ordered Binary Decision Diagram": [
+   "robdd",
+   1
+  ],
   "Retrieval Data Structure": [
    "retrieval data structure",
    1
   ],
+  "Ribbon filter": [
+   "ribbon filters",
+   6
+  ],
+  "Robin Hood hashing": [
+   "robin hood hashing",
+   8
+  ],
+  "Rooted tree": [
+   "rooted tree",
+   3
+  ],
+  "Run queue": [
+   "run queue",
+   8
+  ],
   "SLRU": [
    "slru",
    1
+  ],
+  "SP-GiST": [
+   "sp-gist",
+   2
+  ],
+  "SPSC queue": [
+   "spsc queue",
+   6
+  ],
+  "SSTable": [
+   "sstable",
+   16
+  ],
+  "Sea of nodes": [
+   "sea of nodes",
+   34
+  ],
+  "Separate chaining": [
+   "separate chaining",
+   8
   ],
   "SetVector": [
    "setvector",
@@ -142,25 +374,77 @@
    "smallvector",
    2
   ],
+  "Sparse array": [
+   "sparse array",
+   15
+  ],
   "Stern–Brocot tree": [
    "stern–brocot tree",
    2
+  ],
+  "Succinct data structure": [
+   "succinct data structures",
+   29
+  ],
+  "Suffix automaton": [
+   "suffix automaton",
+   1
+  ],
+  "Summed-area table": [
+   "integral image",
+   1
   ],
   "Swiss table": [
    "swisstable",
    17
   ],
+  "Theta sketch": [
+   "theta sketches",
+   1
+  ],
+  "Timing wheel": [
+   "timing wheel",
+   5
+  ],
+  "Transposition table": [
+   "transposition table",
+   4
+  ],
   "Treiber stack": [
    "treiber stack",
    3
+  ],
+  "Triangulated irregular network": [
+   "triangulated irregular network",
+   1
   ],
   "UB-tree": [
    "ub-tree",
    1
   ],
+  "Undirected graph": [
+   "undirected graph",
+   7
+  ],
+  "Use-define chain": [
+   "use-def chain",
+   1
+  ],
   "VList": [
    "vlist",
    1
+  ],
+  "Virtual method table": [
+   "vtable",
+   201
+  ],
+  "Wavelet matrix": [
+   "wavelet matrix",
+   6
+  ],
+  "Weighted graph": [
+   "weighted graph",
+   19
   ],
   "XOR linked list": [
    "xor-linked list",
@@ -238,9 +522,17 @@
    "mpmc queue",
    13
   ],
+  "bounded queue": [
+   "bounded queue",
+   9
+  ],
   "bounding volume hierarchy": [
    "bounding volume hierarchy",
    1
+  ],
+  "calendar queue": [
+   "calendar queue",
+   2
   ],
   "call graph": [
    "call graph",
@@ -257,6 +549,10 @@
   "concurrent skip list": [
    "concurrentskiplistmap",
    4
+  ],
+  "confluently persistent data structure": [
+   "confluent persistence",
+   1
   ],
   "control flow graph": [
    "flow graph",
@@ -366,6 +662,10 @@
    "free list",
    49
   ],
+  "full binary tree": [
+   "full binary tree",
+   2
+  ],
   "gap buffer": [
    "gap buffer",
    9
@@ -430,6 +730,10 @@
    "inverted page tables",
    1
   ],
+  "invertible Bloom lookup table": [
+   "iblt",
+   2
+  ],
   "jump table": [
    "jump table",
    55
@@ -441,6 +745,10 @@
   "k-d tree": [
    "kd-tree",
    10
+  ],
+  "k-nearest neighbor graph": [
+   "knn graph",
+   1
   ],
   "kfifo": [
    "kfifo",
@@ -502,6 +810,10 @@
    "multiset",
    28
   ],
+  "multiway tree": [
+   "multiway tree",
+   1
+  ],
   "octree": [
    "octree",
    40
@@ -529,6 +841,14 @@
   "perfect hash table": [
    "perfect hashing",
    39
+  ],
+  "perfect hashing": [
+   "perfect hashing",
+   39
+  ],
+  "persistent data structure": [
+   "persistent data structures",
+   43
   ],
   "piece table": [
    "piece table",
@@ -649,6 +969,10 @@
   "symbol table": [
    "symbol table",
    61
+  ],
+  "t-digest": [
+   "t-digest",
+   1
   ],
   "ternary tree": [
    "ternary trees",

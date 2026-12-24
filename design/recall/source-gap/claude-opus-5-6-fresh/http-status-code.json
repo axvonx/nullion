@@ -1,0 +1,248 @@
+{
+ "cid": "http-status-code",
+ "model": "claude-opus-5-6",
+ "run": "fresh",
+ "gaps": [
+  {
+   "kind": "Deprecated and reserved codes",
+   "why": "MDN gives pages to codes in use, so codes the registry keeps only as deprecated or unused may have no page in the directory; the registry has only these two beyond 418.",
+   "answers": [
+    {
+     "name": "305 Use Proxy",
+     "aliases": [
+      "305",
+      "Use Proxy"
+     ]
+    },
+    {
+     "name": "306 (Unused)",
+     "aliases": [
+      "306",
+      "306 Unused",
+      "Switch Proxy",
+      "306 Switch Proxy"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/iana-http-status-codes.csv",
+     "path": "",
+     "why": "full IANA registry, including 305 and 306"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_HTTP_status_codes.json",
+     "path": "",
+     "why": "lists 305 and 306 with their old names"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.rfc-editor.org/rfc/rfc9110.txt",
+     "path": "",
+     "why": "defines 305 as deprecated and 306 as unused"
+    }
+   ]
+  },
+  {
+   "kind": "Temporary registrations from Internet-Drafts",
+   "why": "MDN documents published standards and shipped features, so a code registered temporarily from a draft can be missing; 104 is the only one I am confident of.",
+   "answers": [
+    {
+     "name": "104 Upload Resumption Supported",
+     "aliases": [
+      "104",
+      "Upload Resumption Supported"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.iana.org/assignments/http-status-codes/http-status-codes-1.csv",
+     "path": "",
+     "why": "live registry, including temporary entries"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/iana-http-status-codes.csv",
+     "path": "",
+     "why": "local registry copy"
+    },
+    {
+     "kind": "url",
+     "ref": "https://datatracker.ietf.org/doc/draft-ietf-httpbis-resumable-upload/",
+     "path": "",
+     "why": "draft that defines 104"
+    }
+   ]
+  },
+  {
+   "kind": "Superseded reason phrases from older HTTP RFCs",
+   "why": "MDN titles each page with the current phrase, so the codes are probably held but the older names players type may not be; add these as aliases, not new answers.",
+   "answers": [
+    {
+     "name": "413 Content Too Large",
+     "aliases": [
+      "Payload Too Large",
+      "Request Entity Too Large"
+     ]
+    },
+    {
+     "name": "414 URI Too Long",
+     "aliases": [
+      "Request-URI Too Long",
+      "Request-URI Too Large"
+     ]
+    },
+    {
+     "name": "416 Range Not Satisfiable",
+     "aliases": [
+      "Requested Range Not Satisfiable"
+     ]
+    },
+    {
+     "name": "422 Unprocessable Content",
+     "aliases": [
+      "Unprocessable Entity"
+     ]
+    },
+    {
+     "name": "302 Found",
+     "aliases": [
+      "Moved Temporarily"
+     ]
+    },
+    {
+     "name": "408 Request Timeout",
+     "aliases": [
+      "Request Time-out"
+     ]
+    },
+    {
+     "name": "504 Gateway Timeout",
+     "aliases": [
+      "Gateway Time-out"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.rfc-editor.org/rfc/rfc2616.txt",
+     "path": "",
+     "why": "HTTP/1.1 phrases from 1999"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.rfc-editor.org/rfc/rfc1945.txt",
+     "path": "",
+     "why": "HTTP/1.0 phrases, including Moved Temporarily"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_HTTP_status_codes.json",
+     "path": "",
+     "why": "notes former names"
+    }
+   ]
+  },
+  {
+   "kind": "WebDAV and other extension-RFC codes",
+   "why": "These come from RFCs outside core HTTP and browsers rarely act on them; MDN covers most, so treat this as a check rather than a likely hole.",
+   "answers": [
+    {
+     "name": "102 Processing",
+     "aliases": [
+      "102",
+      "Processing"
+     ]
+    },
+    {
+     "name": "207 Multi-Status",
+     "aliases": [
+      "207",
+      "Multi-Status"
+     ]
+    },
+    {
+     "name": "208 Already Reported",
+     "aliases": [
+      "208",
+      "Already Reported"
+     ]
+    },
+    {
+     "name": "226 IM Used",
+     "aliases": [
+      "226",
+      "IM Used"
+     ]
+    },
+    {
+     "name": "423 Locked",
+     "aliases": [
+      "423",
+      "Locked"
+     ]
+    },
+    {
+     "name": "424 Failed Dependency",
+     "aliases": [
+      "424",
+      "Failed Dependency"
+     ]
+    },
+    {
+     "name": "506 Variant Also Negotiates",
+     "aliases": [
+      "506",
+      "Variant Also Negotiates"
+     ]
+    },
+    {
+     "name": "507 Insufficient Storage",
+     "aliases": [
+      "507",
+      "Insufficient Storage"
+     ]
+    },
+    {
+     "name": "508 Loop Detected",
+     "aliases": [
+      "508",
+      "Loop Detected"
+     ]
+    },
+    {
+     "name": "510 Not Extended",
+     "aliases": [
+      "510",
+      "Not Extended"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/iana-http-status-codes.csv",
+     "path": "",
+     "why": "lists every extension code with its RFC"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.rfc-editor.org/rfc/rfc4918.txt",
+     "path": "",
+     "why": "WebDAV codes 207, 422, 423, 424, 507"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.rfc-editor.org/rfc/rfc5842.txt",
+     "path": "",
+     "why": "WebDAV binding codes 208 and 508"
+    }
+   ]
+  }
+ ]
+}

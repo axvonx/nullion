@@ -1,14 +1,26 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "2xSaI": [
    "2xsai",
    1
   ],
+  "Anime4K": [
+   "anime4k",
+   3
+  ],
+  "Area opening": [
+   "area opening",
+   2
+  ],
   "Atkinson dithering": [
    "atkinson dithering",
    13
+  ],
+  "BM3D": [
+   "bm3d",
+   1
   ],
   "Bayer ordered dithering": [
    "bayer dithering",
@@ -38,6 +50,14 @@
    "chromatic aberration",
    61
   ],
+  "Deblocking filter": [
+   "deblocking filter",
+   3
+  ],
+  "FXAA": [
+   "fxaa",
+   9
+  ],
   "Floyd-Steinberg": [
    "floyd-steinberg",
    30
@@ -50,6 +70,10 @@
    "gaussian blur",
    68
   ],
+  "Kawase blur": [
+   "dual kawase",
+   5
+  ],
   "Kuwahara filter": [
    "kuwahara filter",
    3
@@ -58,9 +82,17 @@
    "lanczos resampling",
    5
   ],
+  "Line integral convolution": [
+   "line integral convolution",
+   1
+  ],
   "Mitchell-Netravali": [
    "mitchell-netravali",
    4
+  ],
+  "Ostromoukhov dithering": [
+   "ostromoukhov dithering",
+   1
   ],
   "Richardson-Lucy deconvolution": [
    "richardson-lucy",
@@ -70,6 +102,10 @@
    "riemersma dithering",
    1
   ],
+  "SMAA": [
+   "smaa",
+   10
+  ],
   "Savitzky-Golay filter": [
    "savitzky-golay",
    3
@@ -78,9 +114,29 @@
    "scale2x",
    1
   ],
+  "ScaleNx": [
+   "scale2x",
+   1
+  ],
+  "Sinc interpolation": [
+   "sinc interpolation",
+   2
+  ],
   "Sobel operator": [
    "sobel edge detection",
    4
+  ],
+  "Spline36": [
+   "spline36",
+   1
+  ],
+  "Super Eagle": [
+   "supereagle",
+   1
+  ],
+  "Tilt-shift": [
+   "tilt-shift",
+   13
   ],
   "Wiener filter": [
    "wiener filter",
@@ -122,9 +178,17 @@
    "fecolormatrix",
    1
   ],
+  "feConvolveMatrix": [
+   "feconvolvematrix",
+   1
+  ],
   "feGaussianBlur": [
    "fegaussianblur",
    2
+  ],
+  "feMorphology": [
+   "femorphology",
+   1
   ],
   "gamma correction": [
    "gamma correction",
@@ -140,6 +204,10 @@
   ],
   "hq2x": [
    "hq2x",
+   1
+  ],
+  "hqx": [
+   "hq4x",
    1
   ],
   "mean filter": [
@@ -189,6 +257,10 @@
   "wavelet denoising": [
    "wavelet denoising",
    1
+  ],
+  "xSoft": [
+   "xsoft",
+   2
   ]
  },
  "since": "2024-12-01"

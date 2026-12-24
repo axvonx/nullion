@@ -1,0 +1,352 @@
+{
+ "cid": "unix-shell",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Recent GitHub-first interactive shells",
+   "why": "Distro shell categories and the FreeBSD tree lag years behind new Rust, Go and Lua shells, which live mainly on GitHub and are rarely packaged.",
+   "answers": [
+    {
+     "name": "Ion",
+     "aliases": [
+      "ion shell",
+      "ion-shell"
+     ]
+    },
+    {
+     "name": "murex",
+     "aliases": []
+    },
+    {
+     "name": "Next Generation Shell",
+     "aliases": [
+      "ngs"
+     ]
+    },
+    {
+     "name": "crush",
+     "aliases": []
+    },
+    {
+     "name": "Marcel",
+     "aliases": [
+      "marcel shell"
+     ]
+    },
+    {
+     "name": "Hilbish",
+     "aliases": []
+    },
+    {
+     "name": "brush",
+     "aliases": [
+      "Bourne RUsty SHell"
+     ]
+    },
+    {
+     "name": "oh",
+     "aliases": [
+      "oh shell"
+     ]
+    },
+    {
+     "name": "ysh",
+     "aliases": [
+      "Oil shell",
+      "Oils"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+     "path": "",
+     "why": "curated list of alternative and new shells"
+    },
+    {
+     "kind": "github",
+     "ref": "alebcay/awesome-shell",
+     "path": "README.md",
+     "why": "awesome list with a Shells section"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "language database with many shell entries"
+    }
+   ]
+  },
+  {
+   "kind": "Historical and vendor Unix shells",
+   "why": "Package repos and modern source trees only carry maintained free software, so pre-1990 research shells and proprietary System V shells never appear.",
+   "answers": [
+    {
+     "name": "Thompson shell",
+     "aliases": [
+      "osh",
+      "sh6",
+      "v6 shell"
+     ]
+    },
+    {
+     "name": "Mashey shell",
+     "aliases": [
+      "PWB shell"
+     ]
+    },
+    {
+     "name": "Bourne shell",
+     "aliases": [
+      "V7 sh"
+     ]
+    },
+    {
+     "name": "ksh88",
+     "aliases": []
+    },
+    {
+     "name": "jsh",
+     "aliases": [
+      "job control shell"
+     ]
+    },
+    {
+     "name": "dtksh",
+     "aliases": [
+      "Desktop Korn shell"
+     ]
+    },
+    {
+     "name": "wksh",
+     "aliases": [
+      "Windowing Korn shell"
+     ]
+    },
+    {
+     "name": "Heirloom Bourne shell",
+     "aliases": [
+      "heirloom-sh"
+     ]
+    },
+    {
+     "name": "etsh",
+     "aliases": [
+      "enhanced Thompson shell"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Unix shells",
+     "path": "",
+     "why": "enumerates historical shell articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+     "path": "",
+     "why": "table includes historic and vendor shells"
+    },
+    {
+     "kind": "local",
+     "ref": "src/illumos-gate",
+     "path": "usr/src/cmd",
+     "why": "SVR4 shells: sh, jsh, ksh, csh"
+    }
+   ]
+  },
+  {
+   "kind": "Shells hosted in another language",
+   "why": "These ship as language libraries or editor packages, not under distro shell categories.",
+   "answers": [
+    {
+     "name": "scsh",
+     "aliases": [
+      "Scheme shell"
+     ]
+    },
+    {
+     "name": "Eshell",
+     "aliases": [
+      "Emacs shell"
+     ]
+    },
+    {
+     "name": "Closh",
+     "aliases": []
+    },
+    {
+     "name": "Rash",
+     "aliases": [
+      "Racket shell"
+     ]
+    },
+    {
+     "name": "Cash",
+     "aliases": [
+      "Caml shell"
+     ]
+    },
+    {
+     "name": "Zoidberg",
+     "aliases": []
+    },
+    {
+     "name": "psh",
+     "aliases": [
+      "Perl Shell"
+     ]
+    },
+    {
+     "name": "xonsh",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://github.com/oils-for-unix/oils/wiki/Internal-DSLs-for-Shell",
+     "path": "",
+     "why": "lists shells embedded in host languages"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "language records for scsh, xonsh and others"
+    }
+   ]
+  },
+  {
+   "kind": "Embedded, rescue and bootstrap minimal shells",
+   "why": "These live inside multi-call binaries, RTOSes or bootstrap toolchains rather than as standalone shell packages.",
+   "answers": [
+    {
+     "name": "hush",
+     "aliases": []
+    },
+    {
+     "name": "lash",
+     "aliases": []
+    },
+    {
+     "name": "msh",
+     "aliases": [
+      "minix shell"
+     ]
+    },
+    {
+     "name": "sash",
+     "aliases": [
+      "stand-alone shell"
+     ]
+    },
+    {
+     "name": "toysh",
+     "aliases": [
+      "toybox sh"
+     ]
+    },
+    {
+     "name": "mrsh",
+     "aliases": []
+    },
+    {
+     "name": "Gash",
+     "aliases": [
+      "Guile as Shell"
+     ]
+    },
+    {
+     "name": "smoosh",
+     "aliases": []
+    },
+    {
+     "name": "NuttShell",
+     "aliases": [
+      "nsh"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mirror/busybox",
+     "path": "shell",
+     "why": "BusyBox shell applets"
+    },
+    {
+     "kind": "github",
+     "ref": "landley/toybox",
+     "path": "toys/pending/sh.c",
+     "why": "toysh source"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+     "path": "",
+     "why": "includes small POSIX shells"
+    }
+   ]
+  },
+  {
+   "kind": "Plan 9 / rc and es lineage",
+   "why": "Plan 9, Inferno and the es derivatives are absent from Linux and BSD shell categories, apart from one rc port.",
+   "answers": [
+    {
+     "name": "rc",
+     "aliases": [
+      "Plan 9 rc",
+      "Byron's rc"
+     ]
+    },
+    {
+     "name": "es",
+     "aliases": [
+      "extensible shell"
+     ]
+    },
+    {
+     "name": "xs",
+     "aliases": []
+    },
+    {
+     "name": "Akanga",
+     "aliases": []
+    },
+    {
+     "name": "Inferno sh",
+     "aliases": []
+    },
+    {
+     "name": "9base rc",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Unix shells",
+     "path": "",
+     "why": "rc and es articles"
+    },
+    {
+     "kind": "github",
+     "ref": "9fans/plan9port",
+     "path": "src/cmd/rc",
+     "why": "Plan 9 rc port"
+    },
+    {
+     "kind": "github",
+     "ref": "wryun/es-shell",
+     "path": "README.md",
+     "why": "es history and derivatives"
+    }
+   ]
+  }
+ ]
+}

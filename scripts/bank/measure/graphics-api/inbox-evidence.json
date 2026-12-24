@@ -1,4 +1,32 @@
 {
+ "AGC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PS5 AGC, libagc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ANARI": [
+  {
+   "source": "url:https://registry.khronos.org/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://registry.khronos.org/",
+   "text": "ANARI",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "ANGLE": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_3D_graphics_libraries",
@@ -11,6 +39,22 @@
    "text": "ANGLE",
    "via": "authority-finds.py (graphics-api.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "ATI 3D CIF": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 3D CIF, ATI3DCIF",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ATI CIF": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ATI C Interface, C Interface",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Ab4d.SharpEngine": [
@@ -35,6 +79,26 @@
    "text": "Borland Graphics Interface",
    "via": "authority-finds.py (graphics-api.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "BrookGPU": [
+  {
+   "source": "wiki:Category:GPGPU",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:BrookGPU",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Brook, Brook+",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "C++ AMP": [
@@ -69,6 +133,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Computer Graphics Interface": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called CGI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Core Animation": [
   {
    "source": "https://en.wikipedia.org/wiki/Core_Animation",
@@ -99,6 +171,34 @@
    "text": "High level API library",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Dawn": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Google Dawn",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Diligent Engine": [
+  {
+   "source": "github:jslee02/awesome-graphics-libraries README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:vinjn/awesome-vulkan README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Diligent, Diligent Core, DiligentEngine",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Direct Graphics Access": [
@@ -157,6 +257,42 @@
    "when": "2026-12-07"
   }
  ],
+ "GDI+": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GDI Plus, GdiPlus",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "GKS": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Graphical Kernel System",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "GKS-3D": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called GKS 3D",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "GNMX": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_rendering_APIs",
@@ -173,6 +309,14 @@
    "when": "2026-12-07"
   }
  ],
+ "HIP RT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called AMD HIP RT, HIPRT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "HOOPS 3D Graphics System": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_3D_graphics_libraries",
@@ -181,12 +325,28 @@
    "when": "2026-12-07"
   }
  ],
+ "IGL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Intermediate Graphics Library",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "IRIS GL": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Graphics_libraries",
    "text": "IRIS GL",
    "via": "authority-finds.py (graphics-api.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Intel 3DR": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 3DR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "JOGL": [
@@ -229,12 +389,28 @@
    "when": "2026-12-07"
   }
  ],
+ "LLGL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Low Level Graphics Library",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "LWJGL": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Graphics_libraries",
    "text": "LWJGL",
    "via": "authority-finds.py (graphics-api.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Level Zero": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Intel Level Zero, oneAPI Level Zero",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "M3G": [
@@ -259,6 +435,14 @@
    "text": "API used with Microsoft's .NET platform",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Mascot Capsule": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MascotCapsule",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Matrox Simple Interface": [
@@ -291,6 +475,42 @@
    "text": "MiniGLX",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "MoltenVK": [
+  {
+   "source": "wiki:MoltenVK",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "NVRHI": [
+  {
+   "source": "url:https://github.com/topics/graphics-api",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called NVIDIA Rendering Hardware Interface",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "NanoVG": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "O3D": [
@@ -339,6 +559,34 @@
    "when": "2026-12-07"
   }
  ],
+ "OpenRT": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Ray_tracing_(graphics)",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PEX": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PEXlib, PHIGS Extension to X",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "PHIGS": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Graphics_libraries",
@@ -353,6 +601,22 @@
    "text": "PSGL",
    "via": "authority-finds.py (graphics-api.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Pathfinder": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PowerVR SGL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PowerVR SGL, SGL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Quartz": [
@@ -371,12 +635,40 @@
    "when": "2026-12-06"
   }
  ],
+ "QuickDraw": [
+  {
+   "source": "wiki:Category:Graphics libraries",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:QuickDraw",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Apple QuickDraw",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "QuickDraw 3D": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_rendering_APIs",
    "text": "QuickDraw 3D",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "QuickDraw 3D RAVE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called QD3D RAVE, RAVE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "QuickDraw GX": [
@@ -401,6 +693,22 @@
    "text": "Parallel computing platform: GPGPU libraries and application programming interface",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Radeon Rays": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called AMD FireRays, FireRays, RadeonRays",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Redline": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Redline, Rendition Redline",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "RenderMan": [
@@ -463,6 +771,14 @@
    "when": "2026-12-07"
   }
  ],
+ "SYCL": [
+  {
+   "source": "https://registry.khronos.org/",
+   "text": "SYCL SC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "SceneKit": [
   {
    "source": "https://en.wikipedia.org/wiki/SceneKit",
@@ -479,12 +795,48 @@
    "when": "2026-12-06"
   }
  ],
+ "Speedy3D": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Rendition Speedy3D",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Starbase": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called HP Starbase",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "TIGA": [
   {
    "source": "https://en.wikipedia.org/wiki/Texas_Instruments_Graphics_Architecture",
    "text": "Computer graphics card and interface standard",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "The Forge": [
+  {
+   "source": "github:jslee02/awesome-graphics-libraries README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:vinjn/awesome-vulkan README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ConfettiFX The Forge",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Thor Vector Graphics": [
@@ -499,6 +851,14 @@
    "text": "Thor Vector Graphics",
    "via": "authority-finds.py (graphics-api.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "ThorVG": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Three.js": [
@@ -529,6 +889,50 @@
    "text": "VTK",
    "via": "authority-finds.py (graphics-api.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Veldrid": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Vello": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Vulkan": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called VK_KHR_ray_tracing_pipeline, Vulkan RT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Vulkan SC": [
+  {
+   "source": "url:https://registry.khronos.org/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://registry.khronos.org/",
+   "text": "Vulkan SC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "WGL": [
@@ -571,12 +975,60 @@
    "when": "2026-12-06"
   }
  ],
+ "Win2D": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "XGL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Solaris XGL, XGL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "XNA Framework": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called XNA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Zink": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "bgfx": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_3D_graphics_libraries",
    "text": "BGFX",
    "via": "authority-finds.py (graphics-api.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "gsKit": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "libultra": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Ultra64 libultra",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "raylib": [

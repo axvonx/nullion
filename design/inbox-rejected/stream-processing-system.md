@@ -27,3 +27,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Databus (suggested: race) — LinkedIn change data capture transport, not a stream processor
 - RudderStack (suggested: race) — RudderStack is a customer data pipeline product, not a stream processing system.
 - Suro (suggested: heisenbug) — Netflix event collector and dispatcher; ingestion, not processing
+
+## 2026-12-23
+
+- Apache MiNiFi (suggested: race) — MiNiFi is an edge data collection agent, not a stream processor.
+- Kinetic Rule Language (suggested: heisenbug) — Kinetic Rule Language is a rule language, not a processing system.
+- TIBCO BusinessEvents & StreamBase (suggested: race) — Combined entry naming two products; not a single answer.

@@ -1,0 +1,450 @@
+{
+ "cid": "assistive-technology",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Windows built-in accessibility features",
+   "why": "The sources are braille driver trees, Linux package categories and wiki article categories, so OS settings-level features that have no package or article are never listed.",
+   "answers": [
+    {
+     "name": "Sticky Keys",
+     "aliases": [
+      "StickyKeys"
+     ]
+    },
+    {
+     "name": "Filter Keys",
+     "aliases": [
+      "FilterKeys"
+     ]
+    },
+    {
+     "name": "Toggle Keys",
+     "aliases": [
+      "ToggleKeys"
+     ]
+    },
+    {
+     "name": "Mouse Keys",
+     "aliases": [
+      "MouseKeys"
+     ]
+    },
+    {
+     "name": "SoundSentry",
+     "aliases": [
+      "Sound Sentry"
+     ]
+    },
+    {
+     "name": "ShowSounds",
+     "aliases": [
+      "Show Sounds"
+     ]
+    },
+    {
+     "name": "SerialKeys",
+     "aliases": [
+      "Serial Keys"
+     ]
+    },
+    {
+     "name": "High Contrast",
+     "aliases": [
+      "High Contrast mode",
+      "Contrast themes"
+     ]
+    },
+    {
+     "name": "On-Screen Keyboard",
+     "aliases": [
+      "osk",
+      "Windows On-Screen Keyboard"
+     ]
+    },
+    {
+     "name": "Windows Magnifier",
+     "aliases": [
+      "Magnifier"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/sdk-api",
+     "path": "",
+     "why": "winuser docs name STICKYKEYS, FILTERKEYS, SOUNDSENTRY, SERIALKEYS, HIGHCONTRAST"
+    },
+    {
+     "kind": "local",
+     "ref": "src/win32",
+     "path": "",
+     "why": "Win32 docs on accessibility parameters"
+    }
+   ]
+  },
+  {
+   "kind": "Mobile OS accessibility features (iOS/Android)",
+   "why": "Phone platform features ship inside closed OSes and are absent from Linux repos, braille drivers and most wiki categories.",
+   "answers": [
+    {
+     "name": "VoiceOver",
+     "aliases": [
+      "iOS VoiceOver"
+     ]
+    },
+    {
+     "name": "AssistiveTouch",
+     "aliases": [
+      "Assistive Touch"
+     ]
+    },
+    {
+     "name": "Switch Control",
+     "aliases": []
+    },
+    {
+     "name": "Guided Access",
+     "aliases": []
+    },
+    {
+     "name": "Live Listen",
+     "aliases": []
+    },
+    {
+     "name": "Sound Recognition",
+     "aliases": []
+    },
+    {
+     "name": "TalkBack",
+     "aliases": [
+      "Google TalkBack"
+     ]
+    },
+    {
+     "name": "Select to Speak",
+     "aliases": []
+    },
+    {
+     "name": "Voice Access",
+     "aliases": [
+      "Android Voice Access"
+     ]
+    },
+    {
+     "name": "Live Transcribe",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.apple.com/accessibility/",
+     "path": "",
+     "why": "Apple's named accessibility features"
+    },
+    {
+     "kind": "url",
+     "ref": "https://support.google.com/accessibility/android/",
+     "path": "",
+     "why": "Android accessibility feature index"
+    }
+   ]
+  },
+  {
+   "kind": "Smartphone vision-assist apps",
+   "why": "Proprietary App Store and Play apps from the last decade are not in Linux package repos or driver trees and often lack wiki articles.",
+   "answers": [
+    {
+     "name": "Be My Eyes",
+     "aliases": []
+    },
+    {
+     "name": "Seeing AI",
+     "aliases": [
+      "Microsoft Seeing AI"
+     ]
+    },
+    {
+     "name": "Envision AI",
+     "aliases": [
+      "Envision"
+     ]
+    },
+    {
+     "name": "Aira",
+     "aliases": []
+    },
+    {
+     "name": "TapTapSee",
+     "aliases": []
+    },
+    {
+     "name": "KNFB Reader",
+     "aliases": [
+      "kReader"
+     ]
+    },
+    {
+     "name": "Lookout",
+     "aliases": [
+      "Google Lookout"
+     ]
+    },
+    {
+     "name": "BlindSquare",
+     "aliases": []
+    },
+    {
+     "name": "Microsoft Soundscape",
+     "aliases": [
+      "Soundscape"
+     ]
+    },
+    {
+     "name": "Voice Dream Reader",
+     "aliases": [
+      "Voice Dream"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.applevis.com/apps",
+     "path": "",
+     "why": "directory of iOS apps used by blind users"
+    }
+   ]
+  },
+  {
+   "kind": "Historical DOS and classic Mac screen readers",
+   "why": "Discontinued commercial pre-2000 products have no repos or packages, and the screen-reader category only holds those with full articles.",
+   "answers": [
+    {
+     "name": "Vocal-Eyes",
+     "aliases": [
+      "Vocal Eyes"
+     ]
+    },
+    {
+     "name": "outSPOKEN",
+     "aliases": [
+      "OutSpoken"
+     ]
+    },
+    {
+     "name": "IBM Screen Reader",
+     "aliases": [
+      "Screen Reader/2"
+     ]
+    },
+    {
+     "name": "ASAP",
+     "aliases": [
+      "Automatic Screen Access Program"
+     ]
+    },
+    {
+     "name": "Hal",
+     "aliases": [
+      "Dolphin Hal",
+      "HAL screen reader"
+     ]
+    },
+    {
+     "name": "Window-Bridge",
+     "aliases": [
+      "WinBridge"
+     ]
+    },
+    {
+     "name": "JAWS for DOS",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_screen_readers",
+     "path": "",
+     "why": "enumerates historical and current screen readers"
+    }
+   ]
+  },
+  {
+   "kind": "Speech recognition and voice control",
+   "why": "The plan's heads and categories target screen readers, magnifiers and braille, so dictation and voice-control products sit outside every listed source.",
+   "answers": [
+    {
+     "name": "Dragon NaturallySpeaking",
+     "aliases": [
+      "Dragon",
+      "Dragon Professional"
+     ]
+    },
+    {
+     "name": "DragonDictate",
+     "aliases": [
+      "Dragon Dictate"
+     ]
+    },
+    {
+     "name": "IBM ViaVoice",
+     "aliases": [
+      "ViaVoice"
+     ]
+    },
+    {
+     "name": "Windows Speech Recognition",
+     "aliases": [
+      "WSR"
+     ]
+    },
+    {
+     "name": "Voice Control",
+     "aliases": [
+      "macOS Voice Control"
+     ]
+    },
+    {
+     "name": "Voice Access",
+     "aliases": [
+      "Windows Voice Access"
+     ]
+    },
+    {
+     "name": "Talon",
+     "aliases": [
+      "Talon Voice"
+     ]
+    },
+    {
+     "name": "Project Relate",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Speech recognition software",
+     "path": "",
+     "why": "lists dictation and voice-control products"
+    }
+   ]
+  },
+  {
+   "kind": "AAC, eye-gaze and alternative pointing aids",
+   "why": "Mostly proprietary hardware and Windows or iPad software from specialist vendors, so they are absent from Linux repos and braille driver lists.",
+   "answers": [
+    {
+     "name": "Tobii Dynavox",
+     "aliases": [
+      "Dynavox"
+     ]
+    },
+    {
+     "name": "Windows Eye Control",
+     "aliases": [
+      "Eye Control"
+     ]
+    },
+    {
+     "name": "Grid 3",
+     "aliases": [
+      "The Grid"
+     ]
+    },
+    {
+     "name": "Proloquo2Go",
+     "aliases": []
+    },
+    {
+     "name": "TouchChat",
+     "aliases": []
+    },
+    {
+     "name": "Camera Mouse",
+     "aliases": []
+    },
+    {
+     "name": "HeadMouse",
+     "aliases": [
+      "HeadMouse Nano"
+     ]
+    },
+    {
+     "name": "SmartNav",
+     "aliases": []
+    },
+    {
+     "name": "IntegraMouse",
+     "aliases": []
+    },
+    {
+     "name": "Xbox Adaptive Controller",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Augmentative and alternative communication",
+     "path": "",
+     "why": "AAC devices and software"
+    }
+   ]
+  },
+  {
+   "kind": "Reading, literacy and captioning aids",
+   "why": "Commercial education and hearing aids are not braille or screen-reader software, so neither the drivers nor the plan's heads reach them.",
+   "answers": [
+    {
+     "name": "Kurzweil 3000",
+     "aliases": []
+    },
+    {
+     "name": "Read&Write",
+     "aliases": [
+      "Read and Write",
+      "Texthelp Read&Write"
+     ]
+    },
+    {
+     "name": "ClaroRead",
+     "aliases": []
+    },
+    {
+     "name": "Immersive Reader",
+     "aliases": [
+      "Microsoft Immersive Reader"
+     ]
+    },
+    {
+     "name": "NaturalReader",
+     "aliases": [
+      "Natural Reader"
+     ]
+    },
+    {
+     "name": "Live Caption",
+     "aliases": []
+    },
+    {
+     "name": "CapTel",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Assistive_technology",
+     "path": "",
+     "why": "overview that names reading and hearing aids"
+    }
+   ]
+  }
+ ]
+}

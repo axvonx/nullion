@@ -1,6 +1,7 @@
 {
  "prompt": "https://en.wikipedia.org/wiki/X86_instruction_listings",
  "answers": {
+  "CMOVcc": "https://en.wikipedia.org/wiki/Predication_(computer_architecture)",
   "CPUID": "https://en.wikipedia.org/wiki/CPUID",
   "ENDBR32": "https://en.wikipedia.org/wiki/Control-flow_integrity",
   "ENDBR64": "https://en.wikipedia.org/wiki/Control-flow_integrity",
@@ -9,6 +10,7 @@
   "INT n": "https://en.wikipedia.org/wiki/INT_(x86_instruction)",
   "JMP": "https://en.wikipedia.org/wiki/JMP_(x86_instruction)",
   "LOADALL": "https://en.wikipedia.org/wiki/LOADALL",
+  "LTR": "https://en.wikipedia.org/wiki/Load_task_register",
   "MFENCE": "https://en.wikipedia.org/wiki/Memory_barrier",
   "MOVAPD": "https://en.wikipedia.org/wiki/MOVAPD",
   "MOVDDUP": "https://en.wikipedia.org/wiki/MOVDDUP",

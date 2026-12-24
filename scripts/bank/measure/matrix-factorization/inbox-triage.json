@@ -1,4 +1,16 @@
 {
+ "Adaptive cross approximation": [
+  {
+   "first_why": "Adaptive cross approximation is a low-rank approximation algorithm; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.)",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:09 UTC",
+   "why": "Named cross/skeleton low-rank factorization A ≈ UVᵀ for hierarchical matrices."
+  }
+ ],
  "Archetypal analysis": [
   {
    "first_why": "Archetypal analysis is a matrix-factorization-like method, but not a classical named decomposition; owner decides.",
@@ -19,6 +31,136 @@
    "verdict": "accept",
    "when": "2026-12-22 05:39 UTC",
    "why": "Constrained low-rank factorization X≈XBA (Cutler–Breiman); literature treats it alongside NMF."
+  },
+  {
+   "first_why": "Archetypal analysis is a matrix-factorization-like method, but not a classical named decomposition; owner decides.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:09 UTC",
+   "why": "Constrained low-rank factorization X≈XBA (Cutler–Breiman); literature treats it alongside NMF."
+  }
+ ],
+ "Bloch–Messiah decomposition": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:09 UTC",
+   "why": "Bloch–Messiah decomposition is a real named matrix factorization (symplectic/unitary form)."
+  }
+ ],
+ "Bruhat decomposition": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:09 UTC",
+   "why": "Lie group decomposition, not a matrix factorization in numerical sense."
+  }
+ ],
+ "Butterfly factorization": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:09 UTC",
+   "why": "Butterfly factorization is a named matrix factorization."
+  }
+ ],
+ "Cartan decomposition": [
+  {
+   "first_why": "Cartan/KAK decomposition is a matrix factorization of Lie group elements; borderline scope.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.)",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:09 UTC",
+   "why": "KAK decomposition writes a group matrix as K·A·K; it generalizes polar decomposition."
+  }
+ ],
+ "Collective matrix factorization": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:09 UTC",
+   "why": "Collective matrix factorization is a named recommender factorization."
+  }
+ ],
+ "Factorized sparse approximate inverse": [
+  {
+   "first_why": "FSAI factors an approximate inverse; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.)",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:09 UTC",
+   "why": "Named factorized approximate inverse GᵀG, a factorization-based preconditioner."
+  }
+ ],
+ "Generalized QR factorization": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:09 UTC",
+   "why": "Generalized QR factorization is LAPACK-documented named factorization."
+  }
+ ],
+ "Generalized RQ factorization": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:09 UTC",
+   "why": "Generalized RQ factorization is a LAPACK-documented named factorization."
+  }
+ ],
+ "Geometric mean decomposition": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:09 UTC",
+   "why": "Geometric mean decomposition is a named matrix factorization (Jiang et al.)."
+  }
+ ],
+ "Graph regularized nonnegative matrix factorization": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:09 UTC",
+   "why": "GNMF is a named NMF variant with its own name."
+  }
+ ],
+ "HODLR factorization": [
+  {
+   "first_why": "HODLR is a matrix format; factorization naming uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:09 UTC",
+   "why": "Named fast direct factorization into a product of low-rank-updated block matrices."
+  }
+ ],
+ "Hermite normal form": [
+  {
+   "first_why": "Hermite normal form is a matrix normal form, A=UH for integer matrices; scope doesn't list it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.)",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:09 UTC",
+   "why": "A = UH with U unimodular; a named matrix normal form."
   }
  ],
  "Hessenberg reduction (gehrd)": [
@@ -35,6 +177,73 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:39 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 23:09 UTC",
+   "why": ""
+  }
+ ],
+ "Hierarchically semiseparable factorization": [
+  {
+   "first_why": "HSS is a structured matrix representation; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:09 UTC",
+   "why": "HSS (ULV) factorization is a named structured matrix factorization."
+  }
+ ],
+ "ILU(0)": [
+  {
+   "first_why": "Incomplete LU is an approximate factorization used as preconditioner; borderline.",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "Incomplete LU factorization",
+   "outcome": "aliased to incomplete LU factorization (ILU)",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:09 UTC",
+   "why": "Zero fill-in variant of incomplete LU."
+  }
+ ],
+ "ILUT": [
+  {
+   "first_why": "ILUT is an incomplete LU variant; borderline scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Incomplete LU factorization",
+   "outcome": "aliased to incomplete LU factorization (ILU)",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:09 UTC",
+   "why": "Threshold dropping variant of incomplete LU."
+  }
+ ],
+ "Implicit alternating least squares": [
+  {
+   "of": "alternating least squares",
+   "outcome": "aliased to alternating least squares",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:09 UTC",
+   "why": "Implicit ALS is a variant of ALS."
+  }
+ ],
+ "Iwasawa decomposition": [
+  {
+   "first_why": "Iwasawa decomposition is a Lie group decomposition, matrix form KAN; borderline.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.)",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:09 UTC",
+   "why": "KAN decomposition writes a group matrix as a product; QR-like for GL(n)."
   }
  ],
  "Jordan–Chevalley decomposition": [
@@ -60,6 +269,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:39 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 23:09 UTC",
+   "why": ""
   }
  ],
  "LU decomposition (tridiagonal)": [
@@ -76,6 +292,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:39 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 23:09 UTC",
+   "why": ""
   }
  ],
  "LU decomposition with complete pivoting": [
@@ -88,6 +311,86 @@
    "why": "LU with complete pivoting is a named variant; scope lists LU with full pivoting."
   }
  ],
+ "Logistic matrix factorization": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:09 UTC",
+   "why": "Logistic matrix factorization is a named recommender method."
+  }
+ ],
+ "Maximum-margin matrix factorization": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:09 UTC",
+   "why": "Maximum-margin matrix factorization is a named learned factorization."
+  }
+ ],
+ "Modified incomplete Cholesky": [
+  {
+   "first_why": "Modified incomplete Cholesky is an approximate factorization preconditioner; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Incomplete Cholesky factorization",
+   "outcome": "aliased to incomplete Cholesky factorization (IC)",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:09 UTC",
+   "why": "Modified variant of incomplete Cholesky."
+  }
+ ],
+ "Modified incomplete LU": [
+  {
+   "first_why": "MILU is an incomplete factorization variant; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Incomplete LU factorization",
+   "outcome": "aliased to incomplete LU factorization (ILU)",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:09 UTC",
+   "why": "Modified variant of incomplete LU (MILU)."
+  }
+ ],
+ "Monarch factorization": [
+  {
+   "outcome": "left: the precision guard flagged it (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.)",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:09 UTC",
+   "why": "Monarch matrices are a named structured product factorization in ML."
+  }
+ ],
+ "Multifrontal LU factorization": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:09 UTC",
+   "why": "Multifrontal is an algorithm to compute LU, not a distinct factorization."
+  }
+ ],
+ "Multifrontal QR factorization": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:09 UTC",
+   "why": "Multifrontal QR is a method for computing QR, not a distinct factorization."
+  }
+ ],
+ "Multifrontal factorization": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:09 UTC",
+   "why": "Multifrontal is an algorithm for computing factorizations, not a factorization."
+  }
+ ],
  "Non-negative matrix tri-factorization": [
   {
    "of": "non-negative matrix factorization",
@@ -96,6 +399,45 @@
    "verdict": "alias",
    "when": "2026-12-22 05:39 UTC",
    "why": "Tri-factorization is an NMF variant (Ding et al.), not separately counted."
+  }
+ ],
+ "Nonsmooth nonnegative matrix factorization": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:09 UTC",
+   "why": "nsNMF is a named NMF variant."
+  }
+ ],
+ "Nyström approximation": [
+  {
+   "first_why": "Nyström approximation is a low-rank approximation method; borderline factorization.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.)",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:09 UTC",
+   "why": "Named low-rank factorization form C W⁺ Cᵀ, used across numerical linear algebra and machine learning."
+  }
+ ],
+ "Penalized matrix decomposition": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:09 UTC",
+   "why": "Penalized matrix decomposition (Witten et al.) is a named factorization."
+  }
+ ],
+ "PureSVD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:09 UTC",
+   "why": "PureSVD is a named recommender SVD-based factorization."
   }
  ],
  "QL decomposition (geqlf)": [
@@ -111,6 +453,13 @@
    "run": "precision check 3/3",
    "verdict": "not asked",
    "when": "2026-12-22 05:39 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 23:09 UTC",
    "why": ""
   }
  ],
@@ -128,6 +477,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:39 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 23:09 UTC",
+   "why": ""
   }
  ],
  "QR with column pivoting (geqp3)": [
@@ -143,6 +499,13 @@
    "run": "precision check 3/3",
    "verdict": "not asked",
    "when": "2026-12-22 05:39 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 23:09 UTC",
    "why": ""
   }
  ],
@@ -160,6 +523,26 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:39 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 23:09 UTC",
+   "why": ""
+  }
+ ],
+ "Randomized QR with column pivoting": [
+  {
+   "first_why": "Randomized pivoted QR is a variant algorithm of rank-revealing QR.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "rank-revealing QR",
+   "outcome": "aliased to rank-revealing QR",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:09 UTC",
+   "why": "Randomized algorithm computing pivoted, rank-revealing QR."
   }
  ],
  "Rook pivoting LDL": [
@@ -189,6 +572,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:39 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 23:09 UTC",
+   "why": ""
   }
  ],
  "SVD of bidiagonal matrix (bdsqr)": [
@@ -204,6 +594,13 @@
    "run": "precision check 3/3",
    "verdict": "not asked",
    "when": "2026-12-22 05:39 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 23:09 UTC",
    "why": ""
   }
  ],
@@ -221,6 +618,71 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:39 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 23:09 UTC",
+   "why": ""
+  }
+ ],
+ "Separable nonnegative matrix factorization": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:09 UTC",
+   "why": "Separable NMF is a named NMF variant."
+  }
+ ],
+ "Sinkhorn normal form": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:09 UTC",
+   "why": "Sinkhorn normal form writes a matrix as D1 S D2; named decomposition."
+  }
+ ],
+ "Skeleton decomposition": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:09 UTC",
+   "why": "Skeleton (CUR-type) decomposition is a named matrix factorization."
+  }
+ ],
+ "Supernodal Cholesky factorization": [
+  {
+   "first_why": "Supernodal Cholesky is an algorithmic implementation of Cholesky, not clearly a distinct decomposition; owner decides.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Cholesky decomposition",
+   "outcome": "aliased to Cholesky decomposition",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:09 UTC",
+   "why": "Supernodal algorithm computing the Cholesky factorization."
+  }
+ ],
+ "Symmetric nonnegative matrix factorization": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:09 UTC",
+   "why": "SymNMF is a named NMF variant."
+  }
+ ],
+ "Symplectic QR decomposition": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:09 UTC",
+   "why": "SR decomposition (symplectic QR) is a named matrix factorization."
   }
  ],
  "Symplectic SVD": [
@@ -233,6 +695,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:39 UTC",
    "why": "Named structured SVD variant that factors a matrix with symplectic factors"
+  }
+ ],
+ "Tall skinny QR": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:09 UTC",
+   "why": "TSQR is an algorithm for computing QR, not a distinct factorization."
   }
  ],
  "Thin SVD": [
@@ -263,6 +734,46 @@
    "why": "ULV decomposition is a real rank-revealing two-sided orthogonal factorization."
   }
  ],
+ "URV decomposition": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:09 UTC",
+   "why": "URV decomposition is a named rank-revealing factorization."
+  }
+ ],
+ "Uniform channel decomposition": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:09 UTC",
+   "why": "Uniform channel decomposition is a named matrix factorization in MIMO signal processing."
+  }
+ ],
+ "Weierstrass canonical form": [
+  {
+   "first_why": "Weierstrass/Kronecker canonical form is a matrix pencil form; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:09 UTC",
+   "why": "Named canonical form of matrix pencils, analogous to Jordan normal form."
+  }
+ ],
+ "Weighted regularized matrix factorization": [
+  {
+   "of": "alternating least squares",
+   "outcome": "aliased to alternating least squares",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:09 UTC",
+   "why": "WRMF/implicit ALS is a weighted variant of ALS."
+  }
+ ],
  "Williamson normal form": [
   {
    "first_why": "Williamson normal form is a symplectic diagonalization theorem; real but borderline factorization.",
@@ -289,6 +800,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:39 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 23:09 UTC",
+   "why": ""
   }
  ],
  "bidiagonal reduction (gebrd)": [
@@ -304,6 +822,13 @@
    "run": "precision check 3/3",
    "verdict": "not asked",
    "when": "2026-12-22 05:39 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 23:09 UTC",
    "why": ""
   }
  ],
@@ -321,6 +846,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:39 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 23:09 UTC",
+   "why": ""
   }
  ],
  "eigendecomposition (geev)": [
@@ -336,6 +868,13 @@
    "run": "precision check 3/3",
    "verdict": "not asked",
    "when": "2026-12-22 05:39 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 23:09 UTC",
    "why": ""
   }
  ],
@@ -353,6 +892,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:39 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 23:09 UTC",
+   "why": ""
   }
  ],
  "recursive QR (geqrt3)": [
@@ -369,6 +915,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:39 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 23:09 UTC",
+   "why": ""
   }
  ],
  "singular value decomposition (gesdd)": [
@@ -384,6 +937,13 @@
    "run": "precision check 3/3",
    "verdict": "not asked",
    "when": "2026-12-22 05:39 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 1 more flagged); flagged (stayed in the Inbox): Iwasawa decomposition (Wikipedia article is about Lie group decomposition (KAN), not a numerical matrix factorization in this scope; it is a group-level concept, though it can be applied to matrices.); Nyström approximation (A low-rank approximation method for kernel matrices, not a named decomposition into structured factors; generic approximation method rather than factorization.); Factorized sparse approximate inverse (A preconditioner (FSAI) that approximates an inverse with factors; a preconditioning technique, not a named decomposition of the matrix.); Hermite normal form (Wikipedia article in Matrix normal forms; it is a canonical form (A=UH with unimodular U over integers) rather than a commonly named factorization in this scope; borderline, rejected as a normal form.); Adaptive cross approximation (An algorithm producing low-rank approximations of matrices (ACA), a method rather than a named decomposition form; not clearly a factorization kind.); Cartan decomposition (Lie group/algebra decomposition (G=KAK), not a matrix factorization in the numerical linear algebra sense; the Wikipedia article is about Lie theory.); Monarch factorization (Monarch matrices are a structured matrix class from ML (Dao et al.); the 'factorization' is a parametrization or projection, not an established named decomposition. Unsure it exists as named.); HODLR factorization (HODLR is a matrix structure/format (hierarchically off-diagonal low-rank) with associated fast solvers, not a standard named decomposition; memory-only evidence.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 23:09 UTC",
    "why": ""
   }
  ]

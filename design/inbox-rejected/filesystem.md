@@ -98,3 +98,11 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - FatFs (suggested: race) — FatFs is a FAT driver library, an implementation of FAT, not separate filesystem
 - Semantic File System (suggested: heisenbug) — Concept/category of filesystems, not one named implementation
 - VDA-FS (suggested: heisenbug) — VDA-FS is a CAD surface data file format
+
+## 2026-12-23
+
+- ISIS-II (suggested: heisenbug) — Intel operating system name, not a filesystem implementation name
+- Oric Jasmin (suggested: heisenbug) — Oric disk drive and controller with DOS, not a named filesystem
+- FUSE (suggested: npe) — FUSE is a userspace filesystem interface layer, explicitly Out of scope.
+- RPMsgFS (suggested: heisenbug) — Remote filesystem served across cores over RPMsg; network-like, out
+- userfs (suggested: race) — FUSE-like userspace delegation interface, out as a stacking or interface layer

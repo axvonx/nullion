@@ -1,0 +1,169 @@
+{
+ "since": "dfcdb507",
+ "new": 613,
+ "flags": [
+  {
+   "name": "Bio-Rad confocal image (PIC)",
+   "v": "same",
+   "why": "Same Bio-Rad confocal PIC format, longer label",
+   "of": "Bio-Rad confocal"
+  },
+  {
+   "name": "Canon CR2",
+   "v": "same",
+   "why": "Canon CR2 is the CR2 raw format",
+   "of": "CR2"
+  },
+  {
+   "name": "Canon CR3",
+   "v": "same",
+   "why": "Canon CR3 is the CR3 raw format",
+   "of": "CR3"
+  },
+  {
+   "name": "CEOS SAR",
+   "v": "same",
+   "why": "CEOS SAR is the CEOS format",
+   "of": "CEOS"
+  },
+  {
+   "name": "CMU Andrew Toolkit image",
+   "v": "same",
+   "why": "Same CMU Andrew Toolkit raster format",
+   "of": "Andrew Toolkit raster"
+  },
+  {
+   "name": "Corel Photo-Paint image",
+   "v": "same",
+   "why": "Corel Photo-Paint image is the CPT format",
+   "of": "CPT"
+  },
+  {
+   "name": "ENVI .hdr Labelled Raster",
+   "v": "same",
+   "why": "ENVI raster with .hdr header is the ENVI format",
+   "of": "ENVI"
+  },
+  {
+   "name": "EPOC MBM",
+   "v": "same",
+   "why": "EPOC MBM is the MBM multi-bitmap format",
+   "of": "MBM"
+  },
+  {
+   "name": "ERDAS Imagine IMG",
+   "v": "same",
+   "why": "ERDAS Imagine IMG is the IMAGINE format",
+   "of": "ERDAS IMAGINE"
+  },
+  {
+   "name": "ERDAS LAN/GIS",
+   "v": "same",
+   "why": "LAN/GIS is the same ERDAS LAN format",
+   "of": "ERDAS LAN"
+  },
+  {
+   "name": "MAKIchan Graphics",
+   "v": "same",
+   "why": "MAG is the MAKIchan Graphics format",
+   "of": "MAG"
+  },
+  {
+   "name": "Multi-Picture Format",
+   "v": "same",
+   "why": "MPO is the Multi-Picture Format's extension name",
+   "of": "MPO"
+  },
+  {
+   "name": "IFF DEEP",
+   "v": "same",
+   "why": "IFF DEEP is the DEEP format",
+   "of": "DEEP"
+  },
+  {
+   "name": "Nintendo Wii TPL",
+   "v": "same",
+   "why": "TPL is the Nintendo Wii texture format",
+   "of": "TPL"
+  },
+  {
+   "name": "Paint.NET (PDN)",
+   "v": "same",
+   "why": "Same format, full name with abbreviation",
+   "of": "PDN"
+  },
+  {
+   "name": "PaintShop Pro (PSP)",
+   "v": "same",
+   "why": "Same format, full name with abbreviation",
+   "of": "PSP"
+  },
+  {
+   "name": "PaintTool SAI (SAI)",
+   "v": "same",
+   "why": "Same format, full name with abbreviation",
+   "of": "SAI"
+  },
+  {
+   "name": "Panasonic RW2",
+   "v": "same",
+   "why": "Panasonic RW2 is the RW2 raw format",
+   "of": "RW2"
+  },
+  {
+   "name": "Panasonic RW2 (RAW)",
+   "v": "same",
+   "why": "Same Panasonic RW2 raw format with a suffix",
+   "of": "RW2"
+  },
+  {
+   "name": "Pentax PEF",
+   "v": "same",
+   "why": "Pentax PEF is the PEF raw format",
+   "of": "PEF"
+  },
+  {
+   "name": "QRT Ray Tracer bitmap",
+   "v": "same",
+   "why": "QRT is the QRT ray tracer bitmap",
+   "of": "QRT"
+  },
+  {
+   "name": "Quake 2 texture (WAL)",
+   "v": "same",
+   "why": "Quake 2 texture is the WAL format",
+   "of": "WAL"
+  },
+  {
+   "name": "Sony ARW",
+   "v": "same",
+   "why": "Sony ARW is the ARW raw format",
+   "of": "ARW"
+  },
+  {
+   "name": "Usenix FaceSaver",
+   "v": "same",
+   "why": "Usenix FaceSaver is the FaceSaver format",
+   "of": "FaceSaver"
+  },
+  {
+   "name": "Xerox EDMICS-MMR",
+   "v": "same",
+   "why": "Same EDMICS MMR format with a vendor prefix",
+   "of": "EDMICS MMR"
+  },
+  {
+   "name": "Xerox EDMICS-RLC",
+   "v": "same",
+   "why": "Same EDMICS RLC format with a vendor prefix",
+   "of": "EDMICS RLC"
+  },
+  {
+   "name": "ZX Spectrum SCR",
+   "v": "same",
+   "why": "SCR is the ZX Spectrum screen format; same thing with platform prefix",
+   "of": "SCR"
+  }
+ ],
+ "applied": true
+}

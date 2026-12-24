@@ -1,0 +1,22 @@
+--- opus call, 42s, exit 0, prompt 9109 chars, stdout 8353 chars
+, "aliases": ["ansible-galaxy"]},
+{"name": "PlatformIO", "aliases": ["platformio core", "pio"]},
+{"name": "Unity Package Manager", "aliases": ["upm"]},
+{"name": "Wally", "aliases": ["roblox wally"]}],
+"sources": [
+{"kind": "github", "ref": "renovatebot/renovate", "path": "lib/modules/manager", "why": "includes infrastructure and embedded managers"},
+{"kind": "local", "ref": "refs/git/tldr/pages/common", "path": "", "why": "has command pages for several of these tools"}]},
+{"kind": "Hobbyist, retro and lesser-known Windows managers", "why": "Haiku, FreeDOS and RISC OS tools run only on their own systems, and minor Windows managers often lack an article in the Windows software category.", "answers": [
+{"name": "FDNPKG", "aliases": ["freedos package manager"]},
+{"name": "pkgman", "aliases": ["haiku pkgman", "haiku package manager"]},
+{"name": "RiscPkg", "aliases": ["risc os riscpkg"]},
+{"name": "Npackd", "aliases": ["unpacked"]},
+{"name": "AppGet", "aliases": ["app get"]},
+{"name": "NuGet", "aliases": ["nu get"]},
+{"name": "OneGet", "aliases": ["packagemanagement", "powershell packagemanagement"]},
+{"name": "Zero Install", "aliases": ["0install", "zeroinstall"]}],
+"sources": [
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/List_of_software_package_management_systems", "path": "", "why": "has Windows and cross-platform sections"},
+{"kind": "wiki", "ref": "Category:Free package management systems", "path": "", "why": "includes free Windows and cross-platform managers"}]}
+]}
+stderr: usage: 6813 in, 5437 out

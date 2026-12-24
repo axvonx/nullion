@@ -3,5 +3,15 @@
   "title": "myrocks",
   "verdict": "own",
   "about": "MySQL storage engine using RocksDB, built by Facebook"
+ },
+ "OrioleDB": {
+  "title": "orioledb",
+  "verdict": "own",
+  "about": "Postgres storage engine extension with MVCC, undo logs"
+ },
+ "SlateDB": {
+  "title": "slatedb",
+  "verdict": "own",
+  "about": "embedded LSM storage engine on object storage"
  }
 }

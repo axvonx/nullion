@@ -1,0 +1,581 @@
+{
+ "cid": "join-algorithm",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Streaming, adaptive and online joins from research papers",
+   "why": "The listings are code directories of batch engines and a small wiki category, so joins that exist mainly in papers on stream processors and online aggregation never appear as files or articles.",
+   "answers": [
+    {
+     "name": "XJoin",
+     "aliases": [
+      "X-Join"
+     ]
+    },
+    {
+     "name": "ripple join",
+     "aliases": [
+      "ripple joins"
+     ]
+    },
+    {
+     "name": "double pipelined hash join",
+     "aliases": [
+      "DPHJ",
+      "double-pipelined join"
+     ]
+    },
+    {
+     "name": "hash-merge join",
+     "aliases": [
+      "HMJ",
+      "hash merge join"
+     ]
+    },
+    {
+     "name": "progressive merge join",
+     "aliases": [
+      "PMJ"
+     ]
+    },
+    {
+     "name": "MJoin",
+     "aliases": [
+      "M-Join",
+      "multi-way stream join"
+     ]
+    },
+    {
+     "name": "early hash join",
+     "aliases": [
+      "EHJ"
+     ]
+    },
+    {
+     "name": "handshake join",
+     "aliases": [
+      "low-latency handshake join"
+     ]
+    },
+    {
+     "name": "SplitJoin",
+     "aliases": [
+      "split join"
+     ]
+    },
+    {
+     "name": "symmetric hash join",
+     "aliases": [
+      "SHJ",
+      "pipelined hash join"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Join algorithms",
+     "path": "",
+     "why": "Wikipedia's category for named join algorithms, including symmetric hash join"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Symmetric_hash_join",
+     "path": "",
+     "why": "names the streaming hash variants and their successors"
+    }
+   ]
+  },
+  {
+   "kind": "Worst-case optimal and multiway joins",
+   "why": "DuckDB, Spark and Postgres implement only binary joins, so the theory-side multiway algorithms are absent from every listed tree.",
+   "answers": [
+    {
+     "name": "Leapfrog triejoin",
+     "aliases": [
+      "LFTJ",
+      "leapfrog trie join"
+     ]
+    },
+    {
+     "name": "Generic Join",
+     "aliases": [
+      "GJ",
+      "GenericJoin"
+     ]
+    },
+    {
+     "name": "NPRR",
+     "aliases": [
+      "NPRR join",
+      "Ngo-Porat-Ré-Rudra"
+     ]
+    },
+    {
+     "name": "Free Join",
+     "aliases": [
+      "FreeJoin"
+     ]
+    },
+    {
+     "name": "Minesweeper",
+     "aliases": [
+      "Minesweeper join"
+     ]
+    },
+    {
+     "name": "Tetris",
+     "aliases": [
+      "Tetris join"
+     ]
+    },
+    {
+     "name": "Yannakakis algorithm",
+     "aliases": [
+      "Yannakakis join",
+      "Yannakakis's algorithm"
+     ]
+    },
+    {
+     "name": "TreeTracker join",
+     "aliases": [
+      "TTJ",
+      "TreeTracker"
+     ]
+    },
+    {
+     "name": "HyperCube algorithm",
+     "aliases": [
+      "Shares algorithm",
+      "HyperCube join",
+      "Shares"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Worst-case_optimal_join_algorithm",
+     "path": "",
+     "why": "enumerates the WCOJ family"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Yannakakis_algorithm",
+     "path": "",
+     "why": "acyclic-join algorithm page"
+    }
+   ]
+  },
+  {
+   "kind": "Hadoop, Hive and Pig distributed join strategies",
+   "why": "Spark's joins directory names only Spark's own physical operators, so the MapReduce-era strategies of Hive, Pig and Hadoop are not listed.",
+   "answers": [
+    {
+     "name": "map-side join",
+     "aliases": [
+      "map join",
+      "mapjoin",
+      "replicated join"
+     ]
+    },
+    {
+     "name": "reduce-side join",
+     "aliases": [
+      "repartition join",
+      "common join",
+      "shuffle join"
+     ]
+    },
+    {
+     "name": "skew join",
+     "aliases": [
+      "skewed join"
+     ]
+    },
+    {
+     "name": "fragment-replicate join",
+     "aliases": [
+      "fragment replicate join",
+      "replicated join"
+     ]
+    },
+    {
+     "name": "bucket map join",
+     "aliases": [
+      "bucketed map join"
+     ]
+    },
+    {
+     "name": "sort-merge-bucket join",
+     "aliases": [
+      "SMB join",
+      "sort merge bucket join"
+     ]
+    },
+    {
+     "name": "merge-sparse join",
+     "aliases": [
+      "merge sparse join"
+     ]
+    },
+    {
+     "name": "track join",
+     "aliases": [
+      "Track Join"
+     ]
+    },
+    {
+     "name": "1-Bucket-Theta",
+     "aliases": [
+      "1-Bucket-Theta join"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://pig.apache.org/docs/latest/perf.html",
+     "path": "",
+     "why": "Pig specialized joins: replicated, skewed, merge, merge-sparse"
+    },
+    {
+     "kind": "url",
+     "ref": "https://cwiki.apache.org/confluence/display/Hive/LanguageManual+JoinOptimization",
+     "path": "",
+     "why": "Hive map join, bucket map join, SMB join, skew join"
+    }
+   ]
+  },
+  {
+   "kind": "Commercial DBMS vendor join methods",
+   "why": "All the listed trees are open-source engines, so methods named only in Oracle, SQL Server, DB2, Teradata and MySQL documentation are missed.",
+   "answers": [
+    {
+     "name": "adaptive join",
+     "aliases": [
+      "SQL Server adaptive join",
+      "batch mode adaptive join"
+     ]
+    },
+    {
+     "name": "hybrid join",
+     "aliases": [
+      "DB2 hybrid join"
+     ]
+    },
+    {
+     "name": "product join",
+     "aliases": [
+      "Teradata product join"
+     ]
+    },
+    {
+     "name": "exclusion merge join",
+     "aliases": [
+      "exclusion join"
+     ]
+    },
+    {
+     "name": "batched key access",
+     "aliases": [
+      "BKA",
+      "batched key access join"
+     ]
+    },
+    {
+     "name": "partition-wise join",
+     "aliases": [
+      "full partition-wise join",
+      "partial partition-wise join"
+     ]
+    },
+    {
+     "name": "star join",
+     "aliases": [
+      "star transformation",
+      "star-join"
+     ]
+    },
+    {
+     "name": "block nested-loop join",
+     "aliases": [
+      "BNL",
+      "block nested loop join"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://dev.mysql.com/doc/refman/8.0/en/bnl-bka-optimization.html",
+     "path": "",
+     "why": "MySQL BNL and BKA join algorithms"
+    },
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/sql/relational-databases/performance/joins",
+     "path": "",
+     "why": "SQL Server join methods including adaptive join"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.oracle.com/en/database/oracle/oracle-database/19/tgsql/joins.html",
+     "path": "",
+     "why": "Oracle join methods and partition-wise joins"
+    }
+   ]
+  },
+  {
+   "kind": "Main-memory, hardware-conscious and column-store joins",
+   "why": "The sources contain no MonetDB, C-Store or research prototypes, so the cache-, NUMA- and column-oriented joins named in the hardware-aware database papers are missed.",
+   "answers": [
+    {
+     "name": "radix hash join",
+     "aliases": [
+      "radix join",
+      "radix-partitioned hash join",
+      "PRO"
+     ]
+    },
+    {
+     "name": "no-partitioning hash join",
+     "aliases": [
+      "NPO",
+      "non-partitioned hash join"
+     ]
+    },
+    {
+     "name": "massively parallel sort-merge join",
+     "aliases": [
+      "MPSM",
+      "MPSM join"
+     ]
+    },
+    {
+     "name": "invisible join",
+     "aliases": [
+      "C-Store invisible join"
+     ]
+    },
+    {
+     "name": "Jive join",
+     "aliases": [
+      "jive-join"
+     ]
+    },
+    {
+     "name": "Slam join",
+     "aliases": [
+      "slam-join"
+     ]
+    },
+    {
+     "name": "cyclo-join",
+     "aliases": [
+      "cyclo join"
+     ]
+    },
+    {
+     "name": "diag-join",
+     "aliases": [
+      "diag join"
+     ]
+    },
+    {
+     "name": "zig-zag join",
+     "aliases": [
+      "zigzag join"
+     ]
+    },
+    {
+     "name": "concise hash table join",
+     "aliases": [
+      "CHT join",
+      "CHT"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Hash_join",
+     "path": "",
+     "why": "hash-join variants, including partitioned and radix variants"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Join algorithms",
+     "path": "",
+     "why": "named join algorithms category"
+    }
+   ]
+  },
+  {
+   "kind": "Spatial joins",
+   "why": "Relational engine sources have no spatial join operators, and the spatial-database literature names its own join algorithms.",
+   "answers": [
+    {
+     "name": "partition-based spatial-merge join",
+     "aliases": [
+      "PBSM",
+      "PBSM join"
+     ]
+    },
+    {
+     "name": "spatial hash join",
+     "aliases": [
+      "SHJ"
+     ]
+    },
+    {
+     "name": "R-tree join",
+     "aliases": [
+      "synchronized tree traversal",
+      "RJ"
+     ]
+    },
+    {
+     "name": "size separation spatial join",
+     "aliases": [
+      "S3J",
+      "S³J"
+     ]
+    },
+    {
+     "name": "TOUCH",
+     "aliases": [
+      "TOUCH spatial join"
+     ]
+    },
+    {
+     "name": "plane-sweep join",
+     "aliases": [
+      "plane sweep join",
+      "forward sweep join"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Spatial_join",
+     "path": "",
+     "why": "spatial join algorithms"
+    }
+   ]
+  },
+  {
+   "kind": "Similarity and set-similarity joins",
+   "why": "These are string- and set-matching joins from the data-cleaning literature that no SQL engine listing exposes.",
+   "answers": [
+    {
+     "name": "AllPairs",
+     "aliases": [
+      "All-Pairs",
+      "AllPairs join"
+     ]
+    },
+    {
+     "name": "PPJoin",
+     "aliases": [
+      "PPJoin+",
+      "ppjoin"
+     ]
+    },
+    {
+     "name": "Pass-Join",
+     "aliases": [
+      "PassJoin"
+     ]
+    },
+    {
+     "name": "Ed-Join",
+     "aliases": [
+      "EdJoin"
+     ]
+    },
+    {
+     "name": "AdaptJoin",
+     "aliases": [
+      "Adapt-Join"
+     ]
+    },
+    {
+     "name": "Trie-Join",
+     "aliases": [
+      "TrieJoin"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.vldb.org/pvldb/vol9/p636-mann.pdf",
+     "path": "",
+     "why": "empirical survey naming the set-similarity join algorithms"
+    }
+   ]
+  },
+  {
+   "kind": "Band, interval and temporal joins",
+   "why": "Range-condition joins appear in the papers and in temporal-database research under their own names, beyond DuckDB's IE and range operators.",
+   "answers": [
+    {
+     "name": "band join",
+     "aliases": [
+      "band-join"
+     ]
+    },
+    {
+     "name": "interval join",
+     "aliases": [
+      "interval-join"
+     ]
+    },
+    {
+     "name": "overlap interval partition join",
+     "aliases": [
+      "OIP join",
+      "OIP"
+     ]
+    },
+    {
+     "name": "Bloom join",
+     "aliases": [
+      "bloomjoin"
+     ]
+    },
+    {
+     "name": "IEJoin",
+     "aliases": [
+      "IE join",
+      "inequality join"
+     ]
+    },
+    {
+     "name": "ASOF join",
+     "aliases": [
+      "as-of join",
+      "asof join"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "duckdb/duckdb",
+     "path": "src/execution/operator/join",
+     "why": "IE and ASOF join operators to check against the bank"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Join_(SQL)",
+     "path": "",
+     "why": "join implementations and condition kinds"
+    }
+   ]
+  }
+ ]
+}

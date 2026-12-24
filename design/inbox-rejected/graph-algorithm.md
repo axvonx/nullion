@@ -287,3 +287,19 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-22
 
 - Bridge-finding | bridge (suggested: race) — Task description and graph concept, not a named algorithm.
+
+## 2026-12-22
+
+- RAPTOR (suggested: race) — Works directly on timetable arrays and deliberately avoids a graph input.
+- 2SAT_SCC (suggested: race) — Repository slug for a 2-SAT method; the input is a formula.
+- Bipartite check (suggested: npe) — Descriptive task name, not a named algorithm.
+- bridge-searching-online (suggested: heisenbug) — Descriptive problem slug, not a named algorithm.
+- edge_vertex_connectivity (suggested: race) — Descriptive problem slug, not a named algorithm.
+- flow_with_demands (suggested: race) — Problem slug, not a named algorithm.
+- Kirchhoff's matrix-tree theorem | kirchhoff-theorem (suggested: race) — A theorem, not a named algorithm.
+- Lowest common ancestor | lca (suggested: npe) — Problem name, not a specific algorithm.
+- Minimum-cost flow | min_cost_flow (suggested: leak) — Problem name, not a named algorithm.
+- Prüfer code | pruefer_code (suggested: race) — A tree encoding, not a graph algorithm.
+- Second-best minimum spanning tree | second_best_mst (suggested: race) — Problem name; the algorithm itself is unnamed.
+- Strong orientation (suggested: race) — A graph concept or problem, not a named algorithm.
+- Tree painting (suggested: race) — A competitive-programming task, not a named algorithm.

@@ -1,0 +1,614 @@
+{
+ "cid": "build-tool",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "JavaScript bundlers and front-end monorepo runners",
+   "why": "Linux distro package trees and C-centric source trees rarely package npm-distributed tools, so only the most famous bundlers get in.",
+   "answers": [
+    {
+     "name": "Vite",
+     "aliases": [
+      "vitejs"
+     ]
+    },
+    {
+     "name": "Parcel",
+     "aliases": [
+      "parceljs",
+      "parcel bundler"
+     ]
+    },
+    {
+     "name": "Browserify",
+     "aliases": []
+    },
+    {
+     "name": "Turborepo",
+     "aliases": [
+      "turbo"
+     ]
+    },
+    {
+     "name": "Nx",
+     "aliases": [
+      "nrwl nx"
+     ]
+    },
+    {
+     "name": "Rspack",
+     "aliases": []
+    },
+    {
+     "name": "Rolldown",
+     "aliases": []
+    },
+    {
+     "name": "Turbopack",
+     "aliases": []
+    },
+    {
+     "name": "Snowpack",
+     "aliases": []
+    },
+    {
+     "name": "Brunch",
+     "aliases": [
+      "brunch.io"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/awesome-javascript",
+     "path": "README.md",
+     "why": "has a bundlers section"
+    },
+    {
+     "kind": "github",
+     "ref": "sindresorhus/awesome-nodejs",
+     "path": "readme.md",
+     "why": "has a build tools section"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Build automation",
+     "path": "",
+     "why": "covers the notable ones"
+    }
+   ]
+  },
+  {
+   "kind": "Language-native build tools outside the C and Java mainstream",
+   "why": "These ship with a language toolchain or its own registry, so distros file them under the language, not under a build-tools category.",
+   "answers": [
+    {
+     "name": "Shake",
+     "aliases": [
+      "shake build"
+     ]
+    },
+    {
+     "name": "Cabal",
+     "aliases": [
+      "cabal-install",
+      "haskell cabal"
+     ]
+    },
+    {
+     "name": "Mill",
+     "aliases": [
+      "mill build"
+     ]
+    },
+    {
+     "name": "ocamlbuild",
+     "aliases": []
+    },
+    {
+     "name": "GPRbuild",
+     "aliases": [
+      "gnat gprbuild"
+     ]
+    },
+    {
+     "name": "DUB",
+     "aliases": [
+      "dlang dub"
+     ]
+    },
+    {
+     "name": "erlang.mk",
+     "aliases": [
+      "erlangmk"
+     ]
+    },
+    {
+     "name": "Boot",
+     "aliases": [
+      "boot-clj",
+      "clojure boot"
+     ]
+    },
+    {
+     "name": "Swift Package Manager",
+     "aliases": [
+      "swiftpm",
+      "spm",
+      "swift build"
+     ]
+    },
+    {
+     "name": "Fortran Package Manager",
+     "aliases": [
+      "fpm",
+      "fortran fpm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_build_automation_software",
+     "path": "",
+     "why": "groups build tools by type and language"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Build automation",
+     "path": "",
+     "why": "lists tools across languages"
+    }
+   ]
+  },
+  {
+   "kind": "Historical and proprietary make variants and commercial build products",
+   "why": "Current open-source package repositories drop dead tools and never carry closed-source or minicomputer-vendor products.",
+   "answers": [
+    {
+     "name": "clearmake",
+     "aliases": [
+      "clearcase make"
+     ]
+    },
+    {
+     "name": "Opus Make",
+     "aliases": []
+    },
+    {
+     "name": "MMS",
+     "aliases": [
+      "module management system",
+      "dec mms",
+      "vms mms"
+     ]
+    },
+    {
+     "name": "MMK",
+     "aliases": [
+      "vms mmk"
+     ]
+    },
+    {
+     "name": "dmake",
+     "aliases": []
+    },
+    {
+     "name": "IncrediBuild",
+     "aliases": [
+      "xoreax incredibuild"
+     ]
+    },
+    {
+     "name": "ElectricAccelerator",
+     "aliases": [
+      "electric make",
+      "emake"
+     ]
+    },
+    {
+     "name": "FinalBuilder",
+     "aliases": []
+    },
+    {
+     "name": "Visual Build Professional",
+     "aliases": [
+      "visual build pro",
+      "visual build"
+     ]
+    },
+    {
+     "name": "OpenMake Meister",
+     "aliases": [
+      "openmake",
+      "meister"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_build_automation_software",
+     "path": "",
+     "why": "includes commercial and make-like tools"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Compiling tools",
+     "path": "",
+     "why": "includes older make variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Make_(software)",
+     "path": "",
+     "why": "surveys make derivatives"
+    }
+   ]
+  },
+  {
+   "kind": ".NET, PowerShell and PHP scripted build tools",
+   "why": "They are distributed through NuGet, PowerShell Gallery or Composer, which Linux distro listings and the C-heavy source trees do not cover.",
+   "answers": [
+    {
+     "name": "Cake",
+     "aliases": [
+      "cake build",
+      "c# make"
+     ]
+    },
+    {
+     "name": "FAKE",
+     "aliases": [
+      "f# make"
+     ]
+    },
+    {
+     "name": "NUKE",
+     "aliases": [
+      "nuke build"
+     ]
+    },
+    {
+     "name": "psake",
+     "aliases": []
+    },
+    {
+     "name": "Invoke-Build",
+     "aliases": [
+      "invokebuild"
+     ]
+    },
+    {
+     "name": "FlubuCore",
+     "aliases": [
+      "flubu"
+     ]
+    },
+    {
+     "name": "Bullseye",
+     "aliases": []
+    },
+    {
+     "name": "xbuild",
+     "aliases": [
+      "mono xbuild"
+     ]
+    },
+    {
+     "name": "Phing",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "quozd/awesome-dotnet",
+     "path": "README.md",
+     "why": "has a build automation section"
+    },
+    {
+     "kind": "github",
+     "ref": "janikvonrotz/awesome-powershell",
+     "path": "readme.md",
+     "why": "lists PowerShell build tools"
+    },
+    {
+     "kind": "github",
+     "ref": "ziadoz/awesome-php",
+     "path": "README.md",
+     "why": "lists PHP build tools"
+    }
+   ]
+  },
+  {
+   "kind": "C and C++ niche and game-industry build systems",
+   "why": "Game studios and small C++ communities fetch these from GitHub or bundle them in an engine, so distros seldom package them.",
+   "answers": [
+    {
+     "name": "xmake",
+     "aliases": []
+    },
+    {
+     "name": "build2",
+     "aliases": []
+    },
+    {
+     "name": "FASTBuild",
+     "aliases": [
+      "fbuild"
+     ]
+    },
+    {
+     "name": "Sharpmake",
+     "aliases": [
+      "ubisoft sharpmake"
+     ]
+    },
+    {
+     "name": "GENie",
+     "aliases": [
+      "bkaradzic genie"
+     ]
+    },
+    {
+     "name": "UnrealBuildTool",
+     "aliases": [
+      "ubt",
+      "unreal build tool"
+     ]
+    },
+    {
+     "name": "Tundra",
+     "aliases": [
+      "tundra build"
+     ]
+    },
+    {
+     "name": "B2",
+     "aliases": [
+      "boost.build",
+      "boost build",
+      "bjam"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "fffaraz/awesome-cpp",
+     "path": "README.md",
+     "why": "has a build systems section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_build_automation_software",
+     "path": "",
+     "why": "includes C++ build systems"
+    }
+   ]
+  },
+  {
+   "kind": "Embedded, robotics and OS-image build systems",
+   "why": "They live in vendor SDKs and platform trees such as Yocto, ROS, Zephyr and Android, none of which is among the sources.",
+   "answers": [
+    {
+     "name": "BitBake",
+     "aliases": [
+      "yocto bitbake"
+     ]
+    },
+    {
+     "name": "Buildroot",
+     "aliases": []
+    },
+    {
+     "name": "PlatformIO",
+     "aliases": [
+      "pio",
+      "platformio core"
+     ]
+    },
+    {
+     "name": "west",
+     "aliases": [
+      "zephyr west"
+     ]
+    },
+    {
+     "name": "catkin",
+     "aliases": [
+      "catkin_make",
+      "ros catkin"
+     ]
+    },
+    {
+     "name": "colcon",
+     "aliases": [
+      "ros 2 colcon"
+     ]
+    },
+    {
+     "name": "Soong",
+     "aliases": [
+      "android soong"
+     ]
+    },
+    {
+     "name": "Kati",
+     "aliases": [
+      "ckati"
+     ]
+    },
+    {
+     "name": "ndk-build",
+     "aliases": [
+      "android ndk-build"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://design.ros2.org/articles/build_tool.html",
+     "path": "",
+     "why": "compares the ROS build tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://source.android.com/docs/setup/build",
+     "path": "",
+     "why": "describes Android's build systems"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Build automation",
+     "path": "",
+     "why": "includes embedded build tools"
+    }
+   ]
+  },
+  {
+   "kind": "Modern general-purpose task runners",
+   "why": "They are recent single-binary or pip-installed tools that distros file under utilities or language modules, not build tools.",
+   "answers": [
+    {
+     "name": "just",
+     "aliases": [
+      "casey just"
+     ]
+    },
+    {
+     "name": "Task",
+     "aliases": [
+      "go-task",
+      "taskfile"
+     ]
+    },
+    {
+     "name": "Mage",
+     "aliases": [
+      "magefile"
+     ]
+    },
+    {
+     "name": "doit",
+     "aliases": [
+      "pydoit"
+     ]
+    },
+    {
+     "name": "Invoke",
+     "aliases": [
+      "pyinvoke"
+     ]
+    },
+    {
+     "name": "cargo-make",
+     "aliases": [
+      "cargo make"
+     ]
+    },
+    {
+     "name": "Jake",
+     "aliases": [
+      "jakejs"
+     ]
+    },
+    {
+     "name": "Earthly",
+     "aliases": [
+      "earthfile"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "casey/just",
+     "path": "README.md",
+     "why": "has a section on alternatives and prior art"
+    },
+    {
+     "kind": "github",
+     "ref": "avelino/awesome-go",
+     "path": "README.md",
+     "why": "has a build automation section"
+    },
+    {
+     "kind": "github",
+     "ref": "vinta/awesome-python",
+     "path": "README.md",
+     "why": "has a build tools section"
+    }
+   ]
+  },
+  {
+   "kind": "Big-company monorepo and remote-execution builders",
+   "why": "They come from in-house engineering at large firms, are recent or internal, and are released outside distro channels.",
+   "answers": [
+    {
+     "name": "Buck2",
+     "aliases": [
+      "buck 2"
+     ]
+    },
+    {
+     "name": "Please",
+     "aliases": [
+      "please build",
+      "plz"
+     ]
+    },
+    {
+     "name": "Blaze",
+     "aliases": [
+      "google blaze"
+     ]
+    },
+    {
+     "name": "BuildXL",
+     "aliases": [
+      "microsoft buildxl",
+      "domino"
+     ]
+    },
+    {
+     "name": "GN",
+     "aliases": [
+      "generate ninja",
+      "gn build"
+     ]
+    },
+    {
+     "name": "Siso",
+     "aliases": [
+      "chromium siso"
+     ]
+    },
+    {
+     "name": "BuildStream",
+     "aliases": [
+      "bst"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "bazelbuild/remote-apis",
+     "path": "README.md",
+     "why": "lists build clients using the remote execution API"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_build_automation_software",
+     "path": "",
+     "why": "includes the Bazel-like tools"
+    }
+   ]
+  }
+ ]
+}

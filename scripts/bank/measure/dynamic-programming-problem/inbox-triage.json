@@ -1,4 +1,25 @@
 {
+ "Aho–Johnson algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Aho–Johnson optimal code generation for expression trees is a named DP algorithm."
+  }
+ ],
+ "All distinct subset": [
+  {
+   "first_why": "Vague name; likely count of distinct subsets, unclear standard name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Fragmentary name; not a recognizable problem name a player would type."
+  }
+ ],
  "Approximate string matching": [
   {
    "of": "edit distance",
@@ -7,6 +28,52 @@
    "verdict": "alias",
    "when": "2026-12-18 01:27 UTC",
    "why": "Approximate string matching is classically solved by edit-distance DP; same kind."
+  }
+ ],
+ "Arrange Balls with adjacent of different types": [
+  {
+   "first_why": "Obscure GfG problem title, not clearly a standard named problem.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Named GfG counting problem with a standard DP solution."
+  }
+ ],
+ "BURS instruction selection": [
+  {
+   "first_why": "BURS uses DP tree pattern matching, but is a technique/framework; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "BURS is a named optimal tree-tiling instruction-selection algorithm solved by DP (BURG)."
+  }
+ ],
+ "Bellman–Ford shortest path": [
+  {
+   "of": "Bellman–Ford",
+   "outcome": "aliased to Bellman–Ford",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Same algorithm as Bellman–Ford."
+  }
+ ],
+ "Best time to buy and sell stock": [
+  {
+   "first_why": "Contest-style problem; standard solution often DP or greedy; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Widely named problem family; the k-transaction variants are standard DP."
   }
  ],
  "Binomial coefficient": [
@@ -21,6 +88,196 @@
    "why": "Computing binomial coefficients is a standard textbook DP counting problem."
   }
  ],
+ "Burst balloons": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Burst balloons is a classic interval DP problem."
+  }
+ ],
+ "Catalan Numbers": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Catalan numbers computation is a standard DP example in TheAlgorithms and textbooks."
+  }
+ ],
+ "Chart parsing": [
+  {
+   "first_why": "Chart parsing is a DP technique/family (CYK, Earley), not one problem.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "A family of parsing techniques (CYK, Earley), not one named problem."
+  }
+ ],
+ "Cherry pickup": [
+  {
+   "first_why": "Cherry pickup is a LeetCode problem with DP solution; contest-style.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Named grid problem whose standard solution is DP, like word break."
+  }
+ ],
+ "Climbing Stairs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Climbing stairs is a classic DP problem."
+  }
+ ],
+ "Climbing Stairs with 3 Moves": [
+  {
+   "of": "Climbing Stairs",
+   "outcome": "left: alias of 'Climbing Stairs', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Variant of climbing stairs with 3 step sizes."
+  }
+ ],
+ "Connectionist temporal classification": [
+  {
+   "first_why": "CTC uses forward-backward DP, but is a loss function.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "A loss or labelling scheme that uses forward-backward; not a DP problem itself."
+  }
+ ],
+ "Count Valid Parentheses": [
+  {
+   "first_why": "Counting valid parentheses is Catalan DP, but name is generic.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Counting valid parentheses is a standard Catalan DP problem."
+  }
+ ],
+ "Count derangements": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Counting derangements has a standard DP recurrence."
+  }
+ ],
+ "Count of Arithmetic Subsequences": [
+  {
+   "first_why": "Standard DP problem but name is descriptive and obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Standard DP counting problem; LeetCode calls it Arithmetic Slices II."
+  }
+ ],
+ "Cutting stock problem": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Cutting stock problem has DP solutions, like knapsack; standard named problem."
+  }
+ ],
+ "DPccp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "DPccp is a named DP join enumeration algorithm from a paper."
+  }
+ ],
+ "DPhyp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "DPhyp is a named DP join enumeration algorithm for hypergraphs."
+  }
+ ],
+ "DPsize": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "DPsize is a named DP join enumeration algorithm."
+  }
+ ],
+ "DPsub": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "DPsub is a named DP join enumeration algorithm."
+  }
+ ],
+ "Decode ways": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Decode ways is a listed classic counting DP problem."
+  }
+ ],
+ "Digit DP": [
+  {
+   "first_why": "Digit DP is a technique more than a named problem.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "A technique, not a named problem."
+  }
+ ],
+ "Discrete Fréchet distance": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Discrete Fréchet distance is computed by standard DP."
+  }
+ ],
+ "Distinct subsequences": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Distinct subsequences is a classic counting DP problem."
+  }
+ ],
  "Dreyfus–Wagner algorithm": [
   {
    "outcome": "accepted",
@@ -30,6 +287,18 @@
    "why": "Dreyfus–Wagner is a DP algorithm for the Steiner tree problem."
   }
  ],
+ "Dungeon game": [
+  {
+   "first_why": "Dungeon game is a LeetCode problem with DP solution; contest-style.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Named grid problem whose standard solution is reverse DP."
+  }
+ ],
  "Earley parser": [
   {
    "outcome": "accepted",
@@ -37,6 +306,33 @@
    "verdict": "accept",
    "when": "2026-12-22 05:23 UTC",
    "why": "Earley parser is a chart-parsing DP algorithm for context-free grammars."
+  }
+ ],
+ "Eisner's algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Eisner's algorithm is a DP for projective dependency parsing."
+  }
+ ],
+ "Equipment replacement problem": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Equipment replacement is a textbook DP problem."
+  }
+ ],
+ "Felsenstein's pruning algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Felsenstein's pruning is a DP over phylogenetic trees."
   }
  ],
  "Fibonacci numbers": [
@@ -61,6 +357,13 @@
    "verdict": "alias",
    "when": "2026-12-22 05:23 UTC",
    "why": "Same problem as Fibonacci sequence."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Fibonacci numbers: classic DP example, listed on Wikipedia and GfG."
   }
  ],
  "Fibonacci sequence": [
@@ -84,6 +387,15 @@
    "why": "House robber is a classic named DP problem."
   }
  ],
+ "Hunt–McIlroy algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Hunt–McIlroy is a named LCS-based diff algorithm using DP-like approach."
+  }
+ ],
  "Hunt–Szymanski algorithm": [
   {
    "outcome": "accepted",
@@ -102,6 +414,153 @@
    "why": "Inside–outside is a DP algorithm for PCFG parameter estimation, like Baum–Welch."
   }
  ],
+ "Interleaving string": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Interleaving string is a classic 2D DP problem."
+  }
+ ],
+ "Jenks natural breaks optimization": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Jenks/Fisher natural breaks is solved by DP; has Wikipedia article."
+  }
+ ],
+ "Join order optimization": [
+  {
+   "first_why": "Join order optimization is a problem solved by several algorithms; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "The join ordering problem's standard solution is Selinger/System R DP."
+  }
+ ],
+ "Jump Game": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Jump game is a well-known DP/greedy problem."
+  }
+ ],
+ "Karp's minimum mean cycle algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Karp's minimum mean cycle algorithm is a DP algorithm."
+  }
+ ],
+ "Kleene's algorithm": [
+  {
+   "first_why": "Kleene's algorithm is DP like Floyd–Warshall, but may be an alias of it.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Distinct named DP algorithm turning automata into regular expressions; not Floyd–Warshall itself."
+  }
+ ],
+ "Largest 1-Bordered Square": [
+  {
+   "first_why": "Standard DP problem, but a contest-style descriptive name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Named problem (LeetCode 1139) with a standard DP solution."
+  }
+ ],
+ "Largest Divisible Subset": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Largest divisible subset is a standard DP problem."
+  }
+ ],
+ "Lawler–Moore algorithm": [
+  {
+   "first_why": "Lawler–Moore is a DP scheduling algorithm, but obscure; verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Lawler–Moore 1969 DP for minimizing weighted late jobs in single-machine scheduling."
+  }
+ ],
+ "Linear–quadratic regulator": [
+  {
+   "first_why": "LQR is solved via DP/Riccati, but primarily control theory.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Finite-horizon LQR is a classic DP problem solved by Riccati recursion (Bertsekas)."
+  }
+ ],
+ "Longest Common Increasing Subsequence": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Longest common increasing subsequence is a named DP problem."
+  }
+ ],
+ "Longest Repeating and Non-Overlapping Substring": [
+  {
+   "first_why": "Known DP problem but descriptive, not a standard name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Classic named string DP problem."
+  }
+ ],
+ "Longest Subsequence with Adjacent Difference of 1": [
+  {
+   "first_why": "Descriptive variant of longest subsequence; not a standard name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Named GfG DP problem, distinct from LIS."
+  }
+ ],
+ "Longest path in a DAG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Longest path in a DAG is a standard DP problem."
+  }
+ ],
  "Longest path problem in a DAG": [
   {
    "first_why": "Longest path in a DAG is DP-solved but is a generic graph problem.",
@@ -114,6 +573,139 @@
    "why": "Named problem; longest path in a DAG is a textbook DP classic."
   }
  ],
+ "Max A's using Special Keyboard": [
+  {
+   "first_why": "Known puzzle with DP solution, but a one-off textbook exercise.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Classic named DP puzzle, also called 4 Keys Keyboard."
+  }
+ ],
+ "Max Height of Tree when any Node can be Root": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Rerooting tree technique, not a standard named DP problem."
+  }
+ ],
+ "Maximal rectangle": [
+  {
+   "first_why": "Maximal rectangle is a LeetCode problem; DP solution but contest-style.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Named maximal-rectangle problem with a standard DP solution over row heights."
+  }
+ ],
+ "Maximum Segments": [
+  {
+   "first_why": "Cut-the-rope maximum segments DP, generic name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Too generic a name to identify the cut-segments problem."
+  }
+ ],
+ "Maximum Sum Rectangle": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Maximum sum rectangle is a classic DP problem."
+  }
+ ],
+ "Maximum independent set on a tree": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Maximum independent set on trees is a standard tree DP problem."
+  }
+ ],
+ "McCaskill algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "McCaskill algorithm is a DP for RNA partition function."
+  }
+ ],
+ "Min cost to sort strings using Reversals": [
+  {
+   "first_why": "Descriptive GfG problem, not a standard named problem.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Named GfG problem with a standard DP solution."
+  }
+ ],
+ "Minimum Insertions to Make a Palindrome": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Minimum insertions for palindrome is a classic DP problem."
+  }
+ ],
+ "Minimum Number of Perfect Squares": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Minimum number of perfect squares is a standard DP problem."
+  }
+ ],
+ "Minimum Path Sum in a Triangle": [
+  {
+   "first_why": "Standard triangle path DP, but name generic.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Standard triangle minimum path sum DP (LeetCode Triangle)."
+  }
+ ],
+ "Minimum vertex cover on a tree": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Minimum vertex cover on trees is a standard tree DP problem."
+  }
+ ],
+ "Minimum-weight triangulation of a polygon": [
+  {
+   "of": "optimal polygon triangulation",
+   "outcome": "aliased to optimal polygon triangulation",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Same problem as minimum-weight polygon triangulation."
+  }
+ ],
  "Multiple subset sum": [
   {
    "of": "subset sum",
@@ -122,6 +714,262 @@
    "verdict": "alias",
    "when": "2026-12-18 01:27 UTC",
    "why": "Multiple subset sum is a variant of subset sum, solved with DP; the scope counts kinds once."
+  }
+ ],
+ "Nation Skill Up": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Obscure contest-style title, not a standard named problem."
+  }
+ ],
+ "Nth Row of Pascal's Triangle": [
+  {
+   "of": "Pascal's Triangle",
+   "outcome": "left: alias of \"Pascal's Triangle\", which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Computing Pascal's row is the same triangle DP."
+  }
+ ],
+ "One-dimensional k-means": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Optimal 1D k-means is solved by DP (Ckmeans.1d.dp)."
+  }
+ ],
+ "Optimal Strategy for a Game": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Optimal strategy for a game is a classic DP problem."
+  }
+ ],
+ "Painter's Partition Problem": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Painter's partition problem is a classic DP problem."
+  }
+ ],
+ "Painting Fence Problem": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Painting fence problem is a standard DP counting problem."
+  }
+ ],
+ "Palindromic Substrings": [
+  {
+   "first_why": "Counting palindromic substrings is DP but name is descriptive.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Standard named DP problem (LeetCode 647)."
+  }
+ ],
+ "Pascal's Triangle": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Pascal's triangle is a classic DP/binomial table."
+  }
+ ],
+ "Permutations with K Inversions": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Counting permutations with K inversions is a known DP problem."
+  }
+ ],
+ "Planning a company party": [
+  {
+   "of": "Maximum independent set on a tree",
+   "outcome": "left: alias of 'Maximum independent set on a tree', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "CLRS name for tree independent set DP problem."
+  }
+ ],
+ "Policy iteration": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Policy iteration is an MDP solution method, not a DP problem."
+  }
+ ],
+ "Polygon Triangulation Counting": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Counting polygon triangulations is a classic DP (Catalan) counting problem."
+  }
+ ],
+ "Secretary problem": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Secretary problem's optimal solution is a stopping rule, not a standard DP table."
+  }
+ ],
+ "Selinger algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Selinger algorithm is DP join ordering in System R."
+  }
+ ],
+ "Selinger join ordering": [
+  {
+   "of": "Selinger algorithm",
+   "outcome": "left: alias of 'Selinger algorithm', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Same System R DP join ordering algorithm."
+  }
+ ],
+ "Semi-global matching": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Semi-global matching is a known DP-based stereo algorithm."
+  }
+ ],
+ "Set Partition Counting": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Counting set partitions (Bell numbers) has a standard DP solution; name typeable."
+  }
+ ],
+ "Stagecoach problem": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Stagecoach problem is a classic textbook DP problem (Hillier–Lieberman)."
+  }
+ ],
+ "Stock Buy and Sell": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Stock buy and sell is a well-known DP problem."
+  }
+ ],
+ "Stone game": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Stone game is a known DP game problem."
+  }
+ ],
+ "Sum over Subsets": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Sum over subsets (SOS DP) is a named DP technique and problem."
+  }
+ ],
+ "Tile Stacking Problem": [
+  {
+   "first_why": "GfG tiling puzzle with DP solution; niche, not a widely standard named problem.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Named GfG counting problem with a standard DP solution."
+  }
+ ],
+ "Tribonacci Numbers": [
+  {
+   "first_why": "Tribonacci DP is a simple recurrence exercise; arguably a sequence, not a problem.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Named counting recurrence; standard DP exercise, listed by GeeksforGeeks."
+  }
+ ],
+ "Unique Binary Search Trees": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Unique BSTs count (Catalan) is a standard DP problem."
+  }
+ ],
+ "Unique Paths II": [
+  {
+   "of": "Unique paths",
+   "outcome": "left: alias of 'Unique paths', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Obstacle variant of unique paths grid problem."
+  }
+ ],
+ "Unique paths": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Unique paths is a standard grid-counting DP problem."
+  }
+ ],
+ "Value iteration": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Value iteration is a DP algorithm for MDPs."
   }
  ],
  "Wagner–Whitin algorithm": [
@@ -133,6 +981,18 @@
    "why": "Wagner–Whitin is a DP algorithm for dynamic lot-sizing."
   }
  ],
+ "Water Overflow": [
+  {
+   "first_why": "GfG puzzle (glass pyramid overflow); DP-like simulation, not a standard named problem.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Named glass-pyramid problem (LeetCode's Champagne Tower) with a standard DP solution."
+  }
+ ],
  "Waterman–Eggert algorithm": [
   {
    "outcome": "accepted",
@@ -140,6 +1000,27 @@
    "verdict": "accept",
    "when": "2026-12-22 05:23 UTC",
    "why": "Waterman–Eggert is a DP algorithm for suboptimal local alignments, extending Smith–Waterman."
+  }
+ ],
+ "Weighted Climbing Stairs": [
+  {
+   "first_why": "Variant of climbing stairs; obscure GfG name, not standard.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Named min-cost stair-climbing problem with a standard DP solution."
+  }
+ ],
+ "Wildcard Pattern Matching": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:03 UTC",
+   "why": "Wildcard pattern matching is a standard DP problem."
   }
  ],
  "Wrapping": [

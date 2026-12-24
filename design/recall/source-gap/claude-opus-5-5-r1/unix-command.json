@@ -1,0 +1,421 @@
+{
+ "cid": "unix-command",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Linux procps-ng, iproute2, net-tools, kmod and hardware-listing tools",
+   "why": "The plan harvests only coreutils, three util-linux directories and FreeBSD bin/usr.bin, so separately packaged Linux system suites are never listed.",
+   "answers": [
+    {
+     "name": "ip",
+     "aliases": []
+    },
+    {
+     "name": "ss",
+     "aliases": []
+    },
+    {
+     "name": "free",
+     "aliases": []
+    },
+    {
+     "name": "pmap",
+     "aliases": []
+    },
+    {
+     "name": "watch",
+     "aliases": []
+    },
+    {
+     "name": "modprobe",
+     "aliases": []
+    },
+    {
+     "name": "lsmod",
+     "aliases": []
+    },
+    {
+     "name": "insmod",
+     "aliases": []
+    },
+    {
+     "name": "lspci",
+     "aliases": []
+    },
+    {
+     "name": "lsusb",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/git/tldr",
+     "path": "pages/linux",
+     "why": "one page per Linux-only command"
+    },
+    {
+     "kind": "github",
+     "ref": "kmod-project/kmod",
+     "path": "man",
+     "why": "man pages for the module tools"
+    }
+   ]
+  },
+  {
+   "kind": "FreeBSD system administration tools (sbin, usr.sbin)",
+   "why": "Only freebsd-src bin and usr.bin are harvested, which skips the admin directories sbin and usr.sbin.",
+   "answers": [
+    {
+     "name": "sysctl",
+     "aliases": []
+    },
+    {
+     "name": "kldload",
+     "aliases": []
+    },
+    {
+     "name": "kldstat",
+     "aliases": []
+    },
+    {
+     "name": "gpart",
+     "aliases": []
+    },
+    {
+     "name": "newfs",
+     "aliases": []
+    },
+    {
+     "name": "camcontrol",
+     "aliases": []
+    },
+    {
+     "name": "jls",
+     "aliases": []
+    },
+    {
+     "name": "pfctl",
+     "aliases": []
+    },
+    {
+     "name": "ipfw",
+     "aliases": []
+    },
+    {
+     "name": "pciconf",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/freebsd",
+     "path": "sbin",
+     "why": "one directory per admin program"
+    },
+    {
+     "kind": "local",
+     "ref": "src/freebsd",
+     "path": "usr.sbin",
+     "why": "one directory per admin program"
+    }
+   ]
+  },
+  {
+   "kind": "systemd control utilities",
+   "why": "systemd ships in its own repository, which none of the sources covers, although its client tools are standard on most current Linux systems.",
+   "answers": [
+    {
+     "name": "systemctl",
+     "aliases": []
+    },
+    {
+     "name": "journalctl",
+     "aliases": []
+    },
+    {
+     "name": "hostnamectl",
+     "aliases": []
+    },
+    {
+     "name": "timedatectl",
+     "aliases": []
+    },
+    {
+     "name": "localectl",
+     "aliases": []
+    },
+    {
+     "name": "loginctl",
+     "aliases": []
+    },
+    {
+     "name": "busctl",
+     "aliases": []
+    },
+    {
+     "name": "networkctl",
+     "aliases": []
+    },
+    {
+     "name": "resolvectl",
+     "aliases": []
+    },
+    {
+     "name": "coredumpctl",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/systemd",
+     "path": "man",
+     "why": "one XML man page per tool"
+    }
+   ]
+  },
+  {
+   "kind": "macOS-specific commands",
+   "why": "Apple's userland additions are not in GNU, util-linux or FreeBSD sources.",
+   "answers": [
+    {
+     "name": "pbcopy",
+     "aliases": []
+    },
+    {
+     "name": "pbpaste",
+     "aliases": []
+    },
+    {
+     "name": "open",
+     "aliases": []
+    },
+    {
+     "name": "say",
+     "aliases": []
+    },
+    {
+     "name": "defaults",
+     "aliases": []
+    },
+    {
+     "name": "launchctl",
+     "aliases": []
+    },
+    {
+     "name": "diskutil",
+     "aliases": []
+    },
+    {
+     "name": "sw_vers",
+     "aliases": []
+    },
+    {
+     "name": "mdfind",
+     "aliases": []
+    },
+    {
+     "name": "caffeinate",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/git/tldr",
+     "path": "pages/osx",
+     "why": "one page per macOS command"
+    }
+   ]
+  },
+  {
+   "kind": "Solaris/illumos commands",
+   "why": "No SysV or Solaris-derived source is harvested, so the proc tools, SMF tools, zone tools and network tools are missed.",
+   "answers": [
+    {
+     "name": "prstat",
+     "aliases": []
+    },
+    {
+     "name": "ptree",
+     "aliases": []
+    },
+    {
+     "name": "pfiles",
+     "aliases": []
+    },
+    {
+     "name": "pargs",
+     "aliases": []
+    },
+    {
+     "name": "pstack",
+     "aliases": []
+    },
+    {
+     "name": "svcs",
+     "aliases": []
+    },
+    {
+     "name": "svcadm",
+     "aliases": []
+    },
+    {
+     "name": "zoneadm",
+     "aliases": []
+    },
+    {
+     "name": "dladm",
+     "aliases": []
+    },
+    {
+     "name": "psrinfo",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/illumos-gate",
+     "path": "usr/src/cmd",
+     "why": "one directory per command"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/git/tldr",
+     "path": "pages/sunos",
+     "why": "SunOS command pages"
+    }
+   ]
+  },
+  {
+   "kind": "Linux account and ext filesystem suites (shadow, e2fsprogs)",
+   "why": "The shadow-utils and e2fsprogs packages are separate from coreutils and util-linux, so their tools are never listed.",
+   "answers": [
+    {
+     "name": "useradd",
+     "aliases": []
+    },
+    {
+     "name": "usermod",
+     "aliases": []
+    },
+    {
+     "name": "userdel",
+     "aliases": []
+    },
+    {
+     "name": "groupadd",
+     "aliases": []
+    },
+    {
+     "name": "chage",
+     "aliases": []
+    },
+    {
+     "name": "gpasswd",
+     "aliases": []
+    },
+    {
+     "name": "e2fsck",
+     "aliases": []
+    },
+    {
+     "name": "tune2fs",
+     "aliases": []
+    },
+    {
+     "name": "resize2fs",
+     "aliases": []
+    },
+    {
+     "name": "chattr",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "shadow-maint/shadow",
+     "path": "src",
+     "why": "one source file per account tool"
+    },
+    {
+     "kind": "github",
+     "ref": "tytso/e2fsprogs",
+     "path": "misc",
+     "why": "sources for tune2fs, chattr and mke2fs"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/git/tldr",
+     "path": "pages/linux",
+     "why": "covers both suites"
+    }
+   ]
+  },
+  {
+   "kind": "POSIX optional utilities (SCCS, batch queue, UUCP)",
+   "why": "POSIX itself is not a harvested source, and modern GNU and FreeBSD trees dropped these historical utilities.",
+   "answers": [
+    {
+     "name": "uucp",
+     "aliases": []
+    },
+    {
+     "name": "uux",
+     "aliases": []
+    },
+    {
+     "name": "uustat",
+     "aliases": []
+    },
+    {
+     "name": "delta",
+     "aliases": []
+    },
+    {
+     "name": "prs",
+     "aliases": []
+    },
+    {
+     "name": "sact",
+     "aliases": []
+    },
+    {
+     "name": "unget",
+     "aliases": []
+    },
+    {
+     "name": "qsub",
+     "aliases": []
+    },
+    {
+     "name": "qstat",
+     "aliases": []
+    },
+    {
+     "name": "qdel",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/posix-utilities.txt",
+     "path": "",
+     "why": "the full POSIX utility list"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_POSIX_commands.json",
+     "path": "",
+     "why": "POSIX commands with their categories"
+    }
+   ]
+  }
+ ]
+}

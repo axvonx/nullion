@@ -1,0 +1,140 @@
+{
+ "since": "b9e33704c5b71d27fffd1f6cc496c1e5934eebd1",
+ "new": 229,
+ "flags": [
+  {
+   "name": "Hellwig JMh",
+   "v": "same",
+   "why": "Hellwig 2022 model's JMh space",
+   "of": "Hellwig 2022"
+  }
+ ],
+ "held for the owner (in play before the sweep)": [
+  {
+   "name": "Rec. 2020 (BT.2020)",
+   "v": "same",
+   "why": "Rec. 2020 with BT.2020 alias added",
+   "of": "Rec. 2020"
+  },
+  {
+   "name": "Rec. 709 (BT.709)",
+   "v": "same",
+   "why": "Rec. 709 with BT.709 alias added",
+   "of": "Rec. 709"
+  },
+  {
+   "name": "LMS color space",
+   "v": "same",
+   "why": "LMS with 'color space' suffix",
+   "of": "LMS"
+  },
+  {
+   "name": "Log3G10 encoding",
+   "v": "same",
+   "why": "Log3G10 with 'encoding' suffix",
+   "of": "Log3G10"
+  },
+  {
+   "name": "RED Log3G10",
+   "v": "same",
+   "why": "Log3G10 with vendor prefix",
+   "of": "Log3G10"
+  },
+  {
+   "name": "EBU Tech 3213-E",
+   "v": "same",
+   "why": "Same EBU Tech 3213-E primaries",
+   "of": "EBU 3213-E"
+  },
+  {
+   "name": "ECI RGB v2",
+   "v": "same",
+   "why": "Versioned form of ECI-RGB",
+   "of": "ECI-RGB"
+  },
+  {
+   "name": "Natural Color System",
+   "v": "same",
+   "why": "Expansion of NCS",
+   "of": "NCS"
+  },
+  {
+   "name": "Canon Cinema Gamut",
+   "v": "same",
+   "why": "Cinema Gamut with vendor prefix",
+   "of": "Cinema Gamut"
+  },
+  {
+   "name": "Rec. ITU-R BT.2100",
+   "v": "same",
+   "why": "Full designation of Rec. 2100",
+   "of": "Rec. 2100"
+  },
+  {
+   "name": "CAM16",
+   "v": "same",
+   "why": "Short form of CIECAM16",
+   "of": "CIECAM16"
+  },
+  {
+   "name": "IPT Ragoo 2021",
+   "v": "same",
+   "why": "Same Ragoo 2021 IPT-style space",
+   "of": "Ragoo 2021"
+  },
+  {
+   "name": "CIE 1931 color space",
+   "v": "same",
+   "why": "CIE 1931 color space is CIE XYZ",
+   "of": "CIE XYZ"
+  },
+  {
+   "name": "CIE 1964 color space",
+   "v": "same",
+   "why": "CIE 1964 color space is CIE UVW",
+   "of": "CIE UVW"
+  },
+  {
+   "name": "CIE 1964 UVW",
+   "v": "same",
+   "why": "CIE UVW with year added",
+   "of": "CIE UVW"
+  },
+  {
+   "name": "NTSC 1987",
+   "v": "same",
+   "why": "NTSC 1987 primaries are SMPTE-C",
+   "of": "SMPTE-C"
+  },
+  {
+   "name": "PAL/SECAM",
+   "v": "same",
+   "why": "PAL/SECAM primaries are BT.470 625",
+   "of": "BT.470 625"
+  },
+  {
+   "name": "Practical Color Coordinate System",
+   "v": "same",
+   "why": "Expansion of PCCS",
+   "of": "PCCS"
+  },
+  {
+   "name": "ColorADD",
+   "v": "out",
+   "why": "Colorblind color-identification code, not a color space"
+  },
+  {
+   "name": "TSL color space",
+   "v": "same",
+   "why": "Same space; the 'color space' suffix is just a longer form.",
+   "of": "TSL"
+  },
+  {
+   "name": "UCS",
+   "v": "same",
+   "why": "UCS is the short form of the CIE 1960 UCS.",
+   "of": "CIE UCS"
+  }
+ ],
+ "applied": true
+}

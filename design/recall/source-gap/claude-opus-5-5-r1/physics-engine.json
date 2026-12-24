@@ -1,0 +1,487 @@
+{
+ "cid": "physics-engine",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "JavaScript and web engines on npm",
+   "why": "Linux distro repositories and Hackage almost never package npm-only browser libraries, and the Wikipedia category lists few of them.",
+   "answers": [
+    {
+     "name": "Matter.js",
+     "aliases": [
+      "matter-js",
+      "matterjs"
+     ]
+    },
+    {
+     "name": "Cannon.js",
+     "aliases": [
+      "cannon",
+      "cannonjs"
+     ]
+    },
+    {
+     "name": "cannon-es",
+     "aliases": [
+      "cannon es"
+     ]
+    },
+    {
+     "name": "Planck.js",
+     "aliases": [
+      "planck"
+     ]
+    },
+    {
+     "name": "p2.js",
+     "aliases": [
+      "p2"
+     ]
+    },
+    {
+     "name": "Ammo.js",
+     "aliases": [
+      "ammo"
+     ]
+    },
+    {
+     "name": "Oimo.js",
+     "aliases": [
+      "oimo",
+      "OimoPhysics"
+     ]
+    },
+    {
+     "name": "verlet-js",
+     "aliases": [
+      "verlet.js"
+     ]
+    },
+    {
+     "name": "Box2DWeb",
+     "aliases": [
+      "box2dweb"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/awesome-javascript",
+     "path": "",
+     "why": "Curated JS list with a game and physics section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/physics-engine",
+     "path": "",
+     "why": "Topic page enumerating physics engine repos, mostly JS"
+    }
+   ]
+  },
+  {
+   "kind": "Proprietary and historic commercial middleware",
+   "why": "Closed-source licensed SDKs are absent from package repositories and the Godot tree, and many defunct vendors have no Wikipedia category entry.",
+   "answers": [
+    {
+     "name": "NovodeX",
+     "aliases": [
+      "NovodeX SDK"
+     ]
+    },
+    {
+     "name": "Meqon",
+     "aliases": [
+      "Meqon Game Dynamics SDK"
+     ]
+    },
+    {
+     "name": "Ipion",
+     "aliases": [
+      "Ipion Virtual Physics",
+      "IVP"
+     ]
+    },
+    {
+     "name": "Karma",
+     "aliases": [
+      "MathEngine Karma"
+     ]
+    },
+    {
+     "name": "Digital Molecular Matter",
+     "aliases": [
+      "DMM"
+     ]
+    },
+    {
+     "name": "Tokamak",
+     "aliases": [
+      "Tokamak Game Physics SDK"
+     ]
+    },
+    {
+     "name": "True Axis",
+     "aliases": [
+      "True Axis Physics SDK"
+     ]
+    },
+    {
+     "name": "Vortex",
+     "aliases": [
+      "CM Labs Vortex",
+      "Vortex Studio"
+     ]
+    },
+    {
+     "name": "AGX Dynamics",
+     "aliases": [
+      "AGX"
+     ]
+    },
+    {
+     "name": "Rubikon",
+     "aliases": [
+      "Source 2 physics"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Physics_engine",
+     "path": "",
+     "why": "Article lists commercial and historic engines"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game development software",
+     "path": "",
+     "why": "Covers middleware vendors not tagged as physics engines"
+    }
+   ]
+  },
+  {
+   "kind": "Java and JVM engines",
+   "why": "Maven-distributed JVM libraries are rarely packaged by distros, and the openjdk tree contains no physics code.",
+   "answers": [
+    {
+     "name": "JBox2D",
+     "aliases": [
+      "jbox2d"
+     ]
+    },
+    {
+     "name": "JBullet",
+     "aliases": [
+      "jbullet"
+     ]
+    },
+    {
+     "name": "dyn4j",
+     "aliases": [
+      "Dyn4j"
+     ]
+    },
+    {
+     "name": "ode4j",
+     "aliases": [
+      "ODE4J"
+     ]
+    },
+    {
+     "name": "Phys2D",
+     "aliases": [
+      "phys2d"
+     ]
+    },
+    {
+     "name": "Libbulletjme",
+     "aliases": [
+      "libbulletjme"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "akullpp/awesome-java",
+     "path": "README.md",
+     "why": "Curated JVM library list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/physics-engine?l=java",
+     "path": "",
+     "why": "Java physics engine repos"
+    }
+   ]
+  },
+  {
+   "kind": ".NET, XNA and C# engines",
+   "why": "NuGet and XNA-era C# libraries are not in distro or Hackage categories.",
+   "answers": [
+    {
+     "name": "BEPUphysics",
+     "aliases": [
+      "BEPU",
+      "bepuphysics2"
+     ]
+    },
+    {
+     "name": "Jitter Physics",
+     "aliases": [
+      "Jitter",
+      "Jitter2"
+     ]
+    },
+    {
+     "name": "Farseer Physics Engine",
+     "aliases": [
+      "Farseer"
+     ]
+    },
+    {
+     "name": "Velcro Physics",
+     "aliases": [
+      "Velcro"
+     ]
+    },
+    {
+     "name": "Aether.Physics2D",
+     "aliases": [
+      "Aether Physics2D"
+     ]
+    },
+    {
+     "name": "JigLibX",
+     "aliases": [
+      "JigLib"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "quozd/awesome-dotnet",
+     "path": "README.md",
+     "why": "Curated .NET list with a game section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/physics-engine?l=c%23",
+     "path": "",
+     "why": "C# physics engine repos"
+    }
+   ]
+  },
+  {
+   "kind": "Flash, ActionScript and Haxe era engines",
+   "why": "Engines from the dead Flash platform (2006 to 2012) were never packaged and now survive mostly on archived pages.",
+   "answers": [
+    {
+     "name": "Box2DFlash",
+     "aliases": [
+      "Box2DAS3"
+     ]
+    },
+    {
+     "name": "APE",
+     "aliases": [
+      "ActionScript Physics Engine"
+     ]
+    },
+    {
+     "name": "Nape",
+     "aliases": [
+      "Nape Physics"
+     ]
+    },
+    {
+     "name": "Motor2",
+     "aliases": [
+      "motor2"
+     ]
+    },
+    {
+     "name": "Fisix",
+     "aliases": [
+      "Fisix Engine"
+     ]
+    },
+    {
+     "name": "WOW-Engine",
+     "aliases": [
+      "WOW Engine"
+     ]
+    },
+    {
+     "name": "JigLibFlash",
+     "aliases": [
+      "JigLib Flash"
+     ]
+    },
+    {
+     "name": "Physaxe",
+     "aliases": [
+      "physaxe"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Box2D",
+     "path": "",
+     "why": "Lists Flash ports and derived engines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/actionscript3?q=physics",
+     "path": "",
+     "why": "AS3 physics engine repos"
+    }
+   ]
+  },
+  {
+   "kind": "Robotics, differentiable and ML simulators (recent)",
+   "why": "These appeared recently and ship as pip or GitHub research code that distro science categories and the Wikipedia category lag on.",
+   "answers": [
+    {
+     "name": "Brax",
+     "aliases": [
+      "google brax"
+     ]
+    },
+    {
+     "name": "Genesis",
+     "aliases": [
+      "Genesis-Embodied-AI"
+     ]
+    },
+    {
+     "name": "RaiSim",
+     "aliases": [
+      "raisimLib"
+     ]
+    },
+    {
+     "name": "Tiny Differentiable Simulator",
+     "aliases": [
+      "TDS",
+      "tiny-differentiable-simulator"
+     ]
+    },
+    {
+     "name": "Nimble Physics",
+     "aliases": [
+      "nimblephysics"
+     ]
+    },
+    {
+     "name": "Newton",
+     "aliases": [
+      "NVIDIA Newton",
+      "newton-physics"
+     ]
+    },
+    {
+     "name": "MuJoCo Warp",
+     "aliases": [
+      "MJWarp"
+     ]
+    },
+    {
+     "name": "Simbody",
+     "aliases": [
+      "simbody"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "jslee02/awesome-robotics-libraries",
+     "path": "README.md",
+     "why": "Has a dynamics and physics engine section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/differentiable-physics",
+     "path": "",
+     "why": "Differentiable simulator repos"
+    }
+   ]
+  },
+  {
+   "kind": "Particle, fluid, cloth and destruction engines",
+   "why": "Vendor GPU SDKs and research fluid solvers sit outside rigid-body categories and distro packaging.",
+   "answers": [
+    {
+     "name": "NVIDIA Flex",
+     "aliases": [
+      "FleX"
+     ]
+    },
+    {
+     "name": "LiquidFun",
+     "aliases": [
+      "liquidfun"
+     ]
+    },
+    {
+     "name": "Obi",
+     "aliases": [
+      "Obi Fluid",
+      "Obi Cloth"
+     ]
+    },
+    {
+     "name": "NVIDIA Flow",
+     "aliases": [
+      "Flow"
+     ]
+    },
+    {
+     "name": "NVIDIA Blast",
+     "aliases": [
+      "Blast"
+     ]
+    },
+    {
+     "name": "NVIDIA APEX",
+     "aliases": [
+      "APEX"
+     ]
+    },
+    {
+     "name": "SPlisHSPlasH",
+     "aliases": [
+      "splishsplash"
+     ]
+    },
+    {
+     "name": "Mantaflow",
+     "aliases": [
+      "mantaflow"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/fluid-simulation",
+     "path": "",
+     "why": "Fluid solver repos"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/PhysX",
+     "path": "",
+     "why": "Names the NVIDIA GameWorks physics SDKs"
+    }
+   ]
+  }
+ ]
+}

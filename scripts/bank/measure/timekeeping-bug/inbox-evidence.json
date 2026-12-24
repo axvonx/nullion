@@ -7,12 +7,64 @@
    "when": "2026-12-21"
   }
  ],
+ "1989 32,768-day hospital bug": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called September 19 1989 bug, Shared Medical Systems date overflow",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "2004 Los Angeles air traffic control outage": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called LAX VCSU shutdown, Southern California ATC radio failure",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called LAX 49.7-day bug, VCSU 49.7-day bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "2012 leap second": [
   {
    "source": "https://en.wikipedia.org/wiki/Time_formatting_and_storage_bugs",
    "text": "leap second",
    "via": "authority-finds.py (timekeeping-bug.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Leap_second",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called New Year 2017 leap second",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called futex leap second CPU spike, hrtimer leap second bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Amadeus leap second outage",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Reddit leap second",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "2015 leap second": [
@@ -23,12 +75,42 @@
    "when": "2026-12-06"
   }
  ],
+ "2016 GPS 13-microsecond anomaly": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called January 2016 GPS timing glitch, SVN 23 timing error",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called GPS 13.7 microsecond bug, SVN 23 timing error",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "2024 leap day bug": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Feb 29 2024 payment outage, New Zealand fuel pump leap day",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "9/9/99 problem": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "AMD EPYC Rome 1044-day bug": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called AMD Rome core hang bug, EPYC 7002 1044-day hang",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Airbus A350 149-hour bug": [
@@ -39,12 +121,162 @@
    "when": "2026-12-21"
   }
  ],
+ "Android 4.2 missing December bug": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Android December bug, Jelly Bean December bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Android December bug, Jelly Bean December bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Azure leap day outage": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Boeing 787 51-day bug": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 787 51-day reboot, Dreamliner 51-day bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh, claude-opus-5-6-r1; also called 787 51-day reboot, 787 51-day reboot bug, Dreamliner 51-day bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Crucial M4 5184-hour bug": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called 5184 hour bug, Crucial M4 5184 hour bug, Crucial m4 BSOD bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-fresh, claude-opus-5-6-r1; also called 5184 hour bug, Crucial M4 5184 hour bug, Crucial M4 5200-hour bug, Crucial M4 BSOD bug, Crucial m4 BSOD bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DATE75": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Time_formatting_and_storage_bugs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called DECsystem-10 12-bit date bug, TOPS-10 DATE75 bug, TOPS-10 date overflow, Year 1975 problem",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DATE75 bug": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-6-fresh; also called DATE-75, DATE75, DECsystem-10 1975 date bug, TOPS-10 1975 bug, TOPS-10 date overflow",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Deep Impact time overflow": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called 2013 Deep Impact loss, Deep Impact 2013 clock bug, Deep Impact spacecraft clock bug, Deep Impact time tag rollover",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Deep Impact clock bug, Deep Impact probe loss",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Domain/OS 1997 clock rollover": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Apollo Domain date bug, November 2 1997 Apollo bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Domain/OS 1997 date bug": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Apollo Domain clock overflow, Year 1997 problem",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Apollo Domain clock overflow, Year 1997 problem",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "EA Sports WRC leap day bug": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called WRC leap year crash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh, claude-opus-5-6-r1; also called WRC 2024 leap year crash, WRC leap year crash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "GPS week number rollover": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called Garmin 2019 bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called iPhone 5 November 2019 bug, iPhone 5 iOS 10.3.4 bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "GPS week rollover (2038)": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-6-fresh; also called GPS week rollover 2038, November 2038 GPS rollover, third GPS week rollover",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Gran Turismo 7 leap day bug": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GT7 leap year bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GT7 leap year bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "HFS 2040 problem": [
@@ -63,12 +295,50 @@
    "when": "2026-12-06"
   }
  ],
+ "HPE SSD 32,768-hour bug": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called 32768 hour SSD bug, HPE SAS SSD 32768 hour failure, HPE SSD firmware bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "HPE SSD 40,000-hour bug": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called HPE 40000 hour SSD failure",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Heisei problem": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called 1989 era change",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Honda clock 2022 bug": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Acura clock bug, Honda 2002 clock bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Honda clock bug": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Acura clock bug, Honda 2022 clock bug, Honda Y2K22 bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "ISO week-year bug": [
@@ -85,6 +355,58 @@
    "text": "Computer bug",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called 2019 era change, Heisei 31 problem, Reiwa problem",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Linux 208-day bug": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 208.5-day uptime bug, sched_clock overflow",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Motorola Oncore leap second bug": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 2003 Motorola GPS bug, Oncore 256-week bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 2003 Motorola GPS bug, Oncore 256-week bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "New Zealand fuel pump leap day bug": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 2024 NZ petrol pump outage, Invenco leap year glitch",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "OpenVMS 10,000-day bug": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called May 19 1997 VMS bug, VMS delta time bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Patriot missile failure": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called Dhahran Patriot bug, Patriot clock drift",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "PlayStation 3 leap year bug": [
@@ -101,6 +423,132 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Reiwa era change problem": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Japan's Y2K, Japanese era bug, Reiwa bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "S1G bug": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Unix billennium bug, billion seconds bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Showa 100 problem": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Shōwa 100 bug, Year 2025 problem",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SpamAssassin 2010 bug": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called FH_DATE_PAST_20XX, SpamAssassin Y2K10 bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Splunk 2020 timestamp bug": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Splunk Y2K20 bug, Splunk datetime.xml bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Theatrhythm Final Bar Line leap day bug": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Theatrhythm leap year bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Theatrhythm leap year bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Tiwai Point smelter leap year bug": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 1996 aluminium smelter leap year bug, Comalco smelter bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "TomTom leap year bug": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called TomTom 2012 GPS bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh, claude-opus-5-6-r1; also called TomTom 2012 GPS bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Unix billennium": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called 2001 billennium bug, Unix time 1 billion seconds",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-5-r1; also called 2001 billennium bug, S1G, Unix time 1 billion seconds, billennium, time_t 1 billion",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Unix billennium bug": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called S1G, September 2001 time_t rollover, billionth second bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called S1G, September 2001 time_t rollover, billionth second bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "WWE 2K20 New Year bug": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called WWE 2K20 2020 crash, WWE 2K20 Y2K20 bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Windows 95 49.7-day bug": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called GetTickCount rollover, Windows 98 49.7 day hang",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-5-r1; also called GetTickCount overflow, GetTickCount rollover, Windows 98 49.7 day hang, Windows 98 49.7-day crash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Year 0 problem": [
@@ -165,12 +613,52 @@
    "when": "2026-12-07"
   }
  ],
+ "Year 2020 problem": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called 2020 parking meter bug, Y2020 bug, Y2K20, date windowing 2020 bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Year 2028 problem": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Y2028, Y2K28",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Year 2038 problem": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Year 2040 problem": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-fresh, claude-opus-5-6-r1; also called HFS date overflow, Mac HFS 2040 problem, Y2040, classic Mac OS 2040 bug, classic Mac OS 2040 rollover",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Year 2042 problem": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Time_formatting_and_storage_bugs",
+   "text": "Year 2042 problem",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Year 2079 problem": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-fresh, claude-opus-5-6-r1; also called SQL Server 2079 problem, Y2079, smalldatetime 2079, smalldatetime overflow",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Year 2100 problem": [
@@ -187,12 +675,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Year 2108 problem": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Time_formatting_and_storage_bugs",
+   "text": "Year 2108 problem",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Year 2262 problem": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Year 292,277,026,596 problem": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-5-r1; also called 64-bit time_t overflow, Y292B",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Years 32,768 and 65,536 problems": [
@@ -211,12 +715,78 @@
    "when": "2026-12-07"
   }
  ],
+ "gpsd 2021 rollover bug": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called gpsd 1024-week bug, gpsd October 2021 bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called gpsd 1024-week bug, gpsd bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "iOS 11 December 2 crash bug": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called December 2 2017 iPhone bug, iOS 11.1.2 date bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "iOS 6 Do Not Disturb New Year bug": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Do Not Disturb 2013 bug, iPhone Do Not Disturb bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "iOS 6 Do Not Disturb bug": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called 2013 Do Not Disturb bug, iPhone Do Not Disturb New Year bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "iOS New Year's alarm bug": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called iPhone 2011 alarm bug, iPhone New Year alarm glitch",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called 2011 iPhone alarm bug, iOS 4 alarm bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "jiffies wraparound": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called 497-day uptime bug, jiffies rollover",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "leap year bug": [
+  {
+   "source": "model memory",
+   "under": "a simulated player's guess, called a bank gap: Mishandled leap years are in scope (Zune, Excel 1900), but the generic family name was not accepted as an alias.",
+   "via": "gap-finds.py vet",
+   "when": "2026-12-22"
   }
  ]
 }

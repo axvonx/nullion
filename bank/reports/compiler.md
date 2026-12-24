@@ -273,3 +273,27 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/compiler.md: 2.
 - Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 19:04 UTC (Sonnet; its 1 unsure to Opus, which answered 1; precision check 0/1; flagged (stayed in the Inbox): IAR (Bare 'IAR' is the company name (IAR Systems, a disambiguation page), not the compiler's program name; the compiler is 'IAR C/C++ Compiler' / Embedded Workbench. Company name is not a compiler, and as an abbreviation it is ambiguous. Tier 'race' would otherwise be plausible.))
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (1): arm-none-eabi-gcc -> GCC.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/compiler.md: 0.
+- Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 03:38 UTC (Sonnet; its 66 unsure to Opus, which answered 56; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (121): 9cc, ACO, Apache TVM, Boriel ZX Basic, Brython, Buble, CCS C, CMOC, Cheerp, Circom, CodeVisionAVR, Cosmic C, Dynamic C, FXC, Fable, Fe, Fennel, FunC, Futhark, GBDK, GHCJS, Gleam, Glow, Grain, HI-TECH C, Halide, Huff, IREE, ISPC, Jakt, Keil C51, KickC, LIGO, Lobster, MPLAB XC8, Melange, Millfork, MoonBit, MoonScript, OTCC, Odin, Oscar64, Prog8, Pyccel, Roc, ScaffCC, Scala.js, Slang, Smaller C, Solang, SubC, Sucrase, Svelte, Tint, TinyGo, Traceur, Transcrypt, TypeScriptToLua, V, Vale, Walt, ZoKrates, armcc, batariBASIC, c3c, cgc, cl2000, glslang, glslc, harec, hipcc, Kefir, lacc, llvm-mos, mikroC, naga, quilc, shecc, slimcc, TACO, zksolc, Brainfuck2Wasm, Bytecoder, C4wa, CheerpJ, Ciao Prolog, Co, Cobaul, Eclair, Faust, Forest, Guile Hoot, JWebAssembly, Javy, KCL, Kou, Lys, NativeAOT-LLVM, Nelua, Porffor, RPython, SwiftWasm, TeaVM, ThetaLang, TurboScript, Virgil, WAForth, Wa, Wase, wasm2lua, WebAssemblyCompiler.jl, Wisp, Wonkey, bfwasm, cry-wasm, eclair-lang, eel-wasm, Hermes, jz, NLVM, XCC.
+- Folded into an existing answer as an alias (1): Kotlin/Wasm -> kotlinc.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/compiler.md: 29.
+- Left for you in the Inbox: 16 (14 unsure, 0 proposed aliases, 2 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-24 17:40 UTC (Sonnet; its 9 unsure to Opus, which answered 9; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (34): Aiken, Austspeed, Cairo, Civet, Clash, DICE, FLOW-MATIC, FORTRAN G, FORTRAN H, GHDL, Google Web Toolkit, HiSoft C, Imba, J2CL, LPython, LegUp, LiveScript, MATH-MATIC, Mad Pascal, Mark Williams C, Mix Power C, NELIAC, PL/C, Pacific C, Petspeed, SmartPy, Verilator, Vitis HLS, WATFOR, Whetstone Algol, bsc, c4, firtool, sv2v.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/compiler.md: 0.
+- Left for you in the Inbox: 16 (14 unsure, 0 proposed aliases, 2 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

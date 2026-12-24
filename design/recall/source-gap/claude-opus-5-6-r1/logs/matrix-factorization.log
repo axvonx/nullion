@@ -1,0 +1,21 @@
+--- opus call, 33s, exit 0, prompt 9774 chars, stdout 10838 chars
+on"]}
+], "sources": [
+{"kind": "wiki", "ref": "Category:Lie groups", "path": "", "why": "holds the group decomposition articles"},
+{"kind": "url", "ref": "https://arxiv.org/abs/2104.08699", "path": "", "why": "Edelman and Jeong, Fifty Three Matrix Factorizations"},
+{"kind": "github", "ref": "XanaduAI/thewalrus", "path": "thewalrus/decompositions.py", "why": "implements Williamson and Bloch-Messiah decompositions"}
+]},
+{"kind": "Canonical forms over rings and polynomial matrices", "why": "Computer algebra and control theory name these as normal forms, so searches for decomposition or factorization miss them.", "answers": [
+{"name": "Smith normal form", "aliases": ["Smith decomposition", "SNF"]},
+{"name": "Hermite normal form", "aliases": ["Hermite decomposition", "HNF"]},
+{"name": "Frobenius normal form", "aliases": ["rational canonical form", "Frobenius decomposition"]},
+{"name": "Smith–McMillan form", "aliases": ["Smith-McMillan form", "McMillan form"]},
+{"name": "Howell normal form", "aliases": ["Howell form"]},
+{"name": "Popov normal form", "aliases": ["Popov form"]},
+{"name": "Weierstrass canonical form", "aliases": ["Weierstrass form", "Kronecker canonical form"]}
+], "sources": [
+{"kind": "wiki", "ref": "Category:Matrix normal forms", "path": "", "why": "groups the matrix normal form articles"},
+{"kind": "url", "ref": "https://doc.sagemath.org/html/en/reference/matrices/sage/matrix/matrix2.html", "path": "", "why": "documents normal form and decomposition methods"}
+]}
+]}
+stderr: usage: 6939 in, 4827 out

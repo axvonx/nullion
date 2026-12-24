@@ -662,5 +662,569 @@
    "console bridge",
    "logging"
   ]
+ ],
+ "LibLog": [
+  [
+   "liblog",
+   "logging"
+  ]
+ ],
+ "Logary": [
+  [
+   "logary",
+   null
+  ]
+ ],
+ "binlog": [
+  [
+   "binlog",
+   "logger"
+  ]
+ ],
+ "alterable_logger": [],
+ "charmbracelet/log": [
+  [
+   "charmbracelet/log",
+   null
+  ]
+ ],
+ "SwiftyBeaver": [
+  [
+   "swiftybeaver",
+   null
+  ]
+ ],
+ "bole": [
+  [
+   "bole",
+   "logger"
+  ]
+ ],
+ "Timber": [
+  [
+   "timber",
+   "android"
+  ],
+  [
+   "timber",
+   "logging"
+  ]
+ ],
+ "System.Logger": [
+  [
+   "system.logger",
+   null
+  ],
+  [
+   "system.logger",
+   "java"
+  ]
+ ],
+ "Kermit": [
+  [
+   "kermit",
+   "logging"
+  ],
+  [
+   "kermit",
+   "kotlin"
+  ]
+ ],
+ "Nim logging": [
+  [
+   "nim logging",
+   null
+  ],
+  [
+   "logging",
+   "nim"
+  ]
+ ],
+ "log4cats": [
+  [
+   "log4cats",
+   null
+  ]
+ ],
+ "kotlin-logging": [
+  [
+   "kotlin-logging",
+   null
+  ],
+  [
+   "kotlin logging",
+   null
+  ]
+ ],
+ "swift-log": [
+  [
+   "swift-log",
+   null
+  ],
+  [
+   "swift-log",
+   "logging"
+  ]
+ ],
+ "win_dbg_logger": [
+  [
+   "win_dbg_logger",
+   null
+  ]
+ ],
+ "structured-logger": [
+  [
+   "structured-logger",
+   "log"
+  ]
+ ],
+ "micrologger": [
+  [
+   "micrologger",
+   null
+  ]
+ ],
+ "simplelog": [
+  [
+   "simplelog",
+   "rust"
+  ],
+  [
+   "simplelog",
+   "logging"
+  ]
+ ],
+ "Elixir Logger": [
+  [
+   "elixir logger",
+   null
+  ]
+ ],
+ "log.c": [
+  [
+   "log.c",
+   "logging"
+  ]
+ ],
+ "db_logger": [
+  [
+   "db_logger",
+   null
+  ]
+ ],
+ "reckless": [
+  [
+   "reckless",
+   "logging"
+  ]
+ ],
+ "hslogger": [
+  [
+   "hslogger",
+   null
+  ]
+ ],
+ "log-to-defmt": [
+  [
+   "log-to-defmt",
+   null
+  ]
+ ],
+ "context-logger": [
+  [
+   "context-logger",
+   null
+  ]
+ ],
+ "fast-logger": [
+  [
+   "fast-logger",
+   "haskell"
+  ]
+ ],
+ "logxi": [
+  [
+   "logxi",
+   null
+  ]
+ ],
+ "glg": [
+  [
+   "glg",
+   "logging"
+  ]
+ ],
+ "Loggifier": [
+  [
+   "loggifier",
+   null
+  ]
+ ],
+ "log4php": [
+  [
+   "log4php",
+   null
+  ]
+ ],
+ "OCaml Logs": [
+  [
+   "logs",
+   "ocaml"
+  ],
+  [
+   "ocaml logs",
+   null
+  ]
+ ],
+ "Pantheios": [
+  [
+   "pantheios",
+   null
+  ]
+ ],
+ "JBoss Logging": [
+  [
+   "jboss logging",
+   null
+  ],
+  [
+   "jboss-logging",
+   null
+  ]
+ ],
+ "log15": [
+  [
+   "log15",
+   null
+  ]
+ ],
+ "zkits-logger": [
+  [
+   "zkits-logger",
+   null
+  ]
+ ],
+ "MinLog": [
+  [
+   "minlog",
+   "java"
+  ]
+ ],
+ "go-log": [
+  [
+   "go-log",
+   "logging"
+  ]
+ ],
+ "Timbre": [
+  [
+   "timbre",
+   "clojure"
+  ]
+ ],
+ "CocoaLumberjack": [
+  [
+   "cocoalumberjack",
+   null
+  ],
+  [
+   "ddlog",
+   null
+  ]
+ ],
+ "Perf4J": [
+  [
+   "perf4j",
+   null
+  ]
+ ],
+ "Logfire": [
+  [
+   "logfire",
+   null
+  ],
+  [
+   "pydantic logfire",
+   null
+  ]
+ ],
+ "defmt": [
+  [
+   "defmt",
+   null
+  ]
+ ],
+ "simple_logger": [],
+ "apex/log": [
+  [
+   "apex/log",
+   null
+  ]
+ ],
+ "slog-stdlog": [
+  [
+   "slog-stdlog",
+   null
+  ]
+ ],
+ "ZLogger": [
+  [
+   "zlogger",
+   "logging"
+  ]
+ ],
+ "morgan": [
+  [
+   "morgan",
+   "express"
+  ],
+  [
+   "morgan",
+   "middleware"
+  ]
+ ],
+ "Logging Application Block": [
+  [
+   "logging application block",
+   null
+  ]
+ ],
+ "std-logger": [
+  [
+   "std-logger",
+   null
+  ]
+ ],
+ "pretty_env_logger": [
+  [
+   "pretty_env_logger",
+   null
+  ]
+ ],
+ "EasyLogger": [
+  [
+   "easylogger",
+   null
+  ]
+ ],
+ "Signale": [
+  [
+   "signale",
+   "logger"
+  ]
+ ],
+ "Abseil Logging": [
+  [
+   "abseil logging",
+   null
+  ],
+  [
+   "absl logging",
+   null
+  ],
+  [
+   "absl::log",
+   null
+  ]
+ ],
+ "KLogger": [
+  [
+   "klogger",
+   "kotlin"
+  ]
+ ],
+ "stderrlog": [
+  [
+   "stderrlog",
+   null
+  ]
+ ],
+ "ftail": [
+  [
+   "ftail",
+   "laravel"
+  ]
+ ],
+ "roarr": [
+  [
+   "roarr",
+   "logger"
+  ]
+ ],
+ "fmtlog": [
+  [
+   "fmtlog",
+   null
+  ]
+ ],
+ "co-log": [
+  [
+   "co-log",
+   "haskell"
+  ]
+ ],
+ "XCGLogger": [
+  [
+   "xcglogger",
+   null
+  ]
+ ],
+ "Logforth": [
+  [
+   "logforth",
+   null
+  ]
+ ],
+ "python-json-logger": [
+  [
+   "python-json-logger",
+   null
+  ],
+  [
+   "pythonjsonlogger",
+   null
+  ]
+ ],
+ "clang_log": [],
+ "Log4s": [
+  [
+   "log4s",
+   null
+  ]
+ ],
+ "npmlog": [
+  [
+   "npmlog",
+   null
+  ]
+ ],
+ "call_logger": [],
+ "tint": [
+  [
+   "tint",
+   "slog"
+  ]
+ ],
+ "ELMAH": [
+  [
+   "elmah",
+   null
+  ],
+  [
+   "error logging modules and handlers",
+   null
+  ]
+ ],
+ "picologging": [
+  [
+   "picologging",
+   null
+  ]
+ ],
+ "js-logger": [
+  [
+   "js-logger",
+   null
+  ]
+ ],
+ "systemd-journal-logger": [
+  [
+   "systemd-journal-logger",
+   null
+  ]
+ ],
+ "caarlos0/log": [
+  [
+   "caarlos0/log",
+   null
+  ]
+ ],
+ "spdlog-rs": [
+  [
+   "spdlog-rs",
+   null
+  ]
+ ],
+ "Common.Logging": [
+  [
+   "common.logging",
+   null
+  ],
+  [
+   "common logging",
+   "net"
+  ]
+ ],
+ "Katip": [
+  [
+   "katip",
+   "haskell"
+  ],
+  [
+   "katip",
+   "logging"
+  ]
+ ],
+ "tools.logging": [
+  [
+   "clojure.tools.logging",
+   null
+  ],
+  [
+   "tools.logging",
+   null
+  ]
+ ],
+ "Lograge": [
+  [
+   "lograge",
+   null
+  ]
+ ],
+ "Yell": [
+  [
+   "yell",
+   "ruby"
+  ]
+ ],
+ "Android Log": [
+  [
+   "android.util.log",
+   null
+  ],
+  [
+   "android log",
+   "logcat"
+  ]
+ ],
+ "phuslu/log": [
+  [
+   "phuslu/log",
+   null
+  ]
+ ],
+ "onelog": [
+  [
+   "onelog",
+   "logging"
+  ]
+ ],
+ "Willow": [
+  [
+   "willow",
+   "swift"
+  ]
+ ],
+ "NSLogger": [
+  [
+   "nslogger",
+   null
+  ]
+ ],
+ "go-logging": [
+  [
+   "go-logging",
+   null
+  ]
  ]
 }

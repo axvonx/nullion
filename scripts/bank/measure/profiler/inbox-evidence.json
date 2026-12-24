@@ -7,6 +7,14 @@
    "when": "2026-12-07"
   }
  ],
+ "ANTS Performance Profiler": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ANTS, ANTS Profiler, Redgate ANTS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "AQtime Pro": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_performance_analysis_tools",
@@ -15,12 +23,64 @@
    "when": "2026-12-07"
   }
  ],
+ "ATOM": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Analysis Tools with OM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Adobe Scout": [
   {
    "source": "https://en.wikipedia.org/wiki/Adobe_Scout",
    "text": "Software",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "AlgoProf": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called algorithmic profiler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Amazon CodeGuru Profiler": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CodeGuru, CodeGuru Profiler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Android Studio Profiler": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Android Profiler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Arm MAP": [
+  {
+   "source": "https://www.vi-hps.org/tools/",
+   "text": "Linaro MAP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://www.vi-hps.org/tools/tools.html",
+   "text": "Linaro MAP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Arm Streamline": [
@@ -87,6 +147,20 @@
    "when": "2026-12-07"
   }
  ],
+ "CARM": [
+  {
+   "source": "https://www.vi-hps.org/tools/",
+   "text": "CARM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://www.vi-hps.org/tools/tools.html",
+   "text": "CARM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "CLR Profiler": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_performance_analysis_tools",
@@ -103,12 +177,28 @@
    "when": "2026-12-21"
   }
  ],
+ "Caliper": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called LLNL Caliper",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Chrome DevTools": [
   {
    "source": "https://github.com/msaroufim/awesome-profiling",
    "text": "Chrome profiler",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Clinic.js": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called clinic, clinic doctor, clinic flame",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "CodeAnalyst": [
@@ -127,12 +217,42 @@
    "when": "2026-12-07"
   }
  ],
+ "Coz": [
+  {
+   "source": "url:https://github.com/plasma-umass",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called causal profiler Coz, coz-profiler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Cpuusage": [
   {
    "source": "https://github.com/adriannovegil/awesome-profiling",
    "text": "Cpuusage",
    "via": "authority-finds.py (profiler.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "DCPI": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Digital Continuous Profiling Infrastructure",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DJXPerf": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "DevPartner": [
@@ -159,6 +279,14 @@
    "when": "2026-12-21"
   }
  ],
+ "ELuaProfiler": [
+  {
+   "source": "https://github.com/topics/profiler?l=c%2B%2B",
+   "text": "ELuaProfiler",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "ETW": [
   {
    "source": "https://github.com/msaroufim/awesome-profiling",
@@ -173,6 +301,28 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Elastic Universal Profiling": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Prodfiler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Extra-P": [
+  {
+   "source": "https://www.vi-hps.org/tools/",
+   "text": "Extra-P",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://www.vi-hps.org/tools/tools.html",
+   "text": "Extra-P",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Fil": [
@@ -205,6 +355,22 @@
    "text": "GlowCode by Electric Software",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Google Cloud Profiler": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Cloud Profiler, Stackdriver Profiler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Google-Wide Profiling": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called GWP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "HWPMC": [
@@ -287,12 +453,34 @@
    "when": "2026-12-21"
   }
  ],
+ "Kokkos Tools": [
+  {
+   "source": "https://github.com/topics/profiler?l=c%2B%2B",
+   "text": "kokkos-tools",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "LTTng": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_performance_analysis_tools",
    "text": "LTTng",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Linaro Performance Reports": [
+  {
+   "source": "https://www.vi-hps.org/tools/",
+   "text": "Linaro Performance Reports",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://www.vi-hps.org/tools/tools.html",
+   "text": "Linaro Performance Reports",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Linux Trace Toolkit": [
@@ -303,12 +491,48 @@
    "when": "2026-12-07"
   }
  ],
+ "MAQAO": [
+  {
+   "source": "https://www.vi-hps.org/tools/",
+   "text": "MAQAO",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://www.vi-hps.org/tools/tools.html",
+   "text": "MAQAO",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MERIC": [
+  {
+   "source": "https://www.vi-hps.org/tools/",
+   "text": "MERIC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://www.vi-hps.org/tools/tools.html",
+   "text": "MERIC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "NVIDIA Nsight Compute": [
   {
    "source": "https://github.com/msaroufim/awesome-profiling",
    "text": "NVIDIA NCU",
    "via": "authority-finds.py (profiler.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "NVIDIA Nsight Graphics": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Nsight, Nsight Graphics",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "NVIDIA Nsight Systems": [
@@ -335,12 +559,54 @@
    "when": "2026-12-07"
   }
  ],
+ "OPARI2": [
+  {
+   "source": "https://www.vi-hps.org/tools/",
+   "text": "Opari 2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://www.vi-hps.org/tools/tools.html",
+   "text": "Opari 2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Omniperf": [
   {
    "source": "https://github.com/msaroufim/awesome-profiling",
    "text": "Omniperf",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Omnitrace": [
+  {
+   "source": "https://github.com/topics/profiler?l=c%2B%2B",
+   "text": "omnitrace",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Open SpeedShop": [
+  {
+   "source": "url:https://www.vi-hps.org/tools/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://www.vi-hps.org/tools/tools.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Open SpeedShop, OpenSpeedShop",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Optick": [
@@ -359,12 +625,42 @@
    "when": "2026-12-06"
   }
  ],
+ "Orbit": [
+  {
+   "source": "https://github.com/topics/profiler?l=c%2B%2B",
+   "text": "orbit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PIX": [
+  {
+   "source": "url:https://gpuopen.com/tools/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Microsoft PIX, PIX for Windows, PIX on Windows",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Palanteer": [
   {
    "source": "https://github.com/msaroufim/awesome-profiling",
    "text": "palanteer",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Paradyn": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Parca": [
@@ -436,6 +732,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Prodfiler": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Elastic Universal Profiling, Universal Profiling",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "PyCharm Profiler": [
   {
    "source": "https://github.com/msaroufim/awesome-profiling",
@@ -476,12 +780,50 @@
    "when": "2026-12-07"
   }
  ],
+ "QPT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Quick Profiler and Tracer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "RAD Telemetry": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Telemetry",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "ROCProfiler": [
   {
    "source": "https://github.com/msaroufim/awesome-profiling",
    "text": "ROC profiler",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Radeon Compute Profiler": [
+  {
+   "source": "https://github.com/topics/profiler?l=c%2B%2B",
+   "text": "radeon_compute_profiler",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Radeon GPU Profiler": [
+  {
+   "source": "url:https://gpuopen.com/tools/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called AMD RGP, RGP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Rational PurifyPlus": [
@@ -514,12 +856,52 @@
    "when": "2026-12-06"
   }
  ],
+ "SciTech .NET Memory Profiler": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called .NET Memory Profiler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Simpleperf": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SnakeViz": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Snapdragon Profiler": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Qualcomm Snapdragon Profiler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SpeedShop": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SGI SpeedShop, ssrun",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Strobelight": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Meta Strobelight",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Superluminal": [
@@ -554,6 +936,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Unreal Insights": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Unreal Engine Insights",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "VTune": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_performance_analysis_tools",
@@ -584,6 +974,14 @@
    "text": "viztracer",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Vulkan Profiler": [
+  {
+   "source": "https://github.com/topics/profiler?l=c%2B%2B",
+   "text": "VulkanProfiler",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Windows Performance Analyzer": [
@@ -634,6 +1032,32 @@
    "when": "2026-12-21"
   }
  ],
+ "easy_profiler": [
+  {
+   "source": "github:fffaraz/awesome-cpp README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://github.com/topics/profiler?l=c%2B%2B",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called easy profiler, easyprofiler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/topics/profiler?l=c%2B%2B",
+   "text": "easy_profiler",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "eprof": [
   {
    "source": "model memory",
@@ -666,12 +1090,36 @@
    "when": "2026-12-06"
   }
  ],
+ "gProfiler": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Granulate gProfiler, Intel gProfiler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "honest-profiler": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "lockstat": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "loli_profiler": [
+  {
+   "source": "https://github.com/topics/profiler?l=c%2B%2B",
+   "text": "loli_profiler",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "magic-trace": [
@@ -682,6 +1130,14 @@
    "when": "2026-12-06"
   }
  ],
+ "malt": [
+  {
+   "source": "https://github.com/topics/profiler?l=c%2B%2B",
+   "text": "malt",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "memory_profiler": [
   {
    "source": "model memory",
@@ -690,12 +1146,104 @@
    "when": "2026-12-21"
   }
  ],
+ "memtrail": [
+  {
+   "source": "https://github.com/topics/profiler?l=c%2B%2B",
+   "text": "memtrail",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "memtt": [
+  {
+   "source": "https://github.com/topics/profiler?l=c%2B%2B",
+   "text": "memtt",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "micro-profiler": [
+  {
+   "source": "https://github.com/topics/profiler?l=c%2B%2B",
+   "text": "micro-profiler",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "microprofile": [
+  {
+   "source": "github:fffaraz/awesome-cpp README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MicroProfile",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "mpiP": [
+  {
+   "source": "url:https://hpc.llnl.gov/software/development-environment-software",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://www.vi-hps.org/tools/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://www.vi-hps.org/tools/tools.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://www.vi-hps.org/tools/",
+   "text": "mpiP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://www.vi-hps.org/tools/tools.html",
+   "text": "mpiP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "nvprof": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "ofxTimeMeasurements": [
+  {
+   "source": "https://github.com/topics/profiler?l=c%2B%2B",
+   "text": "ofxTimeMeasurements",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pLua": [
+  {
+   "source": "https://github.com/topics/profiler?l=c%2B%2B",
+   "text": "pLua",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "perfmon2": [
@@ -736,6 +1284,14 @@
    "text": "pycallgraph",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "pyflame": [
+  {
+   "source": "https://github.com/topics/profiler?l=c%2B%2B",
+   "text": "pyflame",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "pyinstrument": [
@@ -792,6 +1348,14 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "traceshark": [
+  {
+   "source": "https://github.com/topics/profiler?l=c%2B%2B",
+   "text": "traceshark",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "uftrace": [

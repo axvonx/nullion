@@ -14,6 +14,7 @@ Off-by-one everywhere. Results are cached in scripts/bank/measure/<id>/familiari
 design/scoring/<id>.md: rank correlations, tier agreement, the distribution per tier, and the biggest disagreements.
 Nothing is written to bank/.
 """
+import concurrent.futures as cf
 import json
 import os
 import pathlib
@@ -37,6 +38,7 @@ HEADING_TIER = {"Off-by-one": "off-by-one", "Null pointer exception": "npe", "Me
                 "Race condition": "race", "Heisenbug": "heisenbug"}
 JEV_URL = "https://api.typesafe.ai/v1/systemone"
 JEV_BATCH = 25
+JEV_JOBS = 4
 HAIKU_BATCH = 50
 DERIVED = pathlib.Path("~/nullion-corpora/derived").expanduser()
 
@@ -50,36 +52,52 @@ def label(a: dict) -> str:
     return f"'{a['name']}'" + (f" (also called {', '.join(al)})" if al else "")
 
 
-def jev(prompt: str, answers: list[dict], cache: dict) -> dict:
+def jev_chunk(key: str, prompt: str, chunk: list[dict]) -> dict:
+    """One request's scores. A busy service or a dropped connection is retried three times, then raises."""
+    body = {"model": "jev-latest",
+            "state": {"prompt": prompt, "context": "A computing-trivia game asks programmers this prompt; each player types one answer."},
+            "questions": {str(j): {"type": "score", "criteria": LEVELS,
+                                   "instructions": f"How many programmers would think of {label(a)} as their answer to this prompt?"}
+                          for j, a in enumerate(chunk)}}
+    req = urllib.request.Request(JEV_URL, data=json.dumps(body).encode(), method="POST",
+                                 headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"})
+    out: dict = {}
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(req, timeout=120) as r:
+                out = json.loads(r.read())
+            break
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 500, 502, 503) or attempt == 3:
+                raise RuntimeError(f"Jev HTTP {e.code}: {e.read()[:300]!r}") from e
+        except OSError:  # URLError, a reset or a timeout (2026-12-22: one reset lost a 2,700-answer run)
+            if attempt == 3:
+                raise
+        time.sleep(2 ** attempt * 3)
+    ans = out["answers"]
+    if set(ans) != {str(j) for j in range(len(chunk))}:
+        raise RuntimeError(f"Jev returned answers for {sorted(ans)} instead of 0..{len(chunk) - 1}")
+    return {a["name"]: {"score": ans[str(j)]["score"], "confidence": ans[str(j)]["confidence"]} for j, a in enumerate(chunk)}
+
+
+def jev(prompt: str, answers: list[dict], cache: dict, path: pathlib.Path | None = None) -> dict:
+    """Scores for every answer, `cache` first. With `path`, each finished request is saved there, so a rerun after a
+    failure asks only for the rest."""
     key = os.environ.get("TYPESAFE_API_KEY")
     if not key:
         raise SystemExit("TYPESAFE_API_KEY is not set")
     todo = [a for a in answers if a["name"] not in cache]
-    for i in range(0, len(todo), JEV_BATCH):
-        chunk = todo[i:i + JEV_BATCH]
-        body = {"model": "jev-latest",
-                "state": {"prompt": prompt, "context": "A computing-trivia game asks programmers this prompt; each player types one answer."},
-                "questions": {str(j): {"type": "score", "criteria": LEVELS,
-                                       "instructions": f"How many programmers would think of {label(a)} as their answer to this prompt?"}
-                              for j, a in enumerate(chunk)}}
-        req = urllib.request.Request(JEV_URL, data=json.dumps(body).encode(), method="POST",
-                                     headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"})
-        out: dict = {}
-        for attempt in range(4):
-            try:
-                with urllib.request.urlopen(req, timeout=120) as r:
-                    out = json.loads(r.read())
-                break
-            except urllib.error.HTTPError as e:
-                if e.code in (429, 500, 502, 503) and attempt < 3:
-                    time.sleep(2 ** attempt * 3)
-                    continue
-                raise RuntimeError(f"Jev HTTP {e.code}: {e.read()[:300]!r}") from e
-        ans = out["answers"]
-        if set(ans) != {str(j) for j in range(len(chunk))}:
-            raise RuntimeError(f"Jev returned answers for {sorted(ans)} instead of 0..{len(chunk) - 1}")
-        for j, a in enumerate(chunk):
-            cache[a["name"]] = {"score": ans[str(j)]["score"], "confidence": ans[str(j)]["confidence"]}
+    chunks = [todo[i:i + JEV_BATCH] for i in range(0, len(todo), JEV_BATCH)]
+    with cf.ThreadPoolExecutor(JEV_JOBS) as ex:
+        futures = [ex.submit(jev_chunk, key, prompt, c) for c in chunks]
+        try:
+            for f in cf.as_completed(futures):
+                cache.update(f.result())
+                if path is not None:
+                    path.write_text(json.dumps(cache, indent=1, ensure_ascii=False) + "\n")
+        except BaseException:
+            ex.shutdown(cancel_futures=True)
+            raise
     return cache
 
 
@@ -140,7 +158,7 @@ def run(cid: str, use_haiku: bool) -> None:
     rdir.mkdir(parents=True, exist_ok=True)
     jp, hp = rdir / "familiarity-jev.json", rdir / "familiarity-haiku.json"
     t0 = time.time()
-    J = jev(b["prompt"], answers, json.loads(jp.read_text()) if jp.exists() else {})
+    J = jev(b["prompt"], answers, json.loads(jp.read_text()) if jp.exists() else {}, jp)
     jp.write_text(json.dumps(J, indent=1, ensure_ascii=False) + "\n")
     tj = time.time() - t0
     H = {}

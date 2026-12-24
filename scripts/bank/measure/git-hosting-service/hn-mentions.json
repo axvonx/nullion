@@ -1,7 +1,11 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "0xacab": [
+   "0xacab",
+   3
+  ],
   "AWS CodeCommit": [
    "codecommit",
    27
@@ -10,9 +14,17 @@
    "alioth.debian.org",
    2
   ],
+  "Amazon CodeCatalyst": [
+   "codecatalyst",
+   3
+  ],
   "Assembla": [
    "assembla",
    1
+  ],
+  "Azure DevOps": [
+   "azure devops",
+   270
   ],
   "Azure DevOps Server": [
    "team foundation server",
@@ -30,6 +42,10 @@
    "bitbucket server",
    6
   ],
+  "CloudForge": [
+   "cloudforge",
+   1
+  ],
   "CodePlex": [
    "codeplex",
    11
@@ -38,17 +54,37 @@
    "codeberg",
    1879
   ],
+  "Codehaus": [
+   "codehaus",
+   2
+  ],
   "Coding.net": [
    "coding.net",
    3
+  ],
+  "CollabNet": [
+   "collabnet",
+   1
   ],
   "CollabNet TeamForge": [
    "teamforge",
    1
   ],
+  "Disroot": [
+   "disroot.org",
+   16
+  ],
   "Forgejo": [
    "forgejo",
    1047
+  ],
+  "Framagit": [
+   "framagit",
+   20
+  ],
+  "Freedesktop.org": [
+   "freedesktop.org",
+   288
   ],
   "FusionForge": [
    "fusionforge",
@@ -58,9 +94,29 @@
    "gerrit",
    199
   ],
+  "GerritForge": [
+   "gerritforge",
+   2
+  ],
   "GitBucket": [
    "gitbucket",
    2
+  ],
+  "GitCafe": [
+   "gitcafe",
+   1
+  ],
+  "GitCode": [
+   "gitcode",
+   3
+  ],
+  "GitFlic": [
+   "gitflic",
+   31
+  ],
+  "GitGud": [
+   "gitgud.io",
+   10
   ],
   "GitHub": [
    "github",
@@ -82,6 +138,10 @@
    "gitlab ee",
    5
   ],
+  "GitVerse": [
+   "gitverse",
+   1
+  ],
   "Gitea": [
    "gitea",
    783
@@ -93,6 +153,10 @@
   "Gitolite": [
    "gitolite",
    32
+  ],
+  "Gitopia": [
+   "gitopia",
+   1
   ],
   "Gitorious": [
    "gitorious",
@@ -114,21 +178,49 @@
    "google code",
    136
   ],
+  "Hugging Face": [
+   "huggingface.co",
+   2327
+  ],
   "JetBrains Space": [
    "jetbrains space",
    4
+  ],
+  "KDE Invent": [
+   "invent.kde.org",
+   34
   ],
   "Launchpad": [
    "launchpad.net",
    86
   ],
+  "Mozdev.org": [
+   "mozdev",
+   2
+  ],
+  "NotABug": [
+   "notabug",
+   12
+  ],
+  "OSDN": [
+   "osdn",
+   4
+  ],
   "OneDev": [
    "onedev",
    20
   ],
+  "OpenDev": [
+   "opendev",
+   4
+  ],
   "Pagure": [
    "pagure",
    16
+  ],
+  "Perforce Helix": [
+   "helix core",
+   8
   ],
   "Phabricator": [
    "phabricator",
@@ -146,9 +238,17 @@
    "rhodecode",
    1
   ],
+  "RocketGit": [
+   "rocketgit.com",
+   3
+  ],
   "SCM-Manager": [
    "scm-manager",
    1
+  ],
+  "Salsa": [
+   "salsa.debian.org",
+   42
   ],
   "Savannah": [
    "savannah.gnu.org",
@@ -166,17 +266,53 @@
    "sourcehut",
    308
   ],
+  "Sourceware": [
+   "sourceware",
+   72
+  ],
+  "Tangled": [
+   "tangled.org",
+   143
+  ],
   "Unfuddle": [
    "unfuddle",
    1
+  ],
+  "Visual Studio Team Services": [
+   "vsts",
+   167
   ],
   "git-daemon": [
    "git-daemon",
    9
   ],
+  "git-ssb": [
+   "git-ssb",
+   2
+  ],
+  "git.kernel.org": [
+   "git.kernel.org",
+   133
+  ],
+  "git.postgresql.org": [
+   "git.postgresql.org",
+   13
+  ],
+  "java.net": [
+   "java.net",
+   99
+  ],
+  "kernel.org": [
+   "kernel.org",
+   763
+  ],
   "repo.or.cz": [
    "repo.or.cz",
    21
+  ],
+  "tildegit": [
+   "tildegit",
+   1
   ]
  },
  "since": "2024-12-01"

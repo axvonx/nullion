@@ -3272,6 +3272,13 @@
    "redirect": true,
    "to": "Rust (programming language)"
   },
+  "Bruce's C compiler": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "BuckleScript": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -3287,6 +3294,27 @@
    "rcats": [],
    "redirect": true,
    "to": "C++Builder"
+  },
+  "C51": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "C51"
+  },
+  "CCE": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "CCE"
+  },
+  "CCS": {
+   "disambiguation": true,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": "CCS"
   },
   "CUDA compiler": {
    "disambiguation": false,
@@ -3323,6 +3351,13 @@
    "redirect": true,
    "to": "Chicken (Scheme implementation)"
   },
+  "Ciao": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": "Ciao"
+  },
   "Clang C++": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -3337,6 +3372,13 @@
    "redirect": true,
    "to": "Clang"
   },
+  "Clash HDL": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Clozure": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -3350,6 +3392,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Delphi (software)"
+  },
+  "CodeVision": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "CoffeeScript syntax": {
    "disambiguation": false,
@@ -3403,6 +3452,13 @@
   "Corman Lisp": {
    "disambiguation": false,
    "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Cray Compiling Environment": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -3836,6 +3892,13 @@
    "redirect": true,
    "to": "GNAT"
   },
+  "GWT": {
+   "disambiguation": true,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": "GWT"
+  },
   "Gambas Almost Means Basic": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -3863,6 +3926,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Gambit (Scheme implementation)"
+  },
+  "Game Boy Development Kit": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Gccgo": {
    "disambiguation": false,
@@ -3912,6 +3982,13 @@
    "rcats": [],
    "redirect": true,
    "to": "GNAT"
+  },
+  "Go gc": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Go google": {
    "disambiguation": false,
@@ -4064,12 +4141,26 @@
    "redirect": true,
    "to": "HipHop for PHP"
   },
+  "Hoot": {
+   "disambiguation": true,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": "Hoot"
+  },
   "IAR": {
    "disambiguation": true,
    "fetched": "2026-12-20",
    "rcats": [],
    "redirect": false,
    "to": "IAR"
+  },
+  "IFC": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "IFC"
   },
   "IFORT": {
    "disambiguation": false,
@@ -4108,6 +4199,20 @@
    "rcats": [],
    "redirect": true,
    "to": "Intel C++ Compiler"
+  },
+  "Intel SPMD Program Compiler": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Intermediate Representation Execution Environment": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Issue 9": {
    "disambiguation": false,
@@ -4323,6 +4428,13 @@
    "redirect": true,
    "to": "Microsoft Visual C++"
   },
+  "MWC": {
+   "disambiguation": true,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": "MWC"
+  },
   "MWCW": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -4459,6 +4571,20 @@
    "rcats": [],
    "redirect": true,
    "to": "MinGW"
+  },
+  "NativeAOT": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Nim LLVM": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Nim-Lang": {
    "disambiguation": false,
@@ -4724,6 +4850,13 @@
    "redirect": true,
    "to": "Microsoft Visual C++"
   },
+  "Restricted Python": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Rust-lang": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -4933,6 +5066,27 @@
    "redirect": true,
    "to": "THINK C"
   },
+  "TSTL": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "TVM": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "TVM"
+  },
+  "Tensor Algebra Compiler": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Termite scheme": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -5047,6 +5201,13 @@
    "redirect": true,
    "to": "Microsoft Visual C++"
   },
+  "Vivado HLS": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "W32api": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -5060,6 +5221,13 @@
    "rcats": [],
    "redirect": false,
    "to": "WCC"
+  },
+  "XC8": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "XL C/C++": {
    "disambiguation": false,
@@ -5089,6 +5257,20 @@
    "redirect": true,
    "to": "Mono (software)"
   },
+  "Yosys Open SYnthesis Suite": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "ZX Basic": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Ziglang": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -5110,6 +5292,13 @@
    "redirect": false,
    "to": null
   },
+  "f18": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "F18"
+  },
   "gambc": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -5120,6 +5309,13 @@
   "gjavac": {
    "disambiguation": false,
    "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "hermesc": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -5148,6 +5344,13 @@
   "mmc": {
    "disambiguation": false,
    "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "moonc": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -5181,6 +5384,15 @@
    "rcats": [],
    "redirect": false,
    "to": "S48"
+  },
+  "vlang": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "V (programming language)"
   }
  }
 }

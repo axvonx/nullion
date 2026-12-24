@@ -133,3 +133,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/kubernetes-resource-kind.md: 3.
 - Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 04:35 UTC (Sonnet; its 16 unsure to Opus, which answered 16; precision check 8/10, second sample 0/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PodMetrics (metrics.k8s.io is served by metrics-server via aggregation, not a built-in kind in a standard API group of the apiserver.); NodeMetrics (metrics.k8s.io is served by metrics-server via aggregation, not a built-in kind in a standard API group of the apiserver.); ResourceClass (Evidence shows only 'None' lines and memory. ResourceClass was an alpha dynamic resource allocation kind (resource.k8s.io/v1alpha1) that was replaced by DeviceClass, so it is not a served kind now.); PodPreset (Evidence shows only 'None' lines and memory. PodPreset was an alpha kind (settings.k8s.io/v1alpha1) removed in Kubernetes 1.20, so current kubectl api-resources does not list it.); ExternalAdmissionHookConfiguration (Evidence is only 'None' plus a model's memory. It was an early alpha kind (v1alpha1, renamed ValidatingWebhookConfiguration before 1.9) and is not served by kubectl api-resources, so it is not in scope.))
+
+- Accepted into their suggested tiers as (auto), no source names them (8): AuditSink, ClusterCIDR, InitializerConfiguration, PodSchedulingContext, PodSecurityPolicy, ResourceClaimParameters, ResourceClassParameters, ThirdPartyResource.
+- Folded into an existing answer as an alias (2): PetSet -> StatefulSet, ScheduledJob -> CronJob.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/kubernetes-resource-kind.md: 7.
+- Left for you in the Inbox: 6 (6 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

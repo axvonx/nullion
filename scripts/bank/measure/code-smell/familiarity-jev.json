@@ -494,5 +494,537 @@
  "Ambiguous Viewpoint": {
   "score": 0.75,
   "confidence": 0.64
+ },
+ "N+1 Query Problem": {
+  "score": 3.12,
+  "confidence": 0.34
+ },
+ "Ignored Test": {
+  "score": 2.66,
+  "confidence": 0.36
+ },
+ "Prop Drilling": {
+  "score": 2.56,
+  "confidence": 0.53
+ },
+ "Redundant Print": {
+  "score": 2.02,
+  "confidence": 0.39
+ },
+ "Hard-coded Secret": {
+  "score": 3.86,
+  "confidence": 0.26
+ },
+ "No Caching": {
+  "score": 1.98,
+  "confidence": 0.45
+ },
+ "Ambiguous Interface": {
+  "score": 2.18,
+  "confidence": 0.5
+ },
+ "Columns and DataType Not Explicitly Set": {
+  "score": 1.38,
+  "confidence": 0.61
+ },
+ "HashMap Usage": {
+  "score": 1.2,
+  "confidence": 0.67
+ },
+ "Missing Default Case": {
+  "score": 3.1,
+  "confidence": 0.29
+ },
+ "Entity-Attribute-Value": {
+  "score": 1.96,
+  "confidence": 0.44
+ },
+ "Gold Plating": {
+  "score": 2.31,
+  "confidence": 0.28
+ },
+ "Baklava Code": {
+  "score": 1.02,
+  "confidence": 0.62
+ },
+ "Broken Modularization": {
+  "score": 2.51,
+  "confidence": 0.38
+ },
+ "Classitis": {
+  "score": 1.79,
+  "confidence": 0.53
+ },
+ "Distributed Monolith": {
+  "score": 2.7,
+  "confidence": 0.6
+ },
+ "Div Soup": {
+  "score": 1.68,
+  "confidence": 0.38
+ },
+ "Empty Test": {
+  "score": 2.54,
+  "confidence": 0.46
+ },
+ "Functional Decomposition": {
+  "score": 1.39,
+  "confidence": 0.6
+ },
+ "God Component": {
+  "score": 2.45,
+  "confidence": 0.49
+ },
+ "Imperative Abstraction": {
+  "score": 0.76,
+  "confidence": 0.62
+ },
+ "Internal Getter/Setter": {
+  "score": 2.58,
+  "confidence": 0.36
+ },
+ "Is Returns More Than a Boolean": {
+  "score": 2.25,
+  "confidence": 0.26
+ },
+ "Leaking Inner Class": {
+  "score": 1.31,
+  "confidence": 0.62
+ },
+ "Member Ignoring Method": {
+  "score": 1.81,
+  "confidence": 0.51
+ },
+ "Empty Password": {
+  "score": 1.43,
+  "confidence": 0.52
+ },
+ "Extraneous Fetching": {
+  "score": 2.14,
+  "confidence": 0.36
+ },
+ "Hardcoded Endpoints": {
+  "score": 2.84,
+  "confidence": 0.38
+ },
+ "Monolithic Persistence": {
+  "score": 1.68,
+  "confidence": 0.57
+ },
+ "Retry Storm": {
+  "score": 0.84,
+  "confidence": 0.57
+ },
+ "Says More Than It Does": {
+  "score": 2.08,
+  "confidence": 0.27
+ },
+ "Says One But Contains Many": {
+  "score": 2.01,
+  "confidence": 0.24
+ },
+ "Set Method Returns": {
+  "score": 2.14,
+  "confidence": 0.32
+ },
+ "Wrong cuts": {
+  "score": 0.99,
+  "confidence": 0.5
+ },
+ "Connector Envy": {
+  "score": 0.4,
+  "confidence": 0.78
+ },
+ "Dead Experimental Codepaths": {
+  "score": 1.77,
+  "confidence": 0.52
+ },
+ "Dense Structure": {
+  "score": 1.1,
+  "confidence": 0.44
+ },
+ "Dynamic Atom Creation": {
+  "score": 0.41,
+  "confidence": 0.79
+ },
+ "Extraneous Connector": {
+  "score": 1.32,
+  "confidence": 0.56
+ },
+ "Feature Concentration": {
+  "score": 1.32,
+  "confidence": 0.61
+ },
+ "GenServer Envy": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "Multipath Hierarchy": {
+  "score": 2.07,
+  "confidence": 0.4
+ },
+ "No API Gateway": {
+  "score": 1.29,
+  "confidence": 0.56
+ },
+ "No API Versioning": {
+  "score": 2.31,
+  "confidence": 0.49
+ },
+ "Unnecessary Abstraction": {
+  "score": 4.17,
+  "confidence": 0.43
+ },
+ "Unnecessary Macros": {
+  "score": 1.97,
+  "confidence": 0.45
+ },
+ "Lazy Test": {
+  "score": 1.05,
+  "confidence": 0.47
+ },
+ "Indirect Testing": {
+  "score": 1.11,
+  "confidence": 0.6
+ },
+ "BaseBean": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "Keyless Entry": {
+  "score": 0.96,
+  "confidence": 0.54
+ },
+ "Multicolumn Attributes": {
+  "score": 1.68,
+  "confidence": 0.53
+ },
+ "Multifaceted Abstraction": {
+  "score": 1.28,
+  "confidence": 0.59
+ },
+ "Pokémon Exception Handling": {
+  "score": 0.94,
+  "confidence": 0.52
+ },
+ "Stovepipe Enterprise": {
+  "score": 1.38,
+  "confidence": 0.54
+ },
+ "Stringly typed": {
+  "score": 2.65,
+  "confidence": 0.44
+ },
+ "Exception Handling": {
+  "score": 2.27,
+  "confidence": 0.28
+ },
+ "Improper Instantiation": {
+  "score": 1.25,
+  "confidence": 0.6
+ },
+ "Leaky Encapsulation": {
+  "score": 3.35,
+  "confidence": 0.24
+ },
+ "Suspicious comment": {
+  "score": 2.46,
+  "confidence": 0.38
+ },
+ "Tag soup": {
+  "score": 2.52,
+  "confidence": 0.44
+ },
+ "Unnecessary Iteration": {
+  "score": 1.74,
+  "confidence": 0.48
+ },
+ "Glue Code": {
+  "score": 3.36,
+  "confidence": 0.25
+ },
+ "Invalid IP Address Binding": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "Megaservice": {
+  "score": 1.68,
+  "confidence": 0.46
+ },
+ "Polymorphic Associations": {
+  "score": 0.92,
+  "confidence": 0.54
+ },
+ "Soft Code": {
+  "score": 0.78,
+  "confidence": 0.63
+ },
+ "Cyclic Hierarchy": {
+  "score": 2.15,
+  "confidence": 0.52
+ },
+ "Deficient Encapsulation": {
+  "score": 3.05,
+  "confidence": 0.32
+ },
+ "Excessive Setup": {
+  "score": 2.55,
+  "confidence": 0.4
+ },
+ "Gradients Not Cleared Before Backward Propagation": {
+  "score": 0.49,
+  "confidence": 0.78
+ },
+ "Heavy AsyncTask": {
+  "score": 1.12,
+  "confidence": 0.6
+ },
+ "Hub-like Dependency": {
+  "score": 1.84,
+  "confidence": 0.47
+ },
+ "Hub-like Modularization": {
+  "score": 1.46,
+  "confidence": 0.54
+ },
+ "Hyperparameter Not Explicitly Set": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "Inappropriate Service Intimacy": {
+  "score": 1.48,
+  "confidence": 0.64
+ },
+ "Init OnDraw": {
+  "score": 0.98,
+  "confidence": 0.52
+ },
+ "Insufficient Modularization": {
+  "score": 3.2,
+  "confidence": 0.24
+ },
+ "Greedy Microservice": {
+  "score": 1.44,
+  "confidence": 0.61
+ },
+ "Missing Abstraction": {
+  "score": 3.16,
+  "confidence": 0.29
+ },
+ "Name Suggests Boolean But Type Does Not": {
+  "score": 2.49,
+  "confidence": 0.18
+ },
+ "Nanoservice": {
+  "score": 1.18,
+  "confidence": 0.55
+ },
+ "Overqualified Selectors": {
+  "score": 1.2,
+  "confidence": 0.42
+ },
+ "Poor Man's Search Engine": {
+  "score": 0.86,
+  "confidence": 0.58
+ },
+ "Randomness Uncontrolled": {
+  "score": 0.81,
+  "confidence": 0.6
+ },
+ "Rebellious Hierarchy": {
+  "score": 1.04,
+  "confidence": 0.48
+ },
+ "Redundant Assertion": {
+  "score": 2.2,
+  "confidence": 0.51
+ },
+ "Shared Persistence": {
+  "score": 1.92,
+  "confidence": 0.48
+ },
+ "Sleepy Test": {
+  "score": 1.33,
+  "confidence": 0.5
+ },
+ "The Liar": {
+  "score": 0.67,
+  "confidence": 0.64
+ },
+ "The Local Hero": {
+  "score": 0.93,
+  "confidence": 0.5
+ },
+ "The Mockery": {
+  "score": 1.14,
+  "confidence": 0.44
+ },
+ "Unknown Test": {
+  "score": 0.96,
+  "confidence": 0.54
+ },
+ "Unstable dependency": {
+  "score": 2.52,
+  "confidence": 0.42
+ },
+ "Unutilized abstraction": {
+  "score": 3.19,
+  "confidence": 0.3
+ },
+ "Default Test": {
+  "score": 0.98,
+  "confidence": 0.51
+ },
+ "Dependent Test": {
+  "score": 1.72,
+  "confidence": 0.48
+ },
+ "Magic Number Test": {
+  "score": 3.11,
+  "confidence": 0.12
+ },
+ "Verbose Test": {
+  "score": 2.04,
+  "confidence": 0.42
+ },
+ "Busy Database": {
+  "score": 1.24,
+  "confidence": 0.6
+ },
+ "Chatty I/O": {
+  "score": 2.04,
+  "confidence": 0.39
+ },
+ "Resource Optimism": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "Constructor Initialization": {
+  "score": 1.64,
+  "confidence": 0.5
+ },
+ "Duplicate Assert": {
+  "score": 1.71,
+  "confidence": 0.48
+ },
+ "Durable Wakelock": {
+  "score": 0.96,
+  "confidence": 0.53
+ },
+ "Method Name and Return Type Are Opposite": {
+  "score": 1.0,
+  "confidence": 0.47
+ },
+ "NaN Equivalence Comparison Misused": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "No Low Memory Resolver": {
+  "score": 0.38,
+  "confidence": 0.84
+ },
+ "No Scaling Before Scaling-sensitive Operation": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ "Smurf Naming Convention": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "Specificity Wars": {
+  "score": 0.62,
+  "confidence": 0.68
+ },
+ "Undoing Styles": {
+  "score": 0.87,
+  "confidence": 0.6
+ },
+ "Admin by Default": {
+  "score": 1.37,
+  "confidence": 0.62
+ },
+ "Busy Front End": {
+  "score": 1.04,
+  "confidence": 0.5
+ },
+ "Chain Indexing": {
+  "score": 1.13,
+  "confidence": 0.45
+ },
+ "Data Transmission Without Compression": {
+  "score": 0.71,
+  "confidence": 0.68
+ },
+ "Does More Than It Says": {
+  "score": 2.48,
+  "confidence": 0.13
+ },
+ "Get Method Does Not Return": {
+  "score": 1.53,
+  "confidence": 0.48
+ },
+ "In-Place APIs Misused": {
+  "score": 0.86,
+  "confidence": 0.58
+ },
+ "Training / evaluation mode improper toggling": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ "Unrestricted IP address": {
+  "score": 0.6,
+  "confidence": 0.71
+ },
+ "Use of HTTP without TLS": {
+  "score": 2.6,
+  "confidence": 0.17
+ },
+ "Use of weak cryptography algorithms": {
+  "score": 2.16,
+  "confidence": 0.38
+ },
+ "Wide Hierarchy": {
+  "score": 2.95,
+  "confidence": 0.42
+ },
+ "Correction Cascades": {
+  "score": 0.73,
+  "confidence": 0.66
+ },
+ "Generous Leftovers": {
+  "score": 0.52,
+  "confidence": 0.71
+ },
+ "Jumble": {
+  "score": 0.87,
+  "confidence": 0.56
+ },
+ "Pipeline Jungles": {
+  "score": 1.13,
+  "confidence": 0.42
+ },
+ "Undeclared Consumers": {
+  "score": 0.96,
+  "confidence": 0.52
+ },
+ "Unexploited Encapsulation": {
+  "score": 1.37,
+  "confidence": 0.64
+ },
+ "Unrelated Multi-Clause Function": {
+  "score": 2.13,
+  "confidence": 0.35
+ },
+ "Unsupervised Process": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "Walking through a Minefield": {
+  "score": 0.78,
+  "confidence": 0.57
+ },
+ "Wobbly Service Interaction": {
+  "score": 0.61,
+  "confidence": 0.72
  }
 }

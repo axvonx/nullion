@@ -1,6 +1,6 @@
 # Recency: dependency-injection-framework (Name a dependency injection framework)
 
-150 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
+221 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
 
 ## 1. Lifted one tier by a confirmed rise (0; 0 would move in the bank)
 
@@ -19,7 +19,7 @@
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 
 
-## 6. Answers no query can find (1)
+## 6. Answers no query can find (2)
 
-dry-auto_inject
+get_it, dry-auto_inject
 

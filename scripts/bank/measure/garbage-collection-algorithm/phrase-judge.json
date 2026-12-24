@@ -3,5 +3,10 @@
   "title": "conservative gc",
   "verdict": "own",
   "about": "garbage collectors that treat ambiguous words as pointers (Boehm GC)"
+ },
+ "Boehm–Demers–Weiser garbage collector": {
+  "title": "boehm gc",
+  "verdict": "own",
+  "about": "Boehm conservative garbage collector for C/C++"
  }
 }

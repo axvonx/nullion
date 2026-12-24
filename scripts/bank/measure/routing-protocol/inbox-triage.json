@@ -1,4 +1,152 @@
 {
+ "A-STAR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "VANET routing protocol A-STAR, real and named in papers"
+  }
+ ],
+ "APPN": [
+  {
+   "first_why": "APPN includes network-node routing but is a broader architecture",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "IBM SNA's APPN; network nodes exchange topology for routing. Legacy vendor stack."
+  }
+ ],
+ "APTEEN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Sensor network routing protocol, extends TEEN"
+  }
+ ],
+ "Amazon Sidewalk": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Product network service, not a routing protocol"
+  }
+ ],
+ "BBN's ElevatorNet": [
+  {
+   "first_why": "ElevatorNet is an obscure DTN routing scheme, unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Unclear whether ElevatorNet is a routing protocol or a DTN testbed."
+  }
+ ],
+ "BGP EVPN": [
+  {
+   "first_why": "EVPN is a BGP address family/control plane, borderline routing protocol",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "BGP",
+   "outcome": "aliased to BGP",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "EVPN is a BGP address family, not a separate protocol."
+  }
+ ],
+ "BGP-1": [
+  {
+   "of": "BGP",
+   "outcome": "aliased to BGP",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Early version of BGP, historical version variant"
+  }
+ ],
+ "BGP-2": [
+  {
+   "of": "BGP",
+   "outcome": "aliased to BGP",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Early version of BGP"
+  }
+ ],
+ "BGP-3": [
+  {
+   "of": "BGP",
+   "outcome": "aliased to BGP",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Early version of BGP"
+  }
+ ],
+ "BGP-SPF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "RFC 9552-era BGP-based link-state SPF routing protocol (RFC 9815)"
+  }
+ ],
+ "BMX6": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "B.A.T.M.A.N. variant, protocol in its own right"
+  }
+ ],
+ "BMX7": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "B.A.T.M.A.N. variant, protocol in its own right"
+  }
+ ],
+ "BUBBLE Rap": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Known DTN/social-network forwarding protocol"
+  }
+ ],
+ "Bluetooth Mesh": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Mesh networking standard/stack, not a named routing protocol; it uses managed flooding."
+  }
+ ],
+ "Contact Graph Routing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Named DTN routing scheme used in space networks"
+  }
+ ],
  "DART (Dynamic Address RouTing)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
@@ -13,6 +161,25 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:52 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 04:39 UTC",
+   "why": ""
+  }
+ ],
+ "DGP": [
+  {
+   "first_why": "Dissimilar Gateway Protocol is obscure; uncertain it is a real routing protocol",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Dissimilar Gateway Protocol: real BBN core-gateway interior routing protocol, historic."
   }
  ],
  "DSDV (Destination-Sequenced Distance-Vector)": [
@@ -29,6 +196,70 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:52 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 04:39 UTC",
+   "why": ""
+  }
+ ],
+ "ES-IS": [
+  {
+   "first_why": "ES-IS exchanges reachability between hosts and routers; borderline routing",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "ISO 9542 ES-IS, a routing exchange protocol between end systems and routers."
+  }
+ ],
+ "Epidemic routing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Named DTN routing protocol listed on Wikipedia"
+  }
+ ],
+ "Fast automatic restoration": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "A network restoration technique, not a named routing protocol."
+  }
+ ],
+ "Firepath": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Google's data-centre routing protocol, Firepath"
+  }
+ ],
+ "GEDIR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Geographic routing protocol for ad hoc networks"
+  }
+ ],
+ "GPCR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Named VANET geographic routing protocol"
   }
  ],
  "GSR (Global State Routing)": [
@@ -45,6 +276,22 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:52 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 04:39 UTC",
+   "why": ""
+  }
+ ],
+ "GyTAR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Named VANET routing protocol"
   }
  ],
  "HARP (Hybrid Ad-hoc Routing Protocol)": [
@@ -61,6 +308,25 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:52 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 04:39 UTC",
+   "why": ""
+  }
+ ],
+ "HEED": [
+  {
+   "first_why": "HEED is a clustering protocol, more than a routing protocol",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "HEED: WSN clustering protocol, listed like LEACH among hierarchical routing protocols."
   }
  ],
  "HELLO": [
@@ -70,6 +336,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:52 UTC",
    "why": "HELLO is the historical Fuzzball/DCN routing protocol (RFC 891)."
+  }
+ ],
+ "IQRF": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Wireless platform/technology; IQRF mesh is not a named routing protocol."
+  }
+ ],
+ "Insteon": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Home automation product/protocol, not a routing protocol."
   }
  ],
  "LISP": [
@@ -82,6 +366,27 @@
    "verdict": "accept",
    "when": "2026-12-18 03:01 UTC",
    "why": "LISP control plane distributes EID-to-locator reachability that ITRs use to forward traffic"
+  }
+ ],
+ "LOADng": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "LOADng is a named MANET routing protocol"
+  }
+ ],
+ "MENTOR": [
+  {
+   "first_why": "Mesh/WAN topology design algorithm; named, but an algorithm not clearly a protocol.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Network topology design algorithm, not a routing protocol."
   }
  ],
  "MORE": [
@@ -104,6 +409,25 @@
    "verdict": "accept",
    "when": "2026-12-22 05:52 UTC",
    "why": "MORE: MIT's opportunistic routing protocol for wireless mesh networks"
+  },
+  {
+   "first_why": "MORE is a network-coding opportunistic routing protocol for mesh networks, but evidence is only a disambiguation page.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "MORE: MIT's opportunistic routing protocol for wireless mesh networks"
+  }
+ ],
+ "MaxProp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Named DTN routing protocol"
   }
  ],
  "MeshCore": [
@@ -115,6 +439,51 @@
    "why": "MeshCore is an open-source mesh networking protocol with routing, within the mesh scope."
   }
  ],
+ "Meshtastic": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Mesh radio project/product; not a routing protocol itself."
+  }
+ ],
+ "MintRoute": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Named sensor network routing protocol, TinyOS"
+  }
+ ],
+ "OSPF-MDR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "OSPF MANET extension, RFC 5614"
+  }
+ ],
+ "Open/R": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Facebook's link-state routing platform/protocol"
+  }
+ ],
+ "OpenFabric": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "IS-IS-based data-centre routing protocol, in FRR as fabricd"
+  }
+ ],
  "PEGASIS": [
   {
    "outcome": "accepted",
@@ -122,6 +491,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:52 UTC",
    "why": "PEGASIS is a chain-based sensor network routing protocol, LEACH's successor."
+  }
+ ],
+ "PRoPHET": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Named DTN routing protocol, RFC 6693"
+  }
+ ],
+ "RAPID": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Named DTN routing protocol"
   }
  ],
  "RIFT": [
@@ -142,6 +529,24 @@
    "why": "Rumor Routing is a named wireless sensor network routing protocol."
   }
  ],
+ "SDRP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Source Demand Routing Protocol, RFC 1940"
+  }
+ ],
+ "SPEED": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Named real-time routing protocol for sensor networks"
+  }
+ ],
  "SPIN": [
   {
    "outcome": "accepted",
@@ -149,6 +554,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:52 UTC",
    "why": "SPIN is a sensor-network data dissemination and routing protocol, comparable to Directed Diffusion."
+  }
+ ],
+ "Serval Project": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Software project, though it includes Serval Mesh; not a routing protocol name."
   }
  ],
  "Server Routing Protocol": [
@@ -163,6 +577,24 @@
    "why": "Application-layer protocol, not exchanging network routing information between routers"
   }
  ],
+ "Spray and Focus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Named DTN routing protocol"
+  }
+ ],
+ "Spray and Wait": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Named DTN routing protocol"
+  }
+ ],
  "TEEN": [
   {
    "outcome": "accepted",
@@ -172,6 +604,33 @@
    "why": "TEEN is a threshold-sensitive sensor network routing protocol, LEACH-family."
   }
  ],
+ "TTDD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Named sensor network data dissemination routing protocol"
+  }
+ ],
+ "TerraNet AB": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "A company, not a protocol."
+  }
+ ],
+ "VBF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Named underwater sensor network routing protocol"
+  }
+ ],
  "VINES RTP": [
   {
    "outcome": "accepted",
@@ -179,6 +638,60 @@
    "verdict": "accept",
    "when": "2026-12-22 05:52 UTC",
    "why": "Banyan VINES RTP is the routing table protocol of the historical VINES stack."
+  }
+ ],
+ "VINES SRTP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Banyan VINES routing protocol, vendor stack"
+  }
+ ],
+ "Yggdrasil": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Real mesh routing network software and protocol"
+  }
+ ],
+ "Z-Wave": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Home automation wireless standard, not a named routing protocol."
+  }
+ ],
+ "Zigbee": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Wireless standard/stack, not a named routing protocol."
+  }
+ ],
+ "batman-adv": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "B.A.T.M.A.N. Advanced is a routing protocol implementation"
+  }
+ ],
+ "cjdns": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "cjdns is a mesh routing protocol implementation"
   }
  ]
 }

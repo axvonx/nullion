@@ -85,6 +85,27 @@
     "23:59:60"
    ]
   },
+  "Leap year problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "lead": "The <b>leap year problem</b> (also known as the <b>leap year bug</b> or the <b>leap day bug</b>) is a problem for both digital (computer-related) and analog documentation and data storage situations which results from errors in the calculation of which years are leap years, or from manipulating dates without regard to the difference between leap years and common years.",
+   "missing": false,
+   "qid": "Q6509946",
+   "redirects": {
+    "29 February 1900": [],
+    "February 29, 1900": [],
+    "Leap day bug": [],
+    "Leap year bug": [
+     "Redirects from alternative names",
+     "Redirects from moves"
+    ],
+    "Y2.1K": []
+   },
+   "title": "Leap year problem",
+   "wikidata": [
+    "leap year problem"
+   ]
+  },
   "Time formatting and storage bugs": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -464,6 +485,13 @@
    "redirect": false,
    "to": null
   },
+  "29 February 1900": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Leap year problem"
+  },
   "32 bit Apocalypse": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -519,6 +547,13 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "February 29, 1900": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Leap year problem"
   },
   "Friday 13 bug": {
    "disambiguation": false,
@@ -650,6 +685,13 @@
    "redirect": true,
    "to": "Year 2000 problem"
   },
+  "NTP 2036 problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Negative leap second": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -729,6 +771,13 @@
    "redirect": true,
    "to": "GPS week number rollover"
   },
+  "Windows 49.7-day bug": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Y1.9K": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -788,6 +837,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Leap year problem"
+  },
+  "Y2.1K bug": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Y2.1K problem": {
    "disambiguation": false,
@@ -974,6 +1030,13 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "leap day bug": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Leap year problem"
   }
  }
 }

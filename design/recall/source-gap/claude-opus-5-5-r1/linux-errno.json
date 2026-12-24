@@ -1,0 +1,133 @@
+{
+ "cid": "linux-errno",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "PA-RISC-only uapi errno names",
+   "why": "The plan reads only asm-generic headers, so it skips arch/parisc's own errno header, which keeps HP-UX-heritage names that asm-generic never defines.",
+   "answers": [
+    {
+     "name": "ENOSYM",
+     "aliases": []
+    },
+    {
+     "name": "EREMOTERELEASE",
+     "aliases": []
+    },
+    {
+     "name": "EREFUSED",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/parisc/include/uapi/asm/errno.h",
+     "why": "PA-RISC errno table with ENOSYM, EREMOTERELEASE, EREFUSED"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "arch/parisc/include/uapi/asm/errno.h",
+     "why": "local copy of the same header"
+    }
+   ]
+  },
+  {
+   "kind": "Errno aliases defined outside the uapi headers",
+   "why": "Filesystem-private headers and glibc define alias macros such as EFSCORRUPTED and ENOTSUP, and none of these files is in the three harvested headers.",
+   "answers": [
+    {
+     "name": "ENOTSUP",
+     "aliases": []
+    },
+    {
+     "name": "EFSCORRUPTED",
+     "aliases": []
+    },
+    {
+     "name": "EFSBADCRC",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "fs/xfs/xfs_linux.h",
+     "why": "defines EFSCORRUPTED and EFSBADCRC"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "fs/ext4/ext4.h",
+     "why": "defines EFSCORRUPTED and EFSBADCRC"
+    },
+    {
+     "kind": "url",
+     "ref": "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=sysdeps/unix/sysv/linux/bits/errno.h",
+     "path": "",
+     "why": "glibc's Linux errno.h, which defines ENOTSUP"
+    }
+   ]
+  },
+  {
+   "kind": "MIPS-only uapi errno names",
+   "why": "arch/mips has its own errno header with reserved names that asm-generic lacks, and the plan never opens arch directories.",
+   "answers": [
+    {
+     "name": "EINIT",
+     "aliases": []
+    },
+    {
+     "name": "EREMDEV",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/mips/include/uapi/asm/errno.h",
+     "why": "MIPS errno table with EINIT and EREMDEV"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "arch/mips/include/uapi/asm/errno.h",
+     "why": "local copy of the same header"
+    }
+   ]
+  },
+  {
+   "kind": "SPARC SunOS-heritage errno names",
+   "why": "arch/sparc keeps SunOS-compatible names in its own uapi errno header, which is outside the asm-generic files the plan reads.",
+   "answers": [
+    {
+     "name": "EPROCLIM",
+     "aliases": []
+    },
+    {
+     "name": "ERREMOTE",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/sparc/include/uapi/asm/errno.h",
+     "why": "SPARC errno table with EPROCLIM and ERREMOTE"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "arch/sparc/include/uapi/asm/errno.h",
+     "why": "local copy of the same header"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "since": "dfcdb507",
+ "new": 30,
+ "flags": [
+  {
+   "name": "Setwise Boyer-Moore-Horspool",
+   "v": "same",
+   "why": "Set Horspool is the multi-pattern Horspool under another name",
+   "of": "Set Horspool"
+  },
+  {
+   "name": "Vishkin's dueling algorithm",
+   "v": "same",
+   "why": "Vishkin's string matching algorithm is the dueling method",
+   "of": "Vishkin's algorithm"
+  }
+ ],
+ "applied": true
+}

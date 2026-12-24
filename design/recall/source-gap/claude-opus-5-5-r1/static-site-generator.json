@@ -1,0 +1,394 @@
+{
+ "cid": "static-site-generator",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "pre-2012 historical generators",
+   "why": "The jamstack.org listing was built in the Jamstack era and rarely adds abandoned tools from before 2010.",
+   "answers": [
+    {
+     "name": "ikiwiki",
+     "aliases": []
+    },
+    {
+     "name": "Website META Language",
+     "aliases": [
+      "WML"
+     ]
+    },
+    {
+     "name": "ttree",
+     "aliases": [
+      "Template Toolkit ttree"
+     ]
+    },
+    {
+     "name": "webgen",
+     "aliases": []
+    },
+    {
+     "name": "Webby",
+     "aliases": []
+    },
+    {
+     "name": "StaticMatic",
+     "aliases": []
+    },
+    {
+     "name": "Blogofile",
+     "aliases": []
+    },
+    {
+     "name": "Hyde",
+     "aliases": [
+      "hyde.py"
+     ]
+    },
+    {
+     "name": "nanoblogger",
+     "aliases": []
+    },
+    {
+     "name": "Chronicle",
+     "aliases": [
+      "chronicle blog compiler"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "pinceladasdaweb/Static-Site-Generators",
+     "path": "README.md",
+     "why": "long list that keeps old and dead generators"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Static website generators",
+     "path": "",
+     "why": "includes historical tools with articles"
+    }
+   ]
+  },
+  {
+   "kind": "Lisp and functional-language generators",
+   "why": "Generators from niche language communities are announced on community forums and are seldom submitted to the jamstack.org list.",
+   "answers": [
+    {
+     "name": "Haunt",
+     "aliases": []
+    },
+    {
+     "name": "Coleslaw",
+     "aliases": []
+    },
+    {
+     "name": "Cryogen",
+     "aliases": []
+    },
+    {
+     "name": "Stasis",
+     "aliases": []
+    },
+    {
+     "name": "Perun",
+     "aliases": []
+    },
+    {
+     "name": "Serum",
+     "aliases": []
+    },
+    {
+     "name": "Ema",
+     "aliases": []
+    },
+    {
+     "name": "Slick",
+     "aliases": []
+    },
+    {
+     "name": "YOCaml",
+     "aliases": []
+    },
+    {
+     "name": "Soupault",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "myles/awesome-static-generators",
+     "path": "README.md",
+     "why": "grouped by language, including Lisp, Haskell, OCaml and Elixir"
+    },
+    {
+     "kind": "github",
+     "ref": "pinceladasdaweb/Static-Site-Generators",
+     "path": "README.md",
+     "why": "broad list across many languages"
+    }
+   ]
+  },
+  {
+   "kind": "shell and minimal Unix-tool generators",
+   "why": "Tiny shell, awk and C scripts are distributed as single files and never registered on directories.",
+   "answers": [
+    {
+     "name": "bashblog",
+     "aliases": [
+      "bb.sh"
+     ]
+    },
+    {
+     "name": "ssg",
+     "aliases": [
+      "ssg5"
+     ]
+    },
+    {
+     "name": "sw",
+     "aliases": [
+      "simple website"
+     ]
+    },
+    {
+     "name": "zodiac",
+     "aliases": []
+    },
+    {
+     "name": "saait",
+     "aliases": []
+    },
+    {
+     "name": "makesite",
+     "aliases": [
+      "makesite.py"
+     ]
+    },
+    {
+     "name": "Tclssg",
+     "aliases": []
+    },
+    {
+     "name": "Poole",
+     "aliases": [
+      "poole.py"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "myles/awesome-static-generators",
+     "path": "README.md",
+     "why": "lists minimal script generators"
+    },
+    {
+     "kind": "url",
+     "ref": "https://suckless.org/rocks/",
+     "path": "",
+     "why": "lists minimalist Unix site tools"
+    }
+   ]
+  },
+  {
+   "kind": "documentation and book generators",
+   "why": "jamstack.org targets websites and blogs, so many docs and book toolchains from science, R and framework ecosystems are missing.",
+   "answers": [
+    {
+     "name": "Quarto",
+     "aliases": []
+    },
+    {
+     "name": "Jupyter Book",
+     "aliases": [
+      "jupyter-book"
+     ]
+    },
+    {
+     "name": "bookdown",
+     "aliases": []
+    },
+    {
+     "name": "VitePress",
+     "aliases": []
+    },
+    {
+     "name": "Rspress",
+     "aliases": []
+    },
+    {
+     "name": "Starlight",
+     "aliases": [
+      "Astro Starlight"
+     ]
+    },
+    {
+     "name": "Nextra",
+     "aliases": []
+    },
+    {
+     "name": "Retype",
+     "aliases": []
+    },
+    {
+     "name": "HonKit",
+     "aliases": [
+      "honkit"
+     ]
+    },
+    {
+     "name": "Zensical",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "myles/awesome-static-generators",
+     "path": "README.md",
+     "why": "has a documentation-generators section"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Static website generators",
+     "path": "",
+     "why": "covers docs tools with articles"
+    }
+   ]
+  },
+  {
+   "kind": "Emacs Org-mode publishing tools",
+   "why": "Org-based tools live inside the Emacs ecosystem and are listed on Worg rather than on web-industry directories.",
+   "answers": [
+    {
+     "name": "ox-publish",
+     "aliases": [
+      "org-publish",
+      "Org publish"
+     ]
+    },
+    {
+     "name": "org-static-blog",
+     "aliases": []
+    },
+    {
+     "name": "Org-page",
+     "aliases": [
+      "org-page"
+     ]
+    },
+    {
+     "name": "weblorg",
+     "aliases": []
+    },
+    {
+     "name": "Firn",
+     "aliases": []
+    },
+    {
+     "name": "Muse",
+     "aliases": [
+      "Emacs Muse"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://orgmode.org/worg/org-blog-wiki.html",
+     "path": "",
+     "why": "Worg list of Org blogging and wiki tools"
+    }
+   ]
+  },
+  {
+   "kind": "Perl and PHP generators",
+   "why": "Generators from older language communities predate the Jamstack directory, and their authors seldom added them to it.",
+   "answers": [
+    {
+     "name": "Statocles",
+     "aliases": []
+    },
+    {
+     "name": "Sculpin",
+     "aliases": []
+    },
+    {
+     "name": "Couscous",
+     "aliases": []
+    },
+    {
+     "name": "Spress",
+     "aliases": []
+    },
+    {
+     "name": "Phrozn",
+     "aliases": []
+    },
+    {
+     "name": "PieCrust",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "pinceladasdaweb/Static-Site-Generators",
+     "path": "README.md",
+     "why": "lists PHP and Perl generators"
+    },
+    {
+     "kind": "github",
+     "ref": "myles/awesome-static-generators",
+     "path": "README.md",
+     "why": "grouped by language"
+    }
+   ]
+  },
+  {
+   "kind": "notes and digital-garden publishers",
+   "why": "Recent tools that publish Obsidian-style notes as sites come from the PKM community, which these sources do not cover.",
+   "answers": [
+    {
+     "name": "Quartz",
+     "aliases": [
+      "Quartz 4"
+     ]
+    },
+    {
+     "name": "Marmite",
+     "aliases": []
+    },
+    {
+     "name": "Tiddlywiki static export",
+     "aliases": []
+    },
+    {
+     "name": "neuron",
+     "aliases": [
+      "Neuron"
+     ]
+    },
+    {
+     "name": "Emanote",
+     "aliases": []
+    },
+    {
+     "name": "Perlite",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MaggieAppleton/digital-gardeners",
+     "path": "README.md",
+     "why": "lists digital garden tools"
+    }
+   ]
+  }
+ ]
+}

@@ -7,12 +7,88 @@
    "when": "2026-12-07"
   }
  ],
+ "/dev/acpi_thermal_rel": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called acpi_thermal_rel",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/acrn_hsm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called acrn_hsm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/alarm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called alarm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/ashmem": [
+  {
+   "source": "github:aosp-mirror/platform_system_core rootdir/ueventd.rc",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ashmem",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/binder": [
+  {
+   "source": "github:aosp-mirror/platform_system_core rootdir/ueventd.rc",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called binder",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/binderfs/binder-control": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called binder-control",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/cachefiles": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called cachefiles",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "/dev/capi20": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "/dev/chsc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called chsc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "/dev/cpu_dma_latency": [
@@ -23,12 +99,122 @@
    "when": "2026-12-21"
   }
  ],
+ "/dev/cros_ec": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called cros_ec",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/crypto/nx-gzip": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called nx-gzip",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/dlm-control": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called /dev/misc/dlm-control, dlm-control",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/dlm-monitor": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called /dev/misc/dlm-monitor, dlm-monitor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/dlm_plock": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called /dev/misc/dlm_plock, dlm_plock",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/dma_heap/system": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called dma_heap/system",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "/dev/dri/renderD128": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "/dev/dxg": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called dxg",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/ecryptfs": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ecryptfs",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/freefall": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called freefall",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/gpiomem": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called gpiomem",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/hmcdrv": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called hmcdrv",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/hsmp": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called hsmp",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/hwbinder": [
+  {
+   "source": "github:aosp-mirror/platform_system_core rootdir/ueventd.rc",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called hwbinder",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "/dev/i2o/ctl": [
@@ -47,6 +233,30 @@
    "when": "2026-12-21"
   }
  ],
+ "/dev/iommu": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called iommu, iommufd",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/ion": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ion",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/isst_interface": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called isst_interface",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "/dev/kfd": [
   {
    "source": "model memory",
@@ -55,12 +265,114 @@
    "when": "2026-12-21"
   }
  ],
+ "/dev/megaraid_sas_ioctl_node": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called megaraid_sas_ioctl_node",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/mpt2ctl": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called mpt2ctl",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/mpt3ctl": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called mpt3ctl",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/mshv": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called mshv",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/nitro_enclaves": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called nitro_enclaves",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/ntsync": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ntsync",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/nvidia-modeset": [
+  {
+   "source": "github:NVIDIA/nvidia-modprobe modprobe-utils/nvidia-modprobe-utils.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called nvidia-modeset",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/nvidia-uvm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called nvidia-uvm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/nvidia-uvm-tools": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called nvidia-uvm-tools",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "/dev/nvme-fabrics": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "/dev/opal-prd": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called opal-prd",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/papr-vpd": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called papr-vpd",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/pkey": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called pkey",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "/dev/ptmx": [
@@ -87,12 +399,36 @@
    "when": "2026-12-21"
   }
  ],
+ "/dev/sev-guest": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called sev-guest",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "/dev/sgx_enclave": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "/dev/sgx_provision": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called /dev/sgx/provision, sgx_provision",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/sgx_vepc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called sgx_vepc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "/dev/snd/seq": [
@@ -109,6 +445,22 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "/dev/surface/aggregator": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called surface/aggregator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/tdx_guest": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called tdx_guest",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "/dev/tty": [
@@ -143,12 +495,108 @@
    "when": "2026-12-21"
   }
  ],
+ "/dev/uleds": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called uleds",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/uv": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called uv",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/vboxdrv": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called vboxdrv",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/vboxdrvu": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called vboxdrvu",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/vboxguest": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called vboxguest",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/vboxnetctl": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called vboxnetctl",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/vc-mem": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called vc-mem",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/vchiq": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called vchiq",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/vcio": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called vcio",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/vcsm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called vcsm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/vcsm-cma": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called vcsm-cma",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "/dev/vcsu": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "/dev/vduse/control": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called vduse/control",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "/dev/vga_arbiter": [
@@ -167,12 +615,138 @@
    "when": "2026-12-21"
   }
  ],
+ "/dev/vhost-scsi": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called vhost-scsi",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/vmci": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called vmci",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/vmcp": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called vmcp",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/vndbinder": [
+  {
+   "source": "github:aosp-mirror/platform_system_core rootdir/ueventd.rc",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called vndbinder",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "/dev/vsock": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "/dev/wmi/dell-smbios": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called dell-smbios",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/xen/evtchn": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called evtchn, xen/evtchn",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/xen/gntalloc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called gntalloc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/xen/gntdev": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called gntdev, xen/gntdev",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/xen/hypercall": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called xen hypercall",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/xen/privcmd": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called privcmd",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/xen/xenbus": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called xenbus",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/xen/xenbus_backend": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called xenbus_backend",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/xt_qtaguid": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called xt_qtaguid",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/z90crypt": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called z90crypt",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "/dev/zfs": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called zfs",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

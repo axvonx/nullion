@@ -1,0 +1,23 @@
+--- opus call, 44s, exit 0, prompt 9218 chars, stdout 8498 chars
+", "Apollo DSEE"]},
+{"name": "Projector", "aliases": ["MPW Projector"]},
+{"name": "Adele", "aliases": ["Adele configuration manager"]},
+{"name": "ShapeTools", "aliases": ["shape toolkit", "shape"]},
+{"name": "Stellation", "aliases": ["Eclipse Stellation"]}
+], "sources": [
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/List_of_version-control_software", "path": "", "why": "may cover historical and niche systems"},
+{"kind": "local", "ref": "refs/foldoc-Dictionary.txt", "path": "", "why": "entries for 1980s and 1990s tools"}
+]},
+{"kind": "game-art, design and chip-design version control", "why": "These are sold to artists and hardware engineers, so they are filed under asset or design data management instead of version control.", "answers": [
+{"name": "Alienbrain", "aliases": ["NXN Alienbrain", "Avid Alienbrain"]},
+{"name": "Unity Asset Server", "aliases": ["Asset Server"]},
+{"name": "Abstract", "aliases": ["Abstract for Sketch"]},
+{"name": "DesignSync", "aliases": ["Synchronicity DesignSync", "ENOVIA DesignSync"]},
+{"name": "Cliosoft SOS", "aliases": ["SOS", "ClioSoft", "Keysight SOS"]},
+{"name": "IC Manage", "aliases": ["IC Manage GDP", "Global Design Platform"]}
+], "sources": [
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Comparison_of_version-control_software", "path": "", "why": "may include asset-oriented systems"},
+{"kind": "url", "ref": "https://docs.unity3d.com/Manual/VersionControl.html", "path": "", "why": "systems integrated with a game engine"}
+]}
+]}
+stderr: usage: 6727 in, 5624 out

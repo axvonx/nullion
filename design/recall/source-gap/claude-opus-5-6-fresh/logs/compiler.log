@@ -1,0 +1,27 @@
+--- opus call, 28s, exit 0, prompt 9358 chars, stdout 8452 chars
+: ["AT-3"]},
+{"name": "NELIAC", "aliases": []},
+{"name": "Whetstone Algol", "aliases": ["Kidsgrove Algol"]}
+], "sources": [
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/History_of_compiler_construction", "path": "", "why": "names early compilers"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/ALGOL_60", "path": "", "why": "table of ALGOL 60 implementations"},
+{"kind": "local", "ref": "refs/foldoc-Dictionary.txt", "path": "", "why": "entries for many historical languages and compilers"}
+]},
+{"kind": "Small self-hosted, bootstrap and hobby C compilers", "why": "They live as personal GitHub projects with no Wikipedia article and often no compiler package in nixpkgs.", "answers": [
+{"name": "chibicc", "aliases": []},
+{"name": "8cc", "aliases": []},
+{"name": "9cc", "aliases": []},
+{"name": "cproc", "aliases": []},
+{"name": "lacc", "aliases": []},
+{"name": "SmallerC", "aliases": ["Smaller C", "smlrc"]},
+{"name": "M2-Planet", "aliases": []},
+{"name": "GNU Mes", "aliases": ["mescc", "Mes"]},
+{"name": "c4", "aliases": ["C in four functions"]},
+{"name": "kefir", "aliases": ["kefir C compiler"]}
+], "sources": [
+{"kind": "github", "ref": "aalhour/awesome-compilers", "path": "README.md", "why": "lists small and educational compilers"},
+{"kind": "url", "ref": "https://bootstrappable.org/projects.html", "path": "", "why": "bootstrap compiler projects"},
+{"kind": "github", "ref": "oriansj/M2-Planet", "path": "README.md", "why": "confirms the bootstrap-chain compiler"}
+]}
+]}
+stderr: usage: 6992 in, 4002 out

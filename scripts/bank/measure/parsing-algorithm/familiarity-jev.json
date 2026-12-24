@@ -158,5 +158,181 @@
  "GLL parser": {
   "score": 1.38,
   "confidence": 0.71
+ },
+ "LR": {
+  "score": 2.91,
+  "confidence": 0.43
+ },
+ "Predictive parser": {
+  "score": 2.66,
+  "confidence": 0.58
+ },
+ "Simple precedence parser": {
+  "score": 1.23,
+  "confidence": 0.75
+ },
+ "Eisner's algorithm": {
+  "score": 0.74,
+  "confidence": 0.73
+ },
+ "Bounded-context parser": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "Canonical LR(1) parser": {
+  "score": 1.58,
+  "confidence": 0.62
+ },
+ "GLL": {
+  "score": 1.22,
+  "confidence": 0.74
+ },
+ "ALL(*)": {
+  "score": 1.04,
+  "confidence": 0.72
+ },
+ "SLL": {
+  "score": 2.0,
+  "confidence": 0.43
+ },
+ "Burke–Fisher error repair": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "Scannerless parsing": {
+  "score": 1.31,
+  "confidence": 0.72
+ },
+ "Aycock–Horspool algorithm": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "Graham–Harrison–Ruzzo algorithm": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "LALR(k)": {
+  "score": 2.38,
+  "confidence": 0.62
+ },
+ "Samelson–Bauer algorithm": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "head-corner parsing": {
+  "score": 0.74,
+  "confidence": 0.7
+ },
+ "probabilistic CYK": {
+  "score": 1.27,
+  "confidence": 0.72
+ },
+ "A* parsing": {
+  "score": 0.81,
+  "confidence": 0.7
+ },
+ "Covington's algorithm": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "SRNGLR": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "arc-eager parsing": {
+  "score": 0.9,
+  "confidence": 0.74
+ },
+ "arc-standard parsing": {
+  "score": 0.7,
+  "confidence": 0.7
+ },
+ "Left-corner chart parser": {
+  "score": 0.83,
+  "confidence": 0.71
+ },
+ "Augmented transition network": {
+  "score": 1.14,
+  "confidence": 0.73
+ },
+ "BRNGLR": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "Irons' algorithm": {
+  "score": 1.19,
+  "confidence": 0.4
+ },
+ "LC(k)": {
+  "score": 1.33,
+  "confidence": 0.64
+ },
+ "LL-regular parsing": {
+  "score": 0.99,
+  "confidence": 0.7
+ },
+ "Lang's algorithm": {
+  "score": 1.16,
+  "confidence": 0.44
+ },
+ "Leo's algorithm": {
+  "score": 0.69,
+  "confidence": 0.65
+ },
+ "RNGLR": {
+  "score": 0.77,
+  "confidence": 0.72
+ },
+ "SLL(k)": {
+  "score": 1.56,
+  "confidence": 0.62
+ },
+ "Sakai's algorithm": {
+  "score": 0.33,
+  "confidence": 0.82
+ },
+ "mixed strategy precedence parsing": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "recursive ascent-descent parsing": {
+  "score": 0.88,
+  "confidence": 0.7
+ },
+ "weak precedence parsing": {
+  "score": 0.86,
+  "confidence": 0.76
+ },
+ "Bounded right context parsing": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "Lane tracing": {
+  "score": 0.35,
+  "confidence": 0.85
+ },
+ "NQLALR": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "Parsing with zippers": {
+  "score": 1.04,
+  "confidence": 0.71
+ },
+ "RIGLR": {
+  "score": 0.93,
+  "confidence": 0.73
+ },
+ "Stolcke's algorithm": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "arc-hybrid parsing": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "easy-first parsing": {
+  "score": 1.01,
+  "confidence": 0.75
  }
 }

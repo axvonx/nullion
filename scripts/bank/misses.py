@@ -161,13 +161,18 @@ Reply with ONLY a JSON list, one object per guess, in the same order:
 def judge_split(prompt: str, accepts: str, guesses: list[str], log: pathlib.Path, scope: str = "") -> list[dict]:
     """judge(), halving a batch whose replies stayed malformed after the retry (a list one short, an item out of
     order) until single guesses: one bad batch of a 7,241-item paste failed the whole category and threw away 289
-    good ones (penetration-testing-tool, 2026-12-07). A single guess that still fails raises, as does any failure
-    of the call itself (a usage limit, a crash): those are never split."""
+    good ones (penetration-testing-tool, 2026-12-07). A single guess that still gets a malformed
+    reply is marked unsure, so it goes to the reviewer (a scraped PGP fingerprint, answered as ten names, failed all of
+    sigint-codename, 2026-12-22). A failure of the call itself (a usage limit, a crash) raises: never split."""
     try:
         return judge(prompt, accepts, guesses, log, scope)
     except llm.LLMError as e:
-        if len(guesses) == 1 or "failed after" not in str(e):
+        if "failed after" not in str(e):
             raise
+        if len(guesses) == 1:
+            llm._log(log, f"!!! {guesses[0]!r} marked unsure: {str(e)[:200]}")
+            return [{"guess": guesses[0], "member": False, "unsure": True, "name": guesses[0].replace("|", "/"),
+                     "tier": "heisenbug", "why": "the judge's reply stayed malformed for this one name"}]
         llm._log(log, f"!!! splitting a batch of {len(guesses)} after: {str(e)[:200]}")
         h = len(guesses) // 2
         return (judge_split(prompt, accepts, guesses[:h], log, scope)

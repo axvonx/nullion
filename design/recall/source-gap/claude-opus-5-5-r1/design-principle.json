@@ -1,0 +1,405 @@
+{
+ "cid": "design-principle",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Practitioner maxims from books, blogs and talks",
+   "why": "The harvest used Category:Design and Category:Object-oriented programming, not the category that collects programming principles, and source trees seldom name blog-era maxims.",
+   "answers": [
+    {
+     "name": "Rule of three",
+     "aliases": [
+      "three strikes and you refactor"
+     ]
+    },
+    {
+     "name": "Boy Scout rule",
+     "aliases": [
+      "leave the campground cleaner"
+     ]
+    },
+    {
+     "name": "Composition over inheritance",
+     "aliases": [
+      "favor composition over inheritance",
+      "composite reuse principle"
+     ]
+    },
+    {
+     "name": "Convention over configuration",
+     "aliases": [
+      "coding by convention"
+     ]
+    },
+    {
+     "name": "Program to an interface, not an implementation",
+     "aliases": [
+      "program to an interface"
+     ]
+    },
+    {
+     "name": "Parse, don't validate",
+     "aliases": [
+      "parse don't validate"
+     ]
+    },
+    {
+     "name": "Make illegal states unrepresentable",
+     "aliases": [
+      "make invalid states unrepresentable"
+     ]
+    },
+    {
+     "name": "Functional core, imperative shell",
+     "aliases": [
+      "functional core imperative shell"
+     ]
+    },
+    {
+     "name": "AHA programming",
+     "aliases": [
+      "avoid hasty abstractions"
+     ]
+    },
+    {
+     "name": "Principle of least power",
+     "aliases": [
+      "rule of least power"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Programming principles",
+     "path": "",
+     "why": "enumerates named programming principles"
+    },
+    {
+     "kind": "github",
+     "ref": "dwmkerr/hacker-laws",
+     "path": "README.md",
+     "why": "principles section lists practitioner maxims"
+    }
+   ]
+  },
+  {
+   "kind": "Eponymous laws of software and teams",
+   "why": "Folklore laws live in essays and adage lists, not in source trees or the design and OOP categories.",
+   "answers": [
+    {
+     "name": "Hyrum's law",
+     "aliases": [
+      "law of implicit interfaces"
+     ]
+    },
+    {
+     "name": "Kernighan's law",
+     "aliases": []
+    },
+    {
+     "name": "Lehman's laws of software evolution",
+     "aliases": [
+      "Lehman's laws"
+     ]
+    },
+    {
+     "name": "Wirth's law",
+     "aliases": []
+    },
+    {
+     "name": "Linus's law",
+     "aliases": [
+      "given enough eyeballs, all bugs are shallow"
+     ]
+    },
+    {
+     "name": "Zawinski's law",
+     "aliases": [
+      "law of software envelopment"
+     ]
+    },
+    {
+     "name": "Law of leaky abstractions",
+     "aliases": [
+      "leaky abstraction law",
+      "Spolsky's law"
+     ]
+    },
+    {
+     "name": "Goodhart's law",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "dwmkerr/hacker-laws",
+     "path": "README.md",
+     "why": "laws section enumerates eponymous laws"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Software engineering folklore",
+     "path": "",
+     "why": "collects named software adages and laws"
+    }
+   ]
+  },
+  {
+   "kind": "Package and component principles (Martin, Meyer)",
+   "why": "Principles that operate at the package or module level, and Meyer's book-named principles, sit outside the OOP category and are not cited in code.",
+   "answers": [
+    {
+     "name": "Reuse/release equivalence principle",
+     "aliases": [
+      "REP",
+      "release reuse equivalency principle"
+     ]
+    },
+    {
+     "name": "Common closure principle",
+     "aliases": [
+      "CCP"
+     ]
+    },
+    {
+     "name": "Common reuse principle",
+     "aliases": [
+      "CRP"
+     ]
+    },
+    {
+     "name": "Acyclic dependencies principle",
+     "aliases": [
+      "ADP"
+     ]
+    },
+    {
+     "name": "Stable dependencies principle",
+     "aliases": [
+      "SDP"
+     ]
+    },
+    {
+     "name": "Stable abstractions principle",
+     "aliases": [
+      "SAP"
+     ]
+    },
+    {
+     "name": "Uniform access principle",
+     "aliases": []
+    },
+    {
+     "name": "Single choice principle",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Package_principles",
+     "path": "",
+     "why": "lists Martin's six package principles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Uniform_access_principle",
+     "path": "",
+     "why": "Meyer's principle article"
+    }
+   ]
+  },
+  {
+   "kind": "Classic and modern security design principles",
+   "why": "Category:Computer security holds thousands of attacks and products, so the full Saltzer and Schroeder list and later principles get lost.",
+   "answers": [
+    {
+     "name": "Economy of mechanism",
+     "aliases": []
+    },
+    {
+     "name": "Open design",
+     "aliases": []
+    },
+    {
+     "name": "Separation of privilege",
+     "aliases": [
+      "privilege separation"
+     ]
+    },
+    {
+     "name": "Least common mechanism",
+     "aliases": [
+      "principle of least common mechanism"
+     ]
+    },
+    {
+     "name": "Psychological acceptability",
+     "aliases": []
+    },
+    {
+     "name": "Kerckhoffs's principle",
+     "aliases": [
+      "Kerckhoffs's law",
+      "Shannon's maxim"
+     ]
+    },
+    {
+     "name": "Secure by default",
+     "aliases": [
+      "secure defaults"
+     ]
+    },
+    {
+     "name": "Separation of duties",
+     "aliases": [
+      "segregation of duties"
+     ]
+    },
+    {
+     "name": "Zero trust",
+     "aliases": [
+      "never trust, always verify"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Saltzer_and_Schroeder%27s_design_principles",
+     "path": "",
+     "why": "enumerates the eight original principles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Secure_by_design",
+     "path": "",
+     "why": "lists modern secure-design principles"
+    }
+   ]
+  },
+  {
+   "kind": "Internet and Unix architecture principles",
+   "why": "These are stated in RFCs and Unix philosophy books, not in code comments or the harvested design categories.",
+   "answers": [
+    {
+     "name": "End-to-end principle",
+     "aliases": [
+      "end-to-end argument"
+     ]
+    },
+    {
+     "name": "Fate-sharing",
+     "aliases": [
+      "fate sharing"
+     ]
+    },
+    {
+     "name": "Separation of mechanism and policy",
+     "aliases": [
+      "mechanism not policy"
+     ]
+    },
+    {
+     "name": "Worse is better",
+     "aliases": [
+      "New Jersey style"
+     ]
+    },
+    {
+     "name": "Rule of silence",
+     "aliases": []
+    },
+    {
+     "name": "Rule of composition",
+     "aliases": []
+    },
+    {
+     "name": "Rule of repair",
+     "aliases": []
+    },
+    {
+     "name": "Rule of modularity",
+     "aliases": []
+    },
+    {
+     "name": "Rule of parsimony",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.rfc-editor.org/rfc/rfc1958",
+     "path": "",
+     "why": "Architectural Principles of the Internet"
+    },
+    {
+     "kind": "url",
+     "ref": "http://www.catb.org/esr/writings/taoup/html/ch01s06.html",
+     "path": "",
+     "why": "enumerates Raymond's 17 Unix rules"
+    }
+   ]
+  },
+  {
+   "kind": "UI and UX design laws",
+   "why": "HCI laws come from psychology and UX literature that none of the harvested kernel trees or categories cover.",
+   "answers": [
+    {
+     "name": "Fitts's law",
+     "aliases": [
+      "Fitts' law"
+     ]
+    },
+    {
+     "name": "Hick's law",
+     "aliases": [
+      "Hick–Hyman law"
+     ]
+    },
+    {
+     "name": "Jakob's law",
+     "aliases": []
+    },
+    {
+     "name": "Doherty threshold",
+     "aliases": []
+    },
+    {
+     "name": "Miller's law",
+     "aliases": [
+      "seven plus or minus two"
+     ]
+    },
+    {
+     "name": "Progressive disclosure",
+     "aliases": []
+    },
+    {
+     "name": "Law of proximity",
+     "aliases": [
+      "proximity principle"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://lawsofux.com/",
+     "path": "",
+     "why": "enumerates named UX laws"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Human–computer interaction",
+     "path": "",
+     "why": "HCI laws and principles"
+    }
+   ]
+  }
+ ]
+}

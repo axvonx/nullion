@@ -1124,3 +1124,32 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-22
 
 - tcpreplay-edit (suggested: heisenbug) — tcpreplay-edit is a command within the tcpreplay suite, not a separate tool.
+
+## 2026-12-22
+
+- AWS-IAM-Privilege-Escalation | AWS-IAM-Privilege-Escalation by RhinoSecurityLabs (suggested: race) — Repository of escalation methods and scripts, not a named tool.
+- Cloud Sniper (suggested: race) — Defensive cloud incident-response and SOC platform, not a testing tool.
+- Cloudmarker (suggested: race) — Defensive cloud monitoring framework.
+- Deepfence ThreatMapper (suggested: leak) — Cloud security posture/vulnerability platform, not a penetration testing tool; same as ThreatMapper.
+- ElectricEye (suggested: race) — AWS security posture monitoring tool, not pentesting.
+- Hammer (suggested: leak) — Hammer is a cloud security posture scanner, not pentesting.
+- IAM Zero (suggested: heisenbug) — IAM policy least-privilege tool, defensive.
+- InfraScan (suggested: heisenbug) — Defensive infrastructure scanning tool.
+- Lambda Guard (suggested: race) — Lambda auditing tool, defensive.
+- Metabadger (suggested: race) — Defensive tool for AWS metadata service hardening.
+- SadCloud (suggested: race) — Generates insecure cloud infrastructure for testing, not a pentest tool.
+- Security Monkey (suggested: leak) — Defensive monitoring tool for AWS policies.
+- Serverless Goat (suggested: heisenbug) — Intentionally vulnerable training app, not a pentest tool.
+- SkyWrapper (suggested: heisenbug) — Defensive tool detecting abuse of AWS temporary tokens.
+- Steampipe (suggested: race) — Queries cloud APIs with SQL; not a pentest tool.
+- TerraGoat (suggested: heisenbug) — Intentionally vulnerable Terraform training project.
+- Terrascan (suggested: heisenbug) — Static analysis for IaC, defensive.
+- ThreatMapper (suggested: race) — Cloud security platform, not a pentest tool.
+- WrongSecrets (suggested: heisenbug) — Intentionally vulnerable training app.
+- Zeus (suggested: npe) — AWS best-practice compliance auditor; ambiguous name, defensive.
+- auditkube (suggested: heisenbug) — Kubernetes audit tool, defensive.
+- aws-allowlister (suggested: heisenbug) — Policy allowlist generator, defensive.
+- aws-firewall-factory (suggested: heisenbug) — Firewall management tool, defensive.
+- CloudGoat (suggested: race) — Intentionally vulnerable AWS environment for training.
+- KICS (suggested: heisenbug) — IaC static analysis, defensive.
+- tfsec (suggested: heisenbug) — Terraform static analysis, defensive.

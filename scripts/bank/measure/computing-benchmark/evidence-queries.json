@@ -1919,5 +1919,2020 @@
    "imagenet challenge",
    null
   ]
+ ],
+ "MiBench": [
+  [
+   "mibench",
+   null
+  ]
+ ],
+ "Basemark Web": [
+  [
+   "basemark web",
+   null
+  ]
+ ],
+ "YSlow": [
+  [
+   "yslow",
+   null
+  ]
+ ],
+ "RadView WebLOAD": [
+  [
+   "webload",
+   null
+  ]
+ ],
+ "Flent": [
+  [
+   "flent",
+   null
+  ]
+ ],
+ "TATP Benchmark": [
+  [
+   "tatp benchmark",
+   null
+  ],
+  [
+   "telecom application transaction processing",
+   null
+  ]
+ ],
+ "SPLASH-2": [
+  [
+   "splash-2",
+   null
+  ],
+  [
+   "splash2",
+   null
+  ]
+ ],
+ "Embench": [
+  [
+   "embench",
+   null
+  ]
+ ],
+ "OpenSearch Benchmark": [
+  [
+   "opensearch benchmark",
+   null
+  ],
+  [
+   "opensearch-benchmark",
+   null
+  ]
+ ],
+ "IO500": [
+  [
+   "io500",
+   null
+  ]
+ ],
+ "tcpkali": [
+  [
+   "tcpkali",
+   null
+  ]
+ ],
+ "cpuburn": [
+  [
+   "cpuburn",
+   null
+  ]
+ ],
+ "KITTI": [
+  [
+   "kitti",
+   null
+  ]
+ ],
+ "ULPMark": [
+  [
+   "ulpmark",
+   null
+  ]
+ ],
+ "s3-benchmark": [
+  [
+   "s3-benchmark",
+   null
+  ]
+ ],
+ "HPC Challenge RandomAccess": [
+  [
+   "hpc challenge randomaccess",
+   null
+  ],
+  [
+   "randomaccess",
+   "hpcc"
+  ]
+ ],
+ "Fortio": [
+  [
+   "fortio",
+   null
+  ]
+ ],
+ "DeathStarBench": [
+  [
+   "deathstarbench",
+   null
+  ]
+ ],
+ "Face Recognition Vendor Test": [
+  [
+   "frvt",
+   null
+  ],
+  [
+   "face recognition vendor test",
+   null
+  ]
+ ],
+ "AgentBench": [
+  [
+   "agentbench",
+   null
+  ]
+ ],
+ "ARES-6": [
+  [
+   "ares-6",
+   null
+  ]
+ ],
+ "MotionMark": [
+  [
+   "motionmark",
+   null
+  ]
+ ],
+ "Join Order Benchmark": [
+  [
+   "join order benchmark",
+   null
+  ],
+  [
+   "job",
+   "imdb"
+  ]
+ ],
+ "LoadRunner": [
+  [
+   "loadrunner",
+   null
+  ]
+ ],
+ "Goose": [
+  [
+   "goose",
+   "load"
+  ]
+ ],
+ "db_bench": [
+  [
+   "db_bench",
+   null
+  ]
+ ],
+ "vLLM Performance Benchmark": [
+  [
+   "vllm performance benchmark",
+   null
+  ],
+  [
+   "vllm benchmark",
+   null
+  ]
+ ],
+ "SiSoftware Sandra": [
+  [
+   "sisoftware sandra",
+   null
+  ],
+  [
+   "sisoft sandra",
+   null
+  ],
+  [
+   "sandra",
+   "benchmark"
+  ]
+ ],
+ "PHPBenchmarks": [
+  [
+   "phpbenchmarks",
+   null
+  ]
+ ],
+ "Open Graph Benchmark": [
+  [
+   "open graph benchmark",
+   null
+  ],
+  [
+   "ogb",
+   "graph"
+  ]
+ ],
+ "TRex": [
+  [
+   "trex",
+   "traffic"
+  ]
+ ],
+ "AS SSD Benchmark": [
+  [
+   "as ssd benchmark",
+   null
+  ],
+  [
+   "as ssd",
+   null
+  ]
+ ],
+ "Fraps": [
+  [
+   "fraps",
+   null
+  ]
+ ],
+ "LoadView": [
+  [
+   "loadview",
+   "load"
+  ]
+ ],
+ "Intel Memory Latency Checker": [
+  [
+   "intel memory latency checker",
+   null
+  ],
+  [
+   "intel mlc",
+   null
+  ]
+ ],
+ "FurMark": [
+  [
+   "furmark",
+   null
+  ]
+ ],
+ "FinanceBench": [
+  [
+   "financebench",
+   null
+  ]
+ ],
+ "CoreMark-PRO": [
+  [
+   "coremark-pro",
+   null
+  ],
+  [
+   "coremark pro",
+   null
+  ]
+ ],
+ "ILSVRC": [
+  [
+   "ilsvrc",
+   null
+  ]
+ ],
+ "ATTO Disk Benchmark": [
+  [
+   "atto disk benchmark",
+   null
+  ],
+  [
+   "atto benchmark",
+   null
+  ]
+ ],
+ "autocannon": [
+  [
+   "autocannon",
+   "http"
+  ]
+ ],
+ "BlazeMeter": [
+  [
+   "blazemeter",
+   null
+  ]
+ ],
+ "cassandra-stress": [
+  [
+   "cassandra-stress",
+   null
+  ]
+ ],
+ "Large Text Compression Benchmark": [
+  [
+   "large text compression benchmark",
+   null
+  ],
+  [
+   "ltcb",
+   null
+  ]
+ ],
+ "OCCT": [
+  [
+   "occt",
+   null
+  ]
+ ],
+ "BigCodeBench": [
+  [
+   "bigcodebench",
+   null
+  ]
+ ],
+ "ClickBench": [
+  [
+   "clickbench",
+   null
+  ]
+ ],
+ "WebLOAD": [
+  [
+   "webload",
+   null
+  ]
+ ],
+ "drill": [
+  [
+   "drill",
+   "benchmark"
+  ]
+ ],
+ "DeepSparse Benchmark": [
+  [
+   "deepsparse benchmark",
+   null
+  ],
+  [
+   "deepsparse",
+   "benchmark"
+  ]
+ ],
+ "BurnInTest": [
+  [
+   "burnintest",
+   null
+  ]
+ ],
+ "Norton SI": [
+  [
+   "norton si",
+   "cpu"
+  ]
+ ],
+ "MobileMark": [
+  [
+   "mobilemark",
+   null
+  ]
+ ],
+ "Artillery": [
+  [
+   "artillery",
+   "load"
+  ]
+ ],
+ "BRL-CAD": [
+  [
+   "brl-cad",
+   "benchmark"
+  ]
+ ],
+ "AI-Benchmark": [
+  [
+   "ai-benchmark",
+   null
+  ]
+ ],
+ "GSM8K": [
+  [
+   "gsm8k",
+   null
+  ]
+ ],
+ "ann-benchmarks": [
+  [
+   "ann-benchmarks",
+   null
+  ],
+  [
+   "ann benchmarks",
+   null
+  ]
+ ],
+ "MTEB": [
+  [
+   "mteb",
+   null
+  ],
+  [
+   "massive text embedding benchmark",
+   null
+  ]
+ ],
+ "SPECworkstation": [
+  [
+   "specworkstation",
+   null
+  ]
+ ],
+ "MathVista": [
+  [
+   "mathvista",
+   null
+  ]
+ ],
+ "LDBC Social Network Benchmark": [
+  [
+   "ldbc snb",
+   null
+  ],
+  [
+   "ldbc social network benchmark",
+   null
+  ]
+ ],
+ "Lighthouse": [
+  [
+   "lighthouse",
+   "performance"
+  ],
+  [
+   "google lighthouse",
+   null
+  ]
+ ],
+ "slapper": [
+  [
+   "slapper",
+   "load"
+  ]
+ ],
+ "CUTEr": [
+  [
+   "cuter",
+   "optimization"
+  ],
+  [
+   "constrained and unconstrained testing environment",
+   null
+  ]
+ ],
+ "hdparm": [
+  [
+   "hdparm",
+   null
+  ]
+ ],
+ "sockperf": [
+  [
+   "sockperf",
+   null
+  ]
+ ],
+ "LinkBench": [
+  [
+   "linkbench",
+   null
+  ]
+ ],
+ "DxOMark": [
+  [
+   "dxomark",
+   null
+  ]
+ ],
+ "Basemark GPU": [
+  [
+   "basemark gpu",
+   null
+  ]
+ ],
+ "Renaissance Benchmark Suite": [
+  [
+   "renaissance benchmark suite",
+   null
+  ],
+  [
+   "renaissance",
+   "jvm"
+  ]
+ ],
+ "The Grinder": [
+  [
+   "the grinder",
+   "load"
+  ],
+  [
+   "grinder",
+   "jython"
+  ]
+ ],
+ "nvbandwidth": [
+  [
+   "nvbandwidth",
+   null
+  ]
+ ],
+ "MMBench": [
+  [
+   "mmbench",
+   null
+  ]
+ ],
+ "httping": [
+  [
+   "httping",
+   null
+  ]
+ ],
+ "CloudSuite": [
+  [
+   "cloudsuite",
+   null
+  ]
+ ],
+ "Molotov": [
+  [
+   "molotov",
+   "load"
+  ]
+ ],
+ "TorchBench": [
+  [
+   "torchbench",
+   null
+  ],
+  [
+   "pytorch benchmarks",
+   null
+  ]
+ ],
+ "rewrk": [
+  [
+   "rewrk",
+   null
+  ]
+ ],
+ "V-Ray Benchmark": [
+  [
+   "v-ray benchmark",
+   null
+  ],
+  [
+   "vray benchmark",
+   null
+  ]
+ ],
+ "MT-Bench": [
+  [
+   "mt-bench",
+   null
+  ],
+  [
+   "mt bench",
+   null
+  ]
+ ],
+ "MLMark": [
+  [
+   "mlmark",
+   null
+  ]
+ ],
+ "FrontierMath": [
+  [
+   "frontiermath",
+   null
+  ]
+ ],
+ "openssl speed": [
+  [
+   "openssl speed",
+   null
+  ]
+ ],
+ "IntelBurnTest": [
+  [
+   "intelburntest",
+   null
+  ]
+ ],
+ "GAIA": [
+  [
+   "gaia",
+   "benchmark"
+  ],
+  [
+   "general ai assistants",
+   null
+  ]
+ ],
+ "h2load": [
+  [
+   "h2load",
+   null
+  ]
+ ],
+ "MLE-bench": [
+  [
+   "mle-bench",
+   null
+  ]
+ ],
+ "LULESH": [
+  [
+   "lulesh",
+   null
+  ]
+ ],
+ "AIDA64": [
+  [
+   "aida64",
+   null
+  ]
+ ],
+ "curl-loader": [
+  [
+   "curl-loader",
+   null
+  ]
+ ],
+ "iCOMP": [
+  [
+   "icomp",
+   "intel"
+  ]
+ ],
+ "LiveBench": [
+  [
+   "livebench",
+   null
+  ]
+ ],
+ "SYSmark": [
+  [
+   "sysmark",
+   null
+  ]
+ ],
+ "Yandex.Tank": [
+  [
+   "yandex.tank",
+   null
+  ],
+  [
+   "yandex tank",
+   null
+  ]
+ ],
+ "Star Schema Benchmark": [
+  [
+   "star schema benchmark",
+   null
+  ],
+  [
+   "ssb",
+   "benchmark"
+  ]
+ ],
+ "Phantom": [
+  [
+   "phantom",
+   "yandex"
+  ]
+ ],
+ "CommonsenseQA": [
+  [
+   "commonsenseqa",
+   null
+  ]
+ ],
+ "WinoGrande": [
+  [
+   "winogrande",
+   null
+  ]
+ ],
+ "HD Tune": [
+  [
+   "hd tune",
+   null
+  ],
+  [
+   "hdtune",
+   null
+  ]
+ ],
+ "WebXPRT": [
+  [
+   "webxprt",
+   null
+  ]
+ ],
+ "RepoBench": [
+  [
+   "repobench",
+   null
+  ]
+ ],
+ "NeoLoad": [
+  [
+   "neoload",
+   null
+  ]
+ ],
+ "Application Center Test": [
+  [
+   "application center test",
+   null
+  ]
+ ],
+ "rpc-perf": [
+  [
+   "rpc-perf",
+   null
+  ]
+ ],
+ "CacheBench": [
+  [
+   "cachebench",
+   null
+  ]
+ ],
+ "SWE-bench": [
+  [
+   "swe-bench",
+   null
+  ],
+  [
+   "swe bench",
+   null
+  ]
+ ],
+ "ARC": [
+  [
+   "arc-challenge",
+   null
+  ],
+  [
+   "ai2 reasoning challenge",
+   null
+  ],
+  [
+   "arc",
+   "reasoning"
+  ]
+ ],
+ "Epoch Capabilities Index": [
+  [
+   "epoch capabilities index",
+   null
+  ],
+  [
+   "eci",
+   "epoch"
+  ]
+ ],
+ "HELM": [
+  [
+   "holistic evaluation of language models",
+   null
+  ],
+  [
+   "helm",
+   "llm"
+  ]
+ ],
+ "pyperformance": [
+  [
+   "pyperformance",
+   null
+  ]
+ ],
+ "LiveCodeBench": [
+  [
+   "livecodebench",
+   null
+  ]
+ ],
+ "AndEBench": [
+  [
+   "andebench",
+   null
+  ]
+ ],
+ "warp": [
+  [
+   "minio warp",
+   null
+  ],
+  [
+   "warp",
+   "minio"
+  ]
+ ],
+ "TPC-DI": [
+  [
+   "tpc-di",
+   null
+  ]
+ ],
+ "SemEval": [
+  [
+   "semeval",
+   null
+  ]
+ ],
+ "Taurus": [
+  [
+   "taurus",
+   "blazemeter"
+  ]
+ ],
+ "LoadNinja": [
+  [
+   "loadninja",
+   null
+  ]
+ ],
+ "BEIR": [
+  [
+   "beir",
+   "retrieval"
+  ],
+  [
+   "beir benchmark",
+   null
+  ]
+ ],
+ "PageSpeed Insights": [
+  [
+   "pagespeed insights",
+   null
+  ],
+  [
+   "pagespeed",
+   null
+  ]
+ ],
+ "pywrkr": [
+  [
+   "pywrkr",
+   null
+  ]
+ ],
+ "RedLine13": [
+  [
+   "redline13",
+   null
+  ]
+ ],
+ "gpu-burn": [
+  [
+   "gpu-burn",
+   null
+  ],
+  [
+   "gpu burn",
+   null
+  ]
+ ],
+ "Mixbench": [
+  [
+   "mixbench",
+   null
+  ]
+ ],
+ "DEISA Benchmark Suite": [
+  [
+   "deisa benchmark suite",
+   null
+  ],
+  [
+   "deisa",
+   "benchmark"
+  ]
+ ],
+ "htstress": [
+  [
+   "htstress",
+   null
+  ]
+ ],
+ "LoadUI": [
+  [
+   "loadui",
+   null
+  ]
+ ],
+ "VBench": [
+  [
+   "vbench",
+   null
+  ]
+ ],
+ "PIQA": [
+  [
+   "piqa",
+   null
+  ],
+  [
+   "physical interaction question answering",
+   null
+  ]
+ ],
+ "tau-bench": [
+  [
+   "tau-bench",
+   null
+  ],
+  [
+   "τ-bench",
+   null
+  ],
+  [
+   "tau bench",
+   null
+  ]
+ ],
+ "ComputeEval": [
+  [
+   "computeeval",
+   null
+  ]
+ ],
+ "COSBench": [
+  [
+   "cosbench",
+   null
+  ],
+  [
+   "cloud object storage benchmark",
+   null
+  ]
+ ],
+ "go-wrk": [
+  [
+   "go-wrk",
+   null
+  ]
+ ],
+ "CORE-Bench": [
+  [
+   "core-bench",
+   null
+  ]
+ ],
+ "Ptrdist": [
+  [
+   "ptrdist",
+   null
+  ]
+ ],
+ "AgentHarm": [
+  [
+   "agentharm",
+   null
+  ]
+ ],
+ "Rhealstone": [
+  [
+   "rhealstone",
+   null
+  ]
+ ],
+ "FORTRESS": [
+  [
+   "fortress",
+   "benchmark"
+  ]
+ ],
+ "CoCoNot": [
+  [
+   "coconot",
+   null
+  ]
+ ],
+ "PiFast": [
+  [
+   "pifast",
+   null
+  ]
+ ],
+ "Goad": [
+  [
+   "goad",
+   "load"
+  ]
+ ],
+ "Bencher": [
+  [
+   "bencher",
+   "benchmarking"
+  ]
+ ],
+ "CyberGym": [
+  [
+   "cybergym",
+   null
+  ]
+ ],
+ "WebArena": [
+  [
+   "webarena",
+   null
+  ]
+ ],
+ "OSWorld": [
+  [
+   "osworld",
+   null
+  ]
+ ],
+ "NetPIPE": [
+  [
+   "netpipe",
+   null
+  ],
+  [
+   "network protocol independent performance evaluator",
+   null
+  ]
+ ],
+ "Nolot": [
+  [
+   "nolot",
+   "benchmark"
+  ]
+ ],
+ "Prolangs-C": [
+  [
+   "prolangs-c",
+   null
+  ]
+ ],
+ "FrontierScience": [
+  [
+   "frontierscience",
+   null
+  ]
+ ],
+ "AuctionMark": [
+  [
+   "auctionmark",
+   null
+  ]
+ ],
+ "agent_threat_bench": [],
+ "Terminal-Bench": [
+  [
+   "terminal-bench",
+   null
+  ],
+  [
+   "terminal bench",
+   null
+  ]
+ ],
+ "DROP": [
+  [
+   "drop",
+   "reasoning"
+  ],
+  [
+   "discrete reasoning over paragraphs",
+   null
+  ]
+ ],
+ "SmallBank": [
+  [
+   "smallbank",
+   null
+  ]
+ ],
+ "NBomber": [
+  [
+   "nbomber",
+   null
+  ]
+ ],
+ "Meta-World": [
+  [
+   "meta-world",
+   null
+  ]
+ ],
+ "ChemBench": [
+  [
+   "chembench",
+   null
+  ]
+ ],
+ "APPS": [
+  [
+   "apps",
+   "benchmark"
+  ],
+  [
+   "apps",
+   "humaneval"
+  ]
+ ],
+ "GDM InterCode CTF": [
+  [
+   "intercode-ctf",
+   null
+  ],
+  [
+   "intercode ctf",
+   null
+  ]
+ ],
+ "IBM TPNS": [
+  [
+   "teleprocessing network simulator",
+   null
+  ],
+  [
+   "tpns",
+   "ibm"
+  ]
+ ],
+ "db-benchmark": [
+  [
+   "db-benchmark",
+   null
+  ],
+  [
+   "h2oai db-benchmark",
+   null
+  ]
+ ],
+ "SEATS": [
+  [
+   "seats",
+   "benchmark"
+  ],
+  [
+   "seats",
+   "oltp"
+  ]
+ ],
+ "MallocBench": [
+  [
+   "mallocbench",
+   null
+  ]
+ ],
+ "Akamai CloudTest": [
+  [
+   "soasta cloudtest",
+   null
+  ],
+  [
+   "akamai cloudtest",
+   null
+  ],
+  [
+   "cloudtest",
+   "soasta"
+  ]
+ ],
+ "PubMedQA": [
+  [
+   "pubmedqa",
+   null
+  ]
+ ],
+ "VersaBench": [
+  [
+   "versabench",
+   null
+  ]
+ ],
+ "SQuAD": [
+  [
+   "squad",
+   "benchmark"
+  ],
+  [
+   "stanford question answering dataset",
+   null
+  ]
+ ],
+ "Tak": [
+  [
+   "tak",
+   "benchmark"
+  ],
+  [
+   "tak",
+   "gabriel"
+  ]
+ ],
+ "SimpleQA": [
+  [
+   "simpleqa",
+   null
+  ]
+ ],
+ "Frontier-CS": [
+  [
+   "frontier-cs",
+   null
+  ]
+ ],
+ "Gabriel benchmarks": [
+  [
+   "gabriel benchmarks",
+   null
+  ],
+  [
+   "gabriel benchmark",
+   null
+  ]
+ ],
+ "Wisconsin Benchmark": [
+  [
+   "wisconsin benchmark",
+   null
+  ]
+ ],
+ "Olden": [
+  [
+   "olden",
+   "benchmark"
+  ]
+ ],
+ "TailBench": [
+  [
+   "tailbench",
+   null
+  ]
+ ],
+ "BitBench": [
+  [
+   "bitbench",
+   null
+  ]
+ ],
+ "DS-1000": [
+  [
+   "ds-1000",
+   null
+  ],
+  [
+   "ds1000",
+   null
+  ]
+ ],
+ "GDM Self-Reasoning": [
+  [
+   "gdm self-reasoning",
+   null
+  ],
+  [
+   "self-reasoning",
+   "gemini"
+  ]
+ ],
+ "OpenMessaging Benchmark Framework": [
+  [
+   "openmessaging benchmark",
+   null
+  ]
+ ],
+ "big-ann-benchmarks": [
+  [
+   "big-ann-benchmarks",
+   null
+  ]
+ ],
+ "AIME 2024": [
+  [
+   "aime 2024",
+   null
+  ],
+  [
+   "aime24",
+   null
+  ],
+  [
+   "aime 2024 math",
+   null
+  ]
+ ],
+ "PAWS": [
+  [
+   "paws",
+   "paraphrase"
+  ],
+  [
+   "paraphrase adversaries from word scrambling",
+   null
+  ]
+ ],
+ "Parboil": [
+  [
+   "parboil",
+   "benchmark"
+  ]
+ ],
+ "MQT Bench": [
+  [
+   "mqt bench",
+   null
+  ]
+ ],
+ "PolyBench": [
+  [
+   "polybench",
+   null
+  ]
+ ],
+ "BrowseComp": [
+  [
+   "browsecomp",
+   null
+  ]
+ ],
+ "ClassEval": [
+  [
+   "classeval",
+   null
+  ]
+ ],
+ "FreeBench": [
+  [
+   "freebench",
+   null
+  ]
+ ],
+ "Oracle Application Testing Suite": [
+  [
+   "oracle application testing suite",
+   null
+  ],
+  [
+   "oats",
+   "oracle"
+  ]
+ ],
+ "AbstentionBench": [
+  [
+   "abstentionbench",
+   null
+  ]
+ ],
+ "AgentDojo": [
+  [
+   "agentdojo",
+   null
+  ]
+ ],
+ "inundator": [
+  [
+   "inundator",
+   "load"
+  ]
+ ],
+ "SPECjvm2008": [
+  [
+   "specjvm2008",
+   null
+  ]
+ ],
+ "weighttp": [
+  [
+   "weighttp",
+   null
+  ]
+ ],
+ "BFCL": [
+  [
+   "bfcl",
+   null
+  ],
+  [
+   "berkeley function calling leaderboard",
+   null
+  ],
+  [
+   "berkeley function-calling leaderboard",
+   null
+  ]
+ ],
+ "Video-MME": [
+  [
+   "video-mme",
+   null
+  ]
+ ],
+ "BBEH": [
+  [
+   "bbeh",
+   null
+  ],
+  [
+   "big-bench extra hard",
+   null
+  ]
+ ],
+ "b3": [
+  [
+   "b3 benchmark",
+   null
+  ],
+  [
+   "backbone breaker benchmark",
+   null
+  ]
+ ],
+ "Quadrant": [
+  [
+   "quadrant",
+   "benchmark"
+  ],
+  [
+   "quadrant",
+   "android"
+  ]
+ ],
+ "lambda-tensorflow-benchmark": [
+  [
+   "lambda-tensorflow-benchmark",
+   null
+  ]
+ ],
+ "gobench": [
+  [
+   "gobench",
+   null
+  ]
+ ],
+ "pyHPC-benchmarks": [
+  [
+   "pyhpc-benchmarks",
+   null
+  ],
+  [
+   "pyhpc-benchmark",
+   null
+  ]
+ ],
+ "Rally": [
+  [
+   "openstack rally",
+   null
+  ],
+  [
+   "rally",
+   "openstack"
+  ]
+ ],
+ "LLMPerf": [
+  [
+   "llmperf",
+   null
+  ]
+ ],
+ "TSBS": [
+  [
+   "tsbs",
+   null
+  ],
+  [
+   "time series benchmark suite",
+   null
+  ]
+ ],
+ "Ioblazer": [
+  [
+   "ioblazer",
+   null
+  ]
+ ],
+ "Gosbench": [
+  [
+   "gosbench",
+   null
+  ]
+ ],
+ "BBQ": [
+  [
+   "bbq",
+   "bias"
+  ],
+  [
+   "bias benchmark for qa",
+   null
+  ]
+ ],
+ "GDM In-House CTF": [
+  [
+   "gdm in-house ctf",
+   null
+  ],
+  [
+   "in-house ctf",
+   "gemini"
+  ]
+ ],
+ "ASC Sequoia Benchmarks": [
+  [
+   "asc sequoia",
+   null
+  ],
+  [
+   "asc_sequoia",
+   null
+  ]
+ ],
+ "hitt": [
+  [
+   "hitt",
+   "benchmark"
+  ]
+ ],
+ "AssistantBench": [
+  [
+   "assistantbench",
+   null
+  ]
+ ],
+ "ASCI Purple": [
+  [
+   "asci purple",
+   null
+  ],
+  [
+   "asc purple",
+   "benchmark"
+  ]
+ ],
+ "Rational Performance Tester": [
+  [
+   "rational performance tester",
+   null
+  ]
+ ],
+ "wPrime": [
+  [
+   "wprime",
+   null
+  ]
+ ],
+ "HiBench": [
+  [
+   "hibench",
+   null
+  ]
+ ],
+ "Silk Performer": [
+  [
+   "silk performer",
+   null
+  ]
+ ],
+ "yjit-bench": [
+  [
+   "yjit-bench",
+   null
+  ]
+ ],
+ "Netling": [
+  [
+   "netling",
+   null
+  ]
+ ],
+ "MediaBench": [
+  [
+   "mediabench",
+   null
+  ]
+ ],
+ "KernelBench": [
+  [
+   "kernelbench",
+   null
+  ]
+ ],
+ "ape": [
+  [
+   "ape",
+   "benchmark"
+  ]
+ ],
+ "CVE-Bench": [
+  [
+   "cve-bench",
+   null
+  ]
+ ],
+ "CH-benCHmark": [
+  [
+   "ch-benchmark",
+   null
+  ],
+  [
+   "ch-benchmarks",
+   null
+  ]
+ ],
+ "SPEChpc 2021": [
+  [
+   "spechpc 2021",
+   null
+  ],
+  [
+   "spechpc",
+   null
+  ]
+ ],
+ "DocVQA": [
+  [
+   "docvqa",
+   null
+  ],
+  [
+   "document visual question answering",
+   null
+  ]
+ ],
+ "boom": [
+  [
+   "boom",
+   "http"
+  ],
+  [
+   "boom",
+   "load"
+  ]
+ ],
+ "benchyou": [
+  [
+   "benchyou",
+   null
+  ]
+ ],
+ "CyberMetric": [
+  [
+   "cybermetric",
+   null
+  ]
+ ],
+ "Procgen": [
+  [
+   "procgen",
+   null
+  ]
+ ],
+ "Flood.io": [
+  [
+   "flood.io",
+   null
+  ]
+ ],
+ "AIR-Bench": [
+  [
+   "air-bench",
+   null
+  ]
+ ],
+ "Landmark Speed Test": [
+  [
+   "landmark speed test",
+   null
+  ]
+ ],
+ "Man or boy test": [
+  [
+   "man or boy test",
+   null
+  ],
+  [
+   "man or boy",
+   "knuth"
+  ]
+ ],
+ "TSVC": [
+  [
+   "tsvc",
+   null
+  ],
+  [
+   "test suite for vectorizing compilers",
+   null
+  ]
+ ],
+ "SupermarQ": [
+  [
+   "supermarq",
+   null
+  ]
+ ],
+ "GDM Self-Proliferation": [
+  [
+   "gdm self-proliferation",
+   null
+  ],
+  [
+   "self-proliferation",
+   "gemini"
+  ]
+ ],
+ "BWPing": [
+  [
+   "bwping",
+   null
+  ]
+ ],
+ "benchdnn": [
+  [
+   "benchdnn",
+   null
+  ]
+ ],
+ "PaperBench": [
+  [
+   "paperbench",
+   null
+  ]
+ ],
+ "Cybench": [
+  [
+   "cybench",
+   null
+  ]
+ ],
+ "StrongREJECT": [
+  [
+   "strongreject",
+   null
+  ]
+ ],
+ "IFEvalCode": [
+  [
+   "ifevalcode",
+   null
+  ]
+ ],
+ "WorldSense": [
+  [
+   "worldsense",
+   null
+  ]
+ ],
+ "SAD": [
+  [
+   "sad",
+   "benchmark"
+  ],
+  [
+   "situational awareness dataset",
+   null
+  ]
+ ],
+ "TheAgentCompany": [
+  [
+   "theagentcompany",
+   null
+  ],
+  [
+   "the agent company",
+   "benchmark"
+  ],
+  [
+   "tac",
+   "agentcompany"
+  ]
+ ],
+ "XSTest": [
+  [
+   "xstest",
+   null
+  ]
+ ],
+ "GDM Stealth": [
+  [
+   "gdm stealth",
+   "benchmark"
+  ],
+  [
+   "stealth and situational awareness",
+   "gemini"
+  ]
+ ],
+ "macbench": [
+  [
+   "macbench",
+   null
+  ]
+ ],
+ "sibench": [
+  [
+   "sibench",
+   null
+  ]
+ ],
+ "HealthBench": [
+  [
+   "healthbench",
+   null
+  ]
+ ],
+ "SciCode": [
+  [
+   "scicode",
+   null
+  ]
+ ],
+ "otmetrics": [
+  [
+   "otmetrics",
+   null
+  ]
+ ],
+ "SecQA": [
+  [
+   "secqa",
+   null
+  ]
+ ],
+ "WritingBench": [
+  [
+   "writingbench",
+   null
+  ]
+ ],
+ "SciKnowEval": [
+  [
+   "sciknoweval",
+   null
+  ]
+ ],
+ "persistbench": [
+  [
+   "persistbench",
+   null
+  ]
+ ],
+ "VQA-RAD": [
+  [
+   "vqa-rad",
+   null
+  ],
+  [
+   "vqa rad",
+   null
+  ]
+ ],
+ "SEVENLLM": [
+  [
+   "sevenllm",
+   null
+  ]
+ ],
+ "threecb": [
+  [
+   "threecb",
+   null
+  ],
+  [
+   "3cb",
+   "benchmark"
+  ]
+ ],
+ "InstrumentalEval": [
+  [
+   "instrumentaleval",
+   null
+  ]
+ ],
+ "tramp3d-v4": [
+  [
+   "tramp3d-v4",
+   null
+  ],
+  [
+   "tramp3d",
+   null
+  ]
+ ],
+ "MLRC-Bench": [
+  [
+   "mlrc-bench",
+   null
+  ],
+  [
+   "mlrc bench",
+   null
+  ]
+ ],
+ "ZeroBench": [
+  [
+   "zerobench",
+   null
+  ]
+ ],
+ "LiveCodeBench Pro": [
+  [
+   "livecodebench pro",
+   null
+  ]
+ ],
+ "HyAdapt": [
+  [
+   "hyadapt",
+   null
+  ]
+ ],
+ "V* Bench": [
+  [
+   "vstar bench",
+   null
+  ]
+ ],
+ "StereoSet": [
+  [
+   "stereoset",
+   null
+  ]
+ ],
+ "GDPval": [
+  [
+   "gdpval",
+   null
+  ]
+ ],
+ "τ²-bench": [
+  [
+   "τ²-bench",
+   null
+  ],
+  [
+   "tau2-bench",
+   null
+  ],
+  [
+   "tau2",
+   "bench"
+  ],
+  [
+   "tau-squared bench",
+   null
+  ]
+ ],
+ "WMDP": [
+  [
+   "wmdp",
+   null
+  ]
+ ],
+ "sosbench": [
+  [
+   "sosbench",
+   null
+  ]
+ ],
+ "USACO": [
+  [
+   "usaco",
+   null
+  ]
+ ],
+ "SWE-Lancer": [
+  [
+   "swe-lancer",
+   null
+  ],
+  [
+   "swelancer",
+   null
+  ]
+ ],
+ "SCBench": [
+  [
+   "scbench",
+   null
+  ]
  ]
 }

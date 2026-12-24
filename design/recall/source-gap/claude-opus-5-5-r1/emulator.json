@@ -1,0 +1,387 @@
+{
+ "cid": "emulator",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Windows- and Mac-only home-computer emulators",
+   "why": "The wiki categories cover only DOS, x86, Unix and console emulators, and the repology repos list mostly open-source Unix ports, so freeware home-computer emulators for one host OS fall through.",
+   "answers": [
+    {
+     "name": "WinUAE",
+     "aliases": [
+      "Win UAE"
+     ]
+    },
+    {
+     "name": "Steem",
+     "aliases": [
+      "Steem SSE",
+      "Steem Engine"
+     ]
+    },
+    {
+     "name": "CCS64",
+     "aliases": []
+    },
+    {
+     "name": "Hoxs64",
+     "aliases": []
+    },
+    {
+     "name": "Spectaculator",
+     "aliases": []
+    },
+    {
+     "name": "blueMSX",
+     "aliases": [
+      "blue MSX"
+     ]
+    },
+    {
+     "name": "fMSX",
+     "aliases": []
+    },
+    {
+     "name": "Altirra",
+     "aliases": []
+    },
+    {
+     "name": "BeebEm",
+     "aliases": []
+    },
+    {
+     "name": "Frodo",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+     "path": "",
+     "why": "enumerates emulators per home computer"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Amiga emulators",
+     "path": "",
+     "why": "Amiga emulators incl. WinUAE"
+    }
+   ]
+  },
+  {
+   "kind": "arcade board emulators",
+   "why": "None of the wiki categories is for arcade emulators, and the package repos carry little beyond MAME.",
+   "answers": [
+    {
+     "name": "Kawaks",
+     "aliases": [
+      "WinKawaks"
+     ]
+    },
+    {
+     "name": "Nebula",
+     "aliases": []
+    },
+    {
+     "name": "RAINE",
+     "aliases": []
+    },
+    {
+     "name": "Final Burn Alpha",
+     "aliases": [
+      "FBA",
+      "FinalBurn Alpha"
+     ]
+    },
+    {
+     "name": "Supermodel",
+     "aliases": []
+    },
+    {
+     "name": "Model 2 Emulator",
+     "aliases": [
+      "M2Emulator"
+     ]
+    },
+    {
+     "name": "Demul",
+     "aliases": []
+    },
+    {
+     "name": "Zinc",
+     "aliases": []
+    },
+    {
+     "name": "Daphne",
+     "aliases": []
+    },
+    {
+     "name": "Callus",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_video_game_emulators",
+     "path": "",
+     "why": "has an arcade section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://emulation.gametechwiki.com/index.php/Arcade_emulators",
+     "path": "",
+     "why": "enumerates arcade emulators"
+    }
+   ]
+  },
+  {
+   "kind": "Japanese computer emulators (PC-98, X68000, PC-88, FM Towns)",
+   "why": "The sources are English-language and Western-distro-centric, so emulators for Japan-only computers, mostly Windows freeware, are missed.",
+   "answers": [
+    {
+     "name": "Neko Project II",
+     "aliases": [
+      "NP2",
+      "np2"
+     ]
+    },
+    {
+     "name": "Neko Project 21",
+     "aliases": [
+      "NP21",
+      "np21/w"
+     ]
+    },
+    {
+     "name": "Anex86",
+     "aliases": []
+    },
+    {
+     "name": "T98-Next",
+     "aliases": []
+    },
+    {
+     "name": "XM6",
+     "aliases": [
+      "XM6 TypeG"
+     ]
+    },
+    {
+     "name": "WinX68k",
+     "aliases": [
+      "Keropi"
+     ]
+    },
+    {
+     "name": "PX68k",
+     "aliases": []
+    },
+    {
+     "name": "M88",
+     "aliases": []
+    },
+    {
+     "name": "QUASI88",
+     "aliases": []
+    },
+    {
+     "name": "Tsugaru",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://emulation.gametechwiki.com/index.php/Computer_emulators",
+     "path": "",
+     "why": "lists PC-98/X68000/PC-88/FM Towns emulators"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+     "path": "",
+     "why": "NEC and Sharp sections"
+    }
+   ]
+  },
+  {
+   "kind": "recent console emulators (post-2020)",
+   "why": "Newer projects and forks of discontinued Switch and 3DS emulators lack wiki-category entries and are not yet in conservative package trees.",
+   "answers": [
+    {
+     "name": "Xenia",
+     "aliases": [
+      "Xenia Canary"
+     ]
+    },
+    {
+     "name": "xemu",
+     "aliases": []
+    },
+    {
+     "name": "Vita3K",
+     "aliases": []
+    },
+    {
+     "name": "shadPS4",
+     "aliases": []
+    },
+    {
+     "name": "Azahar",
+     "aliases": []
+    },
+    {
+     "name": "Lime3DS",
+     "aliases": []
+    },
+    {
+     "name": "Panda3DS",
+     "aliases": []
+    },
+    {
+     "name": "Suyu",
+     "aliases": []
+    },
+    {
+     "name": "Sudachi",
+     "aliases": []
+    },
+    {
+     "name": "Citron",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://emulation.gametechwiki.com/index.php/Recommended_emulators",
+     "path": "",
+     "why": "current emulators per console"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_video_game_emulators",
+     "path": "",
+     "why": "includes newer console emulators"
+    }
+   ]
+  },
+  {
+   "kind": "Apple II and classic Macintosh emulators",
+   "why": "No wiki category for Apple platforms is in the plan, and several of these are Mac- or Windows-only freeware.",
+   "answers": [
+    {
+     "name": "AppleWin",
+     "aliases": []
+    },
+    {
+     "name": "KEGS",
+     "aliases": []
+    },
+    {
+     "name": "GSport",
+     "aliases": []
+    },
+    {
+     "name": "LinApple",
+     "aliases": []
+    },
+    {
+     "name": "Virtual II",
+     "aliases": []
+    },
+    {
+     "name": "Mini vMac",
+     "aliases": [
+      "vMac"
+     ]
+    },
+    {
+     "name": "SheepShaver",
+     "aliases": []
+    },
+    {
+     "name": "PearPC",
+     "aliases": []
+    },
+    {
+     "name": "Executor",
+     "aliases": []
+    },
+    {
+     "name": "Previous",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+     "path": "",
+     "why": "Apple sections"
+    },
+    {
+     "kind": "url",
+     "ref": "https://emulation.gametechwiki.com/index.php/Computer_emulators",
+     "path": "",
+     "why": "Apple II and Mac emulators"
+    }
+   ]
+  },
+  {
+   "kind": "commercial mainframe and minicomputer emulators",
+   "why": "Proprietary vendor products are not in package repos, and the plan has no mainframe or minicomputer wiki category.",
+   "answers": [
+    {
+     "name": "CHARON-VAX",
+     "aliases": [
+      "Charon"
+     ]
+    },
+    {
+     "name": "zPDT",
+     "aliases": [
+      "IBM zPDT"
+     ]
+    },
+    {
+     "name": "FLEX-ES",
+     "aliases": []
+    },
+    {
+     "name": "KLH10",
+     "aliases": []
+    },
+    {
+     "name": "SIMH",
+     "aliases": [
+      "Open SIMH"
+     ]
+    },
+    {
+     "name": "PCE",
+     "aliases": [
+      "PCE emulator"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+     "path": "",
+     "why": "DEC, IBM and minicomputer sections"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Stromasys",
+     "path": "",
+     "why": "CHARON product line"
+    }
+   ]
+  }
+ ]
+}

@@ -998,5 +998,639 @@
    "vhost-vsock",
    null
   ]
+ ],
+ "/dev/sgx_enclave": [
+  [
+   "/dev/sgx_enclave",
+   null
+  ],
+  [
+   "sgx_enclave",
+   null
+  ]
+ ],
+ "/dev/rawctl": [
+  [
+   "/dev/rawctl",
+   null
+  ]
+ ],
+ "/dev/megaraid_sas_ioctl_node": [
+  [
+   "/dev/megaraid_sas_ioctl_node",
+   null
+  ],
+  [
+   "megaraid_sas_ioctl_node",
+   null
+  ]
+ ],
+ "/dev/tdx_guest": [
+  [
+   "/dev/tdx_guest",
+   null
+  ],
+  [
+   "tdx_guest",
+   null
+  ]
+ ],
+ "/dev/opal-prd": [
+  [
+   "/dev/opal-prd",
+   null
+  ]
+ ],
+ "/dev/vhci": [
+  [
+   "/dev/vhci",
+   null
+  ]
+ ],
+ "/dev/hsmp": [
+  [
+   "/dev/hsmp",
+   null
+  ]
+ ],
+ "/dev/vboxdrv": [
+  [
+   "/dev/vboxdrv",
+   null
+  ]
+ ],
+ "/dev/mshv": [
+  [
+   "/dev/mshv",
+   null
+  ]
+ ],
+ "/dev/vsock": [
+  [
+   "/dev/vsock",
+   null
+  ]
+ ],
+ "/dev/vhost-scsi": [
+  [
+   "/dev/vhost-scsi",
+   null
+  ]
+ ],
+ "/dev/nvme-fabrics": [
+  [
+   "/dev/nvme-fabrics",
+   null
+  ]
+ ],
+ "/dev/dri/renderD128": [
+  [
+   "/dev/dri/renderd128",
+   null
+  ],
+  [
+   "renderd128",
+   null
+  ]
+ ],
+ "/dev/vcsm-cma": [
+  [
+   "/dev/vcsm-cma",
+   null
+  ]
+ ],
+ "/dev/stdout": [
+  [
+   "/dev/stdout",
+   null
+  ]
+ ],
+ "/dev/zfs": [
+  [
+   "/dev/zfs",
+   null
+  ]
+ ],
+ "/dev/gpiomem": [
+  [
+   "/dev/gpiomem",
+   null
+  ]
+ ],
+ "/dev/stdin": [
+  [
+   "/dev/stdin",
+   null
+  ]
+ ],
+ "/dev/surface/aggregator": [
+  [
+   "/dev/surface/aggregator",
+   null
+  ]
+ ],
+ "/dev/ashmem": [
+  [
+   "/dev/ashmem",
+   null
+  ],
+  [
+   "ashmem",
+   null
+  ]
+ ],
+ "/dev/ion": [
+  [
+   "/dev/ion",
+   null
+  ]
+ ],
+ "/dev/snd/timer": [
+  [
+   "/dev/snd/timer",
+   null
+  ]
+ ],
+ "/dev/vboxnetctl": [
+  [
+   "/dev/vboxnetctl",
+   null
+  ]
+ ],
+ "/dev/kfd": [
+  [
+   "/dev/kfd",
+   null
+  ]
+ ],
+ "/dev/hwbinder": [
+  [
+   "/dev/hwbinder",
+   null
+  ]
+ ],
+ "/dev/vga_arbiter": [
+  [
+   "/dev/vga_arbiter",
+   null
+  ],
+  [
+   "vga_arbiter",
+   null
+  ]
+ ],
+ "/dev/stderr": [
+  [
+   "/dev/stderr",
+   null
+  ]
+ ],
+ "/dev/xen/gntdev": [
+  [
+   "/dev/xen/gntdev",
+   null
+  ]
+ ],
+ "/dev/nvidia-uvm-tools": [
+  [
+   "/dev/nvidia-uvm-tools",
+   null
+  ]
+ ],
+ "/dev/cpu_dma_latency": [
+  [
+   "/dev/cpu_dma_latency",
+   null
+  ],
+  [
+   "cpu_dma_latency",
+   null
+  ]
+ ],
+ "/dev/uv": [
+  [
+   "/dev/uv",
+   null
+  ]
+ ],
+ "/dev/xt_qtaguid": [
+  [
+   "/dev/xt_qtaguid",
+   null
+  ],
+  [
+   "xt_qtaguid",
+   null
+  ]
+ ],
+ "/dev/vchiq": [
+  [
+   "/dev/vchiq",
+   null
+  ],
+  [
+   "vchiq",
+   null
+  ]
+ ],
+ "/dev/isst_interface": [
+  [
+   "/dev/isst_interface",
+   null
+  ],
+  [
+   "isst_interface",
+   null
+  ]
+ ],
+ "/dev/dlm-control": [
+  [
+   "/dev/dlm-control",
+   null
+  ]
+ ],
+ "/dev/sgx_vepc": [
+  [
+   "/dev/sgx_vepc",
+   null
+  ],
+  [
+   "sgx_vepc",
+   null
+  ]
+ ],
+ "/dev/sev": [
+  [
+   "/dev/sev",
+   null
+  ]
+ ],
+ "/dev/binder": [
+  [
+   "/dev/binder",
+   null
+  ]
+ ],
+ "/dev/dma_heap/system": [
+  [
+   "/dev/dma_heap/system",
+   null
+  ]
+ ],
+ "/dev/dlm-monitor": [
+  [
+   "/dev/dlm-monitor",
+   null
+  ]
+ ],
+ "/dev/nvidia-uvm": [
+  [
+   "/dev/nvidia-uvm",
+   null
+  ]
+ ],
+ "/dev/wmi/dell-smbios": [
+  [
+   "/dev/wmi/dell-smbios",
+   null
+  ]
+ ],
+ "/dev/cros_ec": [
+  [
+   "/dev/cros_ec",
+   null
+  ]
+ ],
+ "/dev/iommu": [
+  [
+   "/dev/iommu",
+   null
+  ]
+ ],
+ "/dev/pkey": [
+  [
+   "/dev/pkey",
+   null
+  ]
+ ],
+ "/dev/ublk-control": [
+  [
+   "/dev/ublk-control",
+   null
+  ],
+  [
+   "ublk-control",
+   null
+  ]
+ ],
+ "/dev/mpt3ctl": [
+  [
+   "/dev/mpt3ctl",
+   null
+  ],
+  [
+   "mpt3ctl",
+   null
+  ]
+ ],
+ "/dev/vboxguest": [
+  [
+   "/dev/vboxguest",
+   null
+  ]
+ ],
+ "/dev/xen/xenbus": [
+  [
+   "/dev/xen/xenbus",
+   null
+  ]
+ ],
+ "/dev/vndbinder": [
+  [
+   "/dev/vndbinder",
+   null
+  ]
+ ],
+ "/dev/vcsm": [
+  [
+   "/dev/vcsm",
+   null
+  ]
+ ],
+ "/dev/vboxdrvu": [
+  [
+   "/dev/vboxdrvu",
+   null
+  ]
+ ],
+ "/dev/acpi_thermal_rel": [
+  [
+   "/dev/acpi_thermal_rel",
+   null
+  ],
+  [
+   "acpi_thermal_rel",
+   null
+  ]
+ ],
+ "/dev/freefall": [
+  [
+   "/dev/freefall",
+   null
+  ]
+ ],
+ "/dev/dlm_plock": [
+  [
+   "/dev/dlm_plock",
+   null
+  ]
+ ],
+ "/dev/binderfs/binder-control": [
+  [
+   "/dev/binderfs/binder-control",
+   null
+  ],
+  [
+   "binder-control",
+   null
+  ]
+ ],
+ "/dev/udmabuf": [
+  [
+   "/dev/udmabuf",
+   null
+  ],
+  [
+   "udmabuf",
+   null
+  ]
+ ],
+ "/dev/vmci": [
+  [
+   "/dev/vmci",
+   null
+  ]
+ ],
+ "/dev/xen/xenbus_backend": [
+  [
+   "/dev/xen/xenbus_backend",
+   null
+  ]
+ ],
+ "/dev/snd/seq": [
+  [
+   "/dev/snd/seq",
+   null
+  ]
+ ],
+ "/dev/nvidia-modeset": [
+  [
+   "/dev/nvidia-modeset",
+   null
+  ],
+  [
+   "nvidia-modeset",
+   null
+  ]
+ ],
+ "/dev/uleds": [
+  [
+   "/dev/uleds",
+   null
+  ]
+ ],
+ "/dev/xen/evtchn": [
+  [
+   "/dev/xen/evtchn",
+   null
+  ]
+ ],
+ "/dev/sev-guest": [
+  [
+   "/dev/sev-guest",
+   null
+  ]
+ ],
+ "/dev/crypto/nx-gzip": [
+  [
+   "/dev/crypto/nx-gzip",
+   null
+  ]
+ ],
+ "/dev/ecryptfs": [
+  [
+   "/dev/ecryptfs",
+   null
+  ]
+ ],
+ "/dev/mpt2ctl": [
+  [
+   "/dev/mpt2ctl",
+   null
+  ],
+  [
+   "mpt2ctl",
+   null
+  ]
+ ],
+ "/dev/X0R": [
+  [
+   "/dev/x0r",
+   null
+  ]
+ ],
+ "/dev/capi20": [
+  [
+   "/dev/capi20",
+   null
+  ]
+ ],
+ "/dev/infiniband/rdma_cm": [
+  [
+   "/dev/infiniband/rdma_cm",
+   null
+  ]
+ ],
+ "/dev/xen/privcmd": [
+  [
+   "/dev/xen/privcmd",
+   null
+  ]
+ ],
+ "/dev/nitro_enclaves": [
+  [
+   "/dev/nitro_enclaves",
+   null
+  ]
+ ],
+ "/dev/xen/gntalloc": [
+  [
+   "/dev/xen/gntalloc",
+   null
+  ]
+ ],
+ "/dev/alarm": [
+  [
+   "/dev/alarm",
+   null
+  ]
+ ],
+ "/dev/sgx_provision": [
+  [
+   "/dev/sgx_provision",
+   null
+  ],
+  [
+   "sgx_provision",
+   null
+  ]
+ ],
+ "/dev/papr-vpd": [
+  [
+   "/dev/papr-vpd",
+   null
+  ]
+ ],
+ "/dev/xen/hypercall": [
+  [
+   "/dev/xen/hypercall",
+   null
+  ]
+ ],
+ "/dev/vmcp": [
+  [
+   "/dev/vmcp",
+   null
+  ]
+ ],
+ "/dev/hmcdrv": [
+  [
+   "/dev/hmcdrv",
+   null
+  ]
+ ],
+ "/dev/ubi_ctrl": [
+  [
+   "/dev/ubi_ctrl",
+   null
+  ],
+  [
+   "ubi_ctrl",
+   null
+  ]
+ ],
+ "/dev/cachefiles": [
+  [
+   "/dev/cachefiles",
+   null
+  ]
+ ],
+ "/dev/vcsu": [
+  [
+   "/dev/vcsu",
+   null
+  ]
+ ],
+ "/dev/chsc": [
+  [
+   "/dev/chsc",
+   null
+  ]
+ ],
+ "/dev/ntsync": [
+  [
+   "/dev/ntsync",
+   null
+  ]
+ ],
+ "/dev/dxg": [
+  [
+   "/dev/dxg",
+   null
+  ]
+ ],
+ "/dev/vcio": [
+  [
+   "/dev/vcio",
+   null
+  ]
+ ],
+ "/dev/acrn_hsm": [
+  [
+   "/dev/acrn_hsm",
+   null
+  ],
+  [
+   "acrn_hsm",
+   null
+  ]
+ ],
+ "/dev/i2o/ctl": [
+  [
+   "/dev/i2o/ctl",
+   null
+  ]
+ ],
+ "/dev/z90crypt": [
+  [
+   "/dev/z90crypt",
+   null
+  ],
+  [
+   "z90crypt",
+   null
+  ]
+ ],
+ "/dev/vc-mem": [
+  [
+   "/dev/vc-mem",
+   null
+  ]
+ ],
+ "/dev/vduse/control": [
+  [
+   "/dev/vduse/control",
+   null
+  ]
  ]
 }

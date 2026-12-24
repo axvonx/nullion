@@ -97,3 +97,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/cryptographic-hash-function.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 02:04 UTC (Sonnet; its 23 unsure to Opus, which answered 23; precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.))
+
+- Accepted into their suggested tiers as (auto), no source names them (64): ARIRANG, AURORA, Anemoi, Ascon-XOF128, CHI, CRUNCH, CellHash, Charles–Goren–Lauter hash, Chaum–van Heijst–Pfitzmann hash, Cheetah, DHA-256, Dynamic SHA, ESSENCE, ESCH256, FFT-Hash, GLUON, Griffin, Grindahl, Haraka, KNOT-Hash, LAKE, LASH, Lesamnta-LW, MDC-4, MiMC, Monolith, PHOTON, ParallelHash128, Pedersen hash, Poseidon, Reinforced Concrete, Rescue, Rescue-Prime, SPONGENT, SWIFFTX, Subterranean 2.0, Tip5, TupleHash, TurboSHAKE, Twister, Zémor–Tillich hash, bash-hash, Belt-Hash, cSHAKE, Abacus, Blender, Boole, DCH, Dynamic SHA2, EnRUPT, Khichidi-1, LUX, MCSSHA-3, MIXIT, Maraca, MeshHash, MuHash, SHAMATA, Sarmal [ 26 ], Sgàil [ 48 ] [ 49 ], StreamHash [ 4 ] [ 62 ], TIB3 [ 27 ], Tangle [ 4 ] [ 63 ], Zémor-Tillich hash function.
+- Folded into an existing answer as an alias (6): BLAKE2bp -> BLAKE2b, BLAKE2sp -> BLAKE2b, Kupyna-256 -> Kupyna, LSH-512 -> LSH, Whirlpool-0 -> Whirlpool, Whirlpool-T -> Whirlpool.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/cryptographic-hash-function.md: 8.
+- Left for you in the Inbox: 12 (12 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

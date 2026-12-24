@@ -38,5 +38,20 @@
   "title": "Splunk",
   "verdict": "own",
   "about": "Splunk, the data analytics software company and product"
+ },
+ "Stackdriver": {
+  "title": "Stackdriver",
+  "verdict": "own",
+  "about": "Google's cloud monitoring service Stackdriver"
+ },
+ "SolarWinds": {
+  "title": "SolarWinds",
+  "verdict": "parent",
+  "about": "Company that makes SolarWinds Orion monitoring software"
+ },
+ "Thanos": {
+  "title": "Thanos",
+  "verdict": "namesake",
+  "about": "Marvel Comics supervillain Thanos"
  }
 }

@@ -1,0 +1,24 @@
+--- opus call, 45s, exit 0, prompt 7110 chars, stdout 8351 chars
+D", "Molehill"]},
+{"name": "O3D", "aliases": ["Google O3D"]},
+{"name": "Java 3D", "aliases": ["Java3D"]},
+{"name": "JOGL", "aliases": ["Java OpenGL"]},
+{"name": "Mobile 3D Graphics API", "aliases": ["M3G", "JSR 184"]},
+{"name": "Mascot Capsule", "aliases": ["MascotCapsule"]},
+{"name": "Managed DirectX", "aliases": ["MDX"]},
+{"name": "Canvas API", "aliases": ["HTML5 Canvas", "Canvas 2D"]}],
+"sources": [
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/List_of_3D_graphics_libraries", "path": "", "why": "includes web and Java 3D APIs"},
+{"kind": "url", "ref": "https://developer.mozilla.org/en-US/docs/Web/API", "path": "", "why": "index of browser APIs"}]},
+{"kind": "GPU ray tracing APIs", "why": "Emulator, 2D and UI renderers only rasterise, so recent ray tracing interfaces have no backend there.", "answers": [
+{"name": "OptiX", "aliases": ["Nvidia OptiX"]},
+{"name": "DirectX Raytracing", "aliases": ["DXR"]},
+{"name": "HIP RT", "aliases": ["HIPRT", "AMD HIP RT"]},
+{"name": "Radeon Rays", "aliases": ["RadeonRays", "AMD FireRays"]},
+{"name": "Vulkan Ray Tracing", "aliases": ["VK_KHR_ray_tracing_pipeline", "Vulkan RT"]},
+{"name": "OpenRL", "aliases": ["Open Ray Tracing Library", "Caustic OpenRL"]}],
+"sources": [
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Ray-tracing_hardware", "path": "", "why": "history of ray tracing hardware and its APIs"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Nvidia_RTX", "path": "", "why": "names the APIs that expose RTX"}]}
+]}
+stderr: usage: 5933 in, 6083 out

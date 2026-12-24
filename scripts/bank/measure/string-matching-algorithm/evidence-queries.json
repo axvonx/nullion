@@ -562,5 +562,559 @@
    "zhu and takaoka",
    null
   ]
+ ],
+ "Baeza-Yates-Navarro": [
+  [
+   "baeza-yates-navarro",
+   null
+  ],
+  [
+   "baeza-yates navarro",
+   null
+  ]
+ ],
+ "DFC": [
+  [
+   "dfc",
+   "hyperscan"
+  ],
+  [
+   "dfc",
+   "multi-pattern"
+  ],
+  [
+   "dfc",
+   "matching"
+  ]
+ ],
+ "Extended Backward Oracle Matching": [
+  [
+   "ebom",
+   "oracle"
+  ],
+  [
+   "extended backward oracle matching",
+   null
+  ]
+ ],
+ "Porat-Porat": [
+  [
+   "porat-porat",
+   null
+  ],
+  [
+   "porat and porat",
+   "matching"
+  ]
+ ],
+ "Forward SBNDM": [
+  [
+   "fsbndm",
+   null
+  ],
+  [
+   "forward sbndm",
+   null
+  ]
+ ],
+ "Fast Search": [
+  [
+   "fast search",
+   "boyer-moore"
+  ],
+  [
+   "fast search algorithm",
+   "string"
+  ]
+ ],
+ "r-index": [
+  [
+   "r-index",
+   "bwt"
+  ],
+  [
+   "r-index",
+   "run-length"
+  ]
+ ],
+ "Colussi algorithm": [
+  [
+   "colussi algorithm",
+   null
+  ],
+  [
+   "colussi",
+   "matching"
+  ]
+ ],
+ "Zhu-Takaoka algorithm": [
+  [
+   "zhu-takaoka",
+   null
+  ],
+  [
+   "zhu takaoka",
+   null
+  ]
+ ],
+ "Bidirectional FM-index": [
+  [
+   "bidirectional fm-index",
+   null
+  ],
+  [
+   "bidirectional fm index",
+   null
+  ]
+ ],
+ "RLFM-index": [
+  [
+   "rlfm-index",
+   null
+  ],
+  [
+   "rlfm index",
+   null
+  ],
+  [
+   "run-length fm-index",
+   null
+  ]
+ ],
+ "Turbo Reverse Factor algorithm": [
+  [
+   "turbo reverse factor",
+   null
+  ],
+  [
+   "trf",
+   "matching"
+  ]
+ ],
+ "Turbo-BM algorithm": [
+  [
+   "turbo-bm",
+   null
+  ],
+  [
+   "turbo boyer-moore",
+   null
+  ]
+ ],
+ "Brute Force algorithm": [
+  [
+   "brute force",
+   "string"
+  ],
+  [
+   "naive string matching",
+   null
+  ],
+  [
+   "naive search",
+   "string"
+  ]
+ ],
+ "Galil–Giancarlo algorithm": [
+  [
+   "galil-giancarlo",
+   null
+  ],
+  [
+   "galil giancarlo",
+   null
+  ]
+ ],
+ "Tarhio-Ukkonen": [
+  [
+   "tarhio-ukkonen",
+   null
+  ],
+  [
+   "tarhio ukkonen",
+   null
+  ]
+ ],
+ "Fast Average Optimal Shift-Or": [
+  [
+   "fast average optimal shift-or",
+   null
+  ],
+  [
+   "faoso",
+   null
+  ]
+ ],
+ "Sellers algorithm": [
+  [
+   "sellers algorithm",
+   null
+  ],
+  [
+   "sellers",
+   "edit"
+  ]
+ ],
+ "MultiBDM": [
+  [
+   "multibdm",
+   null
+  ],
+  [
+   "multi-bdm",
+   "dawg"
+  ]
+ ],
+ "FDR": [
+  [
+   "fdr",
+   "hyperscan"
+  ],
+  [
+   "fdr",
+   "literal"
+  ],
+  [
+   "fdr",
+   "matcher"
+  ]
+ ],
+ "TVSBS": [
+  [
+   "tvsbs",
+   null
+  ]
+ ],
+ "Two-Way Nondeterministic DAWG Matching": [
+  [
+   "two-way nondeterministic dawg matching",
+   null
+  ],
+  [
+   "tbndm",
+   null
+  ]
+ ],
+ "Generic SIMD": [
+  [
+   "generic simd",
+   "string"
+  ],
+  [
+   "generic simd",
+   "matching"
+  ]
+ ],
+ "Berry–Ravindran algorithm": [
+  [
+   "berry-ravindran",
+   null
+  ],
+  [
+   "berry ravindran",
+   null
+  ]
+ ],
+ "Not So Naive algorithm": [
+  [
+   "not so naive",
+   null
+  ],
+  [
+   "nsn",
+   "string"
+  ]
+ ],
+ "Forward DAWG Matching algorithm": [
+  [
+   "forward dawg matching",
+   null
+  ],
+  [
+   "fdm",
+   "dawg"
+  ]
+ ],
+ "Skip Search algorithm": [
+  [
+   "skip search",
+   "string"
+  ],
+  [
+   "skip search",
+   "matching"
+  ]
+ ],
+ "Optimal Mismatch algorithm": [
+  [
+   "optimal mismatch",
+   "string"
+  ],
+  [
+   "optimal mismatch",
+   "matching"
+  ]
+ ],
+ "Abrahamson's algorithm": [
+  [
+   "abrahamson",
+   "matching"
+  ],
+  [
+   "abrahamson's algorithm",
+   null
+  ]
+ ],
+ "Maximal Shift algorithm": [
+  [
+   "maximal shift",
+   "string"
+  ],
+  [
+   "maximal shift algorithm",
+   "matching"
+  ]
+ ],
+ "Backward Oracle Matching algorithm": [
+  [
+   "backward oracle matching",
+   null
+  ],
+  [
+   "bom",
+   "oracle"
+  ]
+ ],
+ "KMP Skip Search": [
+  [
+   "kmp skip search",
+   null
+  ],
+  [
+   "skip search",
+   "kmp"
+  ]
+ ],
+ "Fischer–Paterson": [
+  [
+   "fischer-paterson",
+   "string"
+  ],
+  [
+   "fischer paterson",
+   "matching"
+  ]
+ ],
+ "ABNDM": [
+  [
+   "abndm",
+   null
+  ],
+  [
+   "automaton-based nondeterministic dawg matching",
+   null
+  ]
+ ],
+ "Backward Nondeterministic DAWG Matching algorithm": [
+  [
+   "backward nondeterministic dawg matching",
+   null
+  ],
+  [
+   "bndm",
+   "dawg"
+  ],
+  [
+   "bndm",
+   null
+  ]
+ ],
+ "String Matching on Ordered Alphabets": [
+  [
+   "string matching on ordered alphabets",
+   null
+  ],
+  [
+   "smoa",
+   "string"
+  ]
+ ],
+ "Vishkin's algorithm": [
+  [
+   "vishkin's algorithm",
+   "matching"
+  ],
+  [
+   "vishkin dueling",
+   null
+  ],
+  [
+   "dueling",
+   "vishkin"
+  ]
+ ],
+ "SSABS": [
+  [
+   "ssabs",
+   null
+  ],
+  [
+   "ssabs",
+   "string"
+  ]
+ ],
+ "Weak Factor Recognition": [
+  [
+   "weak factor recognition",
+   null
+  ],
+  [
+   "wfr",
+   "factor"
+  ]
+ ],
+ "Alphabet-Friendly FM-index": [
+  [
+   "alphabet-friendly fm-index",
+   null
+  ],
+  [
+   "af-fmi",
+   "index"
+  ]
+ ],
+ "Baeza-Yates-Perleberg": [
+  [
+   "baeza-yates-perleberg",
+   null
+  ],
+  [
+   "baeza-yates perleberg",
+   null
+  ]
+ ],
+ "Chang-Marr": [
+  [
+   "chang-marr",
+   null
+  ],
+  [
+   "chang marr",
+   null
+  ]
+ ],
+ "Reverse Colussi algorithm": [
+  [
+   "reverse colussi",
+   null
+  ],
+  [
+   "rcol",
+   "matching"
+  ]
+ ],
+ "Clifford-Clifford": [
+  [
+   "clifford-clifford",
+   null
+  ],
+  [
+   "clifford and clifford",
+   "matching"
+  ]
+ ],
+ "Tuned Boyer-Moore algorithm": [
+  [
+   "tuned boyer-moore",
+   null
+  ],
+  [
+   "tuned boyer moore",
+   null
+  ]
+ ],
+ "Apostolico–Crochemore algorithm": [
+  [
+   "apostolico-crochemore",
+   null
+  ],
+  [
+   "apostolico crochemore",
+   null
+  ]
+ ],
+ "EPSM": [
+  [
+   "epsm",
+   "string"
+  ],
+  [
+   "exact packed string matching",
+   null
+  ]
+ ],
+ "LZ-index": [
+  [
+   "lz-index",
+   null
+  ],
+  [
+   "lempel-ziv index",
+   null
+  ]
+ ],
+ "SSEF": [
+  [
+   "ssef",
+   "string"
+  ],
+  [
+   "ssef",
+   "simd"
+  ],
+  [
+   "ssef",
+   "matching"
+  ]
+ ],
+ "Reverse Factor algorithm": [
+  [
+   "reverse factor",
+   null
+  ],
+  [
+   "reverse factor",
+   "matching"
+  ]
+ ],
+ "Breslauer-Galil": [
+  [
+   "breslauer-galil",
+   null
+  ],
+  [
+   "breslauer galil",
+   null
+  ]
+ ],
+ "Ukkonen cut-off": [
+  [
+   "ukkonen cut-off",
+   null
+  ],
+  [
+   "ukkonen cutoff",
+   "edit"
+  ]
+ ],
+ "Teddy": [
+  [
+   "teddy",
+   "hyperscan"
+  ],
+  [
+   "teddy",
+   "simd"
+  ]
  ]
 }

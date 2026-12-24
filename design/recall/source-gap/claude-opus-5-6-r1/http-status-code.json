@@ -1,0 +1,247 @@
+{
+ "cid": "http-status-code",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "superseded standard reason phrases",
+   "why": "MDN titles each page with the current RFC 9110 phrase, so wordings from RFC 1945, 2068, 2616, 4918 and 7231 may be missing as aliases even though the codes are present.",
+   "answers": [
+    {
+     "name": "413 Request Entity Too Large",
+     "aliases": [
+      "413",
+      "Request Entity Too Large",
+      "Payload Too Large",
+      "413 Payload Too Large",
+      "Content Too Large"
+     ]
+    },
+    {
+     "name": "414 Request-URI Too Long",
+     "aliases": [
+      "414",
+      "Request-URI Too Long",
+      "Request-URI Too Large",
+      "URI Too Long"
+     ]
+    },
+    {
+     "name": "416 Requested Range Not Satisfiable",
+     "aliases": [
+      "416",
+      "Requested Range Not Satisfiable",
+      "Range Not Satisfiable"
+     ]
+    },
+    {
+     "name": "422 Unprocessable Entity",
+     "aliases": [
+      "422",
+      "Unprocessable Entity",
+      "Unprocessable Content"
+     ]
+    },
+    {
+     "name": "302 Moved Temporarily",
+     "aliases": [
+      "302",
+      "Moved Temporarily",
+      "Found"
+     ]
+    },
+    {
+     "name": "408 Request Time-out",
+     "aliases": [
+      "408",
+      "Request Time-out",
+      "Request Timeout"
+     ]
+    },
+    {
+     "name": "504 Gateway Time-out",
+     "aliases": [
+      "504",
+      "Gateway Time-out",
+      "Gateway Timeout"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.rfc-editor.org/rfc/rfc2616.txt",
+     "path": "",
+     "why": "HTTP/1.1 phrases from 1999"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.rfc-editor.org/rfc/rfc2068.txt",
+     "path": "",
+     "why": "has Moved Temporarily for 302"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.rfc-editor.org/rfc/rfc7231.txt",
+     "path": "",
+     "why": "has Payload Too Large for 413"
+    }
+   ]
+  },
+  {
+   "kind": "temporary IANA registrations",
+   "why": "MDN documents established codes, so a provisional registration made for an Internet-Draft can be absent; 104 is the only such code I am confident of.",
+   "answers": [
+    {
+     "name": "104 Upload Resumption Supported",
+     "aliases": [
+      "104",
+      "Upload Resumption Supported"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/iana-http-status-codes.csv",
+     "path": "",
+     "why": "registry export, includes temporary entries if recent"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.iana.org/assignments/http-status-codes/http-status-codes-1.csv",
+     "path": "",
+     "why": "live registry"
+    }
+   ]
+  },
+  {
+   "kind": "deprecated, unused or obsoleted codes",
+   "why": "A directory of per-code reference pages can omit codes nobody should use, though some of these are probably already held.",
+   "answers": [
+    {
+     "name": "305 Use Proxy",
+     "aliases": [
+      "305",
+      "Use Proxy"
+     ]
+    },
+    {
+     "name": "306 (Unused)",
+     "aliases": [
+      "306",
+      "306 Unused",
+      "Switch Proxy",
+      "306 Switch Proxy"
+     ]
+    },
+    {
+     "name": "418 I'm a Teapot",
+     "aliases": [
+      "418",
+      "I'm a teapot",
+      "418 (Unused)",
+      "teapot"
+     ]
+    },
+    {
+     "name": "510 Not Extended",
+     "aliases": [
+      "510",
+      "Not Extended"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/iana-http-status-codes.csv",
+     "path": "",
+     "why": "registry keeps unused and obsoleted rows"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_HTTP_status_codes.json",
+     "path": "",
+     "why": "covers historical codes"
+    }
+   ]
+  },
+  {
+   "kind": "WebDAV-family codes",
+   "why": "These are defined in WebDAV RFCs rather than core HTTP, so a browser-focused source is the weakest fit; MDN probably has most, so treat this as a check.",
+   "answers": [
+    {
+     "name": "102 Processing",
+     "aliases": [
+      "102",
+      "Processing"
+     ]
+    },
+    {
+     "name": "207 Multi-Status",
+     "aliases": [
+      "207",
+      "Multi-Status",
+      "Multi Status"
+     ]
+    },
+    {
+     "name": "208 Already Reported",
+     "aliases": [
+      "208",
+      "Already Reported"
+     ]
+    },
+    {
+     "name": "423 Locked",
+     "aliases": [
+      "423",
+      "Locked"
+     ]
+    },
+    {
+     "name": "424 Failed Dependency",
+     "aliases": [
+      "424",
+      "Failed Dependency"
+     ]
+    },
+    {
+     "name": "507 Insufficient Storage",
+     "aliases": [
+      "507",
+      "Insufficient Storage"
+     ]
+    },
+    {
+     "name": "508 Loop Detected",
+     "aliases": [
+      "508",
+      "Loop Detected"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/iana-http-status-codes.csv",
+     "path": "",
+     "why": "lists every code with its defining RFC"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.rfc-editor.org/rfc/rfc4918.txt",
+     "path": "",
+     "why": "defines 207, 422, 423, 424, 507"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.rfc-editor.org/rfc/rfc5842.txt",
+     "path": "",
+     "why": "defines 208 and 508"
+    }
+   ]
+  }
+ ]
+}

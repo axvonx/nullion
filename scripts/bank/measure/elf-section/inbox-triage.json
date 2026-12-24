@@ -1,4 +1,13 @@
 {
+ ".AMDGPU.config": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "AMDGPU code object config section, used in LLVM AMDGPU ELF output."
+  }
+ ],
  ".ARM.exidx": [
   {
    "outcome": "accepted",
@@ -15,6 +24,63 @@
    "verdict": "accept",
    "when": "2026-12-22 05:24 UTC",
    "why": "ARM EHABI exception table section"
+  }
+ ],
+ ".BTF.ext": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": ".BTF.ext is a real ELF section for BPF in the kernel and libbpf."
+  }
+ ],
+ ".IA_64.unwind": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "IA-64 unwind section, defined in the Itanium psABI and binutils."
+  }
+ ],
+ ".MIPS.abiflags": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "MIPS ABI flags section, defined in the MIPS ABI and binutils."
+  }
+ ],
+ ".MIPS.options": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "MIPS options section, defined in the MIPS ABI and binutils."
+  }
+ ],
+ ".PPC.EMB.apuinfo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "PowerPC embedded APU info section, emitted by binutils."
+  }
+ ],
+ ".SUNW_signature": [
+  {
+   "first_why": "Solaris signature section; not clearly in the listed sources.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "Solaris SUNW ELF signature section, a vendor ABI extension"
   }
  ],
  ".altinstr_replacement": [
@@ -35,6 +101,18 @@
    "why": "Linux kernel alternatives records section"
   }
  ],
+ ".ccmram": [
+  {
+   "first_why": "STM32 CCM RAM section in linker scripts; a vendor convention.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "STM32 toolchain linker-script convention for CCM RAM placement"
+  }
+ ],
  ".data.rel.ro": [
   {
    "outcome": "accepted",
@@ -42,6 +120,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:24 UTC",
    "why": "GNU ld/gcc relro data section"
+  }
+ ],
+ ".data.rel.ro.local": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": ".data.rel.ro.local is emitted by GCC and used in binutils and linker scripts."
+  }
+ ],
+ ".debug_gdb_scripts": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "GDB documents .debug_gdb_scripts for auto-loading scripts."
   }
  ],
  ".debug_line_str": [
@@ -116,6 +212,30 @@
    "why": "DWARF 4 type units section"
   }
  ],
+ ".dram0.data": [
+  {
+   "first_why": "Xtensa/ESP-IDF linker script section; vendor convention.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "ESP-IDF Xtensa linker-script section for DRAM data"
+  }
+ ],
+ ".eeprom": [
+  {
+   "first_why": "AVR .eeprom section is used by avr-gcc and binutils; convention fits.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "AVR binutils linker scripts and avr-libc define .eeprom"
+  }
+ ],
  ".exit.text": [
   {
    "outcome": "accepted",
@@ -123,6 +243,30 @@
    "verdict": "accept",
    "when": "2026-12-22 05:24 UTC",
    "why": "Linux kernel exit code section"
+  }
+ ],
+ ".flash.rodata": [
+  {
+   "first_why": "ESP-IDF linker script section; a vendor convention.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "ESP-IDF section for flash-mapped read-only data"
+  }
+ ],
+ ".fuse": [
+  {
+   "first_why": "AVR .fuse section is used by avr-gcc; documented by AVR-libc.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "AVR binutils and avr-libc define the .fuse section"
   }
  ],
  ".gdb_index": [
@@ -143,6 +287,15 @@
    "why": "GNU object attributes section"
   }
  ],
+ ".gnu.build.attributes": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "Annobin's .gnu.build.attributes section, named in binutils."
+  }
+ ],
  ".gnu.conflict": [
   {
    "outcome": "accepted",
@@ -161,6 +314,34 @@
    "why": "Prelink library list section"
   }
  ],
+ ".gnu.linkonce.t": [
+  {
+   "of": ".gnu.linkonce.this_module",
+   "outcome": "aliased to .gnu.linkonce.this_module",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "The .gnu.linkonce.t.* family is a prefix, not a section."
+  }
+ ],
+ ".gnu.lto_.opts": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "GCC LTO option sections are named .gnu.lto_.opts."
+  }
+ ],
+ ".gnu.prelink_undo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "Prelink's .gnu.prelink_undo is named in binutils and the prelink docs."
+  }
+ ],
  ".gnu.version_d": [
   {
    "of": ".gnu.version_d",
@@ -169,6 +350,13 @@
    "verdict": "alias",
    "when": "2026-12-22 05:24 UTC",
    "why": "Real section; .gnu.version_d is the canonical name"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": ".gnu.version_d is the GNU symbol version definitions section, in glibc/binutils."
   }
  ],
  ".gnu.warning": [
@@ -178,6 +366,51 @@
    "verdict": "accept",
    "when": "2026-12-22 05:24 UTC",
    "why": "GNU link-time warning section"
+  }
+ ],
+ ".gnu_debugdata": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": ".gnu_debugdata holds MiniDebugInfo; used by GDB and elfutils."
+  }
+ ],
+ ".go.buildinfo": [
+  {
+   "first_why": "Go toolchain section; not clearly a binutils/glibc/LLVM/kernel source.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "Go toolchain ELF section holding build information"
+  }
+ ],
+ ".gopclntab": [
+  {
+   "first_why": "Go toolchain section; not clearly in the listed sources.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "Go toolchain PC-line table ELF section"
+  }
+ ],
+ ".gosymtab": [
+  {
+   "first_why": "Go toolchain section; not clearly in the listed sources.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "Go toolchain symbol table ELF section"
   }
  ],
  ".group": [
@@ -198,6 +431,27 @@
    "why": "Linux kernel head code section"
   }
  ],
+ ".hipFatBinSegment": [
+  {
+   "first_why": "HIP/LLVM fat binary section; a toolchain extension, uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "Clang/LLVM HIP emits the .hipFatBinSegment section"
+  }
+ ],
+ ".hip_fatbin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "LLVM clang-offload-bundler/HIP embeds .hip_fatbin; a toolchain-emitted section."
+  }
+ ],
  ".igot.plt": [
   {
    "outcome": "accepted",
@@ -214,6 +468,42 @@
    "verdict": "accept",
    "when": "2026-12-22 05:24 UTC",
    "why": "binutils IFUNC PLT section"
+  }
+ ],
+ ".iram0.text": [
+  {
+   "first_why": "Xtensa/ESP-IDF linker script section; vendor convention.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "ESP-IDF Xtensa section for IRAM code"
+  }
+ ],
+ ".isr_vector": [
+  {
+   "first_why": "Common ARM Cortex-M linker script convention, not a formal standard.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "Cortex-M vector table section in vendor toolchain templates"
+  }
+ ],
+ ".itablink": [
+  {
+   "first_why": "Go runtime section; not clearly in the listed sources.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "Go linker ELF section for itab links"
   }
  ],
  ".jcr": [
@@ -234,6 +524,111 @@
    "why": "LLVM address-significance table section"
   }
  ],
+ ".maps": [
+  {
+   "first_why": "Unclear what .maps is; likely the BPF maps section.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "libbpf/LLVM BPF BTF-defined maps section"
+  }
+ ],
+ ".noinit": [
+  {
+   "first_why": "AVR/embedded .noinit convention documented in avr-libc.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "avr-libc and embedded toolchains document the .noinit section"
+  }
+ ],
+ ".noptrbss": [
+  {
+   "first_why": "Go toolchain section; not clearly in the listed sources.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "Go linker section for pointer-free bss"
+  }
+ ],
+ ".noptrdata": [
+  {
+   "first_why": "Go toolchain section; not clearly in the listed sources.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "Go linker section for pointer-free data"
+  }
+ ],
+ ".note.android.ident": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "Android ident note is emitted by the NDK/LLVM toolchain."
+  }
+ ],
+ ".note.dlopen": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": ".note.dlopen is specified by systemd's ELF dlopen metadata spec."
+  }
+ ],
+ ".note.gnu.gold-version": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "gold linker writes .note.gnu.gold-version, in binutils."
+  }
+ ],
+ ".note.go.buildid": [
+  {
+   "first_why": "Go toolchain build ID note; not clearly in the listed sources.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "Go toolchain build ID note section"
+  }
+ ],
+ ".note.netbsd.ident": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "NetBSD ident note, handled in binutils."
+  }
+ ],
+ ".note.openbsd.ident": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "OpenBSD ident note, handled in binutils."
+  }
+ ],
  ".note.package": [
   {
    "outcome": "accepted",
@@ -241,6 +636,75 @@
    "verdict": "accept",
    "when": "2026-12-22 05:24 UTC",
    "why": "Package metadata note section"
+  }
+ ],
+ ".nv.constant0": [
+  {
+   "first_why": "NVIDIA cubin constant section; a vendor extension, uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "NVIDIA cubin ELF constant bank section"
+  }
+ ],
+ ".nv.global": [
+  {
+   "first_why": "NVIDIA cubin global section; a vendor extension, uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "NVIDIA cubin ELF global data section"
+  }
+ ],
+ ".nv.info": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": ".nv.info is a real NVIDIA CUDA ELF (cubin) section"
+  }
+ ],
+ ".nv.shared": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": ".nv.shared.* is a real CUDA cubin ELF section family"
+  }
+ ],
+ ".nvFatBinSegment": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": ".nvFatBinSegment is a real section emitted by nvcc for fatbin wrapper"
+  }
+ ],
+ ".nv_fatbin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": ".nv_fatbin is a real section holding CUDA fatbin in host ELF"
+  }
+ ],
+ ".opd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": ".opd is the PowerPC64 ELFv1 function descriptor section"
   }
  ],
  ".orc_unwind": [
@@ -259,6 +723,25 @@
    "verdict": "accept",
    "when": "2026-12-22 05:24 UTC",
    "why": "IBT secure PLT section"
+  }
+ ],
+ ".progmem.data": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": ".progmem.data is avr-gcc's ELF section for PROGMEM data"
+  }
+ ],
+ ".reginfo": [
+  {
+   "of": ".MIPS.reginfo",
+   "outcome": "left: alias of '.MIPS.reginfo', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "MIPS register info section; .reginfo is the same section's name variant"
   }
  ],
  ".rel.text": [
@@ -297,6 +780,39 @@
    "why": "RISC-V ELF psABI attributes section"
   }
  ],
+ ".sframe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": ".sframe is the binutils SFrame stack trace section"
+  }
+ ],
+ ".sha256_sig": [
+  {
+   "first_why": "Likely a module signature section; not clearly documented as ELF section",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "No known documented toolchain or kernel convention"
+  }
+ ],
+ ".sig_key": [
+  {
+   "first_why": "Possibly vendor-specific; no known documented convention",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "No known documented toolchain or kernel convention"
+  }
+ ],
  ".smp_locks": [
   {
    "outcome": "accepted",
@@ -333,6 +849,15 @@
    "why": "Linux kernel static call sites section"
   }
  ],
+ ".struct_ops": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "BPF struct_ops ELF section name is documented in libbpf and kernel"
+  }
+ ],
  ".tdata1": [
   {
    "first_why": "Seen in some ABIs/linker scripts; not confident of a source",
@@ -343,6 +868,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:24 UTC",
    "why": "Solaris/Oracle linker guide lists .tdata1 for initialized thread-local data, like .data1"
+  }
+ ],
+ ".text.hot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": ".text.hot is a GCC/binutils linker-script text subsection convention"
   }
  ],
  ".text.startup": [
@@ -361,6 +895,51 @@
    "verdict": "accept",
    "when": "2026-12-22 05:24 UTC",
    "why": "GCC cold code section"
+  }
+ ],
+ ".toc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": ".toc is a PowerPC64 ELF section for TOC"
+  }
+ ],
+ ".typelink": [
+  {
+   "first_why": "Go linker .typelink section; in ELF output but not binutils-documented",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "Go linker ELF section listing type links"
+  }
+ ],
+ ".upd_info": [
+  {
+   "first_why": "Unclear origin; no known documented convention",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "Origin unknown; no documented convention found"
+  }
+ ],
+ ".vectors": [
+  {
+   "first_why": "Common in embedded linker scripts but not a documented convention",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "Linux ARM vmlinux.lds and embedded toolchains use .vectors"
   }
  ],
  "SUNW_ancillary_strtab": [
@@ -435,6 +1014,60 @@
    "why": "Real kernel section __ksymtab_gpl for GPL-only exported symbols."
   }
  ],
+ "__libc_atexit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "__libc_atexit is a glibc section used for atexit-time cleanup"
+  }
+ ],
+ "__libc_freeres_ptrs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "__libc_freeres_ptrs is a glibc section for freeres pointers"
+  }
+ ],
+ "__llvm_covmap": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "__llvm_covmap is an LLVM coverage mapping section in ELF"
+  }
+ ],
+ "__llvm_prf_cnts": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "__llvm_prf_cnts is an LLVM profile counters section"
+  }
+ ],
+ "__llvm_prf_data": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "__llvm_prf_data is an LLVM profile data section"
+  }
+ ],
+ "__llvm_prf_names": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "__llvm_prf_names is an LLVM profile names section"
+  }
+ ],
  "__mcount_loc": [
   {
    "outcome": "accepted",
@@ -444,6 +1077,24 @@
    "why": "Real kernel section __mcount_loc listing ftrace call sites."
   }
  ],
+ "__patchable_function_entries": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "__patchable_function_entries is a GCC/LLVM emitted section"
+  }
+ ],
+ "__sancov_guards": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "__sancov_guards is an LLVM SanitizerCoverage section"
+  }
+ ],
  "__versions": [
   {
    "outcome": "accepted",
@@ -451,6 +1102,78 @@
    "verdict": "accept",
    "when": "2026-12-22 05:24 UTC",
    "why": "Real module section __versions holding modversions CRC table."
+  }
+ ],
+ "asan_globals": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "asan_globals is an LLVM AddressSanitizer globals section in ELF"
+  }
+ ],
+ "cgroup_skb/ingress": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "libbpf BPF program section name cgroup_skb/ingress, an ELF section"
+  }
+ ],
+ "kprobe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "libbpf kprobe program section name in BPF ELF objects"
+  }
+ ],
+ "license": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "license is the standard BPF ELF section holding license string"
+  }
+ ],
+ "sk_msg": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "sk_msg is a libbpf BPF program section name"
+  }
+ ],
+ "tracepoint": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "tracepoint is a libbpf BPF program section name"
+  }
+ ],
+ "xdp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "xdp is a libbpf BPF program section name"
+  }
+ ],
+ "xray_instr_map": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:34 UTC",
+   "why": "xray_instr_map is an LLVM XRay instrumentation map section"
   }
  ]
 }

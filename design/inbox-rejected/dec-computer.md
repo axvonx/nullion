@@ -98,3 +98,11 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-22
 
 - AlphaPC 164 (suggested: race) — Digital Semiconductor ATX motherboard for OEMs, not a complete DEC computer model.
+
+## 2026-12-23
+
+- CID 201-A (suggested: heisenbug) — Third-party PDP-8 clone, not DEC.
+- CID 201-B (suggested: heisenbug) — Third-party PDP-8 clone, not DEC.
+- CID 201 (suggested: heisenbug) — Third-party PDP-8 clone, not DEC.
+- COMBIOMED (suggested: heisenbug) — Likely a Cuban PDP-8-based machine, not made by DEC.
+- Yale LUX (suggested: heisenbug) — Yale-built PDP-8 system, not a DEC-made or DEC-sold machine.

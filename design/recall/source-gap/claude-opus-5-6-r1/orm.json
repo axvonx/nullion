@@ -1,0 +1,617 @@
+{
+ "cid": "orm",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": ".NET ORMs and micro-ORMs",
+   "why": "The packages come from Linux distro Java, JavaScript, Rust and Python sections, while .NET libraries ship through NuGet or commercial vendors.",
+   "answers": [
+    {
+     "name": "LINQ to SQL",
+     "aliases": [
+      "linq2sql",
+      "DLINQ"
+     ]
+    },
+    {
+     "name": "LINQ to DB",
+     "aliases": [
+      "linq2db"
+     ]
+    },
+    {
+     "name": "PetaPoco",
+     "aliases": [
+      "Peta Poco"
+     ]
+    },
+    {
+     "name": "NPoco",
+     "aliases": []
+    },
+    {
+     "name": "RepoDB",
+     "aliases": [
+      "RepoDb"
+     ]
+    },
+    {
+     "name": "SubSonic",
+     "aliases": [
+      "SubSonic ORM"
+     ]
+    },
+    {
+     "name": "FreeSql",
+     "aliases": []
+    },
+    {
+     "name": "SqlSugar",
+     "aliases": [
+      "SqlSugar ORM"
+     ]
+    },
+    {
+     "name": "Castle ActiveRecord",
+     "aliases": [
+      "Castle Active Record"
+     ]
+    },
+    {
+     "name": "DevExpress XPO",
+     "aliases": [
+      "XPO",
+      "eXpress Persistent Objects"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "quozd/awesome-dotnet",
+     "path": "README.md",
+     "why": "has an ORM section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_object%E2%80%93relational_mapping_software",
+     "path": "",
+     "why": "lists ORMs by platform, including .NET"
+    }
+   ]
+  },
+  {
+   "kind": "PHP ORMs",
+   "why": "PHP libraries are distributed through Packagist or inside web frameworks, and no PHP package section or tree is harvested.",
+   "answers": [
+    {
+     "name": "Eloquent",
+     "aliases": [
+      "Laravel Eloquent",
+      "Eloquent ORM"
+     ]
+    },
+    {
+     "name": "RedBeanPHP",
+     "aliases": [
+      "RedBean"
+     ]
+    },
+    {
+     "name": "Cycle ORM",
+     "aliases": [
+      "Cycle"
+     ]
+    },
+    {
+     "name": "Idiorm",
+     "aliases": []
+    },
+    {
+     "name": "Paris",
+     "aliases": [
+      "Paris ORM"
+     ]
+    },
+    {
+     "name": "Atlas.Orm",
+     "aliases": [
+      "Atlas ORM",
+      "Atlas"
+     ]
+    },
+    {
+     "name": "CakePHP ORM",
+     "aliases": [
+      "Cake ORM"
+     ]
+    },
+    {
+     "name": "Spot2",
+     "aliases": [
+      "Spot ORM",
+      "Spot"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ziadoz/awesome-php",
+     "path": "README.md",
+     "why": "has an ORM and data mapping section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_object%E2%80%93relational_mapping_software",
+     "path": "",
+     "why": "has a PHP section"
+    }
+   ]
+  },
+  {
+   "kind": "Mobile app ORMs and object stores",
+   "why": "Android, Apple and Flutter libraries ship through Gradle, CocoaPods, SwiftPM or pub.dev, not Linux distro repositories.",
+   "answers": [
+    {
+     "name": "greenDAO",
+     "aliases": [
+      "green DAO"
+     ]
+    },
+    {
+     "name": "ActiveAndroid",
+     "aliases": [
+      "Active Android"
+     ]
+    },
+    {
+     "name": "DBFlow",
+     "aliases": [
+      "DB Flow"
+     ]
+    },
+    {
+     "name": "Sugar ORM",
+     "aliases": [
+      "SugarORM",
+      "Sugar"
+     ]
+    },
+    {
+     "name": "SwiftData",
+     "aliases": [
+      "Swift Data"
+     ]
+    },
+    {
+     "name": "MagicalRecord",
+     "aliases": [
+      "Magical Record"
+     ]
+    },
+    {
+     "name": "Drift",
+     "aliases": [
+      "Moor"
+     ]
+    },
+    {
+     "name": "Floor",
+     "aliases": [
+      "Flutter Floor"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "vsouza/awesome-ios",
+     "path": "README.md",
+     "why": "has database and Core Data sections"
+    },
+    {
+     "kind": "github",
+     "ref": "Solido/awesome-flutter",
+     "path": "README.md",
+     "why": "lists Flutter database libraries"
+    },
+    {
+     "kind": "github",
+     "ref": "JStumpp/awesome-android",
+     "path": "readme.md",
+     "why": "lists Android ORM libraries"
+    }
+   ]
+  },
+  {
+   "kind": "ORMs for less common languages",
+   "why": "The package sections cover only Java, JavaScript, Rust, Python and embedded, leaving out C++, Perl, Lisp, Crystal, Nim and Delphi.",
+   "answers": [
+    {
+     "name": "ODB",
+     "aliases": [
+      "ODB C++",
+      "CodeSynthesis ODB"
+     ]
+    },
+    {
+     "name": "QxOrm",
+     "aliases": [
+      "Qx ORM"
+     ]
+    },
+    {
+     "name": "sqlite_orm",
+     "aliases": [
+      "sqlite orm"
+     ]
+    },
+    {
+     "name": "DBIx::Class",
+     "aliases": [
+      "DBIC",
+      "DBIx Class"
+     ]
+    },
+    {
+     "name": "Rose::DB::Object",
+     "aliases": [
+      "Rose DB Object",
+      "RDBO"
+     ]
+    },
+    {
+     "name": "Class::DBI",
+     "aliases": [
+      "Class DBI"
+     ]
+    },
+    {
+     "name": "Mito",
+     "aliases": [
+      "cl-mito"
+     ]
+    },
+    {
+     "name": "Granite",
+     "aliases": [
+      "Granite ORM"
+     ]
+    },
+    {
+     "name": "Norm",
+     "aliases": [
+      "Nim Norm"
+     ]
+    },
+    {
+     "name": "TMS Aurelius",
+     "aliases": [
+      "Aurelius"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_object%E2%80%93relational_mapping_software",
+     "path": "",
+     "why": "grouped by language, including C++, Perl and Delphi"
+    },
+    {
+     "kind": "github",
+     "ref": "veelenga/awesome-crystal",
+     "path": "README.md",
+     "why": "has an ORM section"
+    },
+    {
+     "kind": "github",
+     "ref": "fffaraz/awesome-cpp",
+     "path": "README.md",
+     "why": "database section includes C++ ORMs"
+    }
+   ]
+  },
+  {
+   "kind": "Document, graph and key-value mappers",
+   "why": "Searches for ORM, object-relational and Active Record miss tools that call themselves ODMs, OGMs or object mappers.",
+   "answers": [
+    {
+     "name": "MongoEngine",
+     "aliases": [
+      "Mongo Engine"
+     ]
+    },
+    {
+     "name": "Beanie",
+     "aliases": [
+      "Beanie ODM"
+     ]
+    },
+    {
+     "name": "ODMantic",
+     "aliases": []
+    },
+    {
+     "name": "Morphia",
+     "aliases": [
+      "Morphia ODM"
+     ]
+    },
+    {
+     "name": "Typegoose",
+     "aliases": []
+    },
+    {
+     "name": "Doctrine MongoDB ODM",
+     "aliases": [
+      "Doctrine ODM"
+     ]
+    },
+    {
+     "name": "Neomodel",
+     "aliases": []
+    },
+    {
+     "name": "Dynamoose",
+     "aliases": []
+    },
+    {
+     "name": "PynamoDB",
+     "aliases": [
+      "Pynamo"
+     ]
+    },
+    {
+     "name": "Redis OM",
+     "aliases": [
+      "RedisOM"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ramnes/awesome-mongodb",
+     "path": "README.md",
+     "why": "lists MongoDB libraries by language, including ODMs"
+    },
+    {
+     "kind": "github",
+     "ref": "vinta/awesome-python",
+     "path": "README.md",
+     "why": "ORM section covers NoSQL mappers"
+    }
+   ]
+  },
+  {
+   "kind": "Python and Ruby web-ecosystem ORMs",
+   "why": "Some are named only as part of a web framework, Ruby has no harvested section, and one openSUSE Python snapshot lists package names rather than ORM roles.",
+   "answers": [
+    {
+     "name": "Django ORM",
+     "aliases": [
+      "Django models",
+      "Django"
+     ]
+    },
+    {
+     "name": "Sequel",
+     "aliases": [
+      "Ruby Sequel"
+     ]
+    },
+    {
+     "name": "ROM",
+     "aliases": [
+      "Ruby Object Mapper",
+      "rom-rb"
+     ]
+    },
+    {
+     "name": "SQLObject",
+     "aliases": [
+      "SQL Object"
+     ]
+    },
+    {
+     "name": "Pony ORM",
+     "aliases": [
+      "Pony",
+      "PonyORM"
+     ]
+    },
+    {
+     "name": "Tortoise ORM",
+     "aliases": [
+      "Tortoise"
+     ]
+    },
+    {
+     "name": "SQLModel",
+     "aliases": [
+      "SQL Model"
+     ]
+    },
+    {
+     "name": "Piccolo",
+     "aliases": [
+      "Piccolo ORM"
+     ]
+    },
+    {
+     "name": "Storm",
+     "aliases": [
+      "Storm ORM",
+      "Canonical Storm"
+     ]
+    },
+    {
+     "name": "Orator",
+     "aliases": [
+      "Orator ORM"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "vinta/awesome-python",
+     "path": "README.md",
+     "why": "has an ORM section"
+    },
+    {
+     "kind": "github",
+     "ref": "markets/awesome-ruby",
+     "path": "README.md",
+     "why": "has an ORM/ODM section"
+    }
+   ]
+  },
+  {
+   "kind": "Historical and commercial enterprise persistence frameworks",
+   "why": "Proprietary or discontinued products from the 1990s and 2000s mostly predate or never entered the harvested open-source repositories.",
+   "answers": [
+    {
+     "name": "TopLink",
+     "aliases": [
+      "Oracle TopLink"
+     ]
+    },
+    {
+     "name": "Enterprise Objects Framework",
+     "aliases": [
+      "EOF",
+      "NeXT EOF"
+     ]
+    },
+    {
+     "name": "Kodo",
+     "aliases": [
+      "Kodo JDO",
+      "SolarMetric Kodo",
+      "BEA Kodo"
+     ]
+    },
+    {
+     "name": "CocoBase",
+     "aliases": [
+      "Coco Base"
+     ]
+    },
+    {
+     "name": "Apache OJB",
+     "aliases": [
+      "OJB",
+      "ObjectRelationalBridge"
+     ]
+    },
+    {
+     "name": "Apache Torque",
+     "aliases": [
+      "Torque"
+     ]
+    },
+    {
+     "name": "Castor",
+     "aliases": [
+      "Castor JDO"
+     ]
+    },
+    {
+     "name": "GLORP",
+     "aliases": [
+      "Generic Lightweight Object-Relational Persistence"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Object-relational mapping",
+     "path": "",
+     "why": "includes discontinued and commercial mappers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_object%E2%80%93relational_mapping_software",
+     "path": "",
+     "why": "lists older Java and Smalltalk mappers"
+    }
+   ]
+  },
+  {
+   "kind": "npm-only Node.js and TypeScript ORMs",
+   "why": "Distros package few npm application libraries, and newer TypeScript ORMs are usually installed straight from npm.",
+   "answers": [
+    {
+     "name": "Drizzle ORM",
+     "aliases": [
+      "Drizzle"
+     ]
+    },
+    {
+     "name": "Bookshelf.js",
+     "aliases": [
+      "Bookshelf"
+     ]
+    },
+    {
+     "name": "Lucid",
+     "aliases": [
+      "Lucid ORM",
+      "AdonisJS Lucid"
+     ]
+    },
+    {
+     "name": "JugglingDB",
+     "aliases": [
+      "Juggling DB"
+     ]
+    },
+    {
+     "name": "Joist",
+     "aliases": [
+      "joist-orm",
+      "Joist ORM"
+     ]
+    },
+    {
+     "name": "Sutando",
+     "aliases": [
+      "Sutando ORM"
+     ]
+    },
+    {
+     "name": "Orange ORM",
+     "aliases": [
+      "OrangeORM",
+      "rdb"
+     ]
+    },
+    {
+     "name": "Deepkit ORM",
+     "aliases": [
+      "Deepkit"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "sindresorhus/awesome-nodejs",
+     "path": "readme.md",
+     "why": "database section lists ORMs and ODMs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/orm?l=typescript",
+     "path": "",
+     "why": "TypeScript repositories tagged orm"
+    }
+   ]
+  }
+ ]
+}

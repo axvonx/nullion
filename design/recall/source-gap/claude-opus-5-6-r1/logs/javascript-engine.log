@@ -1,0 +1,26 @@
+--- opus call, 41s, exit 0, prompt 8817 chars, stdout 6633 chars
+ ["Netscape Mocha"]},
+{"name": "Linear A", "aliases": ["Opera Linear A"]},
+{"name": "Linear B", "aliases": ["Opera Linear B"]},
+{"name": "InScript", "aliases": ["iCab InScript"]},
+{"name": "NJS", "aliases": ["NGS JavaScript Interpreter", "NGS JS"]},
+{"name": "SEE", "aliases": ["Simple ECMAScript Engine", "libsee"]},
+{"name": "BESEN", "aliases": ["Bero's EcmaScript Engine"]}
+], "sources": [
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/List_of_ECMAScript_engines", "path": "", "why": "includes discontinued engines"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Presto_(browser_engine)", "path": "", "why": "history of Opera's engines"},
+{"kind": "github", "ref": "ivankra/javascript-zoo", "path": "README.md", "why": "includes historical engines"}
+]},
+{"kind": "Academic engines and executable semantics", "why": "They are named in papers and university repositories, which none of the current sources index.", "answers": [
+{"name": "Higgs", "aliases": ["Higgs JS", "Higgs VM"]},
+{"name": "Tachyon", "aliases": ["Tachyon JS"]},
+{"name": "Photon", "aliases": ["Photon JS"]},
+{"name": "JSRef", "aliases": ["JSCert JSRef"]},
+{"name": "LambdaJS", "aliases": ["λJS", "Lambda JS"]},
+{"name": "ESMeta", "aliases": []}
+], "sources": [
+{"kind": "url", "ref": "https://dblp.org/search?q=javascript%20semantics", "path": "", "why": "papers that name these implementations"},
+{"kind": "github", "ref": "ivankra/javascript-zoo", "path": "README.md", "why": "includes research engines"}
+]}
+]}
+stderr: usage: 6715 in, 5074 out

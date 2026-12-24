@@ -1,5 +1,5 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "A5/1": [
@@ -18,8 +18,16 @@
    "chacha8",
    5
   ],
+  "CipherSaber": [
+   "ciphersaber",
+   1
+  ],
   "Crypto1": [
    "crypto1",
+   1
+  ],
+  "Geheimschreiber": [
+   "geheimschreiber",
    1
   ],
   "Hitag2": [
@@ -57,6 +65,10 @@
   "XSalsa20": [
    "xsalsa20",
    6
+  ],
+  "ZipCrypto": [
+   "zipcrypto",
+   1
   ],
   "one-time pad": [
    "one-time pad",

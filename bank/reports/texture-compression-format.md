@@ -334,3 +334,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/texture-compression-format.md: 7.
 - Left for you in the Inbox: 4 (3 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 21:45 UTC (Sonnet; its 10 unsure to Opus, which answered 9; precision check 7/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): RXGB (A Doom 3 channel-swizzle layout of DXT5 (red stored in alpha), not a distinct compression format. It is a variant of DXT5.); VQ (Vector quantization is a generic technique, not a named texture format. The name is too short and generic.); BTC (Block Truncation Coding is a general image compression algorithm and a precursor to S3TC, not a named GPU texture format. The Wikipedia hit is only a disambiguation page.); RGBD (RGBD is a color encoding (RGB plus a divisor/range in alpha) used to store HDR in LDR textures. It is not a GPU block compression format, and it is an encoding scheme rather than a named compression format. Out of scope.))
+
+- Accepted into their suggested tiers as (auto), no source names them (12): ETC1A4, BCPack, CTX1, DXT3A, GST, Narrow Channel Compression, Neural Texture Block Compression, PVRIC, TREC, Tex4x4, VTC, XUASTC LDR.
+- Folded into an existing answer as an alias (1): 3Dc+ -> 3Dc.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/texture-compression-format.md: 7.
+- Left for you in the Inbox: 8 (7 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

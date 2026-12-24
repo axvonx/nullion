@@ -617,5 +617,806 @@
    "emblem",
    "handlebars"
   ]
+ ],
+ "JsRender": [
+  [
+   "jsrender",
+   null
+  ],
+  [
+   "jsviews",
+   null
+  ]
+ ],
+ "Yarte": [
+  [
+   "yarte",
+   "template"
+  ],
+  [
+   "yarte",
+   "handlebars"
+  ]
+ ],
+ "Stubble": [
+  [
+   "stubble",
+   "mustache"
+  ],
+  [
+   "stubble",
+   "template"
+  ]
+ ],
+ "NHaml": [
+  [
+   "nhaml",
+   null
+  ]
+ ],
+ "Rythm": [
+  [
+   "rythm",
+   "template"
+  ],
+  [
+   "rythm",
+   "java"
+  ]
+ ],
+ "Volt": [
+  [
+   "phalcon volt",
+   null
+  ],
+  [
+   "volt",
+   "phalcon"
+  ]
+ ],
+ "Dwoo": [
+  [
+   "dwoo",
+   null
+  ]
+ ],
+ "Leaf": [
+  [
+   "leaf",
+   "vapor"
+  ],
+  [
+   "leaf",
+   "template"
+  ]
+ ],
+ "Consolidate.js": [
+  [
+   "consolidate.js",
+   null
+  ],
+  [
+   "consolidate",
+   "template"
+  ]
+ ],
+ "PHPTAL": [
+  [
+   "phptal",
+   null
+  ],
+  [
+   "php template attribute language",
+   null
+  ]
+ ],
+ "ErlyDTL": [
+  [
+   "erlydtl",
+   null
+  ]
+ ],
+ "RainTPL": [
+  [
+   "raintpl",
+   null
+  ],
+  [
+   "rain tpl",
+   null
+  ]
+ ],
+ "Cosmo": [
+  [
+   "cosmo",
+   "lua"
+  ],
+  [
+   "cosmo",
+   "template"
+  ]
+ ],
+ "NVelocity": [
+  [
+   "nvelocity",
+   null
+  ]
+ ],
+ "Facelets": [
+  [
+   "facelets",
+   null
+  ]
+ ],
+ "Jade4j": [
+  [
+   "jade4j",
+   null
+  ]
+ ],
+ "Mojo::Template": [],
+ "JStachio": [
+  [
+   "jstachio",
+   null
+  ]
+ ],
+ "Beard": [
+  [
+   "beard",
+   "haskell"
+  ],
+  [
+   "beard",
+   "template"
+  ]
+ ],
+ "templ": [
+  [
+   "templ",
+   "go"
+  ],
+  [
+   "templ",
+   "html"
+  ]
+ ],
+ "Horrorshow": [
+  [
+   "horrorshow",
+   "rust"
+  ],
+  [
+   "horrorshow",
+   "template"
+  ]
+ ],
+ "Antlers": [
+  [
+   "antlers",
+   "statamic"
+  ],
+  [
+   "antlers",
+   "template"
+  ]
+ ],
+ "Qentem": [
+  [
+   "qentem",
+   null
+  ]
+ ],
+ "Fluid": [
+  [
+   "typo3 fluid",
+   null
+  ],
+  [
+   "fluid",
+   "typo3"
+  ],
+  [
+   "fluid",
+   "template"
+  ]
+ ],
+ "Hastache": [
+  [
+   "hastache",
+   null
+  ]
+ ],
+ "Hamlet": [
+  [
+   "hamlet",
+   "haskell"
+  ],
+  [
+   "hamlet",
+   "template"
+  ]
+ ],
+ "Qute": [
+  [
+   "qute",
+   "quarkus"
+  ],
+  [
+   "qute",
+   "template"
+  ]
+ ],
+ "HTML::Mason": [
+  [
+   "html::mason",
+   null
+  ],
+  [
+   "mason",
+   "perl"
+  ]
+ ],
+ "Maud": [
+  [
+   "maud",
+   "rust"
+  ],
+  [
+   "maud",
+   "html"
+  ]
+ ],
+ "Template::Tiny": [],
+ "art-template": [
+  [
+   "art-template",
+   null
+  ],
+  [
+   "art template",
+   "javascript"
+  ]
+ ],
+ "Template::Alloy": [],
+ "Ramhorn": [
+  [
+   "ramhorn",
+   null
+  ]
+ ],
+ "Tornado templates": [
+  [
+   "tornado templates",
+   null
+  ],
+  [
+   "tornado.template",
+   null
+  ]
+ ],
+ "DotLiquid": [
+  [
+   "dotliquid",
+   null
+  ]
+ ],
+ "mstch": [
+  [
+   "mstch",
+   "mustache"
+  ],
+  [
+   "mstch",
+   "template"
+  ]
+ ],
+ "Plim": [
+  [
+   "plim",
+   "mako"
+  ],
+  [
+   "plim",
+   "template"
+  ]
+ ],
+ "Carbone": [
+  [
+   "carbone",
+   "template"
+  ],
+  [
+   "carbone",
+   "report"
+  ]
+ ],
+ "Text::Xslate": [
+  [
+   "text::xslate",
+   null
+  ],
+  [
+   "xslate",
+   null
+  ]
+ ],
+ "Spark View Engine": [
+  [
+   "spark view engine",
+   null
+  ]
+ ],
+ "Jtwig": [
+  [
+   "jtwig",
+   null
+  ]
+ ],
+ "RazorLight": [
+  [
+   "razorlight",
+   null
+  ]
+ ],
+ "Enlive": [
+  [
+   "enlive",
+   "clojure"
+  ],
+  [
+   "enlive",
+   "template"
+  ]
+ ],
+ "Chunk Templates": [
+  [
+   "chunk templates",
+   null
+  ],
+  [
+   "chunk",
+   "template"
+  ]
+ ],
+ "Ginger": [
+  [
+   "ginger",
+   "template"
+  ],
+  [
+   "ginger",
+   "haskell"
+  ]
+ ],
+ "CTPP": [
+  [
+   "ctpp",
+   null
+  ],
+  [
+   "ctpp2",
+   null
+  ]
+ ],
+ "PHP Text Template": [
+  [
+   "php text template",
+   null
+  ]
+ ],
+ "Beetl": [
+  [
+   "beetl",
+   "template"
+  ],
+  [
+   "beetl",
+   "java"
+  ]
+ ],
+ "Hero": [
+  [
+   "hero",
+   "template"
+  ],
+  [
+   "hero",
+   "go"
+  ]
+ ],
+ "rust-mustache": [
+  [
+   "rust-mustache",
+   null
+  ]
+ ],
+ "Chevron": [
+  [
+   "chevron",
+   "mustache"
+  ],
+  [
+   "chevron",
+   "python"
+  ]
+ ],
+ "Jamon": [
+  [
+   "jamon",
+   "template"
+  ],
+  [
+   "jamon",
+   "java"
+  ]
+ ],
+ "Scriban": [
+  [
+   "scriban",
+   null
+  ]
+ ],
+ "ECT": [
+  [
+   "embedded coffeescript templates",
+   null
+  ],
+  [
+   "ect",
+   "template"
+  ],
+  [
+   "ect",
+   "coffeescript"
+  ]
+ ],
+ "Trimou": [
+  [
+   "trimou",
+   null
+  ]
+ ],
+ "lua-resty-template": [
+  [
+   "lua-resty-template",
+   null
+  ]
+ ],
+ "bbmustache": [
+  [
+   "bbmustache",
+   null
+  ]
+ ],
+ "Heist": [
+  [
+   "heist",
+   "template"
+  ],
+  [
+   "heist",
+   "snap"
+  ]
+ ],
+ "Barber": [
+  [
+   "barber",
+   "ember"
+  ],
+  [
+   "barber",
+   "template"
+  ]
+ ],
+ "Epsilon Generation Language": [
+  [
+   "epsilon generation language",
+   null
+  ],
+  [
+   "egl",
+   "epsilon"
+  ]
+ ],
+ "GoRazor": [
+  [
+   "gorazor",
+   null
+  ]
+ ],
+ "Hamlit": [
+  [
+   "hamlit",
+   null
+  ]
+ ],
+ "Amber": [
+  [
+   "amber",
+   "template"
+  ]
+ ],
+ "Ructe": [
+  [
+   "ructe",
+   "rust"
+  ],
+  [
+   "ructe",
+   "template"
+  ]
+ ],
+ "Scalate": [
+  [
+   "scalate",
+   null
+  ]
+ ],
+ "Ace": [
+  [
+   "ace",
+   "template"
+  ]
+ ],
+ "Edge": [
+  [
+   "edge",
+   "adonis"
+  ],
+  [
+   "edge",
+   "template"
+  ]
+ ],
+ "Nustache": [
+  [
+   "nustache",
+   null
+  ]
+ ],
+ "Fenom": [
+  [
+   "fenom",
+   "php"
+  ],
+  [
+   "fenom",
+   "template"
+  ]
+ ],
+ "XSP": [
+  [
+   "extensible server pages",
+   null
+  ],
+  [
+   "xsp",
+   "server"
+  ]
+ ],
+ "Stencil": [
+  [
+   "stencil",
+   "template"
+  ],
+  [
+   "stencil",
+   "mustache"
+  ]
+ ],
+ "Spyce": [
+  [
+   "spyce",
+   "python"
+  ],
+  [
+   "spyce",
+   "template"
+  ]
+ ],
+ "Airspeed": [
+  [
+   "airspeed",
+   "velocity"
+  ],
+  [
+   "airspeed",
+   "template"
+  ]
+ ],
+ "CL-EMB": [
+  [
+   "cl-emb",
+   null
+  ]
+ ],
+ "Savant": [
+  [
+   "savant",
+   "template"
+  ],
+  [
+   "savant",
+   "php"
+  ]
+ ],
+ "Kajiki": [
+  [
+   "kajiki",
+   null
+  ]
+ ],
+ "Djula": [
+  [
+   "djula",
+   null
+  ]
+ ],
+ "Underscore.js templates": [
+  [
+   "underscore templates",
+   null
+  ],
+  [
+   "underscore.js templates",
+   null
+  ]
+ ],
+ "ClearSilver": [
+  [
+   "clearsilver",
+   null
+  ]
+ ],
+ "Petal": [
+  [
+   "petal",
+   "template"
+  ],
+  [
+   "petal",
+   "perl"
+  ]
+ ],
+ "Hepek": [
+  [
+   "hepek",
+   "scala"
+  ],
+  [
+   "hepek",
+   "template"
+  ]
+ ],
+ "upon": [
+  [
+   "upon",
+   "template"
+  ],
+  [
+   "upon",
+   "rust"
+  ]
+ ],
+ "Soy": [
+  [
+   "closure templates",
+   "soy"
+  ],
+  [
+   "soy",
+   "template"
+  ]
+ ],
+ "Rinja": [
+  [
+   "rinja",
+   "template"
+  ],
+  [
+   "rinja",
+   "rust"
+  ]
+ ],
+ "Sailfish": [
+  [
+   "sailfish",
+   "template"
+  ],
+  [
+   "sailfish",
+   "rust"
+  ]
+ ],
+ "Kid": [
+  [
+   "kid",
+   "template"
+  ],
+  [
+   "kid",
+   "turbogears"
+  ]
+ ],
+ "Text::MicroTemplate": [
+  [
+   "text::microtemplate",
+   null
+  ]
+ ],
+ "Whisker": [
+  [
+   "whisker",
+   "mustache"
+  ],
+  [
+   "whisker",
+   "template"
+  ]
+ ],
+ "fasttemplate": [
+  [
+   "fasttemplate",
+   null
+  ]
+ ],
+ "Nevow": [
+  [
+   "nevow",
+   null
+  ]
+ ],
+ "TinyButStrong": [
+  [
+   "tinybutstrong",
+   null
+  ],
+  [
+   "tbs",
+   "template"
+  ]
+ ],
+ "Raymond": [
+  [
+   "raymond",
+   "handlebars"
+  ],
+  [
+   "raymond",
+   "template"
+  ]
+ ],
+ "Rocker": [
+  [
+   "rocker",
+   "template"
+  ],
+  [
+   "rocker",
+   "java"
+  ]
+ ],
+ "Markaby": [
+  [
+   "markaby",
+   null
+  ]
+ ],
+ "HEEx": [
+  [
+   "heex",
+   null
+  ],
+  [
+   "heex",
+   "phoenix"
+  ]
+ ],
+ "Shpaml": [
+  [
+   "shpaml",
+   null
+  ]
  ]
 }

@@ -488,5 +488,190 @@
   "title": "Fibre_Channel",
   "verdict": "parent",
   "about": "Fibre Channel high-speed storage networking technology"
+ },
+ "AirPlay": {
+  "title": "AirPlay",
+  "verdict": "own",
+  "about": "Apple's AirPlay wireless streaming protocol"
+ },
+ "STUN": {
+  "title": "STUN",
+  "verdict": "own",
+  "about": "STUN NAT traversal protocol"
+ },
+ "Secure Copy Protocol (SCP)": {
+  "title": "Secure_copy_protocol",
+  "verdict": "own",
+  "about": "Secure copy protocol for file transfer"
+ },
+ "Session Description Protocol (SDP)": {
+  "title": "Session_Description_Protocol",
+  "verdict": "own",
+  "about": "Session Description Protocol for multimedia sessions"
+ },
+ "Signal Protocol": {
+  "title": "Signal_Protocol",
+  "verdict": "own",
+  "about": "Signal's end-to-end encryption protocol"
+ },
+ "Spanning Tree Protocol": {
+  "title": "Spanning_Tree_Protocol",
+  "verdict": "own",
+  "about": "Spanning Tree Protocol for loop-free Ethernet"
+ },
+ "Wired Equivalent Privacy": {
+  "title": "Wired_Equivalent_Privacy",
+  "verdict": "own",
+  "about": "WEP wireless security algorithm"
+ },
+ "SFTP": {
+  "title": "SSH_File_Transfer_Protocol",
+  "verdict": "own",
+  "about": "SSH File Transfer Protocol"
+ },
+ "VDSL": {
+  "title": "VDSL",
+  "verdict": "own",
+  "about": "VDSL digital subscriber line technology"
+ },
+ "IEEE 802.1X": {
+  "title": "IEEE_802.1X",
+  "verdict": "own",
+  "about": "IEEE 802.1X port-based network access control"
+ },
+ "LACP": {
+  "title": "Link_aggregation",
+  "verdict": "parent",
+  "about": "Link aggregation in general, LACP included"
+ },
+ "SSDP": {
+  "title": "Simple_Service_Discovery_Protocol",
+  "verdict": "own",
+  "about": "Simple Service Discovery Protocol"
+ },
+ "IEEE 802.1Q": {
+  "title": "IEEE_802.1Q",
+  "verdict": "own",
+  "about": "IEEE 802.1Q VLAN tagging standard"
+ },
+ "IKE": {
+  "title": "Internet_Key_Exchange",
+  "verdict": "own",
+  "about": "Internet Key Exchange protocol in IPsec"
+ },
+ "Thread": {
+  "title": "Thread_(network_protocol)",
+  "verdict": "own",
+  "about": "Thread low-power IPv6 mesh networking protocol"
+ },
+ "CalDAV": {
+  "title": "CalDAV",
+  "verdict": "own",
+  "about": "CalDAV calendar access protocol"
+ },
+ "Neighbor Discovery Protocol": {
+  "title": "Neighbor_Discovery_Protocol",
+  "verdict": "own",
+  "about": "IPv6 Neighbor Discovery Protocol"
+ },
+ "TURN": {
+  "title": "Traversal_Using_Relays_around_NAT",
+  "verdict": "own",
+  "about": "TURN relay protocol for NAT traversal"
+ },
+ "DNS-Based Service Discovery (DNS-SD)": {
+  "title": "Zero-configuration_networking",
+  "verdict": "parent",
+  "about": "Zero-configuration networking, which includes DNS-SD"
+ },
+ "AT Protocol": {
+  "title": "AT_Protocol",
+  "verdict": "own",
+  "about": "Bluesky's AT Protocol for decentralized social networking"
+ },
+ "ActivityPub": {
+  "title": "ActivityPub",
+  "verdict": "own",
+  "about": "ActivityPub decentralized social networking protocol"
+ },
+ "FTPS": {
+  "title": "FTPS",
+  "verdict": "own",
+  "about": "FTPS, FTP secured with TLS"
+ },
+ "Language Server Protocol": {
+  "title": "Language_Server_Protocol",
+  "verdict": "own",
+  "about": "Language Server Protocol for editor tooling"
+ },
+ "Matrix": {
+  "title": "Matrix_(protocol)",
+  "verdict": "own",
+  "about": "Matrix open messaging protocol"
+ },
+ "Media Transfer Protocol": {
+  "title": "Media_Transfer_Protocol",
+  "verdict": "own",
+  "about": "Media Transfer Protocol for media devices"
+ },
+ "Model Context Protocol": {
+  "title": "Model_Context_Protocol",
+  "verdict": "own",
+  "about": "Model Context Protocol for AI tool integration"
+ },
+ "Multicast DNS": {
+  "title": "Multicast_DNS",
+  "verdict": "own",
+  "about": "Multicast DNS name resolution protocol"
+ },
+ "NMEA 0183": {
+  "title": "NMEA_0183",
+  "verdict": "own",
+  "about": "NMEA 0183 marine data communication standard"
+ },
+ "Open Sound Control": {
+  "title": "Open_Sound_Control",
+  "verdict": "own",
+  "about": "Open Sound Control protocol for music devices"
+ },
+ "PXE": {
+  "title": "PXE_boot",
+  "verdict": "own",
+  "about": "PXE network booting environment"
+ },
+ "Wi-Fi Protected Access": {
+  "title": "Wi-Fi_Protected_Access",
+  "verdict": "own",
+  "about": "Wi-Fi Protected Access security protocols"
+ },
+ "Wi-Fi Protected Setup": {
+  "title": "Wi-Fi_Protected_Setup",
+  "verdict": "own",
+  "about": "Wi-Fi Protected Setup network security standard"
+ },
+ "GPON": {
+  "title": "GPON",
+  "verdict": "own",
+  "about": "GPON gigabit passive optical network standard"
+ },
+ "Nostr": {
+  "title": "Nostr",
+  "verdict": "own",
+  "about": "Nostr decentralized social protocol"
+ },
+ "HTCPCP": {
+  "title": "Hyper_Text_Coffee_Pot_Control_Protocol",
+  "verdict": "own",
+  "about": "Hyper Text Coffee Pot Control Protocol joke"
+ },
+ "DICOM": {
+  "title": "DICOM",
+  "verdict": "own",
+  "about": "DICOM medical imaging standard"
+ },
+ "IP over Avian Carriers": {
+  "title": "IP_over_Avian_Carriers",
+  "verdict": "own",
+  "about": "IP over Avian Carriers April Fools' RFC"
  }
 }

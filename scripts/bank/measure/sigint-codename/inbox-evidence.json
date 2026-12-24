@@ -22,12 +22,28 @@
    "when": "2026-12-06"
   }
  ],
+ "ASTRAL PROJECTION": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called ASTRALPROJECTION",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "AURORAGOLD": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "AUTOASSOC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AUTO ASSOC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Ambassadors Reception": [
@@ -37,11 +53,105 @@
    "when": "2026-12-06"
   }
  ],
+ "Anonymous Living": [
+  {
+   "source": "https://www.electrospaces.net/p/nicknames-and-codewords.html",
+   "text": "\"Anonymous Living\"",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Atom": [
+  {
+   "source": "https://www.electrospaces.net/p/nicknames-and-codewords.html",
+   "text": "Atom",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BANANAGLEE": [
+  {
+   "source": "url:https://musalbas.com/blog/2016/08/16/equation-group-firewall-operations-catalogue.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Banana Glee, BananaGlee",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BANYAN": [
+  {
+   "source": "url:https://www.electrospaces.net/p/nicknames-and-codewords.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "BENIGNCERTAIN": [
+  {
+   "source": "url:https://musalbas.com/blog/2016/08/16/equation-group-firewall-operations-catalogue.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Benign Certain, BenignCertain",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BLACKBOOK": [
+  {
+   "source": "https://www.electrospaces.net/p/nicknames-and-codewords.html",
+   "text": "BLACKBOOK",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "BLACKPEARL": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "BLATSTING": [
+  {
+   "source": "url:https://musalbas.com/blog/2016/08/16/equation-group-firewall-operations-catalogue.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BUZZDIRECTION": [
+  {
+   "source": "url:https://musalbas.com/blog/2016/08/16/equation-group-firewall-operations-catalogue.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Buzz Direction",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Black Hole": [
@@ -74,6 +184,14 @@
    "when": "2026-12-06"
   }
  ],
+ "CATALYST": [
+  {
+   "source": "https://www.electrospaces.net/p/nicknames-and-codewords.html",
+   "text": "CATALYST",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "CATSMI Project": [
   {
    "source": "https://christopher-parsons.com/nsa-codenames-covernames-and-suggested-use-implementation/",
@@ -86,6 +204,38 @@
    "text": "CATSMI Project",
    "via": "authority-finds.py (sigint-codename.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "CHANGELING": [
+  {
+   "source": "url:https://theintercept.com/2014/07/14/manipulating-online-polls-ways-british-spies-seek-control-internet/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Changeling",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://theintercept.com/2014/07/14/manipulating-online-polls-ways-british-spies-seek-control-internet/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://theintercept.com/document/2014/07/14/jtrig-tools-techniques/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-5-r1; also called CHANGELING, Changeling",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "CHEESY NAME": [
@@ -118,6 +268,14 @@
    "when": "2026-12-06"
   }
  ],
+ "CLEAN SWEEP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Clean Sweep",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "CO-TRAVELER": [
   {
    "source": "model memory",
@@ -132,6 +290,62 @@
    "when": "2026-12-07"
   }
  ],
+ "CONCRETE DONKEY": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called CONCRETEDONKEY",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CONTRAOCTAVE": [
+  {
+   "source": "url:https://www.electrospaces.net/p/nicknames-and-codewords.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called CONTRA OCTAVE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CONVEYANCE": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/PRISM",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://www.electrospaces.net/p/nicknames-and-codewords.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/PRISM",
+   "text": "CONVEYANCE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CORALREEF": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called Coral Reef",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "CROSSHAIR": [
   {
    "source": "https://www.electrospaces.net/p/nicknames-and-codewords.html",
@@ -140,12 +354,34 @@
    "when": "2026-12-06"
   }
  ],
+ "Columbus": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PRISM",
+   "text": "Columbus",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "DANCINGOASIS": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "DEWDROP": [
+  {
+   "source": "github:x0rz/EQGRP README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Dew Drop",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "DRIZZLECHAIR": [
@@ -177,6 +413,48 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "DarkPulsar": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/The_Shadow_Brokers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called DARKPULSAR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "EARLYSHOVEL": [
+  {
+   "source": "github:x0rz/EQGRP README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Early Shovel",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "EBBISLAND": [
+  {
+   "source": "github:x0rz/EQGRP README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Ebb Island",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "ECHELON": [
@@ -214,6 +492,20 @@
    "when": "2026-12-06"
   }
  ],
+ "ECHOWRECKER": [
+  {
+   "source": "github:x0rz/EQGRP README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Echo Wrecker",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "EGOTISTICALGIRAFFE": [
   {
    "source": "unknown",
@@ -228,11 +520,91 @@
    "when": "2026-12-06"
   }
  ],
+ "ELECTRICSLIDE": [
+  {
+   "source": "github:x0rz/EQGRP README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh, claude-opus-5-6-r1; also called ELECTRIC SLIDE, Electric Slide",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ELIGIBLEBACHELOR": [
+  {
+   "source": "url:https://musalbas.com/blog/2016/08/16/equation-group-firewall-operations-catalogue.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Eligible Bachelor, EligibleBachelor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ELIGIBLEBOMBSHELL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called ELIGIBLE BOMBSHELL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ELIGIBLECANDIDATE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called EligibleCandidate",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ENVISIONCOLLISION": [
+  {
+   "source": "github:x0rz/EQGRP README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Envision Collision",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ENVOYTOMATO": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called ENVOY TOMATO",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "EPICBANANA": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ESCALATEPLOWMAN": [
+  {
+   "source": "url:https://musalbas.com/blog/2016/08/16/equation-group-firewall-operations-catalogue.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Escalate Plowman, EscalatePlowman",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "EWOKFRENZY": [
@@ -254,6 +626,14 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "EXTREMEPARR": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Extreme Parr",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "EclipsedWing": [
@@ -294,12 +674,28 @@
    "when": "2026-12-06"
   }
  ],
+ "EnglishmansDentist": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh, claude-opus-5-6-r1; also called ENGLISHMAN'S DENTIST, ENGLISHMANSDENTIST, Englishman's Dentist",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "ErraticGopher": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "EskimoRoll": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh, claude-opus-5-6-r1; also called ESKIMO ROLL, Eskimo Roll",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "EsteemAudit": [
@@ -334,6 +730,40 @@
    "when": "2026-12-06"
   }
  ],
+ "ExSp00k": [
+  {
+   "source": "https://www.electrospaces.net/p/nicknames-and-codewords.html",
+   "text": "ExSp00k",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FALLOUT": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/PRISM",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://www.electrospaces.net/p/nicknames-and-codewords.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/PRISM",
+   "text": "FALLOUT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "FASCIA": [
   {
    "source": "unknown",
@@ -357,6 +787,28 @@
    "when": "2026-12-06"
   }
  ],
+ "FOGGYBOTTOM": [
+  {
+   "source": "url:https://theintercept.com/2014/03/12/nsa-plans-infect-millions-computers-malware/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh, claude-opus-5-6-r1; also called FOGGY BOTTOM, Foggy Bottom",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Falsemorel": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called FALSEMOREL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "GENIE": [
   {
    "source": "model memory",
@@ -365,11 +817,79 @@
    "when": "2026-12-06"
   }
  ],
+ "GESTATOR": [
+  {
+   "source": "url:https://theintercept.com/2014/07/14/manipulating-online-polls-ways-british-spies-seek-control-internet/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Gestator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "GHOSTHUNTER": [
+  {
+   "source": "url:https://theintercept.com/2016/09/06/nsa-menwith-hill-targeted-killing-surveillance/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Ghost Hunter",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "GHOSTMACHINE": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "GHOSTWOLF": [
+  {
+   "source": "url:https://theintercept.com/2016/09/06/nsa-menwith-hill-targeted-killing-surveillance/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Ghost Wolf",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://theintercept.com/2016/09/06/nsa-menwith-hill-targeted-killing-surveillance/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Ghost Wolf",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "GILGAMESH": [
+  {
+   "source": "url:https://theintercept.com/2014/02/10/the-nsas-secret-role/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "GLOWING SYMPHONY": [
@@ -386,14 +906,6 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Gold Phone": [
-  {
-   "source": "https://www.electrospaces.net/p/nicknames-and-codewords.html",
-   "text": "Gold Phone",
-   "via": "authority-finds.py (sigint-codename.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "HACIENDA": [
@@ -428,6 +940,14 @@
    "when": "2026-12-06"
   }
  ],
+ "HAVOK": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Havok",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "HUSH PUPPY": [
   {
    "source": "model memory",
@@ -444,6 +964,22 @@
    "when": "2026-12-06"
   }
  ],
+ "INDRA": [
+  {
+   "source": "https://www.electrospaces.net/p/nicknames-and-codewords.html",
+   "text": "INDRA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "IVY BELLS": [
+  {
+   "source": "https://www.electrospaces.net/p/nicknames-and-codewords.html",
+   "text": "IVY BELLS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Irritant Horn": [
   {
    "source": "model memory",
@@ -452,12 +988,36 @@
    "when": "2026-12-06"
   }
  ],
+ "JOURNEYMAN": [
+  {
+   "source": "https://www.electrospaces.net/p/nicknames-and-codewords.html",
+   "text": "JOURNEYMAN",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "JUMPSEAT": [
   {
    "source": "https://www.electrospaces.net/p/nicknames-and-codewords.html",
    "text": "JUMPSEAT",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "KODA": [
+  {
+   "source": "https://www.electrospaces.net/p/nicknames-and-codewords.html",
+   "text": "KODA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LACONIC": [
+  {
+   "source": "https://www.electrospaces.net/p/nicknames-and-codewords.html",
+   "text": "LACONIC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "LEVITICUS": [
@@ -489,6 +1049,58 @@
    "when": "2026-12-06"
   }
  ],
+ "Lustre": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PRISM",
+   "text": "Lustre",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MALLARD": [
+  {
+   "source": "https://www.electrospaces.net/p/nicknames-and-codewords.html",
+   "text": "MALLARD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MARBLED GECKO": [
+  {
+   "source": "url:https://theintercept.com/2015/09/25/gchq-radio-porn-spies-track-web-users-online-identities/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MARBLEDGECKO, Marbled Gecko",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MINIATURE HERO": [
+  {
+   "source": "url:https://theintercept.com/2014/07/14/manipulating-online-polls-ways-british-spies-seek-control-internet/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MINIATUREHERO",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MONKEYROCKET": [
+  {
+   "source": "https://www.electrospaces.net/p/nicknames-and-codewords.html",
+   "text": "MONKEYROCKET",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "MOONLIGHTPATH": [
   {
    "source": "unknown",
@@ -503,12 +1115,68 @@
    "when": "2026-12-06"
   }
  ],
+ "Marjorie-Wiki": [
+  {
+   "source": "https://www.electrospaces.net/p/nicknames-and-codewords.html",
+   "text": "Marjorie-Wiki",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "NOPEN": [
+  {
+   "source": "github:x0rz/EQGRP README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "NUCLEON": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "NYMROD": [
+  {
+   "source": "https://www.electrospaces.net/p/nicknames-and-codewords.html",
+   "text": "NYMROD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "OCTAVE": [
+  {
+   "source": "url:https://www.electrospaces.net/p/nicknames-and-codewords.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://www.electrospaces.net/p/nicknames-and-codewords.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "ODDJOB": [
@@ -524,6 +1192,14 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "OUTBOARD": [
+  {
+   "source": "https://www.electrospaces.net/p/nicknames-and-codewords.html",
+   "text": "OUTBOARD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Olympic Games": [
@@ -542,12 +1218,54 @@
    "when": "2026-12-06"
   }
  ],
+ "PATHFINDER": [
+  {
+   "source": "https://www.electrospaces.net/p/nicknames-and-codewords.html",
+   "text": "PATHFINDER",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "PATTERNTRACER": [
   {
    "source": "https://www.electrospaces.net/p/nicknames-and-codewords.html",
    "text": "PATTERNTRACER",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://www.electrospaces.net/p/nicknames-and-codewords.html",
+   "text": "PATTERNTRACER",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PICARESQUE": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Bullrun_(decryption_program)",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called Picaresque",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "PITCHIMPAIR": [
+  {
+   "source": "github:x0rz/EQGRP README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Pitch Impair",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "PORCUPINEMASQUERADE": [
@@ -580,6 +1298,14 @@
    "when": "2026-12-06"
   }
  ],
+ "PRESSUREWAVE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called Pressurewave",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "PRINTAURA": [
   {
    "source": "unknown",
@@ -595,6 +1321,44 @@
    "when": "2026-12-06"
   }
  ],
+ "PeddleCheap": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/The_Shadow_Brokers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called PEDDLECHEAP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Polarsneeze": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called POLARSNEEZE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "QUANTUMBISCUIT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called QUANTUM BISCUIT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "QUANTUMBOT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Quantum Bot, QuantumBot",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "QUANTUMCOOKIE": [
   {
    "source": "unknown",
@@ -608,6 +1372,14 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "QUANTUMDNS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called QuantumDNS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "QUANTUMHAND": [
@@ -626,6 +1398,14 @@
    "when": "2026-12-06"
   }
  ],
+ "QUANTUMSMACKDOWN": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called QuantumSmackdown",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "QUANTUMSQUIRREL": [
   {
    "source": "unknown",
@@ -641,11 +1421,65 @@
    "when": "2026-12-06"
   }
  ],
+ "QUASAR": [
+  {
+   "source": "https://www.electrospaces.net/p/nicknames-and-codewords.html",
+   "text": "QUASAR",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "RAGTIME-P": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "RAINFALL": [
+  {
+   "source": "https://www.electrospaces.net/p/nicknames-and-codewords.html",
+   "text": "RAINFALL",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "RAMPART-I": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Rampart-I",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "RAMPART-M": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Rampart-M",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "RAMPART-T": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Rampart-T",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SALVAGERABBIT": [
+  {
+   "source": "url:https://theintercept.com/2014/03/12/nsa-plans-infect-millions-computers-malware/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Salvage Rabbit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "SECONDDATE": [
@@ -672,19 +1506,39 @@
    "when": "2026-12-06"
   }
  ],
- "SIGINT Enabling Project": [
-  {
-   "source": "model memory",
-   "under": "memory.json (claude-sonnet-5-5)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "SILVERZEPHYR": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SKIDROWE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Skidrowe",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Skidrowe",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "SLIPSTREAM": [
+  {
+   "source": "url:https://theintercept.com/2014/07/14/manipulating-online-polls-ways-british-spies-seek-control-internet/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "SLOTSCREAMER": [
@@ -702,6 +1556,20 @@
    "when": "2026-12-06"
   }
  ],
+ "SOCIAL ANTHROPOID": [
+  {
+   "source": "url:https://theintercept.com/2015/09/25/gchq-radio-porn-spies-track-web-users-online-identities/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SOCIALANTHROPOID, Social Anthropoid",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SOMALGET": [
   {
    "source": "model memory",
@@ -710,12 +1578,26 @@
    "when": "2026-12-06"
   }
  ],
+ "SPEARGUN": [
+  {
+   "source": "https://www.electrospaces.net/p/nicknames-and-codewords.html",
+   "text": "SPEARGUN",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "SPINALTAP": [
   {
    "source": "https://www.electrospaces.net/p/nicknames-and-codewords.html",
    "text": "SPINALTAP",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://www.electrospaces.net/p/nicknames-and-codewords.html",
+   "text": "SPINALTAP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "SPINNERET": [
@@ -725,11 +1607,113 @@
    "when": "2026-12-06"
   }
  ],
+ "SPRING BISHOP": [
+  {
+   "source": "url:https://theintercept.com/2014/07/14/manipulating-online-polls-ways-british-spies-seek-control-internet/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SPRINGBISHOP, Spring Bishop",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "STOICSURGEON": [
+  {
+   "source": "github:x0rz/EQGRP README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Stoic Surgeon",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SWAMP DONKEY": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SWAMPDONKEY",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SYNAPSE": [
+  {
+   "source": "https://www.electrospaces.net/p/nicknames-and-codewords.html",
+   "text": "SYNAPSE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Sentry Raven": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Shifting Shadow": [
+  {
+   "source": "url:https://www.electrospaces.net/p/nicknames-and-codewords.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called SHIFTING SHADOW",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Silverlord": [
+  {
+   "source": "url:https://theintercept.com/2014/07/14/manipulating-online-polls-ways-british-spies-seek-control-internet/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://theintercept.com/document/2014/07/14/jtrig-tools-techniques/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-6-fresh; also called SILVER LORD, SILVERLORD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Social Animal": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called SOCIALANIMAL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Social Rebranding": [
+  {
+   "source": "https://www.electrospaces.net/p/nicknames-and-codewords.html",
+   "text": "\"Social Rebranding\"",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Straitbizarre": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called Straitbizarre",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "TICKETWINDOW": [
@@ -761,6 +1745,12 @@
    "text": "TORUS",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://www.electrospaces.net/p/nicknames-and-codewords.html",
+   "text": "TORUS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "TRACFIN": [
@@ -769,6 +1759,14 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "TRANSIENT THURIBLE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Transient Thurible",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "TURMOIL": [
@@ -794,6 +1792,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Treaty Transfer": [
+  {
+   "source": "https://www.electrospaces.net/p/nicknames-and-codewords.html",
+   "text": "\"Treaty Transfer\"",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "UNDERPASS": [
+  {
+   "source": "url:https://theintercept.com/2014/07/14/manipulating-online-polls-ways-british-spies-seek-control-internet/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Underpass",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "UNITEDRAKE": [
   {
    "source": "model memory",
@@ -816,6 +1836,28 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "VICTORYDANCE": [
+  {
+   "source": "url:https://theintercept.com/2014/02/10/the-nsas-secret-role/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Victory Dance",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "WARPATH": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "WHITETAMALE": [

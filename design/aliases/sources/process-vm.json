@@ -1332,6 +1332,15 @@
    "redirect": true,
    "to": "Java virtual machine"
   },
+  "CAM": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from ambiguous terms"
+   ],
+   "redirect": true,
+   "to": "Cam"
+  },
   "CRuby": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1396,6 +1405,36 @@
    "rcats": [],
    "redirect": true,
    "to": "Android Runtime"
+  },
+  "EBC": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "EBC"
+  },
+  "Elisp bytecode": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Emacs Lisp VM": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "FCode": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Open Firmware"
   },
   "FastR": {
    "disambiguation": false,
@@ -1516,6 +1555,15 @@
    "rcats": [],
    "redirect": true,
    "to": "HotSpot"
+  },
+  "IKVM.NET": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "IKVM"
   },
   "InfoTaskForce": {
    "disambiguation": false,
@@ -1800,6 +1848,20 @@
    "redirect": true,
    "to": "NekoVM"
   },
+  "Moddable XS": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "NETMF": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": ".NET Micro Framework"
+  },
   "NXML": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1870,6 +1932,13 @@
    "redirect": true,
    "to": "P-code machine"
   },
+  "QJS": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Rhino project": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1883,6 +1952,20 @@
    "rcats": [],
    "redirect": true,
    "to": "PyPy"
+  },
+  "Rust Ethereum Virtual Machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SCHIP": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Children's Health Insurance Program"
   },
   "SECD abstract machine": {
    "disambiguation": false,
@@ -1901,6 +1984,13 @@
   "Solana BPF": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Spin VM": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -2024,6 +2114,13 @@
    "redirect": true,
    "to": "V8 (JavaScript engine)"
   },
+  "VDBE": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Warren's abstract machine": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2044,6 +2141,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Z-machine"
+  },
+  "Yet Another Prolog": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "YAP (Prolog)"
   },
   "Z-code": {
    "disambiguation": false,
@@ -2101,6 +2205,13 @@
   "sBPF": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "userspace BPF": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null

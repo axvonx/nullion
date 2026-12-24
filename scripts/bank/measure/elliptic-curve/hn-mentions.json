@@ -1,5 +1,5 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "BLS12-381": [
@@ -22,6 +22,10 @@
    "ed448",
    13
   ],
+  "NIST P-224": [
+   "nist p-224",
+   2
+  ],
   "P-256": [
    "secp256r1",
    6
@@ -33,6 +37,10 @@
   "P-521": [
    "secp521r1",
    2
+  ],
+  "edwards25519": [
+   "edwards25519",
+   1
   ],
   "secp256k1": [
    "secp256k1",

@@ -1,0 +1,570 @@
+{
+ "cid": "neural-network-architecture",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Object detection, segmentation and other dense-prediction networks",
+   "why": "The torchvision listing takes only top-level files, so its detection, segmentation, optical_flow and video subfolders are skipped, and keras applications holds classifiers only.",
+   "answers": [
+    {
+     "name": "Faster R-CNN",
+     "aliases": [
+      "Faster RCNN"
+     ]
+    },
+    {
+     "name": "Mask R-CNN",
+     "aliases": [
+      "Mask RCNN"
+     ]
+    },
+    {
+     "name": "RetinaNet",
+     "aliases": []
+    },
+    {
+     "name": "SSD",
+     "aliases": [
+      "Single Shot MultiBox Detector",
+      "Single Shot Detector"
+     ]
+    },
+    {
+     "name": "FCOS",
+     "aliases": [
+      "Fully Convolutional One-Stage Object Detection"
+     ]
+    },
+    {
+     "name": "DETR",
+     "aliases": [
+      "Detection Transformer"
+     ]
+    },
+    {
+     "name": "CenterNet",
+     "aliases": []
+    },
+    {
+     "name": "DeepLabv3",
+     "aliases": [
+      "DeepLab",
+      "DeepLab v3"
+     ]
+    },
+    {
+     "name": "PSPNet",
+     "aliases": [
+      "Pyramid Scene Parsing Network"
+     ]
+    },
+    {
+     "name": "SegFormer",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "open-mmlab/mmdetection",
+     "path": "configs",
+     "why": "one folder per detector architecture"
+    },
+    {
+     "kind": "github",
+     "ref": "open-mmlab/mmsegmentation",
+     "path": "configs",
+     "why": "one folder per segmentation architecture"
+    },
+    {
+     "kind": "github",
+     "ref": "pytorch/vision",
+     "path": "torchvision/models/detection",
+     "why": "subfolder the current listing skips"
+    }
+   ]
+  },
+  {
+   "kind": "Transformer language model architectures and efficient-attention variants",
+   "why": "Both code listings are vision-only, and Wikipedia gives articles to few of the many named text transformers.",
+   "answers": [
+    {
+     "name": "T5",
+     "aliases": [
+      "Text-to-Text Transfer Transformer"
+     ]
+    },
+    {
+     "name": "BART",
+     "aliases": []
+    },
+    {
+     "name": "XLNet",
+     "aliases": []
+    },
+    {
+     "name": "ELECTRA",
+     "aliases": []
+    },
+    {
+     "name": "DeBERTa",
+     "aliases": []
+    },
+    {
+     "name": "ALBERT",
+     "aliases": [
+      "A Lite BERT"
+     ]
+    },
+    {
+     "name": "Longformer",
+     "aliases": []
+    },
+    {
+     "name": "Reformer",
+     "aliases": []
+    },
+    {
+     "name": "BigBird",
+     "aliases": [
+      "Big Bird"
+     ]
+    },
+    {
+     "name": "Funnel Transformer",
+     "aliases": [
+      "Funnel-Transformer"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "huggingface/transformers",
+     "path": "src/transformers/models",
+     "why": "one folder per model architecture"
+    }
+   ]
+  },
+  {
+   "kind": "Graph neural network variants",
+   "why": "The code listings hold image models only, and Wikipedia covers most graph networks inside one general article rather than as category members.",
+   "answers": [
+    {
+     "name": "Graph Isomorphism Network",
+     "aliases": [
+      "GIN"
+     ]
+    },
+    {
+     "name": "ChebNet",
+     "aliases": [
+      "Chebyshev graph convolution",
+      "ChebConv"
+     ]
+    },
+    {
+     "name": "Gated Graph Neural Network",
+     "aliases": [
+      "GGNN",
+      "Gated Graph Sequence Neural Network"
+     ]
+    },
+    {
+     "name": "Relational Graph Convolutional Network",
+     "aliases": [
+      "R-GCN",
+      "RGCN"
+     ]
+    },
+    {
+     "name": "APPNP",
+     "aliases": []
+    },
+    {
+     "name": "Principal Neighbourhood Aggregation",
+     "aliases": [
+      "PNA"
+     ]
+    },
+    {
+     "name": "Heterogeneous Graph Transformer",
+     "aliases": [
+      "HGT"
+     ]
+    },
+    {
+     "name": "SchNet",
+     "aliases": []
+    },
+    {
+     "name": "DimeNet",
+     "aliases": [
+      "Directional Message Passing Neural Network"
+     ]
+    },
+    {
+     "name": "LightGCN",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "pyg-team/pytorch_geometric",
+     "path": "torch_geometric/nn/conv",
+     "why": "one file per graph convolution design"
+    },
+    {
+     "kind": "github",
+     "ref": "pyg-team/pytorch_geometric",
+     "path": "torch_geometric/nn/models",
+     "why": "full graph models such as SchNet and DimeNet"
+    }
+   ]
+  },
+  {
+   "kind": "Image backbones never adopted by torchvision or Keras",
+   "why": "Those two libraries ship a small curated set of classifiers, leaving out most published convolutional, hybrid, transformer and MLP backbones.",
+   "answers": [
+    {
+     "name": "MLP-Mixer",
+     "aliases": [
+      "Mixer",
+      "MLP Mixer"
+     ]
+    },
+    {
+     "name": "HRNet",
+     "aliases": [
+      "High-Resolution Network"
+     ]
+    },
+    {
+     "name": "Res2Net",
+     "aliases": []
+    },
+    {
+     "name": "GhostNet",
+     "aliases": []
+    },
+    {
+     "name": "CSPNet",
+     "aliases": [
+      "Cross Stage Partial Network"
+     ]
+    },
+    {
+     "name": "Dual Path Network",
+     "aliases": [
+      "DPN"
+     ]
+    },
+    {
+     "name": "VoVNet",
+     "aliases": []
+    },
+    {
+     "name": "DeiT",
+     "aliases": [
+      "Data-efficient Image Transformer"
+     ]
+    },
+    {
+     "name": "LeViT",
+     "aliases": []
+    },
+    {
+     "name": "CaiT",
+     "aliases": [
+      "Class-Attention in Image Transformers"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "huggingface/pytorch-image-models",
+     "path": "timm/models",
+     "why": "one file per image backbone family"
+    }
+   ]
+  },
+  {
+   "kind": "Named GAN variants",
+   "why": "The code listings contain no generative models, and Wikipedia's categories hold only the few GANs with their own article.",
+   "answers": [
+    {
+     "name": "DCGAN",
+     "aliases": [
+      "Deep Convolutional GAN"
+     ]
+    },
+    {
+     "name": "CycleGAN",
+     "aliases": [
+      "Cycle-consistent GAN"
+     ]
+    },
+    {
+     "name": "pix2pix",
+     "aliases": []
+    },
+    {
+     "name": "InfoGAN",
+     "aliases": []
+    },
+    {
+     "name": "StarGAN",
+     "aliases": []
+    },
+    {
+     "name": "SRGAN",
+     "aliases": [
+      "Super-Resolution GAN"
+     ]
+    },
+    {
+     "name": "ESRGAN",
+     "aliases": [
+      "Enhanced SRGAN"
+     ]
+    },
+    {
+     "name": "BEGAN",
+     "aliases": [
+      "Boundary Equilibrium GAN"
+     ]
+    },
+    {
+     "name": "ACGAN",
+     "aliases": [
+      "AC-GAN",
+      "Auxiliary Classifier GAN"
+     ]
+    },
+    {
+     "name": "DiscoGAN",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "eriklindernoren/PyTorch-GAN",
+     "path": "implementations",
+     "why": "one folder per GAN variant"
+    }
+   ]
+  },
+  {
+   "kind": "Speech recognition, speech synthesis and vocoder networks",
+   "why": "Neither vision library covers audio, and few speech networks have Wikipedia articles in the two categories.",
+   "answers": [
+    {
+     "name": "Tacotron",
+     "aliases": []
+    },
+    {
+     "name": "Tacotron 2",
+     "aliases": [
+      "Tacotron2"
+     ]
+    },
+    {
+     "name": "FastSpeech",
+     "aliases": []
+    },
+    {
+     "name": "Glow-TTS",
+     "aliases": [
+      "GlowTTS"
+     ]
+    },
+    {
+     "name": "VITS",
+     "aliases": []
+    },
+    {
+     "name": "WaveRNN",
+     "aliases": []
+    },
+    {
+     "name": "MelGAN",
+     "aliases": []
+    },
+    {
+     "name": "HiFi-GAN",
+     "aliases": [
+      "HiFiGAN"
+     ]
+    },
+    {
+     "name": "WaveGrad",
+     "aliases": []
+    },
+    {
+     "name": "Conformer",
+     "aliases": [
+      "Convolution-augmented Transformer"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "coqui-ai/TTS",
+     "path": "TTS/tts/models",
+     "why": "one file per text-to-speech architecture"
+    },
+    {
+     "kind": "github",
+     "ref": "coqui-ai/TTS",
+     "path": "TTS/vocoder/models",
+     "why": "one file per vocoder network"
+    },
+    {
+     "kind": "github",
+     "ref": "pytorch/audio",
+     "path": "src/torchaudio/models",
+     "why": "speech models including Conformer and WaveRNN"
+    }
+   ]
+  },
+  {
+   "kind": "Time-series forecasting and recommender networks",
+   "why": "These are named in applied papers and domain libraries, not in image model zoos or as separate Wikipedia articles.",
+   "answers": [
+    {
+     "name": "Informer",
+     "aliases": []
+    },
+    {
+     "name": "Autoformer",
+     "aliases": []
+    },
+    {
+     "name": "FEDformer",
+     "aliases": []
+    },
+    {
+     "name": "PatchTST",
+     "aliases": []
+    },
+    {
+     "name": "TimesNet",
+     "aliases": []
+    },
+    {
+     "name": "iTransformer",
+     "aliases": [
+      "Inverted Transformer"
+     ]
+    },
+    {
+     "name": "DeepFM",
+     "aliases": []
+    },
+    {
+     "name": "xDeepFM",
+     "aliases": []
+    },
+    {
+     "name": "Wide & Deep",
+     "aliases": [
+      "Wide and Deep",
+      "WideDeep"
+     ]
+    },
+    {
+     "name": "AutoInt",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "thuml/Time-Series-Library",
+     "path": "models",
+     "why": "one file per forecasting architecture"
+    },
+    {
+     "kind": "github",
+     "ref": "RUCAIBox/RecBole",
+     "path": "recbole/model/context_aware_recommender",
+     "why": "one file per recommender network"
+    }
+   ]
+  },
+  {
+   "kind": "Classical pre-deep-learning networks",
+   "why": "Modern model zoos omit them, and Wikipedia often covers them as sections or redirects that a category listing does not show.",
+   "answers": [
+    {
+     "name": "MADALINE",
+     "aliases": [
+      "Many ADALINE"
+     ]
+    },
+    {
+     "name": "Jordan network",
+     "aliases": [
+      "Jordan neural network"
+     ]
+    },
+    {
+     "name": "Counterpropagation network",
+     "aliases": [
+      "CPN",
+      "Counter-propagation network"
+     ]
+    },
+    {
+     "name": "Cascade correlation network",
+     "aliases": [
+      "Cascade-Correlation",
+      "CasCor"
+     ]
+    },
+    {
+     "name": "Fuzzy ARTMAP",
+     "aliases": [
+      "ARTMAP"
+     ]
+    },
+    {
+     "name": "Brain-state-in-a-box",
+     "aliases": [
+      "BSB",
+      "Brain state in a box"
+     ]
+    },
+    {
+     "name": "General regression neural network",
+     "aliases": [
+      "GRNN"
+     ]
+    },
+    {
+     "name": "Cognitron",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Types_of_artificial_neural_networks",
+     "path": "",
+     "why": "long survey that names many classical types"
+    },
+    {
+     "kind": "github",
+     "ref": "itdxer/neupy",
+     "path": "neupy/algorithms",
+     "why": "library implementing classical networks"
+    }
+   ]
+  }
+ ]
+}

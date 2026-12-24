@@ -1,5 +1,5 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "Akka Streams": [
@@ -18,6 +18,14 @@
    "statefun",
    1
   ],
+  "Apache NiFi": [
+   "nifi",
+   19
+  ],
+  "Apache Pekko": [
+   "pekko",
+   18
+  ],
   "Apache Samza": [
    "samza",
    7
@@ -26,27 +34,79 @@
    "apache storm",
    5
   ],
+  "ArkFlow": [
+   "arkflow",
+   6
+  ],
   "Boyer–Moore majority vote algorithm": [
    "boyer-moore majority vote",
    2
+  ],
+  "BrookGPU": [
+   "brookgpu",
+   5
   ],
   "Bytewax": [
    "bytewax",
    5
   ],
+  "CocoIndex": [
+   "cocoindex",
+   14
+  ],
+  "DBSP": [
+   "dbsp",
+   30
+  ],
+  "Delta Live Tables": [
+   "delta live tables",
+   1
+  ],
+  "DeltaStream": [
+   "deltastream",
+   1
+  ],
   "Differential Dataflow": [
    "differential dataflow",
    22
+  ],
+  "Epsio": [
+   "epsio",
+   10
   ],
   "Esper": [
    "espertech",
    1
   ],
+  "Estuary Flow": [
+   "estuary flow",
+   3
+  ],
+  "Feldera": [
+   "feldera",
+   36
+  ],
+  "Fluvio": [
+   "fluvio",
+   6
+  ],
+  "GenStage": [
+   "genstage",
+   8
+  ],
   "Google Cloud Dataflow": [
    "google cloud dataflow",
    3
   ],
+  "Hydroflow": [
+   "hydroflow",
+   1
+  ],
   "IBM InfoSphere Streams": [
+   "ibm streams",
+   1
+  ],
+  "IBM Streams (SPL)": [
    "ibm streams",
    1
   ],
@@ -58,17 +118,53 @@
    "lambda architecture",
    10
   ],
+  "LaminarDB": [
+   "laminardb",
+   1
+  ],
+  "NVIDIA DeepStream SDK": [
+   "nvidia deepstream",
+   1
+  ],
+  "NebulaStream": [
+   "nebulastream",
+   1
+  ],
+  "Numaflow": [
+   "numaflow",
+   2
+  ],
   "Project Reactor": [
    "project reactor",
    3
+  ],
+  "RapidMind": [
+   "rapidmind",
+   1
+  ],
+  "Redpanda Connect": [
+   "redpanda connect",
+   14
   ],
   "RisingWave": [
    "risingwave",
    33
   ],
+  "RxJS": [
+   "rxjs",
+   86
+  ],
+  "RxJava": [
+   "rxjava",
+   14
+  ],
   "S-Store": [
    "s-store",
    5
+  ],
+  "Scramjet Cloud Platform": [
+   "scramjet",
+   18
   ],
   "Siddhi": [
    "siddhi",
@@ -78,9 +174,41 @@
    "spark streaming",
    10
   ],
+  "Spring Cloud Data Flow": [
+   "spring cloud data flow",
+   2
+  ],
+  "Storm Trident": [
+   "storm trident",
+   1
+  ],
+  "StreamBox": [
+   "streambox",
+   1
+  ],
+  "StreamSets Data Collector": [
+   "streamsets",
+   3
+  ],
   "Timely Dataflow": [
    "timely dataflow",
    8
+  ],
+  "Timeplus": [
+   "timeplus",
+   12
+  ],
+  "Timeplus Proton": [
+   "timeplus proton",
+   4
+  ],
+  "Wingfoil": [
+   "wingfoil",
+   2
+  ],
+  "ZIO Streams": [
+   "zio-streams",
+   1
   ],
   "ksqlDB": [
    "ksql",

@@ -4886,5 +4886,725 @@
  "ntalk": {
   "score": 0.98,
   "confidence": 0.69
+ },
+ "MTP3": {
+  "score": 0.19,
+  "confidence": 0.9
+ },
+ "NET/ROM": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "NGAP": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "Nostr": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "S1AP": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "SOME/IP": {
+  "score": 0.73,
+  "confidence": 0.71
+ },
+ "Secure Scuttlebutt": {
+  "score": 0.61,
+  "confidence": 0.76
+ },
+ "Security Manager Protocol": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "Space Packet Protocol": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "WHIP": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "WebTransport": {
+  "score": 1.07,
+  "confidence": 0.74
+ },
+ "ANSI C12.18": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "ARINC 429": {
+  "score": 0.29,
+  "confidence": 0.85
+ },
+ "Clique": {
+  "score": 0.74,
+  "confidence": 0.63
+ },
+ "D2B": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "DLMS/IEC 62056": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "GE SRTP": {
+  "score": 0.47,
+  "confidence": 0.79
+ },
+ "IEC 61850": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "IO-Link": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "ISO 9141": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "SAE J1708": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "SAE J1850": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "MIL-STD-1553": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "Train Communication Network": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "GDT": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ "H.320": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "H.324": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "IP over DVB": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "LTE-M": {
+  "score": 0.9,
+  "confidence": 0.77
+ },
+ "Link 16": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "Local Interconnect Network": {
+  "score": 0.81,
+  "confidence": 0.68
+ },
+ "Message Handling System": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "Multimedia Messaging Service": {
+  "score": 1.6,
+  "confidence": 0.62
+ },
+ "OPC": {
+  "score": 0.89,
+  "confidence": 0.75
+ },
+ "Opportunistic Wireless Encryption": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "Optical Transport Network": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "PACTOR": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "Radio Data System": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "RDMA": {
+  "score": 1.46,
+  "confidence": 0.64
+ },
+ "SyncML": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "XCP": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "Non-access stratum": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "TP4": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "AOS Space Data Link Protocol": {
+  "score": 0.16,
+  "confidence": 0.94
+ },
+ "AVCTP": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "AVDTP": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ "BNEP": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "FT8": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "FX.25": {
+  "score": 0.81,
+  "confidence": 0.62
+ },
+ "KWP2000": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "VDSL": {
+  "score": 1.59,
+  "confidence": 0.6
+ },
+ "Simplified Message Transfer Part (Q.710)": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "STARTTLS": {
+  "score": 1.56,
+  "confidence": 0.64
+ },
+ "NFC": {
+  "score": 2.2,
+  "confidence": 0.57
+ },
+ "ATT": {
+  "score": 0.92,
+  "confidence": 0.74
+ },
+ "DNS over QUIC": {
+  "score": 1.5,
+  "confidence": 0.67
+ },
+ "GATT": {
+  "score": 1.09,
+  "confidence": 0.74
+ },
+ "Network Time Security": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "Noise Protocol Framework": {
+  "score": 0.63,
+  "confidence": 0.69
+ },
+ "OpenID Connect": {
+  "score": 1.98,
+  "confidence": 0.49
+ },
+ "1-Wire": {
+  "score": 0.73,
+  "confidence": 0.78
+ },
+ "M-Bus": {
+  "score": 0.51,
+  "confidence": 0.75
+ },
+ "LTE RRC": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "RAP": {
+  "score": 1.64,
+  "confidence": 0.16
+ },
+ "RMON": {
+  "score": 0.79,
+  "confidence": 0.69
+ },
+ "IPv6 Stateless Address Autoconfiguration": {
+  "score": 0.88,
+  "confidence": 0.72
+ },
+ "AS4": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "Cell Broadcast": {
+  "score": 0.79,
+  "confidence": 0.72
+ },
+ "CPRI": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "Contract Net Protocol": {
+  "score": 0.68,
+  "confidence": 0.67
+ },
+ "DVB-RCT": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "Data Distribution Service": {
+  "score": 0.87,
+  "confidence": 0.73
+ },
+ "EV-DO": {
+  "score": 0.93,
+  "confidence": 0.74
+ },
+ "Fast Pair": {
+  "score": 1.04,
+  "confidence": 0.7
+ },
+ "GPON": {
+  "score": 0.93,
+  "confidence": 0.74
+ },
+ "GSM MAP": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "ILP": {
+  "score": 0.51,
+  "confidence": 0.75
+ },
+ "ULP": {
+  "score": 1.14,
+  "confidence": 0.45
+ },
+ "MSG-ICP": {
+  "score": 0.66,
+  "confidence": 0.7
+ },
+ "NSW-FE": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "BFTP": {
+  "score": 0.38,
+  "confidence": 0.83
+ },
+ "NSFNET IGP": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "TUBA": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "HTTP Digest Authentication": {
+  "score": 1.18,
+  "confidence": 0.7
+ },
+ "Router Renumbering for IPv6": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "SigComp": {
+  "score": 0.23,
+  "confidence": 0.88
+ },
+ "M-ISIS": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "Media Control Channel Framework": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "ANT": {
+  "score": 1.21,
+  "confidence": 0.38
+ },
+ "Adaptive Internet Protocol": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "BroadR-Reach": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "CCKM": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "Cambridge Ring": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "Carrier-sense multiple access with collision avoidance and resolution using priorities": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ "C-V2X": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "Communication Linking Protocol": {
+  "score": 1.09,
+  "confidence": 0.44
+ },
+ "Extensible User Interface Protocol": {
+  "score": 0.48,
+  "confidence": 0.75
+ },
+ "FIXP": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "Foundation Fieldbus H1": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "G.fast": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "GEO-Mobile Radio Interface": {
+  "score": 0.17,
+  "confidence": 0.93
+ },
+ "H.331": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "Higher Speed PON": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "VNET": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "Lemonade Profile": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "Link 22": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "Link Access Procedure": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ "LEACH": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "MLAN": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "Message Oriented Text Interchange Systems": {
+  "score": 0.18,
+  "confidence": 0.91
+ },
+ "Omni-Path": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "Opportunity-Driven Multiple Access": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "PENS": {
+  "score": 1.18,
+  "confidence": 0.4
+ },
+ "P4P": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "SDVoE": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "SQRL": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "SWORD": {
+  "score": 0.23,
+  "confidence": 0.89
+ },
+ "T.37": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "TDLS": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "Time Independent Escape Sequence": {
+  "score": 0.19,
+  "confidence": 0.9
+ },
+ "Weave": {
+  "score": 0.9,
+  "confidence": 0.57
+ },
+ "Web Map Service": {
+  "score": 0.69,
+  "confidence": 0.76
+ },
+ "Web Map Tile Service": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "X.445": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "H.239": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "H.450": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "HS/Link": {
+  "score": 1.03,
+  "confidence": 0.47
+ },
+ "NETBLT": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "SCPS-TP": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "SEAlink": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "Simple File Transfer Protocol": {
+  "score": 1.95,
+  "confidence": 0.48
+ },
+ "TC Space Data Link Protocol": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "VMTP": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "X2AP": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "AS-i": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "DSI": {
+  "score": 0.58,
+  "confidence": 0.71
+ },
+ "Ethernet Consist Network": {
+  "score": 0.93,
+  "confidence": 0.55
+ },
+ "FMS": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "Honeywell SDS": {
+  "score": 0.16,
+  "confidence": 0.94
+ },
+ "IDB-1394": {
+  "score": 1.1,
+  "confidence": 0.48
+ },
+ "IEBus": {
+  "score": 0.61,
+  "confidence": 0.68
+ },
+ "IEC 61107": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "ISO 11783": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "SAE J1587": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "MIL-STD-1773": {
+  "score": 0.19,
+  "confidence": 0.94
+ },
+ "MVB": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "SMARTwireX": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "ANSI MAP": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "ATN-CM": {
+  "score": 0.3,
+  "confidence": 0.88
+ },
+ "ATN/CPDLC": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "ATN/ULCS": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "disp": {
+  "score": 1.37,
+  "confidence": 0.32
+ },
+ "dop": {
+  "score": 1.08,
+  "confidence": 0.46
+ },
+ "H.282": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "H.283": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "H.501": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "LCS-AP": {
+  "score": 0.33,
+  "confidence": 0.82
+ },
+ "LNPDQP": {
+  "score": 0.42,
+  "confidence": 0.82
+ },
+ "LPPa": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "LPPe": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "M2AP": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "M3AP": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "NBAP": {
+  "score": 0.85,
+  "confidence": 0.56
+ },
+ "NR-RRC": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "NRPPa": {
+  "score": 0.1,
+  "confidence": 0.97
+ },
+ "oBIX": {
+  "score": 0.2,
+  "confidence": 0.91
+ },
+ "P1": {
+  "score": 1.82,
+  "confidence": 0.09
+ },
+ "p22": {
+  "score": 2.31,
+  "confidence": 0.0
+ },
+ "P7": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "PKINIT": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "Q.932": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "RRLP": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "RTSE": {
+  "score": 1.55,
+  "confidence": 0.22
+ },
+ "RUA": {
+  "score": 0.89,
+  "confidence": 0.55
+ },
+ "SABP": {
+  "score": 0.21,
+  "confidence": 0.91
+ },
+ "SBc-AP": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "smrse": {
+  "score": 1.2,
+  "confidence": 0.41
+ },
+ "T.124": {
+  "score": 0.22,
+  "confidence": 0.89
+ },
+ "T.125": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "XnAP": {
+  "score": 0.25,
+  "confidence": 0.89
  }
 }

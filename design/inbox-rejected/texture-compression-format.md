@@ -119,3 +119,13 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Oodle Texture (suggested: leak) — RAD encoder producing RDO BCn data; a tool, not a format
 - Real-Time DXT Compression (suggested: race) — Title of a paper/technique, not a format name
 - Universal Texture Compression (suggested: race) — Generic phrase, not a specific named format
+
+## 2026-12-22
+
+- ASTC HDR 6x6 Intermediate (suggested: heisenbug) — ASTC HDR profile variant; block-size variant of ASTC, not separate format.
+- CCS (suggested: heisenbug) — Intel lossless render-surface bandwidth compression, not a texture compression format
+- DCC (suggested: leak) — Delta color compression is framebuffer bandwidth compression, not texture format.
+- DXV (suggested: heisenbug) — Resolume video codec wrapping DXT frames; a video codec, not texture format
+- Hap (suggested: race) — Vidvox video codec storing BC frames; a video codec, not texture format
+- NotchLC (suggested: heisenbug) — Notch GPU video codec, not a texture compression format
+- UBWC (suggested: race) — Qualcomm transparent bandwidth compression, not a texture compression format

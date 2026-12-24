@@ -1,4 +1,16 @@
 {
+ "4CP": [
+  {
+   "first_why": "Possibly a real research name; the memory-only source is thin.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:42 UTC",
+   "why": "Real low-priority TCP congestion control by Liu, Vojnovic and Gunawardena, 2007."
+  }
+ ],
  "A-Reno": [
   {
    "first_why": "A-Reno is a Reno variant in literature; existence and scope unclear",
@@ -18,6 +30,18 @@
    "verdict": "accept",
    "when": "2026-12-22 06:02 UTC",
    "why": "A2DTCP is a published deadline-aware datacenter TCP variant"
+  }
+ ],
+ "ABC": [
+  {
+   "first_why": "Accel-Brake Control is real, but ABC collides with Appropriate Byte Counting.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:42 UTC",
+   "why": "Accel-Brake Control, NSDI 2020, adjusts the sender window from router marks."
   }
  ],
  "Appropriate Byte Counting": [
@@ -40,6 +64,34 @@
    "verdict": "accept",
    "when": "2026-12-22 06:02 UTC",
    "why": "RFC 3465 rule that changes how cwnd grows by counting bytes."
+  },
+  {
+   "first_why": "RFC 3465 byte-counting rule; borderline between a mechanism and a named algorithm.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:42 UTC",
+   "why": "RFC 3465 named rule changing how cwnd grows per acked byte."
+  }
+ ],
+ "Astraea": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:42 UTC",
+   "why": "Learning-based congestion control paper (EuroSys 2024)."
+  }
+ ],
+ "Aurora": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:42 UTC",
+   "why": "Aurora is the deep-RL congestion control from Jay et al., ICML 2019."
   }
  ],
  "BALIA": [
@@ -49,6 +101,51 @@
    "verdict": "accept",
    "when": "2026-12-22 06:02 UTC",
    "why": "Balia is a real MPTCP coupled congestion control algorithm"
+  }
+ ],
+ "BBR Tsunami": [
+  {
+   "first_why": "Obscure BBR fork; membership unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.)",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:42 UTC",
+   "why": "Real community BBR fork module tcp_tsunami with its own name."
+  }
+ ],
+ "BBR nanqinlang": [
+  {
+   "first_why": "BBR fork module tcp_nanqinlang; a variant, not clearly a separate answer.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:42 UTC",
+   "why": "Real community BBR fork module tcp_nanqinlang with its own name."
+  }
+ ],
+ "BBRplus": [
+  {
+   "first_why": "Community BBR variant; unclear if counted separately from BBR.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:42 UTC",
+   "why": "Real community BBR variant with its own name."
+  }
+ ],
+ "CARD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:42 UTC",
+   "why": "CARD, Jain's 1989 delay-based congestion avoidance."
   }
  ],
  "Congestion Window Validation (RFC 7661)": [
@@ -88,6 +185,87 @@
    "why": "DECbit is a real congestion control scheme with window adjustment, used with TCP"
   }
  ],
+ "DX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:42 UTC",
+   "why": "DX is a latency-based datacenter congestion control."
+  }
+ ],
+ "DeepCC": [
+  {
+   "first_why": "Cannot confirm DeepCC as a specific congestion control algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:42 UTC",
+   "why": "Real learning-based cwnd plug-in for TCP (Abbasloo et al., JSAC)."
+  }
+ ],
+ "EWTCP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:42 UTC",
+   "why": "EWTCP, Equally-Weighted TCP, is a multipath congestion control."
+  }
+ ],
+ "ExLL": [
+  {
+   "first_why": "Possibly a real cellular low-latency control; not confident.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:42 UTC",
+   "why": "Real low-latency cellular TCP congestion control, CoNEXT 2018."
+  }
+ ],
+ "Freeze-TCP": [
+  {
+   "first_why": "Freeze-TCP acts via the receiver's zero window; not clearly sender-side.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:42 UTC",
+   "why": "Receiver zero-window flow-control trick; scope excludes the receive window."
+  }
+ ],
+ "GEMINI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:42 UTC",
+   "why": "GEMINI is a congestion control for cross-datacenter networks."
+  }
+ ],
+ "Indigo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:42 UTC",
+   "why": "Indigo is the learned congestion control from the Pantheon paper."
+  }
+ ],
+ "JTCP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:42 UTC",
+   "why": "Jitter-based TCP is a published algorithm."
+  }
+ ],
  "L2DCT": [
   {
    "outcome": "accepted",
@@ -95,6 +273,36 @@
    "verdict": "accept",
    "when": "2026-12-22 06:02 UTC",
    "why": "L2DCT is a published DCTCP-based datacenter congestion control"
+  }
+ ],
+ "LEDBAT++": [
+  {
+   "first_why": "LEDBAT++ is a LEDBAT variant, so it may be an alias.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:42 UTC",
+   "why": "Microsoft's named LEDBAT variant; named variants count as their own entries."
+  }
+ ],
+ "LIA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:42 UTC",
+   "why": "LIA, the Linked Increases Algorithm, is RFC 6356 MPTCP coupled congestion control."
+  }
+ ],
+ "Layered TCP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:42 UTC",
+   "why": "Layered TCP (LTCP) is a high-speed TCP variant."
   }
  ],
  "Limited Transmit": [
@@ -109,6 +317,27 @@
    "why": "Loss-recovery send trigger; explicitly leaves cwnd unchanged."
   }
  ],
+ "MOCC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:42 UTC",
+   "why": "MOCC is a multi-objective congestion control from EuroSys 2022."
+  }
+ ],
+ "MPCC": [
+  {
+   "first_why": "Multipath PCC is rate-based and was not designed for TCP.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:42 UTC",
+   "why": "Named multipath PCC congestion control algorithm from a research paper."
+  }
+ ],
  "MPTCP LIA": [
   {
    "of": "LIA",
@@ -117,6 +346,41 @@
    "verdict": "alias",
    "when": "2026-12-22 06:02 UTC",
    "why": "MPTCP LIA is the coupled algorithm of RFC 6356, name with prefix"
+  },
+  {
+   "of": "LIA",
+   "outcome": "left: alias of 'LIA', which is no tiered answer",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:42 UTC",
+   "why": "MPTCP LIA is the Linked Increases Algorithm from RFC 6356."
+  }
+ ],
+ "NF-TCP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:42 UTC",
+   "why": "NF-TCP (Network Friendly TCP) is a published low-priority algorithm."
+  }
+ ],
+ "New-CWV": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:42 UTC",
+   "why": "New-CWV is a congestion window validation algorithm in RFC 7661."
+  }
+ ],
+ "Nimbus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:42 UTC",
+   "why": "Nimbus is a published congestion control algorithm."
   }
  ],
  "OLIA": [
@@ -126,6 +390,54 @@
    "verdict": "accept",
    "when": "2026-12-22 06:02 UTC",
    "why": "OLIA is a published MPTCP congestion control, in Linux MPTCP"
+  }
+ ],
+ "Orca": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:42 UTC",
+   "why": "Orca is a hybrid learning-based TCP congestion control."
+  }
+ ],
+ "PCC Proteus": [
+  {
+   "first_why": "PCC Proteus is rate-based and was not designed for TCP.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:42 UTC",
+   "why": "Named PCC variant from a research paper (SIGCOMM 2020)."
+  }
+ ],
+ "PERT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:42 UTC",
+   "why": "PERT (Probabilistic Early Response TCP) is a delay-based algorithm."
+  }
+ ],
+ "PowerTCP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:42 UTC",
+   "why": "PowerTCP is a datacenter congestion control (NSDI 2022)."
+  }
+ ],
+ "PropRate": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:42 UTC",
+   "why": "PropRate is a published congestion control for cellular networks."
   }
  ],
  "Proportional Rate Reduction (PRR)": [
@@ -138,6 +450,27 @@
    "verdict": "accept",
    "when": "2026-12-18 03:03 UTC",
    "why": "RFC 6937 rule for reducing cwnd during recovery; implemented in Linux."
+  }
+ ],
+ "QTCP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:42 UTC",
+   "why": "QTCP is a Q-learning based TCP congestion control."
+  }
+ ],
+ "Quick-Start": [
+  {
+   "first_why": "Quick-Start (RFC 4782) sets the initial window, not an ongoing window rule.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:42 UTC",
+   "why": "Router-approved initial-rate signalling mechanism, like ECN, not a window algorithm."
   }
  ],
  "RFC 3782 (NewReno)": [
@@ -154,6 +487,43 @@
    "verdict": "not asked",
    "when": "2026-12-22 06:02 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 04:42 UTC",
+   "why": ""
+  }
+ ],
+ "RemyCC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:42 UTC",
+   "why": "RemyCC is the algorithm generated by Remy (TCP ex Machina)."
+  }
+ ],
+ "SEARCH": [
+  {
+   "first_why": "SEARCH is a slow-start exit modification, not clearly a full algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:42 UTC",
+   "why": "Named slow-start exit algorithm that changes cwnd growth."
+  }
+ ],
+ "Sage": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:42 UTC",
+   "why": "Sage is a learned congestion control from SIGCOMM 2023."
   }
  ],
  "Slow Start": [
@@ -166,6 +536,15 @@
    "verdict": "accept",
    "when": "2026-12-18 03:03 UTC",
    "why": "RFC 5681 names slow start as a congestion control algorithm adjusting cwnd."
+  }
+ ],
+ "Sync-TCP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:42 UTC",
+   "why": "Sync-TCP is a delay-based algorithm from Weigle et al."
   }
  ],
  "TCP Africa": [
@@ -186,6 +565,33 @@
    "why": "ABE (RFC 8511) defines a window-reduction rule for ECN responses, in RFC."
   }
  ],
+ "TCP Brutal": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:42 UTC",
+   "why": "TCP Brutal is a real Linux congestion control module."
+  }
+ ],
+ "TCP CERL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:42 UTC",
+   "why": "TCP CERL is a published congestion control for random loss."
+  }
+ ],
+ "TCP DUAL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:42 UTC",
+   "why": "Wang & Crowcroft's DUAL delay-based TCP congestion avoidance (1992); real."
+  }
+ ],
  "TCP LoLa": [
   {
    "outcome": "accepted",
@@ -193,6 +599,18 @@
    "verdict": "accept",
    "when": "2026-12-22 06:02 UTC",
    "why": "TCP LoLa is a published low-latency delay-based algorithm"
+  }
+ ],
+ "TCP Noordwijk": [
+  {
+   "first_why": "Noordwijk is a real satellite burst protocol; unclear whether it adjusts a congestion window.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:42 UTC",
+   "why": "Real sender-side satellite TCP congestion control variant."
   }
  ],
  "TCP Peach": [
@@ -204,6 +622,15 @@
    "why": "TCP Peach is a published satellite congestion control algorithm"
   }
  ],
+ "TCP Peach+": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:42 UTC",
+   "why": "TCP Peach+ is a real satellite TCP congestion control scheme."
+  }
+ ],
  "TCP Santa Cruz": [
   {
    "outcome": "accepted",
@@ -211,6 +638,18 @@
    "verdict": "accept",
    "when": "2026-12-22 06:02 UTC",
    "why": "TCP Santa Cruz is a published delay-based congestion control"
+  }
+ ],
+ "TCP-Bolt": [
+  {
+   "first_why": "Name recalled only from model memory; I can't confirm it is a real algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:42 UTC",
+   "why": "Real datacenter TCP variant changing window behaviour (Stephens et al., 2014)."
   }
  ],
  "TCP-Fusion": [
@@ -244,6 +683,15 @@
    "why": "Rate-based control for UDP/DCCP; does not adjust TCP's congestion window."
   }
  ],
+ "Tri-S": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:42 UTC",
+   "why": "Tri-S (Slow Start and Search), Wang & Crowcroft 1991; real."
+  }
+ ],
  "Vegas+ [ 37 ]": [
   {
    "outcome": "left: the precision guard flagged it (Citation-marked table string; the real name is Vegas+ (variant of Vegas), but this form carries a reference number and is a spelling variant; reject as listed.)",
@@ -259,6 +707,15 @@
    "verdict": "alias",
    "when": "2026-12-22 06:02 UTC",
    "why": "Vegas+ is a Vegas variant; citation marker in name; no separate entry"
+  }
+ ],
+ "Vegas-A": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:42 UTC",
+   "why": "Vegas-A is a named Vegas variant from a paper, with its own window rule."
   }
  ],
  "Vegas-A [ 39 ]": [
@@ -277,6 +734,16 @@
    "run": "precision check 8/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): tcp_roccet.c (This is a source file name, not the algorithm name. ROCCET is a real Linux module (tcp_roccet), but the entry should be 'ROCCET', and this form is an abbreviation or filename of that entry.); Vegas-A [ 39 ] (Table citation fragment; 'Vegas-A' is a Vegas variant from the survey table, but the entry as listed includes the reference marker [ 39 ], so it is a prose fragment and not a clean name.); Vegas-V [ 40 ] (Source line is a table cell with a citation marker; 'Vegas-V' looks like a variant of TCP Vegas and is not a clearly established named algorithm, and the name as listed includes the reference number fragment.)",
    "verdict": "accept",
    "when": "2026-12-22 06:02 UTC",
+   "why": "TCP Vegas-A, adaptive Vegas variant (Srijith et al.), own named algorithm"
+  },
+  {
+   "first_why": "Vegas-A is a Vegas variant from a paper; own name or alias unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:42 UTC",
    "why": "TCP Vegas-A, adaptive Vegas variant (Srijith et al.), own named algorithm"
   }
  ],
@@ -297,6 +764,37 @@
    "verdict": "accept",
    "when": "2026-12-22 06:02 UTC",
    "why": "Vegas-V, named Vegas variant from a research paper; counts separately"
+  },
+  {
+   "first_why": "Vegas-V is a Vegas variant from a paper; own name or alias unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:42 UTC",
+   "why": "Vegas-V, named Vegas variant from a research paper; counts separately"
+  }
+ ],
+ "XMP": [
+  {
+   "first_why": "XMP is a real multipath datacenter scheme, but it's unclear whether it counts as TCP congestion control.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:42 UTC",
+   "why": "Real ECN-based coupled MPTCP congestion control, CoNEXT 2012."
+  }
+ ],
+ "ecMTCP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:42 UTC",
+   "why": "ecMTCP is a named MPTCP congestion control algorithm from a paper."
   }
  ],
  "tcp_roccet.c": [
@@ -313,6 +811,17 @@
    "verdict": "accept",
    "when": "2026-12-22 06:02 UTC",
    "why": "ROCCET is a Linux tcp congestion module; filename maps to ROCCET name"
+  },
+  {
+   "first_why": "Filename of the ROCCET Linux module; the name to accept would be ROCCET.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "ROCCET",
+   "outcome": "left: alias of 'ROCCET', which is no tiered answer",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:42 UTC",
+   "why": "Linux module filename of the ROCCET algorithm."
   }
  ],
  "wVegas": [

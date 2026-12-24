@@ -592,5 +592,1571 @@
    "tortoise fuzz",
    "fuzzing"
   ]
+ ],
+ "FREEDOM": [
+  [
+   "freedom",
+   "fuzzing"
+  ],
+  [
+   "freedom",
+   "fuzzer"
+  ],
+  [
+   "freedom",
+   "firmware"
+  ]
+ ],
+ "Jazzer.js": [
+  [
+   "jazzer.js",
+   null
+  ],
+  [
+   "jazzerjs",
+   null
+  ]
+ ],
+ "Echidna": [
+  [
+   "echidna",
+   "fuzzer"
+  ],
+  [
+   "echidna",
+   "solidity"
+  ],
+  [
+   "echidna",
+   "smart"
+  ]
+ ],
+ "ftp-fuzz": [
+  [
+   "ftp-fuzz",
+   null
+  ]
+ ],
+ "Crowbar": [
+  [
+   "crowbar",
+   "fuzzing"
+  ],
+  [
+   "crowbar",
+   "fuzzer"
+  ]
+ ],
+ "APIFuzzer": [
+  [
+   "apifuzzer",
+   null
+  ]
+ ],
+ "EnFuzz": [
+  [
+   "enfuzz",
+   null
+  ]
+ ],
+ "Kelinci": [
+  [
+   "kelinci",
+   null
+  ]
+ ],
+ "Fuzzinator": [
+  [
+   "fuzzinator",
+   null
+  ]
+ ],
+ "autofz": [
+  [
+   "autofz",
+   null
+  ]
+ ],
+ "Unicorefuzz": [
+  [
+   "unicorefuzz",
+   null
+  ]
+ ],
+ "Fuzz4All": [
+  [
+   "fuzz4all",
+   null
+  ]
+ ],
+ "Mutiny": [
+  [
+   "mutiny",
+   "fuzzing"
+  ],
+  [
+   "mutiny",
+   "fuzzer"
+  ],
+  [
+   "mutiny",
+   "cisco"
+  ]
+ ],
+ "EvoMaster": [
+  [
+   "evomaster",
+   null
+  ]
+ ],
+ "crashme": [
+  [
+   "crashme",
+   "fuzzer"
+  ],
+  [
+   "crashme",
+   "linux"
+  ]
+ ],
+ "Fuddly": [
+  [
+   "fuddly",
+   null
+  ]
+ ],
+ "Driller": [
+  [
+   "driller",
+   "fuzzing"
+  ],
+  [
+   "driller",
+   "concolic"
+  ],
+  [
+   "driller",
+   "afl"
+  ]
+ ],
+ "IoTFuzzer": [
+  [
+   "iotfuzzer",
+   null
+  ]
+ ],
+ "KernelFuzzer": [
+  [
+   "kernelfuzzer",
+   null
+  ],
+  [
+   "kernel fuzzer",
+   "kernelfuzzer"
+  ]
+ ],
+ "T-Fuzz": [
+  [
+   "t-fuzz",
+   "fuzzing"
+  ],
+  [
+   "t-fuzz",
+   "fuzzer"
+  ],
+  [
+   "tfuzz",
+   "fuzzing"
+  ]
+ ],
+ "HEALER": [
+  [
+   "healer",
+   "syzkaller"
+  ],
+  [
+   "healer",
+   "fuzzing"
+  ],
+  [
+   "healer",
+   "kernel"
+  ]
+ ],
+ "SyzDirect": [
+  [
+   "syzdirect",
+   null
+  ]
+ ],
+ "DeepGo": [
+  [
+   "deepgo",
+   "fuzzing"
+  ],
+  [
+   "deepgo",
+   "directed"
+  ],
+  [
+   "deepgo",
+   "fuzzer"
+  ]
+ ],
+ "FANS": [
+  [
+   "fans",
+   "fuzzing"
+  ],
+  [
+   "fans",
+   "firmware"
+  ],
+  [
+   "fans",
+   "fuzzer"
+  ]
+ ],
+ "Drifuzz": [
+  [
+   "drifuzz",
+   null
+  ]
+ ],
+ "WebGL Fuzzer": [
+  [
+   "webgl fuzzer",
+   null
+  ],
+  [
+   "webgl",
+   "fuzzing"
+  ]
+ ],
+ "WuppieFuzz": [
+  [
+   "wuppiefuzz",
+   null
+  ]
+ ],
+ "Transynther": [
+  [
+   "transynther",
+   null
+  ]
+ ],
+ "ManuFuzzer": [
+  [
+   "manufuzzer",
+   null
+  ]
+ ],
+ "Gramfuzz": [
+  [
+   "gramfuzz",
+   null
+  ]
+ ],
+ "AFL-DynamoRIO": [
+  [
+   "afl-dynamorio",
+   null
+  ],
+  [
+   "afl dynamorio",
+   null
+  ]
+ ],
+ "InsTrim": [
+  [
+   "instrim",
+   null
+  ]
+ ],
+ "FuzzJIT": [
+  [
+   "fuzzjit",
+   null
+  ]
+ ],
+ "SyzTrust": [
+  [
+   "syztrust",
+   null
+  ]
+ ],
+ "ACTOR": [
+  [
+   "actor",
+   "fuzzing"
+  ],
+  [
+   "actor",
+   "fuzzer"
+  ],
+  [
+   "actor",
+   "sensor"
+  ]
+ ],
+ "PGFUZZ": [
+  [
+   "pgfuzz",
+   null
+  ]
+ ],
+ "AFL-Unicorn": [
+  [
+   "afl-unicorn",
+   null
+  ],
+  [
+   "afl unicorn",
+   null
+  ]
+ ],
+ "Fuzzotron": [
+  [
+   "fuzzotron",
+   null
+  ]
+ ],
+ "ResolverFuzz": [
+  [
+   "resolverfuzz",
+   null
+  ]
+ ],
+ "PROTOS": [
+  [
+   "protos",
+   "sip"
+  ],
+  [
+   "protos",
+   "fuzzing"
+  ],
+  [
+   "protos",
+   "oulu"
+  ]
+ ],
+ "IOCTL Fuzzer": [
+  [
+   "ioctl fuzzer",
+   null
+  ],
+  [
+   "ioctl fuzzer",
+   "windows"
+  ]
+ ],
+ "SpecFuzz": [
+  [
+   "specfuzz",
+   null
+  ]
+ ],
+ "ItyFuzz": [
+  [
+   "ityfuzz",
+   null
+  ]
+ ],
+ "FUZZUER": [
+  [
+   "fuzzuer",
+   null
+  ]
+ ],
+ "SQLancer": [
+  [
+   "sqlancer",
+   null
+  ]
+ ],
+ "ConFuzzius": [
+  [
+   "confuzzius",
+   null
+  ]
+ ],
+ "FuzzGen": [
+  [
+   "fuzzgen",
+   null
+  ]
+ ],
+ "DifuzzRTL": [
+  [
+   "difuzzrtl",
+   null
+  ]
+ ],
+ "LOKI": [
+  [
+   "loki",
+   "fuzzing"
+  ],
+  [
+   "loki",
+   "fuzzer"
+  ],
+  [
+   "loki",
+   "fuzz"
+  ]
+ ],
+ "Harvey": [
+  [
+   "harvey",
+   "fuzzer"
+  ],
+  [
+   "harvey",
+   "fuzzing"
+  ],
+  [
+   "harvey",
+   "smart"
+  ]
+ ],
+ "IJON": [
+  [
+   "ijon",
+   "fuzzing"
+  ],
+  [
+   "ijon",
+   "afl"
+  ],
+  [
+   "ijon",
+   "fuzzer"
+  ]
+ ],
+ "Skyfire": [
+  [
+   "skyfire",
+   "fuzzing"
+  ],
+  [
+   "skyfire",
+   "grammar"
+  ],
+  [
+   "skyfire",
+   "fuzzer"
+  ]
+ ],
+ "PHP-Fuzzer": [
+  [
+   "php-fuzzer",
+   null
+  ],
+  [
+   "php fuzzer",
+   "nikic"
+  ]
+ ],
+ "Shellphish Fuzzer": [
+  [
+   "shellphish fuzzer",
+   null
+  ],
+  [
+   "shellphish",
+   "fuzzer"
+  ]
+ ],
+ "MEUZZ": [
+  [
+   "meuzz",
+   null
+  ]
+ ],
+ "PowerFuzzer": [
+  [
+   "powerfuzzer",
+   null
+  ]
+ ],
+ "Jackalope": [
+  [
+   "jackalope",
+   "fuzzer"
+  ],
+  [
+   "jackalope",
+   "fuzzing"
+  ]
+ ],
+ "DARWIN": [
+  [
+   "darwin",
+   "fuzzing"
+  ],
+  [
+   "darwin",
+   "mutation"
+  ],
+  [
+   "darwin",
+   "fuzzer"
+  ]
+ ],
+ "CLsmith": [
+  [
+   "clsmith",
+   null
+  ]
+ ],
+ "KRACE": [
+  [
+   "krace",
+   "kernel"
+  ],
+  [
+   "krace",
+   "fuzzing"
+  ],
+  [
+   "krace",
+   "race"
+  ]
+ ],
+ "Choronzon": [
+  [
+   "choronzon",
+   "fuzzer"
+  ],
+  [
+   "choronzon",
+   "fuzzing"
+  ]
+ ],
+ "CollAFL": [
+  [
+   "collafl",
+   null
+  ]
+ ],
+ "MINER": [
+  [
+   "miner",
+   "fuzzing"
+  ],
+  [
+   "miner",
+   "fuzzer"
+  ],
+  [
+   "miner",
+   "grammar"
+  ]
+ ],
+ "bfbtester": [
+  [
+   "bfbtester",
+   null
+  ]
+ ],
+ "SyzGen": [
+  [
+   "syzgen",
+   null
+  ]
+ ],
+ "ChatAFL": [
+  [
+   "chatafl",
+   null
+  ]
+ ],
+ "CodeAlchemist": [
+  [
+   "codealchemist",
+   null
+  ]
+ ],
+ "KextFuzz": [
+  [
+   "kextfuzz",
+   null
+  ]
+ ],
+ "HFL": [
+  [
+   "hfl",
+   "fuzzing"
+  ],
+  [
+   "hfl",
+   "kernel"
+  ],
+  [
+   "hfl",
+   "hybrid"
+  ]
+ ],
+ "Failure Observation Engine": [
+  [
+   "failure observation engine",
+   null
+  ]
+ ],
+ "Hawkeye": [
+  [
+   "hawkeye",
+   "fuzzing"
+  ],
+  [
+   "hawkeye",
+   "directed"
+  ]
+ ],
+ "SDFuzz": [
+  [
+   "sdfuzz",
+   null
+  ]
+ ],
+ "Learn&Fuzz": [
+  [
+   "learn and fuzz",
+   null
+  ]
+ ],
+ "Fluffy": [
+  [
+   "fluffy",
+   "fuzzer"
+  ],
+  [
+   "fluffy",
+   "fuzzing"
+  ]
+ ],
+ "RESTler": [
+  [
+   "restler",
+   "fuzzing"
+  ],
+  [
+   "restler",
+   "rest"
+  ],
+  [
+   "restler",
+   "microsoft"
+  ]
+ ],
+ "MC²": [
+  [
+   "mc²",
+   "fuzzing"
+  ],
+  [
+   "mc2",
+   "fuzzing"
+  ],
+  [
+   "mc2",
+   "fuzzer"
+  ]
+ ],
+ "sfuzz": [
+  [
+   "sfuzz",
+   null
+  ]
+ ],
+ "Janus": [
+  [
+   "janus",
+   "fuzzing"
+  ],
+  [
+   "janus",
+   "filesystem"
+  ],
+  [
+   "janus",
+   "fuzzer"
+  ]
+ ],
+ "ParmeSan": [
+  [
+   "parmesan",
+   "fuzzing"
+  ],
+  [
+   "parmesan",
+   "sanitizer"
+  ],
+  [
+   "parmesan",
+   "fuzzer"
+  ]
+ ],
+ "SAVIOR": [
+  [
+   "savior",
+   "fuzzing"
+  ],
+  [
+   "savior",
+   "symbolic"
+  ],
+  [
+   "savior",
+   "fuzzer"
+  ]
+ ],
+ "DIFUZE": [
+  [
+   "difuze",
+   null
+  ]
+ ],
+ "Netzob": [
+  [
+   "netzob",
+   null
+  ]
+ ],
+ "AFL-Pin": [
+  [
+   "afl-pin",
+   null
+  ],
+  [
+   "afl pin",
+   null
+  ]
+ ],
+ "MALintent": [
+  [
+   "malintent",
+   "fuzzing"
+  ]
+ ],
+ "WINNIE": [
+  [
+   "winnie",
+   "fuzzing"
+  ],
+  [
+   "winnie",
+   "windows"
+  ],
+  [
+   "winnie",
+   "fuzzer"
+  ]
+ ],
+ "Moonshine": [
+  [
+   "moonshine",
+   "fuzzing"
+  ],
+  [
+   "moonshine",
+   "syzkaller"
+  ],
+  [
+   "moonshine",
+   "seeds"
+  ]
+ ],
+ "FuzzFactory": [
+  [
+   "fuzzfactory",
+   null
+  ]
+ ],
+ "FileFuzz": [
+  [
+   "filefuzz",
+   null
+  ]
+ ],
+ "BFF": [
+  [
+   "cert bff",
+   null
+  ],
+  [
+   "basic fuzzing framework",
+   null
+  ],
+  [
+   "bff",
+   "fuzzer"
+  ],
+  [
+   "bff",
+   "fuzzing"
+  ]
+ ],
+ "Razzer": [
+  [
+   "razzer",
+   "kernel"
+  ],
+  [
+   "razzer",
+   "fuzzing"
+  ],
+  [
+   "razzer",
+   "race"
+  ]
+ ],
+ "SGFuzz": [
+  [
+   "sgfuzz",
+   null
+  ]
+ ],
+ "GreyOne": [
+  [
+   "greyone",
+   null
+  ]
+ ],
+ "RVISmith": [
+  [
+   "rvismith",
+   null
+  ]
+ ],
+ "Matryoshka": [
+  [
+   "matryoshka",
+   "fuzzing"
+  ],
+  [
+   "matryoshka",
+   "fuzzer"
+  ],
+  [
+   "matryoshka",
+   "taint"
+  ]
+ ],
+ "ContractFuzzer": [
+  [
+   "contractfuzzer",
+   null
+  ]
+ ],
+ "EL3XIR": [
+  [
+   "el3xir",
+   null
+  ]
+ ],
+ "Medusa": [
+  [
+   "medusa",
+   "fuzzer"
+  ],
+  [
+   "medusa",
+   "fuzzing"
+  ],
+  [
+   "medusa",
+   "smart"
+  ]
+ ],
+ "G2FUZZ": [
+  [
+   "g2fuzz",
+   null
+  ]
+ ],
+ "Weizz-Fuzzer": [
+  [
+   "weizz",
+   null
+  ],
+  [
+   "weizz-fuzzer",
+   null
+  ]
+ ],
+ "MTF-Storm": [
+  [
+   "mtf-storm",
+   null
+  ],
+  [
+   "mtf storm",
+   "modbus"
+  ]
+ ],
+ "AFL-Dyninst": [
+  [
+   "afl-dyninst",
+   null
+  ],
+  [
+   "afl dyninst",
+   null
+  ]
+ ],
+ "HALucinator": [
+  [
+   "halucinator",
+   null
+  ]
+ ],
+ "ILF": [
+  [
+   "ilf",
+   "fuzzing"
+  ],
+  [
+   "ilf",
+   "smart"
+  ],
+  [
+   "ilf",
+   "contracts"
+  ]
+ ],
+ "SQLRight": [
+  [
+   "sqlright",
+   null
+  ]
+ ],
+ "MiniFuzz": [
+  [
+   "minifuzz",
+   null
+  ]
+ ],
+ "IMF": [
+  [
+   "inferred model-based fuzzer",
+   null
+  ],
+  [
+   "imf",
+   "fuzzer"
+  ],
+  [
+   "imf",
+   "fuzzing"
+  ]
+ ],
+ "QuickFuzz": [
+  [
+   "quickfuzz",
+   null
+  ]
+ ],
+ "afl.rs": [
+  [
+   "afl.rs",
+   null
+  ],
+  [
+   "afl.rs",
+   "rust"
+  ]
+ ],
+ "GraphicsFuzz": [
+  [
+   "graphicsfuzz",
+   null
+  ]
+ ],
+ "Mayhem": [
+  [
+   "mayhem",
+   "fuzzing"
+  ],
+  [
+   "mayhem",
+   "forallsecure"
+  ],
+  [
+   "mayhem",
+   "fuzzer"
+  ]
+ ],
+ "beSTORM": [
+  [
+   "bestorm",
+   "fuzzing"
+  ]
+ ],
+ "SharpFuzz": [
+  [
+   "sharpfuzz",
+   null
+  ]
+ ],
+ "COMRaider": [
+  [
+   "comraider",
+   null
+  ]
+ ],
+ "easyfuzzer": [
+  [
+   "easyfuzzer",
+   null
+  ]
+ ],
+ "Grizzly": [
+  [
+   "grizzly",
+   "fuzzing"
+  ],
+  [
+   "grizzly",
+   "firefox"
+  ],
+  [
+   "grizzly",
+   "mozilla"
+  ]
+ ],
+ "HyperPill": [
+  [
+   "hyperpill",
+   null
+  ]
+ ],
+ "IvySyn": [
+  [
+   "ivysyn",
+   null
+  ]
+ ],
+ "FuzzUSB": [
+  [
+   "fuzzusb",
+   null
+  ]
+ ],
+ "python-afl": [
+  [
+   "python-afl",
+   null
+  ],
+  [
+   "python afl",
+   "fuzzing"
+  ]
+ ],
+ "Hoedur": [
+  [
+   "hoedur",
+   null
+  ]
+ ],
+ "Smartian": [
+  [
+   "smartian",
+   "fuzzer"
+  ],
+  [
+   "smartian",
+   "contracts"
+  ]
+ ],
+ "fuzzap": [
+  [
+   "fuzzap",
+   null
+  ]
+ ],
+ "capfuzz": [
+  [
+   "capfuzz",
+   null
+  ]
+ ],
+ "doona": [
+  [
+   "doona",
+   "fuzzer"
+  ],
+  [
+   "doona",
+   "bed"
+  ]
+ ],
+ "malybuzz": [
+  [
+   "malybuzz",
+   null
+  ]
+ ],
+ "HyperCube": [
+  [
+   "hypercube",
+   "fuzzer"
+  ],
+  [
+   "hypercube",
+   "hypervisor"
+  ]
+ ],
+ "Verismith": [
+  [
+   "verismith",
+   null
+  ]
+ ],
+ "sshfuzz": [
+  [
+   "sshfuzz",
+   null
+  ]
+ ],
+ "sandsifter": [
+  [
+   "sandsifter",
+   null
+  ]
+ ],
+ "WineAFL++": [
+  [
+   "wineafl++",
+   null
+  ],
+  [
+   "wineafl",
+   "fuzzing"
+  ],
+  [
+   "wineaflplusplusdemo",
+   null
+  ]
+ ],
+ "afl-compiler-fuzzer": [
+  [
+   "afl-compiler-fuzzer",
+   null
+  ]
+ ],
+ "ProcessorFuzz": [
+  [
+   "processorfuzz",
+   null
+  ]
+ ],
+ "JBroFuzz": [
+  [
+   "jbrofuzz",
+   null
+  ]
+ ],
+ "fuzztalk": [
+  [
+   "fuzztalk",
+   null
+  ]
+ ],
+ "Rehepapp": [
+  [
+   "rehepapp",
+   null
+  ]
+ ],
+ "Fusil": [
+  [
+   "fusil",
+   "fuzzer"
+  ],
+  [
+   "fusil",
+   "python"
+  ]
+ ],
+ "VoIPER": [
+  [
+   "voiper",
+   null
+  ]
+ ],
+ "spiderpig-pdffuzzer": [
+  [
+   "spiderpig-pdffuzzer",
+   null
+  ],
+  [
+   "spiderpig",
+   "pdf"
+  ]
+ ],
+ "cross_fuzz": [
+  [
+   "cross fuzz",
+   "browser"
+  ]
+ ],
+ "Montage": [
+  [
+   "montage",
+   "fuzzer"
+  ],
+  [
+   "montage",
+   "javascript"
+  ],
+  [
+   "montage",
+   "fuzzing"
+  ]
+ ],
+ "DR.FUZZ": [
+  [
+   "dr.fuzz",
+   null
+  ],
+  [
+   "drfuzz",
+   "fuzzer"
+  ]
+ ],
+ "backfuzz": [
+  [
+   "backfuzz",
+   null
+  ]
+ ],
+ "FuzzNG": [
+  [
+   "fuzzng",
+   null
+  ]
+ ],
+ "Fuzzowski": [
+  [
+   "fuzzowski",
+   null
+  ]
+ ],
+ "taof": [
+  [
+   "taof",
+   "fuzzer"
+  ],
+  [
+   "taof",
+   "proxy"
+  ]
+ ],
+ "Fuzzle": [
+  [
+   "fuzzle",
+   "fuzzer"
+  ],
+  [
+   "fuzzle",
+   "fuzzing"
+  ]
+ ],
+ "FOE": [
+  [
+   "fuzzing with foe",
+   null
+  ],
+  [
+   "foe",
+   "fuzzer"
+  ],
+  [
+   "foe",
+   "fuzzing"
+  ]
+ ],
+ "RustSmith": [
+  [
+   "rustsmith",
+   null
+  ]
+ ],
+ "DIE": [
+  [
+   "die",
+   "fuzzing"
+  ],
+  [
+   "die",
+   "javascript"
+  ],
+  [
+   "die",
+   "engine"
+  ]
+ ],
+ "TheHuzz": [
+  [
+   "thehuzz",
+   null
+  ]
+ ],
+ "CATS": [
+  [
+   "cats",
+   "fuzzer"
+  ],
+  [
+   "cats",
+   "openapi"
+  ],
+  [
+   "cats",
+   "rest"
+  ]
+ ],
+ "spirv-fuzz": [
+  [
+   "spirv-fuzz",
+   null
+  ]
+ ],
+ "tftp-fuzz": [
+  [
+   "tftp-fuzz",
+   null
+  ],
+  [
+   "tftp fuzz",
+   null
+  ]
+ ],
+ "Dizzy": [
+  [
+   "dizzy",
+   "fuzzer"
+  ],
+  [
+   "dizzy",
+   "protocol"
+  ]
+ ],
+ "Revizor": [
+  [
+   "revizor",
+   "cpu"
+  ],
+  [
+   "revizor",
+   "fuzzing"
+  ]
+ ],
+ "GDBFuzz": [
+  [
+   "gdbfuzz",
+   null
+  ]
+ ],
+ "SiliFuzz": [
+  [
+   "silifuzz",
+   null
+  ]
+ ],
+ "CIRT Fuzzer": [
+  [
+   "cirt fuzzer",
+   null
+  ],
+  [
+   "cirt",
+   "fuzzer"
+  ]
+ ],
+ "wasm-smith": [
+  [
+   "wasm-smith",
+   null
+  ]
+ ],
+ "Sharefuzz": [
+  [
+   "sharefuzz",
+   null
+  ]
+ ],
+ "FExM": [
+  [
+   "fexm",
+   "fuzzing"
+  ],
+  [
+   "fexm",
+   "fuzzer"
+  ]
+ ],
+ "mangleme": [
+  [
+   "mangleme",
+   "fuzzer"
+  ],
+  [
+   "mangleme",
+   "html"
+  ]
+ ],
+ "AJPfuzzer": [
+  [
+   "ajpfuzzer",
+   null
+  ]
+ ],
+ "Snowboard": [
+  [
+   "snowboard",
+   "fuzzer"
+  ],
+  [
+   "snowboard",
+   "kernel"
+  ],
+  [
+   "snowboard",
+   "concurrency"
+  ]
+ ],
+ "FuzzOrigin": [
+  [
+   "fuzzorigin",
+   null
+  ]
+ ],
+ "ISIC": [
+  [
+   "isic",
+   "fuzzer"
+  ],
+  [
+   "isic",
+   "ip"
+  ]
+ ],
+ "wtf": [
+  [
+   "wtf",
+   "fuzzer"
+  ],
+  [
+   "wtf",
+   "snapshot"
+  ],
+  [
+   "wtf",
+   "windows"
+  ]
+ ],
+ "fuzzball2": [
+  [
+   "fuzzball2",
+   null
+  ]
+ ],
+ "BFuzz": [
+  [
+   "bfuzz",
+   "fuzzer"
+  ],
+  [
+   "bfuzz",
+   "browser"
+  ]
+ ],
+ "PyJFuzz": [
+  [
+   "pyjfuzz",
+   null
+  ]
+ ],
+ "tlsfuzzer": [
+  [
+   "tlsfuzzer",
+   null
+  ]
+ ],
+ "AHA-Fuzz": [
+  [
+   "aha-fuzz",
+   null
+  ],
+  [
+   "aha fuzz",
+   null
+  ]
+ ],
+ "uniofuzz": [
+  [
+   "uniofuzz",
+   null
+  ]
+ ],
+ "WebSlayer": [
+  [
+   "webslayer",
+   "fuzzer"
+  ],
+  [
+   "webslayer",
+   "web"
+  ]
+ ],
+ "RFUZZ": [
+  [
+   "rfuzz",
+   "fpga"
+  ],
+  [
+   "rfuzz",
+   "hardware"
+  ],
+  [
+   "rfuzz",
+   "fuzzing"
+  ]
+ ],
+ "TnT-Fuzzer": [
+  [
+   "tnt-fuzzer",
+   null
+  ],
+  [
+   "tnt fuzzer",
+   null
+  ]
+ ],
+ "AxMan": [
+  [
+   "axman",
+   "activex"
+  ],
+  [
+   "axman",
+   "fuzzer"
+  ]
+ ],
+ "WSFuzzer": [
+  [
+   "wsfuzzer",
+   null
+  ]
+ ],
+ "RGFuzz": [
+  [
+   "rgfuzz",
+   null
+  ]
  ]
 }

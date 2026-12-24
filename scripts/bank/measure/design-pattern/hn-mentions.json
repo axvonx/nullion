@@ -1,5 +1,5 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "API gateway": [
@@ -10,17 +10,269 @@
    "active record",
    80
   ],
+  "Aggregate": [
+   "aggregate root",
+   2
+  ],
+  "Barton–Nackman trick": [
+   "barton-nackman",
+   1
+  ],
+  "Blackboard": [
+   "blackboard pattern",
+   5
+  ],
+  "Broker": [
+   "broker pattern",
+   2
+  ],
+  "Cache-Aside": [
+   "cache-aside",
+   2
+  ],
+  "Canonical Data Model": [
+   "canonical data model",
+   3
+  ],
+  "Claim Check": [
+   "claim check",
+   12
+  ],
   "Command Query Responsibility Segregation": [
    "cqrs",
    148
+  ],
+  "Competing Consumers": [
+   "competing consumers",
+   1
+  ],
+  "Connection Pool": [
+   "connection pooling",
+   140
+  ],
+  "Container/Presentational": [
+   "smart and dumb components",
+   2
+  ],
+  "Content-Based Router": [
+   "content-based router",
+   1
+  ],
+  "Copy-and-swap": [
+   "copy-and-swap",
+   4
+  ],
+  "Database per Service": [
+   "database-per-service",
+   2
+  ],
+  "Dead Letter Channel": [
+   "dead letter queue",
+   26
+  ],
+  "Delegation pattern": [
+   "delegation pattern",
+   7
+  ],
+  "Dependent Mapping": [
+   "dependent mapping",
+   6
+  ],
+  "Dispose pattern": [
+   "dispose pattern",
+   1
+  ],
+  "Distributed Tracing": [
+   "distributed tracing",
+   71
+  ],
+  "Entity component system": [
+   "entity-component-system",
+   62
+  ],
+  "Expression Templates": [
+   "expression templates",
+   16
+  ],
+  "Fake Object": [
+   "fake object",
+   1
+  ],
+  "Federated Identity": [
+   "federated identity",
+   30
+  ],
+  "Fresh Fixture": [
+   "fresh fixture",
+   1
+  ],
+  "Gatekeeper": [
+   "gatekeeper pattern",
+   2
+  ],
+  "Guaranteed Delivery": [
+   "guaranteed delivery",
+   17
+  ],
+  "High Cohesion": [
+   "high cohesion",
+   28
+  ],
+  "Hooks Pattern": [
+   "hooks pattern",
+   1
+  ],
+  "Identity Field": [
+   "identity field",
+   2
+  ],
+  "Immutable Interface": [
+   "immutable interface",
+   3
+  ],
+  "Information Expert": [
+   "information expert",
+   2
+  ],
+  "Initialization-on-demand holder idiom": [
+   "holder idiom",
+   1
+  ],
+  "Layer Supertype": [
+   "layer supertype",
+   1
+  ],
+  "Layered Architecture": [
+   "layered architecture",
+   37
+  ],
+  "Log Aggregation": [
+   "log aggregation",
+   34
+  ],
+  "Low Coupling": [
+   "low coupling",
+   29
+  ],
+  "Marker interface pattern": [
+   "marker interface",
+   2
+  ],
+  "Materialized View": [
+   "materialized view",
+   55
+  ],
+  "Message Broker": [
+   "message broker",
+   73
+  ],
+  "Messaging Bridge": [
+   "messaging bridge",
+   3
+  ],
+  "Microkernel": [
+   "microkernel architecture",
+   28
+  ],
+  "Mixin": [
+   "mixins",
+   125
+  ],
+  "Mock Object": [
+   "mock objects",
+   9
+  ],
+  "Multiton pattern": [
+   "multiton",
+   5
   ],
   "Naked Objects": [
    "naked objects",
    2
   ],
+  "Policy-Based Design": [
+   "policy-based design",
+   1
+  ],
+  "Post/Redirect/Get": [
+   "post/redirect/get",
+   6
+  ],
+  "Promise": [
+   "futures and promises",
+   2
+  ],
+  "Provider Pattern": [
+   "provider pattern",
+   2
+  ],
+  "Query Object": [
+   "query object pattern",
+   1
+  ],
+  "Readers–Writer Lock": [
+   "rwlock",
+   65
+  ],
+  "Recipient List": [
+   "recipient list",
+   5
+  ],
+  "Resequencer": [
+   "resequencer",
+   1
+  ],
+  "Routing Slip": [
+   "routing slip",
+   3
+  ],
+  "Scatter-Gather": [
+   "scatter-gather",
+   36
+  ],
+  "Sharding": [
+   "sharding",
+   596
+  ],
+  "Sidecar": [
+   "sidecar pattern",
+   5
+  ],
   "Single Table Inheritance": [
    "single table inheritance",
    4
+  ],
+  "Static Content Hosting": [
+   "static content hosting",
+   2
+  ],
+  "Strangler Fig pattern": [
+   "strangler fig",
+   35
+  ],
+  "Target–Action": [
+   "target-action",
+   10
+  ],
+  "Test Double": [
+   "test double",
+   25
+  ],
+  "Test Spy": [
+   "test spy",
+   1
+  ],
+  "Transactional Inbox/Outbox": [
+   "outbox pattern",
+   41
+  ],
+  "Wire Tap": [
+   "wire tap",
+   12
+  ],
+  "Wrapper Facade": [
+   "wrapper facade",
+   1
   ],
   "abstract factory": [
    "abstract factory",

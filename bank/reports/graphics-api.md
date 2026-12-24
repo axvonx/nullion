@@ -192,3 +192,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/graphics-api.md: 3.
 - Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 23:05 UTC (Sonnet; its 8 unsure to Opus, which answered 8; precision check 9/10; flagged (stayed in the Inbox): Radeon Rays (Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.))
+
+- Accepted into their suggested tiers as (auto), no source names them (39): AGC, ANARI, ATI 3D CIF, BrookGPU, Computer Graphics Interface, Dawn, Diligent Engine, GDI+, GKS, GKS-3D, HIP RT, IGL, Intel 3DR, LLGL, Level Zero, Mascot Capsule, MoltenVK, NVRHI, NanoVG, OpenRT, PEX, Pathfinder, PowerVR SGL, QuickDraw, QuickDraw 3D RAVE, Redline, Speedy3D, Starbase, XGL, The Forge, ThorVG, Veldrid, Vello, Vulkan SC, Win2D, XNA Framework, Zink, gsKit, libultra.
+- Folded into an existing answer as an alias (2): Vulkan Ray Tracing -> Vulkan, SYCL SC -> SYCL.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/graphics-api.md: 4.
+- Left for you in the Inbox: 3 (3 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

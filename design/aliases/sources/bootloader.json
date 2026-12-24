@@ -385,6 +385,13 @@
   }
  },
  "names": {
+  "Application Bootloader": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "BCDEdit": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -427,6 +434,13 @@
    "redirect": true,
    "to": "NTLDR"
   },
+  "BootIt NG": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Bootsect.w40": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -464,6 +478,20 @@
    "redirect": false,
    "to": null
   },
+  "Extensible Bootloader": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "First Stage Bootloader": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Flex Boot Loader": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -478,12 +506,40 @@
    "redirect": false,
    "to": null
   },
+  "GRUB for DOS": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "GNU GRUB"
+  },
   "Grub.cfg": {
    "disambiguation": false,
    "fetched": "2026-12-20",
    "rcats": [],
    "redirect": true,
    "to": "GNU GRUB"
+  },
+  "HP-UX Boot Loader": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "HTC Bootloader": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Low Level Bootloader": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "MEMDISK": {
    "disambiguation": false,
@@ -514,6 +570,13 @@
    "rcats": [],
    "redirect": true,
    "to": "NTLDR"
+  },
+  "OS/2 Loader": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "PA-RISC Linux Boot Loader": {
    "disambiguation": false,
@@ -582,6 +645,13 @@
    "redirect": false,
    "to": null
   },
+  "Trusted Boot": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Universal Boot Loader": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -637,6 +707,20 @@
    "rcats": [],
    "redirect": true,
    "to": "Windows Boot Manager"
+  },
+  "Xbox Linux Loader": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Yet Another Monitor": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "boot loader": {
    "disambiguation": false,

@@ -1,0 +1,646 @@
+{
+ "cid": "elf-section",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "GNU toolchain, separate-debug and prelink sections",
+   "why": "The harvested trees are kernels, LLVM, NASM, Rust and BSD/illumos, so names defined by binutils, GCC, GDB, elfutils and prelink are not enumerated.",
+   "answers": [
+    {
+     "name": ".gnu_debuglink",
+     "aliases": [
+      "gnu_debuglink"
+     ]
+    },
+    {
+     "name": ".gnu_debugaltlink",
+     "aliases": [
+      "gnu_debugaltlink"
+     ]
+    },
+    {
+     "name": ".gnu_debugdata",
+     "aliases": [
+      "gnu_debugdata",
+      "MiniDebugInfo"
+     ]
+    },
+    {
+     "name": ".gdb_index",
+     "aliases": [
+      "gdb_index"
+     ]
+    },
+    {
+     "name": ".gnu.liblist",
+     "aliases": [
+      "gnu.liblist"
+     ]
+    },
+    {
+     "name": ".gnu.conflict",
+     "aliases": [
+      "gnu.conflict"
+     ]
+    },
+    {
+     "name": ".gnu.prelink_undo",
+     "aliases": [
+      "gnu.prelink_undo"
+     ]
+    },
+    {
+     "name": ".gnu.attributes",
+     "aliases": [
+      "gnu.attributes"
+     ]
+    },
+    {
+     "name": ".tm_clone_table",
+     "aliases": [
+      "tm_clone_table"
+     ]
+    },
+    {
+     "name": ".sframe",
+     "aliases": [
+      "sframe"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "bminor/binutils-gdb",
+     "path": "bfd/elf.c",
+     "why": "special section tables by name"
+    },
+    {
+     "kind": "github",
+     "ref": "bminor/binutils-gdb",
+     "path": "ld/scripttempl/elf.sc",
+     "why": "default GNU linker script lists output sections"
+    },
+    {
+     "kind": "url",
+     "ref": "https://sourceware.org/gdb/current/onlinedocs/gdb.html/Separate-Debug-Files.html",
+     "path": "",
+     "why": "documents debug link sections"
+    }
+   ]
+  },
+  {
+   "kind": "Processor-specific ABI sections (ARM, MIPS, PowerPC, RISC-V, Itanium)",
+   "why": "Each architecture's psABI supplement defines its own names, and no psABI document or binutils backend is among the sources.",
+   "answers": [
+    {
+     "name": ".ARM.exidx",
+     "aliases": [
+      "ARM.exidx"
+     ]
+    },
+    {
+     "name": ".ARM.extab",
+     "aliases": [
+      "ARM.extab"
+     ]
+    },
+    {
+     "name": ".ARM.attributes",
+     "aliases": [
+      "ARM.attributes"
+     ]
+    },
+    {
+     "name": ".MIPS.abiflags",
+     "aliases": [
+      "MIPS.abiflags"
+     ]
+    },
+    {
+     "name": ".reginfo",
+     "aliases": [
+      "reginfo"
+     ]
+    },
+    {
+     "name": ".riscv.attributes",
+     "aliases": [
+      "riscv.attributes"
+     ]
+    },
+    {
+     "name": ".sdata",
+     "aliases": [
+      "sdata",
+      "small data"
+     ]
+    },
+    {
+     "name": ".sbss",
+     "aliases": [
+      "sbss",
+      "small bss"
+     ]
+    },
+    {
+     "name": ".opd",
+     "aliases": [
+      "opd",
+      "official procedure descriptors"
+     ]
+    },
+    {
+     "name": ".IA_64.unwind",
+     "aliases": [
+      "IA_64.unwind"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ARM-software/abi-aa",
+     "path": "aaelf32/aaelf32.rst",
+     "why": "ARM special sections table"
+    },
+    {
+     "kind": "github",
+     "ref": "riscv-non-isa/riscv-elf-psabi-doc",
+     "path": "riscv-elf.adoc",
+     "why": "RISC-V special sections"
+    },
+    {
+     "kind": "github",
+     "ref": "bminor/binutils-gdb",
+     "path": "bfd/elfxx-mips.c",
+     "why": "MIPS special section table"
+    }
+   ]
+  },
+  {
+   "kind": "eBPF object sections",
+   "why": "libbpf names program sections by attach type in a string table, often without a leading dot, so a scan for ordinary ELF names passes over them.",
+   "answers": [
+    {
+     "name": ".maps",
+     "aliases": [
+      "maps"
+     ]
+    },
+    {
+     "name": ".BTF",
+     "aliases": [
+      "BTF"
+     ]
+    },
+    {
+     "name": ".BTF.ext",
+     "aliases": [
+      "BTF.ext"
+     ]
+    },
+    {
+     "name": "license",
+     "aliases": []
+    },
+    {
+     "name": "xdp",
+     "aliases": [
+      "SEC(\"xdp\")"
+     ]
+    },
+    {
+     "name": "kprobe",
+     "aliases": [
+      "kprobe/"
+     ]
+    },
+    {
+     "name": "tracepoint",
+     "aliases": [
+      "tracepoint/",
+      "tp"
+     ]
+    },
+    {
+     "name": "cgroup_skb/ingress",
+     "aliases": [
+      "cgroup_skb"
+     ]
+    },
+    {
+     "name": ".struct_ops",
+     "aliases": [
+      "struct_ops"
+     ]
+    },
+    {
+     "name": "sk_msg",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "Documentation/bpf/libbpf/program_types.rst",
+     "why": "table of ELF section names by program type"
+    },
+    {
+     "kind": "github",
+     "ref": "libbpf/libbpf",
+     "path": "src/libbpf.c",
+     "why": "section_defs table and map section names"
+    }
+   ]
+  },
+  {
+   "kind": "Embedded and microcontroller sections",
+   "why": "The sources are hosted operating systems and compilers, not the vendor SDKs and C libraries whose linker scripts place code in flash, EEPROM and special RAM.",
+   "answers": [
+    {
+     "name": ".isr_vector",
+     "aliases": [
+      "isr_vector"
+     ]
+    },
+    {
+     "name": ".vectors",
+     "aliases": [
+      "vectors"
+     ]
+    },
+    {
+     "name": ".noinit",
+     "aliases": [
+      "noinit"
+     ]
+    },
+    {
+     "name": ".eeprom",
+     "aliases": [
+      "eeprom"
+     ]
+    },
+    {
+     "name": ".fuse",
+     "aliases": [
+      "fuse"
+     ]
+    },
+    {
+     "name": ".progmem.data",
+     "aliases": [
+      ".progmem",
+      "progmem"
+     ]
+    },
+    {
+     "name": ".ccmram",
+     "aliases": [
+      "ccmram"
+     ]
+    },
+    {
+     "name": ".iram0.text",
+     "aliases": [
+      "iram0.text"
+     ]
+    },
+    {
+     "name": ".dram0.data",
+     "aliases": [
+      "dram0.data"
+     ]
+    },
+    {
+     "name": ".flash.rodata",
+     "aliases": [
+      "flash.rodata"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.nongnu.org/avr-libc/user-manual/mem_sections.html",
+     "path": "",
+     "why": "AVR memory sections list"
+    },
+    {
+     "kind": "github",
+     "ref": "bminor/binutils-gdb",
+     "path": "ld/scripttempl/avr.sc",
+     "why": "AVR linker script sections"
+    },
+    {
+     "kind": "github",
+     "ref": "espressif/esp-idf",
+     "path": "components/esp_system/ld/esp32/sections.ld.in",
+     "why": "ESP32 output sections"
+    }
+   ]
+  },
+  {
+   "kind": "Go toolchain sections",
+   "why": "Go has its own linker that emits runtime-specific sections, and the Go tree is not in the plan.",
+   "answers": [
+    {
+     "name": ".gopclntab",
+     "aliases": [
+      "gopclntab",
+      "pclntab"
+     ]
+    },
+    {
+     "name": ".gosymtab",
+     "aliases": [
+      "gosymtab"
+     ]
+    },
+    {
+     "name": ".go.buildinfo",
+     "aliases": [
+      "go.buildinfo"
+     ]
+    },
+    {
+     "name": ".note.go.buildid",
+     "aliases": [
+      "note.go.buildid"
+     ]
+    },
+    {
+     "name": ".itablink",
+     "aliases": [
+      "itablink"
+     ]
+    },
+    {
+     "name": ".typelink",
+     "aliases": [
+      "typelink"
+     ]
+    },
+    {
+     "name": ".noptrdata",
+     "aliases": [
+      "noptrdata"
+     ]
+    },
+    {
+     "name": ".noptrbss",
+     "aliases": [
+      "noptrbss"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/golang",
+     "path": "src/cmd/link/internal/ld/elf.go",
+     "why": "adds section names to the string table"
+    },
+    {
+     "kind": "local",
+     "ref": "src/golang",
+     "path": "src/cmd/link/internal/ld/data.go",
+     "why": "creates the data sections"
+    }
+   ]
+  },
+  {
+   "kind": "Instrumentation, profiling and coverage sections",
+   "why": "These are C-identifier names defined in runtime headers and macros, not in the object-format code or docs where section names are normally listed.",
+   "answers": [
+    {
+     "name": "__llvm_prf_cnts",
+     "aliases": [
+      "llvm_prf_cnts"
+     ]
+    },
+    {
+     "name": "__llvm_prf_data",
+     "aliases": [
+      "llvm_prf_data"
+     ]
+    },
+    {
+     "name": "__llvm_prf_names",
+     "aliases": [
+      "llvm_prf_names"
+     ]
+    },
+    {
+     "name": "__llvm_covmap",
+     "aliases": [
+      "llvm_covmap"
+     ]
+    },
+    {
+     "name": "__sancov_guards",
+     "aliases": [
+      "sancov_guards"
+     ]
+    },
+    {
+     "name": "xray_instr_map",
+     "aliases": []
+    },
+    {
+     "name": "asan_globals",
+     "aliases": []
+    },
+    {
+     "name": "__patchable_function_entries",
+     "aliases": [
+      "patchable_function_entries"
+     ]
+    },
+    {
+     "name": ".note.stapsdt",
+     "aliases": [
+      "note.stapsdt"
+     ]
+    },
+    {
+     "name": ".stapsdt.base",
+     "aliases": [
+      "stapsdt.base"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/llvm",
+     "path": "llvm/include/llvm/ProfileData/InstrProfData.inc",
+     "why": "profile and coverage section names"
+    },
+    {
+     "kind": "local",
+     "ref": "src/llvm",
+     "path": "llvm/lib/Transforms/Instrumentation",
+     "why": "sanitizer section names"
+    },
+    {
+     "kind": "url",
+     "ref": "https://sourceware.org/systemtap/wiki/UserSpaceProbeImplementation",
+     "path": "",
+     "why": "SystemTap probe sections"
+    }
+   ]
+  },
+  {
+   "kind": "GPU and accelerator sections",
+   "why": "CUDA and HIP objects are ELF, but their section names come from vendor tools and documentation outside the harvested trees.",
+   "answers": [
+    {
+     "name": ".nv_fatbin",
+     "aliases": [
+      "nv_fatbin"
+     ]
+    },
+    {
+     "name": ".nvFatBinSegment",
+     "aliases": [
+      "nvFatBinSegment"
+     ]
+    },
+    {
+     "name": ".nv.info",
+     "aliases": [
+      "nv.info"
+     ]
+    },
+    {
+     "name": ".nv.constant0",
+     "aliases": [
+      "nv.constant0"
+     ]
+    },
+    {
+     "name": ".nv.shared",
+     "aliases": [
+      "nv.shared"
+     ]
+    },
+    {
+     "name": ".nv.global",
+     "aliases": [
+      "nv.global"
+     ]
+    },
+    {
+     "name": ".hip_fatbin",
+     "aliases": [
+      "hip_fatbin"
+     ]
+    },
+    {
+     "name": ".hipFatBinSegment",
+     "aliases": [
+      "hipFatBinSegment"
+     ]
+    },
+    {
+     "name": ".AMDGPU.config",
+     "aliases": [
+      "AMDGPU.config"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://docs.nvidia.com/cuda/cuda-binary-utilities/index.html",
+     "path": "",
+     "why": "cuobjdump and nvdisasm output shows .nv.* sections"
+    },
+    {
+     "kind": "local",
+     "ref": "src/llvm",
+     "path": "clang/lib/CodeGen/CGCUDANV.cpp",
+     "why": "CUDA and HIP fat binary section names"
+    }
+   ]
+  },
+  {
+   "kind": "OS identity, packaging and app-bundle metadata sections",
+   "why": "They are defined by other operating systems, distribution specs and AppImage, several of them recent, not by the kernels and compilers harvested.",
+   "answers": [
+    {
+     "name": ".note.package",
+     "aliases": [
+      "note.package"
+     ]
+    },
+    {
+     "name": ".note.dlopen",
+     "aliases": [
+      "note.dlopen"
+     ]
+    },
+    {
+     "name": ".note.android.ident",
+     "aliases": [
+      "note.android.ident"
+     ]
+    },
+    {
+     "name": ".note.netbsd.ident",
+     "aliases": [
+      "note.netbsd.ident"
+     ]
+    },
+    {
+     "name": ".note.openbsd.ident",
+     "aliases": [
+      "note.openbsd.ident"
+     ]
+    },
+    {
+     "name": ".upd_info",
+     "aliases": [
+      "upd_info"
+     ]
+    },
+    {
+     "name": ".sha256_sig",
+     "aliases": [
+      "sha256_sig"
+     ]
+    },
+    {
+     "name": ".sig_key",
+     "aliases": [
+      "sig_key"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://uapi-group.org/specifications/specs/elf_dlopen_metadata/",
+     "path": "",
+     "why": "defines .note.dlopen"
+    },
+    {
+     "kind": "github",
+     "ref": "AppImage/AppImageSpec",
+     "path": "draft.md",
+     "why": "AppImage ELF sections"
+    },
+    {
+     "kind": "github",
+     "ref": "NetBSD/src",
+     "path": "sys/sys/exec_elf.h",
+     "why": "NetBSD note definitions"
+    }
+   ]
+  }
+ ]
+}

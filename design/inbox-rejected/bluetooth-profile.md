@@ -10,3 +10,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-07
 
 - Object Exchange (suggested: race) — OBEX is a protocol, explicitly outside scope; not a profile.
+
+## 2026-12-23
+
+- WAPB (suggested: heisenbug) — WAPB is a WAP bearer concept, not a Bluetooth SIG profile.

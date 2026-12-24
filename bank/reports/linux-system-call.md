@@ -521,3 +521,19 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/linux-system-call.md: 1.
 - Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 19:11 UTC (Sonnet; its 0 unsure to Opus, which answered 0; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (12): kern_features, old_adjtimex, osf_getdirentries, osf_getsysinfo, osf_mount, osf_select, osf_setsysinfo, osf_sigprocmask, osf_statfs, osf_usleep_thread, osf_utsname, riscv_hwprobe.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/linux-system-call.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 21:04 UTC (Sonnet; its 0 unsure to Opus, which answered 0; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (105): atomic_barrier, cachectl, dipc, exec_with_loader, memory_ordering, multiplexer, osf_adjtime, osf_afs_syscall, osf_alt_plock, osf_alt_setsid, osf_alt_sigpending, osf_asynch_daemon, osf_audcntl, osf_audgen, osf_chflags, osf_execve, osf_exportfs, osf_fchflags, osf_fdatasync, osf_fpathconf, osf_fstat, osf_fstatfs, osf_fstatfs64, osf_fuser, osf_getaddressconf, osf_getfh, osf_getfsstat, osf_gethostid, osf_getitimer, osf_getlogin, osf_getmnt, osf_getrusage, osf_gettimeofday, osf_kloadcall, osf_kmodcall, osf_lstat, osf_memcntl, osf_mincore, osf_mremap, osf_msfs_syscall, osf_msleep, osf_mvalid, osf_mwakeup, osf_naccept, osf_nfssvc, osf_ngetpeername, osf_ngetsockname, osf_nrecvfrom, osf_nrecvmsg, osf_nsendmsg, osf_ntp_adjtime, osf_ntp_gettime, osf_old_creat, osf_old_fstat, osf_old_getpgrp, osf_old_killpg, osf_old_lstat, osf_old_open, osf_old_sigaction, osf_old_sigblock, osf_old_sigreturn, osf_old_sigsetmask, osf_old_sigvec, osf_old_stat, osf_old_vadvise, osf_old_vtrace, osf_old_wait, osf_oldquota, osf_pathconf, osf_pid_block, osf_pid_unblock, osf_plock, osf_priocntlset, osf_profil, osf_proplist_syscall, osf_reboot, osf_revoke, osf_sbrk, osf_security, osf_set_program_attributes, osf_set_speculative, osf_sethostid, osf_setitimer, osf_setlogin, osf_settimeofday, osf_signal, osf_sigsendset, osf_sigstack, osf_sigwaitprim, osf_sstk, osf_stat, osf_statfs64, osf_subsys_info, osf_swapctl, osf_swapon, osf_syscall, osf_sysinfo, osf_table, osf_uadmin, osf_uswitch, osf_utc_adjtime, osf_utc_gettime, osf_utimes, osf_wait4, osf_waitid.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/linux-system-call.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

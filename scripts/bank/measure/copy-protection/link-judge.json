@@ -18,5 +18,15 @@
   "title": "Region_lock",
   "verdict": "own",
   "about": "Region lock, region-based content playback restriction"
+ },
+ "Steamworks": {
+  "title": "Steam_(service)",
+  "verdict": "parent",
+  "about": "Steam, Valve's game distribution platform containing Steamworks"
+ },
+ "Games for Windows – Live": {
+  "title": "Games_for_Windows_–_Live",
+  "verdict": "own",
+  "about": "Microsoft's Games for Windows – Live service and DRM"
  }
 }

@@ -606,5 +606,445 @@
  "vga": {
   "score": 2.52,
   "confidence": 0.6
+ },
+ "cdu31a": {
+  "score": 0.43,
+  "confidence": 0.82
+ },
+ "cm206": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "dmasound": {
+  "score": 0.5,
+  "confidence": 0.75
+ },
+ "fd_def_df0": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "gscd": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "gvp11": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "ips": {
+  "score": 1.11,
+  "confidence": 0.44
+ },
+ "isp16": {
+  "score": 0.3,
+  "confidence": 0.85
+ },
+ "kfence.deferrable": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "mcd": {
+  "score": 0.61,
+  "confidence": 0.71
+ },
+ "mcdx": {
+  "score": 0.47,
+  "confidence": 0.8
+ },
+ "md_mod.start_dirty_degraded": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "mpu401": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "no387": {
+  "score": 0.79,
+  "confidence": 0.6
+ },
+ "noapictimer": {
+  "score": 1.17,
+  "confidence": 0.64
+ },
+ "nompx": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "noxsaveopt": {
+  "score": 1.24,
+  "confidence": 0.55
+ },
+ "opl3": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "opl3sa2": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "optcd": {
+  "score": 0.85,
+  "confidence": 0.6
+ },
+ "pas2": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "pstore_blk.blkdev": {
+  "score": 0.12,
+  "confidence": 0.94
+ },
+ "ramoops.ecc": {
+  "score": 0.12,
+  "confidence": 0.95
+ },
+ "ramoops.mem_address": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "ramoops.mem_size": {
+  "score": 0.22,
+  "confidence": 0.89
+ },
+ "prompt_ramdisk": {
+  "score": 0.86,
+  "confidence": 0.59
+ },
+ "zswap.max_pool_percent": {
+  "score": 0.52,
+  "confidence": 0.73
+ },
+ "audit_backlog_limit": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "memhp_default_state": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "nvme_core.default_ps_max_latency_us": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "printk.devkmsg": {
+  "score": 0.77,
+  "confidence": 0.62
+ },
+ "resume_offset": {
+  "score": 1.18,
+  "confidence": 0.68
+ },
+ "skew_tick": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "spec_rstack_overflow": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "53c7xx": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "BusLogic": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "ad1848": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "adlib": {
+  "score": 0.61,
+  "confidence": 0.72
+ },
+ "aha152x": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "aha1542": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "aic79xx": {
+  "score": 0.38,
+  "confidence": 0.8
+ },
+ "amdgpu.cik_support": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "amdgpu.dcdebugmask": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "amdgpu.ppfeaturemask": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ "amdgpu.sg_display": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "amdgpu.si_support": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "ataflop": {
+  "score": 0.42,
+  "confidence": 0.79
+ },
+ "atamouse": {
+  "score": 1.1,
+  "confidence": 0.46
+ },
+ "atascsi": {
+  "score": 0.95,
+  "confidence": 0.54
+ },
+ "aztcd": {
+  "score": 0.5,
+  "confidence": 0.78
+ },
+ "intel_pstate": {
+  "score": 1.73,
+  "confidence": 0.57
+ },
+ "noinitrd": {
+  "score": 1.9,
+  "confidence": 0.5
+ },
+ "raid": {
+  "score": 2.08,
+  "confidence": 0.46
+ },
+ "acpi_osi": {
+  "score": 1.33,
+  "confidence": 0.64
+ },
+ "blkdevparts": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "checkreqprot": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "cma": {
+  "score": 0.82,
+  "confidence": 0.72
+ },
+ "default_hugepagesz": {
+  "score": 0.93,
+  "confidence": 0.7
+ },
+ "initcall_debug": {
+  "score": 0.74,
+  "confidence": 0.65
+ },
+ "log_buf_len": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "loop.max_loop": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "module_blacklist": {
+  "score": 1.78,
+  "confidence": 0.53
+ },
+ "nr_cpus": {
+  "score": 1.87,
+  "confidence": 0.5
+ },
+ "disable_timer_pin_1": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "nohpet": {
+  "score": 1.46,
+  "confidence": 0.26
+ },
+ "nomce": {
+  "score": 1.71,
+  "confidence": 0.48
+ },
+ "zswap.compressor": {
+  "score": 0.61,
+  "confidence": 0.72
+ },
+ "acpi_backlight": {
+  "score": 1.21,
+  "confidence": 0.68
+ },
+ "dm-mod.create": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "i8042.nopnp": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "ima_hash": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "initcall_blacklist": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "irqaffinity": {
+  "score": 1.03,
+  "confidence": 0.68
+ },
+ "md": {
+  "score": 1.43,
+  "confidence": 0.58
+ },
+ "mtdparts": {
+  "score": 0.74,
+  "confidence": 0.7
+ },
+ "no_console_suspend": {
+  "score": 1.11,
+  "confidence": 0.7
+ },
+ "nolapic": {
+  "score": 1.41,
+  "confidence": 0.64
+ },
+ "page_owner": {
+  "score": 0.78,
+  "confidence": 0.61
+ },
+ "ubi.mtd": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "zswap.enabled": {
+  "score": 1.09,
+  "confidence": 0.7
+ },
+ "amdgpu.dc": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "aic7xxx": {
+  "score": 0.5,
+  "confidence": 0.75
+ },
+ "amdgpu.aspm": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "amdgpu.audio": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "amdgpu.dpm": {
+  "score": 0.71,
+  "confidence": 0.73
+ },
+ "amdgpu.gpu_recovery": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ "amdgpu.runpm": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "dm-mod.waitfor": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "gbpages": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "gus": {
+  "score": 0.32,
+  "confidence": 0.87
+ },
+ "kasan.fault": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "kasan.mode": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "kasan.stacktrace": {
+  "score": 0.26,
+  "confidence": 0.87
+ },
+ "kasan.vmalloc": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "load_ramdisk": {
+  "score": 1.39,
+  "confidence": 0.66
+ },
+ "md_mod.start_ro": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "nofxsr": {
+  "score": 0.62,
+  "confidence": 0.71
+ },
+ "nogbpages": {
+  "score": 0.99,
+  "confidence": 0.66
+ },
+ "nordrand": {
+  "score": 1.3,
+  "confidence": 0.62
+ },
+ "nosmep": {
+  "score": 1.18,
+  "confidence": 0.4
+ },
+ "ramoops.record_size": {
+  "score": 0.21,
+  "confidence": 0.92
+ },
+ "sb": {
+  "score": 1.1,
+  "confidence": 0.47
+ },
+ "sbpcd": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "sim710": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "sjcd": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "sonycd535": {
+  "score": 0.19,
+  "confidence": 0.93
+ },
+ "sscape": {
+  "score": 0.29,
+  "confidence": 0.84
+ },
+ "stram_pool": {
+  "score": 0.69,
+  "confidence": 0.67
+ },
+ "switches": {
+  "score": 1.91,
+  "confidence": 0.38
+ },
+ "wd33c93": {
+  "score": 0.39,
+  "confidence": 0.8
  }
 }

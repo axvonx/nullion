@@ -78,5 +78,35 @@
   "title": "APNG",
   "verdict": "own",
   "about": "APNG animated PNG extension format"
+ },
+ "Exif": {
+  "title": "Exif",
+  "verdict": "own",
+  "about": "Exif metadata image file format standard"
+ },
+ "RAF": {
+  "title": "Royal_Air_Force",
+  "verdict": "namesake",
+  "about": "British air force, unrelated to Fuji RAW"
+ },
+ "OpenDocument Graphics (ODG)": {
+  "title": "OpenDocument",
+  "verdict": "parent",
+  "about": "OpenDocument format family, including graphics variant"
+ },
+ "DjVu": {
+  "title": "DjVu",
+  "verdict": "own",
+  "about": "DjVu image and document file format"
+ },
+ "Gerber": {
+  "title": "Gerber_format",
+  "verdict": "own",
+  "about": "Gerber file format for PCB data"
+ },
+ "ERDAS IMAGINE": {
+  "title": "Hexagon_AB",
+  "verdict": "parent",
+  "about": "Company that owns ERDAS IMAGINE software"
  }
 }

@@ -13,5 +13,15 @@
   "title": "pkvm",
   "verdict": "own",
   "about": "Android's protected KVM hypervisor on ARM"
+ },
+ "Cooperative Linux": {
+  "title": "colinux",
+  "verdict": "own",
+  "about": "coLinux, running Linux cooperatively on Windows"
+ },
+ "libkrun": {
+  "title": "libkrun",
+  "verdict": "own",
+  "about": "libkrun, lightweight VM library for containers"
  }
 }

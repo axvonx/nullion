@@ -19,3 +19,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - Mir (suggested: npe) — Display server and compositor library; display servers are out of scope
 - Noctalia | https://noctalia.dev/umbriel (suggested: heisenbug) — Noctalia is a desktop shell shown via URL, not a window manager.
+
+## 2026-12-23
+
+- Penrose (suggested: race) — Penrose is a Rust library for building WMs, not one.

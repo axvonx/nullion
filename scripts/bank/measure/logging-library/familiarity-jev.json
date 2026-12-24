@@ -366,5 +366,265 @@
  "zkits-logger": {
   "score": 0.3,
   "confidence": 0.86
+ },
+ "reckless": {
+  "score": 0.81,
+  "confidence": 0.6
+ },
+ "roarr": {
+  "score": 1.22,
+  "confidence": 0.65
+ },
+ "spdlog-rs": {
+  "score": 1.14,
+  "confidence": 0.74
+ },
+ "alterable_logger": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "call_logger": {
+  "score": 0.46,
+  "confidence": 0.8
+ },
+ "clang_log": {
+  "score": 0.51,
+  "confidence": 0.75
+ },
+ "context-logger": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ "db_logger": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "ftail": {
+  "score": 1.57,
+  "confidence": 0.19
+ },
+ "log-to-defmt": {
+  "score": 0.65,
+  "confidence": 0.67
+ },
+ "Logforth": {
+  "score": 0.48,
+  "confidence": 0.8
+ },
+ "slog-stdlog": {
+  "score": 1.49,
+  "confidence": 0.23
+ },
+ "std-logger": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ "win_dbg_logger": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "micrologger": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "Elixir Logger": {
+  "score": 1.54,
+  "confidence": 0.69
+ },
+ "Abseil Logging": {
+  "score": 1.61,
+  "confidence": 0.64
+ },
+ "Common.Logging": {
+  "score": 1.85,
+  "confidence": 0.54
+ },
+ "JBoss Logging": {
+  "score": 1.62,
+  "confidence": 0.66
+ },
+ "System.Logger": {
+  "score": 1.25,
+  "confidence": 0.66
+ },
+ "morgan": {
+  "score": 3.19,
+  "confidence": 0.33
+ },
+ "ELMAH": {
+  "score": 1.34,
+  "confidence": 0.74
+ },
+ "Logging Application Block": {
+  "score": 1.23,
+  "confidence": 0.7
+ },
+ "npmlog": {
+  "score": 1.85,
+  "confidence": 0.64
+ },
+ "Android Log": {
+  "score": 1.97,
+  "confidence": 0.66
+ },
+ "stderrlog": {
+  "score": 0.81,
+  "confidence": 0.62
+ },
+ "tint": {
+  "score": 1.22,
+  "confidence": 0.41
+ },
+ "Katip": {
+  "score": 0.65,
+  "confidence": 0.67
+ },
+ "Log4s": {
+  "score": 1.46,
+  "confidence": 0.57
+ },
+ "Nim logging": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "Timbre": {
+  "score": 1.44,
+  "confidence": 0.63
+ },
+ "tools.logging": {
+  "score": 1.12,
+  "confidence": 0.78
+ },
+ "KLogger": {
+  "score": 0.86,
+  "confidence": 0.71
+ },
+ "Kermit": {
+  "score": 1.07,
+  "confidence": 0.45
+ },
+ "LibLog": {
+  "score": 0.87,
+  "confidence": 0.57
+ },
+ "Lograge": {
+  "score": 1.5,
+  "confidence": 0.53
+ },
+ "defmt": {
+  "score": 1.55,
+  "confidence": 0.62
+ },
+ "go-logging": {
+  "score": 0.96,
+  "confidence": 0.67
+ },
+ "js-logger": {
+  "score": 0.95,
+  "confidence": 0.71
+ },
+ "log4php": {
+  "score": 1.37,
+  "confidence": 0.76
+ },
+ "simple_logger": {
+  "score": 0.85,
+  "confidence": 0.6
+ },
+ "structured-logger": {
+  "score": 1.15,
+  "confidence": 0.55
+ },
+ "systemd-journal-logger": {
+  "score": 1.24,
+  "confidence": 0.66
+ },
+ "Perf4J": {
+  "score": 0.66,
+  "confidence": 0.74
+ },
+ "OCaml Logs": {
+  "score": 0.82,
+  "confidence": 0.78
+ },
+ "ZLogger": {
+  "score": 0.85,
+  "confidence": 0.72
+ },
+ "apex/log": {
+  "score": 1.05,
+  "confidence": 0.5
+ },
+ "hslogger": {
+  "score": 0.92,
+  "confidence": 0.8
+ },
+ "picologging": {
+  "score": 0.93,
+  "confidence": 0.72
+ },
+ "simplelog": {
+  "score": 1.4,
+  "confidence": 0.62
+ },
+ "Logary": {
+  "score": 0.77,
+  "confidence": 0.78
+ },
+ "MinLog": {
+  "score": 0.97,
+  "confidence": 0.54
+ },
+ "NSLogger": {
+  "score": 1.17,
+  "confidence": 0.8
+ },
+ "Pantheios": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "Willow": {
+  "score": 0.81,
+  "confidence": 0.58
+ },
+ "binlog": {
+  "score": 1.07,
+  "confidence": 0.65
+ },
+ "bole": {
+  "score": 2.32,
+  "confidence": 0.29
+ },
+ "co-log": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "fast-logger": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "fmtlog": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ "log.c": {
+  "score": 1.19,
+  "confidence": 0.36
+ },
+ "log4cats": {
+  "score": 0.9,
+  "confidence": 0.72
+ },
+ "logxi": {
+  "score": 1.27,
+  "confidence": 0.34
+ },
+ "onelog": {
+  "score": 1.58,
+  "confidence": 0.5
+ },
+ "pretty_env_logger": {
+  "score": 1.19,
+  "confidence": 0.76
  }
 }

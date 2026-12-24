@@ -39,3 +39,12 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - NXNAME (suggested: heisenbug) — Meta-type 128 with no zone data; scope excludes such pseudo-types.
 - CLA/cla-completed-template (suggested: heisenbug) — Registry reference fragment (CLA plus template filename), not a typeable type name.
 - EXTERR (suggested: heisenbug) — Registry anchor for Extended DNS Error codes, not an RR type.
+
+## 2026-12-23
+
+- ISO (suggested: heisenbug) — ISO is an organisation, not a DNS RR type.
+- RFC 9108 (suggested: heisenbug) — An RFC citation, not a record type.
+- RFC 9432 (suggested: heisenbug) — An RFC citation, not a record type.
+- RFC 9660 (suggested: heisenbug) — An RFC citation, not a record type.
+- UNECE (suggested: heisenbug) — UNECE is an organisation, not a DNS RR type.
+- WALLET/wallet-completed-template (suggested: heisenbug) — Template reference string, not a typeable name; add WALLET (TYPE 262) separately.

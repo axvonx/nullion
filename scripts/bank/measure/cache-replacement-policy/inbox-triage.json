@@ -1,4 +1,25 @@
 {
+ "AD-LRU": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:33 UTC",
+   "why": "AD-LRU is a published flash buffer replacement policy."
+  }
+ ],
+ "Ada-KV": [
+  {
+   "first_why": "LLM KV-cache eviction method; unclear whether it counts as a cache replacement policy.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:33 UTC",
+   "why": "Ada-KV allocates KV budget across heads; it is not an eviction rule itself"
+  }
+ ],
  "Aging": [
   {
    "outcome": "left: the precision guard flagged it (Generic technique (used in LFU with aging, NFU aging), not a named replacement policy; no source.)",
@@ -6,6 +27,110 @@
    "verdict": "accept",
    "when": "2026-12-22 05:12 UTC",
    "why": "Aging is a real page-replacement algorithm (LRU approximation using counters)."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:33 UTC",
+   "why": "Aging is a classic LRU-approximating page replacement algorithm."
+  }
+ ],
+ "BPLRU": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:33 UTC",
+   "why": "BPLRU is a published flash write-buffer replacement policy."
+  }
+ ],
+ "Bélády's optimal algorithm": [
+  {
+   "of": "Belady's MIN",
+   "outcome": "aliased to Belady's MIN",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:33 UTC",
+   "why": "Another name for Belady's optimal algorithm, which is Belady's MIN."
+  }
+ ],
+ "CART": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:33 UTC",
+   "why": "CART is a published CAR variant with temporal filtering."
+  }
+ ],
+ "CCF-LRU": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:33 UTC",
+   "why": "CCF-LRU is a published flash buffer replacement policy."
+  }
+ ],
+ "CFDC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:33 UTC",
+   "why": "CFDC is a published flash-aware buffer replacement policy."
+  }
+ ],
+ "CFLRU": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:33 UTC",
+   "why": "CFLRU is a published flash-aware page replacement policy."
+  }
+ ],
+ "CLIMB": [
+  {
+   "first_why": "CLIMB is a list-reordering heuristic; its status as a replacement policy is unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:33 UTC",
+   "why": "CLIMB is studied as a cache replacement algorithm alongside LRU and RAND"
+  }
+ ],
+ "DBMIN": [
+  {
+   "first_why": "DBMIN is a database buffer allocation and replacement scheme; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:33 UTC",
+   "why": "Chou and DeWitt's DBMIN is a named database buffer replacement algorithm"
+  }
+ ],
+ "DULO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:33 UTC",
+   "why": "DULO is a published dual-locality page replacement policy."
+  }
+ ],
+ "EAF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:33 UTC",
+   "why": "The Evicted-Address Filter is a published cache insertion and replacement policy."
   }
  ],
  "EVA": [
@@ -17,6 +142,94 @@
    "why": "EVA (Economic Value Added) cache replacement, Beckmann & Sanchez, HPCA 2016."
   }
  ],
+ "Enhanced second chance": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:33 UTC",
+   "why": "Enhanced second chance is a named textbook page replacement algorithm."
+  }
+ ],
+ "FAB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:33 UTC",
+   "why": "FAB is a published flash-aware buffer replacement policy."
+  }
+ ],
+ "FRD": [
+  {
+   "first_why": "The FRD expansion and its identity as a policy are unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:33 UTC",
+   "why": "FRD (MSST 2017) is a named buffer cache replacement algorithm"
+  }
+ ],
+ "Flush When Full": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:33 UTC",
+   "why": "Flush When Full is a named marking-style paging algorithm."
+  }
+ ],
+ "H2O": [
+  {
+   "first_why": "H2O is an LLM KV-cache eviction method; unclear whether it fits the scope.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:33 UTC",
+   "why": "Heavy-Hitter Oracle is a named KV-cache eviction policy from a paper"
+  }
+ ],
+ "HALP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:33 UTC",
+   "why": "HALP is a published learned eviction policy for CDN caches."
+  }
+ ],
+ "In-cache LFU": [
+  {
+   "of": "LFU",
+   "outcome": "aliased to LFU",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:33 UTC",
+   "why": "In-cache LFU is a variant of LFU."
+  }
+ ],
+ "LB-CLOCK": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:33 UTC",
+   "why": "LB-CLOCK is a published flash buffer replacement policy."
+  }
+ ],
+ "LFO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:33 UTC",
+   "why": "LFO (Learning From OPT) is a published CDN caching policy."
+  }
+ ],
  "LNC-R-W3": [
   {
    "outcome": "accepted",
@@ -24,6 +237,42 @@
    "verdict": "accept",
    "when": "2026-12-22 05:12 UTC",
    "why": "LNC-R-W3 is a named web cache replacement policy (Scheuermann et al.)."
+  }
+ ],
+ "LRU-Threshold": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:33 UTC",
+   "why": "LRU-Threshold is a named web cache replacement policy."
+  }
+ ],
+ "LRU-WSR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:33 UTC",
+   "why": "LRU-WSR is a published flash page replacement policy."
+  }
+ ],
+ "LRV": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:33 UTC",
+   "why": "LRV is a named web cache replacement policy."
+  }
+ ],
+ "LUV": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:33 UTC",
+   "why": "LUV is a named web cache replacement policy."
   }
  ],
  "Leeway": [
@@ -35,6 +284,33 @@
    "why": "Leeway is a named LLC replacement policy (Faldu & Grot, PACT 2017)."
   }
  ],
+ "Log2-SIZE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:33 UTC",
+   "why": "Log2-SIZE is a named web proxy replacement policy."
+  }
+ ],
+ "Lowest Latency First": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:33 UTC",
+   "why": "Lowest Latency First is a named web proxy replacement policy."
+  }
+ ],
+ "Marking algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:33 UTC",
+   "why": "Marking algorithms are a named family of paging policies."
+  }
+ ],
  "NFU": [
   {
    "of": "Aging",
@@ -43,6 +319,104 @@
    "verdict": "alias",
    "when": "2026-12-22 05:12 UTC",
    "why": "NFU (Not Frequently Used) is the counter-based precursor; Aging is its variant."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:33 UTC",
+   "why": "Not Frequently Used is a named textbook page replacement algorithm."
+  }
+ ],
+ "PBM": [
+  {
+   "first_why": "PBM may be Predictive Buffer Management; identity and fit are unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:33 UTC",
+   "why": "Predictive Buffer Management (VLDB 2012) is a named buffer replacement policy"
+  }
+ ],
+ "Page Fault Frequency": [
+  {
+   "first_why": "Page Fault Frequency governs frame allocation, not which page is evicted.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:33 UTC",
+   "why": "Page Fault Frequency sets frame allocation, not which page is evicted"
+  }
+ ],
+ "Parrot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:33 UTC",
+   "why": "Parrot is a published learned cache replacement policy."
+  }
+ ],
+ "Perfect LFU": [
+  {
+   "of": "LFU",
+   "outcome": "aliased to LFU",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:33 UTC",
+   "why": "Perfect LFU is a variant of LFU."
+  }
+ ],
+ "Pitkow/Recker": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:33 UTC",
+   "why": "Pitkow/Recker is a named web cache replacement policy."
+  }
+ ],
+ "PyramidKV": [
+  {
+   "first_why": "PyramidKV is an LLM KV-cache compression method; unclear whether it fits the scope.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:33 UTC",
+   "why": "PyramidKV mainly allocates KV budget per layer; it is compression, not replacement"
+  }
+ ],
+ "RLR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:33 UTC",
+   "why": "RLR is a published reinforcement-learned cache replacement policy."
+  }
+ ],
+ "Randomized marking": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:33 UTC",
+   "why": "Randomized marking is a named paging algorithm."
+  }
+ ],
+ "Raven": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:33 UTC",
+   "why": "Raven is a published learned caching policy guided by Belady."
   }
  ],
  "Round-robin": [
@@ -57,6 +431,45 @@
    "why": "Round-robin replacement is a named eviction policy in ARM CPU caches."
   }
  ],
+ "S4LRU": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:33 UTC",
+   "why": "S4LRU is a named segmented LRU variant from Facebook's photo cache."
+  }
+ ],
+ "SARC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:33 UTC",
+   "why": "SARC is IBM's published adaptive replacement cache policy."
+  }
+ ],
+ "SEQ": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:33 UTC",
+   "why": "SEQ is a real page replacement policy (Glass & Cao) that detects sequential faults."
+  }
+ ],
+ "Scissorhands": [
+  {
+   "first_why": "LLM KV-cache eviction method; unclear whether it counts as a cache replacement policy.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:33 UTC",
+   "why": "Scissorhands is a named KV-cache eviction policy from a paper"
+  }
+ ],
  "SizeProbabilistic": [
   {
    "first_why": "libCacheSim lists it, but it looks like an admission/size rule; unclear if a named policy.",
@@ -67,6 +480,75 @@
    "verdict": "reject",
    "when": "2026-12-18 02:57 UTC",
    "why": "libCacheSim admission filter (size-based probabilistic admit), not a named eviction policy"
+  }
+ ],
+ "SnapKV": [
+  {
+   "first_why": "LLM KV-cache compression method; borderline as a replacement policy.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:33 UTC",
+   "why": "SnapKV is a named KV-cache eviction method that chooses which tokens to drop"
+  }
+ ],
+ "TOVA": [
+  {
+   "first_why": "LLM KV-cache eviction method; borderline for scope.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:33 UTC",
+   "why": "TOVA evicts the KV token with the lowest attention, a named policy"
+  }
+ ],
+ "UBM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:33 UTC",
+   "why": "Unified Buffer Management is a named buffer cache replacement scheme (Kim et al. 2000)."
+  }
+ ],
+ "ULC": [
+  {
+   "first_why": "ULC is a multilevel cache scheme, but the expansion given is doubtful.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:33 UTC",
+   "why": "ULC (Jiang and Zhang) is a named multilevel cache replacement protocol"
+  }
+ ],
+ "VMIN": [
+  {
+   "first_why": "VMIN is an offline optimal variable-space policy, like MIN; owner ruling needed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:33 UTC",
+   "why": "VMIN is a named variable-space optimal policy, like Belady's MIN, which is in"
+  }
+ ],
+ "WOW": [
+  {
+   "first_why": "WOW is a write-cache destage algorithm; may not count as eviction.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:33 UTC",
+   "why": "Wise Ordering for Writes is a named write-cache eviction (destage) algorithm"
   }
  ],
  "WSClock": [
@@ -85,6 +567,15 @@
    "verdict": "accept",
    "when": "2026-12-18 02:57 UTC",
    "why": "Working set page-replacement algorithm, listed on Wikipedia as a named replacement policy."
+  }
+ ],
+ "q-LRU": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): TOVA (TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:33 UTC",
+   "why": "q-LRU is a named probabilistic LRU variant in the caching literature."
   }
  ]
 }

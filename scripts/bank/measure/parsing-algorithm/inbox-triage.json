@@ -1,4 +1,13 @@
 {
+ "A* parsing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 23:14 UTC",
+   "why": "A* parsing (Klein & Manning) is a named agenda-based parsing algorithm."
+  }
+ ],
  "Aycock–Horspool algorithm": [
   {
    "outcome": "accepted",
@@ -29,6 +38,70 @@
    "why": "Generic strategy family, not one named algorithm, like shift-reduce"
   }
  ],
+ "Beam search parsing": [
+  {
+   "first_why": "Beam search parsing is a pruning strategy more than a single named algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 23:14 UTC",
+   "why": "Beam search is a pruning strategy applied to parsers, not one parsing algorithm."
+  }
+ ],
+ "Best-first chart parsing": [
+  {
+   "first_why": "Best-first chart parsing is a strategy family; borderline named algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "chart parsing",
+   "outcome": "aliased to chart parser",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 23:14 UTC",
+   "why": "Agenda-ordering variant of chart parsing (Caraballo–Charniak), not a separate algorithm."
+  }
+ ],
+ "Bounded right context parsing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 23:14 UTC",
+   "why": "Bounded right context parsing is a standard bottom-up technique in the literature."
+  }
+ ],
+ "CCG parsing": [
+  {
+   "first_why": "CCG parsing is parsing for a grammar formalism; not clearly one algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 23:14 UTC",
+   "why": "Parsing for a grammar formalism; no single algorithm named."
+  }
+ ],
+ "Chu-Liu/Edmonds algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 23:14 UTC",
+   "why": "Chu-Liu/Edmonds is the named maximum spanning tree algorithm for dependency parsing."
+  }
+ ],
+ "Covington's algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 23:14 UTC",
+   "why": "Covington's algorithm is a named dependency parsing algorithm."
+  }
+ ],
  "Data-oriented parsing": [
   {
    "first_why": "Data-oriented parsing is a named NLP parsing framework; scope fit unclear.",
@@ -49,6 +122,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:46 UTC",
    "why": "Named NLP parsing method (Bod/Scha), builds parse trees from stored fragments"
+  },
+  {
+   "first_why": "Data-oriented parsing is a named NLP parsing framework; scope fit unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 23:14 UTC",
+   "why": "Named NLP parsing method (Bod/Scha), builds parse trees from stored fragments"
   }
  ],
  "DeRemer–Pennello algorithm": [
@@ -64,6 +147,36 @@
    "why": "Efficient LALR(1) lookahead construction; a way to build LALR parsers"
   }
  ],
+ "Deep biaffine parsing": [
+  {
+   "first_why": "Biaffine parser is a neural model, not a classic named algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 23:14 UTC",
+   "why": "Neural scoring model (Dozat–Manning), not a parsing algorithm."
+  }
+ ],
+ "Eisner's algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 23:14 UTC",
+   "why": "Eisner's algorithm is a named dependency parsing algorithm."
+  }
+ ],
+ "Floyd-Evans productions": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 23:14 UTC",
+   "why": "Floyd-Evans production language is a named bottom-up parsing scheme."
+  }
+ ],
  "Floyd–Evans production language": [
   {
    "first_why": "Floyd–Evans production language is a parser specification language, not clearly an algorithm.",
@@ -74,6 +187,18 @@
    "verdict": "reject",
    "when": "2026-12-22 05:46 UTC",
    "why": "A notation for writing parsers, not a parsing algorithm"
+  }
+ ],
+ "GLL combinators": [
+  {
+   "first_why": "GLL combinators is a niche variant combining GLL and combinators.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 23:14 UTC",
+   "why": "Names a parser-combinator library implementing GLL, a tool not an algorithm."
   }
  ],
  "Generalized LR parsing": [
@@ -107,6 +232,15 @@
    "why": "Data structure used inside GLR parsers, not a parsing algorithm itself"
   }
  ],
+ "Inside-outside algorithm": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 23:14 UTC",
+   "why": "Inside-outside is a probabilistic parameter estimation algorithm, not a parser."
+  }
+ ],
  "Irons' algorithm": [
   {
    "outcome": "accepted",
@@ -114,6 +248,27 @@
    "verdict": "accept",
    "when": "2026-12-22 05:46 UTC",
    "why": "Irons' algorithm: early 1961 general parsing algorithm, named after inventor."
+  }
+ ],
+ "K-best parsing": [
+  {
+   "first_why": "K-best parsing (Huang-Chiang) is a named method but about ranking outputs.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 23:14 UTC",
+   "why": "K-best extraction ranks trees from a forest, not a parsing algorithm."
+  }
+ ],
+ "LALR (look-ahead LR)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 23:14 UTC",
+   "why": ""
   }
  ],
  "LALR(k)": [
@@ -134,6 +289,18 @@
    "why": "LC(k) is the standard name for left-corner parsing with k lookahead."
   }
  ],
+ "LCFRS parsing": [
+  {
+   "first_why": "LCFRS parsing is parsing for a formalism; borderline algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 23:14 UTC",
+   "why": "Parsing for a grammar formalism, not one named algorithm."
+  }
+ ],
  "LL-regular parsing": [
   {
    "outcome": "accepted",
@@ -141,6 +308,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:46 UTC",
    "why": "LL-regular parsing is real, standard named strategy, parallel to LR-regular."
+  }
+ ],
+ "Lane tracing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 23:14 UTC",
+   "why": "Lane tracing is a named LALR(1) table construction algorithm by Pager."
   }
  ],
  "Lang's algorithm": [
@@ -164,6 +340,37 @@
    "why": "Leo's algorithm: real Earley improvement for right recursion (Joop Leo, 1991)."
   }
  ],
+ "MCFG parsing": [
+  {
+   "first_why": "MCFG parsing is formalism-specific; borderline algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 23:14 UTC",
+   "why": "Parsing for a grammar formalism, not one named algorithm."
+  }
+ ],
+ "Monadic parsing": [
+  {
+   "of": "Parser combinators",
+   "outcome": "left: alias of 'Parser combinators', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 23:14 UTC",
+   "why": "Monadic parsing is the monadic style of parser combinators."
+  }
+ ],
+ "NQLALR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 23:14 UTC",
+   "why": "NQLALR is a named LALR approximation from DeRemer and Pennello literature."
+  }
+ ],
  "PEG (parsing expression grammar)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
@@ -178,6 +385,62 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:46 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 23:14 UTC",
+   "why": ""
+  }
+ ],
+ "PMCFG parsing": [
+  {
+   "first_why": "PMCFG parsing is formalism-specific; borderline algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 23:14 UTC",
+   "why": "Parsing for a grammar formalism, not one named algorithm."
+  }
+ ],
+ "Parser combinator": [
+  {
+   "of": "Parser combinators",
+   "outcome": "left: alias of 'Parser combinators', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 23:14 UTC",
+   "why": "Singular form of Parser combinators."
+  }
+ ],
+ "Parser combinators": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 23:14 UTC",
+   "why": "Parser combinators is a well-known named parsing technique."
+  }
+ ],
+ "Parsing with zippers": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 23:14 UTC",
+   "why": "Parsing with zippers is a named published parsing algorithm (Darragh and Adams)."
+  }
+ ],
+ "RIGLR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 23:14 UTC",
+   "why": "RIGLR is a named GLR variant by Scott and Johnstone."
   }
  ],
  "RNGLR": [
@@ -187,6 +450,18 @@
    "verdict": "accept",
    "when": "2026-12-22 05:46 UTC",
    "why": "RNGLR: real right-nulled GLR algorithm (Scott & Johnstone)."
+  }
+ ],
+ "Range concatenation grammar parsing": [
+  {
+   "first_why": "RCG parsing is formalism-specific; Boullier's algorithm is borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 23:14 UTC",
+   "why": "Parsing for a grammar formalism, not one named algorithm."
   }
  ],
  "SGLR": [
@@ -206,6 +481,25 @@
    "verdict": "accept",
    "when": "2026-12-22 05:46 UTC",
    "why": "SLL(k) is a real strong LL variant; ANTLR also uses SLL mode."
+  }
+ ],
+ "SLR(k)": [
+  {
+   "of": "SLR(1)",
+   "outcome": "aliased to simple LR parser",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 23:14 UTC",
+   "why": "SLR(k) generalizes SLR(1); same SLR method."
+  }
+ ],
+ "SRNGLR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 23:14 UTC",
+   "why": "SRNGLR is a named GLR variant by Scott and Johnstone."
   }
  ],
  "Sakai's algorithm": [
@@ -258,6 +552,37 @@
    "why": "Scannerless GLR parsing spelled out; variant of GLR."
   }
  ],
+ "Simple LR (SLR)": [
+  {
+   "of": "SLR(1)",
+   "outcome": "aliased to simple LR parser",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 23:14 UTC",
+   "why": "Simple LR is SLR."
+  }
+ ],
+ "Stolcke's algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 23:14 UTC",
+   "why": "Stolcke's probabilistic Earley parser is a named algorithm."
+  }
+ ],
+ "TAG parsing": [
+  {
+   "first_why": "TAG parsing is formalism-specific; Vijay-Shanker and Joshi algorithm is borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 23:14 UTC",
+   "why": "Parsing for a grammar formalism; generic name, not one algorithm."
+  }
+ ],
  "Tomita parser": [
   {
    "of": "GLR",
@@ -266,6 +591,19 @@
    "verdict": "alias",
    "when": "2026-12-18 01:32 UTC",
    "why": "Tomita's algorithm is GLR; the name is of the person, not a distinct algorithm."
+  }
+ ],
+ "Viterbi parsing": [
+  {
+   "first_why": "Viterbi parsing is best-parse search in PCFG chart parsing; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "CYK",
+   "outcome": "aliased to CYK algorithm",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 23:14 UTC",
+   "why": "Viterbi parsing is probabilistic CKY, which takes the max-probability parse."
   }
  ],
  "YAEP": [
@@ -278,6 +616,54 @@
    "verdict": "reject",
    "when": "2026-12-18 01:32 UTC",
    "why": "Earley parser library, a tool rather than a distinct algorithm"
+  }
+ ],
+ "arc-eager parsing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 23:14 UTC",
+   "why": "Nivre's arc-eager is a named transition-based parsing algorithm."
+  }
+ ],
+ "arc-hybrid parsing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 23:14 UTC",
+   "why": "Arc-hybrid is a named transition-based parsing system."
+  }
+ ],
+ "arc-standard parsing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 23:14 UTC",
+   "why": "Arc-standard is a named transition-based parsing system."
+  }
+ ],
+ "coarse-to-fine parsing": [
+  {
+   "first_why": "Coarse-to-fine is a strategy, not clearly one algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 23:14 UTC",
+   "why": "Pruning strategy family, not one named parsing algorithm."
+  }
+ ],
+ "easy-first parsing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 23:14 UTC",
+   "why": "Easy-first parsing (Goldberg and Elhadad) is a named dependency parsing algorithm."
   }
  ],
  "head-corner parsing": [
@@ -300,6 +686,15 @@
    "verdict": "alias",
    "when": "2026-12-22 05:46 UTC",
    "why": "Warth et al.'s left-recursion extension of packrat parsing"
+  }
+ ],
+ "link": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 23:14 UTC",
+   "why": "Scraped link text, not an algorithm."
   }
  ],
  "mixed strategy precedence parsing": [

@@ -1,18 +1,58 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "1T-SRAM": [
+   "1t-sram",
+   1
+  ],
+  "3D NAND": [
+   "3d nand",
+   20
+  ],
   "3D XPoint": [
    "optane",
    195
+  ],
+  "Antifuse": [
+   "antifuse",
+   4
+  ],
+  "Battery-backed RAM": [
+   "battery-backed ram",
+   10
+  ],
+  "CAMM": [
+   "compression attached memory module",
+   2
+  ],
+  "CAMM2": [
+   "camm2",
+   32
+  ],
+  "CBRAM": [
+   "conductive-bridging ram",
+   1
   ],
   "CD-ROM": [
    "cd-rom",
    375
   ],
+  "Charge trap flash": [
+   "charge-trap flash",
+   1
+  ],
   "CompactFlash": [
    "compactflash",
    26
+  ],
+  "Computational RAM": [
+   "computational ram",
+   3
+  ],
+  "Content-addressable memory": [
+   "content-addressable memory",
+   4
   ],
   "DDR": [
    "double data rate",
@@ -26,6 +66,14 @@
    "ddr5",
    982
   ],
+  "DDR6 SDRAM": [
+   "ddr6",
+   57
+  ],
+  "DIMM": [
+   "dimm",
+   219
+  ],
   "DRAM": [
    "dynamic ram",
    11
@@ -38,9 +86,33 @@
    "data flash",
    3
   ],
+  "Dekatron": [
+   "dekatron",
+   4
+  ],
+  "Delay-line memory": [
+   "delay-line memory",
+   21
+  ],
+  "Diode matrix": [
+   "diode matrix",
+   1
+  ],
+  "Diode matrix ROM": [
+   "diode matrix",
+   1
+  ],
+  "Dual-port RAM": [
+   "dual-port ram",
+   1
+  ],
   "ECC memory": [
    "ecc ram",
    243
+  ],
+  "EDO DRAM": [
+   "edo ram",
+   8
   ],
   "EEPROM": [
    "eeprom",
@@ -50,25 +122,105 @@
    "eprom",
    59
   ],
+  "FAMOS": [
+   "famos",
+   1
+  ],
+  "FPM DRAM": [
+   "fast page mode",
+   2
+  ],
   "FRAM": [
    "fram",
    54
+  ],
+  "FeFET memory": [
+   "fefet",
+   3
+  ],
+  "Floating-gate transistor": [
+   "floating gate",
+   16
   ],
   "GDDR": [
    "gddr",
    99
   ],
+  "GDDR3 SDRAM": [
+   "gddr3",
+   3
+  ],
+  "GDDR6X": [
+   "gddr6x",
+   13
+  ],
+  "GDDR7 SDRAM": [
+   "gddr7",
+   84
+  ],
+  "HBM-PIM": [
+   "hbm-pim",
+   1
+  ],
+  "HBM2E": [
+   "hbm2e",
+   20
+  ],
+  "HBM3E": [
+   "hbm3e",
+   42
+  ],
+  "HBM4": [
+   "hbm4",
+   30
+  ],
   "High Bandwidth Memory": [
    "high bandwidth memory",
    78
+  ],
+  "Hybrid Memory Cube": [
+   "hybrid memory cube",
+   2
   ],
   "LPDDR": [
    "lpddr5",
    106
   ],
+  "LPDDR5X": [
+   "lpddr5x",
+   161
+  ],
+  "LRDIMM": [
+   "lrdimm",
+   5
+  ],
+  "MCDRAM": [
+   "mcdram",
+   1
+  ],
+  "MNOS": [
+   "mnos",
+   16
+  ],
   "MRAM": [
    "mram",
    36
+  ],
+  "MRDIMM": [
+   "mrdimm",
+   6
+  ],
+  "Mask ROM": [
+   "mask rom",
+   41
+  ],
+  "Molecular memory": [
+   "molecular memory",
+   2
+  ],
+  "Multi-level cell": [
+   "multi-level cell",
+   2
   ],
   "NAND flash": [
    "nand flash",
@@ -78,6 +230,10 @@
    "nor flash",
    22
   ],
+  "NVDIMM": [
+   "nvdimms",
+   7
+  ],
   "OTP memory": [
    "otp memory",
    5
@@ -86,13 +242,49 @@
    "programmable read-only memory",
    4
   ],
+  "PSRAM": [
+   "psram",
+   85
+  ],
+  "Pipelined burst SRAM": [
+   "pipelined burst cache",
+   2
+  ],
+  "Quad-level cell (QLC)": [
+   "quad-level cell",
+   2
+  ],
   "RAM": [
    "random access memory",
    45
   ],
+  "RDRAM": [
+   "rdram",
+   22
+  ],
+  "RIMM": [
+   "rimm",
+   1
+  ],
+  "Racetrack memory": [
+   "racetrack memory",
+   2
+  ],
   "ReRAM": [
    "rram",
    11
+  ],
+  "Read-mostly memory": [
+   "read-mostly memory",
+   1
+  ],
+  "Redundant array of independent memory": [
+   "redundant array of independent memory",
+   1
+  ],
+  "Registered memory": [
+   "rdimm",
+   48
   ],
   "SD card": [
    "sd card",
@@ -102,13 +294,57 @@
    "sdram",
    70
   ],
+  "SIMM": [
+   "simm",
+   22
+  ],
+  "SO-DIMM": [
+   "sodimm",
+   98
+  ],
+  "SOT-MRAM": [
+   "spin-orbit torque mram",
+   1
+  ],
   "SRAM": [
    "sram",
    497
   ],
+  "STT-RAM": [
+   "stt-mram",
+   1
+  ],
+  "Scratchpad memory": [
+   "scratchpad memory",
+   12
+  ],
+  "Selectron tube": [
+   "selectron",
+   2
+  ],
+  "Storage tube": [
+   "storage tube",
+   9
+  ],
+  "Trace cache": [
+   "trace cache",
+   9
+  ],
+  "Transfluxor": [
+   "transfluxor",
+   3
+  ],
+  "Twistor memory": [
+   "twistor",
+   2
+  ],
   "USB flash drive": [
    "usb stick",
    522
+  ],
+  "UltraRAM": [
+   "ultraram",
+   4
   ],
   "VRAM": [
    "vram",
@@ -134,6 +370,10 @@
    "drum memory",
    15
   ],
+  "eDRAM": [
+   "edram",
+   20
+  ],
   "flash memory": [
    "flash memory",
    244
@@ -150,9 +390,17 @@
    "tape drive",
    137
   ],
+  "memristor": [
+   "memristors",
+   51
+  ],
   "mercury delay line": [
    "mercury delay line",
    7
+  ],
+  "nvSRAM": [
+   "nvsram",
+   1
   ],
   "persistent memory": [
    "persistent memory",

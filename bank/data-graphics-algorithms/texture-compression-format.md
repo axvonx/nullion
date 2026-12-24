@@ -19,6 +19,7 @@ id: texture-compression-format · domain: data-graphics-algorithms · status: ap
 - PVRTC | PowerVR Texture Compression | PVRTC2 | PVRTC 2bpp | PVRTC 4bpp | PVRTC1 (auto)
 - Arm Frame Buffer Compression (AFBC) | ARM Frame Buffer Compression | AFBC (auto)
 - Dreamcast VQ (auto)
+- GST (auto)
 
 ## Race condition
 - Basis Universal | BasisU (auto)
@@ -46,7 +47,7 @@ id: texture-compression-format · domain: data-graphics-algorithms · status: ap
 - BC6H | BPTC float | BC6H SF16 | BC6H UF16 (auto)
 - QTC (auto)
 - UASTC (auto)
-- 3Dc | ATI2 | Block Compression 5 (auto)
+- 3Dc | ATI2 | Block Compression 5 | 3Dc+ (auto)
 - RGTC | Red Green Texture Compression (auto)
 - LATC | Luminance Alpha Texture Compression (auto)
 - Crunch | CRN | Crunch (DXT1) | RGB Crunched DXT1 | Crunch (ETC1) | RGB Crunched ETC | Crunch (DXT5) | RGBA Crunched DXT5 | Crunch (ETC2A) | RGBA Crunched ETC2 (auto)
@@ -58,8 +59,18 @@ id: texture-compression-format · domain: data-graphics-algorithms · status: ap
 - CMPR | Wii CMPR (auto)
 - Morton-ordered block schemes (auto)
 - AFRC (auto)
-- XUASTC (auto)
+- XUASTC | XUASTC LDR (auto)
 - Xbox 360 DXT3A (auto)
+- CTX1 (auto)
+- DXT3A (auto)
+- Narrow Channel Compression (auto)
+- Neural Texture Block Compression (auto)
+- TREC (auto)
+- Tex4x4 (auto)
+- ETC1A4 | 3DS ETC1A4 (auto)
+- BCPack (auto)
+- PVRIC | PowerVR Image Compression (auto)
+- VTC (auto)
 
 ## Bit Flip
 - FXT1
@@ -68,5 +79,9 @@ id: texture-compression-format · domain: data-graphics-algorithms · status: ap
 ## Inbox
 - VQ texture (suggested: race)
 - ETC2 RGB8A1 (punch-through alpha) | RGB + 1-bit Alpha Compressed ETC2 4 bits (suggested: race)
-- ETC1A4 | 3DS ETC1A4 (suggested: race)
-- ASTC HDR 6x6 Intermediate (suggested: heisenbug)
+- BTC (suggested: heisenbug)
+- PowerVR VQ (suggested: race)
+- RGBD (suggested: heisenbug)
+- RXGB (suggested: heisenbug)
+- Texture Set Neural Compression (suggested: heisenbug)
+- VQ (suggested: leak)

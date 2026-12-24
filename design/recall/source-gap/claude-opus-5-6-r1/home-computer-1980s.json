@@ -1,0 +1,633 @@
+{
+ "cid": "home-computer-1980s",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Eastern bloc home computers",
+   "why": "The MAME listings cover only nine Western and Japanese vendor directories, so state-factory and DIY machines from the USSR, GDR, Yugoslavia, Czechoslovakia, Hungary and Poland are absent.",
+   "answers": [
+    {
+     "name": "Galaksija",
+     "aliases": [
+      "Galaksija computer",
+      "Galaxy"
+     ]
+    },
+    {
+     "name": "Elektronika BK-0010",
+     "aliases": [
+      "BK-0010",
+      "Electronika BK",
+      "BK0010"
+     ]
+    },
+    {
+     "name": "Robotron KC 85",
+     "aliases": [
+      "KC 85",
+      "KC85",
+      "KC 85/2"
+     ]
+    },
+    {
+     "name": "Vector-06C",
+     "aliases": [
+      "Vektor-06C",
+      "Vector 06C"
+     ]
+    },
+    {
+     "name": "PMD 85",
+     "aliases": [
+      "Tesla PMD 85",
+      "PMD-85"
+     ]
+    },
+    {
+     "name": "Didaktik Gama",
+     "aliases": [
+      "Didaktik",
+      "Gama"
+     ]
+    },
+    {
+     "name": "Videoton TVC",
+     "aliases": [
+      "TV Computer",
+      "TVC"
+     ]
+    },
+    {
+     "name": "Meritum",
+     "aliases": [
+      "Mera-Elzab Meritum",
+      "Meritum I"
+     ]
+    },
+    {
+     "name": "Orao",
+     "aliases": [
+      "PEL Varaždin Orao",
+      "Orao computer"
+     ]
+    },
+    {
+     "name": "Radio-86RK",
+     "aliases": [
+      "Radio 86RK",
+      "RK-86"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mamedev/mame",
+     "path": "src/mame/ussr",
+     "why": "drivers for Soviet machines"
+    },
+    {
+     "kind": "github",
+     "ref": "mamedev/mame",
+     "path": "src/mame/ddr",
+     "why": "drivers for East German machines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_home_computers_by_video_hardware",
+     "path": "",
+     "why": "broad cross-country list of home computers"
+    }
+   ]
+  },
+  {
+   "kind": "Western European independent makers",
+   "why": "Only Acorn and Sinclair are listed among European vendors, so the many short-lived British and French makers have no directory in the harvest.",
+   "answers": [
+    {
+     "name": "Oric-1",
+     "aliases": [
+      "Oric 1",
+      "Tangerine Oric-1",
+      "Oric"
+     ]
+    },
+    {
+     "name": "Dragon 32",
+     "aliases": [
+      "Dragon Data Dragon 32",
+      "Dragon 32/64"
+     ]
+    },
+    {
+     "name": "Camputers Lynx",
+     "aliases": [
+      "Lynx",
+      "Lynx 48k"
+     ]
+    },
+    {
+     "name": "Jupiter Ace",
+     "aliases": [
+      "Jupiter Cantab Jupiter Ace",
+      "Ace"
+     ]
+    },
+    {
+     "name": "Enterprise 64",
+     "aliases": [
+      "Enterprise",
+      "Elan Enterprise",
+      "Enterprise 128"
+     ]
+    },
+    {
+     "name": "Memotech MTX",
+     "aliases": [
+      "MTX512",
+      "MTX500",
+      "Memotech MTX512"
+     ]
+    },
+    {
+     "name": "Grundy NewBrain",
+     "aliases": [
+      "NewBrain",
+      "New Brain"
+     ]
+    },
+    {
+     "name": "Thomson TO7",
+     "aliases": [
+      "TO7",
+      "Thomson TO7/70"
+     ]
+    },
+    {
+     "name": "Thomson MO5",
+     "aliases": [
+      "MO5"
+     ]
+    },
+    {
+     "name": "Tatung Einstein",
+     "aliases": [
+      "Einstein",
+      "Einstein TC-01"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Home computers",
+     "path": "",
+     "why": "cross-vendor category of home machines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_home_computers_by_video_hardware",
+     "path": "",
+     "why": "names most European micros"
+    },
+    {
+     "kind": "github",
+     "ref": "mamedev/mame",
+     "path": "src/mame/thomson",
+     "why": "Thomson TO and MO drivers"
+    }
+   ]
+  },
+  {
+   "kind": "MSX machines by individual maker",
+   "why": "MSX appears only as a head word, while the actual models were made by many electronics firms whose drivers sit in an unlisted MSX directory.",
+   "answers": [
+    {
+     "name": "Sony HitBit HB-75",
+     "aliases": [
+      "HB-75",
+      "Sony HitBit",
+      "HitBit"
+     ]
+    },
+    {
+     "name": "Toshiba HX-10",
+     "aliases": [
+      "HX-10",
+      "HX10"
+     ]
+    },
+    {
+     "name": "Philips VG-8020",
+     "aliases": [
+      "VG-8020",
+      "VG8020"
+     ]
+    },
+    {
+     "name": "Yamaha CX5M",
+     "aliases": [
+      "CX5M"
+     ]
+    },
+    {
+     "name": "Canon V-20",
+     "aliases": [
+      "V-20",
+      "Canon V20"
+     ]
+    },
+    {
+     "name": "Panasonic FS-A1",
+     "aliases": [
+      "FS-A1",
+      "Panasonic A1"
+     ]
+    },
+    {
+     "name": "Spectravideo SVI-728",
+     "aliases": [
+      "SVI-728",
+      "SV-728"
+     ]
+    },
+    {
+     "name": "Philips NMS 8250",
+     "aliases": [
+      "NMS 8250",
+      "NMS-8250"
+     ]
+    },
+    {
+     "name": "Gradiente Expert",
+     "aliases": [
+      "Expert MSX",
+      "Gradiente Expert XP-800"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mamedev/mame",
+     "path": "src/mame/msx",
+     "why": "MSX1 and MSX2 machine drivers by maker"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:MSX",
+     "path": "",
+     "why": "articles on MSX machines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.msx.org/wiki/Category:MSX_Computers",
+     "path": "",
+     "why": "community catalogue of MSX models"
+    }
+   ]
+  },
+  {
+   "kind": "US home micros from other vendors",
+   "why": "The American listings stop at Commodore, Apple, Atari and IBM, leaving out Tandy, Texas Instruments, Coleco, Mattel and the portable makers.",
+   "answers": [
+    {
+     "name": "TI-99/4A",
+     "aliases": [
+      "Texas Instruments TI-99/4A",
+      "TI-99",
+      "TI 99/4A"
+     ]
+    },
+    {
+     "name": "TRS-80 Color Computer",
+     "aliases": [
+      "CoCo",
+      "Tandy Color Computer",
+      "Tandy CoCo"
+     ]
+    },
+    {
+     "name": "Coleco Adam",
+     "aliases": [
+      "Adam",
+      "ColecoVision Adam"
+     ]
+    },
+    {
+     "name": "Mattel Aquarius",
+     "aliases": [
+      "Aquarius"
+     ]
+    },
+    {
+     "name": "TRS-80 MC-10",
+     "aliases": [
+      "MC-10",
+      "Tandy MC-10"
+     ]
+    },
+    {
+     "name": "Spectravideo SV-318",
+     "aliases": [
+      "SV-318",
+      "SVI-318"
+     ]
+    },
+    {
+     "name": "Franklin Ace 1000",
+     "aliases": [
+      "Franklin Ace",
+      "Ace 1000"
+     ]
+    },
+    {
+     "name": "Osborne 1",
+     "aliases": [
+      "Osborne"
+     ]
+    },
+    {
+     "name": "Kaypro II",
+     "aliases": [
+      "Kaypro",
+      "Kaypro 2"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mamedev/mame",
+     "path": "src/mame/trs",
+     "why": "Tandy and Color Computer family drivers"
+    },
+    {
+     "kind": "github",
+     "ref": "mamedev/mame",
+     "path": "src/mame/ti",
+     "why": "TI-99 family drivers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Home computers",
+     "path": "",
+     "why": "cross-vendor category of home machines"
+    }
+   ]
+  },
+  {
+   "kind": "Japanese machines outside NEC, Sharp and Sega",
+   "why": "Only three Japanese vendor directories are listed, so Fujitsu, Sord, Casio, Tomy, Toshiba, Sanyo and Matsushita machines are missed.",
+   "answers": [
+    {
+     "name": "Fujitsu FM-7",
+     "aliases": [
+      "FM-7",
+      "FM7"
+     ]
+    },
+    {
+     "name": "Fujitsu FM-8",
+     "aliases": [
+      "FM-8",
+      "FM8"
+     ]
+    },
+    {
+     "name": "FM Towns",
+     "aliases": [
+      "Fujitsu FM Towns",
+      "FM-Towns"
+     ]
+    },
+    {
+     "name": "Sord M5",
+     "aliases": [
+      "M5",
+      "CGL M5"
+     ]
+    },
+    {
+     "name": "Tomy Tutor",
+     "aliases": [
+      "Pyuuta",
+      "Pyūta",
+      "Grandstand Tutor"
+     ]
+    },
+    {
+     "name": "Casio PV-2000",
+     "aliases": [
+      "PV-2000"
+     ]
+    },
+    {
+     "name": "Toshiba Pasopia",
+     "aliases": [
+      "Pasopia",
+      "Toshiba T100"
+     ]
+    },
+    {
+     "name": "Panasonic JR-200",
+     "aliases": [
+      "JR-200",
+      "National JR-200",
+      "JR-200U"
+     ]
+    },
+    {
+     "name": "Sanyo PHC-25",
+     "aliases": [
+      "PHC-25"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mamedev/mame",
+     "path": "src/mame/fujitsu",
+     "why": "FM-7 and FM Towns drivers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_home_computers_by_video_hardware",
+     "path": "",
+     "why": "includes many Japanese home machines"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Home computers",
+     "path": "",
+     "why": "cross-vendor category of home machines"
+    }
+   ]
+  },
+  {
+   "kind": "Amstrad and home PC compatibles",
+   "why": "Amstrad is only a head word with no directory listed, and the IBM directory holds IBM's own machines rather than the compatibles sold for home use.",
+   "answers": [
+    {
+     "name": "Amstrad CPC 464",
+     "aliases": [
+      "CPC 464",
+      "CPC464",
+      "Schneider CPC 464"
+     ]
+    },
+    {
+     "name": "Amstrad CPC 6128",
+     "aliases": [
+      "CPC 6128",
+      "CPC6128"
+     ]
+    },
+    {
+     "name": "Amstrad PCW 8256",
+     "aliases": [
+      "PCW 8256",
+      "Amstrad PCW",
+      "Joyce"
+     ]
+    },
+    {
+     "name": "Amstrad PC1512",
+     "aliases": [
+      "PC1512",
+      "PC-1512"
+     ]
+    },
+    {
+     "name": "Amstrad PC1640",
+     "aliases": [
+      "PC1640",
+      "PC-1640"
+     ]
+    },
+    {
+     "name": "Tandy 1000",
+     "aliases": [
+      "Tandy 1000 SX",
+      "Tandy 1000 EX"
+     ]
+    },
+    {
+     "name": "Schneider Euro PC",
+     "aliases": [
+      "Euro PC",
+      "EuroPC"
+     ]
+    },
+    {
+     "name": "Olivetti Prodest PC1",
+     "aliases": [
+      "Olivetti PC1",
+      "Prodest PC1"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mamedev/mame",
+     "path": "src/mame/amstrad",
+     "why": "CPC, PCW and Amstrad PC drivers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Amstrad",
+     "path": "",
+     "why": "Amstrad machine articles"
+    }
+   ]
+  },
+  {
+   "kind": "Australian, Hong Kong, Korean and Brazilian machines",
+   "why": "No listed vendor is based in these markets, so locally made micros and licensed or cloned designs never appear.",
+   "answers": [
+    {
+     "name": "MicroBee",
+     "aliases": [
+      "Micro Bee",
+      "Applied Technology MicroBee"
+     ]
+    },
+    {
+     "name": "VTech Laser 200",
+     "aliases": [
+      "Laser 200",
+      "VZ200",
+      "VZ 200",
+      "Dick Smith VZ200"
+     ]
+    },
+    {
+     "name": "VTech Laser 310",
+     "aliases": [
+      "Laser 310",
+      "VZ300",
+      "VZ 300"
+     ]
+    },
+    {
+     "name": "Laser 128",
+     "aliases": [
+      "VTech Laser 128"
+     ]
+    },
+    {
+     "name": "Samsung SPC-1000",
+     "aliases": [
+      "SPC-1000",
+      "SPC1000"
+     ]
+    },
+    {
+     "name": "TK85",
+     "aliases": [
+      "Microdigital TK85",
+      "TK-85"
+     ]
+    },
+    {
+     "name": "TK90X",
+     "aliases": [
+      "Microdigital TK90X",
+      "TK-90X"
+     ]
+    },
+    {
+     "name": "Prológica CP 400",
+     "aliases": [
+      "CP 400",
+      "CP-400",
+      "Prologica CP400"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mamedev/mame",
+     "path": "src/mame/vtech",
+     "why": "VTech Laser and VZ drivers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_ZX_Spectrum_clones",
+     "path": "",
+     "why": "lists Brazilian and other Spectrum clones"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_home_computers_by_video_hardware",
+     "path": "",
+     "why": "covers machines from smaller markets"
+    }
+   ]
+  }
+ ]
+}

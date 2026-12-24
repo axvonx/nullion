@@ -1,0 +1,505 @@
+{
+ "cid": "non-cryptographic-hash-function",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Parameterised CRC variants and named standard CRCs",
+   "why": "The Wikipedia category and list name CRC as one family or a few headline widths, and smhasher benchmarks only one or two CRCs, so the many standardised named CRC parameter sets are never enumerated.",
+   "answers": [
+    {
+     "name": "CRC-32C",
+     "aliases": [
+      "CRC32C",
+      "Castagnoli CRC",
+      "CRC-32/ISCSI"
+     ]
+    },
+    {
+     "name": "CRC-16/CCITT",
+     "aliases": [
+      "CRC-CCITT",
+      "CRC-16/KERMIT",
+      "crc_itu_t"
+     ]
+    },
+    {
+     "name": "CRC-16/XMODEM",
+     "aliases": [
+      "XMODEM CRC"
+     ]
+    },
+    {
+     "name": "CRC-16/ARC",
+     "aliases": [
+      "CRC-16/IBM",
+      "CRC-16/ANSI"
+     ]
+    },
+    {
+     "name": "CRC-64/ECMA-182",
+     "aliases": [
+      "CRC-64/XZ",
+      "CRC64 ECMA"
+     ]
+    },
+    {
+     "name": "CRC-64/ISO",
+     "aliases": [
+      "CRC-64/GO-ISO"
+     ]
+    },
+    {
+     "name": "CRC-T10DIF",
+     "aliases": [
+      "CRC-16/T10-DIF"
+     ]
+    },
+    {
+     "name": "CRC-24/OpenPGP",
+     "aliases": [
+      "CRC-24",
+      "CRC-24/OPENPGP"
+     ]
+    },
+    {
+     "name": "CRC-32/MPEG-2",
+     "aliases": [
+      "CRC-32 MPEG-2"
+     ]
+    },
+    {
+     "name": "CRC-15/CAN",
+     "aliases": [
+      "CAN CRC"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://reveng.sourceforge.io/crc-catalogue/all.htm",
+     "path": "",
+     "why": "Catalogue of every named CRC parameter set"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src/lib",
+     "path": "",
+     "why": "Kernel crc7/crc8/crc16/crc-itu-t/crc-t10dif/crc32c/crc64 implementations"
+    }
+   ]
+  },
+  {
+   "kind": "Kernel and filesystem directory-name hashes",
+   "why": "These hashes live inside kernel and filesystem source code and rarely have their own Wikipedia article, so neither the category nor smhasher lists them.",
+   "answers": [
+    {
+     "name": "jhash",
+     "aliases": [
+      "jhash2",
+      "Linux jhash"
+     ]
+    },
+    {
+     "name": "full_name_hash",
+     "aliases": [
+      "Linux name hash"
+     ]
+    },
+    {
+     "name": "hash_32",
+     "aliases": [
+      "hash_long",
+      "golden ratio hash",
+      "GOLDEN_RATIO_32"
+     ]
+    },
+    {
+     "name": "r5 hash",
+     "aliases": [
+      "r5",
+      "ReiserFS r5"
+     ]
+    },
+    {
+     "name": "Rupasov hash",
+     "aliases": [
+      "rupasov",
+      "yura_hash"
+     ]
+    },
+    {
+     "name": "TEA hash",
+     "aliases": [
+      "keyed_hash",
+      "ReiserFS tea hash",
+      "ext3 tea hash"
+     ]
+    },
+    {
+     "name": "dx_hack_hash",
+     "aliases": [
+      "ext4 legacy hash",
+      "ext3 legacy hash"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src/fs/reiserfs/hashes.c",
+     "path": "",
+     "why": "r5, rupasov, tea hashes"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src/fs/ext4/hash.c",
+     "path": "",
+     "why": "dx_hack_hash, tea dir hashes"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src/include/linux/hash.h",
+     "path": "",
+     "why": "hash_32/hash_long golden ratio hash"
+    }
+   ]
+  },
+  {
+   "kind": "Language runtime and library hashers with own names",
+   "why": "Hashers built into compilers, runtimes and crate ecosystems are documented in code and READMEs, not in encyclopedia articles, so the category misses them.",
+   "answers": [
+    {
+     "name": "FxHash",
+     "aliases": [
+      "FxHasher",
+      "rustc-hash",
+      "Firefox hash"
+     ]
+    },
+    {
+     "name": "aHash",
+     "aliases": [
+      "AHash",
+      "ahash"
+     ]
+    },
+    {
+     "name": "foldhash",
+     "aliases": [
+      "FoldHash"
+     ]
+    },
+    {
+     "name": "SeaHash",
+     "aliases": [
+      "seahash"
+     ]
+    },
+    {
+     "name": "aeshash",
+     "aliases": [
+      "Go aeshash",
+      "memhash"
+     ]
+    },
+    {
+     "name": "LowLevelHash",
+     "aliases": [
+      "absl LowLevelHash"
+     ]
+    },
+    {
+     "name": "SpookyHash V2",
+     "aliases": [
+      "SpookyHashV2",
+      "SpookyHash"
+     ]
+    },
+    {
+     "name": "lookup3",
+     "aliases": [
+      "Jenkins lookup3",
+      "hashlittle",
+      "hash_any"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/golang/src/runtime",
+     "path": "",
+     "why": "aeshash/memhash in hash64.go and alg.go"
+    },
+    {
+     "kind": "local",
+     "ref": "src/abseil/absl/hash/internal",
+     "path": "",
+     "why": "LowLevelHash and CityHash use"
+    },
+    {
+     "kind": "local",
+     "ref": "src/folly/folly/hash",
+     "path": "",
+     "why": "SpookyHashV2 and Jenkins hashes"
+    }
+   ]
+  },
+  {
+   "kind": "Post-2022 fast general-purpose hashes",
+   "why": "Recent designs post-date the Wikipedia list and many are newer than smhasher's last update, so neither source has them.",
+   "answers": [
+    {
+     "name": "rapidhash",
+     "aliases": [
+      "rapid hash"
+     ]
+    },
+    {
+     "name": "GxHash",
+     "aliases": [
+      "gxhash"
+     ]
+    },
+    {
+     "name": "komihash",
+     "aliases": []
+    },
+    {
+     "name": "MuseAir",
+     "aliases": [
+      "museair"
+     ]
+    },
+    {
+     "name": "ChibiHash",
+     "aliases": [
+      "chibihash64"
+     ]
+    },
+    {
+     "name": "PolymurHash",
+     "aliases": [
+      "polymur-hash",
+      "polymur"
+     ]
+    },
+    {
+     "name": "XXH3",
+     "aliases": [
+      "XXH3_64bits",
+      "XXH128"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://gitlab.com/fwojcik/smhasher3/-/tree/main/hashes",
+     "path": "",
+     "why": "SMHasher3 per-hash source files for newer hashes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/rurban/smhasher/blob/master/README.md",
+     "path": "",
+     "why": "Results table naming recent hashes"
+    }
+   ]
+  },
+  {
+   "kind": "Rolling and content-defined chunking hashes",
+   "why": "Rolling hashes are written up inside backup and dedup tools, not as hash-function articles, so the hash and checksum categories leave most of them out.",
+   "answers": [
+    {
+     "name": "Buzhash",
+     "aliases": [
+      "BuzHash",
+      "cyclic polynomial hash"
+     ]
+    },
+    {
+     "name": "Gear hash",
+     "aliases": [
+      "GearHash",
+      "FastCDC gear"
+     ]
+    },
+    {
+     "name": "rsync rolling checksum",
+     "aliases": [
+      "rsync weak checksum"
+     ]
+    },
+    {
+     "name": "Rollsum",
+     "aliases": [
+      "bup rollsum",
+      "bupsplit"
+     ]
+    },
+    {
+     "name": "Rabin-Karp rolling hash",
+     "aliases": [
+      "Rabin-Karp hash",
+      "polynomial rolling hash"
+     ]
+    },
+    {
+     "name": "Rabin fingerprint",
+     "aliases": [
+      "Rabin fingerprinting"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Rolling_hash",
+     "path": "",
+     "why": "Enumerates rolling hash variants"
+    },
+    {
+     "kind": "github",
+     "ref": "borgbackup/borg",
+     "path": "src/borg/chunkers",
+     "why": "Buzhash chunker"
+    }
+   ]
+  },
+  {
+   "kind": "Storage and archive integrity checksums",
+   "why": "Filesystems and archive formats name their own checksums in specs and source code, outside the checksum category articles.",
+   "answers": [
+    {
+     "name": "Fletcher-4",
+     "aliases": [
+      "fletcher4",
+      "ZFS fletcher4"
+     ]
+    },
+    {
+     "name": "Fletcher-32",
+     "aliases": [
+      "fletcher32"
+     ]
+    },
+    {
+     "name": "Internet checksum",
+     "aliases": [
+      "RFC 1071 checksum",
+      "IP checksum",
+      "ones' complement checksum"
+     ]
+    },
+    {
+     "name": "BSD checksum",
+     "aliases": [
+      "sum -r",
+      "BSD sum"
+     ]
+    },
+    {
+     "name": "SYSV checksum",
+     "aliases": [
+      "sum -s",
+      "System V checksum"
+     ]
+    },
+    {
+     "name": "cksum",
+     "aliases": [
+      "POSIX cksum",
+      "POSIX CRC"
+     ]
+    },
+    {
+     "name": "Longitudinal redundancy check",
+     "aliases": [
+      "LRC",
+      "XOR checksum"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/freebsd/sys/contrib/openzfs/module/zcommon",
+     "path": "",
+     "why": "zfs_fletcher.c fletcher2/fletcher4"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/posix-utilities.txt",
+     "path": "",
+     "why": "cksum utility"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Checksum algorithms",
+     "path": "",
+     "why": "BSD/SYSV/Internet checksum articles"
+    }
+   ]
+  },
+  {
+   "kind": "Locality-sensitive and fuzzy hashes",
+   "why": "Similarity and fuzzy hashes sit in forensic and information-retrieval literature, not in the hash-function list or smhasher.",
+   "answers": [
+    {
+     "name": "SimHash",
+     "aliases": [
+      "Charikar simhash"
+     ]
+    },
+    {
+     "name": "MinHash",
+     "aliases": [
+      "min-wise hashing"
+     ]
+    },
+    {
+     "name": "TLSH",
+     "aliases": [
+      "Trend Micro Locality Sensitive Hash"
+     ]
+    },
+    {
+     "name": "ssdeep",
+     "aliases": [
+      "CTPH",
+      "context triggered piecewise hashing"
+     ]
+    },
+    {
+     "name": "Nilsimsa",
+     "aliases": [
+      "Nilsimsa hash"
+     ]
+    },
+    {
+     "name": "sdhash",
+     "aliases": [
+      "similarity digest hash"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Locality-sensitive_hashing",
+     "path": "",
+     "why": "Names LSH schemes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Fuzzy_hashing",
+     "path": "",
+     "why": "Lists ssdeep, TLSH, sdhash, Nilsimsa"
+    }
+   ]
+  }
+ ]
+}

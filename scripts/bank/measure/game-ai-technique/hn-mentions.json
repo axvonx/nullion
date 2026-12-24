@@ -1,10 +1,22 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "A Behavior Language": [
+   "a behavior language",
+   1
+  ],
+  "ACT-R": [
+   "act-r",
+   11
+  ],
   "AI Director": [
    "ai director",
    23
+  ],
+  "Actor-critic algorithm": [
+   "actor-critic",
+   18
   ],
   "AlphaZero": [
    "alphazero",
@@ -14,9 +26,25 @@
    "alphazero",
    230
   ],
+  "Belief-Desire-Intention": [
+   "belief-desire-intention",
+   1
+  ],
   "CMA-ES": [
    "cma-es",
    12
+  ],
+  "Context steering": [
+   "context steering",
+   2
+  ],
+  "Cooperative A*": [
+   "cooperative a*",
+   5
+  ],
+  "Deep CFR": [
+   "deep cfr",
+   1
   ],
   "Deep Deterministic Policy Gradient": [
    "ddpg",
@@ -34,9 +62,29 @@
    "gaddag",
    2
   ],
+  "General game playing": [
+   "general game playing",
+   1
+  ],
+  "Go-Explore": [
+   "go-explore",
+   28
+  ],
   "HTN planning": [
    "hierarchical task network",
    1
+  ],
+  "Hierarchical finite-state machine": [
+   "hfsm",
+   1
+  ],
+  "HyperNEAT": [
+   "hyperneat",
+   5
+  ],
+  "Iterative deepening": [
+   "iterative deepening",
+   10
   ],
   "Monte Carlo counterfactual regret minimisation": [
    "mccfr",
@@ -50,6 +98,10 @@
    "muzero",
    31
   ],
+  "NEAT": [
+   "neuroevolution of augmenting topologies",
+   2
+  ],
   "NNUE": [
    "nnue",
    42
@@ -58,13 +110,37 @@
    "nash equilibrium solver",
    1
   ],
+  "ORCA (RVO)": [
+   "optimal reciprocal collision avoidance",
+   1
+  ],
+  "OpenAI Gym": [
+   "openai gym",
+   20
+  ],
   "OpenAI Gym-style environments": [
    "openai gym",
    20
   ],
+  "Opponent modeling": [
+   "opponent modeling",
+   3
+  ],
+  "Paranoid algorithm": [
+   "paranoid algorithm",
+   1
+  ],
   "PettingZoo": [
    "pettingzoo",
    3
+  ],
+  "Procedural Reasoning System": [
+   "procedural reasoning system",
+   1
+  ],
+  "Progressive bias": [
+   "progressive bias",
+   15
   ],
   "Proximal Policy Optimization": [
    "proximal policy optimization",
@@ -82,13 +158,33 @@
    "recastnavigation",
    1
   ],
+  "Regret matching": [
+   "regret matching",
+   2
+  ],
   "Rete": [
    "rete algorithm",
    7
   ],
+  "Rubber banding": [
+   "rubber-banding",
+   13
+  ],
+  "Subgoal Graphs for Fast Optimal Pathfinding": [
+   "subgoal graphs",
+   1
+  ],
   "Unity ML-Agents": [
    "ml-agents",
    15
+  ],
+  "Video PreTraining": [
+   "video pretraining",
+   3
+  ],
+  "Windowed hierarchical cooperative A*": [
+   "whca*",
+   3
   ],
   "Zobrist hashing": [
    "zobrist hashing",
@@ -192,6 +288,10 @@
   ],
   "null-move heuristic": [
    "null-move pruning",
+   2
+  ],
+  "occupancy map": [
+   "occupancy grid",
    2
   ],
   "principal variation search": [

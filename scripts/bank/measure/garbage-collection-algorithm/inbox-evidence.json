@@ -7,6 +7,22 @@
    "when": "2026-12-21"
   }
  ],
+ "ART Concurrent Copying": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Android concurrent copying, CC collector",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Age-oriented collection": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called age-oriented concurrent GC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Appel-Ellis-Li real-time concurrent collection": [
   {
    "source": "https://iecc.com/gclist/GC-algorithms.html",
@@ -45,6 +61,12 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called OpenJ9 balanced GC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Bartlett's mostly-copying collection": [
@@ -71,6 +93,22 @@
    "when": "2026-12-07"
   }
  ],
+ "Brooks's collector": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Brooks collector, Brooks incremental copying",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CPython cycle collector": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called CPython gc, generational cycle detector, refcount plus cycle collector",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "CPython reference counting with cycle collector": [
   {
    "source": "model memory",
@@ -87,6 +125,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Concurrent Mark Sweep": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called incremental CMS, incremental concurrent mark-sweep",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Concurrent Mark Sweep (CMS) collector": [
   {
    "source": "https://en.wikipedia.org/wiki/Concurrent_mark_sweep_collector",
@@ -101,6 +147,12 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Dijkstra's algorithm for GC, on-the-fly garbage collection",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Doligez-Leroy-Gonthier": [
@@ -117,6 +169,14 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "GHC nonmoving collector": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GHC non-moving GC, nonmoving GC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Garbage-First (G1) collector": [
@@ -143,6 +203,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Generational Immix": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Gen Immix, GenImmix",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Go's concurrent tri-color collector": [
   {
    "source": "model memory",
@@ -159,12 +227,66 @@
    "when": "2026-12-06"
   }
  ],
+ "Haddon-Waite": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Haddon-Waite compaction, break table compaction, table-based compaction",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hughes's algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Hughes timestamp GC, Hughes's distributed garbage collection, timestamp-based distributed GC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Indirect reference counting": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called IRC, Piquer's algorithm, Piquer's indirect reference counting",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Java RMI distributed garbage collection": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Java DGC, RMI DGC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Jonkers compaction": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Jonkers algorithm, Jonkers threaded compaction, Jonkers's algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ladin-Liskov collector": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Ladin and Liskov",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Lazy reference counting": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Weizenbaum's lazy reference counting",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Lazy sweeping": [
@@ -175,6 +297,38 @@
    "when": "2026-12-21"
   }
  ],
+ "Lease-based garbage collection": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called RMI distributed garbage collection, lease-based distributed GC, leasing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Lermen-Maurer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Lermen-Maurer reference counting",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Lua incremental collector": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Lua incremental mark-sweep",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MC²": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MC2, Memory-Constrained Copying",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Mark-compact algorithm": [
   {
    "source": "https://en.wikipedia.org/wiki/Mark%E2%80%93compact_algorithm",
@@ -183,12 +337,40 @@
    "when": "2026-12-07"
   }
  ],
+ "Minsky's copying collector": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Minsky's algorithm, Minsky's garbage collector",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Morris's sliding compaction": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Morris compaction, threaded compaction",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Mostly parallel collection": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "url:https://www.memorymanagement.org/bib.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Boehm-Demers-Shenker, mostly-concurrent collection",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Mostly-copying collection": [
@@ -223,12 +405,110 @@
    "when": "2026-12-21"
   }
  ],
+ "Pauseless": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Azul Pauseless GC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Perceus": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Koka reference counting, Perceus reference counting",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "RGenGC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Ruby generational GC, Ruby restricted generational GC, restricted generational GC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Recycler": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Reference listing": [
+  {
+   "source": "url:https://www.memorymanagement.org/bib.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Birrell's reference listing, distributed reference listing, network objects GC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "RincGC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Ruby incremental GC, restricted incremental GC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Riptide": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Riptide GC, WebKit Riptide",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SGen": [
+  {
+   "source": "url:https://www.mono-project.com/docs/advanced/garbage-collector/sgen/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Mono SGen, Simple Generational GC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Scavenger": [
+  {
+   "source": "github:v8/v8 src/heap",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called V8 scavenger, parallel scavenge V8",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Schism": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Schism collector",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Staccato": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Staccato collector",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Steele's collector": [
@@ -255,6 +535,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Stopless": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called STOPLESS, STOPLESS collector",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Tracing garbage collection": [
   {
    "source": "model memory",
@@ -277,6 +565,14 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "deferred reference counting": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Deutsch-Bobrow deferred reference counting",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "generational reference counting": [
@@ -309,6 +605,46 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "optavgpause": [
+  {
+   "source": "github:eclipse-openj9/openj9-docs docs/gc.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://eclipse.dev/openj9/docs/gc/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called OpenJ9 optavgpause, optimize for pause time",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "optthruput": [
+  {
+   "source": "github:eclipse-openj9/openj9-docs docs/gc.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://eclipse.dev/openj9/docs/gc/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called OpenJ9 optthruput, optimize for throughput",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "Ableton Live": [
@@ -14,6 +14,10 @@
    "adobe audition",
    6
   ],
+  "Adobe Soundbooth": [
+   "soundbooth",
+   6
+  ],
   "Animoog": [
    "animoog",
    2
@@ -21,6 +25,14 @@
   "Ardour": [
    "ardour",
    94
+  ],
+  "Arkos Tracker": [
+   "arkos tracker",
+   1
+  ],
+  "Arturia Minimoog V": [
+   "minimoog v",
+   1
   ],
   "AudioMulch": [
    "audiomulch",
@@ -38,6 +50,10 @@
    "bandlab",
    9
   ],
+  "BeepBox": [
+   "beepbox",
+   3
+  ],
   "BespokeSynth": [
    "bespokesynth",
    8
@@ -45,6 +61,18 @@
   "Bitwig Studio": [
    "bitwig",
    156
+  ],
+  "C-Lab Creator": [
+   "c-lab creator",
+   1
+  ],
+  "Canorus": [
+   "canorus",
+   1
+  ],
+  "Chrome Music Lab": [
+   "chrome music lab",
+   2
   ],
   "Common Lisp Music": [
    "common lisp music",
@@ -62,21 +90,53 @@
    "cubase",
    66
   ],
+  "Cubasis": [
+   "cubasis",
+   2
+  ],
+  "DefleMask": [
+   "deflemask",
+   1
+  ],
   "Digital Performer": [
    "digital performer",
    2
+  ],
+  "Diva": [
+   "u-he diva",
+   1
   ],
   "Dorico": [
    "dorico",
    8
   ],
+  "Drambo": [
+   "drambo",
+   4
+  ],
+  "EZdrummer": [
+   "ezdrummer",
+   1
+  ],
   "Ecasound": [
    "ecasound",
    2
   ],
+  "Electroplankton": [
+   "electroplankton",
+   4
+  ],
+  "Endlesss": [
+   "endlesss",
+   3
+  ],
   "Euterpea": [
    "euterpea",
    1
+  ],
+  "Experiments in Musical Intelligence": [
+   "experiments in musical intelligence",
+   3
   ],
   "FL Studio": [
    "fl studio",
@@ -86,17 +146,41 @@
    "fairlight cmi",
    6
   ],
+  "FamiStudio": [
+   "famistudio",
+   1
+  ],
+  "FamiTracker": [
+   "famitracker",
+   4
+  ],
   "FastTracker 2": [
    "fasttracker",
    28
+  ],
+  "Final Scratch": [
+   "final scratch",
+   1
   ],
   "FluidSynth": [
    "fluidsynth",
    12
   ],
+  "FoxDot": [
+   "foxdot",
+   4
+  ],
   "GarageBand": [
    "garageband",
    117
+  ],
+  "Gig Performer": [
+   "gig performer",
+   2
+  ],
+  "Glicol": [
+   "glicol",
+   23
   ],
   "GrandOrgue": [
    "grandorgue",
@@ -114,6 +198,10 @@
    "hauptwerk",
    4
   ],
+  "Hookpad": [
+   "hookpad",
+   2
+  ],
   "Impulse Tracker": [
    "impulse tracker",
    20
@@ -122,13 +210,29 @@
    "jeskola buzz",
    4
   ],
+  "Koala Sampler": [
+   "koala sampler",
+   4
+  ],
   "Kontakt": [
    "kontakt",
    25
   ],
+  "Korg Collection": [
+   "korg legacy collection",
+   1
+  ],
+  "Korg Gadget": [
+   "korg gadget",
+   5
+  ],
   "LMMS": [
    "lmms",
    82
+  ],
+  "LSDj": [
+   "lsdj",
+   5
   ],
   "LilyPond": [
    "lilypond",
@@ -138,13 +242,29 @@
    "linuxsampler",
    1
   ],
+  "Logic Express": [
+   "logic express",
+   1
+  ],
   "Logic Pro": [
    "logic pro",
    128
   ],
+  "Loopy Pro": [
+   "loopy pro",
+   6
+  ],
+  "MAGIX Samplitude": [
+   "samplitude",
+   3
+  ],
   "MUSIC-N": [
    "music-n",
    4
+  ],
+  "MainStage": [
+   "mainstage",
+   28
   ],
   "Massive": [
    "native instruments massive",
@@ -153,6 +273,10 @@
   "Max": [
    "max/msp",
    38
+  ],
+  "MetaSynth": [
+   "metasynth",
+   3
   ],
   "MilkyTracker": [
    "milkytracker",
@@ -174,6 +298,14 @@
    "music macro language",
    2
   ],
+  "NanoStudio": [
+   "nanostudio",
+   1
+  ],
+  "Nanoloop": [
+   "nanoloop",
+   2
+  ],
   "Ninjam": [
    "ninjam",
    5
@@ -190,9 +322,17 @@
    "nuendo",
    4
   ],
+  "Ocenaudio": [
+   "ocenaudio",
+   7
+  ],
   "OctaMED": [
    "octamed",
    7
+  ],
+  "Omnisphere": [
+   "omnisphere",
+   3
   ],
   "OpenMPT": [
    "openmpt",
@@ -201,6 +341,14 @@
   "OpenMusic": [
    "openmusic",
    2
+  ],
+  "Opusmodus": [
+   "opusmodus",
+   2
+  ],
+  "Phase Plant": [
+   "phase plant",
+   1
   ],
   "Pianoteq": [
    "pianoteq",
@@ -246,6 +394,10 @@
    "renoise",
    58
   ],
+  "RipX DAW": [
+   "ripx daw",
+   1
+  ],
   "Rosegarden": [
    "rosegarden",
    1
@@ -262,25 +414,61 @@
    "scorecloud",
    2
   ],
+  "ScoreCloud Express": [
+   "scorecloud",
+   2
+  ],
+  "ScoreCloud Studio": [
+   "scorecloud",
+   2
+  ],
   "Scream Tracker": [
    "scream tracker",
    10
+  ],
+  "Serato DJ": [
+   "serato",
+   21
+  ],
+  "Serato Scratch Live": [
+   "serato scratch live",
+   1
+  ],
+  "SimTunes": [
+   "simtunes",
+   1
   ],
   "Sonic Pi": [
    "sonic pi",
    68
   ],
+  "Sound Designer II": [
+   "sound designer ii",
+   1
+  ],
   "Sound Forge": [
    "soundforge",
    6
+  ],
+  "Soundation": [
+   "soundation",
+   1
   ],
   "Soundtrap": [
    "soundtrap",
    1
   ],
+  "SpectraLayers": [
+   "spectralayers",
+   1
+  ],
   "StaffPad": [
    "staffpad",
    4
+  ],
+  "Steinberg Pro-24": [
+   "steinberg pro-24",
+   1
   ],
   "SunVox": [
    "sunvox",
@@ -289,6 +477,14 @@
   "SuperCollider": [
    "supercollider",
    108
+  ],
+  "Surge XT": [
+   "surge xt",
+   7
+  ],
+  "Sylenth1": [
+   "sylenth",
+   1
   ],
   "Synclavier": [
    "synclavier",
@@ -306,9 +502,21 @@
    "synthmaster",
    1
   ],
+  "Synthesizer V": [
+   "synthesizer v",
+   4
+  ],
   "Sytrus": [
    "sytrus",
    1
+  ],
+  "TAL-U-NO-LX": [
+   "tal-u-no-lx",
+   2
+  ],
+  "TidalCycles": [
+   "tidalcycles",
+   42
   ],
   "Traktor": [
    "traktor",
@@ -334,6 +542,26 @@
    "wavelab",
    1
   ],
+  "Wavosaur": [
+   "wavosaur",
+   1
+  ],
+  "WildMIDI": [
+   "wildmidi",
+   1
+  ],
+  "Xwax": [
+   "xwax",
+   2
+  ],
+  "Yoshimi": [
+   "yoshimi",
+   5
+  ],
+  "Zrythm": [
+   "zrythm",
+   2
+  ],
   "ZynAddSubFX": [
    "zynaddsubfx",
    5
@@ -342,9 +570,17 @@
    "ejay",
    2
   ],
+  "hUGETracker": [
+   "hugetracker",
+   2
+  ],
   "n-Track Studio": [
    "n-track",
    2
+  ],
+  "openDAW": [
+   "opendaw",
+   15
   ]
  },
  "since": "2024-12-01"

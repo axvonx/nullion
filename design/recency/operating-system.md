@@ -1,8 +1,8 @@
 # Recency: operating-system (Name an operating system)
 
-2178 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
+3114 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
 
-## 1. Lifted one tier by a confirmed rise (14; 0 would move in the bank)
+## 1. Lifted one tier by a confirmed rise (18; 3 would move in the bank)
 
 - **Android 16**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "android 16": 5 in the two years to 2024-12, 350 since (157 of them in the last 12 months), by 5 people before and 241 since in 228 threads
 - **Android XR**: scored Race condition -> Memory leak; already there in the bank: no move — hn "android xr": 7 in the two years to 2024-12, 73 since (13 of them in the last 12 months), by 7 people before and 59 since in 38 threads; wiki Android_XR: no recorded readers in 2024-11 under this or a former title, 1,942 a month now
@@ -15,7 +15,11 @@
 - **iPadOS 27**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "ipados 27": 0 in the two years to 2024-12, 42 since (42 of them in the last 12 months), by 0 people before and 37 since in 21 threads; wiki IPadOS_27: no recorded readers in 2024-11 under this or a former title, 14,444 a month now
 - **KDE Linux**: scored Race condition -> Memory leak; already there in the bank: no move — hn "kde linux": 14 in the two years to 2024-12, 101 since (42 of them in the last 12 months), by 13 people before and 85 since in 54 threads; wiki KDE_Linux: no recorded readers in 2024-11 under this or a former title, 905 a month now
 - **Knoppix**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "knoppix": 37 in the two years to 2024-12, 109 since (91 of them in the last 12 months), by 29 people before and 99 since in 35 threads
+- **MicroVMS**: scored Memory leak -> Null pointer exception; `--apply` moves it from Heisenbug (the bank is already off the scorer's Memory leak) — hn "microvms": 94 in the two years to 2024-12, 440 since (358 of them in the last 12 months), by 64 people before and 311 since in 281 threads
 - **Nura**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "postmarket os": 7 in the two years to 2024-12, 21 since (11 of them in the last 12 months), by 7 people before and 18 since in 17 threads; wiki Nura_(operating_system): 3,768 readers a month in 2024-11, 8,591 now
+- **Omarchy**: scored Memory leak -> Null pointer exception; `--apply` moves it from Heisenbug (the bank is already off the scorer's Memory leak) — hn "omarchy": 0 in the two years to 2024-12, 1,653 since (1,190 of them in the last 12 months), by 0 people before and 1,025 since in 592 threads
+- **OPUS5**: scored Race condition -> Memory leak; `--apply` moves it from Heisenbug (the bank is already off the scorer's Race condition) — hn "opus5": 0 in the two years to 2024-12, 93 since (93 of them in the last 12 months), by 0 people before and 70 since in 79 threads
+- **PebbleOS**: scored Race condition -> Memory leak; already there in the bank: no move — hn "pebbleos": 0 in the two years to 2024-12, 65 since (9 of them in the last 12 months), by 0 people before and 54 since in 22 threads
 - **VibeOS**: scored Race condition -> Memory leak; already there in the bank: no move — hn "vibeos": 0 in the two years to 2024-12, 33 since (33 of them in the last 12 months), by 0 people before and 26 since in 24 threads; wiki VibeOS: no recorded readers in 2024-11 under this or a former title, 401 a month now
 - **Visopsys**: scored Heisenbug -> Race condition; already there in the bank: no move — hn "visopsys": 1 in the two years to 2024-12, 22 since (5 of them in the last 12 months), by 1 people before and 15 since in 7 threads; wiki Visopsys: 142 readers a month in 2024-11, 320 now
 
@@ -25,7 +29,7 @@
 - **Android 17** (Null pointer exception today) — hn "android 17": 2 in the two years to 2024-12, 168 since (166 of them in the last 12 months), by 2 people before and 102 since in 93 threads; wiki Android_17: no recorded readers in 2024-11 under this or a former title, 38,345 a month now
 - **iOS 27** (Null pointer exception today) — hn "ios 27": 1 in the two years to 2024-12, 399 since (379 of them in the last 12 months), by 1 people before and 313 since in 250 threads; wiki IOS_27: no recorded readers in 2024-11 under this or a former title, 88,035 a month now
 
-## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (59)
+## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (65)
 
 - **/e/OS** (Memory leak today) — hn "/e/os": 235 in the two years to 2024-12, 528 since (353 of them in the last 12 months), by 122 people before and 239 since in 199 threads (under 50 mentions or 3x, and Wikipedia does not agree)
 - **Ageless Linux** (Heisenbug today) — wiki Ageless_Linux: no recorded readers in 2024-11 under this or a former title, 558 a month now (Hacker News does not agree)
@@ -49,6 +53,8 @@
 - **HarmonyOS NEXT** (Memory leak today) — hn "harmonyos": 97 in the two years to 2024-12, 255 since (111 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **HomeOS** (Heisenbug today) — wiki HomeOS: 209 readers a month in 2024-11, 468 now (Hacker News does not agree)
 - **HongMeng Kernel** (Heisenbug today) — wiki HongMeng_Kernel: no recorded readers in 2024-11 under this or a former title, 1,250 a month now (Hacker News does not agree)
+- **IodeOS** (Race condition today) — hn "iodeos": 12 in the two years to 2024-12, 28 since (24 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **Ironclad** (Heisenbug today) — hn "ironclad + kernel": 8 in the two years to 2024-12, 25 since (0 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **LANtastic** (Heisenbug today) — hn "lantastic": 9 in the two years to 2024-12, 25 since (10 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **loong Arch Linux** (Heisenbug today) — hn "loongarch + arch": 8 in the two years to 2024-12, 29 since (22 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **Mac OS X Snow Leopard** (Null pointer exception today) — hn "mac os x snow leopard": 9 in the two years to 2024-12, 22 since (9 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
@@ -67,6 +73,7 @@
 - **RED OS** (Heisenbug today) — wiki RED_OS: no recorded readers in 2024-11 under this or a former title, 457 a month now (Hacker News does not agree)
 - **RouterOS** (Memory leak today) — wiki RouterOS: no recorded readers in 2024-11 under this or a former title, 1,000 a month now (Hacker News does not agree)
 - **Sailfish OS** (Memory leak today) — hn "sailfish os": 64 in the two years to 2024-12, 166 since (104 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **Sculpt OS** (Race condition today) — hn "sculpt + genode": 16 in the two years to 2024-12, 38 since (15 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **secureblue** (Race condition today) — hn "secureblue": 20 in the two years to 2024-12, 49 since (20 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **seL4** (Race condition today) — wiki SeL4: no recorded readers in 2024-11 under this or a former title, 2,955 a month now (Hacker News does not agree)
 - **Singularity** (Heisenbug today) — hn "singularity + kernel": 12 in the two years to 2024-12, 37 since (25 of them in the last 12 months) (a context query, and Wikipedia does not agree)
@@ -80,14 +87,17 @@
 - **SUSE Linux** (Null pointer exception today) — wiki SUSE_Linux: no recorded readers in 2024-11 under this or a former title, 818 a month now (Hacker News does not agree)
 - **Tinfoil Hat Linux** (Heisenbug today) — wiki Tinfoil_Hat_Linux: 199 readers a month in 2024-11, 714 now (Hacker News does not agree)
 - **Tiny Core Linux** (Race condition today) — hn "tinycore": 18 in the two years to 2024-12, 41 since (33 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **Tribblix** (Heisenbug today) — hn "tribblix": 7 in the two years to 2024-12, 27 since (12 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **VOS** (Race condition today) — hn "vos + stratus": 10 in the two years to 2024-12, 21 since (14 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **Windows IoT Enterprise** (Race condition today) — hn "windows 11 iot enterprise": 9 in the two years to 2024-12, 27 since (14 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **Windows Server 2025** (Memory leak today) — hn "windows server 2025": 12 in the two years to 2024-12, 46 since (26 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **XenevaOS** (Heisenbug today) — hn "xeneva": 0 in the two years to 2024-12, 32 since (6 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **Xiaomi HyperOS** (Memory leak today) — hn "hyperos": 6 in the two years to 2024-12, 21 since (10 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **Xous** (Heisenbug today) — hn "xous + rust": 4 in the two years to 2024-12, 25 since (22 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **Yellow Dog Linux** (Race condition today) — hn "yellow dog linux": 6 in the two years to 2024-12, 22 since (14 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **Zorin OS** (Memory leak today) — hn "zorin": 99 in the two years to 2024-12, 232 since (54 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 
-## 4. Fallen (report only, by the owner's rule) (36)
+## 4. Fallen (report only, by the owner's rule) (38)
 
 - **Red Hat Enterprise Linux** (Null pointer exception today) — hn "rhel": 2,746 -> 954
 - **CentOS** (Null pointer exception today) — hn "centos": 1,652 -> 416
@@ -111,11 +121,13 @@
 - **Tails** (Memory leak today) — hn "tails + tor": 81 -> 32
 - **YunoHost** (Race condition today) — hn "yunohost": 90 -> 36
 - **GNU Guix System** (Race condition today) — hn "guix system": 100 -> 39
+- **Urbit** (Race condition today) — hn "urbit": 256 -> 81
 - **LiteOS** (Heisenbug today) — wiki LiteOS: 3,295 -> 951 readers a month
 - **Vanilla OS** (Heisenbug today) — hn "vanilla os": 66 -> 15
 - **Huayra Linux** (Heisenbug today) — hn "huayra": 159 -> 36
 - **Genera** (Heisenbug today) — hn "genera + lisp": 125 -> 34
 - **Operating System Projects** (Heisenbug today) — wiki Operating_System_Projects: 524 -> 41 readers a month
+- **Linux Mobile System** (Heisenbug today) — wiki OPhone: 556 -> 157 readers a month
 - **helloSystem** (Heisenbug today) — hn "hellosystem": 57 -> 11
 - **KSOS** (Heisenbug today) — wiki KSOS: 1,030 -> 82 readers a month
 - **Remix OS** (Heisenbug today) — wiki Remix_OS: 1,509 -> 383 readers a month
@@ -126,13 +138,15 @@
 - **Zeroshell** (Heisenbug today) — wiki Zeroshell: 612 -> 132 readers a month
 - **Apache Mynewt** (Heisenbug today) — wiki Apache_Mynewt: 471 -> 113 readers a month
 
-## 5. An article with tier-moving traffic and no Hacker News mention ever (3): the right article?
+## 5. An article with tier-moving traffic and no Hacker News mention ever (5): the right article?
 
 - **Xbox system software** — article Xbox_system_software, 4,942 readers a month; queries ['xbox system software', 'xbox 360 system software', 'xbox one system software']
 - **PlayStation 3 system software** — article PlayStation_3_system_software, 2,822 readers a month; queries ['ps3 system software', 'playstation 3 system software']
 - **Nintendo 3DS system software** — article Nintendo_3DS_system_software, 1,847 readers a month; queries ['3ds system software', 'nintendo 3ds system software']
+- **Regulus** — article Regulus, 7,992 readers a month; queries ['regulus + unix', 'regulus + kernel']
+- **RxDOS** — article DOS, 10,347 readers a month; queries ['rxdos']
 
-## 6. Answers no query can find (12)
+## 6. Answers no query can find (24)
 
-Unix/NS, QP, Pixart, Operating System Projects, Armed Forces mobile system, What's Your Sign?, Mastercam, RDS, DAT, RSS, Prologue, Regret
+Unix/NS, L3, QP, Pixart, Operating System Projects, Armed Forces mobile system, What's Your Sign?, Mastercam, RDS, DAT, RSS, Prologue, Regret, DSD, Enterprise OS, FOR:PRO, IDA, MR, ORK+, OSII, OSIV/ESPIII, OSIV/F2, OSIV/X8, orange_slice
 

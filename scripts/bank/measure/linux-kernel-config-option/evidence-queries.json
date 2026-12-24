@@ -2094,5 +2094,1715 @@
    "live patching",
    "kernel"
   ]
+ ],
+ "Hyper-V guest support": [
+  [
+   "hyper-v guest support",
+   null
+  ],
+  [
+   "hyper-v",
+   "linux"
+  ]
+ ],
+ "5-level paging": [
+  [
+   "5-level paging",
+   null
+  ],
+  [
+   "la57",
+   null
+  ],
+  [
+   "five-level paging",
+   null
+  ]
+ ],
+ "HID": [
+  [
+   "hid",
+   "usb"
+  ],
+  [
+   "hid subsystem",
+   "linux"
+  ]
+ ],
+ "FPGA configuration framework": [
+  [
+   "fpga manager",
+   "linux"
+  ],
+  [
+   "fpga",
+   "kernel"
+  ]
+ ],
+ "PINCTRL": [
+  [
+   "pinctrl",
+   null
+  ],
+  [
+   "pin control",
+   "kernel"
+  ]
+ ],
+ "GPIB": [
+  [
+   "gpib",
+   null
+  ]
+ ],
+ "Intel SGX": [
+  [
+   "intel sgx",
+   null
+  ],
+  [
+   "software guard extensions",
+   null
+  ]
+ ],
+ "Intel TDX": [
+  [
+   "intel tdx",
+   null
+  ],
+  [
+   "trust domain extensions",
+   null
+  ]
+ ],
+ "Input subsystem": [
+  [
+   "input subsystem",
+   "linux"
+  ]
+ ],
+ "Counter subsystem": [
+  [
+   "counter subsystem",
+   "linux"
+  ]
+ ],
+ "Fault injection": [
+  [
+   "fault injection",
+   "kernel"
+  ]
+ ],
+ "KUnit": [
+  [
+   "kunit",
+   null
+  ]
+ ],
+ "TEE": [
+  [
+   "tee subsystem",
+   "linux"
+  ],
+  [
+   "trusted execution environment",
+   "optee"
+  ]
+ ],
+ "SoundWire": [
+  [
+   "soundwire",
+   null
+  ]
+ ],
+ "CONFIG_UCLAMP_TASK": [
+  [
+   "uclamp",
+   null
+  ],
+  [
+   "utilization clamping",
+   null
+  ]
+ ],
+ "CONFIG_SCHED_CLASS_EXT": [
+  [
+   "sched_ext",
+   null
+  ],
+  [
+   "sched ext",
+   null
+  ]
+ ],
+ "SBus": [
+  [
+   "sbus",
+   "sparc"
+  ]
+ ],
+ "CONFIG_KEXEC_HANDOVER": [
+  [
+   "kexec handover",
+   null
+  ],
+  [
+   "kho",
+   "kexec"
+  ]
+ ],
+ "fwctl": [
+  [
+   "fwctl",
+   null
+  ]
+ ],
+ "Media support": [
+  [
+   "media subsystem",
+   "kernel"
+  ]
+ ],
+ "CONFIG_EXTCON": [
+  [
+   "extcon",
+   null
+  ]
+ ],
+ "IPX": [
+  [
+   "ipx",
+   "novell"
+  ],
+  [
+   "internetwork packet exchange",
+   null
+  ]
+ ],
+ "Kyber": [
+  [
+   "kyber",
+   "scheduler"
+  ],
+  [
+   "kyber",
+   "io"
+  ]
+ ],
+ "irqchip": [
+  [
+   "irqchip",
+   null
+  ]
+ ],
+ "MFD": [
+  [
+   "mfd",
+   "linux"
+  ]
+ ],
+ "DCA": [
+  [
+   "direct cache access",
+   null
+  ],
+  [
+   "dca",
+   "intel"
+  ]
+ ],
+ "VXLAN": [
+  [
+   "vxlan",
+   null
+  ]
+ ],
+ "IOMMU": [
+  [
+   "iommu",
+   null
+  ]
+ ],
+ "CONFIG_SCHED_AUTOGROUP": [
+  [
+   "sched_autogroup",
+   null
+  ],
+  [
+   "autogroup",
+   "scheduler"
+  ]
+ ],
+ "TTY": [
+  [
+   "tty",
+   "kernel"
+  ]
+ ],
+ "CUBIC": [
+  [
+   "tcp cubic",
+   null
+  ],
+  [
+   "cubic",
+   "tcp"
+  ]
+ ],
+ "Interconnect": [
+  [
+   "interconnect",
+   "kernel"
+  ]
+ ],
+ "UIO": [
+  [
+   "userspace i/o",
+   null
+  ],
+  [
+   "uio",
+   "userspace"
+  ]
+ ],
+ "Framebuffer console": [
+  [
+   "fbcon",
+   null
+  ],
+  [
+   "framebuffer console",
+   null
+  ]
+ ],
+ "HTB": [
+  [
+   "htb",
+   "qdisc"
+  ],
+  [
+   "hierarchical token bucket",
+   null
+  ]
+ ],
+ "BSD process accounting": [
+  [
+   "bsd process accounting",
+   null
+  ],
+  [
+   "process accounting",
+   "linux"
+  ]
+ ],
+ "dm-verity": [
+  [
+   "dm-verity",
+   null
+  ],
+  [
+   "dm verity",
+   null
+  ]
+ ],
+ "DAX": [
+  [
+   "dax",
+   "linux"
+  ],
+  [
+   "dax",
+   "nvdimm"
+  ]
+ ],
+ "REGULATOR": [
+  [
+   "regulator framework",
+   "linux"
+  ]
+ ],
+ "Hardened usercopy": [
+  [
+   "hardened usercopy",
+   null
+  ],
+  [
+   "hardened_usercopy",
+   null
+  ]
+ ],
+ "SCSI": [
+  [
+   "scsi",
+   null
+  ]
+ ],
+ "DECnet": [
+  [
+   "decnet",
+   null
+  ]
+ ],
+ "Block layer": [
+  [
+   "block layer",
+   "kernel"
+  ],
+  [
+   "blk-mq",
+   null
+  ]
+ ],
+ "CONFIG_NO_HZ": [
+  [
+   "no_hz",
+   null
+  ],
+  [
+   "nohz",
+   null
+  ]
+ ],
+ "hwmon": [
+  [
+   "hwmon",
+   null
+  ]
+ ],
+ "MCB": [
+  [
+   "mcb",
+   "kernel"
+  ]
+ ],
+ "cpuidle": [
+  [
+   "cpuidle",
+   null
+  ]
+ ],
+ "CONFIG_CGROUP_SCHED": [
+  [
+   "cgroup cpu controller",
+   null
+  ],
+  [
+   "config_cgroup_sched",
+   null
+  ],
+  [
+   "cpu cgroup",
+   null
+  ]
+ ],
+ "I2C": [
+  [
+   "i2c",
+   "kernel"
+  ]
+ ],
+ "Shadow stack": [
+  [
+   "shadow stack",
+   "kernel"
+  ],
+  [
+   "shadow stacks",
+   "linux"
+  ]
+ ],
+ "Comedi": [
+  [
+   "comedi",
+   null
+  ]
+ ],
+ "InfiniBand": [
+  [
+   "infiniband",
+   null
+  ]
+ ],
+ "Block integrity": [
+  [
+   "block integrity",
+   "linux"
+  ],
+  [
+   "blk-integrity",
+   null
+  ]
+ ],
+ "FQ-CoDel": [
+  [
+   "fq-codel",
+   null
+  ],
+  [
+   "fq_codel",
+   null
+  ]
+ ],
+ "CONFIG_PREEMPT_VOLUNTARY": [
+  [
+   "preempt_voluntary",
+   null
+  ],
+  [
+   "voluntary preemption",
+   null
+  ]
+ ],
+ "HTE": [
+  [
+   "hardware timestamp engine",
+   null
+  ]
+ ],
+ "GNSS": [
+  [
+   "gnss",
+   "linux"
+  ]
+ ],
+ "CONFIG_KMEMTRACE": [
+  [
+   "kmemtrace",
+   null
+  ]
+ ],
+ "Rust support": [
+  [
+   "rust for linux",
+   null
+  ],
+  [
+   "rust support",
+   "kernel"
+  ]
+ ],
+ "blk-throttle": [
+  [
+   "blk-throttle",
+   null
+  ]
+ ],
+ "RTC": [
+  [
+   "rtc",
+   "linux"
+  ],
+  [
+   "real-time clock",
+   "linux"
+  ]
+ ],
+ "POSIX message queues": [
+  [
+   "posix message queues",
+   null
+  ],
+  [
+   "posix message queue",
+   null
+  ]
+ ],
+ "Econet": [
+  [
+   "econet",
+   "linux"
+  ]
+ ],
+ "CONFIG_UPROBES": [
+  [
+   "uprobes",
+   null
+  ]
+ ],
+ "FireWire": [
+  [
+   "firewire",
+   "linux"
+  ],
+  [
+   "firewire",
+   "kernel"
+  ]
+ ],
+ "VFIO": [
+  [
+   "vfio",
+   null
+  ]
+ ],
+ "Watchdog": [
+  [
+   "watchdog timer",
+   "linux"
+  ],
+  [
+   "watchdog",
+   "kernel"
+  ]
+ ],
+ "md": [
+  [
+   "md raid",
+   null
+  ],
+  [
+   "linux md",
+   null
+  ]
+ ],
+ "Auxiliary display": [
+  [
+   "auxdisplay",
+   null
+  ]
+ ],
+ "Fortify source": [
+  [
+   "fortify source",
+   null
+  ]
+ ],
+ "System V IPC": [
+  [
+   "sysv ipc",
+   null
+  ],
+  [
+   "system v ipc",
+   null
+  ]
+ ],
+ "CONFIG_KEY_DH_OPERATIONS": [
+  [
+   "key_dh_operations",
+   null
+  ]
+ ],
+ "FSI": [
+  [
+   "fsi",
+   "openbmc"
+  ]
+ ],
+ "Thermal": [
+  [
+   "thermal framework",
+   "linux"
+  ],
+  [
+   "thermal subsystem",
+   "kernel"
+  ]
+ ],
+ "Soft lockup detector": [
+  [
+   "soft lockup",
+   null
+  ],
+  [
+   "softlockup",
+   null
+  ]
+ ],
+ "CAKE": [
+  [
+   "sch_cake",
+   null
+  ],
+  [
+   "cake",
+   "qdisc"
+  ],
+  [
+   "common applications kept enhanced",
+   null
+  ]
+ ],
+ "NTB": [
+  [
+   "ntb",
+   "linux"
+  ],
+  [
+   "non-transparent bridge",
+   null
+  ]
+ ],
+ "PNP": [
+  [
+   "plug and play",
+   "linux"
+  ],
+  [
+   "pnp",
+   "kernel"
+  ]
+ ],
+ "TCP Vegas": [
+  [
+   "tcp vegas",
+   null
+  ],
+  [
+   "vegas",
+   "tcp"
+  ]
+ ],
+ "LED support": [
+  [
+   "led subsystem",
+   "linux"
+  ],
+  [
+   "leds",
+   "kernel"
+  ]
+ ],
+ "PCMCIA": [
+  [
+   "pcmcia",
+   null
+  ]
+ ],
+ "Energy model": [
+  [
+   "energy model",
+   "linux"
+  ]
+ ],
+ "CONFIG_MEMCG": [
+  [
+   "memcg",
+   null
+  ],
+  [
+   "memory cgroup",
+   null
+  ]
+ ],
+ "PHY": [
+  [
+   "phylib",
+   null
+  ],
+  [
+   "phy",
+   "ethernet"
+  ]
+ ],
+ "Hardware spinlock": [
+  [
+   "hwspinlock",
+   null
+  ],
+  [
+   "hardware spinlock",
+   null
+  ]
+ ],
+ "CONFIG_CFS_BANDWIDTH": [
+  [
+   "cfs bandwidth",
+   null
+  ],
+  [
+   "cfs_bandwidth",
+   null
+  ]
+ ],
+ "Memory Tagging Extension": [
+  [
+   "memory tagging extension",
+   null
+  ],
+  [
+   "mte",
+   "arm"
+  ]
+ ],
+ "REMOTEPROC": [
+  [
+   "remoteproc",
+   null
+  ]
+ ],
+ "blk-iocost": [
+  [
+   "iocost",
+   null
+  ],
+  [
+   "blk-iocost",
+   null
+  ]
+ ],
+ "AMD SEV": [
+  [
+   "amd sev",
+   null
+  ],
+  [
+   "secure encrypted virtualization",
+   null
+  ]
+ ],
+ "BCMA": [
+  [
+   "bcma",
+   null
+  ]
+ ],
+ "Thunderbolt": [
+  [
+   "thunderbolt",
+   "linux"
+  ]
+ ],
+ "HSI": [
+  [
+   "hsi",
+   "kernel"
+  ]
+ ],
+ "Full dynticks": [
+  [
+   "full dynticks",
+   null
+  ],
+  [
+   "nohz_full",
+   null
+  ]
+ ],
+ "dibs": [
+  [
+   "dibs",
+   "smc"
+  ],
+  [
+   "dibs",
+   "s390"
+  ]
+ ],
+ "CONFIG_KEXEC_JUMP": [
+  [
+   "kexec_jump",
+   null
+  ],
+  [
+   "kexec jump",
+   null
+  ]
+ ],
+ "CONFIG_KERNEL_MODE_NEON": [
+  [
+   "kernel mode neon",
+   null
+  ]
+ ],
+ "Connector": [
+  [
+   "netlink connector",
+   null
+  ]
+ ],
+ "IndustryPack": [
+  [
+   "ipack",
+   null
+  ],
+  [
+   "industrypack",
+   null
+  ]
+ ],
+ "Mailbox": [
+  [
+   "mailbox framework",
+   "kernel"
+  ]
+ ],
+ "AMD Secure Memory Encryption": [
+  [
+   "amd sme",
+   null
+  ],
+  [
+   "secure memory encryption",
+   null
+  ]
+ ],
+ "GPIO": [
+  [
+   "gpio",
+   null
+  ]
+ ],
+ "Indirect branch tracking": [
+  [
+   "indirect branch tracking",
+   null
+  ],
+  [
+   "ibt",
+   "intel"
+  ]
+ ],
+ "MemoryStick": [
+  [
+   "memstick",
+   null
+  ]
+ ],
+ "BFQ": [
+  [
+   "bfq",
+   "kernel"
+  ],
+  [
+   "budget fair queueing",
+   null
+  ]
+ ],
+ "Greybus": [
+  [
+   "greybus",
+   null
+  ]
+ ],
+ "EFI stub": [
+  [
+   "efi stub",
+   null
+  ],
+  [
+   "efistub",
+   null
+  ]
+ ],
+ "PREEMPT": [
+  [
+   "config_preempt",
+   null
+  ],
+  [
+   "preempt",
+   "kernel"
+  ]
+ ],
+ "NVDIMM": [
+  [
+   "nvdimm",
+   null
+  ],
+  [
+   "libnvdimm",
+   null
+  ]
+ ],
+ "KMSAN": [
+  [
+   "kmsan",
+   null
+  ],
+  [
+   "kernel memory sanitizer",
+   null
+  ]
+ ],
+ "clk": [
+  [
+   "common clock framework",
+   null
+  ],
+  [
+   "clk",
+   "kernel"
+  ]
+ ],
+ "PCI": [
+  [
+   "pci",
+   "bus"
+  ],
+  [
+   "peripheral component interconnect",
+   null
+  ]
+ ],
+ "PWM": [
+  [
+   "pwm",
+   "linux"
+  ],
+  [
+   "pulse width modulation",
+   "kernel"
+  ]
+ ],
+ "IrDA": [
+  [
+   "irda",
+   null
+  ]
+ ],
+ "CD-ROM": [
+  [
+   "cdrom",
+   "linux"
+  ],
+  [
+   "cd-rom",
+   "kernel"
+  ]
+ ],
+ "NVMe": [
+  [
+   "nvme",
+   null
+  ],
+  [
+   "non-volatile memory express",
+   null
+  ]
+ ],
+ "SPI": [
+  [
+   "spi bus",
+   null
+  ],
+  [
+   "serial peripheral interface",
+   null
+  ]
+ ],
+ "PARPORT": [
+  [
+   "parport",
+   null
+  ]
+ ],
+ "Multiplexer subsystem": [
+  [
+   "mux subsystem",
+   "linux"
+  ],
+  [
+   "multiplexer",
+   "kernel"
+  ]
+ ],
+ "CONFIG_KMEMCHECK": [
+  [
+   "kmemcheck",
+   null
+  ]
+ ],
+ "PTP": [
+  [
+   "precision time protocol",
+   "linux"
+  ],
+  [
+   "ptp",
+   "linuxptp"
+  ],
+  [
+   "ptp",
+   "ieee"
+  ]
+ ],
+ "SPMI": [
+  [
+   "system power management interface",
+   "spmi"
+  ],
+  [
+   "spmi",
+   "qualcomm"
+  ]
+ ],
+ "VDPA": [
+  [
+   "vdpa",
+   null
+  ],
+  [
+   "vhost data path acceleration",
+   null
+  ]
+ ],
+ "Zorro": [
+  [
+   "zorro",
+   "amiga"
+  ],
+  [
+   "zorro bus",
+   null
+  ]
+ ],
+ "PECI": [
+  [
+   "peci",
+   "intel"
+  ],
+  [
+   "platform environment control interface",
+   null
+  ]
+ ],
+ "SIOX": [
+  [
+   "siox",
+   "kernel"
+  ],
+  [
+   "siox",
+   null
+  ]
+ ],
+ "SSB": [
+  [
+   "sonics silicon backplane",
+   null
+  ],
+  [
+   "ssb",
+   "broadcom"
+  ]
+ ],
+ "OPP": [
+  [
+   "operating performance points",
+   null
+  ],
+  [
+   "opp",
+   "linux"
+  ]
+ ],
+ "RAPIDIO": [
+  [
+   "rapidio",
+   null
+  ]
+ ],
+ "RPMSG": [
+  [
+   "rpmsg",
+   null
+  ]
+ ],
+ "SLIMbus": [
+  [
+   "slimbus",
+   null
+  ]
+ ],
+ "W1": [
+  [
+   "1-wire",
+   "linux"
+  ],
+  [
+   "one-wire",
+   "linux"
+  ]
+ ],
+ "NVMEM": [
+  [
+   "nvmem",
+   null
+  ],
+  [
+   "nvmem",
+   "kernel"
+  ]
+ ],
+ "nubus": [
+  [
+   "nubus",
+   null
+  ],
+  [
+   "nubus",
+   "macintosh"
+  ]
+ ],
+ "RAS": [
+  [
+   "ras",
+   "kernel"
+  ],
+  [
+   "reliability availability and serviceability",
+   "linux"
+  ]
+ ],
+ "PPS": [
+  [
+   "pulse per second",
+   "linux"
+  ],
+  [
+   "pps",
+   "gpsd"
+  ],
+  [
+   "pps",
+   "ntp"
+  ]
+ ],
+ "POWERCAP": [
+  [
+   "powercap",
+   "linux"
+  ],
+  [
+   "intel rapl",
+   "powercap"
+  ]
+ ],
+ "CONFIG_RSEQ": [
+  [
+   "restartable sequences",
+   null
+  ],
+  [
+   "rseq",
+   "kernel"
+  ],
+  [
+   "rseq",
+   "linux"
+  ]
+ ],
+ "CONFIG_HIGH_RES_TIMERS": [
+  [
+   "high resolution timers",
+   "kernel"
+  ],
+  [
+   "hrtimers",
+   null
+  ],
+  [
+   "high-resolution timers",
+   "linux"
+  ]
+ ],
+ "CONFIG_IKCONFIG": [
+  [
+   "ikconfig",
+   null
+  ],
+  [
+   "/proc/config.gz",
+   null
+  ],
+  [
+   "config.gz",
+   "kernel"
+  ]
+ ],
+ "CONFIG_BPF_JIT": [
+  [
+   "bpf jit",
+   null
+  ],
+  [
+   "ebpf jit",
+   null
+  ],
+  [
+   "bpf_jit",
+   null
+  ]
+ ],
+ "CONFIG_PM_DEVFREQ": [
+  [
+   "devfreq",
+   null
+  ],
+  [
+   "dev_freq",
+   "kernel"
+  ]
+ ],
+ "CONFIG_CPU_FREQ_GOV_ONDEMAND": [
+  [
+   "ondemand governor",
+   null
+  ],
+  [
+   "ondemand",
+   "cpufreq"
+  ]
+ ],
+ "CONFIG_DETECT_HUNG_TASK": [
+  [
+   "hung task",
+   "kernel"
+  ],
+  [
+   "khungtaskd",
+   null
+  ]
+ ],
+ "CONFIG_ARM64_PTR_AUTH": [
+  [
+   "pointer authentication",
+   "arm64"
+  ],
+  [
+   "arm64 pointer authentication",
+   null
+  ],
+  [
+   "ptr_auth",
+   "arm64"
+  ]
+ ],
+ "CONFIG_PREEMPT_DYNAMIC": [
+  [
+   "dynamic preemption",
+   "kernel"
+  ],
+  [
+   "preempt_dynamic",
+   null
+  ]
+ ],
+ "CONFIG_PSI": [
+  [
+   "pressure stall information",
+   null
+  ],
+  [
+   "psi",
+   "cgroup"
+  ],
+  [
+   "psi",
+   "pressure"
+  ]
+ ],
+ "CONFIG_MQ_IOSCHED_DEADLINE": [
+  [
+   "mq-deadline",
+   null
+  ],
+  [
+   "mq deadline",
+   "scheduler"
+  ]
+ ],
+ "CONFIG_VHOST": [
+  [
+   "vhost",
+   "virtio"
+  ],
+  [
+   "vhost",
+   "kvm"
+  ]
+ ],
+ "CONFIG_PARAVIRT": [
+  [
+   "paravirtualization",
+   "kernel"
+  ],
+  [
+   "paravirt",
+   "kernel"
+  ],
+  [
+   "paravirt_ops",
+   null
+  ]
+ ],
+ "CONFIG_CALL_DEPTH_TRACKING": [
+  [
+   "call depth tracking",
+   null
+  ],
+  [
+   "call_depth_tracking",
+   null
+  ]
+ ],
+ "CONFIG_STACKPROTECTOR": [
+  [
+   "stack protector",
+   "gcc"
+  ],
+  [
+   "stack protector",
+   "kernel"
+  ],
+  [
+   "stackprotector",
+   null
+  ]
+ ],
+ "CONFIG_MMC": [
+  [
+   "mmc",
+   "linux"
+  ],
+  [
+   "mmc",
+   "kernel"
+  ],
+  [
+   "mmc/sd",
+   null
+  ]
+ ],
+ "CONFIG_CPU_FREQ_GOV_SCHEDUTIL": [
+  [
+   "schedutil",
+   null
+  ]
+ ],
+ "CONFIG_VETH": [
+  [
+   "veth",
+   "container"
+  ],
+  [
+   "veth",
+   "network"
+  ],
+  [
+   "veth pair",
+   null
+  ],
+  [
+   "veth",
+   "namespace"
+  ]
+ ],
+ "CONFIG_SYN_COOKIES": [
+  [
+   "syn cookies",
+   null
+  ],
+  [
+   "syncookies",
+   null
+  ],
+  [
+   "syn cookie",
+   null
+  ]
+ ],
+ "CONFIG_DPLL": [
+  [
+   "dpll",
+   "kernel"
+  ],
+  [
+   "dpll",
+   "netlink"
+  ],
+  [
+   "dpll subsystem",
+   null
+  ]
+ ],
+ "CONFIG_KALLSYMS": [
+  [
+   "kallsyms",
+   null
+  ]
+ ],
+ "CONFIG_SHADOW_CALL_STACK": [
+  [
+   "shadow call stack",
+   null
+  ],
+  [
+   "shadowcallstack",
+   null
+  ],
+  [
+   "scs",
+   "shadow"
+  ]
+ ],
+ "CONFIG_BLK_DEV_DRBD": [
+  [
+   "drbd",
+   null
+  ]
+ ],
+ "CONFIG_X86_X32_ABI": [
+  [
+   "x32 abi",
+   null
+  ],
+  [
+   "x32",
+   "abi"
+  ],
+  [
+   "x32",
+   "kernel"
+  ]
+ ],
+ "CONFIG_MOST": [
+  [
+   "most",
+   "optolyzer"
+  ],
+  [
+   "most",
+   "automotive"
+  ],
+  [
+   "media oriented systems transport",
+   null
+  ]
+ ],
+ "CONFIG_DEBUG_PAGEALLOC": [
+  [
+   "debug_pagealloc",
+   null
+  ],
+  [
+   "debug pagealloc",
+   null
+  ]
+ ],
+ "CONFIG_X86_INTEL_MEMORY_PROTECTION_KEYS": [
+  [
+   "memory protection keys",
+   "intel"
+  ],
+  [
+   "protection keys",
+   "pku"
+  ],
+  [
+   "pkeys",
+   "linux"
+  ],
+  [
+   "pku",
+   "x86"
+  ]
+ ],
+ "CONFIG_RANDSTRUCT": [
+  [
+   "randstruct",
+   null
+  ],
+  [
+   "structure layout randomization",
+   null
+  ],
+  [
+   "struct layout randomization",
+   null
+  ]
+ ],
+ "CONFIG_BLK_DEV_ZONED": [
+  [
+   "zoned block devices",
+   null
+  ],
+  [
+   "blk_dev_zoned",
+   null
+  ],
+  [
+   "zoned block device",
+   null
+  ],
+  [
+   "zbd",
+   "zoned"
+  ]
+ ],
+ "CONFIG_X86_UMIP": [
+  [
+   "umip",
+   "x86"
+  ],
+  [
+   "user-mode instruction prevention",
+   null
+  ],
+  [
+   "umip",
+   "kernel"
+  ]
+ ],
+ "CONFIG_NET_SCH_NETEM": [
+  [
+   "netem",
+   null
+  ]
+ ],
+ "CONFIG_MACVLAN": [
+  [
+   "macvlan",
+   null
+  ]
+ ],
+ "CONFIG_BLK_INLINE_ENCRYPTION": [
+  [
+   "blk-crypto",
+   null
+  ],
+  [
+   "inline encryption",
+   "block"
+  ],
+  [
+   "inline encryption",
+   "kernel"
+  ]
+ ],
+ "CONFIG_INTEL_TDX_GUEST": [
+  [
+   "intel tdx guest",
+   null
+  ],
+  [
+   "tdx guest",
+   "linux"
+  ],
+  [
+   "tdx guest",
+   "kernel"
+  ]
+ ],
+ "CONFIG_IOMMUFD": [
+  [
+   "iommufd",
+   null
+  ]
+ ],
+ "CONFIG_I3C": [
+  [
+   "i3c",
+   "bus"
+  ],
+  [
+   "i3c",
+   "kernel"
+  ],
+  [
+   "i3c",
+   "linux"
+  ]
+ ],
+ "CONFIG_CFI_CLANG": [
+  [
+   "cfi",
+   "clang"
+  ],
+  [
+   "control flow integrity",
+   "kernel"
+  ],
+  [
+   "kcfi",
+   null
+  ]
+ ],
+ "CONFIG_VHOST_NET": [
+  [
+   "vhost-net",
+   null
+  ],
+  [
+   "vhost_net",
+   null
+  ]
+ ],
+ "CONFIG_X86_INTEL_PSTATE": [
+  [
+   "intel_pstate",
+   null
+  ],
+  [
+   "intel pstate",
+   null
+  ]
+ ],
+ "CONFIG_RETPOLINE": [
+  [
+   "retpoline",
+   null
+  ],
+  [
+   "retpolines",
+   null
+  ]
+ ],
+ "CONFIG_VIRTIO_BALLOON": [
+  [
+   "virtio-balloon",
+   null
+  ],
+  [
+   "virtio_balloon",
+   null
+  ],
+  [
+   "balloon",
+   "virtio"
+  ]
+ ],
+ "CONFIG_CPU_SRSO": [
+  [
+   "srso",
+   "amd"
+  ],
+  [
+   "srso mitigation",
+   null
+  ],
+  [
+   "srso",
+   "kernel"
+  ]
+ ],
+ "CONFIG_BLK_WBT": [
+  [
+   "writeback throttling",
+   null
+  ],
+  [
+   "blk-wbt",
+   null
+  ],
+  [
+   "wbt",
+   "block"
+  ]
+ ],
+ "CONFIG_MICROCODE": [
+  [
+   "microcode loading",
+   "kernel"
+  ],
+  [
+   "microcode",
+   "linux"
+  ],
+  [
+   "microcode",
+   "intel"
+  ]
  ]
 }

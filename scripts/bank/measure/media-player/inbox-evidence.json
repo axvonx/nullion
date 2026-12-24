@@ -1,4 +1,20 @@
 {
+ "1by1": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 1by1 Directory Player",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "5KPlayer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Adobe Flash Player": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Linux_media_players",
@@ -43,6 +59,14 @@
    "when": "2026-12-06"
   }
  ],
+ "AmigaAmp": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Module_file",
+   "text": "Amigaamp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "ArcSoft TotalMedia Theatre": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_video_player_software",
@@ -57,6 +81,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Audirvana": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Audirvana Plus, Audirvana Studio",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "BTR Amp": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_audio_player_software",
@@ -65,12 +97,76 @@
    "when": "2026-12-07"
   }
  ],
+ "BZR Player": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Module_file",
+   "text": "BZR Player",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Baofeng Storm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Storm Player, 暴风影音",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BlackPlayer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Black Player, BlackPlayer EX",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CD Player": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_Microsoft_Windows_components",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Discontinued Windows components",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Windows components",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:CD player",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Windows CD Player, cdplayer.exe",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "CinePlayer": [
   {
    "source": "https://en.wikipedia.org/wiki/CinePlayer",
    "text": "Media player for Digital Cinema Package",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Colibri": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Colibri player",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "CorePlayer": [
@@ -125,6 +221,46 @@
    "when": "2026-12-06"
   }
  ],
+ "DeliPlayer": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Module_file",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Deli Player",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Module_file",
+   "text": "DeliPlayer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DeliTracker": [
+  {
+   "source": "url:https://aminet.net/mus/play",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Module_file",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Deli Tracker",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Dell MediaDirect": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_video_player_software",
@@ -167,6 +303,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Dopamine": [
+  {
+   "source": "github:ScoopInstaller/Extras bucket",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Dopamine music player",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Doppler": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Doppler music player",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "EaglePlayer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Eagle Player",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "EyeTV": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_video_player_software",
@@ -197,12 +363,36 @@
    "when": "2026-12-07"
   }
  ],
+ "GoneMAD Music Player": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called GoneMAD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Herrie": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "HippoPlayer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Hippo Player",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Infuse": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Firecore Infuse, Infuse Pro",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "InterActual Player": [
@@ -233,6 +423,54 @@
    "when": "2026-12-06"
   }
  ],
+ "JSIDPlay2": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "JavaMod": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Module_file",
+   "text": "JavaMod",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "K-Jöfol": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called K-Jofol, KJofol",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Leawo Blu-ray Player": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Leawo Player",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Light Alloy": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MPC-BE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Media Player Classic Black Edition",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "MX Player": [
   {
    "source": "https://en.wikipedia.org/wiki/MX_Player",
@@ -254,6 +492,14 @@
    "under": "Wikipedia Category:Media players (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Marvis Pro": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Marvis",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Media Go": [
@@ -298,12 +544,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Mod4Win": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Module_file",
+   "text": "Mod4Win",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "ModPlug Player": [
   {
    "source": "https://en.wikipedia.org/wiki/ModPlug",
    "text": "Topics referred to by the same term",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Modo Computer Music Player": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Module_file",
+   "text": "Modo Computer Music Player",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Movies & TV": [
@@ -364,6 +626,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Neutron Music Player": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Neutron, Neutron Player",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Ogle": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_video_player_software",
@@ -380,6 +650,22 @@
    "when": "2026-12-07"
   }
  ],
+ "Pine Player": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PlayerPro": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PlayerPro Music Player",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Plex Media Player": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_video_player_software",
@@ -388,12 +674,52 @@
    "when": "2026-12-06"
   }
  ],
+ "Poweramp": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Power Amp",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "ProgDVB": [
   {
    "source": "https://en.wikipedia.org/wiki/ProgDVB",
    "text": "ProgDVB",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Pulsar": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Pulsar Music Player",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pulsar Music Player": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Pulsar",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "QQPlayer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called QQ影音",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Rocket Player": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Rocket Music Player",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "SageTV": [
@@ -410,6 +736,14 @@
    "text": "Sayonara Player",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Screenbox": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Screenbox Media Player",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "SonicStage": [
@@ -444,12 +778,82 @@
    "when": "2026-12-07"
   }
  ],
+ "Swinsian": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Tizonia": [
+  {
+   "source": "github:rothgar/awesome-tuis README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called tizonia player",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "TotalMedia Theatre": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_video_player_software",
    "text": "TotalMedia Theatre",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "UADE": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Module_file",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Unix Amiga Delitracker Emulator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Module_file",
+   "text": "uade",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "VGMPlay": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called VGM Play",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "VOX": [
+  {
+   "source": "github:jaywcjlove/awesome-mac README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:serhii-londar/open-source-mac-os-apps README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called VOX Music Player, Vox Player",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Wax": [
@@ -525,6 +929,14 @@
    "when": "2026-12-06"
   }
  ],
+ "XMMS / XMMS2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Module_file",
+   "text": "XMMS and XMMS2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Xawtv": [
   {
    "source": "https://en.wikipedia.org/wiki/Xawtv",
@@ -533,12 +945,34 @@
    "when": "2026-12-07"
   }
  ],
+ "XingMPEG Player": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Xing MPEG Player, Xing Player",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "aplay": [
   {
    "source": "https://en.wikipedia.org/wiki/Aplay",
    "text": "Aplay",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "cplay": [
+  {
+   "source": "url:https://wiki.archlinux.org/title/List_of_applications/Multimedia",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called cplay-ng",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "doubleTwist": [
@@ -553,6 +987,22 @@
    "text": "doubleTwist",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "gomu": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "nPlayer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called n Player",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "sView": [
@@ -588,6 +1038,26 @@
    "under": "Wikipedia Category:Linux media players (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "termusic": [
+  {
+   "source": "github:agarrharr/awesome-cli-apps readme.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:rothgar/awesome-tuis README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

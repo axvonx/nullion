@@ -1,0 +1,25 @@
+{
+ "since": "e4d86daa402eb551b51c156c3549f92fb2de24f1",
+ "new": 47,
+ "flags": [
+  {
+   "name": "AMD memory encryption",
+   "v": "same",
+   "why": "Same SME feature (CONFIG_AMD_MEM_ENCRYPT); the listed answer is the full name",
+   "of": "AMD Secure Memory Encryption"
+  },
+  {
+   "name": "CONFIG_IIO",
+   "v": "same",
+   "why": "CONFIG_IIO is the Industrial I/O framework option",
+   "of": "IIO Framework"
+  },
+  {
+   "name": "CONFIG_X86_USER_SHADOW_STACK",
+   "v": "same",
+   "why": "Symbol for x86 userspace shadow stack support",
+   "of": "Shadow stack"
+  }
+ ],
+ "applied": true
+}

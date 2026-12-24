@@ -4692,6 +4692,13 @@
    "redirect": false,
    "to": null
   },
+  "EIA-608": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "EIA-608"
+  },
   "East Asian Character Code": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -4794,6 +4801,15 @@
    ],
    "redirect": true,
    "to": "CWI-2"
+  },
+  "Hollerith": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from surnames"
+   ],
+   "redirect": true,
+   "to": "Herman Hollerith"
   },
   "Hong Kong Special Character Set": {
    "disambiguation": false,
@@ -5764,6 +5780,13 @@
    "redirect": true,
    "to": "BCD (character encoding)"
   },
+  "SIXBIT": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Six-bit character code"
+  },
   "Seven-bit ASCII": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -6326,6 +6349,15 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "high ASCII": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Extended ASCII"
   },
   "ibm-943_P15A-2003": {
    "disambiguation": false,

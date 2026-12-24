@@ -1,0 +1,457 @@
+{
+ "cid": "programming-contest",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "non-English online judges and archives",
+   "why": "awesome-cp and the English Wikipedia category favour English-language sites, so big Chinese, Korean, Japanese and Russian judges with local audiences go unlisted.",
+   "answers": [
+    {
+     "name": "Luogu",
+     "aliases": [
+      "洛谷"
+     ]
+    },
+    {
+     "name": "LibreOJ",
+     "aliases": [
+      "LOJ"
+     ]
+    },
+    {
+     "name": "POJ",
+     "aliases": [
+      "Peking University Online Judge",
+      "PKU Online Judge"
+     ]
+    },
+    {
+     "name": "HDU Online Judge",
+     "aliases": [
+      "HDOJ",
+      "HDU OJ"
+     ]
+    },
+    {
+     "name": "ZOJ",
+     "aliases": [
+      "Zhejiang University Online Judge"
+     ]
+    },
+    {
+     "name": "Baekjoon Online Judge",
+     "aliases": [
+      "BOJ",
+      "Baekjoon"
+     ]
+    },
+    {
+     "name": "Aizu Online Judge",
+     "aliases": [
+      "AOJ"
+     ]
+    },
+    {
+     "name": "AcWing",
+     "aliases": []
+    },
+    {
+     "name": "Nowcoder",
+     "aliases": [
+      "牛客",
+      "NowCoder"
+     ]
+    },
+    {
+     "name": "yukicoder",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://clist.by/resources/",
+     "path": "",
+     "why": "enumerates hundreds of judges worldwide"
+    },
+    {
+     "kind": "url",
+     "ref": "https://zh.wikipedia.org/wiki/在线评测系统",
+     "path": "",
+     "why": "Chinese wiki list of judges"
+    }
+   ]
+  },
+  {
+   "kind": "open-source and hosted judge engines",
+   "why": "The sources list sites people visit, not the software that runs contests, so judge engines outside the famous few are missing.",
+   "answers": [
+    {
+     "name": "Judge0",
+     "aliases": []
+    },
+    {
+     "name": "HUSTOJ",
+     "aliases": []
+    },
+    {
+     "name": "QDUOJ",
+     "aliases": [
+      "QingdaoU OnlineJudge"
+     ]
+    },
+    {
+     "name": "Hydro",
+     "aliases": [
+      "HydroOJ"
+     ]
+    },
+    {
+     "name": "SIO2",
+     "aliases": [
+      "oioioi",
+      "SIO2Project"
+     ]
+    },
+    {
+     "name": "BOCA",
+     "aliases": [
+      "BOCA Online Contest Administrator"
+     ]
+    },
+    {
+     "name": "Yandex.Contest",
+     "aliases": [
+      "Yandex Contest"
+     ]
+    },
+    {
+     "name": "CodeRunner",
+     "aliases": [
+      "Moodle CodeRunner"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/online-judge",
+     "path": "",
+     "why": "GitHub topic enumerating judge engines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Online_judge",
+     "path": "",
+     "why": "names judge systems"
+    }
+   ]
+  },
+  {
+   "kind": "learner kata, puzzle and interview-test sites",
+   "why": "awesome-cp lists competitive-programming judges, not beginner exercise sites or employer screening platforms that still score code automatically.",
+   "answers": [
+    {
+     "name": "CheckiO",
+     "aliases": []
+    },
+    {
+     "name": "Edabit",
+     "aliases": []
+    },
+    {
+     "name": "CodeAbbey",
+     "aliases": []
+    },
+    {
+     "name": "The Python Challenge",
+     "aliases": [
+      "pythonchallenge.com"
+     ]
+    },
+    {
+     "name": "Rosalind",
+     "aliases": []
+    },
+    {
+     "name": "Coderbyte",
+     "aliases": []
+    },
+    {
+     "name": "CodeSignal",
+     "aliases": [
+      "CodeFights"
+     ]
+    },
+    {
+     "name": "Codility",
+     "aliases": []
+    },
+    {
+     "name": "Anarchy Golf",
+     "aliases": [
+      "golf.shinh.org"
+     ]
+    },
+    {
+     "name": "code.golf",
+     "aliases": [
+      "Code Golf"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "jwasham/coding-interview-university",
+     "path": "README.md",
+     "why": "lists coding-practice and interview sites"
+    },
+    {
+     "kind": "url",
+     "ref": "https://clist.by/resources/",
+     "path": "",
+     "why": "includes practice sites"
+    }
+   ]
+  },
+  {
+   "kind": "non-US company-sponsored contest brands",
+   "why": "awesome-cp lists platforms rather than contest brands, and the English category underrepresents Russian and European corporate contests.",
+   "answers": [
+    {
+     "name": "Yandex.Algorithm",
+     "aliases": [
+      "Yandex Algorithm"
+     ]
+    },
+    {
+     "name": "Yandex Cup",
+     "aliases": []
+    },
+    {
+     "name": "VK Cup",
+     "aliases": []
+    },
+    {
+     "name": "Russian Code Cup",
+     "aliases": [
+      "RCC"
+     ]
+    },
+    {
+     "name": "Hash Code",
+     "aliases": [
+      "Google Hash Code"
+     ]
+    },
+    {
+     "name": "Bubble Cup",
+     "aliases": []
+    },
+    {
+     "name": "Reply Code Challenge",
+     "aliases": [
+      "Reply Challenges"
+     ]
+    },
+    {
+     "name": "Deadline24",
+     "aliases": []
+    },
+    {
+     "name": "IEEEXtreme",
+     "aliases": [
+      "IEEE Xtreme"
+     ]
+    },
+    {
+     "name": "Open Cup",
+     "aliases": [
+      "Open Cup named after E.V. Pankratiev",
+      "Grand Prix"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://clist.by/resources/",
+     "path": "",
+     "why": "tracks contest series by host"
+    },
+    {
+     "kind": "url",
+     "ref": "https://codeforces.com/contests",
+     "path": "",
+     "why": "hosts many sponsor series"
+    }
+   ]
+  },
+  {
+   "kind": "AI and bot-programming game contests",
+   "why": "Bot contests are scored by ranking matches, not by test-case judges, so neither a CP list nor a programming-contest category files them.",
+   "answers": [
+    {
+     "name": "CodinGame",
+     "aliases": []
+    },
+    {
+     "name": "Battlecode",
+     "aliases": [
+      "MIT Battlecode"
+     ]
+    },
+    {
+     "name": "Halite",
+     "aliases": [
+      "Two Sigma Halite"
+     ]
+    },
+    {
+     "name": "Russian AI Cup",
+     "aliases": []
+    },
+    {
+     "name": "Google AI Challenge",
+     "aliases": [
+      "AI Challenge"
+     ]
+    },
+    {
+     "name": "Lux AI Challenge",
+     "aliases": [
+      "Lux AI"
+     ]
+    },
+    {
+     "name": "Terminal",
+     "aliases": [
+      "Correlation One Terminal"
+     ]
+    },
+    {
+     "name": "AIIDE StarCraft AI Competition",
+     "aliases": [
+      "StarCraft AI Competition"
+     ]
+    },
+    {
+     "name": "Botzone",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Artificial intelligence competitions",
+     "path": "",
+     "why": "enumerates AI and bot contests"
+    }
+   ]
+  },
+  {
+   "kind": "recent seasonal puzzle events (Advent of Code style)",
+   "why": "Newer events that run on their own sites appeared after the curated list and have no Wikipedia articles yet.",
+   "answers": [
+    {
+     "name": "Everybody Codes",
+     "aliases": []
+    },
+    {
+     "name": "Hanukkah of Data",
+     "aliases": []
+    },
+    {
+     "name": "Synacor Challenge",
+     "aliases": []
+    },
+    {
+     "name": "i18n puzzles",
+     "aliases": [
+      "i18n-puzzles"
+     ]
+    },
+    {
+     "name": "The Weekly Challenge",
+     "aliases": [
+      "Perl Weekly Challenge"
+     ]
+    },
+    {
+     "name": "Advent of TypeScript",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Bogdanp/awesome-advent-of-code",
+     "path": "README.md",
+     "why": "lists similar events"
+    }
+   ]
+  },
+  {
+   "kind": "defunct or older international contests",
+   "why": "awesome-cp tracks live sites, and Wikipedia's category lacks articles for many past online contests.",
+   "answers": [
+    {
+     "name": "Internet Problem Solving Contest",
+     "aliases": [
+      "IPSC"
+     ]
+    },
+    {
+     "name": "ICFP Programming Contest",
+     "aliases": [
+      "ICFP Contest"
+     ]
+    },
+    {
+     "name": "Al Zimmermann's Programming Contests",
+     "aliases": [
+      "AZsPCs"
+     ]
+    },
+    {
+     "name": "TopCoder Collegiate Challenge",
+     "aliases": [
+      "TCCC"
+     ]
+    },
+    {
+     "name": "Intel Threading Challenge",
+     "aliases": []
+    },
+    {
+     "name": "Microsoft Q# Coding Contest",
+     "aliases": [
+      "Q# Coding Contest"
+     ]
+    },
+    {
+     "name": "CodeChef SnackDown",
+     "aliases": [
+      "SnackDown"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Competitive_programming",
+     "path": "",
+     "why": "history section names past contests"
+    },
+    {
+     "kind": "url",
+     "ref": "https://clist.by/resources/",
+     "path": "",
+     "why": "keeps archived contest series"
+    }
+   ]
+  }
+ ]
+}

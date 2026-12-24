@@ -1,10 +1,38 @@
 {
+ "AFFiNE": [
+  {
+   "source": "url:https://github.com/topics/wiki",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/brettkromkamp/awesome-knowledge-management/README.md",
+   "text": "AFFiNE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "AboutUs.com": [
   {
    "source": "https://en.wikipedia.org/wiki/AboutUs.com",
    "text": "Wiki Internet domain directory",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "AgentsKB": [
+  {
+   "source": "https://github.com/brettkromkamp/awesome-knowledge-management/README.md",
+   "text": "AgentsKB",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Amapedia": [
@@ -15,6 +43,22 @@
    "when": "2026-12-07"
   }
  ],
+ "AmuseWiki": [
+  {
+   "source": "https://awesome-selfhosted.net/tags/wikis.html",
+   "text": "AmuseWiki",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Anytype": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "ArchWiki": [
   {
    "source": "model memory",
@@ -23,11 +67,41 @@
    "when": "2026-12-06"
   }
  ],
+ "Archivy": [
+  {
+   "source": "https://github.com/brettkromkamp/awesome-knowledge-management/README.md",
+   "text": "Archivy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Artificial Brain Networked notebook": [
+  {
+   "source": "https://github.com/brettkromkamp/awesome-knowledge-management/README.md",
+   "text": "Artificial Brain Networked notebook",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "AtWiki": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called @wiki",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Athens Research": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/brettkromkamp/awesome-knowledge-management/README.md",
+   "text": "Athens",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Azure DevOps Wiki": [
@@ -97,12 +171,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Capacities": [
+  {
+   "source": "https://github.com/brettkromkamp/awesome-knowledge-management/README.md",
+   "text": "Capacities",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Central Desktop": [
   {
    "source": "https://en.wikipedia.org/wiki/Central_Desktop",
    "text": "Wiki hosting service",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "ChatCrystal": [
+  {
+   "source": "https://github.com/brettkromkamp/awesome-knowledge-management/README.md",
+   "text": "ChatCrystal",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Choral Public Domain Library": [
@@ -121,12 +211,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Cog": [
+  {
+   "source": "https://github.com/brettkromkamp/awesome-knowledge-management/README.md",
+   "text": "Cog",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "ConcourseConnect": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_wiki_software",
    "text": "ConcourseConnect",
    "via": "authority-finds.py (wiki.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Cotoami": [
+  {
+   "source": "https://github.com/brettkromkamp/awesome-knowledge-management/README.md",
+   "text": "Cotoami",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Debian Wiki": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Dendron": [
@@ -151,6 +265,14 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Documize": [
+  {
+   "source": "https://awesome-selfhosted.net/tags/wikis.html",
+   "text": "Documize",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "EcuRed": [
@@ -212,6 +334,22 @@
    "when": "2026-12-07"
   }
  ],
+ "Esolang Wiki": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Esolang Wiki, Esolangs",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Falconer": [
+  {
+   "source": "https://github.com/brettkromkamp/awesome-knowledge-management/README.md",
+   "text": "Falconer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "FamilySearch Research Wiki": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_wiki_software",
@@ -236,6 +374,38 @@
    "text": "Family History Research Wiki",
    "via": "authority-finds.py (wiki.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Feather Wiki": [
+  {
+   "source": "github:awesome-selfhosted/awesome-selfhosted README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:awesome-selfhosted/awesome-selfhosted-data software",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://awesome-selfhosted.net/tags/wikis.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called FeatherWiki",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://awesome-selfhosted.net/tags/wikis.html",
+   "text": "Feather Wiki",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "FitNesse": [
@@ -314,6 +484,20 @@
    "when": "2026-12-06"
   }
  ],
+ "Gentoo Wiki": [
+  {
+   "source": "url:https://www.mediawiki.org/wiki/Sites_using_MediaWiki/en",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Giant Bomb": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_wiki_software",
@@ -380,6 +564,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Gramax": [
+  {
+   "source": "https://github.com/brettkromkamp/awesome-knowledge-management/README.md",
+   "text": "Gramax",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Guru": [
   {
    "source": "model memory",
@@ -404,12 +596,60 @@
    "when": "2026-12-07"
   }
  ],
+ "HaskellWiki": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Haskell Wiki",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Helpjuice": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hiki": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hypernote": [
+  {
+   "source": "https://github.com/brettkromkamp/awesome-knowledge-management/README.md",
+   "text": "Hypernote",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "ICANNWiki": [
   {
    "source": "https://en.wikipedia.org/wiki/ICANNWiki",
    "text": "Wiki about ICANN and Internet Governance",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "IWE": [
+  {
+   "source": "https://github.com/brettkromkamp/awesome-knowledge-management/README.md",
+   "text": "IWE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "IdeaFlow": [
+  {
+   "source": "https://github.com/brettkromkamp/awesome-knowledge-management/README.md",
+   "text": "IdeaFlow",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Infogalactic": [
@@ -472,6 +712,30 @@
    "when": "2026-12-07"
   }
  ],
+ "KeepRule": [
+  {
+   "source": "https://github.com/brettkromkamp/awesome-knowledge-management/README.md",
+   "text": "KeepRule",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Knovigator": [
+  {
+   "source": "https://github.com/brettkromkamp/awesome-knowledge-management/README.md",
+   "text": "Knovigator",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kuku": [
+  {
+   "source": "https://github.com/brettkromkamp/awesome-knowledge-management/README.md",
+   "text": "Kuku",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Kwiki": [
   {
    "source": "model memory",
@@ -495,6 +759,14 @@
    "when": "2026-12-06"
   }
  ],
+ "LeafWiki": [
+  {
+   "source": "https://awesome-selfhosted.net/tags/wikis.html",
+   "text": "LeafWiki",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Marefa": [
   {
    "source": "https://en.wikipedia.org/wiki/Marefa",
@@ -511,12 +783,28 @@
    "when": "2026-12-07"
   }
  ],
+ "Memotron": [
+  {
+   "source": "https://github.com/brettkromkamp/awesome-knowledge-management/README.md",
+   "text": "Memotron",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "MicroWiki": [
   {
    "source": "https://en.wikipedia.org/wiki/MicroWiki",
    "text": "Online encyclopedia for micronations",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "MindBase": [
+  {
+   "source": "https://github.com/brettkromkamp/awesome-knowledge-management/README.md",
+   "text": "MindBase",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "MindTouch": [
@@ -531,6 +819,14 @@
    "text": "MindTouch",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Mindwork": [
+  {
+   "source": "https://github.com/brettkromkamp/awesome-knowledge-management/README.md",
+   "text": "Mindwork",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "MojoMojo": [
@@ -557,12 +853,74 @@
    "when": "2026-12-06"
   }
  ],
+ "Mycorrhiza Wiki": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Mycorrhiza",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Nico Nico Pedia": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Niconico Daihyakka, Nicopedia",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "NixOS Wiki": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Nodus": [
+  {
+   "source": "https://github.com/brettkromkamp/awesome-knowledge-management/README.md",
+   "text": "Nodus",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Notejoy": [
+  {
+   "source": "https://github.com/brettkromkamp/awesome-knowledge-management/README.md",
+   "text": "Notejoy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Nuclino": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "OATS": [
+  {
+   "source": "https://github.com/brettkromkamp/awesome-knowledge-management/README.md",
+   "text": "OATS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "OSDev Wiki": [
+  {
+   "source": "url:https://www.mediawiki.org/wiki/Sites_using_MediaWiki/en",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called OSDev, OSDev.org",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Oddmuse": [
@@ -591,6 +949,26 @@
    "text": "Open protein structure annotation network",
    "via": "authority-finds.py (wiki.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "OpenStreetMap Wiki": [
+  {
+   "source": "url:https://wikiindex.org/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://www.mediawiki.org/wiki/Sites_using_MediaWiki/en",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called OSM Wiki",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "OpenWetWare": [
@@ -647,6 +1025,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Pixiv Encyclopedia": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Pixiv Dic, Pixiv Hyakka Jiten",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "PlanetPhysics": [
   {
    "source": "https://en.wikipedia.org/wiki/PlanetPhysics",
@@ -661,6 +1047,14 @@
    "text": "American software design pattern repository",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "ProWiki": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Qiuwen Baike": [
@@ -691,12 +1085,52 @@
    "when": "2026-12-07"
   }
  ],
+ "Raneto": [
+  {
+   "source": "github:awesome-selfhosted/awesome-selfhosted README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:awesome-selfhosted/awesome-selfhosted-data software",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://awesome-selfhosted.net/tags/wikis.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://awesome-selfhosted.net/tags/wikis.html",
+   "text": "Raneto",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Referata": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Relanote": [
+  {
+   "source": "https://github.com/brettkromkamp/awesome-knowledge-management/README.md",
+   "text": "Relanote",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Rigveda Wiki": [
@@ -713,6 +1147,14 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Rumin (Beta)": [
+  {
+   "source": "https://github.com/brettkromkamp/awesome-knowledge-management/README.md",
+   "text": "Rumin (Beta)",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "SCP Foundation": [
@@ -753,6 +1195,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Scrapbox": [
+  {
+   "source": "https://github.com/brettkromkamp/awesome-knowledge-management/README.md",
+   "text": "Scrapbox",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "ScrewTurn Wiki": [
   {
    "source": "unknown",
@@ -766,6 +1216,38 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SiYuan": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SiYuan Note",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sigma": [
+  {
+   "source": "https://github.com/brettkromkamp/awesome-knowledge-management/README.md",
+   "text": "Sigma",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SilverBullet": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Silver Bullet, silverbullet.md",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Simple English Wikipedia": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Simple Wikipedia",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Slab": [
@@ -798,6 +1280,30 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Stemic": [
+  {
+   "source": "https://github.com/brettkromkamp/awesome-knowledge-management/README.md",
+   "text": "Stemic",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Stroll": [
+  {
+   "source": "https://github.com/brettkromkamp/awesome-knowledge-management/README.md",
+   "text": "Stroll",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SwarmVault": [
+  {
+   "source": "https://github.com/brettkromkamp/awesome-knowledge-management/README.md",
+   "text": "SwarmVault",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "TV Tropes": [
@@ -866,6 +1372,14 @@
    "when": "2026-12-07"
   }
  ],
+ "The Graph OS": [
+  {
+   "source": "https://github.com/brettkromkamp/awesome-knowledge-management/README.md",
+   "text": "The Graph OS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "The Hidden Wiki": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_wiki_software",
@@ -893,6 +1407,30 @@
    "when": "2026-12-06"
   }
  ],
+ "ThoughtDAG": [
+  {
+   "source": "https://github.com/brettkromkamp/awesome-knowledge-management/README.md",
+   "text": "ThoughtDAG",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TiddlyWiki": [
+  {
+   "source": "https://github.com/brettkromkamp/awesome-knowledge-management/README.md",
+   "text": "TiddlyRoam",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TideMind": [
+  {
+   "source": "https://github.com/brettkromkamp/awesome-knowledge-management/README.md",
+   "text": "TideMind",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "TipiWiki": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_wiki_software",
@@ -910,6 +1448,14 @@
    "when": "2026-12-06"
   }
  ],
+ "TopicSplit": [
+  {
+   "source": "https://github.com/brettkromkamp/awesome-knowledge-management/README.md",
+   "text": "TopicSplit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Trilium Notes": [
   {
    "source": "model memory",
@@ -924,6 +1470,14 @@
    "text": "South Korean conservative wiki",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "VeryQuickWiki": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called VQWiki, Very Quick Wiki",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Vienna History Wiki": [
@@ -965,6 +1519,14 @@
    "when": "2026-12-06"
   }
  ],
+ "WakkaWiki": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Wakka",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "WeRelate": [
   {
    "source": "https://en.wikipedia.org/wiki/WeRelate",
@@ -973,12 +1535,28 @@
    "when": "2026-12-07"
   }
  ],
+ "WiKiss": [
+  {
+   "source": "https://awesome-selfhosted.net/tags/wikis.html",
+   "text": "WiKiss",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "WikID": [
   {
    "source": "https://en.wikipedia.org/wiki/WikID",
    "text": "Industrial design wiki",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Wiki-Go": [
+  {
+   "source": "https://awesome-selfhosted.net/tags/wikis.html",
+   "text": "Wiki-Go",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Wiki.gg": [
@@ -1003,6 +1581,14 @@
    "text": "WikiApiary",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "WikiDocs": [
+  {
+   "source": "https://awesome-selfhosted.net/tags/wikis.html",
+   "text": "WikiDocs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "WikiFoundry": [
@@ -1080,6 +1666,14 @@
    "when": "2026-12-07"
   }
  ],
+ "WikiZnanie": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Wikiznanie",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "WikidPad": [
   {
    "source": "model memory",
@@ -1117,6 +1711,20 @@
    "under": "Wikipedia Category:Wikis (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Wikimedia Incubator": [
+  {
+   "source": "url:https://meta.wikimedia.org/wiki/Complete_list_of_Wikimedia_projects",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Incubator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Wikipedia": [
@@ -1165,6 +1773,20 @@
    "when": "2026-12-06"
   }
  ],
+ "Wikitech": [
+  {
+   "source": "url:https://meta.wikimedia.org/wiki/Complete_list_of_Wikimedia_projects",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Wikiversity": [
   {
    "source": "model memory",
@@ -1179,6 +1801,14 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Wikmd": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Yellowikis": [
@@ -1213,12 +1843,106 @@
    "when": "2026-12-06"
   }
  ],
+ "cppreference": [
+  {
+   "source": "url:https://www.mediawiki.org/wiki/Sites_using_MediaWiki/en",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called cppreference.com",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "django-wiki": [
+  {
+   "source": "github:awesome-selfhosted/awesome-selfhosted README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:awesome-selfhosted/awesome-selfhosted-data software",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://awesome-selfhosted.net/tags/wikis.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Django Wiki, django wiki",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://awesome-selfhosted.net/tags/wikis.html",
+   "text": "django-wiki",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "exegesis": [
+  {
+   "source": "https://github.com/brettkromkamp/awesome-knowledge-management/README.md",
+   "text": "exegesis",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "lifeos-cli": [
+  {
+   "source": "https://github.com/brettkromkamp/awesome-knowledge-management/README.md",
+   "text": "lifeos-cli",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mindlib": [
+  {
+   "source": "https://github.com/brettkromkamp/awesome-knowledge-management/README.md",
+   "text": "mindlib",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "nLab": [
   {
    "source": "https://en.wikipedia.org/wiki/NLab",
    "text": "Wiki for mathematics, physics, and philosophy",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "notegraph": [
+  {
+   "source": "https://github.com/brettkromkamp/awesome-knowledge-management/README.md",
+   "text": "notegraph",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tela": [
+  {
+   "source": "https://github.com/brettkromkamp/awesome-knowledge-management/README.md",
+   "text": "tela",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "wreeto": [
+  {
+   "source": "https://github.com/brettkromkamp/awesome-knowledge-management/README.md",
+   "text": "wreeto",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ]
 }

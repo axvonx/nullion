@@ -232,3 +232,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/profiler.md: 1.
 - Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 19:18 UTC (Sonnet; its 7 unsure to Opus, which answered 7; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (53): ANTS Performance Profiler, ATOM, AlgoProf, Amazon CodeGuru Profiler, Android Studio Profiler, Caliper, Clinic.js, Coz, DCPI, DJXPerf, Elastic Universal Profiling, Google Cloud Profiler, Google-Wide Profiling, NVIDIA Nsight Graphics, Open SpeedShop, PIX, Paradyn, QPT, RAD Telemetry, Radeon GPU Profiler, SciTech .NET Memory Profiler, Simpleperf, Snapdragon Profiler, SpeedShop, Strobelight, Unreal Insights, easy_profiler, gProfiler, honest-profiler, microprofile, mpiP, CARM, ELuaProfiler, Extra-P, Linaro MAP, Linaro Performance Reports, MAQAO, MERIC, OPARI2, Vulkan Profiler, Kokkos Tools, loli_profiler, malt, memtrail, memtt, micro-profiler, ofxTimeMeasurements, Omnitrace, Orbit, pLua, pyflame, Radeon Compute Profiler, traceshark.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/profiler.md: 16.
+- Left for you in the Inbox: 3 (3 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

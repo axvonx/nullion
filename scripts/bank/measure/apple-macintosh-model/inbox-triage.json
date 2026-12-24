@@ -1,4 +1,81 @@
 {
+ "Air": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Fragment from a table, not a model name"
+  }
+ ],
+ "Angel": [
+  {
+   "first_why": "Possible codename; unclear if Apple documentation uses it",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Codename only, not an Apple-documented model name"
+  }
+ ],
+ "Apple Network Server": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Real Apple server model"
+  }
+ ],
+ "Apple Workgroup Server": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Bare series name covering several models"
+  }
+ ],
+ "Apple Workgroup Server 9150": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Real Apple server model"
+  }
+ ],
+ "HomeView": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Not a Mac model; table fragment"
+  }
+ ],
+ "Mac Studio (2025)": [
+  {
+   "of": "Mac Studio",
+   "outcome": "aliased to Mac Studio",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Year-tagged variant of Mac Studio"
+  }
+ ],
+ "Mac mini (M4)": [
+  {
+   "of": "Mac mini",
+   "outcome": "aliased to Mac mini",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Chip-tagged variant of Mac mini"
+  }
+ ],
  "MacBook (12-inch)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
@@ -12,6 +89,13 @@
    "run": "precision check 1/2; flagged (stayed in the Inbox): PowerBook 550 (Real shipped model? No: the PowerBook 500 series comprised the 520, 540, 550c, so the 'PowerBook 550' name does not match a real Apple model (the real one is PowerBook 550c). The list entry may be a misspelling/variant of PowerBook 550c, so it is not a distinct answer.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:09 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 01:13 UTC",
    "why": ""
   }
  ],
@@ -29,6 +113,52 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:09 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 01:13 UTC",
+   "why": ""
+  }
+ ],
+ "MacBook (black)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 01:13 UTC",
+   "why": ""
+  }
+ ],
+ "MacBook Air (M3)": [
+  {
+   "of": "MacBook Air",
+   "outcome": "aliased to MacBook Air",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Chip-tagged variant of MacBook Air"
+  }
+ ],
+ "MacBook Air 13-inch (M3)": [
+  {
+   "of": "MacBook Air",
+   "outcome": "aliased to MacBook Air",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Size and chip variant of MacBook Air"
+  }
+ ],
+ "MacBook Air 13-inch (M4)": [
+  {
+   "of": "MacBook Air",
+   "outcome": "aliased to MacBook Air",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Size and chip variant of MacBook Air"
   }
  ],
  "MacBook Air M1": [
@@ -44,6 +174,15 @@
    "why": "M1 2020 generation of MacBook Air; chip suffix marks a variant"
   }
  ],
+ "MacBook Neo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Real Apple laptop model"
+  }
+ ],
  "MacBook Pro (15-inch, Aluminum)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
@@ -57,6 +196,13 @@
    "run": "precision check 1/2; flagged (stayed in the Inbox): PowerBook 550 (Real shipped model? No: the PowerBook 500 series comprised the 520, 540, 550c, so the 'PowerBook 550' name does not match a real Apple model (the real one is PowerBook 550c). The list entry may be a misspelling/variant of PowerBook 550c, so it is not a distinct answer.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:09 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 01:13 UTC",
    "why": ""
   }
  ],
@@ -74,6 +220,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:09 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 01:13 UTC",
+   "why": ""
   }
  ],
  "MacBook Pro (17-inch, Aluminum)": [
@@ -90,6 +243,43 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:09 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 01:13 UTC",
+   "why": ""
+  }
+ ],
+ "MacBook Pro (M4)": [
+  {
+   "of": "MacBook Pro",
+   "outcome": "aliased to MacBook Pro",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Chip-tagged variant of MacBook Pro"
+  }
+ ],
+ "MacBook Pro 14-inch (M3)": [
+  {
+   "of": "MacBook Pro",
+   "outcome": "aliased to MacBook Pro",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Size and chip variant of MacBook Pro"
+  }
+ ],
+ "MacBook Pro 14-inch (M5)": [
+  {
+   "of": "MacBook Pro",
+   "outcome": "aliased to MacBook Pro",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Size and chip variant of MacBook Pro"
   }
  ],
  "MacBook Pro with Retina display": [
@@ -103,6 +293,25 @@
    "verdict": "alias",
    "when": "2026-12-22 05:09 UTC",
    "why": "Apple's name for a MacBook Pro generation, not a separate model"
+  }
+ ],
+ "Macintosh": [
+  {
+   "of": "Macintosh 128K",
+   "outcome": "aliased to Macintosh 128K",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Original Macintosh's launch name"
+  }
+ ],
+ "Macintosh 20th Anniversary": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Twentieth Anniversary Macintosh, real shipped model"
   }
  ],
  "Macintosh Centris/Quadra 610": [
@@ -147,6 +356,222 @@
    "why": "Macintosh NC was a real Apple Mac model (Mac NC), listed in List of Mac models."
   }
  ],
+ "Macintosh Performa 5200": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Real Performa model, like Performa 6400"
+  }
+ ],
+ "Macintosh Performa 5400": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Real Performa model"
+  }
+ ],
+ "Macintosh Performa 6200": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Real Performa model"
+  }
+ ],
+ "Mini Tower": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Case form-factor label, not a model name"
+  }
+ ],
+ "Paladin": [
+  {
+   "first_why": "Codename; unclear if Apple documentation uses it",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Internal codename, not a shipped model name"
+  }
+ ],
+ "Performa 520": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Real Performa model"
+  }
+ ],
+ "Performa 5260/120": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Real Performa model"
+  }
+ ],
+ "Performa 5280/120": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Real Performa model"
+  }
+ ],
+ "Performa 5300CD DE": [
+  {
+   "first_why": "Regional edition variant of Performa 5300CD; unclear status",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Performa 5300CD",
+   "outcome": "aliased to Performa 5300CD",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Director's Edition bundle of the Performa 5300CD"
+  }
+ ],
+ "Performa 5400/160": [
+  {
+   "of": "Performa 5400",
+   "outcome": "left: alias of 'Performa 5400', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "CPU-speed configuration of Performa 5400"
+  }
+ ],
+ "Performa 5400/180": [
+  {
+   "of": "Performa 5400",
+   "outcome": "left: alias of 'Performa 5400', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "CPU-speed configuration of Performa 5400"
+  }
+ ],
+ "Performa 5430": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Distinct Apple Performa model name"
+  }
+ ],
+ "Performa 5440": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Distinct Apple Performa model name"
+  }
+ ],
+ "Performa 560 Money Edition": [
+  {
+   "first_why": "Bundle edition of Performa 560; may be a configuration",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Performa 560",
+   "outcome": "aliased to Performa 560",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Software bundle edition of the Performa 560"
+  }
+ ],
+ "Performa 600CD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Real Performa model (Macintosh IIvi variant)"
+  }
+ ],
+ "Performa 630CD DOS Compatible": [
+  {
+   "of": "Performa 630CD",
+   "outcome": "aliased to Performa 630CD",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "DOS Compatible variant; reference markup in name"
+  }
+ ],
+ "Performa 6320CD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Real Performa model"
+  }
+ ],
+ "Performa 6400 /200 Video Editing Edition": [
+  {
+   "of": "Performa 6400",
+   "outcome": "aliased to Performa 6400",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Bundle edition of Performa 6400"
+  }
+ ],
+ "Performa 6400/180": [
+  {
+   "of": "Performa 6400",
+   "outcome": "aliased to Performa 6400",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Clock-speed configuration of Performa 6400"
+  }
+ ],
+ "Performa 6400/200": [
+  {
+   "of": "Performa 6400",
+   "outcome": "aliased to Performa 6400",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Clock-speed configuration of Performa 6400"
+  }
+ ],
+ "Performa 640CD DOS Compatible": [
+  {
+   "of": "Performa 640CD",
+   "outcome": "aliased to Performa 640CD",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "DOS Compatible variant; reference markup in name"
+  }
+ ],
+ "Power Mac G4 Digital Audio": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Real Power Mac G4 model, Apple's own name"
+  }
+ ],
  "Power Mac G4 Graphite": [
   {
    "of": "Power Mac G4",
@@ -157,6 +582,15 @@
    "why": "Graphite is a nickname for early Power Mac G4 revision"
   }
  ],
+ "Power Mac G4 Mirrored Drive Doors": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Real Power Mac G4 model, Apple's own name"
+  }
+ ],
  "Power Mac G4 Quicksilver": [
   {
    "of": "Power Mac G4",
@@ -165,6 +599,53 @@
    "verdict": "alias",
    "when": "2026-12-18 01:51 UTC",
    "why": "Quicksilver is a nickname for a Power Mac G4 revision"
+  }
+ ],
+ "Power Macintosh": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Bare series name covering many models"
+  }
+ ],
+ "Power Macintosh 6100/60": [
+  {
+   "of": "Power Macintosh 6100",
+   "outcome": "aliased to Power Macintosh 6100",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Clock-speed configuration of 6100"
+  }
+ ],
+ "Power Macintosh 6300/160": [
+  {
+   "of": "Power Macintosh 6300",
+   "outcome": "aliased to Power Macintosh 6300",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Clock-speed configuration of 6300"
+  }
+ ],
+ "Power Macintosh G3 Blue and White": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Real Power Mac G3 model, Apple's own name"
+  }
+ ],
+ "PowerBook 1400c": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Real PowerBook 1400 model name used by Apple"
   }
  ],
  "PowerBook 1400c/cs": [
@@ -178,6 +659,24 @@
    "verdict": "alias",
    "when": "2026-12-18 01:51 UTC",
    "why": "Combined name for the 1400c and 1400cs variants of PowerBook 1400"
+  }
+ ],
+ "PowerBook 500": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Series covering 520, 540, 550c and others"
+  }
+ ],
+ "PowerBook 500 series": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Series name covering several models"
   }
  ],
  "PowerBook 550": [
@@ -194,6 +693,146 @@
    "verdict": "accept",
    "when": "2026-12-22 05:09 UTC",
    "why": "PowerBook 550c is real, but Apple's list names PowerBook 500 series; 550 is a plausible named model."
+  },
+  {
+   "first_why": "PowerBook 550c exists; unclear whether plain 550 shipped",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "PowerBook 550c",
+   "outcome": "aliased to PowerBook 550c",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Only the 550c shipped; plain 550 is a shortened form"
+  }
+ ],
+ "PowerBook FireWire": [
+  {
+   "first_why": "Real machine (Pismo); Apple's name form uncertain",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Apple's official name for the Pismo: PowerBook (FireWire)"
+  }
+ ],
+ "PowerBook G3 (PDQ)": [
+  {
+   "first_why": "Real PowerBook G3 variant known by nickname PDQ",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "PowerBook G3 Series",
+   "outcome": "left: alias of 'PowerBook G3 Series', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "PDQ is the Wallstreet II revision of the PowerBook G3 Series"
+  }
+ ],
+ "PowerBook G3 Kanga": [
+  {
+   "first_why": "Real G3 model by codename; Apple used PowerBook G3 Series",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "PowerBook G3",
+   "outcome": "aliased to PowerBook G3",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Kanga is the codename of the original 1997 PowerBook G3"
+  }
+ ],
+ "PowerBook G3 Lombard": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Real shipped PowerBook G3, widely used name"
+  }
+ ],
+ "PowerBook G3 Pismo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Real shipped PowerBook G3, widely used name"
+  }
+ ],
+ "PowerBook G3 Series": [
+  {
+   "first_why": "Series name; several PowerBook G3 models",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Apple's official model name for the Wallstreet PowerBook G3"
+  }
+ ],
+ "PowerBook G3 Wallstreet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Real shipped PowerBook G3, widely used name"
+  }
+ ],
+ "PowerBook G3 Wallstreet II": [
+  {
+   "first_why": "Real PowerBook G3 model by nickname; Apple's name unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "PowerBook G3 Series",
+   "outcome": "left: alias of 'PowerBook G3 Series', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Wallstreet II is a PowerBook G3 Series revision"
+  }
+ ],
+ "PowerBook G4 12-inch": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Real PowerBook G4 model"
+  }
+ ],
+ "PowerBook G4 Aluminum": [
+  {
+   "first_why": "Covers several sizes; not one model name",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Common name for aluminum PowerBook G4 models, like the accepted PowerBook G4 Titanium"
+  }
+ ],
+ "PowerCD": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Apple CD-ROM drive, an accessory not a Mac"
+  }
+ ],
+ "Quadra": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Series name, ruled out"
   }
  ],
  "Xserve G4 Cluster Node": [
@@ -222,6 +861,16 @@
    "why": "Real Apple cluster-node variant of Xserve G5, not a separate model line"
   }
  ],
+ "iBook G3 Clamshell": [
+  {
+   "of": "iBook G3",
+   "outcome": "aliased to iBook G3",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Nickname for the first iBook G3"
+  }
+ ],
  "iBook G3 Snow 14-inch": [
   {
    "of": "iBook G3",
@@ -246,6 +895,42 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:09 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 01:13 UTC",
+   "why": ""
+  }
+ ],
+ "iMac 24-inch (M3)": [
+  {
+   "of": "iMac",
+   "outcome": "aliased to iMac",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Size and chip variant of iMac"
+  }
+ ],
+ "iMac 24-inch (M4)": [
+  {
+   "of": "iMac",
+   "outcome": "aliased to iMac",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Size and chip variant of iMac"
+  }
+ ],
+ "iMac DV": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Real iMac G3 model name"
   }
  ],
  "iMac G3 (Slot Loading)": [
@@ -262,6 +947,22 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:09 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 01:13 UTC",
+   "why": ""
+  }
+ ],
+ "iMac with Retina 5K display": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Apple's name for a real iMac model"
   }
  ]
 }

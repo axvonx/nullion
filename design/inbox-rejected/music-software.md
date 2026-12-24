@@ -38,3 +38,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Music Center for PC (suggested: heisenbug) — Sony music transfer/management software, not music-making
 - The Orchestra (suggested: leak) — Educational iPad app about the orchestra, not for making music
 - Virtual Piano (suggested: npe) — Generic term for on-screen pianos, not one named program
+
+## 2026-12-22
+
+- Cross DJ | Cross/CrossDJ (suggested: npe) — DJ mixing software; performance mixing of existing tracks, not music creation, and not in scope list
+- The Vocaloid Collection (suggested: npe) — The Vocaloid Collection is a video game/album compilation, not music software.

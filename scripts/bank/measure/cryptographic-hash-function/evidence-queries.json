@@ -764,5 +764,675 @@
    "sha512-224",
    null
   ]
+ ],
+ "ARIRANG": [
+  [
+   "arirang",
+   "hash"
+  ]
+ ],
+ "FFT-Hash": [
+  [
+   "fft-hash",
+   null
+  ],
+  [
+   "fft hash",
+   null
+  ]
+ ],
+ "Edon-R": [
+  [
+   "edon-r",
+   null
+  ],
+  [
+   "edon-r",
+   "hash"
+  ]
+ ],
+ "Blender": [
+  [
+   "blender",
+   "sha-3"
+  ],
+  [
+   "blender",
+   "hash"
+  ]
+ ],
+ "Monolith": [
+  [
+   "monolith",
+   "hash"
+  ],
+  [
+   "monolith",
+   "zk"
+  ]
+ ],
+ "Griffin": [
+  [
+   "griffin",
+   "hash"
+  ],
+  [
+   "griffin",
+   "zk"
+  ]
+ ],
+ "PHOTON": [
+  [
+   "photon",
+   "hash"
+  ],
+  [
+   "photon-beetle",
+   "lightweight"
+  ]
+ ],
+ "Cheetah": [
+  [
+   "cheetah",
+   "hash"
+  ],
+  [
+   "cheetah",
+   "sha-3"
+  ]
+ ],
+ "DCH": [
+  [
+   "dch",
+   "sha-3"
+  ],
+  [
+   "dch",
+   "hash"
+  ]
+ ],
+ "Tangle [ 4 ] [ 63 ]": [
+  [
+   "tangle",
+   "sha-3"
+  ],
+  [
+   "tangle",
+   "hash"
+  ]
+ ],
+ "Rescue-Prime": [
+  [
+   "rescue-prime",
+   null
+  ],
+  [
+   "rescue prime",
+   null
+  ]
+ ],
+ "CellHash": [
+  [
+   "cellhash",
+   null
+  ],
+  [
+   "cell hash",
+   "cellular"
+  ]
+ ],
+ "AURORA": [
+  [
+   "aurora",
+   "hash"
+  ],
+  [
+   "aurora",
+   "sha-3"
+  ]
+ ],
+ "DHA-256": [
+  [
+   "dha-256",
+   null
+  ],
+  [
+   "dha256",
+   null
+  ]
+ ],
+ "LASH": [
+  [
+   "lash",
+   "hash"
+  ],
+  [
+   "lash",
+   "lightweight"
+  ]
+ ],
+ "Subterranean 2.0": [
+  [
+   "subterranean 2.0",
+   null
+  ],
+  [
+   "subterranean",
+   "sha-3"
+  ]
+ ],
+ "GLUON": [
+  [
+   "gluon",
+   "hash"
+  ],
+  [
+   "gluon",
+   "lightweight"
+  ]
+ ],
+ "TurboSHAKE": [
+  [
+   "turboshake",
+   null
+  ],
+  [
+   "turboshake128",
+   null
+  ]
+ ],
+ "bash-hash": [
+  [
+   "bash-hash",
+   null
+  ],
+  [
+   "bash",
+   "stb"
+  ]
+ ],
+ "Boole": [
+  [
+   "boole",
+   "sha-3"
+  ],
+  [
+   "boole",
+   "hash"
+  ]
+ ],
+ "MCSSHA-3": [
+  [
+   "mcssha-3",
+   null
+  ],
+  [
+   "mcssha",
+   null
+  ]
+ ],
+ "ParallelHash128": [
+  [
+   "parallelhash128",
+   null
+  ],
+  [
+   "parallelhash",
+   null
+  ]
+ ],
+ "Twister": [
+  [
+   "twister",
+   "hash"
+  ],
+  [
+   "twister",
+   "sha-3"
+  ]
+ ],
+ "Haraka": [
+  [
+   "haraka",
+   "hash"
+  ],
+  [
+   "haraka",
+   "short-input"
+  ]
+ ],
+ "Grindahl": [
+  [
+   "grindahl",
+   null
+  ]
+ ],
+ "Sgàil [ 48 ] [ 49 ]": [
+  [
+   "sgàil",
+   null
+  ],
+  [
+   "sgail",
+   "sha-3"
+  ],
+  [
+   "sgail",
+   "hash"
+  ]
+ ],
+ "StreamHash [ 4 ] [ 62 ]": [
+  [
+   "streamhash",
+   null
+  ],
+  [
+   "streamhash",
+   "sha-3"
+  ]
+ ],
+ "Abacus": [
+  [
+   "abacus",
+   "sha-3"
+  ],
+  [
+   "abacus",
+   "hash"
+  ]
+ ],
+ "MiMC": [
+  [
+   "mimc",
+   "hash"
+  ],
+  [
+   "mimc",
+   null
+  ]
+ ],
+ "Dynamic SHA": [
+  [
+   "dynamic sha",
+   null
+  ],
+  [
+   "dynamic sha",
+   "hash"
+  ]
+ ],
+ "MIXIT": [
+  [
+   "mixit",
+   "hash"
+  ],
+  [
+   "mixit",
+   "sha-3"
+  ]
+ ],
+ "TupleHash": [
+  [
+   "tuplehash",
+   null
+  ],
+  [
+   "tuplehash128",
+   null
+  ]
+ ],
+ "cSHAKE": [
+  [
+   "cshake",
+   null
+  ],
+  [
+   "cshake128",
+   null
+  ],
+  [
+   "customizable shake",
+   null
+  ]
+ ],
+ "MeshHash": [
+  [
+   "meshhash",
+   null
+  ],
+  [
+   "meshhash",
+   "sha-3"
+  ]
+ ],
+ "SPONGENT": [
+  [
+   "spongent",
+   null
+  ],
+  [
+   "spongent",
+   "lightweight"
+  ]
+ ],
+ "MDC-4": [
+  [
+   "mdc-4",
+   null
+  ],
+  [
+   "mdc-4",
+   "hash"
+  ],
+  [
+   "mdc-2",
+   null
+  ]
+ ],
+ "ESCH256": [
+  [
+   "esch256",
+   null
+  ],
+  [
+   "esch",
+   "sneik"
+  ]
+ ],
+ "ESSENCE": [
+  [
+   "essence",
+   "hash"
+  ],
+  [
+   "essence",
+   "sha-3"
+  ]
+ ],
+ "LAKE": [
+  [
+   "lake",
+   "hash"
+  ],
+  [
+   "lake",
+   "sha-3"
+  ]
+ ],
+ "Zémor–Tillich hash": [
+  [
+   "zemor-tillich",
+   null
+  ],
+  [
+   "zémor-tillich",
+   null
+  ],
+  [
+   "tillich-zemor",
+   null
+  ]
+ ],
+ "Lesamnta": [
+  [
+   "lesamnta",
+   null
+  ],
+  [
+   "lesamnta",
+   "hash"
+  ]
+ ],
+ "Tip5": [
+  [
+   "tip5",
+   null
+  ],
+  [
+   "tip5",
+   "hash"
+  ]
+ ],
+ "Poseidon": [
+  [
+   "poseidon",
+   "hash"
+  ],
+  [
+   "poseidon",
+   "zk"
+  ]
+ ],
+ "Maraca": [
+  [
+   "maraca",
+   "sha-3"
+  ],
+  [
+   "maraca",
+   "hash"
+  ]
+ ],
+ "Reinforced Concrete": [
+  [
+   "reinforced concrete",
+   "hash"
+  ],
+  [
+   "reinforced concrete",
+   "zk"
+  ]
+ ],
+ "SHAMATA": [
+  [
+   "shamata",
+   null
+  ],
+  [
+   "shamata",
+   "sha-3"
+  ]
+ ],
+ "LUX": [
+  [
+   "lux",
+   "sha-3"
+  ],
+  [
+   "lux",
+   "hash"
+  ]
+ ],
+ "EnRUPT": [
+  [
+   "enrupt",
+   null
+  ],
+  [
+   "enrupt",
+   "hash"
+  ]
+ ],
+ "Chaum–van Heijst–Pfitzmann hash": [
+  [
+   "chaum-van heijst-pfitzmann",
+   null
+  ],
+  [
+   "chaum van heijst pfitzmann",
+   null
+  ]
+ ],
+ "Pedersen hash": [
+  [
+   "pedersen hash",
+   null
+  ],
+  [
+   "pedersen hashes",
+   null
+  ]
+ ],
+ "Ascon-XOF128": [
+  [
+   "ascon-xof128",
+   null
+  ],
+  [
+   "ascon xof",
+   null
+  ],
+  [
+   "ascon-xof",
+   "hash"
+  ]
+ ],
+ "Sarmal [ 26 ]": [
+  [
+   "sarmal",
+   "sha-3"
+  ],
+  [
+   "sarmal",
+   "hash"
+  ]
+ ],
+ "Khichidi-1": [
+  [
+   "khichidi-1",
+   null
+  ],
+  [
+   "khichidi",
+   null
+  ]
+ ],
+ "CRUNCH": [
+  [
+   "crunch",
+   "hash"
+  ],
+  [
+   "crunch",
+   "sha-3"
+  ]
+ ],
+ "SWIFFTX": [
+  [
+   "swifftx",
+   null
+  ],
+  [
+   "swifft",
+   null
+  ]
+ ],
+ "Dynamic SHA2": [
+  [
+   "dynamic sha2",
+   null
+  ],
+  [
+   "dynamic sha-2",
+   null
+  ]
+ ],
+ "TIB3 [ 27 ]": [
+  [
+   "tib3",
+   null
+  ],
+  [
+   "tib3",
+   "hash"
+  ]
+ ],
+ "Anemoi": [
+  [
+   "anemoi",
+   "hash"
+  ],
+  [
+   "anemoi",
+   "zk"
+  ]
+ ],
+ "MuHash": [
+  [
+   "muhash",
+   null
+  ],
+  [
+   "muhash",
+   "bitcoin"
+  ]
+ ],
+ "KNOT-Hash": [
+  [
+   "knot-hash",
+   null
+  ],
+  [
+   "knot",
+   "lightweight"
+  ]
+ ],
+ "Lesamnta-LW": [
+  [
+   "lesamnta-lw",
+   null
+  ],
+  [
+   "lesamnta lw",
+   null
+  ]
+ ],
+ "Rescue": [
+  [
+   "rescue",
+   "hash"
+  ],
+  [
+   "rescue",
+   "zk"
+  ]
+ ],
+ "Belt-Hash": [
+  [
+   "belt-hash",
+   null
+  ],
+  [
+   "stb 34.101.31",
+   null
+  ],
+  [
+   "belt",
+   "hash"
+  ]
+ ],
+ "CHI": [
+  [
+   "chi",
+   "hash"
+  ],
+  [
+   "chi",
+   "sha-3"
+  ]
+ ],
+ "Charles–Goren–Lauter hash": [
+  [
+   "charles-goren-lauter",
+   null
+  ],
+  [
+   "cgl hash",
+   null
+  ],
+  [
+   "cgl",
+   "hash"
+  ]
  ]
 }

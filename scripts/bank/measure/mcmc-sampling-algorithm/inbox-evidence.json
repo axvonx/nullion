@@ -1,4 +1,12 @@
 {
+ "ABC-MCMC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called approximate Bayesian computation MCMC, likelihood-free MCMC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Adaptive MALA": [
   {
    "source": "model memory",
@@ -29,6 +37,28 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Albert-Chib sampler": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Albert and Chib algorithm, probit data augmentation",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Automated Factor Slice Sampler": [
+  {
+   "source": "github:LaplacesDemonR/LaplacesDemon R/LaplacesDemon.R",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AFSS, factor slice sampler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Barker proposal MCMC": [
@@ -63,6 +93,20 @@
    "when": "2026-12-07"
   }
  ],
+ "Boomerang sampler": [
+  {
+   "source": "github:mschauer/ZigZagBoomerang.jl README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Boomerang",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "CSGLD": [
   {
    "source": "https://blackjax-devs.github.io/blackjax/",
@@ -71,12 +115,26 @@
    "when": "2026-12-06"
   }
  ],
+ "Cabibbo-Marinari algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Cabibbo-Marinari heat bath, pseudo-heatbath",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Carlin-Chib method": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called product space method",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "CategoricalGibbsMetropolis": [
@@ -95,12 +153,44 @@
    "when": "2026-12-21"
   }
  ],
+ "Chinese restaurant process Gibbs sampler": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CRP Gibbs sampler, Pólya urn Gibbs sampler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Contour stochastic gradient Langevin dynamics": [
   {
    "source": "https://blackjax-devs.github.io/blackjax/",
    "text": "blackjax.sgmcmc.csgld",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Coordinate sampler": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Coordinate Sampler PDMP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Correlated pseudo-marginal method": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called CPM, correlated pseudo-marginal, correlated pseudo-marginal MCMC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Creutz heat bath": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Creutz heatbath algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "DEMetropolisZ": [
@@ -119,6 +209,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Delayed-acceptance Metropolis-Hastings": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called delayed acceptance, two-stage MCMC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Differential Evolution Metropolis (DEMetropolis)": [
   {
    "source": "https://docs.pymc.io/en/latest/api/samplers.html",
@@ -127,12 +225,58 @@
    "when": "2026-12-07"
   }
  ],
+ "Differential evolution snooker update": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called DE-MCz, snooker update",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Directed loop algorithm": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Discrete Langevin Monte Carlo": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DLMC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Discrete Metropolis-adjusted Langevin algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DMALA, discrete MALA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Discrete unadjusted Langevin algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DULA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Energy redistribution path tracing": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Metropolis_light_transport",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ERPT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Event-chain Monte Carlo": [
@@ -151,12 +295,36 @@
    "when": "2026-12-21"
   }
  ],
+ "Firefly Monte Carlo": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called FlyMC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Generalized Gibbs sampler": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Generalized Hamiltonian Monte Carlo": [
   {
    "source": "https://blackjax-devs.github.io/blackjax/",
    "text": "blackjax.mcmc.ghmc",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Geometric cluster algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GCA, Liu-Luijten algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Gibbs sampling": [
@@ -167,6 +335,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Gibbs-With-Gradients": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GWG, Gibbs with gradients",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Glauber dynamics": [
   {
    "source": "model memory",
@@ -175,12 +351,36 @@
    "when": "2026-12-21"
   }
  ],
+ "Gradient-domain Metropolis light transport": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called GDMLT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Griddy Gibbs": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Grouped independence Metropolis-Hastings": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called GIMH",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Guided walk Metropolis": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Gustafson guided walk",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Hamiltonian Monte Carlo": [
@@ -227,6 +427,22 @@
    "when": "2026-12-07"
   }
  ],
+ "Hamming ball sampler": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Hamming ball sampling",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hybrid R algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called R algorithm, hybrid molecular dynamics R algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "IRMH": [
   {
    "source": "https://blackjax-devs.github.io/blackjax/",
@@ -241,6 +457,20 @@
    "text": "pymc.smc.kernels.IMH",
    "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Interchain Adaptation": [
+  {
+   "source": "github:LaplacesDemonR/LaplacesDemon R/LaplacesDemon.R",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called INCA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Invaded cluster algorithm": [
@@ -265,6 +495,14 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Kennedy-Pendleton heat bath": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Kennedy-Pendleton algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Kernel adaptive Metropolis-Hastings": [
@@ -307,12 +545,40 @@
    "when": "2026-12-07"
   }
  ],
+ "Lifted Metropolis-Hastings": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called lifted Markov chain, lifting",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Locally balanced sampler": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Zanella sampler, locally informed proposals, locally-balanced proposals",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Loop algorithm": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "url:https://arxiv.org/abs/cond-mat/9707221",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Evertz loop algorithm, quantum loop algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "MCLMC": [
@@ -379,6 +645,30 @@
    "when": "2026-12-21"
   }
  ],
+ "Monte Carlo within Metropolis": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MCWM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Multi-boson algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Lüscher multiboson algorithm, local bosonic algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Multiplexed Metropolis light transport": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called MMLT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "NUTS (BlackJAX)": [
   {
    "source": "https://docs.pymc.io/en/latest/api/samplers.html",
@@ -403,6 +693,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Niedermayer algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Niedermayer cluster algorithm, Niedermayer's algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "No-U-Turn Sampler": [
   {
    "source": "https://docs.pymc.io/en/latest/api/samplers.html",
@@ -423,12 +721,62 @@
    "when": "2026-12-07"
   }
  ],
+ "Oblique Hyperrectangle Slice Sampler": [
+  {
+   "source": "github:LaplacesDemonR/LaplacesDemon R/LaplacesDemon.R",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called OHSS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Particle Gibbs with ancestor sampling": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Particle independent Metropolis-Hastings": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PIMH",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Path Auxiliary Sampler": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PAS, path auxiliary proposal",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Path integral Monte Carlo": [
+  {
+   "source": "wiki:Category:Monte Carlo methods",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Path integral Monte Carlo",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called PIMC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Pivot algorithm": [
@@ -453,6 +801,14 @@
    "text": "pymc.PolyaGamma",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Polynomial Hybrid Monte Carlo": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PHMC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Population MCMC": [
@@ -491,6 +847,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Preconditioned SGLD": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called pSGLD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Primary sample space MLT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Kelemen MLT, PSSMLT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Pseudo-marginal Metropolis–Hastings algorithm": [
   {
    "source": "https://en.wikipedia.org/wiki/Pseudo-marginal_Metropolis%E2%80%93Hastings_algorithm",
@@ -507,12 +879,34 @@
    "when": "2026-12-21"
   }
  ],
+ "Rational Hybrid Monte Carlo": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called RHMC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Reflective slice sampling": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Refractive Sampler": [
+  {
+   "source": "github:LaplacesDemonR/LaplacesDemon R/LaplacesDemon.R",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called refractive sampling",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Replica cluster move": [
@@ -523,6 +917,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Replica exchange SGLD": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called reSGLD, replica exchange stochastic gradient Langevin dynamics",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Reptation Monte Carlo": [
   {
    "source": "https://en.wikipedia.org/wiki/Reptation_Monte_Carlo",
@@ -531,12 +933,28 @@
    "when": "2026-12-07"
   }
  ],
+ "Reversible jump MLT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called RJMLT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Riemannian manifold Hamiltonian Monte Carlo": [
   {
    "source": "https://blackjax-devs.github.io/blackjax/",
    "text": "blackjax.mcmc.rmhmc",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SGLD with control variates": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SGLD-CV, SGLDCV",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "SNAPER Hamiltonian Monte Carlo": [
@@ -599,6 +1017,20 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Jain-Neal split-merge",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sticky Zig-Zag sampler": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called sticky PDMP sampler, sticky Zig-Zag",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Stochastic Gradient MCMC": [
@@ -609,12 +1041,58 @@
    "when": "2026-12-07"
   }
  ],
+ "Stochastic gradient Fisher scoring": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SGFS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Stochastic gradient Riemannian Langevin dynamics": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SGRLD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Stochastic search variable selection": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SSVS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Stochastic series expansion": [
+  {
+   "source": "url:https://arxiv.org/abs/cond-mat/9707221",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SSE, SSE quantum Monte Carlo",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Swendsen–Wang algorithm": [
   {
    "source": "https://en.wikipedia.org/wiki/Swendsen%E2%80%93Wang_algorithm",
    "text": "Swendsen–Wang algorithm",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Tempered Gibbs sampler": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called TGS, tempered Gibbs sampling",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Transition path sampling": [
@@ -639,6 +1117,22 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Zig-Zag sampler with control variates": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ZZ-CV",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "adaptive Metropolis": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called SCAM, componentwise adaptive Metropolis",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "differential evolution MCMC": [
@@ -691,6 +1185,20 @@
    "text": "additive_step_random_walk / normal_random_walk",
    "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "t-walk": [
+  {
+   "source": "github:LaplacesDemonR/LaplacesDemon R/LaplacesDemon.R",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called traverse walk, twalk",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

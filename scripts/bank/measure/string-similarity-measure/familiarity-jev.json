@@ -238,5 +238,753 @@
  "Strike a Match": {
   "score": 1.05,
   "confidence": 0.48
+ },
+ "Jaccard distance": {
+  "score": 2.67,
+  "confidence": 0.6
+ },
+ "Euclidean": {
+  "score": 2.52,
+  "confidence": 0.22
+ },
+ "Longest common prefix": {
+  "score": 2.31,
+  "confidence": 0.56
+ },
+ "Mutual information": {
+  "score": 1.21,
+  "confidence": 0.72
+ },
+ "TF-IDF": {
+  "score": 2.49,
+  "confidence": 0.55
+ },
+ "Longest common subsequence distance": {
+  "score": 2.27,
+  "confidence": 0.69
+ },
+ "TF–IDF distance": {
+  "score": 2.15,
+  "confidence": 0.67
+ },
+ "Generalized Jaccard": {
+  "score": 1.59,
+  "confidence": 0.63
+ },
+ "BLEU": {
+  "score": 1.89,
+  "confidence": 0.67
+ },
+ "GLEU": {
+  "score": 1.99,
+  "confidence": 0.48
+ },
+ "NIST": {
+  "score": 1.48,
+  "confidence": 0.5
+ },
+ "ROUGE": {
+  "score": 1.98,
+  "confidence": 0.65
+ },
+ "Word error rate (WER)": {
+  "score": 2.03,
+  "confidence": 0.6
+ },
+ "Bhattacharyya distance": {
+  "score": 0.99,
+  "confidence": 0.73
+ },
+ "Block Levenshtein": {
+  "score": 0.93,
+  "confidence": 0.72
+ },
+ "Chebyshev distance": {
+  "score": 1.36,
+  "confidence": 0.68
+ },
+ "Jensen-Shannon divergence": {
+  "score": 1.38,
+  "confidence": 0.72
+ },
+ "Kendall tau distance": {
+  "score": 1.38,
+  "confidence": 0.74
+ },
+ "Minkowski distance": {
+  "score": 1.67,
+  "confidence": 0.57
+ },
+ "ROUGE-L": {
+  "score": 1.44,
+  "confidence": 0.66
+ },
+ "Manhattan distance": {
+  "score": 2.31,
+  "confidence": 0.26
+ },
+ "Fuzzy score": {
+  "score": 2.66,
+  "confidence": 0.43
+ },
+ "ALINE": {
+  "score": 1.03,
+  "confidence": 0.48
+ },
+ "Kondrak N-gram distance": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "Lempel-Ziv distance": {
+  "score": 0.95,
+  "confidence": 0.79
+ },
+ "Smith-Waterman-Gotoh": {
+  "score": 0.75,
+  "confidence": 0.74
+ },
+ "Information distance": {
+  "score": 1.0,
+  "confidence": 0.74
+ },
+ "Block edit distance": {
+  "score": 1.65,
+  "confidence": 0.6
+ },
+ "Feature edit distance": {
+  "score": 1.0,
+  "confidence": 0.65
+ },
+ "Feature frequency profile": {
+  "score": 0.72,
+  "confidence": 0.73
+ },
+ "Longest common substring distance": {
+  "score": 1.85,
+  "confidence": 0.66
+ },
+ "Translation Edit Rate (TER)": {
+  "score": 1.54,
+  "confidence": 0.65
+ },
+ "Ulam distance": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "Word Mover's Distance": {
+  "score": 1.6,
+  "confidence": 0.66
+ },
+ "Anderberg": {
+  "score": 0.84,
+  "confidence": 0.57
+ },
+ "Canberra distance": {
+  "score": 0.97,
+  "confidence": 0.73
+ },
+ "Chord distance": {
+  "score": 0.66,
+  "confidence": 0.67
+ },
+ "Covington": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "Dice asymmetric I": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "Discounted Levenshtein": {
+  "score": 1.0,
+  "confidence": 0.72
+ },
+ "Fellegi-Sunter": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "Gower–Legendre coefficient": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "I-Sub": {
+  "score": 0.97,
+  "confidence": 0.69
+ },
+ "Kulczynski I": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "Kulczynski II": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "Longest common suffix": {
+  "score": 0.92,
+  "confidence": 0.75
+ },
+ "Lorentzian distance": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "Matusita distance": {
+  "score": 0.47,
+  "confidence": 0.77
+ },
+ "Match rating approach": {
+  "score": 0.71,
+  "confidence": 0.74
+ },
+ "Quantitative cosine": {
+  "score": 2.01,
+  "confidence": 0.42
+ },
+ "Raup-Crick": {
+  "score": 0.2,
+  "confidence": 0.91
+ },
+ "Rogers-Tanimoto": {
+  "score": 0.77,
+  "confidence": 0.74
+ },
+ "Russell-Rao": {
+  "score": 0.81,
+  "confidence": 0.71
+ },
+ "Sokal-Michener": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "Sokal-Sneath I": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "Sokal-Sneath V": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "Stiles": {
+  "score": 1.27,
+  "confidence": 0.34
+ },
+ "Most frequent k characters": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "Van der Loo": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "Sift3": {
+  "score": 0.69,
+  "confidence": 0.72
+ },
+ "Ziv-Merhav cross parsing": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "Average common substring distance": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "Baystat": {
+  "score": 1.05,
+  "confidence": 0.45
+ },
+ "CIDEr": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "Chapman Ordered Name Compound Similarity": {
+  "score": 0.23,
+  "confidence": 0.88
+ },
+ "CodeBLEU": {
+  "score": 0.8,
+  "confidence": 0.7
+ },
+ "D2 statistic": {
+  "score": 0.88,
+  "confidence": 0.56
+ },
+ "D2* statistic": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "D2S statistic": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "Eudex distance": {
+  "score": 0.96,
+  "confidence": 0.68
+ },
+ "Gappy pair kernel": {
+  "score": 0.35,
+  "confidence": 0.83
+ },
+ "LDND": {
+  "score": 2.83,
+  "confidence": 0.0
+ },
+ "Lempel-Ziv complexity distance": {
+  "score": 0.79,
+  "confidence": 0.77
+ },
+ "MLIPNS": {
+  "score": 1.09,
+  "confidence": 0.46
+ },
+ "Meta-Levenshtein": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "SAPS": {
+  "score": 1.65,
+  "confidence": 0.19
+ },
+ "Synoname": {
+  "score": 0.34,
+  "confidence": 0.82
+ },
+ "chrF": {
+  "score": 1.03,
+  "confidence": 0.74
+ },
+ "AMPLE": {
+  "score": 1.66,
+  "confidence": 0.16
+ },
+ "Andres-Marzo Delta": {
+  "score": 1.5,
+  "confidence": 0.24
+ },
+ "Average linkage": {
+  "score": 0.88,
+  "confidence": 0.72
+ },
+ "Azzoo": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ "Baroni-Urbani-Buser I": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "Baroni-Urbani-Buser II": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "Batagelj-Bren": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "Baulieu I": {
+  "score": 0.94,
+  "confidence": 0.56
+ },
+ "Baulieu II": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "Baulieu III": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "Baulieu IV": {
+  "score": 0.8,
+  "confidence": 0.61
+ },
+ "Baulieu IX": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "Baulieu V": {
+  "score": 0.75,
+  "confidence": 0.65
+ },
+ "Baulieu VI": {
+  "score": 0.7,
+  "confidence": 0.64
+ },
+ "Baulieu VII": {
+  "score": 0.39,
+  "confidence": 0.78
+ },
+ "Baulieu VIII": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "Baulieu X": {
+  "score": 1.0,
+  "confidence": 0.51
+ },
+ "Baulieu XI": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "Baulieu XII": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "Baulieu XIII": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "Baulieu XIV": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "Baulieu XV": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "ROUGE-W": {
+  "score": 0.72,
+  "confidence": 0.65
+ },
+ "Sokal-Sneath II": {
+  "score": 0.34,
+  "confidence": 0.83
+ },
+ "Sokal-Sneath III": {
+  "score": 0.29,
+  "confidence": 0.85
+ },
+ "Sokal-Sneath IV": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "Sorgenfrei": {
+  "score": 0.5,
+  "confidence": 0.75
+ },
+ "Stuart's tau": {
+  "score": 0.22,
+  "confidence": 0.89
+ },
+ "Tarwid": {
+  "score": 1.99,
+  "confidence": 0.3
+ },
+ "Tulloss R": {
+  "score": 1.42,
+  "confidence": 0.31
+ },
+ "Tulloss S": {
+  "score": 1.6,
+  "confidence": 0.38
+ },
+ "Tulloss T": {
+  "score": 1.41,
+  "confidence": 0.29
+ },
+ "Tulloss U": {
+  "score": 1.01,
+  "confidence": 0.5
+ },
+ "Yujian–Bo distance": {
+  "score": 1.2,
+  "confidence": 0.57
+ },
+ "Benini I": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "Benini II": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "Bennet": {
+  "score": 1.14,
+  "confidence": 0.44
+ },
+ "Brainerd-Robinson": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "Braun-Blanquet": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "Chao-Dice": {
+  "score": 0.74,
+  "confidence": 0.65
+ },
+ "Chao-Jaccard": {
+  "score": 1.17,
+  "confidence": 0.63
+ },
+ "Consonni-Todeschini I": {
+  "score": 0.91,
+  "confidence": 0.55
+ },
+ "Consonni-Todeschini II": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "Consonni-Todeschini III": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ "Consonni-Todeschini IV": {
+  "score": 0.46,
+  "confidence": 0.77
+ },
+ "Consonni-Todeschini V": {
+  "score": 0.62,
+  "confidence": 0.72
+ },
+ "Dennis": {
+  "score": 1.45,
+  "confidence": 0.28
+ },
+ "Dice asymmetric II": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "Digby": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Dispersion": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ "Doolittle": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "Dunning": {
+  "score": 1.36,
+  "confidence": 0.33
+ },
+ "Eyraud": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "Fager and McGowan": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "Faith": {
+  "score": 0.54,
+  "confidence": 0.75
+ },
+ "Fidelity": {
+  "score": 0.83,
+  "confidence": 0.61
+ },
+ "Fleiss": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "Fleiss-Levin-Paik": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "FlexMetric": {
+  "score": 0.21,
+  "confidence": 0.91
+ },
+ "Forbes I": {
+  "score": 1.16,
+  "confidence": 0.41
+ },
+ "Forbes II": {
+  "score": 1.16,
+  "confidence": 0.47
+ },
+ "Fossum": {
+  "score": 0.7,
+  "confidence": 0.62
+ },
+ "Gilbert index": {
+  "score": 0.18,
+  "confidence": 0.94
+ },
+ "Gilbert–Wells index": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "Gini I": {
+  "score": 0.26,
+  "confidence": 0.9
+ },
+ "Gini II": {
+  "score": 0.3,
+  "confidence": 0.84
+ },
+ "Goodall's measure": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "Guth": {
+  "score": 2.02,
+  "confidence": 0.0
+ },
+ "Harris–Lahey coefficient": {
+  "score": 0.21,
+  "confidence": 0.91
+ },
+ "Hawkins–Dotson coefficient": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "Henderson–Heron": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "Higuera–Mico": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Horn–Morisita index": {
+  "score": 0.19,
+  "confidence": 0.91
+ },
+ "Hurlbert": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "Inclusion": {
+  "score": 1.14,
+  "confidence": 0.42
+ },
+ "ISG": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "Jaccard NM": {
+  "score": 2.21,
+  "confidence": 0.6
+ },
+ "Johnson": {
+  "score": 1.75,
+  "confidence": 0.13
+ },
+ "Kent and Foster I": {
+  "score": 1.19,
+  "confidence": 0.42
+ },
+ "Kent and Foster II": {
+  "score": 1.08,
+  "confidence": 0.44
+ },
+ "Köppen I": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "Köppen II": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "Kuhns I": {
+  "score": 1.09,
+  "confidence": 0.48
+ },
+ "Kuhns II": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "Kuhns III": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "Kuhns IV": {
+  "score": 0.49,
+  "confidence": 0.78
+ },
+ "Kuhns IX": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "Kuhns V": {
+  "score": 1.04,
+  "confidence": 0.5
+ },
+ "Kuhns VI": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "Kuhns VII": {
+  "score": 0.37,
+  "confidence": 0.79
+ },
+ "Kuhns VIII": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "Kuhns X": {
+  "score": 1.03,
+  "confidence": 0.52
+ },
+ "Kuhns XI": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "Kuhns XII": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "Maxwell-Pilliner coefficient": {
+  "score": 0.27,
+  "confidence": 0.86
+ },
+ "McConnaughey coefficient": {
+  "score": 0.47,
+  "confidence": 0.77
+ },
+ "Michelet coefficient": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "Morisita index": {
+  "score": 0.27,
+  "confidence": 0.86
+ },
+ "Mountford index": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "Pearson-Heron II": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Pearson II": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Pearson III": {
+  "score": 0.27,
+  "confidence": 0.89
+ },
+ "Pearson phi": {
+  "score": 0.54,
+  "confidence": 0.76
+ },
+ "Peirce": {
+  "score": 0.56,
+  "confidence": 0.7
+ },
+ "Positional q-gram Dice": {
+  "score": 0.74,
+  "confidence": 0.72
+ },
+ "Positional q-gram Jaccard": {
+  "score": 0.87,
+  "confidence": 0.74
+ },
+ "Rogot-Goldberg": {
+  "score": 1.11,
+  "confidence": 0.45
+ },
+ "ROUGE-S": {
+  "score": 1.06,
+  "confidence": 0.72
+ },
+ "ROUGE-SU": {
+  "score": 0.73,
+  "confidence": 0.64
  }
 }

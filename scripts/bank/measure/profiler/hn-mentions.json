@@ -1,5 +1,5 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "AMD uProf": [
@@ -14,6 +14,10 @@
    "bootchart",
    1
   ],
+  "BoundsChecker": [
+   "boundschecker",
+   3
+  ],
   "Cachegrind": [
    "cachegrind",
    9
@@ -22,17 +26,49 @@
    "callgrind",
    14
   ],
+  "Chrome DevTools": [
+   "chrome devtools",
+   262
+  ],
   "Chrome DevTools profiler": [
    "devtools profiler",
    4
+  ],
+  "Clinic.js": [
+   "clinic.js",
+   2
+  ],
+  "CodeXL": [
+   "codexl",
+   1
+  ],
+  "DCPI": [
+   "dcpi",
+   1
   ],
   "DTrace": [
    "dtrace",
    166
   ],
+  "Devel::NYTProf": [
+   "nytprof",
+   2
+  ],
+  "Dr. Memory": [
+   "drmemory",
+   1
+  ],
   "DynamoRIO": [
    "dynamorio",
    3
+  ],
+  "ETW": [
+   "event tracing for windows",
+   5
+  ],
+  "Eclipse MAT": [
+   "eclipse mat",
+   2
   ],
   "Electric Fence": [
    "electric fence",
@@ -46,8 +82,24 @@
    "firefox profiler",
    20
   ],
+  "FlameScope": [
+   "flamescope",
+   3
+  ],
+  "GPUView": [
+   "gpuview",
+   1
+  ],
+  "Google-Wide Profiling": [
+   "google-wide profiling",
+   5
+  ],
   "HPCToolkit": [
    "hpctoolkit",
+   1
+  ],
+  "IBM Rational Purify": [
+   "rational purify",
    1
   ],
   "Instruments": [
@@ -62,6 +114,10 @@
    "intel pcm",
    4
   ],
+  "JDK Mission Control": [
+   "jdk mission control",
+   2
+  ],
   "JProfiler": [
    "jprofiler",
    3
@@ -70,9 +126,21 @@
    "java flight recorder",
    8
   ],
+  "Jumpshot": [
+   "jumpshot",
+   2
+  ],
   "KCachegrind": [
    "kcachegrind",
    10
+  ],
+  "KUtrace": [
+   "kutrace",
+   1
+  ],
+  "LTTng": [
+   "lttng",
+   4
   ],
   "LeakSanitizer": [
    "leaksanitizer",
@@ -86,17 +154,73 @@
    "mudflap",
    2
   ],
+  "NVIDIA Nsight Compute": [
+   "nsight compute",
+   18
+  ],
+  "NVIDIA Nsight Graphics": [
+   "nsight graphics",
+   1
+  ],
+  "NVIDIA Nsight Systems": [
+   "nsight systems",
+   9
+  ],
+  "NVIDIA Visual Profiler": [
+   "nvidia visual profiler",
+   1
+  ],
+  "Omnitrace": [
+   "omnitrace",
+   1
+  ],
+  "PIX": [
+   "pix for windows",
+   2
+  ],
+  "Parca Agent": [
+   "parca agent",
+   1
+  ],
+  "PerfView": [
+   "perfview",
+   1
+  ],
+  "Perfetto": [
+   "perfetto",
+   37
+  ],
   "Pin": [
    "intel pin",
    3
+  ],
+  "Poor man's profiler": [
+   "poor mans profiler",
+   1
   ],
   "Purify": [
    "rational purify",
    1
   ],
+  "PyTorch Profiler": [
+   "pytorch profiler",
+   3
+  ],
+  "ROCProfiler": [
+   "rocprof",
+   4
+  ],
+  "Rational PurifyPlus": [
+   "purifyplus",
+   2
+  ],
   "Score-P": [
    "score-p",
    3
+  ],
+  "SnakeViz": [
+   "snakeviz",
+   1
   ],
   "Sysprof": [
    "sysprof",
@@ -106,9 +230,17 @@
    "systemtap",
    7
   ],
+  "Test & Performance Tools Platform": [
+   "tptp",
+   3
+  ],
   "Time Profiler": [
    "time profiler",
    7
+  ],
+  "Unity Profiler": [
+   "unity profiler",
+   1
   ],
   "VTune": [
    "vtune",
@@ -118,9 +250,37 @@
    "valgrind",
    270
   ],
+  "Very Sleepy": [
+   "very sleepy",
+   15
+  ],
   "VisualVM": [
    "visualvm",
    9
+  ],
+  "VizTracer": [
+   "viztracer",
+   1
+  ],
+  "Windows Performance Analyzer": [
+   "windows performance analyzer",
+   2
+  ],
+  "XHProf": [
+   "xhprof",
+   1
+  ],
+  "Xdebug": [
+   "xdebug",
+   8
+  ],
+  "Xperf": [
+   "xperf",
+   4
+  ],
+  "YourKit Java Profiler": [
+   "yourkit",
+   3
   ],
   "async-profiler": [
    "async-profiler",
@@ -144,6 +304,10 @@
   ],
   "dotTrace": [
    "dottrace",
+   2
+  ],
+  "dotnet-trace": [
+   "dotnet-trace",
    2
   ],
   "flame graph": [
@@ -174,6 +338,10 @@
    "likwid",
    3
   ],
+  "magic-trace": [
+   "magic-trace",
+   7
+  ],
   "memray": [
    "memray",
    8
@@ -181,6 +349,14 @@
   "perf": [
    "linux perf",
    17
+  ],
+  "perfmon2": [
+   "perfmon2",
+   1
+  ],
+  "pmu-tools": [
+   "pmu-tools",
+   3
   ],
   "pprof": [
    "pprof",
@@ -190,13 +366,37 @@
    "py-spy",
    11
   ],
+  "pyinstrument": [
+   "pyinstrument",
+   1
+  ],
+  "rbspy": [
+   "rbspy",
+   4
+  ],
+  "samply": [
+   "samply",
+   13
+  ],
   "speedscope": [
    "speedscope",
    6
   ],
+  "stackprof": [
+   "stackprof",
+   1
+  ],
   "tprof": [
    "tprof",
    1
+  ],
+  "tracemalloc": [
+   "tracemalloc",
+   1
+  ],
+  "uftrace": [
+   "uftrace",
+   2
   ]
  },
  "since": "2024-12-01"

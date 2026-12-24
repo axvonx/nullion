@@ -51,3 +51,41 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - EgotisticalGoat and EgotisticalGiraffe (suggested: leak) — Two codenames joined in one entry; each is a separate answer.
 - Hammerchant / Hammerstein (suggested: race) — Combined entry of two separate codenames.
 - Operation Ivy Bells (suggested: race) — Ivy Bells was a Cold War submarine tapping operation, not a leaked NSA/GCHQ codename.
+
+## 2026-12-22
+
+- SIGINT Enabling Project (suggested: heisenbug) — A descriptive program label, not a codename; Bullrun and Edgehill are the codenames.
+- Gold Phone (suggested: race) — A secure telephone nickname, not a program codename.
+- Anonoymous Travel (suggested: heisenbug) — Misspelled service label, not a program codename.
+- 099B 853D 487D B2E9 576F DF71 B46B 4EF8 3656 EE20 (suggested: heisenbug) — Hex key string, not a codename.
+- ARGON (suggested: race) — ARGON is a CIA satellite mapping program.
+- BATON (suggested: race) — BATON is an NSA cipher that was never leaked.
+- DRSN (suggested: heisenbug) — DRSN is a DoD network, not a leaked program.
+- DRYAD (suggested: race) — DRYAD is a public numeral cipher system.
+- FAA702 Operations (suggested: race) — Descriptive term (FISA 702 operations), not a codename.
+- FISHBOWL (suggested: heisenbug) — FISHBOWL was an openly acknowledged secure phone program.
+- FROSTBURG (suggested: heisenbug) — NSA supercomputer that was declassified, not leaked.
+- GAMBIT (suggested: heisenbug) — NRO reconnaissance satellite program, not NSA or GCHQ.
+- HARVEST (suggested: heisenbug) — IBM 7950 NSA computer that was declassified, not leaked.
+- IC Off the record (suggested: heisenbug) — Chat service label, not a program codename.
+- INTRUDER (suggested: race) — Naval ocean surveillance satellite (NRO/Navy), not an NSA or GCHQ program.
+- Killswitch (suggested: race) — Generic term or film title, not an NSA codename.
+- LANYARD (suggested: race) — KH-6 NRO reconnaissance satellite, not NSA or GCHQ.
+- LOVEINT (suggested: leak) — LOVEINT is a term for abuse, not a program codename.
+- MAGNUM (suggested: race) — NRO SIGINT satellite, not an NSA or GCHQ program.
+- MERCURY (suggested: race) — Generic name, likely an NRO SIGINT satellite.
+- MYSTIC STAR (suggested: race) — Presidential communications network, not a surveillance program.
+- NOCON (suggested: race) — Dissemination marking, not a program codename.
+- OLYMPIA (suggested: race) — Olympia is a CSE program, partner alone.
+- ONYX (suggested: race) — Onyx is the Swiss interception system, not an NSA/GCHQ program.
+- PDDGs (suggested: race) — Presidential directives abbreviation, not a program codename.
+- Proceso (suggested: heisenbug) — Mexican magazine, not a codename.
+- Roaring Creek (suggested: heisenbug) — Facility/station name, out of scope.
+- SENIOR SCOUT (suggested: heisenbug) — US Air Force airborne SIGINT system, acknowledged, not an NSA/GCHQ leak.
+- SENIOR SPAN (suggested: heisenbug) — U-2 satellite-relay sensor program of the Air Force, not leaked NSA.
+- SHAMROCK (suggested: leak) — Exposed by the Church Committee, not by leaked documents.
+- SNICK (suggested: heisenbug) — Codename for a GCHQ station in Oman: a facility name.
+- STONEGHOST (suggested: race) — DIA intelligence-sharing network, not an NSA/GCHQ program.
+- Slate (suggested: heisenbug) — Generic word from a PRISM page list, not a codename.
+- TROJAN SPIRIT (suggested: heisenbug) — Army satellite communications system, not an NSA/GCHQ surveillance program.
+- VORTEX (suggested: heisenbug) — SIGINT satellite revealed in press reporting, not an NSA/GCHQ document leak.

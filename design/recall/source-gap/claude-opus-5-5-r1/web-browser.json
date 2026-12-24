@@ -1,0 +1,445 @@
+{
+ "cid": "web-browser",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "discontinued 1990s desktop browsers",
+   "why": "Only Category:Discontinued mobile web browsers is harvested, not Category:Discontinued web browsers, and Linux and F-Droid repos carry no dead software.",
+   "answers": [
+    {
+     "name": "Line Mode Browser",
+     "aliases": [
+      "LMB",
+      "www line mode"
+     ]
+    },
+    {
+     "name": "tkWWW",
+     "aliases": []
+    },
+    {
+     "name": "Arena",
+     "aliases": [
+      "Arena browser"
+     ]
+    },
+    {
+     "name": "Chimera",
+     "aliases": [
+      "Chimera browser"
+     ]
+    },
+    {
+     "name": "SlipKnot",
+     "aliases": []
+    },
+    {
+     "name": "WinWeb",
+     "aliases": [
+      "EINet WinWeb"
+     ]
+    },
+    {
+     "name": "MacWeb",
+     "aliases": [
+      "EINet MacWeb"
+     ]
+    },
+    {
+     "name": "Spyglass Mosaic",
+     "aliases": []
+    },
+    {
+     "name": "HotJava",
+     "aliases": [
+      "HotJava Browser"
+     ]
+    },
+    {
+     "name": "Cyberdog",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Discontinued web browsers",
+     "path": "",
+     "why": "enumerates dead desktop browsers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_web_browsers",
+     "path": "",
+     "why": "includes the historical section"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "has period entries for early browsers"
+    }
+   ]
+  },
+  {
+   "kind": "proprietary Windows freeware and regional browsers",
+   "why": "The repos are FOSS Linux, Android and Amiga, and no Windows or by-country category is harvested, so closed Windows and Asian or Russian browsers are missed.",
+   "answers": [
+    {
+     "name": "Maxthon",
+     "aliases": [
+      "MyIE2"
+     ]
+    },
+    {
+     "name": "Avant Browser",
+     "aliases": [
+      "Avant"
+     ]
+    },
+    {
+     "name": "Yandex Browser",
+     "aliases": [
+      "Yandex.Browser"
+     ]
+    },
+    {
+     "name": "360 Secure Browser",
+     "aliases": [
+      "360 Browser",
+      "Qihoo 360 Browser"
+     ]
+    },
+    {
+     "name": "QQ Browser",
+     "aliases": []
+    },
+    {
+     "name": "Sogou Browser",
+     "aliases": [
+      "Sogou Explorer"
+     ]
+    },
+    {
+     "name": "Naver Whale",
+     "aliases": [
+      "Whale"
+     ]
+    },
+    {
+     "name": "Cốc Cốc",
+     "aliases": [
+      "Coc Coc"
+     ]
+    },
+    {
+     "name": "Sleipnir",
+     "aliases": []
+    },
+    {
+     "name": "Lunascape",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows web browsers",
+     "path": "",
+     "why": "enumerates Windows-only browsers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_web_browsers",
+     "path": "",
+     "why": "lists regional and proprietary browsers"
+    }
+   ]
+  },
+  {
+   "kind": "proprietary Android and mobile browsers",
+   "why": "F-Droid lists only FOSS apps, and the only mobile categories harvested are iOS and discontinued, so current closed Android browsers are missed.",
+   "answers": [
+    {
+     "name": "UC Browser",
+     "aliases": [
+      "UCWeb"
+     ]
+    },
+    {
+     "name": "Kiwi Browser",
+     "aliases": [
+      "Kiwi"
+     ]
+    },
+    {
+     "name": "Puffin Browser",
+     "aliases": [
+      "Puffin"
+     ]
+    },
+    {
+     "name": "Via Browser",
+     "aliases": [
+      "Via"
+     ]
+    },
+    {
+     "name": "Mi Browser",
+     "aliases": [
+      "Mint Browser",
+      "Xiaomi browser"
+     ]
+    },
+    {
+     "name": "Huawei Browser",
+     "aliases": [
+      "Petal Browser"
+     ]
+    },
+    {
+     "name": "Phoenix Browser",
+     "aliases": []
+    },
+    {
+     "name": "Opera GX",
+     "aliases": []
+    },
+    {
+     "name": "Aloha Browser",
+     "aliases": [
+      "Aloha"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Mobile web browsers",
+     "path": "",
+     "why": "enumerates live mobile browsers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Android web browsers",
+     "path": "",
+     "why": "enumerates Android browsers"
+    }
+   ]
+  },
+  {
+   "kind": "retro and alternative-OS browsers",
+   "why": "The only alternative-OS sources are os4depot (AmigaOS 4 only) and OS/2, so DOS, classic Amiga, BeOS/Haiku, RISC OS, Atari and classic Mac browsers are missed.",
+   "answers": [
+    {
+     "name": "Arachne",
+     "aliases": []
+    },
+    {
+     "name": "IBrowse",
+     "aliases": []
+    },
+    {
+     "name": "AWeb",
+     "aliases": []
+    },
+    {
+     "name": "Voyager",
+     "aliases": [
+      "Voyager-NG"
+     ]
+    },
+    {
+     "name": "NetPositive",
+     "aliases": [
+      "Net+"
+     ]
+    },
+    {
+     "name": "WebPositive",
+     "aliases": [
+      "Web+"
+     ]
+    },
+    {
+     "name": "Fresco",
+     "aliases": [
+      "ANT Fresco"
+     ]
+    },
+    {
+     "name": "Oregano",
+     "aliases": []
+    },
+    {
+     "name": "CAB",
+     "aliases": [
+      "Crystal Atari Browser"
+     ]
+    },
+    {
+     "name": "Classilla",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_web_browsers",
+     "path": "",
+     "why": "has per-platform sections for Amiga, BeOS, RISC OS and DOS"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_web_browsers",
+     "path": "",
+     "why": "has an OS support table that covers niche platforms"
+    }
+   ]
+  },
+  {
+   "kind": "browsers for consoles, TVs, e-readers and feature phones",
+   "why": "Console, TV, e-reader and feature-phone browsers ship as firmware, not as packages or apps in any harvested repo or category.",
+   "answers": [
+    {
+     "name": "Internet Channel",
+     "aliases": [
+      "Wii Internet Channel"
+     ]
+    },
+    {
+     "name": "Nintendo DS Browser",
+     "aliases": [
+      "DS Browser"
+     ]
+    },
+    {
+     "name": "NetFront",
+     "aliases": [
+      "Access NetFront"
+     ]
+    },
+    {
+     "name": "Amazon Silk",
+     "aliases": [
+      "Silk"
+     ]
+    },
+    {
+     "name": "Openwave Mobile Browser",
+     "aliases": [
+      "Openwave"
+     ]
+    },
+    {
+     "name": "MSN TV",
+     "aliases": [
+      "WebTV"
+     ]
+    },
+    {
+     "name": "Kindle Experimental Browser",
+     "aliases": [
+      "Kindle browser"
+     ]
+    },
+    {
+     "name": "Steel",
+     "aliases": [
+      "Steel browser"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Embedded web browsers",
+     "path": "",
+     "why": "enumerates firmware and device browsers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Mobile web browsers",
+     "path": "",
+     "why": "includes feature-phone browsers"
+    }
+   ]
+  },
+  {
+   "kind": "recent desktop browsers, AI and agentic ones included (2022-2026)",
+   "why": "Wiki categories lag new products, and the distro repos rarely package closed or very new browsers.",
+   "answers": [
+    {
+     "name": "Arc",
+     "aliases": [
+      "Arc Browser"
+     ]
+    },
+    {
+     "name": "Dia",
+     "aliases": [
+      "Dia Browser"
+     ]
+    },
+    {
+     "name": "Comet",
+     "aliases": [
+      "Perplexity Comet"
+     ]
+    },
+    {
+     "name": "ChatGPT Atlas",
+     "aliases": [
+      "Atlas"
+     ]
+    },
+    {
+     "name": "Zen Browser",
+     "aliases": [
+      "Zen"
+     ]
+    },
+    {
+     "name": "Orion",
+     "aliases": [
+      "Orion Browser",
+      "Kagi Orion"
+     ]
+    },
+    {
+     "name": "Mullvad Browser",
+     "aliases": []
+    },
+    {
+     "name": "Thorium",
+     "aliases": [
+      "Thorium Browser"
+     ]
+    },
+    {
+     "name": "Floorp",
+     "aliases": []
+    },
+    {
+     "name": "Supermium",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://alternativeto.net/category/browsers/web-browser/",
+     "path": "",
+     "why": "tracks new browsers quickly"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_web_browsers",
+     "path": "",
+     "why": "its recent entries list new browsers"
+    }
+   ]
+  }
+ ]
+}

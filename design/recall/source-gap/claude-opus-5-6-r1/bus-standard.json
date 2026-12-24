@@ -1,0 +1,692 @@
+{
+ "cid": "bus-standard",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "8-bit and 16-bit home computer and console expansion buses",
+   "why": "Linux and FreeBSD drivers start from Unix-capable machines, so buses of 8-bit micros and consoles never get a driver directory.",
+   "answers": [
+    {
+     "name": "Apple II bus",
+     "aliases": [
+      "Apple II expansion slot",
+      "Apple II slot bus"
+     ]
+    },
+    {
+     "name": "Commodore serial bus",
+     "aliases": [
+      "Commodore IEC bus",
+      "CBM bus",
+      "IEC bus"
+     ]
+    },
+    {
+     "name": "MSX cartridge slot",
+     "aliases": [
+      "MSX bus",
+      "MSX slot"
+     ]
+    },
+    {
+     "name": "Atari SIO",
+     "aliases": [
+      "Serial Input/Output",
+      "SIO bus"
+     ]
+    },
+    {
+     "name": "Parallel Bus Interface",
+     "aliases": [
+      "PBI",
+      "Atari PBI"
+     ]
+    },
+    {
+     "name": "1 MHz bus",
+     "aliases": [
+      "BBC Micro 1 MHz bus",
+      "One megahertz bus"
+     ]
+    },
+    {
+     "name": "Tube",
+     "aliases": [
+      "Acorn Tube",
+      "BBC Micro Tube",
+      "Tube interface"
+     ]
+    },
+    {
+     "name": "NuBus 90",
+     "aliases": [
+      "NuBus '90"
+     ]
+    },
+    {
+     "name": "Processor Direct Slot",
+     "aliases": [
+      "PDS",
+      "Mac PDS"
+     ]
+    },
+    {
+     "name": "C-bus",
+     "aliases": [
+      "PC-98 C-bus",
+      "NEC C-bus"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/devices/bus",
+     "why": "one directory per emulated machine bus"
+    },
+    {
+     "kind": "github",
+     "ref": "mamedev/mame",
+     "path": "src/devices/bus",
+     "why": "same listing upstream"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer buses",
+     "path": "",
+     "why": "includes home computer buses"
+    }
+   ]
+  },
+  {
+   "kind": "Minicomputer and mainframe buses and channels",
+   "why": "These machines predate or never ran Linux or FreeBSD, so their buses have no drivers there.",
+   "answers": [
+    {
+     "name": "Unibus",
+     "aliases": [
+      "DEC Unibus"
+     ]
+    },
+    {
+     "name": "Q-Bus",
+     "aliases": [
+      "QBus",
+      "Q-22 bus",
+      "LSI-11 bus"
+     ]
+    },
+    {
+     "name": "Massbus",
+     "aliases": [
+      "DEC Massbus"
+     ]
+    },
+    {
+     "name": "VAXBI",
+     "aliases": [
+      "VAXBI bus",
+      "BI bus"
+     ]
+    },
+    {
+     "name": "Omnibus",
+     "aliases": [
+      "PDP-8 Omnibus"
+     ]
+    },
+    {
+     "name": "Bus and Tag",
+     "aliases": [
+      "IBM parallel channel",
+      "Parallel channel"
+     ]
+    },
+    {
+     "name": "ESCON",
+     "aliases": [
+      "Enterprise Systems Connection"
+     ]
+    },
+    {
+     "name": "FICON",
+     "aliases": [
+      "Fibre Connection"
+     ]
+    },
+    {
+     "name": "HIPPI",
+     "aliases": [
+      "High Performance Parallel Interface"
+     ]
+    },
+    {
+     "name": "Synchronous Backplane Interconnect",
+     "aliases": [
+      "SBI"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
+     "path": "",
+     "why": "tables list mainframe channels and old buses"
+    },
+    {
+     "kind": "github",
+     "ref": "simh/simh",
+     "path": "VAX",
+     "why": "simulator sources for DEC buses"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "dictionary covers historic buses"
+    }
+   ]
+  },
+  {
+   "kind": "Industrial, embedded and instrumentation backplane or module standards",
+   "why": "These are mechanical and electrical form factors that the kernel sees only as plain PCI, ISA or VME.",
+   "answers": [
+    {
+     "name": "STEbus",
+     "aliases": [
+      "STE bus",
+      "IEEE 1000"
+     ]
+    },
+    {
+     "name": "STD Bus",
+     "aliases": [
+      "STD-80",
+      "IEEE 961"
+     ]
+    },
+    {
+     "name": "Multibus",
+     "aliases": [
+      "Intel Multibus",
+      "IEEE 796"
+     ]
+    },
+    {
+     "name": "Futurebus",
+     "aliases": [
+      "Futurebus+",
+      "IEEE 896"
+     ]
+    },
+    {
+     "name": "CompactPCI",
+     "aliases": [
+      "cPCI"
+     ]
+    },
+    {
+     "name": "PC/104",
+     "aliases": [
+      "PC104"
+     ]
+    },
+    {
+     "name": "VXI",
+     "aliases": [
+      "VXIbus",
+      "VME eXtensions for Instrumentation"
+     ]
+    },
+    {
+     "name": "PXI",
+     "aliases": [
+      "PCI eXtensions for Instrumentation"
+     ]
+    },
+    {
+     "name": "CAMAC",
+     "aliases": [
+      "Computer Automated Measurement and Control"
+     ]
+    },
+    {
+     "name": "VPX",
+     "aliases": [
+      "VITA 46"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer buses",
+     "path": "",
+     "why": "covers backplane standards"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
+     "path": "",
+     "why": "computer bus table"
+    }
+   ]
+  },
+  {
+   "kind": "Fieldbuses, building, vehicle and avionics buses",
+   "why": "They are mostly handled by PLCs, dedicated controllers or userspace stacks, not in-tree kernel drivers.",
+   "answers": [
+    {
+     "name": "PROFIBUS",
+     "aliases": [
+      "Process Field Bus",
+      "PROFIBUS DP"
+     ]
+    },
+    {
+     "name": "Modbus",
+     "aliases": [
+      "Modbus RTU"
+     ]
+    },
+    {
+     "name": "FlexRay",
+     "aliases": []
+    },
+    {
+     "name": "MIL-STD-1553",
+     "aliases": [
+      "1553 bus",
+      "MIL-STD-1553B"
+     ]
+    },
+    {
+     "name": "ARINC 429",
+     "aliases": [
+      "Mark 33 DITS"
+     ]
+    },
+    {
+     "name": "KNX",
+     "aliases": [
+      "Konnex",
+      "European Installation Bus",
+      "EIB"
+     ]
+    },
+    {
+     "name": "INTERBUS",
+     "aliases": [
+      "Interbus-S"
+     ]
+    },
+    {
+     "name": "Foundation Fieldbus",
+     "aliases": [
+      "FOUNDATION Fieldbus H1"
+     ]
+    },
+    {
+     "name": "M-Bus",
+     "aliases": [
+      "Meter-Bus"
+     ]
+    },
+    {
+     "name": "DALI",
+     "aliases": [
+      "Digital Addressable Lighting Interface"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_automation_protocols",
+     "path": "",
+     "why": "lists automation, building and vehicle buses"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Industrial computing",
+     "path": "",
+     "why": "fieldbus articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Serial buses",
+     "path": "",
+     "why": "vehicle and avionics serial buses"
+    }
+   ]
+  },
+  {
+   "kind": "Passive connector and signalling-level peripheral interfaces",
+   "why": "Drivers are named after controller chips, so electrical, video and audio link standards that need no driver of their own go unnamed.",
+   "answers": [
+    {
+     "name": "RS-422",
+     "aliases": [
+      "TIA-422",
+      "EIA-422"
+     ]
+    },
+    {
+     "name": "RS-423",
+     "aliases": [
+      "TIA-423",
+      "EIA-423"
+     ]
+    },
+    {
+     "name": "Centronics",
+     "aliases": [
+      "Centronics parallel interface",
+      "Centronics port"
+     ]
+    },
+    {
+     "name": "VGA connector",
+     "aliases": [
+      "VGA",
+      "DE-15",
+      "VGA port"
+     ]
+    },
+    {
+     "name": "DVI",
+     "aliases": [
+      "Digital Visual Interface"
+     ]
+    },
+    {
+     "name": "S/PDIF",
+     "aliases": [
+      "SPDIF",
+      "Sony/Philips Digital Interface"
+     ]
+    },
+    {
+     "name": "MIDI",
+     "aliases": [
+      "Musical Instrument Digital Interface",
+      "MIDI port"
+     ]
+    },
+    {
+     "name": "Apple Desktop Connector",
+     "aliases": [
+      "ADC"
+     ]
+    },
+    {
+     "name": "ADAT Lightpipe",
+     "aliases": [
+      "ADAT Optical Interface",
+      "ADAT"
+     ]
+    },
+    {
+     "name": "Game port",
+     "aliases": [
+      "Gameport",
+      "Joystick port"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
+     "path": "",
+     "why": "peripheral, audio and video interface tables"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_video_connectors",
+     "path": "",
+     "why": "enumerates display interfaces"
+    }
+   ]
+  },
+  {
+   "kind": "Storage drive interfaces and form-factor connectors",
+   "why": "Kernel storage drivers name the protocol or host adapter, not the drive-side interface, connector or slot.",
+   "answers": [
+    {
+     "name": "ST-506",
+     "aliases": [
+      "ST-412",
+      "ST-506/ST-412",
+      "ST506"
+     ]
+    },
+    {
+     "name": "ESDI",
+     "aliases": [
+      "Enhanced Small Disk Interface"
+     ]
+    },
+    {
+     "name": "Storage Module Device",
+     "aliases": [
+      "SMD",
+      "SMD interface"
+     ]
+    },
+    {
+     "name": "Intelligent Peripheral Interface",
+     "aliases": [
+      "IPI"
+     ]
+    },
+    {
+     "name": "Serial Storage Architecture",
+     "aliases": [
+      "SSA"
+     ]
+    },
+    {
+     "name": "SASI",
+     "aliases": [
+      "Shugart Associates System Interface"
+     ]
+    },
+    {
+     "name": "U.2",
+     "aliases": [
+      "SFF-8639"
+     ]
+    },
+    {
+     "name": "M.2",
+     "aliases": [
+      "NGFF",
+      "Next Generation Form Factor"
+     ]
+    },
+    {
+     "name": "mSATA",
+     "aliases": [
+      "Mini-SATA"
+     ]
+    },
+    {
+     "name": "SATA Express",
+     "aliases": [
+      "SATAe"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
+     "path": "",
+     "why": "storage interface table"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Hard_disk_drive_interface",
+     "path": "",
+     "why": "covers historic and modern drive interfaces"
+    }
+   ]
+  },
+  {
+   "kind": "Processor, chiplet and accelerator interconnects",
+   "why": "These links are set up by hardware or firmware and are recent or vendor-internal, so they rarely appear as driver directories.",
+   "answers": [
+    {
+     "name": "UCIe",
+     "aliases": [
+      "Universal Chiplet Interconnect Express"
+     ]
+    },
+    {
+     "name": "NVLink",
+     "aliases": [
+      "Nvidia NVLink"
+     ]
+    },
+    {
+     "name": "Infinity Fabric",
+     "aliases": [
+      "AMD Infinity Fabric"
+     ]
+    },
+    {
+     "name": "UALink",
+     "aliases": [
+      "Ultra Accelerator Link"
+     ]
+    },
+    {
+     "name": "Intel QuickPath Interconnect",
+     "aliases": [
+      "QPI",
+      "QuickPath"
+     ]
+    },
+    {
+     "name": "Intel Ultra Path Interconnect",
+     "aliases": [
+      "UPI",
+      "Ultra Path Interconnect"
+     ]
+    },
+    {
+     "name": "Front-side bus",
+     "aliases": [
+      "FSB"
+     ]
+    },
+    {
+     "name": "Direct Media Interface",
+     "aliases": [
+      "DMI"
+     ]
+    },
+    {
+     "name": "CCIX",
+     "aliases": [
+      "Cache Coherent Interconnect for Accelerators"
+     ]
+    },
+    {
+     "name": "Gen-Z",
+     "aliases": [
+      "Gen-Z interconnect"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer buses",
+     "path": "",
+     "why": "includes processor interconnects"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
+     "path": "",
+     "why": "main bus table lists CPU links"
+    }
+   ]
+  },
+  {
+   "kind": "On-chip SoC and open-core buses",
+   "why": "They are invisible to software, so kernel trees mention them only in passing and not as named drivers.",
+   "answers": [
+    {
+     "name": "Wishbone",
+     "aliases": [
+      "Wishbone bus"
+     ]
+    },
+    {
+     "name": "Avalon",
+     "aliases": [
+      "Avalon bus",
+      "Avalon-MM",
+      "Avalon Memory-Mapped Interface"
+     ]
+    },
+    {
+     "name": "CoreConnect",
+     "aliases": [
+      "IBM CoreConnect"
+     ]
+    },
+    {
+     "name": "Processor Local Bus",
+     "aliases": [
+      "PLB"
+     ]
+    },
+    {
+     "name": "TileLink",
+     "aliases": []
+    },
+    {
+     "name": "AHB",
+     "aliases": [
+      "Advanced High-performance Bus",
+      "AMBA AHB"
+     ]
+    },
+    {
+     "name": "AXI",
+     "aliases": [
+      "Advanced eXtensible Interface",
+      "AMBA AXI"
+     ]
+    },
+    {
+     "name": "Open Core Protocol",
+     "aliases": [
+      "OCP"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "enjoy-digital/litex",
+     "path": "litex/soc/interconnect",
+     "why": "one file per on-chip bus"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/System_on_a_chip",
+     "path": "",
+     "why": "names common on-chip buses"
+    }
+   ]
+  }
+ ]
+}

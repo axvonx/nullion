@@ -8,6 +8,72 @@
    "why": "Listed exactly in kernel devices documentation as a fixed node path; not a numbered instance."
   }
  ],
+ "/dev/acpi_thermal_rel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Real misc device from the int340x thermal driver"
+  }
+ ],
+ "/dev/acrn_hsm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Real ACRN hypervisor service module node"
+  }
+ ],
+ "/dev/alarm": [
+  {
+   "first_why": "Android alarm driver; removed from mainline, so membership is doubtful",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Android alarm-dev staging driver registered misc device /dev/alarm"
+  }
+ ],
+ "/dev/ashmem": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Android ashmem character device"
+  }
+ ],
+ "/dev/binder": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Android binder IPC character device"
+  }
+ ],
+ "/dev/binderfs/binder-control": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Real binderfs control character device"
+  }
+ ],
+ "/dev/cachefiles": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Real cachefilesd misc device"
+  }
+ ],
  "/dev/capi20": [
   {
    "outcome": "accepted",
@@ -15,6 +81,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:36 UTC",
    "why": "ISDN CAPI 2.0 node documented in devices.txt."
+  }
+ ],
+ "/dev/chsc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Real s390 channel subsystem call misc device"
   }
  ],
  "/dev/cpu_dma_latency": [
@@ -26,6 +101,60 @@
    "why": "Real misc char device for PM QoS CPU DMA latency."
   }
  ],
+ "/dev/cros_ec": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Real ChromeOS embedded controller misc device"
+  }
+ ],
+ "/dev/crypto/nx-gzip": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Real POWER NX GZIP accelerator node"
+  }
+ ],
+ "/dev/dlm-control": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Real DLM control misc device"
+  }
+ ],
+ "/dev/dlm-monitor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Real DLM monitor misc device"
+  }
+ ],
+ "/dev/dlm_plock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Real DLM plock misc device"
+  }
+ ],
+ "/dev/dma_heap/system": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Real DMA-BUF heap character device"
+  }
+ ],
  "/dev/dri/renderD128": [
   {
    "outcome": "accepted",
@@ -33,6 +162,69 @@
    "verdict": "accept",
    "when": "2026-12-22 05:36 UTC",
    "why": "DRM render node, listed in the scope's examples."
+  }
+ ],
+ "/dev/dxg": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Real WSL2 dxgkrnl GPU paravirtualization node"
+  }
+ ],
+ "/dev/ecryptfs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Real ecryptfs miscdevice node"
+  }
+ ],
+ "/dev/freefall": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Real lis3lv02d freefall misc device"
+  }
+ ],
+ "/dev/gpiomem": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Real Raspberry Pi bcm2835 gpiomem device"
+  }
+ ],
+ "/dev/hmcdrv": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Real s390 HMC drive FTP device"
+  }
+ ],
+ "/dev/hsmp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Real AMD HSMP misc device"
+  }
+ ],
+ "/dev/hwbinder": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Android hwbinder character device"
   }
  ],
  "/dev/infiniband/rdma_cm": [
@@ -44,6 +236,33 @@
    "why": "Real RDMA connection manager char device."
   }
  ],
+ "/dev/iommu": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Real iommufd character device"
+  }
+ ],
+ "/dev/ion": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Android ION memory allocator device"
+  }
+ ],
+ "/dev/isst_interface": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Real Intel Speed Select interface misc device"
+  }
+ ],
  "/dev/kfd": [
   {
    "outcome": "accepted",
@@ -53,6 +272,87 @@
    "why": "Real AMD Kernel Fusion Driver char device."
   }
  ],
+ "/dev/megaraid_sas_ioctl_node": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Real MegaRAID SAS ioctl character device"
+  }
+ ],
+ "/dev/mpt2ctl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Real mpt2sas control character device"
+  }
+ ],
+ "/dev/mpt3ctl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Real mpt3sas control character device"
+  }
+ ],
+ "/dev/mshv": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Real Microsoft Hypervisor root partition device"
+  }
+ ],
+ "/dev/nitro_enclaves": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Real AWS Nitro Enclaves misc device"
+  }
+ ],
+ "/dev/ntsync": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Real NT synchronization primitives device"
+  }
+ ],
+ "/dev/nvidia-modeset": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Real NVIDIA driver character device"
+  }
+ ],
+ "/dev/nvidia-uvm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Real NVIDIA unified memory character device"
+  }
+ ],
+ "/dev/nvidia-uvm-tools": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Real NVIDIA UVM tools character device"
+  }
+ ],
  "/dev/nvme-fabrics": [
   {
    "outcome": "accepted",
@@ -60,6 +360,33 @@
    "verdict": "accept",
    "when": "2026-12-22 05:36 UTC",
    "why": "Real NVMe fabrics control misc char device."
+  }
+ ],
+ "/dev/opal-prd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Real OPAL processor recovery misc device"
+  }
+ ],
+ "/dev/papr-vpd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Real PAPR VPD character device on pseries"
+  }
+ ],
+ "/dev/pkey": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Real s390 protected key misc device"
   }
  ],
  "/dev/pts/ptmx": [
@@ -93,6 +420,15 @@
    "why": "Real AMD SEV firmware char device."
   }
  ],
+ "/dev/sev-guest": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Real AMD SEV guest misc device"
+  }
+ ],
  "/dev/sgx_enclave": [
   {
    "outcome": "accepted",
@@ -100,6 +436,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:36 UTC",
    "why": "Real Intel SGX enclave char device."
+  }
+ ],
+ "/dev/sgx_provision": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Real SGX provisioning enclave device"
+  }
+ ],
+ "/dev/sgx_vepc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Real SGX virtual EPC device"
   }
  ],
  "/dev/snd/seq": [
@@ -118,6 +472,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:36 UTC",
    "why": "Real ALSA timer char device."
+  }
+ ],
+ "/dev/surface/aggregator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Real Surface System Aggregator Module device"
+  }
+ ],
+ "/dev/tdx_guest": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Real TDX guest misc device node."
   }
  ],
  "/dev/ubi_ctrl": [
@@ -147,6 +519,108 @@
    "why": "Real udmabuf misc char device."
   }
  ],
+ "/dev/uleds": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Real userspace LED misc device."
+  }
+ ],
+ "/dev/uv": [
+  {
+   "first_why": "No known /dev/uv node; can't confirm it exists.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "s390 uvdevice driver creates /dev/uv for Ultravisor calls"
+  }
+ ],
+ "/dev/vboxdrv": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "VirtualBox driver control node, real."
+  }
+ ],
+ "/dev/vboxdrvu": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "VirtualBox user-access driver node, real."
+  }
+ ],
+ "/dev/vboxguest": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "VirtualBox guest additions driver node, real."
+  }
+ ],
+ "/dev/vboxnetctl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "VirtualBox network control node, real."
+  }
+ ],
+ "/dev/vc-mem": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Raspberry Pi VideoCore memory node, real."
+  }
+ ],
+ "/dev/vchiq": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Raspberry Pi VCHIQ node, real."
+  }
+ ],
+ "/dev/vcio": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Raspberry Pi mailbox interface node, real."
+  }
+ ],
+ "/dev/vcsm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Raspberry Pi VideoCore shared memory node, real."
+  }
+ ],
+ "/dev/vcsm-cma": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Raspberry Pi vcsm CMA node, real."
+  }
+ ],
  "/dev/vcsu": [
   {
    "outcome": "accepted",
@@ -154,6 +628,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:36 UTC",
    "why": "Documented in devices.txt as the Unicode virtual console device."
+  }
+ ],
+ "/dev/vduse/control": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "VDUSE control device in kernel."
   }
  ],
  "/dev/vga_arbiter": [
@@ -174,6 +657,42 @@
    "why": "Virtual HCI Bluetooth node, documented in devices.txt."
   }
  ],
+ "/dev/vhost-scsi": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Kernel vhost SCSI misc device."
+  }
+ ],
+ "/dev/vmci": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "VMware VMCI kernel device node."
+  }
+ ],
+ "/dev/vmcp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "s390 z/VM CP interface device node."
+  }
+ ],
+ "/dev/vndbinder": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Android binder device node for vendor services."
+  }
+ ],
  "/dev/vsock": [
   {
    "outcome": "accepted",
@@ -181,6 +700,105 @@
    "verdict": "accept",
    "when": "2026-12-22 05:36 UTC",
    "why": "Real vsock misc char device."
+  }
+ ],
+ "/dev/wmi/dell-smbios": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Kernel WMI Dell SMBIOS char device."
+  }
+ ],
+ "/dev/xen/evtchn": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Xen event channel device node."
+  }
+ ],
+ "/dev/xen/gntalloc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Xen grant allocation device node."
+  }
+ ],
+ "/dev/xen/gntdev": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Xen grant device node."
+  }
+ ],
+ "/dev/xen/hypercall": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Xen hypercall device node."
+  }
+ ],
+ "/dev/xen/privcmd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Xen privileged command device node."
+  }
+ ],
+ "/dev/xen/xenbus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Xenstore bus device node."
+  }
+ ],
+ "/dev/xen/xenbus_backend": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Xenbus backend device node."
+  }
+ ],
+ "/dev/xt_qtaguid": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Android xt_qtaguid char device node."
+  }
+ ],
+ "/dev/z90crypt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "s390 crypto adapter device node."
+  }
+ ],
+ "/dev/zfs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "OpenZFS control char device node."
   }
  ]
 }

@@ -1,0 +1,40 @@
+{
+ "since": "dfcdb507",
+ "new": 202,
+ "flags": [
+  {
+   "name": "ALE",
+   "v": "out",
+   "why": "Vim plugin that runs other linters; an editor integration, not an analyser"
+  },
+  {
+   "name": "Herbie",
+   "v": "out",
+   "why": "Floating-point expression rewriter using input sampling, not a static bug finder"
+  },
+  {
+   "name": "WhiteHat Sentinel",
+   "v": "out",
+   "why": "WhiteHat Sentinel is mainly dynamic web scanning; the static product is Sentinel Source"
+  },
+  {
+   "name": "Securify2",
+   "v": "same",
+   "why": "Version 2 of Securify",
+   "of": "Securify"
+  },
+  {
+   "name": "Ethlint",
+   "v": "same",
+   "why": "Solium was renamed Ethlint; same tool",
+   "of": "Solium"
+  },
+  {
+   "name": "Dawn Scanner",
+   "v": "same",
+   "why": "Dawn security scanner, also known as Codesake Dawn",
+   "of": "Codesake Dawn"
+  }
+ ],
+ "applied": true
+}

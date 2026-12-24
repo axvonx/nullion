@@ -1,0 +1,616 @@
+{
+ "cid": "integer-sequence",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Rosetta Code and recreational number classes",
+   "why": "Programming-task and hobbyist number classes often have no Wikipedia article of their own, so the category harvest cannot list them.",
+   "answers": [
+    {
+     "name": "Ludic numbers",
+     "aliases": [
+      "ludic number sequence"
+     ]
+    },
+    {
+     "name": "Magnanimous numbers",
+     "aliases": [
+      "magnanimous number sequence"
+     ]
+    },
+    {
+     "name": "Esthetic numbers",
+     "aliases": [
+      "stepping numbers"
+     ]
+    },
+    {
+     "name": "Gapful numbers",
+     "aliases": [
+      "gapful number sequence"
+     ]
+    },
+    {
+     "name": "Brazilian numbers",
+     "aliases": [
+      "Brazilian number sequence"
+     ]
+    },
+    {
+     "name": "Zumkeller numbers",
+     "aliases": [
+      "integer-perfect numbers"
+     ]
+    },
+    {
+     "name": "Humble numbers",
+     "aliases": [
+      "7-smooth numbers"
+     ]
+    },
+    {
+     "name": "Attractive numbers",
+     "aliases": [
+      "attractive number sequence"
+     ]
+    },
+    {
+     "name": "Tau numbers",
+     "aliases": [
+      "refactorable numbers"
+     ]
+    },
+    {
+     "name": "Ugly numbers",
+     "aliases": [
+      "5-smooth numbers",
+      "Hamming numbers",
+      "regular numbers"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://rosettacode.org/wiki/Category:Programming_Tasks",
+     "path": "",
+     "why": "lists all tasks, including number classes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://rosettacode.org/wiki/Category:Mathematics",
+     "path": "",
+     "why": "mathematical tasks"
+    }
+   ]
+  },
+  {
+   "kind": "OEIS-famous sequences with nicknames",
+   "why": "These are known through the OEIS, papers and Numberphile, and many lack a Wikipedia article in the harvested categories.",
+   "answers": [
+    {
+     "name": "Van Eck's sequence",
+     "aliases": [
+      "Van Eck sequence"
+     ]
+    },
+    {
+     "name": "EKG sequence",
+     "aliases": [
+      "ECG sequence"
+     ]
+    },
+    {
+     "name": "Yellowstone permutation",
+     "aliases": [
+      "Yellowstone sequence"
+     ]
+    },
+    {
+     "name": "Toothpick sequence",
+     "aliases": [
+      "toothpick numbers"
+     ]
+    },
+    {
+     "name": "Inventory sequence",
+     "aliases": []
+    },
+    {
+     "name": "Hofstadter-Conway $10,000 sequence",
+     "aliases": [
+      "Hofstadter-Conway sequence",
+      "Conway's $10,000 sequence"
+     ]
+    },
+    {
+     "name": "Connell sequence",
+     "aliases": [
+      "Connell's sequence"
+     ]
+    },
+    {
+     "name": "Levine's sequence",
+     "aliases": [
+      "Levine sequence"
+     ]
+    },
+    {
+     "name": "Doudna sequence",
+     "aliases": []
+    },
+    {
+     "name": "Comma sequence",
+     "aliases": [
+      "commas sequence"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://oeis.org/wiki/Index_to_OEIS:_Section_Se",
+     "path": "",
+     "why": "OEIS index section covering named sequences"
+    },
+    {
+     "kind": "url",
+     "ref": "https://mathworld.wolfram.com/topics/IntegerSequences.html",
+     "path": "",
+     "why": "MathWorld integer sequence topic list"
+    }
+   ]
+  },
+  {
+   "kind": "Named classes of primes",
+   "why": "Wikipedia files these under a separate prime-class category that is not in the plan, and code corpora rarely name them.",
+   "answers": [
+    {
+     "name": "Wieferich primes",
+     "aliases": [
+      "Wieferich prime sequence"
+     ]
+    },
+    {
+     "name": "Wilson primes",
+     "aliases": [
+      "Wilson prime sequence"
+     ]
+    },
+    {
+     "name": "Wolstenholme primes",
+     "aliases": [
+      "Wolstenholme prime sequence"
+     ]
+    },
+    {
+     "name": "Sexy primes",
+     "aliases": [
+      "sexy prime pairs"
+     ]
+    },
+    {
+     "name": "Cousin primes",
+     "aliases": [
+      "cousin prime pairs"
+     ]
+    },
+    {
+     "name": "Chen primes",
+     "aliases": [
+      "Chen prime sequence"
+     ]
+    },
+    {
+     "name": "Ramanujan primes",
+     "aliases": [
+      "Ramanujan prime sequence"
+     ]
+    },
+    {
+     "name": "Pierpont primes",
+     "aliases": [
+      "Pierpont prime sequence"
+     ]
+    },
+    {
+     "name": "Balanced primes",
+     "aliases": [
+      "balanced prime sequence"
+     ]
+    },
+    {
+     "name": "Safe primes",
+     "aliases": [
+      "safe prime sequence"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Classes of prime numbers",
+     "path": "",
+     "why": "enumerates prime classes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+     "path": "",
+     "why": "lists prime classes with first terms"
+    }
+   ]
+  },
+  {
+   "kind": "Figurate and centered polytope numbers",
+   "why": "Wikipedia keeps these in its own figurate-number category, which the plan does not name, and software has little use for them.",
+   "answers": [
+    {
+     "name": "Octahedral numbers",
+     "aliases": [
+      "octahedral number sequence"
+     ]
+    },
+    {
+     "name": "Dodecahedral numbers",
+     "aliases": [
+      "dodecahedral number sequence"
+     ]
+    },
+    {
+     "name": "Icosahedral numbers",
+     "aliases": [
+      "icosahedral number sequence"
+     ]
+    },
+    {
+     "name": "Star numbers",
+     "aliases": [
+      "centered dodecagonal numbers"
+     ]
+    },
+    {
+     "name": "Stella octangula numbers",
+     "aliases": [
+      "stella octangula number sequence"
+     ]
+    },
+    {
+     "name": "Centered triangular numbers",
+     "aliases": [
+      "centred triangular numbers"
+     ]
+    },
+    {
+     "name": "Centered cube numbers",
+     "aliases": [
+      "centred cube numbers"
+     ]
+    },
+    {
+     "name": "Heptagonal numbers",
+     "aliases": [
+      "7-gonal numbers"
+     ]
+    },
+    {
+     "name": "Square pyramidal numbers",
+     "aliases": [
+      "pyramidal numbers"
+     ]
+    },
+    {
+     "name": "Pentatope numbers",
+     "aliases": [
+      "pentatopic numbers",
+      "4-simplex numbers"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Figurate numbers",
+     "path": "",
+     "why": "enumerates figurate numbers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://mathworld.wolfram.com/FigurateNumber.html",
+     "path": "",
+     "why": "table of figurate number types"
+    }
+   ]
+  },
+  {
+   "kind": "Algorithm-internal sequences",
+   "why": "They are named inside articles and papers on an algorithm, while code usually holds them as unnamed constants or tables.",
+   "answers": [
+    {
+     "name": "Ciura gap sequence",
+     "aliases": [
+      "Ciura sequence",
+      "Ciura's gaps"
+     ]
+    },
+    {
+     "name": "Sedgewick gap sequence",
+     "aliases": [
+      "Sedgewick's increments",
+      "Sedgewick sequence"
+     ]
+    },
+    {
+     "name": "Tokuda gap sequence",
+     "aliases": [
+      "Tokuda sequence",
+      "Tokuda's increments"
+     ]
+    },
+    {
+     "name": "Pratt gap sequence",
+     "aliases": [
+      "Pratt sequence",
+      "3-smooth numbers"
+     ]
+    },
+    {
+     "name": "Hibbard gap sequence",
+     "aliases": [
+      "Hibbard's increments",
+      "Hibbard sequence"
+     ]
+    },
+    {
+     "name": "Knuth gap sequence",
+     "aliases": [
+      "Knuth's increments",
+      "Knuth sequence"
+     ]
+    },
+    {
+     "name": "Luby sequence",
+     "aliases": [
+      "Luby restart sequence"
+     ]
+    },
+    {
+     "name": "Bit-reversal permutation",
+     "aliases": [
+      "bit-reversed order",
+      "bit-reversal sequence"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Shellsort",
+     "path": "",
+     "why": "table of gap sequences by author"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Bit-reversal_permutation",
+     "path": "",
+     "why": "defines the bit-reversal sequence"
+    }
+   ]
+  },
+  {
+   "kind": "Arithmetic functions read as sequences",
+   "why": "Wikipedia classes them as functions rather than integer sequences, so the sequence categories miss many of them.",
+   "answers": [
+    {
+     "name": "Mertens function sequence",
+     "aliases": [
+      "Mertens function",
+      "Mertens numbers"
+     ]
+    },
+    {
+     "name": "Ramanujan tau sequence",
+     "aliases": [
+      "Ramanujan tau function",
+      "Ramanujan tau numbers"
+     ]
+    },
+    {
+     "name": "Carmichael function sequence",
+     "aliases": [
+      "Carmichael lambda",
+      "reduced totient sequence"
+     ]
+    },
+    {
+     "name": "Dedekind psi sequence",
+     "aliases": [
+      "Dedekind psi function"
+     ]
+    },
+    {
+     "name": "Jordan's totient sequence",
+     "aliases": [
+      "Jordan totient function"
+     ]
+    },
+    {
+     "name": "Prime-counting sequence",
+     "aliases": [
+      "prime-counting function",
+      "pi(n)"
+     ]
+    },
+    {
+     "name": "Prime omega sequence",
+     "aliases": [
+      "prime omega function",
+      "number of prime factors of n"
+     ]
+    },
+    {
+     "name": "Pisano periods",
+     "aliases": [
+      "Pisano period sequence"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Arithmetic functions",
+     "path": "",
+     "why": "enumerates arithmetic functions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Arithmetic_function",
+     "path": "",
+     "why": "names and tabulates the main functions"
+    }
+   ]
+  },
+  {
+   "kind": "Counts of combinatorial and computational objects",
+   "why": "The sequence is usually covered under the counted object's article, not as a named integer sequence.",
+   "answers": [
+    {
+     "name": "Busy beaver numbers",
+     "aliases": [
+      "busy beaver sequence",
+      "busy beaver function"
+     ]
+    },
+    {
+     "name": "N-queens solution counts",
+     "aliases": [
+      "n-queens sequence",
+      "eight queens sequence"
+     ]
+    },
+    {
+     "name": "Polyomino numbers",
+     "aliases": [
+      "number of polyominoes",
+      "polyomino counts"
+     ]
+    },
+    {
+     "name": "Self-avoiding walk counts",
+     "aliases": [
+      "number of self-avoiding walks"
+     ]
+    },
+    {
+     "name": "Latin square counts",
+     "aliases": [
+      "number of Latin squares"
+     ]
+    },
+    {
+     "name": "Number of groups of order n",
+     "aliases": [
+      "group number sequence",
+      "gnu function"
+     ]
+    },
+    {
+     "name": "Meandric numbers",
+     "aliases": [
+      "meander numbers"
+     ]
+    },
+    {
+     "name": "Diagonal Ramsey numbers",
+     "aliases": [
+      "Ramsey numbers"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Enumerative combinatorics",
+     "path": "",
+     "why": "covers counted object families"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_integer_sequences",
+     "path": "",
+     "why": "table of named sequences with OEIS links"
+    }
+   ]
+  },
+  {
+   "kind": "Pseudoprime sequences",
+   "why": "Pseudoprimes sit in their own Wikipedia category, and primality-testing code names the tests rather than the composites that pass them.",
+   "answers": [
+    {
+     "name": "Fermat pseudoprimes",
+     "aliases": [
+      "Poulet numbers",
+      "Sarrus numbers"
+     ]
+    },
+    {
+     "name": "Euler pseudoprimes",
+     "aliases": [
+      "Euler pseudoprime sequence"
+     ]
+    },
+    {
+     "name": "Euler-Jacobi pseudoprimes",
+     "aliases": [
+      "Euler–Jacobi pseudoprimes"
+     ]
+    },
+    {
+     "name": "Strong pseudoprimes",
+     "aliases": [
+      "strong pseudoprime sequence"
+     ]
+    },
+    {
+     "name": "Lucas pseudoprimes",
+     "aliases": [
+      "Lucas pseudoprime sequence"
+     ]
+    },
+    {
+     "name": "Fibonacci pseudoprimes",
+     "aliases": [
+      "Fibonacci pseudoprime sequence"
+     ]
+    },
+    {
+     "name": "Perrin pseudoprimes",
+     "aliases": [
+      "Perrin pseudoprime sequence"
+     ]
+    },
+    {
+     "name": "Frobenius pseudoprimes",
+     "aliases": [
+      "Frobenius pseudoprime sequence"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Pseudoprimes",
+     "path": "",
+     "why": "enumerates pseudoprime types"
+    },
+    {
+     "kind": "url",
+     "ref": "https://mathworld.wolfram.com/Pseudoprime.html",
+     "path": "",
+     "why": "links the pseudoprime types"
+    }
+   ]
+  }
+ ]
+}

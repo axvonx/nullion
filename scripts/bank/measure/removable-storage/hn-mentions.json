@@ -1,7 +1,11 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "2-inch floppy disk": [
+   "2-inch floppy",
+   2
+  ],
   "3.5-inch floppy disk": [
    "3.5-inch floppy",
    20
@@ -70,6 +74,10 @@
    "philips cd-i",
    3
   ],
+  "Capacitance Electronic Disc (CED)": [
+   "capacitance electronic disc",
+   1
+  ],
   "Castlewood Orb": [
    "castlewood orb",
    1
@@ -77,6 +85,22 @@
   "China Blue High-definition Disc": [
    "cbhd",
    3
+  ],
+  "Compact Disc Digital Audio (CD-DA)": [
+   "cd-da",
+   6
+  ],
+  "Compact Floppy": [
+   "compact floppy",
+   1
+  ],
+  "DEC RX01": [
+   "rx01",
+   1
+  ],
+  "DEC RX02": [
+   "rx02",
+   1
   ],
   "DVD": [
    "dvd-video",
@@ -110,6 +134,10 @@
    "dvd-rw",
    22
   ],
+  "Disk pack": [
+   "disk pack",
+   3
+  ],
   "Distribution Media Format": [
    "distribution media format",
    1
@@ -117,6 +145,14 @@
   "Enhanced CD": [
    "enhanced cd",
    2
+  ],
+  "Famicom Disk System": [
+   "famicom disk system",
+   6
+  ],
+  "Famicom Disk System disk": [
+   "famicom disk",
+   6
   ],
   "Floptical": [
    "floptical",
@@ -134,9 +170,17 @@
    "hi-md",
    3
   ],
+  "IBM 2314 disk pack": [
+   "ibm 2314",
+   1
+  ],
   "Jaz": [
    "jaz drive",
    8
+  ],
+  "LV-ROM": [
+   "lv-rom",
+   1
   ],
   "LaserDisc": [
    "laserdisc",
@@ -166,6 +210,14 @@
    "minidisc",
    124
   ],
+  "Mixed-mode CD": [
+   "mixed-mode cd",
+   1
+  ],
+  "Nintendo 64DD disk": [
+   "64dd",
+   6
+  ],
   "Phase-change Dual": [
    "phase-change dual",
    1
@@ -180,6 +232,14 @@
   ],
   "Quick Disk": [
    "quickdisk",
+   1
+  ],
+  "RL01/RL02": [
+   "rl02",
+   3
+  ],
+  "Shaped compact disc": [
+   "shaped cd",
    1
   ],
   "Sony HiFD": [
@@ -202,6 +262,10 @@
    "superdisk",
    11
   ],
+  "SyQuest": [
+   "syquest",
+   14
+  ],
   "SyQuest EZ135": [
    "ez135",
    1
@@ -221,6 +285,14 @@
   "Video CD": [
    "video cd",
    15
+  ],
+  "Videodisc": [
+   "videodisc",
+   8
+  ],
+  "WORM": [
+   "write once read many",
+   26
   ],
   "Zip": [
    "zip disk",

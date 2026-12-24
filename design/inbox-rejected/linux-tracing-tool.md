@@ -48,3 +48,33 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - stm_console (suggested: heisenbug) — STM driver that routes console log output; logging, not an execution tracer
 - Hotspot (suggested: race) — Hotspot is a sampled-profile viewer, explicitly Out in scope.
+
+## 2026-12-23
+
+- HiSilicon PCIe Tune and Trace (suggested: heisenbug) — Traces PCIe bus transactions, not program execution
+- Pixie (suggested: heisenbug) — Observability platform for request telemetry, not an execution tracer
+- RenderDoc (suggested: race) — Graphics frame debugger, not an execution tracer.
+- Tetragon (suggested: heisenbug) — Security observability and enforcement; auditing kind is out
+- Alaz (suggested: heisenbug) — Kubernetes network service-map agent, not execution tracing
+- Apache SkyWalking (suggested: leak) — APM platform, not a Linux execution tracing tool per se
+- Grafana Beyla | Beyla (suggested: race) — Distributed request telemetry, not execution traces
+- Bumblebee (suggested: heisenbug) — Tool for packaging/distributing eBPF programs, not tracing
+- DeepFlow (suggested: race) — APM and distributed request tracing platform
+- Falco (suggested: leak) — Runtime security detection, not execution trace recorder
+- Gthulhu (suggested: heisenbug) — eBPF scheduler, not a tracing tool
+- KubeSkoop (suggested: heisenbug) — Kubernetes network diagnosis tool
+- OpenTelemetry eBPF Profiler (suggested: race) — Sampling profiler, excluded by scope
+- Parca (suggested: race) — Continuous sampling profiler, excluded
+- Pyroscope (suggested: race) — Continuous sampling profiler, excluded
+- Sysinternals Sysmon for Linux (suggested: race) — Security event logging; auditing is out
+- Trayce (suggested: heisenbug) — Container network traffic sniffer, packet capture
+- bpfconf (suggested: heisenbug) — eBPF config tool, not tracing
+- bpftop (suggested: race) — Top-like viewer of BPF program stats, not traces
+- Coroot (suggested: race) — Observability platform, not an execution tracing tool
+- eCHO (suggested: heisenbug) — eBPF learning tool, not tracing
+- eCapture (suggested: leak) — Captures TLS plaintext, packet-capture style tool
+- eunomia-bpf (suggested: race) — eBPF toolchain/runtime, not tracing tool
+- kflow (suggested: heisenbug) — Network flow tool, not execution tracing
+- Kyanos (suggested: heisenbug) — Network request analyser, packet-analysis kind
+- qtap (suggested: heisenbug) — Traffic/API visibility agent, not execution tracing
+- vc5 (suggested: heisenbug) — vc5 is an XDP-based layer 4 load balancer, not a tracing tool

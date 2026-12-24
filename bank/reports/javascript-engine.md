@@ -196,3 +196,19 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/javascript-engine.md: 0.
 - Left for you in the Inbox: 5 (5 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 03:45 UTC (Sonnet; its 8 unsure to Opus, which answered 6; precision check 8/10, second sample 5/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): JSRef (JSRef is a reference interpreter in the JSCert project, a Coq-verified formalization of the spec. It is a research artifact, but I'm not sure it is known as a standalone named engine, so rejected.); Brimstone (No source; Brimstone as a JavaScript engine is not something I can confirm exists. The Wikipedia page is only a disambiguation, so unsure and rejected.); ESMeta (ESMeta is a KAIST tool deriving analyzers/interpreters from the spec; it is a metalanguage toolchain, not a standalone named engine. No source evidence.); Photon (No known JS engine called Photon; the Wikipedia article is a namesake (physics). Not sure it exists.); Continuum (No JS engine named Continuum that I can confirm (Continuum was an ES6 engine in JS by Brandon Benvie; I'm unsure it counts as a notable named implementation). Only a disambiguation page, no source. Unsure, so reject.))
+
+- Accepted into their suggested tiers as (auto), no source names them (13): DMDScript, FESI, Hop.js, InScript, JE, Microvium, PrimJS, SEE, Sobek, Sval, Tachyon, es6draft, eval5.
+- Folded into an existing answer as an alias (1): Static Hermes -> Hermes.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/javascript-engine.md: 8.
+- Left for you in the Inbox: 12 (12 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-24 17:50 UTC (Sonnet; its 10 unsure to Opus, which answered 8; precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): NGS JavaScript Interpreter (NGS is a separate scripting language; I cannot confirm a JavaScript interpreter by this name. Unsure, so reject.); Continuum (Continuum is a JS implementation I cannot confirm exists as an engine; the Wikipedia page is only a disambiguation. Unsure, so reject.); Bali (Bali is a Wikipedia namesake (island); the engine 'Bali' (Ladybird's/another JS engine) is not something I can confirm. Source lines show only 'None'. Unsure, so reject.); Photon (No source line names it and the Wikipedia 'Photon' article is a namesake (physics). I can't confirm a JavaScript engine called Photon exists, so I reject it.))
+
+- Accepted into their suggested tiers as (auto), no source names them (8): Brimstone, JSRef, ArkCompiler JS Runtime, JSExplain, Managed JScript, MetaES, Quad Wheel, S5.
+- Folded into an existing answer as an alias (2): SquirrelFish -> JavaScriptCore, Truffle/JS -> GraalJS.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/javascript-engine.md: 1.
+- Left for you in the Inbox: 13 (13 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

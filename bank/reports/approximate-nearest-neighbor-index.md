@@ -210,3 +210,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/approximate-nearest-neighbor-index.md: 0.
 - Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 22:56 UTC (Sonnet; its 3 unsure to Opus, which answered 3; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (41): ACORN, AiSAQ, Anchor Graph Hashing, BANG, BBAnn, C2LSH, CAPS, CXL-ANNS, Cartesian k-means, DB-LSH, DPG, ELPIS, Entropy-based LSH, FilteredVamana, GANNS, HCNNG, HM-ANN, HQANN, K-means Hashing, LM-DiskANN, LSB-tree, LazyLSH, MI-File, NAPP, NHQ, PANNG, PANNS, PM-LSH, PP-Index, PipeANN, R2LSH, SK-LSH, SRS, SeRF, Semantic Hashing, Spherical Hashing, Stitched-Vamana, SymphonyQG, iRangeGraph, ip-NSW, τ-MNG.
+- Folded into an existing answer as an alias (1): randomized k-d trees -> FLANN.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/approximate-nearest-neighbor-index.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

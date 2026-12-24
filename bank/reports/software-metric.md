@@ -218,3 +218,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/software-metric.md: 1.
 - Left for you in the Inbox: 5 (5 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 21:43 UTC (Sonnet; its 9 unsure to Opus, which answered 9; precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.))
+
+- Accepted into their suggested tiers as (auto), no source names them (53): SQALE index, Access to Foreign Data (ATFD), All-uses coverage, Attribute inheritance factor (AIF), Boolean expression complexity, Bus factor, CRAP score, Change entropy, Class fan-out complexity, Code age, Code ownership, Cumulative Layout Shift (CLS), First Contentful Paint (FCP), First Input Delay (FID), First Meaningful Paint (FMP), Flow time, IFPUG function points, Interaction to Next Paint (INP), Mean time to acknowledge (MTTA), Multiple condition coverage, NESMA function points, Non-commenting source statements (NCSS), Region coverage, Relative code churn, Speed Index, Sum of coupling, Temporal coupling, Time to Interactive, Total Blocking Time, Weight of Class, Cost Performance Index, Cost Variance, Data Access Metric, Defect injection rate, Defect rejection ratio, Error budget burn rate, Failed deployment recovery time, Flow load, Flow velocity, Loop coverage, Parameter value coverage, Phase containment effectiveness, Probability of failure on demand, Queries per second, Reliability rating, Remediation effort, Schedule Performance Index, Schedule variance, Security rating, Unadjusted function points, Work in progress, Work item age, CPU utilization.
+- Folded into an existing answer as an alias (2): COCOMO II -> COCOMO, Halstead complexity -> Halstead complexity measures.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/software-metric.md: 3.
+- Left for you in the Inbox: 6 (6 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -1,0 +1,472 @@
+{
+ "cid": "floating-point-format",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Newest low-precision ML formats",
+   "why": "These formats appeared in 2022-2025 through OCP, ONNX and vendor specs, after most Wikipedia category pages and kernel or libc trees were written, so the harvest sees only the FP8 headline names.",
+   "answers": [
+    {
+     "name": "FP4 E2M1",
+     "aliases": [
+      "float4_e2m1fn",
+      "E2M1",
+      "FP4"
+     ]
+    },
+    {
+     "name": "FP6 E3M2",
+     "aliases": [
+      "float6_e3m2fn",
+      "E3M2"
+     ]
+    },
+    {
+     "name": "FP6 E2M3",
+     "aliases": [
+      "float6_e2m3fn",
+      "E2M3"
+     ]
+    },
+    {
+     "name": "MXFP8",
+     "aliases": [
+      "MX FP8"
+     ]
+    },
+    {
+     "name": "NVFP4",
+     "aliases": [
+      "NVIDIA FP4"
+     ]
+    },
+    {
+     "name": "E8M0",
+     "aliases": [
+      "float8_e8m0fnu",
+      "FP8 E8M0",
+      "MX scale format"
+     ]
+    },
+    {
+     "name": "FP8 E4M3FNUZ",
+     "aliases": [
+      "float8_e4m3fnuz",
+      "E4M3FNUZ"
+     ]
+    },
+    {
+     "name": "FP8 E5M2FNUZ",
+     "aliases": [
+      "float8_e5m2fnuz",
+      "E5M2FNUZ"
+     ]
+    },
+    {
+     "name": "FP8 E3M4",
+     "aliases": [
+      "float8_e3m4",
+      "E3M4"
+     ]
+    },
+    {
+     "name": "HiFloat8",
+     "aliases": [
+      "HiF8"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "jax-ml/ml_dtypes",
+     "path": "README.md",
+     "why": "lists every float8/float6/float4 variant"
+    },
+    {
+     "kind": "local",
+     "ref": "src/llvm",
+     "path": "llvm/include/llvm/ADT/APFloat.h",
+     "why": "fltSemantics enum names each Float8/6/4 format"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.opencompute.org/documents/ocp-microscaling-formats-mx-v1-0-spec-final-pdf",
+     "path": "",
+     "why": "OCP MX spec defines MXFP8/6/4 and E8M0"
+    }
+   ]
+  },
+  {
+   "kind": "Pre-IEEE mainframe and minicomputer formats",
+   "why": "The source trees only model current hardware, and the Wikipedia categories hold article-level formats, so the per-machine layouts of the 1950s-1980s are absent.",
+   "answers": [
+    {
+     "name": "VAX D_floating",
+     "aliases": [
+      "D_floating",
+      "D-float"
+     ]
+    },
+    {
+     "name": "VAX H_floating",
+     "aliases": [
+      "H_floating",
+      "H-float"
+     ]
+    },
+    {
+     "name": "CDC 6600 floating point",
+     "aliases": [
+      "CDC 60-bit float"
+     ]
+    },
+    {
+     "name": "PDP-10 floating point",
+     "aliases": [
+      "DEC-10 float",
+      "PDP-10 double"
+     ]
+    },
+    {
+     "name": "PDP-11 FP11 format",
+     "aliases": [
+      "FP11 floating point"
+     ]
+    },
+    {
+     "name": "UNIVAC 1108 floating point",
+     "aliases": [
+      "UNIVAC 1100 float"
+     ]
+    },
+    {
+     "name": "IBM 7094 floating point",
+     "aliases": [
+      "IBM 704 floating point"
+     ]
+    },
+    {
+     "name": "IBM 1620 floating point",
+     "aliases": [
+      "IBM 1620 variable-length decimal float"
+     ]
+    },
+    {
+     "name": "Motorola 68881 extended precision",
+     "aliases": [
+      "68881 96-bit extended"
+     ]
+    },
+    {
+     "name": "Itanium 82-bit register format",
+     "aliases": [
+      "IA-64 82-bit float"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "http://www.quadibloc.com/comp/cp0201.htm",
+     "path": "",
+     "why": "Savard's survey of historical floating-point formats"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/VAX#Floating_point",
+     "path": "",
+     "why": "lists the VAX F/D/G/H formats"
+    }
+   ]
+  },
+  {
+   "kind": "8-bit home computer BASIC formats",
+   "why": "Hobbyist ROM formats live in retro documentation, not in modern OS or compiler trees or the Wikipedia float categories.",
+   "answers": [
+    {
+     "name": "Atari BASIC BCD floating point",
+     "aliases": [
+      "Atari FP package",
+      "Atari 6-byte BCD float"
+     ]
+    },
+    {
+     "name": "BBC BASIC 40-bit float",
+     "aliases": [
+      "BBC BASIC 5-byte float"
+     ]
+    },
+    {
+     "name": "Sinclair ZX Spectrum 5-byte float",
+     "aliases": [
+      "ZX Spectrum floating point",
+      "ZX81 float"
+     ]
+    },
+    {
+     "name": "TI-99/4A radix-100 float",
+     "aliases": [
+      "TI-99 floating point"
+     ]
+    },
+    {
+     "name": "MSX BASIC BCD float",
+     "aliases": [
+      "MSX floating point"
+     ]
+    },
+    {
+     "name": "Wozniak 6502 floating point",
+     "aliases": [
+      "Woz/Rankin floating point",
+      "Apple II FP routines"
+     ]
+    },
+    {
+     "name": "Commodore BASIC 40-bit float",
+     "aliases": [
+      "Commodore 5-byte float",
+      "40-bit MBF"
+     ]
+    },
+    {
+     "name": "Locomotive BASIC 40-bit float",
+     "aliases": [
+      "Amstrad CPC float"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Microsoft_Binary_Format",
+     "path": "",
+     "why": "covers MBF variants and the home-computer formats compared with it"
+    },
+    {
+     "kind": "url",
+     "ref": "http://www.quadibloc.com/comp/cp0201.htm",
+     "path": "",
+     "why": "includes microcomputer formats"
+    }
+   ]
+  },
+  {
+   "kind": "DSP and GPU vendor float formats",
+   "why": "These formats are defined in chip datasheets and graphics API format tables, which none of the harvested OS or language trees enumerate.",
+   "answers": [
+    {
+     "name": "TMS320C3x floating point",
+     "aliases": [
+      "TI C3x float",
+      "TI C30 32-bit float"
+     ]
+    },
+    {
+     "name": "TMS320C4x 40-bit extended",
+     "aliases": [
+      "TI 40-bit extended precision"
+     ]
+    },
+    {
+     "name": "SHARC 40-bit extended float",
+     "aliases": [
+      "ADSP-2106x 40-bit float"
+     ]
+    },
+    {
+     "name": "ATI fp24",
+     "aliases": [
+      "FP24",
+      "R300 24-bit float"
+     ]
+    },
+    {
+     "name": "Pixar PXR24",
+     "aliases": [
+      "PXR24"
+     ]
+    },
+    {
+     "name": "RGB9E5",
+     "aliases": [
+      "R9G9B9E5_SHAREDEXP",
+      "RGB9_E5"
+     ]
+    },
+    {
+     "name": "FP10",
+     "aliases": [
+      "10-bit float",
+      "float10"
+     ]
+    },
+    {
+     "name": "FP11",
+     "aliases": [
+      "11-bit float",
+      "float11"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://registry.khronos.org/DataFormat/specs/1.3/dataformat.1.3.html",
+     "path": "",
+     "why": "Khronos DFD spec defines the small and shared-exponent float formats"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/sdk-api",
+     "path": "sdk-api-src/content/dxgiformat/ne-dxgiformat-dxgi_format.md",
+     "why": "DXGI_FORMAT list"
+    }
+   ]
+  },
+  {
+   "kind": "Research number formats beyond IEEE",
+   "why": "Paper-born formats sit in arXiv papers and research libraries rather than in production source trees or Wikipedia categories.",
+   "answers": [
+    {
+     "name": "Type I unum",
+     "aliases": [
+      "unum 1.0"
+     ]
+    },
+    {
+     "name": "Type II unum",
+     "aliases": [
+      "unum 2.0",
+      "SORN"
+     ]
+    },
+    {
+     "name": "takum",
+     "aliases": [
+      "takum arithmetic"
+     ]
+    },
+    {
+     "name": "posit8",
+     "aliases": [
+      "8-bit posit"
+     ]
+    },
+    {
+     "name": "posit64",
+     "aliases": [
+      "64-bit posit"
+     ]
+    },
+    {
+     "name": "DLFloat",
+     "aliases": [
+      "DLFloat16",
+      "IBM DLFloat"
+     ]
+    },
+    {
+     "name": "HFP8",
+     "aliases": [
+      "hybrid FP8",
+      "IBM hybrid 8-bit float"
+     ]
+    },
+    {
+     "name": "Flexpoint",
+     "aliases": [
+      "flex16+5"
+     ]
+    },
+    {
+     "name": "MSFP",
+     "aliases": [
+      "Microsoft floating point",
+      "ms-fp8",
+      "MSFP12"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "stillwater-sc/universal",
+     "path": "include/sw/universal/number",
+     "why": "one directory per number system"
+    },
+    {
+     "kind": "url",
+     "ref": "https://posithub.org/docs/posit_standard-2.pdf",
+     "path": "",
+     "why": "posit standard: sizes and quire"
+    }
+   ]
+  },
+  {
+   "kind": "Calculator and decimal-arithmetic formats",
+   "why": "Calculator firmware and decimal-library formats are documented by vendors and enthusiasts, outside the binary-centric Wikipedia categories and kernel trees.",
+   "answers": [
+    {
+     "name": "HP Saturn BCD float",
+     "aliases": [
+      "HP-48 BCD real"
+     ]
+    },
+    {
+     "name": "HP-41 BCD float",
+     "aliases": [
+      "HP-41C number format"
+     ]
+    },
+    {
+     "name": "TI-83 BCD float",
+     "aliases": [
+      "TI-83 9-byte real"
+     ]
+    },
+    {
+     "name": "TI-89 SMAP II BCD float",
+     "aliases": [
+      "TI-89 float"
+     ]
+    },
+    {
+     "name": "decNumber",
+     "aliases": [
+      "decNumber format"
+     ]
+    },
+    {
+     "name": ".NET decimal",
+     "aliases": [
+      "System.Decimal format"
+     ]
+    },
+    {
+     "name": "DECFLOAT",
+     "aliases": [
+      "DB2 DECFLOAT",
+      "DECFLOAT(34)"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://speleotrove.com/decimal/",
+     "path": "",
+     "why": "Cowlishaw's decimal arithmetic hub enumerating decimal formats"
+    },
+    {
+     "kind": "url",
+     "ref": "https://wikiti.brandonw.net/index.php?title=83Plus:OS:Floating_Point_Format",
+     "path": "",
+     "why": "TI calculator float layout"
+    }
+   ]
+  }
+ ]
+}

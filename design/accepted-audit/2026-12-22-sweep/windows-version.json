@@ -1,0 +1,12 @@
+{
+ "since": "dfcdb507",
+ "new": 17,
+ "flags": [
+  {
+   "name": "Windows PE",
+   "v": "out",
+   "why": "Preinstallation deployment environment: a component or tool, not a Windows release"
+  }
+ ],
+ "applied": true
+}

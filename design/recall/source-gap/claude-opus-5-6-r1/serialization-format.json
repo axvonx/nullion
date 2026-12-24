@@ -1,0 +1,644 @@
+{
+ "cid": "serialization-format",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Recent open-source binary formats from GitHub, language ecosystems and blockchains",
+   "why": "Wikipedia's category and comparison table list only formats with articles, and the code trees are large C, Rust and Python projects that do not enumerate third-party formats.",
+   "answers": [
+    {
+     "name": "Borsh",
+     "aliases": [
+      "Binary Object Representation Serializer for Hashing"
+     ]
+    },
+    {
+     "name": "Bebop",
+     "aliases": []
+    },
+    {
+     "name": "Recursive Length Prefix",
+     "aliases": [
+      "RLP",
+      "RLP encoding"
+     ]
+    },
+    {
+     "name": "Simple Serialize",
+     "aliases": [
+      "SSZ",
+      "SimpleSerialize"
+     ]
+    },
+    {
+     "name": "SCALE",
+     "aliases": [
+      "SCALE codec",
+      "Simple Concatenated Aggregate Little-Endian"
+     ]
+    },
+    {
+     "name": "Postcard",
+     "aliases": [
+      "postcard wire format"
+     ]
+    },
+    {
+     "name": "Bincode",
+     "aliases": []
+    },
+    {
+     "name": "Colfer",
+     "aliases": []
+    },
+    {
+     "name": "Apache Fory",
+     "aliases": [
+      "Fory",
+      "Apache Fury",
+      "Fury"
+     ]
+    },
+    {
+     "name": "Kiwi",
+     "aliases": [
+      "Kiwi message format"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "djkoloski/rust_serialization_benchmark",
+     "path": "README.md",
+     "why": "Table of Rust-ecosystem formats"
+    },
+    {
+     "kind": "github",
+     "ref": "alecthomas/go_serialization_benchmarks",
+     "path": "README.md",
+     "why": "Table of Go-ecosystem formats"
+    }
+   ]
+  },
+  {
+   "kind": "Industry EDI, financial and healthcare message formats",
+   "why": "These come from trade and standards bodies and are classed as business messaging standards, not under data serialization formats.",
+   "answers": [
+    {
+     "name": "EDIFACT",
+     "aliases": [
+      "UN/EDIFACT"
+     ]
+    },
+    {
+     "name": "ANSI X12",
+     "aliases": [
+      "X12",
+      "ASC X12"
+     ]
+    },
+    {
+     "name": "HL7 v2",
+     "aliases": [
+      "HL7",
+      "HL7 version 2",
+      "ER7"
+     ]
+    },
+    {
+     "name": "ISO 8583",
+     "aliases": [
+      "ISO8583"
+     ]
+    },
+    {
+     "name": "FIX tag-value encoding",
+     "aliases": [
+      "FIX",
+      "FIX tagvalue"
+     ]
+    },
+    {
+     "name": "FAST",
+     "aliases": [
+      "FIX Adapted for Streaming",
+      "FAST protocol"
+     ]
+    },
+    {
+     "name": "SWIFT MT",
+     "aliases": [
+      "MT messages",
+      "ISO 15022"
+     ]
+    },
+    {
+     "name": "TRADACOMS",
+     "aliases": []
+    },
+    {
+     "name": "XBRL",
+     "aliases": [
+      "eXtensible Business Reporting Language"
+     ]
+    },
+    {
+     "name": "cXML",
+     "aliases": [
+      "commerce XML"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Electronic data interchange",
+     "path": "",
+     "why": "EDI standards"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Industry-specific XML-based standards",
+     "path": "",
+     "why": "XML formats by industry"
+    }
+   ]
+  },
+  {
+   "kind": "Scientific, columnar and array data formats",
+   "why": "They are catalogued as file formats or big-data storage, so a data-serialization category and comparison table mostly leave them out.",
+   "answers": [
+    {
+     "name": "Apache Parquet",
+     "aliases": [
+      "Parquet"
+     ]
+    },
+    {
+     "name": "Apache ORC",
+     "aliases": [
+      "ORC",
+      "Optimized Row Columnar"
+     ]
+    },
+    {
+     "name": "Apache Arrow IPC",
+     "aliases": [
+      "Arrow",
+      "Arrow IPC format",
+      "Feather"
+     ]
+    },
+    {
+     "name": "HDF5",
+     "aliases": [
+      "Hierarchical Data Format",
+      "HDF"
+     ]
+    },
+    {
+     "name": "NetCDF",
+     "aliases": [
+      "Network Common Data Form"
+     ]
+    },
+    {
+     "name": "FITS",
+     "aliases": [
+      "Flexible Image Transport System"
+     ]
+    },
+    {
+     "name": "GRIB",
+     "aliases": [
+      "GRIB2",
+      "Gridded Binary"
+     ]
+    },
+    {
+     "name": "BUFR",
+     "aliases": [
+      "Binary Universal Form for the Representation of meteorological data"
+     ]
+    },
+    {
+     "name": "Zarr",
+     "aliases": []
+    },
+    {
+     "name": "Safetensors",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_file_formats.links.txt",
+     "path": "",
+     "why": "Has scientific data sections"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Earth sciences data formats",
+     "path": "",
+     "why": "Weather and earth science formats"
+    }
+   ]
+  },
+  {
+   "kind": "Human-friendly configuration and JSON-superset text formats",
+   "why": "Many are small project-defined notations classed as configuration or data languages, often without a Wikipedia article.",
+   "answers": [
+    {
+     "name": "HOCON",
+     "aliases": [
+      "Human-Optimized Config Object Notation"
+     ]
+    },
+    {
+     "name": "Hjson",
+     "aliases": [
+      "Human JSON"
+     ]
+    },
+    {
+     "name": "KDL",
+     "aliases": [
+      "KDL Document Language"
+     ]
+    },
+    {
+     "name": "RON",
+     "aliases": [
+      "Rusty Object Notation"
+     ]
+    },
+    {
+     "name": "HCL",
+     "aliases": [
+      "HashiCorp Configuration Language"
+     ]
+    },
+    {
+     "name": "NestedText",
+     "aliases": []
+    },
+    {
+     "name": "CSON",
+     "aliases": [
+      "CoffeeScript Object Notation"
+     ]
+    },
+    {
+     "name": "SDLang",
+     "aliases": [
+      "Simple Declarative Language",
+      "SDL"
+     ]
+    },
+    {
+     "name": "JSONC",
+     "aliases": [
+      "JSON with Comments"
+     ]
+    },
+    {
+     "name": "TOON",
+     "aliases": [
+      "Token-Oriented Object Notation"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/linguist-languages.yml",
+     "path": "",
+     "why": "Entries with type: data"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "Covers small data notations"
+    }
+   ]
+  },
+  {
+   "kind": "Geospatial data encodings",
+   "why": "They are filed under GIS file formats, and none of the current sources is a geospatial one.",
+   "answers": [
+    {
+     "name": "GeoJSON",
+     "aliases": []
+    },
+    {
+     "name": "TopoJSON",
+     "aliases": []
+    },
+    {
+     "name": "Well-known text",
+     "aliases": [
+      "WKT",
+      "Well-known text representation of geometry"
+     ]
+    },
+    {
+     "name": "Well-known binary",
+     "aliases": [
+      "WKB"
+     ]
+    },
+    {
+     "name": "GML",
+     "aliases": [
+      "Geography Markup Language"
+     ]
+    },
+    {
+     "name": "KML",
+     "aliases": [
+      "Keyhole Markup Language"
+     ]
+    },
+    {
+     "name": "GPX",
+     "aliases": [
+      "GPS Exchange Format"
+     ]
+    },
+    {
+     "name": "CityGML",
+     "aliases": []
+    },
+    {
+     "name": "FlatGeobuf",
+     "aliases": []
+    },
+    {
+     "name": "GeoParquet",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:GIS file formats",
+     "path": "",
+     "why": "Lists GIS formats"
+    },
+    {
+     "kind": "local",
+     "ref": "src/awesome-geospatial",
+     "path": "",
+     "why": "Curated geospatial list"
+    },
+    {
+     "kind": "local",
+     "ref": "src/awesome-geojson",
+     "path": "",
+     "why": "GeoJSON and related formats"
+    }
+   ]
+  },
+  {
+   "kind": "Platform, game and runtime native formats",
+   "why": "Each is documented inside one vendor's or project's own protocol or engine docs, so general serialization lists skip it.",
+   "answers": [
+    {
+     "name": "NBT",
+     "aliases": [
+      "Named Binary Tag"
+     ]
+    },
+    {
+     "name": "SNBT",
+     "aliases": [
+      "Stringified NBT"
+     ]
+    },
+    {
+     "name": "VDF",
+     "aliases": [
+      "Valve Data Format",
+      "KeyValues"
+     ]
+    },
+    {
+     "name": "AMF",
+     "aliases": [
+      "Action Message Format",
+      "AMF0",
+      "AMF3"
+     ]
+    },
+    {
+     "name": "GVariant",
+     "aliases": [
+      "GVariant serialization format"
+     ]
+    },
+    {
+     "name": "D-Bus wire format",
+     "aliases": [
+      "D-Bus marshalling format"
+     ]
+    },
+    {
+     "name": "RESP",
+     "aliases": [
+      "Redis Serialization Protocol",
+      "RESP3"
+     ]
+    },
+    {
+     "name": "External Term Format",
+     "aliases": [
+      "Erlang External Term Format",
+      "ETF"
+     ]
+    },
+    {
+     "name": "NRBF",
+     "aliases": [
+      ".NET Remoting Binary Format",
+      "MS-NRBF"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "kaitai-io/kaitai_struct_formats",
+     "path": "serialization",
+     "why": "Specs of serialization formats"
+    },
+    {
+     "kind": "github",
+     "ref": "WerWolv/ImHex-Patterns",
+     "path": "README.md",
+     "why": "Table of binary format patterns"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_file_formats.links.txt",
+     "path": "",
+     "why": "Game and application formats"
+    }
+   ]
+  },
+  {
+   "kind": "RFC-defined formats and extra ASN.1 encoding rules",
+   "why": "They are named in IETF and ITU documents, and general comparisons fold them into a parent such as JSON, XML or ASN.1.",
+   "answers": [
+    {
+     "name": "vCard",
+     "aliases": [
+      "VCF"
+     ]
+    },
+    {
+     "name": "iCalendar",
+     "aliases": [
+      "iCal",
+      "ICS"
+     ]
+    },
+    {
+     "name": "jCard",
+     "aliases": []
+    },
+    {
+     "name": "jCal",
+     "aliases": []
+    },
+    {
+     "name": "SenML",
+     "aliases": [
+      "Sensor Measurement Lists"
+     ]
+    },
+    {
+     "name": "JSON Text Sequences",
+     "aliases": [
+      "json-seq"
+     ]
+    },
+    {
+     "name": "LDIF",
+     "aliases": [
+      "LDAP Data Interchange Format"
+     ]
+    },
+    {
+     "name": "GSER",
+     "aliases": [
+      "Generic String Encoding Rules"
+     ]
+    },
+    {
+     "name": "OER",
+     "aliases": [
+      "Octet Encoding Rules"
+     ]
+    },
+    {
+     "name": "XER",
+     "aliases": [
+      "XML Encoding Rules"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/rfc-index.xml",
+     "path": "",
+     "why": "Titles of all RFCs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/ASN.1",
+     "path": "",
+     "why": "Table of ASN.1 encoding rules"
+    }
+   ]
+  },
+  {
+   "kind": "RDF and linked-data serializations",
+   "why": "They are W3C semantic web syntaxes, usually listed under RDF as an abstract model and not one by one as serialization formats.",
+   "answers": [
+    {
+     "name": "Turtle",
+     "aliases": [
+      "Terse RDF Triple Language",
+      "TTL"
+     ]
+    },
+    {
+     "name": "N-Triples",
+     "aliases": [
+      "NTriples"
+     ]
+    },
+    {
+     "name": "N-Quads",
+     "aliases": [
+      "NQuads"
+     ]
+    },
+    {
+     "name": "TriG",
+     "aliases": []
+    },
+    {
+     "name": "TriX",
+     "aliases": [
+      "Triples in XML"
+     ]
+    },
+    {
+     "name": "Notation3",
+     "aliases": [
+      "N3"
+     ]
+    },
+    {
+     "name": "JSON-LD",
+     "aliases": [
+      "JSON for Linked Data"
+     ]
+    },
+    {
+     "name": "RDFa",
+     "aliases": [
+      "RDF in Attributes"
+     ]
+    },
+    {
+     "name": "HDT",
+     "aliases": [
+      "Header Dictionary Triples",
+      "RDF HDT"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Resource_Description_Framework",
+     "path": "",
+     "why": "Serialization formats section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.w3.org/TR/rdf11-primer/",
+     "path": "",
+     "why": "W3C section on writing RDF graphs"
+    }
+   ]
+  }
+ ]
+}

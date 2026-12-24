@@ -10,3 +10,12 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - difftool--helper (suggested: heisenbug) — Internal helper script, not a documented porcelain or plumbing command.
 - remote-http (suggested: heisenbug) — Remote helper program (git-remote-http), explicitly out of scope.
+
+## 2026-12-23
+
+- merge-octopus (suggested: race) — Internal merge-strategy script, not a documented command in git(1) or git help -a.
+- merge-ours (suggested: leak) — Merge strategy name, not a documented command in the git(1) command lists.
+- merge-recursive (suggested: race) — Merge strategy name, not a documented command in the git(1) command lists.
+- merge-resolve (suggested: heisenbug) — Merge strategy name, not a documented command in the git(1) command lists.
+- merge-subtree (suggested: race) — Merge strategy name, not a documented command in the git(1) command lists.
+- submodule--helper (suggested: heisenbug) — Undocumented internal helper behind submodule, not in git(1) or git help -a.

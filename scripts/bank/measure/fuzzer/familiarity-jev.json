@@ -762,5 +762,265 @@
  "WSFuzzer": {
   "score": 0.83,
   "confidence": 0.58
+ },
+ "ProcessorFuzz": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "RFUZZ": {
+  "score": 1.12,
+  "confidence": 0.44
+ },
+ "Revizor": {
+  "score": 0.89,
+  "confidence": 0.56
+ },
+ "RustSmith": {
+  "score": 0.5,
+  "confidence": 0.74
+ },
+ "Sharefuzz": {
+  "score": 0.92,
+  "confidence": 0.53
+ },
+ "SiliFuzz": {
+  "score": 0.92,
+  "confidence": 0.56
+ },
+ "Smartian": {
+  "score": 0.81,
+  "confidence": 0.61
+ },
+ "TheHuzz": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "TnT-Fuzzer": {
+  "score": 1.01,
+  "confidence": 0.51
+ },
+ "Verismith": {
+  "score": 1.12,
+  "confidence": 0.45
+ },
+ "cross_fuzz": {
+  "score": 1.15,
+  "confidence": 0.62
+ },
+ "mangleme": {
+  "score": 1.01,
+  "confidence": 0.52
+ },
+ "spirv-fuzz": {
+  "score": 0.9,
+  "confidence": 0.72
+ },
+ "wasm-smith": {
+  "score": 1.03,
+  "confidence": 0.72
+ },
+ "wtf": {
+  "score": 2.11,
+  "confidence": 0.23
+ },
+ "WebGL Fuzzer": {
+  "score": 1.03,
+  "confidence": 0.64
+ },
+ "Mayhem": {
+  "score": 2.14,
+  "confidence": 0.36
+ },
+ "SQLancer": {
+  "score": 1.56,
+  "confidence": 0.65
+ },
+ "beSTORM": {
+  "score": 1.58,
+  "confidence": 0.62
+ },
+ "crashme": {
+  "score": 1.7,
+  "confidence": 0.46
+ },
+ "Shellphish Fuzzer": {
+  "score": 1.64,
+  "confidence": 0.57
+ },
+ "BFF": {
+  "score": 0.9,
+  "confidence": 0.74
+ },
+ "HALucinator": {
+  "score": 0.86,
+  "confidence": 0.59
+ },
+ "Moonshine": {
+  "score": 1.37,
+  "confidence": 0.33
+ },
+ "APIFuzzer": {
+  "score": 1.62,
+  "confidence": 0.58
+ },
+ "CLsmith": {
+  "score": 2.27,
+  "confidence": 0.42
+ },
+ "COMRaider": {
+  "score": 0.83,
+  "confidence": 0.58
+ },
+ "ConFuzzius": {
+  "score": 1.38,
+  "confidence": 0.58
+ },
+ "ContractFuzzer": {
+  "score": 1.31,
+  "confidence": 0.65
+ },
+ "Crowbar": {
+  "score": 1.55,
+  "confidence": 0.5
+ },
+ "EvoMaster": {
+  "score": 1.18,
+  "confidence": 0.74
+ },
+ "Fuzz4All": {
+  "score": 1.3,
+  "confidence": 0.6
+ },
+ "GraphicsFuzz": {
+  "score": 1.19,
+  "confidence": 0.68
+ },
+ "HEALER": {
+  "score": 0.76,
+  "confidence": 0.65
+ },
+ "HFL": {
+  "score": 0.98,
+  "confidence": 0.49
+ },
+ "Harvey": {
+  "score": 1.66,
+  "confidence": 0.38
+ },
+ "ILF": {
+  "score": 1.21,
+  "confidence": 0.39
+ },
+ "IOCTL Fuzzer": {
+  "score": 1.21,
+  "confidence": 0.64
+ },
+ "IoTFuzzer": {
+  "score": 1.02,
+  "confidence": 0.7
+ },
+ "ItyFuzz": {
+  "score": 0.95,
+  "confidence": 0.66
+ },
+ "Jazzer.js": {
+  "score": 1.45,
+  "confidence": 0.7
+ },
+ "Medusa": {
+  "score": 1.51,
+  "confidence": 0.51
+ },
+ "PHP-Fuzzer": {
+  "score": 0.99,
+  "confidence": 0.64
+ },
+ "afl.rs": {
+  "score": 2.02,
+  "confidence": 0.6
+ },
+ "python-afl": {
+  "score": 1.25,
+  "confidence": 0.7
+ },
+ "CATS": {
+  "score": 2.16,
+  "confidence": 0.0
+ },
+ "AHA-Fuzz": {
+  "score": 0.66,
+  "confidence": 0.69
+ },
+ "BFuzz": {
+  "score": 1.12,
+  "confidence": 0.45
+ },
+ "DR.FUZZ": {
+  "score": 1.1,
+  "confidence": 0.43
+ },
+ "FExM": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "FuzzNG": {
+  "score": 1.78,
+  "confidence": 0.46
+ },
+ "FuzzOrigin": {
+  "score": 0.97,
+  "confidence": 0.51
+ },
+ "Fuzzle": {
+  "score": 1.21,
+  "confidence": 0.39
+ },
+ "RGFuzz": {
+  "score": 0.97,
+  "confidence": 0.49
+ },
+ "Rehepapp": {
+  "score": 0.62,
+  "confidence": 0.68
+ },
+ "FOE": {
+  "score": 0.91,
+  "confidence": 0.68
+ },
+ "afl-compiler-fuzzer": {
+  "score": 1.86,
+  "confidence": 0.48
+ },
+ "WineAFL++": {
+  "score": 0.94,
+  "confidence": 0.68
+ },
+ "GDBFuzz": {
+  "score": 1.0,
+  "confidence": 0.66
+ },
+ "Montage": {
+  "score": 1.29,
+  "confidence": 0.33
+ },
+ "Snowboard": {
+  "score": 1.1,
+  "confidence": 0.44
+ },
+ "AxMan": {
+  "score": 0.96,
+  "confidence": 0.52
+ },
+ "DIE": {
+  "score": 2.59,
+  "confidence": 0.5
+ },
+ "HyperCube": {
+  "score": 1.27,
+  "confidence": 0.53
+ },
+ "ISIC": {
+  "score": 0.96,
+  "confidence": 0.5
  }
 }

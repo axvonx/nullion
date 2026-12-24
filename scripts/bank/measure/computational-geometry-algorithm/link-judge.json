@@ -23,5 +23,25 @@
   "title": "Winding_number",
   "verdict": "parent",
   "about": "Topological winding number concept, not the algorithm"
+ },
+ "Ray casting": {
+  "title": "Ray_casting",
+  "verdict": "own",
+  "about": "Ray casting rendering and intersection technique"
+ },
+ "marching cubes": {
+  "title": "Marching_cubes",
+  "verdict": "own",
+  "about": "Marching cubes isosurface extraction algorithm"
+ },
+ "Kabsch algorithm": {
+  "title": "Kabsch_algorithm",
+  "verdict": "own",
+  "about": "Optimal rotation alignment of point sets algorithm"
+ },
+ "marching squares": {
+  "title": "Marching_squares",
+  "verdict": "own",
+  "about": "Marching squares contour line extraction algorithm"
  }
 }

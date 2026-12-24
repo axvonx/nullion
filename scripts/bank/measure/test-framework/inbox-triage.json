@@ -65,6 +65,15 @@
    "why": "Listed on Wikipedia's unit testing frameworks list; the Norse god article is a namesake."
   }
  ],
+ "COBOL Check": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "COBOL Check is a real unit testing framework for COBOL."
+  }
+ ],
  "Capybara": [
   {
    "outcome": "rejected",
@@ -74,6 +83,27 @@
    "why": "Capybara is a Ruby acceptance-test driver library used inside RSpec/Cucumber, not a runner itself."
   }
  ],
+ "Ceedling": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "Ceedling is a real build and test runner for C, wrapping Unity and CMock."
+  }
+ ],
+ "Chef InSpec": [
+  {
+   "first_why": "InSpec is compliance and infrastructure testing; borderline for 'test framework'.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "InSpec is an infrastructure testing framework that runs controls and reports pass/fail."
+  }
+ ],
  "Code Tester for Oracle": [
   {
    "outcome": "accepted",
@@ -81,6 +111,15 @@
    "verdict": "accept",
    "when": "2026-12-18 02:55 UTC",
    "why": "Quest Code Tester for Oracle is a PL/SQL unit testing tool on Wikipedia's list."
+  }
+ ],
+ "Common Test": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "Common Test is Erlang/OTP's test framework."
   }
  ],
  "Crawljax": [
@@ -134,6 +173,15 @@
    "why": "SAP eCATT is an extended computer aided test tool that defines and runs tests."
   }
  ],
+ "EarlGrey": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "EarlGrey is Google's iOS UI test framework."
+  }
+ ],
  "Eggplant Functional": [
   {
    "first_why": "Commercial GUI automation tool; scope covers frameworks, borderline for commercial GUI testers.",
@@ -144,6 +192,15 @@
    "verdict": "accept",
    "when": "2026-12-18 02:55 UTC",
    "why": "GUI test automation tool that runs scripted tests."
+  }
+ ],
+ "Expecto": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "Expecto is an F# testing library and runner."
   }
  ],
  "FIT (Framework for Integrated Test)": [
@@ -159,6 +216,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Solaris Test Framework (Not sure it exists under that name; illumos/Solaris used STF historically but evidence is only model memory, so unreliable.)",
    "verdict": "not asked",
    "when": "2026-12-22 06:03 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 03:59 UTC",
    "why": ""
   }
  ],
@@ -198,6 +262,18 @@
    "why": "Godog is the official Cucumber BDD framework for Go."
   }
  ],
+ "Goss": [
+  {
+   "first_why": "Goss is a server validation tool; borderline like Serverspec.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "Goss is a YAML-based server testing framework that runs tests and reports results."
+  }
+ ],
  "Java Device Test Suite": [
   {
    "outcome": "accepted",
@@ -205,6 +281,24 @@
    "verdict": "accept",
    "when": "2026-12-18 02:55 UTC",
    "why": "Java Device Test Suite is a test harness/framework for Java ME devices."
+  }
+ ],
+ "KIF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "KIF is an iOS UI integration test framework."
+  }
+ ],
+ "KUTTL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "KUTTL is a Kubernetes test framework that runs declarative tests."
   }
  ],
  "Katalon Studio": [
@@ -217,6 +311,27 @@
    "verdict": "accept",
    "when": "2026-12-18 02:55 UTC",
    "why": "Test automation tool that builds, runs and reports tests."
+  }
+ ],
+ "Kiwi": [
+  {
+   "first_why": "Kiwi is an iOS BDD framework, but the name is ambiguous with other things.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "Kiwi is a real BDD testing framework for iOS/Objective-C."
+  }
+ ],
+ "Kotest": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "Kotest is a Kotlin test framework."
   }
  ],
  "LBRTW UT": [
@@ -244,6 +359,36 @@
    "verdict": "accept",
    "when": "2026-12-18 02:55 UTC",
    "why": "Legland's MUnit is a MATLAB unit test framework listed on Wikipedia."
+  }
+ ],
+ "Molecule": [
+  {
+   "first_why": "Molecule tests Ansible roles; borderline infrastructure testing tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "Ansible Molecule is a framework for testing Ansible roles; domain frameworks count."
+  }
+ ],
+ "OSVVM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "OSVVM is a VHDL verification framework with its own test running."
+  }
+ ],
+ "OVM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "OVM is a SystemVerilog verification methodology and library, a testbench framework."
   }
  ],
  "Oracle Application Testing Suite": [
@@ -342,6 +487,24 @@
    "why": "GUI test automation tool with its own runner and reports."
   }
  ],
+ "Rational Functional Tester": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "Rational Functional Tester is an automated functional testing tool, historical."
+  }
+ ],
+ "Rational Robot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "Rational Robot is IBM's historical test automation tool."
+  }
+ ],
  "React Native Testing Library": [
   {
    "outcome": "rejected",
@@ -349,6 +512,15 @@
    "verdict": "reject",
    "when": "2026-12-18 02:55 UTC",
    "why": "React Native Testing Library is a utility library for rendering and querying, not a runner."
+  }
+ ],
+ "Reqnroll": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "Reqnroll is a BDD framework for .NET, a SpecFlow successor."
   }
  ],
  "SOAtest": [
@@ -374,6 +546,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 06:03 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 03:59 UTC",
+   "why": ""
   }
  ],
  "Sahi": [
@@ -386,6 +565,18 @@
    "verdict": "accept",
    "when": "2026-12-18 02:55 UTC",
    "why": "Web test automation tool with its own test runner and reports."
+  }
+ ],
+ "Serverspec": [
+  {
+   "first_why": "Serverspec tests server configuration via RSpec; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "Serverspec is an RSpec-based server testing framework; domain frameworks count."
   }
  ],
  "SilkTest": [
@@ -422,6 +613,16 @@
    "verdict": "accept",
    "when": "2026-12-22 06:03 UTC",
    "why": "STF: OpenSolaris test harness that ran the Solaris Test Collection suites."
+  },
+  {
+   "first_why": "Solaris Test Framework existed historically (STF) but name is uncertain; owner should check.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "STF: OpenSolaris test harness that ran the Solaris Test Collection suites."
   }
  ],
  "Spec Explorer": [
@@ -434,6 +635,15 @@
    "verdict": "accept",
    "when": "2026-12-18 02:55 UTC",
    "why": "Microsoft model-based testing tool that generates and runs tests."
+  }
+ ],
+ "Spek": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "Spek is a Kotlin specification framework."
   }
  ],
  "Squish": [
@@ -469,6 +679,15 @@
    "why": "SureAssert is a Java unit testing tool listed on Wikipedia."
   }
  ],
+ "Swift Testing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "Swift Testing is Apple's Swift test framework."
+  }
+ ],
  "TAEF": [
   {
    "outcome": "accepted",
@@ -499,6 +718,36 @@
    "why": "Time Partition Testing, a model-based tool for embedded tests."
   }
  ],
+ "TcUnit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "TcUnit is an xUnit framework for TwinCAT PLCs."
+  }
+ ],
+ "Terratest": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "Terratest is a Go library for testing infrastructure code."
+  }
+ ],
+ "Test Kitchen": [
+  {
+   "first_why": "Test Kitchen is an integration test harness for infrastructure code; borderline.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "Test Kitchen is an infrastructure test harness that runs suites and reports."
+  }
+ ],
  "Test Studio": [
   {
    "first_why": "Telerik Test Studio is a commercial test automation tool; borderline.",
@@ -509,6 +758,15 @@
    "verdict": "accept",
    "when": "2026-12-18 02:55 UTC",
    "why": "Telerik test automation tool that writes, runs and reports automated tests"
+  }
+ ],
+ "Test2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "Test2 is Perl's test framework, the successor to Test::Builder."
   }
  ],
  "Test::Builder": [
@@ -574,6 +832,18 @@
    "why": "Test automation platform that authors, runs and reports tests."
   }
  ],
+ "Testinfra": [
+  {
+   "first_why": "Testinfra is a pytest plugin for infrastructure tests; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "Testinfra is a named infrastructure testing framework built on pytest."
+  }
+ ],
  "Testing Library": [
   {
    "outcome": "rejected",
@@ -602,6 +872,33 @@
    "verdict": "accept",
    "when": "2026-12-18 02:55 UTC",
    "why": "OpenText functional test automation tool, formerly QuickTest Professional; runs and reports tests"
+  }
+ ],
+ "UI Automator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "UI Automator is Android's UI testing framework."
+  }
+ ],
+ "UVM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "UVM is a standard SystemVerilog verification framework."
+  }
+ ],
+ "UVVM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "UVVM is a VHDL verification methodology and library."
   }
  ],
  "Unified Functional Testing": [
@@ -667,6 +964,24 @@
    "why": "blktests is the Linux block layer test framework."
   }
  ],
+ "cargo-nextest": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "cargo-nextest is a Rust test runner."
+  }
+ ],
+ "cocotb": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "cocotb is a Python framework for testing hardware designs."
+  }
+ ],
  "go test": [
   {
    "of": "Go's testing package",
@@ -682,6 +997,24 @@
    "verdict": "accept",
    "when": "2026-12-22 06:03 UTC",
    "why": "Go's testing runner, listed on Wikipedia's unit testing frameworks list; scope names Go's testing package."
+  }
+ ],
+ "gocheck": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "gocheck is a Go test framework (check.v1)."
+  }
+ ],
+ "gopter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "gopter is a Go property-based testing framework."
   }
  ],
  "jtreg": [
@@ -702,6 +1035,24 @@
    "why": "kvm-unit-tests is a real KVM test suite and framework for hypervisor testing."
   }
  ],
+ "node-tap": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "node-tap is a Node.js test framework."
+  }
+ ],
+ "nose2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "nose2 is a Python test runner, successor to nose."
+  }
+ ],
  "pg_regress": [
   {
    "first_why": "pg_regress is PostgreSQL's regression test driver; borderline between harness and per-project suite.",
@@ -712,6 +1063,33 @@
    "verdict": "accept",
    "when": "2026-12-22 06:03 UTC",
    "why": "Named PostgreSQL regression harness, reused by extensions via PGXS; runs and reports tests."
+  }
+ ],
+ "rstest": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "rstest is a Rust fixture-based test framework."
+  }
+ ],
+ "utest": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "utest is a Scala test framework (also µTest)."
+  }
+ ],
+ "uvu": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "uvu is a JavaScript test runner."
   }
  ],
  "xfstests": [

@@ -54,6 +54,13 @@
    "redirect": true,
    "to": "Log4j"
   },
+  "Error Logging Modules and Handlers": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "JDK logging": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -69,6 +76,13 @@
    ],
    "redirect": true,
    "to": "Log4j"
+  },
+  "Logger": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Logger"
   },
   "OSGi Log Service": {
    "disambiguation": false,
@@ -94,6 +108,20 @@
   "absl log": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "clojure.tools.logging": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "deferred formatting": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null

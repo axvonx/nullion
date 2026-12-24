@@ -982,6 +982,13 @@
    "redirect": true,
    "to": "Apache HTTP Server"
   },
+  "Allegro RomPager": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Apache HTTP Server for S60": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1047,6 +1054,23 @@
    "redirect": false,
    "to": "Coyote"
   },
+  "Domino": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects mentioned in hatnotes",
+    "Redirects to plurals"
+   ],
+   "redirect": true,
+   "to": "Dominoes"
+  },
+  "Domino Go": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "FTPd": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1093,6 +1117,15 @@
    "redirect": false,
    "to": "Grok"
   },
+  "HCL Domino": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "HCL Notes"
+  },
   "Hiawtha": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1115,6 +1148,13 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "IBM Domino": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "HCL Notes"
   },
   "IIS Media Pack": {
    "disambiguation": false,
@@ -1166,6 +1206,13 @@
    "rcats": [],
    "redirect": true,
    "to": "WildFly"
+  },
+  "JRun": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Jakarta Tomcat": {
    "disambiguation": false,
@@ -1536,6 +1583,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Zope"
+  },
+  "Zope ZServer": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "light httpd": {
    "disambiguation": false,

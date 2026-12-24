@@ -1,0 +1,23 @@
+--- opus call, 24s, exit 0, prompt 9008 chars, stdout 7062 chars
+atabase", "Forecasting Analysis and Modeling Environment"]},
+{"name": "Vhayu Velocity", "aliases": ["Vhayu", "Velocity Analytics"]},
+{"name": "Shakti", "aliases": ["Shakti DB"]}
+], "sources": [
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/FAME_(database)", "path": "", "why": "the historical economic time-series database"},
+{"kind": "github", "ref": "wilsonfreitas/awesome-quant", "path": "README.md", "why": "curated quant finance tools"}
+]},
+{"kind": "embedded libraries and extensions of other databases", "why": "The Postgres and Redis trees hold only core code, so third-party extensions, modules and linkable engines never appear.", "answers": [
+{"name": "RedisTimeSeries", "aliases": ["Redis TimeSeries", "Redis Time Series"]},
+{"name": "Informix TimeSeries", "aliases": ["IBM Informix TimeSeries", "Informix TimeSeries DataBlade"]},
+{"name": "pg_timeseries", "aliases": ["Tembo pg_timeseries"]},
+{"name": "tstorage", "aliases": []},
+{"name": "FlashDB", "aliases": ["Flash DB"]},
+{"name": "Apache TsFile", "aliases": ["TsFile"]},
+{"name": "GridDB", "aliases": ["Toshiba GridDB"]},
+{"name": "Oracle TimeSeries", "aliases": ["Oracle Time Series cartridge", "Oracle8 Time Series Cartridge"]}
+], "sources": [
+{"kind": "github", "ref": "xephonhq/awesome-time-series-database", "path": "README.md", "why": "includes libraries and extensions"},
+{"kind": "url", "ref": "https://redis.io/docs/latest/develop/data-types/timeseries/", "path": "", "why": "Redis time series documentation"}
+]}
+]}
+stderr: usage: 6512 in, 3349 out

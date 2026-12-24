@@ -1,10 +1,10 @@
 {
  "measured": "2026-12-01",
  "since": "2024-12-01",
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "tide": {
-  "wiki": 0.587,
-  "hn": 0.84
+  "wiki": 0.582,
+  "hn": 0.831
  },
  "rises": {
   "Wero": {
@@ -18,6 +18,10 @@
   "Bizum": {
    "how": "solo",
    "signals": "hn \"bizum\": 7 in the two years to 2024-12, 67 since (55 of them in the last 12 months), by 7 people before and 52 since in 21 threads; wiki Bizum: no recorded readers in 2024-11 under this or a former title, 1,162 a month now"
+  },
+  "x402": {
+   "how": "solo",
+   "signals": "hn \"x402\": 0 in the two years to 2024-12, 457 since (365 of them in the last 12 months), by 0 people before and 331 since in 321 threads"
   }
  }
 }

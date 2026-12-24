@@ -1,4 +1,24 @@
 {
+ "Acceptor-Connector": [
+  {
+   "source": "url:https://www.dre.vanderbilt.edu/~schmidt/POSA/POSA2/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called acceptor connector",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://www.dre.vanderbilt.edu/~schmidt/POSA/POSA2/",
+   "text": "Acceptor-Connector",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Action–Domain–Responder": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Software_design_patterns",
@@ -37,6 +57,68 @@
    "text": "Association Table Mapping",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Asynchronous Completion Token": [
+  {
+   "source": "url:https://www.dre.vanderbilt.edu/~schmidt/POSA/POSA2/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ACT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://www.dre.vanderbilt.edu/~schmidt/POSA/POSA2/",
+   "text": "Asynchronous Completion Token",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Asynchronous Request-Reply": [
+  {
+   "source": "https://learn.microsoft.com/en-us/azure/architecture/patterns/",
+   "text": "Asynchronous Request-Reply",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Attorney-Client": [
+  {
+   "source": "url:https://en.wikibooks.org/wiki/More_C%2B%2B_Idioms",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called attorney client idiom",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Barton–Nackman trick": [
+  {
+   "source": "url:https://en.wikibooks.org/wiki/More_C%2B%2B_Idioms",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Barton–Nackman trick",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Barton Nackman",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Binding Properties": [
@@ -81,6 +163,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Cache-Aside": [
+  {
+   "source": "https://learn.microsoft.com/en-us/azure/architecture/patterns/",
+   "text": "Cache-Aside",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Canonical Data Model": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Software_design_patterns",
@@ -95,6 +185,22 @@
    "text": "Canonical protocol pattern",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Choreography": [
+  {
+   "source": "https://learn.microsoft.com/en-us/azure/architecture/patterns/",
+   "text": "Choreography",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Claim Check": [
+  {
+   "source": "https://learn.microsoft.com/en-us/azure/architecture/patterns/",
+   "text": "Claim Check",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Class Table Inheritance": [
@@ -128,6 +234,94 @@
    "when": "2026-12-06"
   }
  ],
+ "Compensating Transaction": [
+  {
+   "source": "url:https://learn.microsoft.com/en-us/azure/architecture/patterns/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://learn.microsoft.com/en-us/azure/architecture/patterns/",
+   "text": "Compensating Transaction",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Competing Consumers": [
+  {
+   "source": "github:apache/camel core/camel-core-engine/src/main/docs/modules/eips/pages",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://learn.microsoft.com/en-us/azure/architecture/patterns/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://www.enterpriseintegrationpatterns.com/patterns/messaging/toc.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called competing consumer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://learn.microsoft.com/en-us/azure/architecture/patterns/",
+   "text": "Competing Consumers",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Component Configurator": [
+  {
+   "source": "url:https://www.dre.vanderbilt.edu/~schmidt/POSA/POSA2/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called service configurator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://www.dre.vanderbilt.edu/~schmidt/POSA/POSA2/",
+   "text": "Component Configurator",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Compound Components": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called compound component, compound pattern",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Compute Resource Consolidation": [
+  {
+   "source": "https://learn.microsoft.com/en-us/azure/architecture/patterns/",
+   "text": "Compute Resource Consolidation",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Concrete Table Inheritance": [
   {
    "source": "https://martinfowler.com/eaaCatalog/",
@@ -136,12 +330,70 @@
    "when": "2026-12-06"
   }
  ],
+ "Configurable Test Double": [
+  {
+   "source": "http://xunitpatterns.com/Test%20Double%20Patterns.html",
+   "text": "--Configurable Test Double",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Connection Pool": [
   {
    "source": "https://en.wikipedia.org/wiki/Software_design_pattern",
    "text": "connection pool",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Container/Presentational": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called container presentational, presentational and container components",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Content-Based Router": [
+  {
+   "source": "url:https://www.enterpriseintegrationpatterns.com/patterns/messaging/toc.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called content based routing, message router",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Copy-and-swap": [
+  {
+   "source": "url:https://en.wikibooks.org/wiki/More_C%2B%2B_Idioms",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called copy and swap",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Creator": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/GRASP_(object-oriented_design)",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "DAO Factory": [
@@ -182,6 +434,40 @@
    "when": "2026-12-06"
   }
  ],
+ "Database per Service": [
+  {
+   "source": "url:https://microservices.io/patterns/index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called database-per-service",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dead Letter Channel": [
+  {
+   "source": "github:apache/camel core/camel-core-engine/src/main/docs/modules/eips/pages",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://www.enterpriseintegrationpatterns.com/patterns/messaging/toc.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called DLQ, Dead Letter Queue, dead letter queue",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Delegation pattern": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Software_design_patterns",
@@ -217,6 +503,26 @@
    "when": "2026-12-06"
   }
  ],
+ "Deployment Stamps": [
+  {
+   "source": "url:https://learn.microsoft.com/en-us/azure/architecture/patterns/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called deployment stamp",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://learn.microsoft.com/en-us/azure/architecture/patterns/",
+   "text": "Deployment Stamps",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Dispose pattern": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Software_design_patterns",
@@ -238,6 +544,14 @@
    "under": "iluwatar/java-design-patterns/ (dir names)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Dummy Object": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called dummy",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Embedded Value": [
@@ -268,6 +582,90 @@
    "when": "2026-12-06"
   }
  ],
+ "Execute-Around Pointer": [
+  {
+   "source": "url:https://en.wikibooks.org/wiki/More_C%2B%2B_Idioms",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Expression Templates": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called expression template",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Extension Interface": [
+  {
+   "source": "https://www.dre.vanderbilt.edu/~schmidt/POSA/POSA2/",
+   "text": "Extension Interface",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "External Configuration Store": [
+  {
+   "source": "https://learn.microsoft.com/en-us/azure/architecture/patterns/",
+   "text": "External Configuration Store",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Fake Object": [
+  {
+   "source": "url:http://xunitpatterns.com/Test%20Double%20Patterns.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called fake",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "http://xunitpatterns.com/Test%20Double%20Patterns.html",
+   "text": "Fake Object",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Federated Identity": [
+  {
+   "source": "url:https://learn.microsoft.com/en-us/azure/architecture/patterns/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Federated identity",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://learn.microsoft.com/en-us/azure/architecture/patterns/",
+   "text": "Federated Identity",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Foreign Key Mapping": [
   {
    "source": "https://martinfowler.com/eaaCatalog/",
@@ -284,12 +682,114 @@
    "when": "2026-12-06"
   }
  ],
+ "Forwarder-Receiver": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Four-Phase Test": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called four phase test",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Fresh Fixture": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gatekeeper": [
+  {
+   "source": "url:https://learn.microsoft.com/en-us/azure/architecture/patterns/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://learn.microsoft.com/en-us/azure/architecture/patterns/",
+   "text": "Gatekeeper",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gateway Aggregation": [
+  {
+   "source": "https://learn.microsoft.com/en-us/azure/architecture/patterns/",
+   "text": "Gateway Aggregation",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gateway Offloading": [
+  {
+   "source": "url:https://learn.microsoft.com/en-us/azure/architecture/patterns/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://learn.microsoft.com/en-us/azure/architecture/patterns/",
+   "text": "Gateway Offloading",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gateway Routing": [
+  {
+   "source": "https://learn.microsoft.com/en-us/azure/architecture/patterns/",
+   "text": "Gateway Routing",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Generation Gap": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Software_design_patterns",
    "text": "Generation gap",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Guaranteed Delivery": [
+  {
+   "source": "url:https://www.enterpriseintegrationpatterns.com/patterns/messaging/toc.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hard-Coded Test Double": [
+  {
+   "source": "http://xunitpatterns.com/Test%20Double%20Patterns.html",
+   "text": "--Hard-Coded Test Double",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Health Check": [
@@ -307,12 +807,58 @@
    "when": "2026-12-06"
   }
  ],
+ "Health Endpoint Monitoring": [
+  {
+   "source": "https://learn.microsoft.com/en-us/azure/architecture/patterns/",
+   "text": "Health Endpoint Monitoring",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Hierarchical Model–View–Controller": [
   {
    "source": "https://en.wikipedia.org/wiki/Hierarchical_model%E2%80%93view%E2%80%93controller",
    "text": "Software design pattern",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "High Cohesion": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/GRASP_(object-oriented_design)",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Higher-Order Component": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called HOC, higher order component",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hooks Pattern": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called custom hooks, hooks",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Humble Object": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Identity Field": [
@@ -329,6 +875,48 @@
    "text": "Design pattern in object-oriented programming",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Index Table": [
+  {
+   "source": "https://learn.microsoft.com/en-us/azure/architecture/patterns/",
+   "text": "Index Table",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Indirection": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/GRASP_(object-oriented_design)",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Indirection",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Information Expert": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/GRASP_(object-oriented_design)",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Expert",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Initialization-on-demand holder idiom": [
@@ -421,6 +1009,20 @@
    "when": "2026-12-07"
   }
  ],
+ "Low Coupling": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/GRASP_(object-oriented_design)",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Marker interface pattern": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Software_design_patterns",
@@ -429,12 +1031,76 @@
    "when": "2026-12-06"
   }
  ],
+ "Materialized View": [
+  {
+   "source": "https://learn.microsoft.com/en-us/azure/architecture/patterns/",
+   "text": "Materialized View",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Message Broker": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Software_design_patterns",
    "text": "Message broker",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Message Filter": [
+  {
+   "source": "url:https://www.enterpriseintegrationpatterns.com/patterns/messaging/toc.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Message Translator": [
+  {
+   "source": "github:apache/camel core/camel-core-engine/src/main/docs/modules/eips/pages",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://www.enterpriseintegrationpatterns.com/patterns/messaging/toc.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Messaging Bridge": [
+  {
+   "source": "https://learn.microsoft.com/en-us/azure/architecture/patterns/",
+   "text": "Messaging Bridge",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Microkernel": [
+  {
+   "source": "wiki:Microkernel",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Mixin": [
@@ -512,6 +1178,20 @@
    "when": "2026-12-06"
   }
  ],
+ "Nifty Counter": [
+  {
+   "source": "url:https://en.wikibooks.org/wiki/More_C%2B%2B_Idioms",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Schwarz counter",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Non-Virtual Interface": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Software_design_patterns",
@@ -526,6 +1206,20 @@
    "text": "Pessimistic Offline Lock",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Policy-Based Design": [
+  {
+   "source": "url:https://en.wikibooks.org/wiki/More_C%2B%2B_Idioms",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called policy class",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Post/Redirect/Get": [
@@ -558,6 +1252,26 @@
    "when": "2026-12-06"
   }
  ],
+ "Process Manager": [
+  {
+   "source": "github:apache/camel core/camel-core-engine/src/main/docs/modules/eips/pages",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://www.enterpriseintegrationpatterns.com/patterns/messaging/toc.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Promise": [
   {
    "source": "https://java-design-patterns.com/patterns/",
@@ -571,6 +1285,50 @@
    "under": "iluwatar/java-design-patterns/ (dir names)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Protected Variations": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/GRASP_(object-oriented_design)",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Provider Pattern": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called provider",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pure Fabrication": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/GRASP_(object-oriented_design)",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Quarantine": [
+  {
+   "source": "https://learn.microsoft.com/en-us/azure/architecture/patterns/",
+   "text": "Quarantine",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Query Object": [
@@ -601,6 +1359,20 @@
    "when": "2026-12-06"
   }
  ],
+ "Recipient List": [
+  {
+   "source": "url:https://www.enterpriseintegrationpatterns.com/patterns/messaging/toc.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Record Set": [
   {
    "source": "https://martinfowler.com/eaaCatalog/",
@@ -615,6 +1387,20 @@
    "text": "Remote Facade",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Resequencer": [
+  {
+   "source": "url:https://www.enterpriseintegrationpatterns.com/patterns/messaging/toc.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Retry": [
@@ -632,6 +1418,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Revealing Module": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called revealing module pattern",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Routing Slip": [
+  {
+   "source": "url:https://www.enterpriseintegrationpatterns.com/patterns/messaging/toc.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Row Data Gateway": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Software_design_patterns",
@@ -644,6 +1452,74 @@
    "text": "Row Data Gateway",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Scatter-Gather": [
+  {
+   "source": "github:apache/camel core/camel-core-engine/src/main/docs/modules/eips/pages",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://www.enterpriseintegrationpatterns.com/patterns/messaging/toc.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called scatter gather",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Scheduler Agent Supervisor": [
+  {
+   "source": "url:https://learn.microsoft.com/en-us/azure/architecture/patterns/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://learn.microsoft.com/en-us/azure/architecture/patterns/",
+   "text": "Scheduler Agent Supervisor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Scoped Locking": [
+  {
+   "source": "url:https://www.dre.vanderbilt.edu/~schmidt/POSA/POSA2/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called scoped lock",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://www.dre.vanderbilt.edu/~schmidt/POSA/POSA2/",
+   "text": "Scoped Locking",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sequential Convoy": [
+  {
+   "source": "https://learn.microsoft.com/en-us/azure/architecture/patterns/",
+   "text": "Sequential Convoy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Server Session State": [
@@ -669,6 +1545,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Shared Fixture": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sidecar": [
+  {
+   "source": "https://learn.microsoft.com/en-us/azure/architecture/patterns/",
+   "text": "Sidecar",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Single Serving Visitor": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Software_design_patterns",
@@ -677,12 +1569,54 @@
    "when": "2026-12-06"
   }
  ],
+ "Splitter": [
+  {
+   "source": "url:https://www.enterpriseintegrationpatterns.com/patterns/messaging/toc.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called message splitter",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Static Content Hosting": [
+  {
+   "source": "https://learn.microsoft.com/en-us/azure/architecture/patterns/",
+   "text": "Static Content Hosting",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Strangler Fig pattern": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Software_design_patterns",
    "text": "Strangler fig pattern",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Strategized Locking": [
+  {
+   "source": "url:https://www.dre.vanderbilt.edu/~schmidt/POSA/POSA2/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://www.dre.vanderbilt.edu/~schmidt/POSA/POSA2/",
+   "text": "Strategized Locking",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Table Data Gateway": [
@@ -707,12 +1641,84 @@
    "when": "2026-12-07"
   }
  ],
+ "Test Data Builder": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Test Double": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Software_design_patterns",
    "text": "Test double",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Test Spy": [
+  {
+   "source": "url:http://xunitpatterns.com/Test%20Double%20Patterns.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called spy",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "http://xunitpatterns.com/Test%20Double%20Patterns.html",
+   "text": "Test Spy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Test Stub": [
+  {
+   "source": "url:http://xunitpatterns.com/Test%20Double%20Patterns.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called stub",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "http://xunitpatterns.com/Test%20Double%20Patterns.html",
+   "text": "Test Stub",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Test-Specific Subclass": [
+  {
+   "source": "http://xunitpatterns.com/Test%20Double%20Patterns.html",
+   "text": "Test-Specific Subclass",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Testcase Superclass": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Thread-Safe Interface": [
+  {
+   "source": "https://www.dre.vanderbilt.edu/~schmidt/POSA/POSA2/",
+   "text": "Thread-Safe Interface",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Throttling": [
@@ -762,6 +1768,26 @@
    "when": "2026-12-06"
   }
  ],
+ "Valet Key": [
+  {
+   "source": "url:https://learn.microsoft.com/en-us/azure/architecture/patterns/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://learn.microsoft.com/en-us/azure/architecture/patterns/",
+   "text": "Valet Key",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Version Number": [
   {
    "source": "batch-00.txt line 193",
@@ -769,6 +1795,56 @@
    "under": "iluwatar/java-design-patterns/ (dir names)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Wire Tap": [
+  {
+   "source": "url:https://www.enterpriseintegrationpatterns.com/patterns/messaging/toc.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called wiretap",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Wrapper Facade": [
+  {
+   "source": "url:https://www.dre.vanderbilt.edu/~schmidt/POSA/POSA2/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://www.dre.vanderbilt.edu/~schmidt/POSA/POSA2/",
+   "text": "Wrapper Facade",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "double-checked locking": [
+  {
+   "source": "https://www.dre.vanderbilt.edu/~schmidt/POSA/POSA2/",
+   "text": "Double-Checked Locking Optimization",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "publish-subscribe": [
+  {
+   "source": "https://learn.microsoft.com/en-us/azure/architecture/patterns/",
+   "text": "Publisher-Subscriber",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ]
 }

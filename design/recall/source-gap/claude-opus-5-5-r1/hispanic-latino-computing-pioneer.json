@@ -1,0 +1,358 @@
+{
+ "cid": "hispanic-latino-computing-pioneer",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Argentine and Uruguayan early-computing pioneers",
+   "why": "The derived list leans on US-centred Hispanic and Latino categories, so pioneers who built computing inside Latin America (the Clementina era, early cryptography) are absent.",
+   "answers": [
+    {
+     "name": "Manuel Sadosky",
+     "aliases": [
+      "Sadosky"
+     ]
+    },
+    {
+     "name": "Rebeca Guber",
+     "aliases": [
+      "Rebeca Cherep de Guber"
+     ]
+    },
+    {
+     "name": "Cecilia Berdichevsky",
+     "aliases": [
+      "Berdichevsky"
+     ]
+    },
+    {
+     "name": "Hugo Scolnik",
+     "aliases": [
+      "Hugo D. Scolnik"
+     ]
+    },
+    {
+     "name": "Óscar Varsavsky",
+     "aliases": [
+      "Oscar Varsavsky"
+     ]
+    },
+    {
+     "name": "Martín Abadi",
+     "aliases": [
+      "Martin Abadi"
+     ]
+    },
+    {
+     "name": "Alberto Mendelzon",
+     "aliases": [
+      "Alberto O. Mendelzon"
+     ]
+    },
+    {
+     "name": "Jaime Carbonell",
+     "aliases": [
+      "Jaime G. Carbonell"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Argentine computer scientists",
+     "path": "",
+     "why": "enumerates Argentine computer scientists"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Uruguayan computer scientists",
+     "path": "",
+     "why": "enumerates Uruguayan computer scientists"
+    }
+   ]
+  },
+  {
+   "kind": "Chilean and Mexican academic researchers",
+   "why": "Researchers who stayed in Latin American universities are seldom tagged with US Hispanic or Latino categories, so a list built from those categories misses them.",
+   "answers": [
+    {
+     "name": "Marcelo Arenas",
+     "aliases": []
+    },
+    {
+     "name": "Pablo Barceló",
+     "aliases": [
+      "Pablo Barcelo"
+     ]
+    },
+    {
+     "name": "Claudio Gutierrez",
+     "aliases": [
+      "Claudio Gutiérrez"
+     ]
+    },
+    {
+     "name": "Carlos Castillo",
+     "aliases": [
+      "ChaTo Castillo"
+     ]
+    },
+    {
+     "name": "Leopoldo Bertossi",
+     "aliases": []
+    },
+    {
+     "name": "Adolfo Guzmán Arenas",
+     "aliases": [
+      "Adolfo Guzman"
+     ]
+    },
+    {
+     "name": "Sergio Beltrán",
+     "aliases": [
+      "Sergio Beltrán López"
+     ]
+    },
+    {
+     "name": "Luis Enrique Sucar",
+     "aliases": [
+      "L. Enrique Sucar"
+     ]
+    },
+    {
+     "name": "Carlos Gershenson",
+     "aliases": []
+    },
+    {
+     "name": "Raúl Rojas",
+     "aliases": [
+      "Raul Rojas"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Chilean computer scientists",
+     "path": "",
+     "why": "enumerates Chilean computer scientists"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Mexican computer scientists",
+     "path": "",
+     "why": "enumerates Mexican computer scientists"
+    }
+   ]
+  },
+  {
+   "kind": "Open-source developers and software industry figures",
+   "why": "Category lists of scientists skip programmers and executives whose fame comes from software projects and companies rather than research.",
+   "answers": [
+    {
+     "name": "Miguel de Icaza",
+     "aliases": [
+      "de Icaza"
+     ]
+    },
+    {
+     "name": "Federico Mena Quintero",
+     "aliases": [
+      "Federico Mena"
+     ]
+    },
+    {
+     "name": "Guillermo Rauch",
+     "aliases": [
+      "rauchg"
+     ]
+    },
+    {
+     "name": "Fernando Pérez",
+     "aliases": [
+      "Fernando Perez"
+     ]
+    },
+    {
+     "name": "Hector Ruiz",
+     "aliases": [
+      "Héctor Ruiz"
+     ]
+    },
+    {
+     "name": "Wences Casares",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Free software programmers",
+     "path": "",
+     "why": "enumerates open-source programmers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Mexican computer programmers",
+     "path": "",
+     "why": "enumerates Mexican programmers"
+    }
+   ]
+  },
+  {
+   "kind": "Latin American-born US researchers in vision, signal processing and devices",
+   "why": "Foreign-born researchers are usually filed under their nationality, not under Hispanic and Latino American categories, so the derived list drops them.",
+   "answers": [
+    {
+     "name": "Guillermo Sapiro",
+     "aliases": []
+    },
+    {
+     "name": "Rafael Reif",
+     "aliases": [
+      "L. Rafael Reif"
+     ]
+    },
+    {
+     "name": "Juan Pablo Bello",
+     "aliases": []
+    },
+    {
+     "name": "Alejandro Jaimes",
+     "aliases": []
+    },
+    {
+     "name": "Raúl Rojas",
+     "aliases": [
+      "Raul Rojas"
+     ]
+    },
+    {
+     "name": "Martín Abadi",
+     "aliases": [
+      "Martin Abadi"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Venezuelan engineers",
+     "path": "",
+     "why": "enumerates Venezuelan engineers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Uruguayan emigrants to the United States",
+     "path": "",
+     "why": "enumerates US-based Uruguayans"
+    }
+   ]
+  },
+  {
+   "kind": "Latino educators, diversity leaders and NASA engineers",
+   "why": "People notable for computing education, outreach or space engineering are filed under mathematicians, educators or astronauts, not computer scientists.",
+   "answers": [
+    {
+     "name": "Richard Tapia",
+     "aliases": [
+      "Richard A. Tapia"
+     ]
+    },
+    {
+     "name": "Ann Quiroz Gates",
+     "aliases": [
+      "Ann Gates"
+     ]
+    },
+    {
+     "name": "Cecilia Aragon",
+     "aliases": [
+      "Cecilia R. Aragon"
+     ]
+    },
+    {
+     "name": "Diana Trujillo",
+     "aliases": []
+    },
+    {
+     "name": "José M. Hernández",
+     "aliases": [
+      "José Hernández",
+      "Jose Hernandez"
+     ]
+    },
+    {
+     "name": "Franklin Chang Díaz",
+     "aliases": [
+      "Franklin Chang-Diaz"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Hispanic and Latino American scientists",
+     "path": "",
+     "why": "enumerates Latino scientists beyond computer science"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Hispanic and Latino American engineers",
+     "path": "",
+     "why": "enumerates Latino engineers"
+    }
+   ]
+  },
+  {
+   "kind": "Chilean cybernetics and Project Cybersyn figures",
+   "why": "Cybersyn-era systems and cybernetics people sit under management or philosophy categories, not computing ones.",
+   "answers": [
+    {
+     "name": "Fernando Flores",
+     "aliases": [
+      "Fernando Flores Labra"
+     ]
+    },
+    {
+     "name": "Raúl Espejo",
+     "aliases": [
+      "Raul Espejo"
+     ]
+    },
+    {
+     "name": "Humberto Maturana",
+     "aliases": []
+    },
+    {
+     "name": "Francisco Varela",
+     "aliases": []
+    },
+    {
+     "name": "Isaquino Benadof",
+     "aliases": []
+    },
+    {
+     "name": "Claudio Gutierrez",
+     "aliases": [
+      "Claudio Gutiérrez"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Project_Cybersyn",
+     "path": "",
+     "why": "names the Cybersyn team"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Chilean engineers",
+     "path": "",
+     "why": "enumerates Chilean engineers"
+    }
+   ]
+  }
+ ]
+}

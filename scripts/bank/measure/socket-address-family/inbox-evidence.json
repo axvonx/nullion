@@ -1,10 +1,68 @@
 {
+ "AF_12844": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called IEEE 1284.4, PF_12844",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AF_802": [
+  {
+   "source": "github:illumos/illumos-gate usr/src/uts/common/sys/socket.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called IEEE 802.2, PF_802",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AF_BAN": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Banyan, PF_BAN",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "AF_BRIDGE": [
   {
    "source": "https://manpages.debian.org/trixie/manpages/address_families.7.en.html",
    "text": "AF_BRIDGE",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "AF_CLUSTER": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Microsoft cluster, PF_CLUSTER",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AF_CNT": [
+  {
+   "source": "github:NetBSD/src sys/sys/socket.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:openbsd/src sys/sys/socket.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called PF_CNT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "AF_COIP": [
@@ -23,12 +81,318 @@
    "when": "2026-12-21"
   }
  ],
+ "AF_DIVERT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called PF_DIVERT, divert sockets",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AF_ENCAP": [
+  {
+   "source": "github:openbsd/src sys/sys/socket.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PF_ENCAP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AF_GOSIP": [
+  {
+   "source": "github:illumos/illumos-gate usr/src/uts/common/sys/socket.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called GOSIP, PF_GOSIP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AF_ICLFXBM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called PF_ICLFXBM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AF_IEEE80211": [
+  {
+   "source": "github:NetBSD/src sys/sys/socket.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:apple-oss-distributions/xnu bsd/sys/socket.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called AF_80211, IEEE 802.11, PF_IEEE80211",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AF_INET6_SDP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PF_INET6_SDP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AF_INET_OFFLOAD": [
+  {
+   "source": "github:illumos/illumos-gate usr/src/uts/common/sys/socket.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PF_INET_OFFLOAD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AF_INET_SDP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PF_INET_SDP, SDP, Sockets Direct Protocol",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AF_INTF": [
+  {
+   "source": "github:golang/go src/syscall/zerrors_aix_ppc64.go",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PF_INTF",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AF_ISDN": [
+  {
+   "source": "github:NetBSD/src sys/sys/socket.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:apple-oss-distributions/xnu bsd/sys/socket.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:openbsd/src sys/sys/socket.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called E.164, PF_E164",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "AF_MPLS": [
   {
    "source": "model memory",
    "under": "calibration probe (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "AF_MULTIPATH": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PF_MULTIPATH, multipath",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AF_NBS": [
+  {
+   "source": "github:illumos/illumos-gate usr/src/uts/common/sys/socket.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called NBS, PF_NBS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AF_NCA": [
+  {
+   "source": "github:illumos/illumos-gate usr/src/uts/common/sys/socket.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Network Cache and Accelerator, PF_NCA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AF_NDD": [
+  {
+   "source": "github:golang/go src/syscall/zerrors_aix_ppc64.go",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AIX network device driver, PF_NDD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AF_NETDES": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Network Designers OSI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AF_NIT": [
+  {
+   "source": "github:illumos/illumos-gate usr/src/uts/common/sys/socket.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Network Interface Tap, PF_NIT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AF_OROUTE": [
+  {
+   "source": "github:NetBSD/src sys/sys/socket.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PF_OROUTE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AF_OSINET": [
+  {
+   "source": "github:illumos/illumos-gate usr/src/uts/common/sys/socket.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PF_OSINET",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AF_POLICY": [
+  {
+   "source": "github:illumos/illumos-gate usr/src/uts/common/sys/socket.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PF_POLICY",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AF_PPP": [
+  {
+   "source": "github:apple-oss-distributions/xnu bsd/sys/socket.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PF_PPP, PPP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AF_RAW": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called IRIX raw, PF_RAW",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AF_RESERVED_36": [
+  {
+   "source": "github:apple-oss-distributions/xnu bsd/sys/socket.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called PF_RESERVED_36",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AF_RIF": [
+  {
+   "source": "github:golang/go src/syscall/zerrors_aix_ppc64.go",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PF_RIF",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AF_SCLUSTER": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PF_SCLUSTER, Sitara cluster",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "AF_SECURITY": [
@@ -47,12 +411,64 @@
    "when": "2026-12-21"
   }
  ],
+ "AF_SLOW": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 802.3ad slow protocols, PF_SLOW",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AF_TCNPROCESS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called PF_TCNPROCESS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AF_TELEPHONY": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PF_TELEPHONY",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AF_TRILL": [
+  {
+   "source": "github:illumos/illumos-gate usr/src/uts/common/sys/socket.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PF_TRILL, TRILL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "AF_TRUSTED": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "AF_UTUN": [
+  {
+   "source": "github:apple-oss-distributions/xnu bsd/sys/socket.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PF_UTUN, utun",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

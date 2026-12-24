@@ -1,0 +1,467 @@
+{
+ "cid": "linux-boot-parameter",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "GPU driver module parameters (module.param form)",
+   "why": "kernel-parameters.txt names only a few driver parameters, while GPU drivers document theirs in source comments and Documentation/gpu.",
+   "answers": [
+    {
+     "name": "amdgpu.ppfeaturemask",
+     "aliases": [
+      "ppfeaturemask"
+     ]
+    },
+    {
+     "name": "amdgpu.dc",
+     "aliases": []
+    },
+    {
+     "name": "amdgpu.dpm",
+     "aliases": []
+    },
+    {
+     "name": "amdgpu.aspm",
+     "aliases": []
+    },
+    {
+     "name": "amdgpu.runpm",
+     "aliases": []
+    },
+    {
+     "name": "amdgpu.gpu_recovery",
+     "aliases": [
+      "gpu_recovery"
+     ]
+    },
+    {
+     "name": "amdgpu.si_support",
+     "aliases": [
+      "si_support"
+     ]
+    },
+    {
+     "name": "amdgpu.cik_support",
+     "aliases": [
+      "cik_support"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/gpu/drm/amd/amdgpu/amdgpu_drv.c",
+     "why": "DOC comments for every amdgpu parameter, rendered in the kernel docs; bare names without prefix"
+    }
+   ]
+  },
+  {
+   "kind": "Parameters documented in subsystem guides",
+   "why": "The regex reads only kernel-parameters.txt, so options described in the mm, md and device-mapper guides are never extracted.",
+   "answers": [
+    {
+     "name": "zswap.enabled",
+     "aliases": []
+    },
+    {
+     "name": "zswap.compressor",
+     "aliases": []
+    },
+    {
+     "name": "zswap.max_pool_percent",
+     "aliases": []
+    },
+    {
+     "name": "dm-mod.create",
+     "aliases": [
+      "dm_mod.create"
+     ]
+    },
+    {
+     "name": "dm-mod.waitfor",
+     "aliases": [
+      "dm_mod.waitfor"
+     ]
+    },
+    {
+     "name": "md",
+     "aliases": [
+      "md="
+     ]
+    },
+    {
+     "name": "raid",
+     "aliases": [
+      "raid=noautodetect"
+     ]
+    },
+    {
+     "name": "md_mod.start_ro",
+     "aliases": [
+      "md-mod.start_ro"
+     ]
+    },
+    {
+     "name": "md_mod.start_dirty_degraded",
+     "aliases": [
+      "md-mod.start_dirty_degraded"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/linux-admin-guide/Documentation/admin-guide/md.rst",
+     "path": "",
+     "why": "RAID boot options"
+    },
+    {
+     "kind": "local",
+     "ref": "src/linux-admin-guide/Documentation/admin-guide/device-mapper/dm-init.rst",
+     "path": "",
+     "why": "device-mapper boot options"
+    },
+    {
+     "kind": "local",
+     "ref": "src/linux-admin-guide/Documentation/admin-guide/mm/zswap.rst",
+     "path": "",
+     "why": "zswap options; some appear without the prefix"
+    }
+   ]
+  },
+  {
+   "kind": "Removed core and x86 parameters",
+   "why": "The harvest reads one current snapshot, so entries deleted from the file in earlier releases are absent.",
+   "answers": [
+    {
+     "name": "elevator",
+     "aliases": [
+      "elevator="
+     ]
+    },
+    {
+     "name": "load_ramdisk",
+     "aliases": [
+      "load_ramdisk="
+     ]
+    },
+    {
+     "name": "prompt_ramdisk",
+     "aliases": [
+      "prompt_ramdisk="
+     ]
+    },
+    {
+     "name": "nompx",
+     "aliases": []
+    },
+    {
+     "name": "nosmep",
+     "aliases": []
+    },
+    {
+     "name": "nosmap",
+     "aliases": []
+    },
+    {
+     "name": "noexec",
+     "aliases": [
+      "noexec="
+     ]
+    },
+    {
+     "name": "noexec32",
+     "aliases": [
+      "noexec32="
+     ]
+    },
+    {
+     "name": "nordrand",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://raw.githubusercontent.com/torvalds/linux/v4.14/Documentation/admin-guide/kernel-parameters.txt",
+     "path": "",
+     "why": "older snapshot of the same list"
+    }
+   ]
+  },
+  {
+   "kind": "Legacy SCSI host adapter parameters",
+   "why": "SCSI driver options live in their own file under Documentation/scsi, outside the admin-guide checkout.",
+   "answers": [
+    {
+     "name": "aha152x",
+     "aliases": [
+      "aha152x="
+     ]
+    },
+    {
+     "name": "aha1542",
+     "aliases": [
+      "aha1542="
+     ]
+    },
+    {
+     "name": "aic7xxx",
+     "aliases": [
+      "aic7xxx="
+     ]
+    },
+    {
+     "name": "aic79xx",
+     "aliases": [
+      "aic79xx="
+     ]
+    },
+    {
+     "name": "BusLogic",
+     "aliases": [
+      "BusLogic="
+     ]
+    },
+    {
+     "name": "gvp11",
+     "aliases": [
+      "gvp11="
+     ]
+    },
+    {
+     "name": "ips",
+     "aliases": [
+      "ips="
+     ]
+    },
+    {
+     "name": "sim710",
+     "aliases": [
+      "sim710="
+     ]
+    },
+    {
+     "name": "wd33c93",
+     "aliases": [
+      "wd33c93="
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "Documentation/scsi/scsi-parameters.rst",
+     "why": "dedicated list of SCSI boot parameters"
+    }
+   ]
+  },
+  {
+   "kind": "OSS-era sound card parameters",
+   "why": "These ISA sound drivers were removed from the kernel, so a current snapshot no longer lists their options.",
+   "answers": [
+    {
+     "name": "ad1848",
+     "aliases": [
+      "ad1848="
+     ]
+    },
+    {
+     "name": "adlib",
+     "aliases": [
+      "adlib="
+     ]
+    },
+    {
+     "name": "gus",
+     "aliases": [
+      "gus="
+     ]
+    },
+    {
+     "name": "opl3",
+     "aliases": [
+      "opl3="
+     ]
+    },
+    {
+     "name": "opl3sa2",
+     "aliases": [
+      "opl3sa2="
+     ]
+    },
+    {
+     "name": "pas2",
+     "aliases": [
+      "pas2="
+     ]
+    },
+    {
+     "name": "sb",
+     "aliases": [
+      "sb="
+     ]
+    },
+    {
+     "name": "sscape",
+     "aliases": [
+      "sscape="
+     ]
+    },
+    {
+     "name": "mpu401",
+     "aliases": [
+      "mpu401="
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://raw.githubusercontent.com/torvalds/linux/v2.6.12/Documentation/kernel-parameters.txt",
+     "path": "",
+     "why": "2.6-era list with the OSS entries"
+    }
+   ]
+  },
+  {
+   "kind": "Proprietary-interface CD-ROM drive parameters",
+   "why": "Pre-ATAPI CD-ROM drivers were dropped during the 2.6 series, long before the harvested snapshot.",
+   "answers": [
+    {
+     "name": "aztcd",
+     "aliases": [
+      "aztcd="
+     ]
+    },
+    {
+     "name": "cdu31a",
+     "aliases": [
+      "cdu31a="
+     ]
+    },
+    {
+     "name": "cm206",
+     "aliases": [
+      "cm206="
+     ]
+    },
+    {
+     "name": "gscd",
+     "aliases": [
+      "gscd="
+     ]
+    },
+    {
+     "name": "mcd",
+     "aliases": [
+      "mcd="
+     ]
+    },
+    {
+     "name": "optcd",
+     "aliases": [
+      "optcd="
+     ]
+    },
+    {
+     "name": "sbpcd",
+     "aliases": [
+      "sbpcd="
+     ]
+    },
+    {
+     "name": "sjcd",
+     "aliases": [
+      "sjcd="
+     ]
+    },
+    {
+     "name": "sonycd535",
+     "aliases": [
+      "sonycd535="
+     ]
+    },
+    {
+     "name": "isp16",
+     "aliases": [
+      "isp16="
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://raw.githubusercontent.com/torvalds/linux/v2.6.12/Documentation/kernel-parameters.txt",
+     "path": "",
+     "why": "lists the drivers before removal"
+    }
+   ]
+  },
+  {
+   "kind": "m68k (Amiga and Atari) parameters",
+   "why": "The m68k port documents its options in its own architecture file, outside the admin guide.",
+   "answers": [
+    {
+     "name": "ataflop",
+     "aliases": [
+      "ataflop="
+     ]
+    },
+    {
+     "name": "atascsi",
+     "aliases": [
+      "atascsi="
+     ]
+    },
+    {
+     "name": "atamouse",
+     "aliases": [
+      "atamouse="
+     ]
+    },
+    {
+     "name": "stram_pool",
+     "aliases": [
+      "stram_pool="
+     ]
+    },
+    {
+     "name": "switches",
+     "aliases": [
+      "switches="
+     ]
+    },
+    {
+     "name": "dmasound",
+     "aliases": [
+      "dmasound="
+     ]
+    },
+    {
+     "name": "fd_def_df0",
+     "aliases": [
+      "fd_def_df0="
+     ]
+    },
+    {
+     "name": "53c7xx",
+     "aliases": [
+      "53c7xx="
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "Documentation/arch/m68k/kernel-options.rst",
+     "why": "dedicated m68k command-line option guide"
+    }
+   ]
+  }
+ ]
+}

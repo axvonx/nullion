@@ -1,0 +1,766 @@
+{
+ "cid": "language-feature",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "C#, Swift, Kotlin, Scala and F# features",
+   "why": "The trees cover only Rust, CPython, OpenJDK and LLVM, and the generic heads miss names coined by other vendors' language teams.",
+   "answers": [
+    {
+     "name": "Extension methods",
+     "aliases": [
+      "extension method",
+      "extension functions"
+     ]
+    },
+    {
+     "name": "LINQ query expressions",
+     "aliases": [
+      "LINQ",
+      "Language Integrated Query",
+      "query expressions"
+     ]
+    },
+    {
+     "name": "Null-conditional operator",
+     "aliases": [
+      "safe call operator",
+      "?.",
+      "optional chaining",
+      "safe navigation operator"
+     ]
+    },
+    {
+     "name": "Property wrappers",
+     "aliases": [
+      "property wrapper",
+      "@propertyWrapper"
+     ]
+    },
+    {
+     "name": "Trailing closures",
+     "aliases": [
+      "trailing closure",
+      "trailing lambda"
+     ]
+    },
+    {
+     "name": "Result builders",
+     "aliases": [
+      "result builder",
+      "function builders"
+     ]
+    },
+    {
+     "name": "Reified type parameters",
+     "aliases": [
+      "reified",
+      "reified generics"
+     ]
+    },
+    {
+     "name": "Type providers",
+     "aliases": [
+      "type provider",
+      "F# type providers"
+     ]
+    },
+    {
+     "name": "Computation expressions",
+     "aliases": [
+      "computation expression"
+     ]
+    },
+    {
+     "name": "Implicit parameters",
+     "aliases": [
+      "implicits",
+      "context parameters",
+      "given/using"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "dotnet/docs",
+     "path": "docs/csharp/language-reference",
+     "why": "C# reference, one file per feature"
+    },
+    {
+     "kind": "github",
+     "ref": "swiftlang/swift-evolution",
+     "path": "proposals",
+     "why": "one file per Swift feature proposal"
+    },
+    {
+     "kind": "github",
+     "ref": "dotnet/docs",
+     "path": "docs/fsharp/language-reference",
+     "why": "F# reference, one file per feature"
+    }
+   ]
+  },
+  {
+   "kind": "Haskell and GHC type-system extensions",
+   "why": "GHC names its features as individual extensions in its own user guide, which no harvested tree contains.",
+   "answers": [
+    {
+     "name": "Generalized algebraic data types",
+     "aliases": [
+      "GADTs",
+      "GADT",
+      "generalised algebraic data types"
+     ]
+    },
+    {
+     "name": "Type families",
+     "aliases": [
+      "type family",
+      "TypeFamilies",
+      "associated types"
+     ]
+    },
+    {
+     "name": "Functional dependencies",
+     "aliases": [
+      "fundeps",
+      "FunctionalDependencies"
+     ]
+    },
+    {
+     "name": "Rank-N types",
+     "aliases": [
+      "RankNTypes",
+      "higher-rank types",
+      "higher-rank polymorphism"
+     ]
+    },
+    {
+     "name": "Pattern synonyms",
+     "aliases": [
+      "PatternSynonyms",
+      "pattern synonym"
+     ]
+    },
+    {
+     "name": "View patterns",
+     "aliases": [
+      "ViewPatterns",
+      "view pattern"
+     ]
+    },
+    {
+     "name": "Deriving via",
+     "aliases": [
+      "DerivingVia"
+     ]
+    },
+    {
+     "name": "Type applications",
+     "aliases": [
+      "TypeApplications",
+      "visible type application"
+     ]
+    },
+    {
+     "name": "Multi-way if",
+     "aliases": [
+      "MultiWayIf",
+      "multi-way if-expressions"
+     ]
+    },
+    {
+     "name": "Linear types",
+     "aliases": [
+      "LinearTypes",
+      "linear typing"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ghc/ghc",
+     "path": "docs/users_guide/exts",
+     "why": "one file per language extension"
+    },
+    {
+     "kind": "url",
+     "ref": "https://downloads.haskell.org/ghc/latest/docs/users_guide/exts/table.html",
+     "path": "",
+     "why": "list of all GHC extensions"
+    }
+   ]
+  },
+  {
+   "kind": "Perl, Raku, Ruby, PHP and Lua constructs",
+   "why": "CPython is the only scripting language harvested, so constructs peculiar to other dynamic languages never appear.",
+   "answers": [
+    {
+     "name": "Autovivification",
+     "aliases": [
+      "autoviv"
+     ]
+    },
+    {
+     "name": "Sigils",
+     "aliases": [
+      "sigil",
+      "variable sigils"
+     ]
+    },
+    {
+     "name": "Typeglobs",
+     "aliases": [
+      "typeglob",
+      "glob assignment"
+     ]
+    },
+    {
+     "name": "Tied variables",
+     "aliases": [
+      "tie",
+      "tied variable"
+     ]
+    },
+    {
+     "name": "Here document",
+     "aliases": [
+      "heredoc",
+      "here-doc",
+      "here-document"
+     ]
+    },
+    {
+     "name": "Flip-flop operator",
+     "aliases": [
+      "flip-flop",
+      "flip flop"
+     ]
+    },
+    {
+     "name": "Refinements",
+     "aliases": [
+      "Ruby refinements",
+      "refinement"
+     ]
+    },
+    {
+     "name": "Junctions",
+     "aliases": [
+      "junction",
+      "quantum superpositions"
+     ]
+    },
+    {
+     "name": "Metatables",
+     "aliases": [
+      "metatable",
+      "metamethods"
+     ]
+    },
+    {
+     "name": "Variable variables",
+     "aliases": [
+      "variable variable",
+      "$$"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Perl/perl5",
+     "path": "pod",
+     "why": "Perl manual pages covering its constructs"
+    },
+    {
+     "kind": "github",
+     "ref": "Raku/doc",
+     "path": "doc/Language",
+     "why": "Raku language docs by topic"
+    },
+    {
+     "kind": "github",
+     "ref": "ruby/ruby",
+     "path": "doc/syntax",
+     "why": "Ruby syntax docs by feature"
+    }
+   ]
+  },
+  {
+   "kind": "Legacy Fortran, COBOL, PL/I and ALGOL constructs",
+   "why": "The harvested trees are living modern codebases, and the search heads use modern theory words rather than statement names from 1950s-70s manuals.",
+   "answers": [
+    {
+     "name": "Call by name",
+     "aliases": [
+      "pass by name",
+      "call-by-name"
+     ]
+    },
+    {
+     "name": "Common block",
+     "aliases": [
+      "COMMON",
+      "COMMON statement",
+      "common blocks"
+     ]
+    },
+    {
+     "name": "EQUIVALENCE statement",
+     "aliases": [
+      "EQUIVALENCE"
+     ]
+    },
+    {
+     "name": "Arithmetic IF",
+     "aliases": [
+      "arithmetic if statement",
+      "three-way if"
+     ]
+    },
+    {
+     "name": "Computed GOTO",
+     "aliases": [
+      "computed go to"
+     ]
+    },
+    {
+     "name": "Implicit typing",
+     "aliases": [
+      "IMPLICIT statement",
+      "implicit type rules"
+     ]
+    },
+    {
+     "name": "PICTURE clause",
+     "aliases": [
+      "PIC clause",
+      "PIC",
+      "picture string"
+     ]
+    },
+    {
+     "name": "ALTER statement",
+     "aliases": [
+      "ALTER",
+      "ALTER verb"
+     ]
+    },
+    {
+     "name": "REDEFINES clause",
+     "aliases": [
+      "REDEFINES"
+     ]
+    },
+    {
+     "name": "ON-units",
+     "aliases": [
+      "ON unit",
+      "ON conditions",
+      "PL/I ON statement"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/COBOL",
+     "path": "",
+     "why": "describes COBOL clauses and verbs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/PL/I",
+     "path": "",
+     "why": "describes PL/I constructs"
+    },
+    {
+     "kind": "github",
+     "ref": "gcc-mirror/gcc",
+     "path": "gcc/fortran",
+     "why": "gfortran parser and manual, includes legacy statements"
+    }
+   ]
+  },
+  {
+   "kind": "Lisp, Scheme and Smalltalk features",
+   "why": "Their features are defined in the HyperSpec, SRFIs and older manuals, outside every harvested tree.",
+   "answers": [
+    {
+     "name": "Reader macros",
+     "aliases": [
+      "reader macro",
+      "read macros"
+     ]
+    },
+    {
+     "name": "Condition system",
+     "aliases": [
+      "conditions and restarts",
+      "restarts",
+      "Common Lisp condition system"
+     ]
+    },
+    {
+     "name": "Quasiquotation",
+     "aliases": [
+      "quasiquote",
+      "backquote"
+     ]
+    },
+    {
+     "name": "Method combination",
+     "aliases": [
+      "method combinations",
+      "CLOS method combination"
+     ]
+    },
+    {
+     "name": "Multiple values",
+     "aliases": [
+      "multiple return values",
+      "call-with-values"
+     ]
+    },
+    {
+     "name": "Dynamic-wind",
+     "aliases": [
+      "dynamic wind"
+     ]
+    },
+    {
+     "name": "Symbol macros",
+     "aliases": [
+      "symbol macro",
+      "symbol-macrolet"
+     ]
+    },
+    {
+     "name": "Fexprs",
+     "aliases": [
+      "fexpr"
+     ]
+    },
+    {
+     "name": "Parameter objects",
+     "aliases": [
+      "parameterize",
+      "make-parameter"
+     ]
+    },
+    {
+     "name": "Message cascading",
+     "aliases": [
+      "cascade",
+      "method cascading",
+      "cascades"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://srfi.schemers.org/",
+     "path": "",
+     "why": "index of all Scheme feature proposals"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.lispworks.com/documentation/HyperSpec/Front/Contents.htm",
+     "path": "",
+     "why": "Common Lisp standard contents"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Articles with example Lisp (programming language) code",
+     "path": "",
+     "why": "articles on Lisp-related constructs"
+    }
+   ]
+  },
+  {
+   "kind": "C++, D, Zig and Ada systems-language features",
+   "why": "The LLVM tree is mostly compiler internals and Rust covers only its own names, so standard C++ terms and rival systems languages slip through.",
+   "answers": [
+    {
+     "name": "Structured bindings",
+     "aliases": [
+      "structured binding",
+      "structured binding declaration"
+     ]
+    },
+    {
+     "name": "Fold expressions",
+     "aliases": [
+      "fold expression"
+     ]
+    },
+    {
+     "name": "Argument-dependent lookup",
+     "aliases": [
+      "ADL",
+      "Koenig lookup"
+     ]
+    },
+    {
+     "name": "Template template parameters",
+     "aliases": [
+      "template template parameter"
+     ]
+    },
+    {
+     "name": "Designated initializers",
+     "aliases": [
+      "designated initializer",
+      "designated initialisers"
+     ]
+    },
+    {
+     "name": "Comptime",
+     "aliases": [
+      "compile-time evaluation",
+      "comptime parameters"
+     ]
+    },
+    {
+     "name": "Errdefer",
+     "aliases": [
+      "errdefer statement"
+     ]
+    },
+    {
+     "name": "Uniform function call syntax",
+     "aliases": [
+      "UFCS",
+      "uniform call syntax"
+     ]
+    },
+    {
+     "name": "Scope guard statement",
+     "aliases": [
+      "scope guard",
+      "scope(exit)"
+     ]
+    },
+    {
+     "name": "Discriminated records",
+     "aliases": [
+      "discriminants",
+      "variant records"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.cppreference.com/w/cpp/language",
+     "path": "",
+     "why": "index of C++ core language features"
+    },
+    {
+     "kind": "url",
+     "ref": "https://ziglang.org/documentation/master/",
+     "path": "",
+     "why": "whole Zig reference on one page"
+    },
+    {
+     "kind": "github",
+     "ref": "dlang/dlang.org",
+     "path": "spec",
+     "why": "D specification, one file per area"
+    }
+   ]
+  },
+  {
+   "kind": "Logic, constraint and proof-language features",
+   "why": "The heads and trees assume functional, object-oriented or imperative languages, so Prolog and proof-assistant constructs are not listed.",
+   "answers": [
+    {
+     "name": "Unification",
+     "aliases": [
+      "term unification"
+     ]
+    },
+    {
+     "name": "Cut",
+     "aliases": [
+      "cut operator",
+      "Prolog cut",
+      "!"
+     ]
+    },
+    {
+     "name": "Definite clause grammars",
+     "aliases": [
+      "DCG",
+      "definite clause grammar"
+     ]
+    },
+    {
+     "name": "Negation as failure",
+     "aliases": [
+      "NAF",
+      "\\+"
+     ]
+    },
+    {
+     "name": "Tabling",
+     "aliases": [
+      "tabled execution",
+      "SLG resolution"
+     ]
+    },
+    {
+     "name": "Attributed variables",
+     "aliases": [
+      "attributed variable"
+     ]
+    },
+    {
+     "name": "Constraint Handling Rules",
+     "aliases": [
+      "CHR"
+     ]
+    },
+    {
+     "name": "Dependent types",
+     "aliases": [
+      "dependent type",
+      "dependent typing"
+     ]
+    },
+    {
+     "name": "Tactics",
+     "aliases": [
+      "tactic",
+      "proof tactics"
+     ]
+    },
+    {
+     "name": "Typed holes",
+     "aliases": [
+      "typed hole",
+      "holes"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "SWI-Prolog/swipl-devel",
+     "path": "man",
+     "why": "SWI-Prolog manual sources"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Logic programming",
+     "path": "",
+     "why": "articles on logic programming concepts"
+    },
+    {
+     "kind": "github",
+     "ref": "agda/agda",
+     "path": "doc/user-manual/language",
+     "why": "one file per Agda language feature"
+    }
+   ]
+  },
+  {
+   "kind": "Array-language features (APL, J, K, BQN)",
+   "why": "These languages use their own vocabulary of operators and trains, documented on community wikis the pipeline does not read.",
+   "answers": [
+    {
+     "name": "Tacit programming",
+     "aliases": [
+      "point-free style",
+      "tacit definition"
+     ]
+    },
+    {
+     "name": "Function trains",
+     "aliases": [
+      "train",
+      "trains"
+     ]
+    },
+    {
+     "name": "Fork",
+     "aliases": [
+      "fork train",
+      "3-train"
+     ]
+    },
+    {
+     "name": "Hook",
+     "aliases": [
+      "hook train"
+     ]
+    },
+    {
+     "name": "Rank operator",
+     "aliases": [
+      "rank conjunction",
+      "function rank"
+     ]
+    },
+    {
+     "name": "Scalar extension",
+     "aliases": [
+      "singleton extension"
+     ]
+    },
+    {
+     "name": "Under",
+     "aliases": [
+      "dual",
+      "structural under"
+     ]
+    },
+    {
+     "name": "Dfns",
+     "aliases": [
+      "dfn",
+      "direct functions"
+     ]
+    },
+    {
+     "name": "Power operator",
+     "aliases": [
+      "power conjunction"
+     ]
+    },
+    {
+     "name": "Leading axis theory",
+     "aliases": [
+      "leading axis model",
+      "leading axis convention"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://aplwiki.com/wiki/Category:Primitive_operators",
+     "path": "",
+     "why": "lists APL operators"
+    },
+    {
+     "kind": "url",
+     "ref": "https://code.jsoftware.com/wiki/NuVoc",
+     "path": "",
+     "why": "table of all J primitives"
+    },
+    {
+     "kind": "github",
+     "ref": "mlochbaum/BQN",
+     "path": "doc",
+     "why": "BQN docs, one file per feature"
+    }
+   ]
+  }
+ ]
+}

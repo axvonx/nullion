@@ -1070,5 +1070,975 @@
    "koopman crc-32k",
    null
   ]
+ ],
+ "Two-rail code": [
+  [
+   "two-rail code",
+   null
+  ],
+  [
+   "two-rail",
+   "checker"
+  ]
+ ],
+ "Steane code": [
+  [
+   "steane code",
+   null
+  ]
+ ],
+ "ISIN check digit": [
+  [
+   "isin check digit",
+   null
+  ],
+  [
+   "isin",
+   "checksum"
+  ]
+ ],
+ "Perfect code": [
+  [
+   "perfect code",
+   "hamming"
+  ],
+  [
+   "perfect codes",
+   "golay"
+  ]
+ ],
+ "Moore code": [
+  [
+   "moore code",
+   "parity"
+  ]
+ ],
+ "Stabilizer code": [
+  [
+   "stabilizer code",
+   null
+  ],
+  [
+   "stabilizer codes",
+   null
+  ]
+ ],
+ "Tenengolts code": [
+  [
+   "tenengolts code",
+   null
+  ],
+  [
+   "tenengolts",
+   "deletion"
+  ]
+ ],
+ "cat code": [
+  [
+   "cat code",
+   "qubit"
+  ],
+  [
+   "cat codes",
+   "bosonic"
+  ]
+ ],
+ "Space-time trellis code": [
+  [
+   "space-time trellis code",
+   null
+  ],
+  [
+   "space-time trellis codes",
+   null
+  ],
+  [
+   "sttc",
+   "mimo"
+  ]
+ ],
+ "regenerating code": [
+  [
+   "regenerating code",
+   null
+  ],
+  [
+   "regenerating codes",
+   null
+  ]
+ ],
+ "ISO/IEC 7064": [
+  [
+   "iso/iec 7064",
+   null
+  ],
+  [
+   "iso 7064",
+   null
+  ]
+ ],
+ "IBAN check digits": [
+  [
+   "iban check digits",
+   null
+  ],
+  [
+   "iban check digit",
+   null
+  ],
+  [
+   "iban",
+   "checksum"
+  ]
+ ],
+ "Sudoku code": [
+  [
+   "sudoku code",
+   "ldpc"
+  ],
+  [
+   "sudoku codes",
+   "decoding"
+  ]
+ ],
+ "CRC-16/MODBUS": [
+  [
+   "crc-16/modbus",
+   null
+  ],
+  [
+   "modbus crc",
+   null
+  ],
+  [
+   "crc16 modbus",
+   null
+  ]
+ ],
+ "LDPC-Staircase": [
+  [
+   "ldpc-staircase",
+   null
+  ],
+  [
+   "ldpc staircase",
+   null
+  ]
+ ],
+ "CRC-8/MAXIM-DOW": [
+  [
+   "crc-8/maxim-dow",
+   null
+  ],
+  [
+   "dallas crc-8",
+   null
+  ],
+  [
+   "1-wire",
+   "crc"
+  ]
+ ],
+ "EVENODD": [
+  [
+   "evenodd",
+   "parity"
+  ],
+  [
+   "evenodd",
+   "raid"
+  ]
+ ],
+ "ISO 7064 MOD 37,36": [
+  [
+   "iso 7064 mod 37,36",
+   null
+  ],
+  [
+   "mod 37,36",
+   null
+  ]
+ ],
+ "Punctured convolutional code": [
+  [
+   "punctured convolutional code",
+   null
+  ],
+  [
+   "punctured convolutional codes",
+   null
+  ]
+ ],
+ "CRC-32Q": [
+  [
+   "crc-32q",
+   null
+  ],
+  [
+   "crc-32/aixm",
+   null
+  ]
+ ],
+ "CRC-15-CAN": [
+  [
+   "crc-15-can",
+   null
+  ],
+  [
+   "can crc",
+   "frame"
+  ],
+  [
+   "crc-15",
+   "can"
+  ]
+ ],
+ "marker code": [
+  [
+   "marker code",
+   "deletion"
+  ],
+  [
+   "marker codes",
+   "synchronization"
+  ]
+ ],
+ "Recursive systematic convolutional code": [
+  [
+   "recursive systematic convolutional code",
+   null
+  ],
+  [
+   "recursive systematic convolutional",
+   null
+  ],
+  [
+   "rsc",
+   "turbo"
+  ]
+ ],
+ "Even-weight code": [
+  [
+   "even-weight code",
+   null
+  ],
+  [
+   "even weight code",
+   null
+  ]
+ ],
+ "Bacon–Shor code": [
+  [
+   "bacon-shor code",
+   null
+  ],
+  [
+   "bacon–shor code",
+   null
+  ]
+ ],
+ "Algebraic geometry code": [
+  [
+   "algebraic geometry code",
+   null
+  ],
+  [
+   "algebraic geometry codes",
+   null
+  ]
+ ],
+ "Clay code": [
+  [
+   "clay code",
+   "erasure"
+  ],
+  [
+   "clay codes",
+   "repair"
+  ]
+ ],
+ "UPC check digit": [
+  [
+   "upc check digit",
+   null
+  ],
+  [
+   "upc-a check digit",
+   null
+  ],
+  [
+   "universal product code check digit",
+   null
+  ]
+ ],
+ "ISO 7064 MOD 11-2": [
+  [
+   "iso 7064 mod 11-2",
+   null
+  ],
+  [
+   "iso/iec 7064 mod 11-2",
+   null
+  ],
+  [
+   "mod 11-2",
+   "iso"
+  ]
+ ],
+ "Cauchy Reed-Solomon code": [
+  [
+   "cauchy reed-solomon",
+   null
+  ],
+  [
+   "cauchy rs",
+   "erasure"
+  ]
+ ],
+ "Two-out-of-five code": [
+  [
+   "two-out-of-five code",
+   null
+  ],
+  [
+   "2-out-of-5 code",
+   null
+  ],
+  [
+   "2 of 5",
+   "barcode"
+  ],
+  [
+   "two-of-five code",
+   null
+  ]
+ ],
+ "watermark code": [
+  [
+   "watermark code",
+   "insertion"
+  ],
+  [
+   "watermark codes",
+   "deletion"
+  ]
+ ],
+ "Knuth balanced code": [
+  [
+   "knuth balanced code",
+   null
+  ],
+  [
+   "balanced code",
+   "knuth"
+  ]
+ ],
+ "Binary Goppa code": [
+  [
+   "binary goppa code",
+   null
+  ],
+  [
+   "binary goppa codes",
+   null
+  ],
+  [
+   "goppa code",
+   null
+  ]
+ ],
+ "Row-Diagonal Parity": [
+  [
+   "row-diagonal parity",
+   null
+  ],
+  [
+   "rdp",
+   "raid"
+  ]
+ ],
+ "HEDGES": [
+  [
+   "hedges",
+   "dna"
+  ]
+ ],
+ "CUSIP check digit": [
+  [
+   "cusip check digit",
+   null
+  ],
+  [
+   "cusip",
+   "checksum"
+  ]
+ ],
+ "ISSN check digit": [
+  [
+   "issn check digit",
+   null
+  ],
+  [
+   "issn",
+   "checksum"
+  ]
+ ],
+ "Duo-binary turbo code": [
+  [
+   "duo-binary turbo code",
+   null
+  ],
+  [
+   "double-binary turbo code",
+   null
+  ],
+  [
+   "duobinary turbo",
+   null
+  ]
+ ],
+ "DNA Fountain": [
+  [
+   "dna fountain",
+   null
+  ]
+ ],
+ "Hexacode": [
+  [
+   "hexacode",
+   "golay"
+  ]
+ ],
+ "KR4 FEC": [
+  [
+   "kr4 fec",
+   null
+  ],
+  [
+   "rs(528,514)",
+   null
+  ]
+ ],
+ "Serially concatenated convolutional codes": [
+  [
+   "serially concatenated convolutional codes",
+   null
+  ],
+  [
+   "serial concatenated convolutional codes",
+   null
+  ],
+  [
+   "sccc",
+   "turbo"
+  ]
+ ],
+ "Gottesman–Kitaev–Preskill code": [
+  [
+   "gottesman-kitaev-preskill",
+   null
+  ],
+  [
+   "gkp code",
+   null
+  ],
+  [
+   "gkp",
+   "qubit"
+  ]
+ ],
+ "Surface code": [
+  [
+   "surface code",
+   "qubit"
+  ],
+  [
+   "surface codes",
+   "quantum"
+  ]
+ ],
+ "Zipper code": [
+  [
+   "zipper code",
+   "ldpc"
+  ],
+  [
+   "zipper codes",
+   "fec"
+  ]
+ ],
+ "Shor code": [
+  [
+   "shor code",
+   "qubit"
+  ],
+  [
+   "nine-qubit code",
+   null
+  ],
+  [
+   "9-qubit code",
+   null
+  ]
+ ],
+ "CRC-32/MPEG-2": [
+  [
+   "crc-32/mpeg-2",
+   null
+  ],
+  [
+   "crc-32 mpeg-2",
+   null
+  ],
+  [
+   "crc32 mpeg2",
+   null
+  ]
+ ],
+ "CRC-8/AUTOSAR": [
+  [
+   "crc-8/autosar",
+   null
+  ],
+  [
+   "crc8 autosar",
+   null
+  ]
+ ],
+ "G.709 FEC": [
+  [
+   "g.709 fec",
+   null
+  ],
+  [
+   "otn fec",
+   null
+  ]
+ ],
+ "ISO 6346 check digit": [
+  [
+   "iso 6346 check digit",
+   null
+  ],
+  [
+   "container number check digit",
+   null
+  ],
+  [
+   "iso 6346",
+   "container"
+  ]
+ ],
+ "STAR code": [
+  [
+   "star code",
+   "erasure"
+  ],
+  [
+   "star codes",
+   "raid"
+  ]
+ ],
+ "ISO 7064 MOD 97-10": [
+  [
+   "iso 7064 mod 97-10",
+   null
+  ],
+  [
+   "mod 97-10",
+   null
+  ],
+  [
+   "mod-97-10",
+   null
+  ]
+ ],
+ "Chipkill": [
+  [
+   "chipkill",
+   null
+  ]
+ ],
+ "BASE-R FEC": [
+  [
+   "base-r fec",
+   null
+  ],
+  [
+   "clause 74 fec",
+   null
+  ]
+ ],
+ "CSS code": [
+  [
+   "css code",
+   "quantum"
+  ],
+  [
+   "calderbank-shor-steane",
+   null
+  ],
+  [
+   "css codes",
+   "stabilizer"
+  ]
+ ],
+ "Sliding Window RLC": [
+  [
+   "sliding window rlc",
+   null
+  ],
+  [
+   "sliding window",
+   "rlc"
+  ]
+ ],
+ "CRC-16/DNP": [
+  [
+   "crc-16/dnp",
+   null
+  ],
+  [
+   "dnp3 crc",
+   null
+  ],
+  [
+   "crc-16-dnp",
+   null
+  ]
+ ],
+ "ISO 7064 MOD 11-10": [
+  [
+   "iso 7064 mod 11-10",
+   null
+  ],
+  [
+   "iso/iec 7064 mod 11-10",
+   null
+  ]
+ ],
+ "Bose-Lin code": [
+  [
+   "bose-lin code",
+   null
+  ],
+  [
+   "bose-lin",
+   "asymmetric"
+  ]
+ ],
+ "Lifted-product code": [
+  [
+   "lifted-product code",
+   null
+  ],
+  [
+   "lifted product codes",
+   null
+  ]
+ ],
+ "color code": [
+  [
+   "color code",
+   "qubit"
+  ],
+  [
+   "color codes",
+   "quantum"
+  ]
+ ],
+ "random linear network coding": [
+  [
+   "random linear network coding",
+   null
+  ],
+  [
+   "rlnc",
+   null
+  ]
+ ],
+ "spinal codes": [
+  [
+   "spinal codes",
+   null
+  ],
+  [
+   "spinal code",
+   "rateless"
+  ]
+ ],
+ "ABA routing number check digit": [
+  [
+   "aba routing number check digit",
+   null
+  ],
+  [
+   "routing number checksum",
+   null
+  ],
+  [
+   "routing transit number check digit",
+   null
+  ]
+ ],
+ "Five-qubit error-correcting code": [
+  [
+   "five-qubit code",
+   null
+  ],
+  [
+   "5-qubit code",
+   null
+  ],
+  [
+   "five-qubit error-correcting code",
+   null
+  ]
+ ],
+ "LDPC-Triangle": [
+  [
+   "ldpc-triangle",
+   null
+  ],
+  [
+   "ldpc triangle",
+   null
+  ]
+ ],
+ "Online codes": [
+  [
+   "online codes",
+   "fountain"
+  ]
+ ],
+ "cFEC": [
+  [
+   "cfec",
+   "fec"
+  ],
+  [
+   "cfec",
+   "400zr"
+  ]
+ ],
+ "CCIR 476": [
+  [
+   "ccir 476",
+   null
+  ],
+  [
+   "ccir476",
+   null
+  ]
+ ],
+ "CRC-64/XZ": [
+  [
+   "crc-64/xz",
+   null
+  ],
+  [
+   "crc-64/go-ecma",
+   null
+  ],
+  [
+   "crc64 xz",
+   null
+  ]
+ ],
+ "EAN-13 check digit": [
+  [
+   "ean-13 check digit",
+   null
+  ],
+  [
+   "gtin-13 check digit",
+   null
+  ],
+  [
+   "ean13 check digit",
+   null
+  ]
+ ],
+ "VIN check digit": [
+  [
+   "vin check digit",
+   null
+  ],
+  [
+   "vehicle identification number check digit",
+   null
+  ]
+ ],
+ "CRC-16/XMODEM": [
+  [
+   "crc-16/xmodem",
+   null
+  ],
+  [
+   "xmodem crc",
+   null
+  ],
+  [
+   "crc16 xmodem",
+   null
+  ]
+ ],
+ "bivariate bicycle code": [
+  [
+   "bivariate bicycle code",
+   null
+  ],
+  [
+   "bivariate bicycle codes",
+   null
+  ]
+ ],
+ "oFEC": [
+  [
+   "ofec",
+   "800zr"
+  ],
+  [
+   "ofec",
+   "fec"
+  ]
+ ],
+ "Concatenated code": [
+  [
+   "concatenated code",
+   "inner"
+  ],
+  [
+   "concatenated codes",
+   "reed-solomon"
+  ]
+ ],
+ "toric code": [
+  [
+   "toric code",
+   null
+  ]
+ ],
+ "Cyclic code": [
+  [
+   "cyclic code",
+   "codeword"
+  ],
+  [
+   "cyclic codes",
+   "bch"
+  ]
+ ],
+ "residue code": [
+  [
+   "residue code",
+   "error"
+  ],
+  [
+   "residue codes",
+   "arithmetic"
+  ]
+ ],
+ "KP4 FEC": [
+  [
+   "kp4 fec",
+   null
+  ],
+  [
+   "rs(544,514)",
+   null
+  ],
+  [
+   "kp4",
+   "rs-fec"
+  ]
+ ],
+ "CRC-32/BZIP2": [
+  [
+   "crc-32/bzip2",
+   null
+  ],
+  [
+   "crc-32/aal5",
+   null
+  ],
+  [
+   "crc-32/dect-b",
+   null
+  ]
+ ],
+ "Varshamov-Tenengolts code": [
+  [
+   "varshamov-tenengolts code",
+   null
+  ],
+  [
+   "varshamov-tenengolts codes",
+   null
+  ],
+  [
+   "vt code",
+   "deletion"
+  ]
+ ],
+ "Quantum convolutional code": [
+  [
+   "quantum convolutional code",
+   null
+  ],
+  [
+   "quantum convolutional codes",
+   null
+  ]
+ ],
+ "Liberation code": [
+  [
+   "liberation code",
+   "raid"
+  ],
+  [
+   "liberation codes",
+   "erasure"
+  ]
+ ],
+ "Linear code": [
+  [
+   "linear code",
+   "codeword"
+  ],
+  [
+   "linear codes",
+   "parity"
+  ]
+ ],
+ "Helberg code": [
+  [
+   "helberg code",
+   null
+  ],
+  [
+   "helberg codes",
+   null
+  ]
+ ],
+ "X-Code": [
+  [
+   "x-code",
+   "raid"
+  ],
+  [
+   "x-code",
+   "array"
+  ]
+ ],
+ "Tail-biting convolutional code": [
+  [
+   "tail-biting convolutional code",
+   null
+  ],
+  [
+   "tail-biting",
+   "convolutional"
+  ]
  ]
 }

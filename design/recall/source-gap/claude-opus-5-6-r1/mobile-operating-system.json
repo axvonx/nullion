@@ -1,0 +1,619 @@
+{
+ "cid": "mobile-operating-system",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Android custom ROMs and community forks",
+   "why": "Wikipedia files these under custom Android firmware rather than mobile operating systems, and most ROMs have no article at all.",
+   "answers": [
+    {
+     "name": "LineageOS",
+     "aliases": [
+      "Lineage OS",
+      "Lineage"
+     ]
+    },
+    {
+     "name": "CyanogenMod",
+     "aliases": [
+      "Cyanogen Mod",
+      "CM"
+     ]
+    },
+    {
+     "name": "GrapheneOS",
+     "aliases": [
+      "Graphene OS",
+      "Graphene"
+     ]
+    },
+    {
+     "name": "CalyxOS",
+     "aliases": [
+      "Calyx OS",
+      "Calyx"
+     ]
+    },
+    {
+     "name": "Paranoid Android",
+     "aliases": [
+      "AOSPA"
+     ]
+    },
+    {
+     "name": "Resurrection Remix",
+     "aliases": [
+      "Resurrection Remix OS",
+      "RR OS"
+     ]
+    },
+    {
+     "name": "OmniROM",
+     "aliases": [
+      "Omni ROM",
+      "Omni"
+     ]
+    },
+    {
+     "name": "crDroid",
+     "aliases": [
+      "crDroid Android"
+     ]
+    },
+    {
+     "name": "Replicant",
+     "aliases": [
+      "Replicant OS"
+     ]
+    },
+    {
+     "name": "/e/OS",
+     "aliases": [
+      "/e/",
+      "e OS",
+      "eOS",
+      "Eelo"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Custom Android firmware",
+     "path": "",
+     "why": "articles on Android ROMs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_custom_Android_distributions",
+     "path": "",
+     "why": "lists ROMs, including ones without articles"
+    }
+   ]
+  },
+  {
+   "kind": "Linux distributions built for phones",
+   "why": "They are usually categorised as Linux distributions or phone projects, and many small ones have no Wikipedia article.",
+   "answers": [
+    {
+     "name": "postmarketOS",
+     "aliases": [
+      "postmarket OS",
+      "pmOS"
+     ]
+    },
+    {
+     "name": "Mobian",
+     "aliases": [
+      "Mobian Linux"
+     ]
+    },
+    {
+     "name": "Droidian",
+     "aliases": []
+    },
+    {
+     "name": "Nemo Mobile",
+     "aliases": [
+      "NemoMobile",
+      "Nemo"
+     ]
+    },
+    {
+     "name": "Openmoko Linux",
+     "aliases": [
+      "Openmoko",
+      "Om 2008"
+     ]
+    },
+    {
+     "name": "SHR",
+     "aliases": [
+      "Stable Hybrid Release"
+     ]
+    },
+    {
+     "name": "Mobile NixOS",
+     "aliases": [
+      "NixOS Mobile"
+     ]
+    },
+    {
+     "name": "Kupfer",
+     "aliases": [
+      "Kupfer Linux"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://wiki.pine64.org/wiki/PinePhone_Software_Releases",
+     "path": "",
+     "why": "enumerates PinePhone OS images"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Mobile Linux",
+     "path": "",
+     "why": "Linux-based phone systems"
+    }
+   ]
+  },
+  {
+   "kind": "Feature-phone and pre-smartphone vendor platforms",
+   "why": "The sources lean toward smartphones, while these proprietary firmware platforms are covered inside handset or vendor articles.",
+   "answers": [
+    {
+     "name": "Series 30",
+     "aliases": [
+      "S30",
+      "Nokia Series 30"
+     ]
+    },
+    {
+     "name": "Series 30+",
+     "aliases": [
+      "S30+",
+      "Nokia Series 30+",
+      "Series 30 Plus"
+     ]
+    },
+    {
+     "name": "Nokia Asha platform",
+     "aliases": [
+      "Asha",
+      "Asha OS",
+      "Nokia Asha"
+     ]
+    },
+    {
+     "name": "Brew MP",
+     "aliases": [
+      "BREW",
+      "Brew Mobile Platform"
+     ]
+    },
+    {
+     "name": "Mocor",
+     "aliases": [
+      "Mocor OS",
+      "MocorOS"
+     ]
+    },
+    {
+     "name": "Danger OS",
+     "aliases": [
+      "DangerOS",
+      "Hiptop OS",
+      "Sidekick OS"
+     ]
+    },
+    {
+     "name": "LiMo",
+     "aliases": [
+      "LiMo Platform",
+      "Linux Mobile"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Mobile_operating_system",
+     "path": "",
+     "why": "timeline and list include feature-phone platforms"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Nokia platforms",
+     "path": "",
+     "why": "Nokia's numbered series and Asha"
+    }
+   ]
+  },
+  {
+   "kind": "1990s and early 2000s PDA and pen-computer systems",
+   "why": "They predate the smartphone label and are often filed under PDAs, pen computing or their maker.",
+   "answers": [
+    {
+     "name": "PenPoint OS",
+     "aliases": [
+      "PenPoint",
+      "GO PenPoint"
+     ]
+    },
+    {
+     "name": "Magic Cap",
+     "aliases": [
+      "MagicCap",
+      "General Magic Magic Cap"
+     ]
+    },
+    {
+     "name": "EPOC16",
+     "aliases": [
+      "SIBO",
+      "EPOC/16"
+     ]
+    },
+    {
+     "name": "EPOC32",
+     "aliases": [
+      "EPOC/32"
+     ]
+    },
+    {
+     "name": "Palm OS Cobalt",
+     "aliases": [
+      "Cobalt",
+      "Palm OS 6"
+     ]
+    },
+    {
+     "name": "Garnet OS",
+     "aliases": [
+      "Palm OS Garnet",
+      "Garnet"
+     ]
+    },
+    {
+     "name": "Access Linux Platform",
+     "aliases": [
+      "ALP"
+     ]
+    },
+    {
+     "name": "OPIE",
+     "aliases": [
+      "Open Palmtop Integrated Environment"
+     ]
+    },
+    {
+     "name": "Familiar Linux",
+     "aliases": [
+      "Familiar",
+      "The Familiar Project"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Personal digital assistants",
+     "path": "",
+     "why": "PDA platforms and devices"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_operating_systems.links.txt",
+     "path": "",
+     "why": "has PDA and handheld OS entries"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/os-family-tree",
+     "path": "",
+     "why": "historical OS lineages"
+    }
+   ]
+  },
+  {
+   "kind": "National and regional vendor systems",
+   "why": "Chinese, Russian and Indian systems are thinly covered on English Wikipedia and often filed by company or as Android forks.",
+   "answers": [
+    {
+     "name": "AliOS",
+     "aliases": [
+      "YunOS",
+      "Aliyun OS",
+      "Yun OS"
+     ]
+    },
+    {
+     "name": "OpenHarmony",
+     "aliases": [
+      "Open Harmony",
+      "OHOS"
+     ]
+    },
+    {
+     "name": "HarmonyOS NEXT",
+     "aliases": [
+      "Harmony OS NEXT",
+      "HarmonyOS 5"
+     ]
+    },
+    {
+     "name": "Aurora OS",
+     "aliases": [
+      "Avrora OS",
+      "Sailfish Mobile OS RUS"
+     ]
+    },
+    {
+     "name": "BharOS",
+     "aliases": [
+      "Bhar OS",
+      "BharatOS"
+     ]
+    },
+    {
+     "name": "Indus OS",
+     "aliases": [
+      "Firstouch"
+     ]
+    },
+    {
+     "name": "China Operating System",
+     "aliases": [
+      "COS"
+     ]
+    },
+    {
+     "name": "OPhone",
+     "aliases": [
+      "OMS",
+      "Open Mobile System",
+      "OPhone OS"
+     ]
+    },
+    {
+     "name": "Baidu Yi",
+     "aliases": [
+      "Baidu Yun OS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_mobile_operating_systems",
+     "path": "",
+     "why": "compares current and regional systems"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Android forks",
+     "path": "",
+     "why": "vendor forks of Android"
+    }
+   ]
+  },
+  {
+   "kind": "Symbian platform editions and variants",
+   "why": "The sources list the parent Symbian article, while its platform variants and named releases are sections, redirects or filed under Symbian.",
+   "answers": [
+    {
+     "name": "S60",
+     "aliases": [
+      "Series 60",
+      "Nokia S60"
+     ]
+    },
+    {
+     "name": "Series 80",
+     "aliases": [
+      "S80",
+      "Nokia Series 80"
+     ]
+    },
+    {
+     "name": "Series 90",
+     "aliases": [
+      "S90",
+      "Nokia Series 90"
+     ]
+    },
+    {
+     "name": "UIQ",
+     "aliases": [
+      "User Interface Quartz"
+     ]
+    },
+    {
+     "name": "MOAP",
+     "aliases": [
+      "MOAP(S)",
+      "Mobile Oriented Applications Platform"
+     ]
+    },
+    {
+     "name": "Symbian^3",
+     "aliases": [
+      "Symbian 3"
+     ]
+    },
+    {
+     "name": "Symbian Anna",
+     "aliases": [
+      "Anna"
+     ]
+    },
+    {
+     "name": "Symbian Belle",
+     "aliases": [
+      "Nokia Belle",
+      "Belle"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Symbian",
+     "path": "",
+     "why": "version table and platform variants"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Symbian OS",
+     "path": "",
+     "why": "Symbian platform articles"
+    }
+   ]
+  },
+  {
+   "kind": "Named releases and tablet editions of vendor systems",
+   "why": "The categories mostly work at product-family level, so separately branded generations and tablet editions sit in vendor or version categories.",
+   "answers": [
+    {
+     "name": "Windows 10 Mobile",
+     "aliases": [
+      "Windows Mobile 10",
+      "W10M"
+     ]
+    },
+    {
+     "name": "Windows RT",
+     "aliases": [
+      "WinRT tablet OS"
+     ]
+    },
+    {
+     "name": "Pocket PC 2000",
+     "aliases": [
+      "PPC 2000"
+     ]
+    },
+    {
+     "name": "Pocket PC 2002",
+     "aliases": [
+      "PPC 2002"
+     ]
+    },
+    {
+     "name": "Windows Phone 7",
+     "aliases": [
+      "WP7"
+     ]
+    },
+    {
+     "name": "Windows Phone 8",
+     "aliases": [
+      "WP8"
+     ]
+    },
+    {
+     "name": "BlackBerry 10",
+     "aliases": [
+      "BB10",
+      "BlackBerry 10 OS"
+     ]
+    },
+    {
+     "name": "BlackBerry Tablet OS",
+     "aliases": [
+      "PlayBook OS"
+     ]
+    },
+    {
+     "name": "Fire OS",
+     "aliases": [
+      "FireOS",
+      "Kindle Fire OS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows Mobile",
+     "path": "",
+     "why": "Pocket PC and Windows Mobile releases"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows Phone",
+     "path": "",
+     "why": "Windows Phone generations"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_operating_systems.links.txt",
+     "path": "",
+     "why": "lists vendor releases by name"
+    }
+   ]
+  },
+  {
+   "kind": "Community successors of Firefox OS and webOS",
+   "why": "These small continuation projects are mostly mentioned inside the parent system's article or only on GitHub.",
+   "answers": [
+    {
+     "name": "B2G OS",
+     "aliases": [
+      "Boot to Gecko",
+      "B2G"
+     ]
+    },
+    {
+     "name": "H5OS",
+     "aliases": [
+      "H5 OS",
+      "Acadine H5OS"
+     ]
+    },
+    {
+     "name": "GerdaOS",
+     "aliases": [
+      "Gerda OS",
+      "Gerda"
+     ]
+    },
+    {
+     "name": "Capyloon",
+     "aliases": []
+    },
+    {
+     "name": "LuneOS",
+     "aliases": [
+      "Lune OS",
+      "WebOS Ports"
+     ]
+    },
+    {
+     "name": "Open webOS",
+     "aliases": [
+      "Open web OS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Firefox_OS",
+     "path": "",
+     "why": "covers B2G forks and successors"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/WebOS",
+     "path": "",
+     "why": "covers Open webOS and LuneOS"
+    }
+   ]
+  }
+ ]
+}

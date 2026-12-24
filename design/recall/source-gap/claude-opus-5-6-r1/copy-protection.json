@@ -1,0 +1,641 @@
+{
+ "cid": "copy-protection",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Home-computer floppy and tape protections (1980s to early 1990s)",
+   "why": "Wikipedia rarely gives 8-bit and 16-bit disk or tape schemes their own articles, so category listings omit nearly all of them.",
+   "answers": [
+    {
+     "name": "RapidLok",
+     "aliases": [
+      "Rapid Lok"
+     ]
+    },
+    {
+     "name": "V-Max!",
+     "aliases": [
+      "VMax",
+      "V-Max"
+     ]
+    },
+    {
+     "name": "Vorpal",
+     "aliases": [
+      "Epyx Vorpal"
+     ]
+    },
+    {
+     "name": "Speedlock",
+     "aliases": [
+      "Speedlock Protection System"
+     ]
+    },
+    {
+     "name": "Alkatraz",
+     "aliases": [
+      "Alkatraz Protection System"
+     ]
+    },
+    {
+     "name": "Rob Northen Copylock",
+     "aliases": [
+      "Copylock",
+      "RNC Copylock"
+     ]
+    },
+    {
+     "name": "Prolok",
+     "aliases": [
+      "Vault Prolok"
+     ]
+    },
+    {
+     "name": "SuperLok",
+     "aliases": [
+      "Softguard SuperLok",
+      "Softguard"
+     ]
+    },
+    {
+     "name": "Spiradisc",
+     "aliases": [
+      "Spiradisk"
+     ]
+    },
+    {
+     "name": "PirateSlayer",
+     "aliases": [
+      "Pirate Slayer"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.c64preservation.com/dp.php?pg=protection",
+     "path": "",
+     "why": "C64 disk protections described by name"
+    },
+    {
+     "kind": "github",
+     "ref": "keirf/disk-utilities",
+     "path": "libdisk/format",
+     "why": "one handler per Amiga/ST protected track format"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "hash",
+     "why": "software lists note protections on original disks and tapes"
+    }
+   ]
+  },
+  {
+   "kind": "Commercial executable protectors and licensing wrappers",
+   "why": "These are small-vendor shareware-era and Windows tools known to reverse engineers, mostly without Wikipedia articles or filed there as packers.",
+   "answers": [
+    {
+     "name": "Themida",
+     "aliases": [
+      "Oreans Themida"
+     ]
+    },
+    {
+     "name": "WinLicense",
+     "aliases": [
+      "Oreans WinLicense"
+     ]
+    },
+    {
+     "name": "VMProtect",
+     "aliases": [
+      "VMP"
+     ]
+    },
+    {
+     "name": "Enigma Protector",
+     "aliases": [
+      "The Enigma Protector"
+     ]
+    },
+    {
+     "name": "Armadillo",
+     "aliases": [
+      "SoftwarePassport",
+      "Silicon Realms Armadillo"
+     ]
+    },
+    {
+     "name": "ASProtect",
+     "aliases": [
+      "AS Protect"
+     ]
+    },
+    {
+     "name": "Obsidium",
+     "aliases": [
+      "Obsidium Software Protection System"
+     ]
+    },
+    {
+     "name": "EXECryptor",
+     "aliases": [
+      "Exe Cryptor"
+     ]
+    },
+    {
+     "name": "PELock",
+     "aliases": [
+      "PE Lock"
+     ]
+    },
+    {
+     "name": "Safengine",
+     "aliases": [
+      "Safengine Shielden"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "horsicq/Detect-It-Easy",
+     "path": "db/PE",
+     "why": "one signature file per protector"
+    },
+    {
+     "kind": "github",
+     "ref": "SabreTools/BinaryObjectScanner",
+     "path": "BinaryObjectScanner/Protection",
+     "why": "one class per detected protection"
+    }
+   ]
+  },
+  {
+   "kind": "Pay-TV conditional access and scrambling systems",
+   "why": "Wikipedia files these under broadcasting and conditional access, not under copy protection or DRM.",
+   "answers": [
+    {
+     "name": "Viaccess",
+     "aliases": [
+      "Viaccess-Orca"
+     ]
+    },
+    {
+     "name": "Conax",
+     "aliases": [
+      "Conax CAS"
+     ]
+    },
+    {
+     "name": "Cryptoworks",
+     "aliases": [
+      "CryptoWorks"
+     ]
+    },
+    {
+     "name": "Betacrypt",
+     "aliases": [
+      "BetaCrypt"
+     ]
+    },
+    {
+     "name": "PowerVu",
+     "aliases": [
+      "Power Vu"
+     ]
+    },
+    {
+     "name": "BISS",
+     "aliases": [
+      "Basic Interoperable Scrambling System"
+     ]
+    },
+    {
+     "name": "VideoCrypt",
+     "aliases": [
+      "Videocrypt"
+     ]
+    },
+    {
+     "name": "DigiCipher 2",
+     "aliases": [
+      "DigiCipher",
+      "DigiCipher II"
+     ]
+    },
+    {
+     "name": "VideoCipher",
+     "aliases": [
+      "VideoCipher II"
+     ]
+    },
+    {
+     "name": "Nagravision",
+     "aliases": [
+      "Nagra",
+      "Nagravision Syster"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Conditional-access television broadcast systems",
+     "path": "",
+     "why": "category for this kind"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Conditional_access",
+     "path": "",
+     "why": "lists digital and analogue systems"
+    }
+   ]
+  },
+  {
+   "kind": "Hardware dongles and licence tokens",
+   "why": "Dongle product lines are niche vendor hardware covered at most inside a general dongle article, so categories list few by name.",
+   "answers": [
+    {
+     "name": "HASP",
+     "aliases": [
+      "Sentinel HASP",
+      "Aladdin HASP"
+     ]
+    },
+    {
+     "name": "Hardlock",
+     "aliases": [
+      "Aladdin Hardlock",
+      "FAST Hardlock"
+     ]
+    },
+    {
+     "name": "WibuKey",
+     "aliases": [
+      "Wibu-Key",
+      "Wibu Key"
+     ]
+    },
+    {
+     "name": "CodeMeter",
+     "aliases": [
+      "Wibu CodeMeter",
+      "CmStick"
+     ]
+    },
+    {
+     "name": "iLok",
+     "aliases": [
+      "PACE iLok"
+     ]
+    },
+    {
+     "name": "eLicenser",
+     "aliases": [
+      "Steinberg Key",
+      "Syncrosoft"
+     ]
+    },
+    {
+     "name": "Guardant",
+     "aliases": [
+      "Guardant dongle"
+     ]
+    },
+    {
+     "name": "ROCKEY",
+     "aliases": [
+      "Rockey4",
+      "Feitian Rockey"
+     ]
+    },
+    {
+     "name": "KEYLOK",
+     "aliases": [
+      "KeyLok"
+     ]
+    },
+    {
+     "name": "SenseLock",
+     "aliases": [
+      "Sense Lock"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Software_protection_dongle",
+     "path": "",
+     "why": "names dongle vendors and products"
+    },
+    {
+     "kind": "github",
+     "ref": "SabreTools/BinaryObjectScanner",
+     "path": "BinaryObjectScanner/Protection",
+     "why": "includes dongle driver detections"
+    }
+   ]
+  },
+  {
+   "kind": "Minor and regional CD/DVD protections",
+   "why": "The CD/DVD category holds only schemes with their own article, missing short-lived European and Japanese disc and music CD products.",
+   "answers": [
+    {
+     "name": "CD-Cops",
+     "aliases": [
+      "CD Cops",
+      "Link Data Security CD-Cops"
+     ]
+    },
+    {
+     "name": "ProtectDISC",
+     "aliases": [
+      "Protect DISC"
+     ]
+    },
+    {
+     "name": "ProtectCD",
+     "aliases": [
+      "VOB ProtectCD",
+      "Protect CD"
+     ]
+    },
+    {
+     "name": "Alpha-ROM",
+     "aliases": [
+      "AlphaROM"
+     ]
+    },
+    {
+     "name": "Ring PROTECH",
+     "aliases": [
+      "Ring Protech",
+      "ProRing"
+     ]
+    },
+    {
+     "name": "SolidShield",
+     "aliases": [
+      "Solidshield"
+     ]
+    },
+    {
+     "name": "SmartE",
+     "aliases": [
+      "Smart E"
+     ]
+    },
+    {
+     "name": "DiscGuard",
+     "aliases": [
+      "Disc Guard"
+     ]
+    },
+    {
+     "name": "key2Audio",
+     "aliases": [
+      "key2AudioXS",
+      "Key2Audio"
+     ]
+    },
+    {
+     "name": "MediaMax CD-3",
+     "aliases": [
+      "MediaMax",
+      "SunnComm MediaMax"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "SabreTools/BinaryObjectScanner",
+     "path": "BinaryObjectScanner/Protection",
+     "why": "near-complete class list of disc protections"
+    },
+    {
+     "kind": "github",
+     "ref": "SabreTools/BinaryObjectScanner",
+     "path": "README.md",
+     "why": "tables of supported protections"
+    }
+   ]
+  },
+  {
+   "kind": "Licence managers and software activation systems",
+   "why": "Enterprise licensing products are categorised as software licensing or system administration, not as copy protection.",
+   "answers": [
+    {
+     "name": "FlexNet Publisher",
+     "aliases": [
+      "FlexNet",
+      "FLEXlm"
+     ]
+    },
+    {
+     "name": "Reprise License Manager",
+     "aliases": [
+      "RLM"
+     ]
+    },
+    {
+     "name": "Sentinel RMS",
+     "aliases": [
+      "SentinelLM",
+      "Sentinel LM"
+     ]
+    },
+    {
+     "name": "LM-X License Manager",
+     "aliases": [
+      "LM-X",
+      "LMX"
+     ]
+    },
+    {
+     "name": "IBM License Use Management",
+     "aliases": [
+      "LUM",
+      "License Use Management"
+     ]
+    },
+    {
+     "name": "Microsoft Product Activation",
+     "aliases": [
+      "Windows Product Activation",
+      "WPA"
+     ]
+    },
+    {
+     "name": "Key Management Service",
+     "aliases": [
+      "KMS",
+      "Microsoft KMS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_license_managers",
+     "path": "",
+     "why": "direct list of licence managers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/License_manager",
+     "path": "",
+     "why": "overview naming products"
+    }
+   ]
+  },
+  {
+   "kind": "Regional and operator streaming DRMs",
+   "why": "Chinese, Korean and pay-TV vendor DRMs are registered with industry bodies but lack English Wikipedia articles.",
+   "answers": [
+    {
+     "name": "ChinaDRM",
+     "aliases": [
+      "China DRM"
+     ]
+    },
+    {
+     "name": "WisePlay",
+     "aliases": [
+      "WisePlay DRM",
+      "Huawei WisePlay"
+     ]
+    },
+    {
+     "name": "Verimatrix VCAS",
+     "aliases": [
+      "VCAS",
+      "Verimatrix"
+     ]
+    },
+    {
+     "name": "Adobe Primetime DRM",
+     "aliases": [
+      "Adobe Access",
+      "Flash Access"
+     ]
+    },
+    {
+     "name": "Nagra PRM",
+     "aliases": [
+      "Nagra MediaAccess PRM",
+      "MediaAccess PRM"
+     ]
+    },
+    {
+     "name": "DivX DRM",
+     "aliases": [
+      "DivX VOD DRM"
+     ]
+    },
+    {
+     "name": "SecureMedia",
+     "aliases": [
+      "Arris SecureMedia",
+      "SecureMedia Encryptonite"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://dashif.org/identifiers/content_protection/",
+     "path": "",
+     "why": "registry of DRM system IDs by name"
+    }
+   ]
+  },
+  {
+   "kind": "Console and arcade board lockout or encryption hardware",
+   "why": "These chips and boot checks are described inside console or arcade hardware articles and emulator source, not as standalone copy-protection pages.",
+   "answers": [
+    {
+     "name": "10NES",
+     "aliases": [
+      "NES lockout chip",
+      "CIC"
+     ]
+    },
+    {
+     "name": "TMSS",
+     "aliases": [
+      "Trademark Security System",
+      "Sega TMSS"
+     ]
+    },
+    {
+     "name": "LibCrypt",
+     "aliases": [
+      "PlayStation LibCrypt",
+      "Lib Crypt"
+     ]
+    },
+    {
+     "name": "FD1094",
+     "aliases": [
+      "Hitachi FD1094",
+      "Sega FD1094"
+     ]
+    },
+    {
+     "name": "FD1089",
+     "aliases": [
+      "Hitachi FD1089",
+      "Sega FD1089"
+     ]
+    },
+    {
+     "name": "Kabuki",
+     "aliases": [
+      "Capcom Kabuki",
+      "Kabuki Z80"
+     ]
+    },
+    {
+     "name": "CPS-2 encryption",
+     "aliases": [
+      "CPS2 encryption",
+      "Capcom CPS-2 encryption"
+     ]
+    },
+    {
+     "name": "MagicGate",
+     "aliases": [
+      "Magic Gate",
+      "Sony MagicGate"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/mame",
+     "why": "drivers name arcade protection and encryption chips"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/CIC_(Nintendo)",
+     "path": "",
+     "why": "Nintendo lockout chip variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://psx-spx.consoledev.net/cdromdrive/",
+     "path": "",
+     "why": "documents PlayStation disc protections including LibCrypt"
+    }
+   ]
+  }
+ ]
+}

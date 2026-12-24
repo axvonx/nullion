@@ -17,3 +17,17 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-18
 
 - Variant Shredding (suggested: race) — Parquet layout splitting semi-structured fields into columns, not a value encoding
+
+## 2026-12-22
+
+- HOPE (suggested: heisenbug) — Key compressor for search-tree indexes; index structures are out.
+- EncodingSliceFactory (suggested: heisenbug) — Factory class for encoding slices, not an encoding.
+- NullableEncoding (suggested: race) — Null-handling wrapper, not a compression or scan encoding.
+- SharedDictionaryBuilder (suggested: race) — Builder class, not an encoding scheme.
+- SubIntSplitConfig (suggested: heisenbug) — Config struct, not an encoding.
+- SubIntSplitCostModels (suggested: heisenbug) — Cost model code class, not an encoding.
+- SubIntSplitMetrics (suggested: heisenbug) — Metrics helper class, not an encoding.
+- SubIntSplitSampler (suggested: heisenbug) — Sampler helper class, not an encoding.
+- SubIntSplitSelector (suggested: heisenbug) — Selector helper class, not an encoding.
+- TrivialEncoding (suggested: heisenbug) — Raw values with no encoding applied.
+- Parquet Variant (suggested: race) — Semi-structured data type, not a column encoding scheme.

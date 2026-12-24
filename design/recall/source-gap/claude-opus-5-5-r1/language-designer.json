@@ -1,0 +1,521 @@
+{
+ "cid": "language-designer",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Recent-language designers (post-2010 languages)",
+   "why": "The harvested categories are filled by people with established Wikipedia biographies, often academics or ACM fellows, so designers of young languages are missed, many of whom have no biography or are categorised only as entrepreneurs or programmers.",
+   "answers": [
+    {
+     "name": "Evan Czaplicki",
+     "aliases": []
+    },
+    {
+     "name": "José Valim",
+     "aliases": [
+      "Jose Valim"
+     ]
+    },
+    {
+     "name": "Jeff Bezanson",
+     "aliases": []
+    },
+    {
+     "name": "Stefan Karpinski",
+     "aliases": []
+    },
+    {
+     "name": "Viral Shah",
+     "aliases": []
+    },
+    {
+     "name": "Andrey Breslav",
+     "aliases": [
+      "Andrey Breslav (Kotlin)"
+     ]
+    },
+    {
+     "name": "Andreas Rumpf",
+     "aliases": [
+      "Araq"
+     ]
+    },
+    {
+     "name": "Louis Pilfold",
+     "aliases": []
+    },
+    {
+     "name": "Ary Borenszweig",
+     "aliases": []
+    },
+    {
+     "name": "Ginger Bill",
+     "aliases": [
+      "Bill Hall",
+      "gingerBill"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "PLDB records creators per language, including young languages"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Programming languages created in the 2010s",
+     "path": "",
+     "why": "Language pages whose infoboxes name the designer"
+    }
+   ]
+  },
+  {
+   "kind": "Esoteric language designers",
+   "why": "Esolang authors are mostly hobbyists without Wikipedia biographies or professional categories, so person-based categories never list them.",
+   "answers": [
+    {
+     "name": "Ben Olmstead",
+     "aliases": []
+    },
+    {
+     "name": "Don Woods",
+     "aliases": []
+    },
+    {
+     "name": "James M. Lyon",
+     "aliases": [
+      "James Lyon"
+     ]
+    },
+    {
+     "name": "Adam Lindsay",
+     "aliases": []
+    },
+    {
+     "name": "Edwin Brady",
+     "aliases": []
+    },
+    {
+     "name": "David Madore",
+     "aliases": []
+    },
+    {
+     "name": "Wouter van Oortmerssen",
+     "aliases": []
+    },
+    {
+     "name": "Karl Hasselström",
+     "aliases": [
+      "Karl Hasselstrom"
+     ]
+    },
+    {
+     "name": "Jon Åslund",
+     "aliases": [
+      "Jon Aslund"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://esolangs.org/wiki/Language_list",
+     "path": "",
+     "why": "Enumerates esolangs, each page naming its author"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Esoteric programming languages",
+     "path": "",
+     "why": "Language pages credit their creators"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/jargon",
+     "path": "",
+     "why": "The Jargon File credits INTERCAL's authors"
+    }
+   ]
+  },
+  {
+   "kind": "Scientific, statistical and math language designers",
+   "why": "These designers are categorised as statisticians, mathematicians or company founders rather than as programming language designers or compiler developers.",
+   "answers": [
+    {
+     "name": "Cleve Moler",
+     "aliases": []
+    },
+    {
+     "name": "Ross Ihaka",
+     "aliases": []
+    },
+    {
+     "name": "Robert Gentleman",
+     "aliases": []
+    },
+    {
+     "name": "John Chambers",
+     "aliases": [
+      "John M. Chambers"
+     ]
+    },
+    {
+     "name": "Stephen Wolfram",
+     "aliases": []
+    },
+    {
+     "name": "Anthony James Barr",
+     "aliases": [
+      "Anthony Barr"
+     ]
+    },
+    {
+     "name": "Arthur Whitney",
+     "aliases": []
+    },
+    {
+     "name": "Charles H. Moore",
+     "aliases": [
+      "Chuck Moore",
+      "Charles Moore"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Statistical programming languages",
+     "path": "",
+     "why": "Language infoboxes name the designers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Numerical programming languages",
+     "path": "",
+     "why": "Covers MATLAB, Mathematica and similar languages"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "Creator fields"
+    }
+   ]
+  },
+  {
+   "kind": "Game-engine and game scripting language designers",
+   "why": "Game developers are categorised under video game programmers or companies, which no source in the plan covers.",
+   "answers": [
+    {
+     "name": "John Carmack",
+     "aliases": []
+    },
+    {
+     "name": "Tim Sweeney",
+     "aliases": []
+    },
+    {
+     "name": "Mark Overmars",
+     "aliases": []
+    },
+    {
+     "name": "Juan Linietsky",
+     "aliases": [
+      "reduz"
+     ]
+    },
+    {
+     "name": "Alberto Demichelis",
+     "aliases": []
+    },
+    {
+     "name": "Andreas Jönsson",
+     "aliases": [
+      "Andreas Jonsson"
+     ]
+    },
+    {
+     "name": "Jonathan Blow",
+     "aliases": []
+    },
+    {
+     "name": "Thiadmer Riemersma",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game programmers",
+     "path": "",
+     "why": "Enumerates game programmers, some of them language designers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Scripting languages",
+     "path": "",
+     "why": "Covers UnrealScript, QuakeC, GDScript and Squirrel"
+    },
+    {
+     "kind": "local",
+     "ref": "src/quake",
+     "path": "",
+     "why": "QuakeC sources credit Carmack"
+    }
+   ]
+  },
+  {
+   "kind": "Educational and end-user language designers",
+   "why": "Designers of BASIC, Logo, Scratch and HyperTalk are filed as educators, mathematicians or Apple and MIT staff, not under the designer or compiler categories.",
+   "answers": [
+    {
+     "name": "John G. Kemeny",
+     "aliases": [
+      "John Kemeny"
+     ]
+    },
+    {
+     "name": "Thomas E. Kurtz",
+     "aliases": [
+      "Thomas Kurtz"
+     ]
+    },
+    {
+     "name": "Mitchel Resnick",
+     "aliases": [
+      "Mitch Resnick"
+     ]
+    },
+    {
+     "name": "Cynthia Solomon",
+     "aliases": []
+    },
+    {
+     "name": "Wally Feurzeig",
+     "aliases": []
+    },
+    {
+     "name": "Brian Harvey",
+     "aliases": []
+    },
+    {
+     "name": "Jens Mönig",
+     "aliases": [
+      "Jens Monig"
+     ]
+    },
+    {
+     "name": "Dan Winkler",
+     "aliases": []
+    },
+    {
+     "name": "Bill Atkinson",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Educational programming languages",
+     "path": "",
+     "why": "Language pages credit their designers"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "Creator fields"
+    }
+   ]
+  },
+  {
+   "kind": "Vendor and industry language designers",
+   "why": "Designers who worked at IBM, Digital Research, Ashton-Tate or Microsoft are categorised by employer or as businesspeople, not as language designers.",
+   "answers": [
+    {
+     "name": "Mike Cowlishaw",
+     "aliases": []
+    },
+    {
+     "name": "Gary Kildall",
+     "aliases": []
+    },
+    {
+     "name": "Wayne Ratliff",
+     "aliases": [
+      "C. Wayne Ratliff"
+     ]
+    },
+    {
+     "name": "Alan Cooper",
+     "aliases": []
+    },
+    {
+     "name": "Jean Ichbiah",
+     "aliases": []
+    },
+    {
+     "name": "Charles Goldfarb",
+     "aliases": []
+    },
+    {
+     "name": "Fred Brooks",
+     "aliases": [
+      "Frederick Brooks"
+     ]
+    },
+    {
+     "name": "George Radin",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "FOLDOC language entries name their designers"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "Creator fields"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:IBM employees",
+     "path": "",
+     "why": "REXX, PL/I and GML designers"
+    }
+   ]
+  },
+  {
+   "kind": "Non-Anglophone designers (Russian, Brazilian, European)",
+   "why": "The harvested categories lean toward US and Canadian figures, so designers documented mainly in other countries' categories or other-language wikis are missed.",
+   "answers": [
+    {
+     "name": "Valentin Turchin",
+     "aliases": [
+      "Valentin Fyodorovich Turchin"
+     ]
+    },
+    {
+     "name": "Andrey Ershov",
+     "aliases": [
+      "Andrei Ershov"
+     ]
+    },
+    {
+     "name": "Luiz Henrique de Figueiredo",
+     "aliases": []
+    },
+    {
+     "name": "Waldemar Celes",
+     "aliases": []
+    },
+    {
+     "name": "Alexander Medvednikov",
+     "aliases": []
+    },
+    {
+     "name": "Heinz Rutishauser",
+     "aliases": []
+    },
+    {
+     "name": "Friedrich L. Bauer",
+     "aliases": [
+      "Friedrich Bauer"
+     ]
+    },
+    {
+     "name": "Peter Naur",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Russian computer scientists",
+     "path": "",
+     "why": "Turchin and Ershov"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Swiss computer scientists",
+     "path": "",
+     "why": "Rutishauser and other ALGOL-era designers"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "Creator fields"
+    }
+   ]
+  },
+  {
+   "kind": "Shell, markup and stylesheet language designers",
+   "why": "Shell and markup authors are categorised as Unix developers or web pioneers, a category the sources reach only partly, through Bell Labs.",
+   "answers": [
+    {
+     "name": "Stephen Bourne",
+     "aliases": []
+    },
+    {
+     "name": "David Korn",
+     "aliases": []
+    },
+    {
+     "name": "Paul Falstad",
+     "aliases": []
+    },
+    {
+     "name": "Tom Duff",
+     "aliases": []
+    },
+    {
+     "name": "Håkon Wium Lie",
+     "aliases": [
+      "Hakon Wium Lie"
+     ]
+    },
+    {
+     "name": "Bert Bos",
+     "aliases": []
+    },
+    {
+     "name": "John Gruber",
+     "aliases": []
+    },
+    {
+     "name": "Brian Fox",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Unix shells",
+     "path": "",
+     "why": "Shell pages credit their authors"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/os-family-tree",
+     "path": "",
+     "why": "Unix history credits"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Markup languages",
+     "path": "",
+     "why": "Markup language infoboxes name designers"
+    }
+   ]
+  }
+ ]
+}

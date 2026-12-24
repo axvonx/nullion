@@ -1,7 +1,11 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "3D Tiles": [
+   "3d tiles",
+   25
+  ],
   "3DM": [
    "opennurbs",
    3
@@ -18,13 +22,29 @@
    "blend file",
    6
   ],
+  "BREP": [
+   "brep",
+   71
+  ],
   "C4D": [
    "cinema 4d",
    19
   ],
+  "CATPart": [
+   "catpart",
+   2
+  ],
+  "CATProduct": [
+   "catproduct",
+   1
+  ],
   "COLLADA": [
    "collada",
    3
+  ],
+  "CityGML": [
+   "citygml",
+   1
   ],
   "DirectX X": [
    "directx x",
@@ -33,6 +53,10 @@
   "FBX": [
    "filmbox",
    2
+  ],
+  "FCStd": [
+   "fcstd",
+   5
   ],
   "IFC": [
    "industry foundation classes",
@@ -46,8 +70,24 @@
    "inter-quake model",
    1
   ],
+  "LDraw": [
+   "ldraw",
+   6
+  ],
+  "M2": [
+   "m2 model",
+   5
+  ],
   "MD5": [
    "md5mesh",
+   1
+  ],
+  "MM3D": [
+   "mm3d",
+   1
+  ],
+  "Metasequoia MQO": [
+   "metasequoia",
    1
   ],
   "OBJ": [
@@ -58,13 +98,57 @@
    "object file format",
    13
   ],
+  "Open Inventor (IV)": [
+   "open inventor",
+   1
+  ],
+  "PCD": [
+   "point cloud data",
+   20
+  ],
+  "PLOT3D": [
+   "plot3d",
+   3
+  ],
   "PLY": [
    "ply file",
    4
   ],
+  "Parasolid": [
+   "parasolid",
+   50
+  ],
   "Q3D": [
    "quick3d",
    1
+  ],
+  "Qubicle QB": [
+   "qubicle",
+   1
+  ],
+  "QuickDraw 3D Metafile": [
+   "quickdraw 3d",
+   2
+  ],
+  "RBXLX": [
+   "rbxlx",
+   1
+  ],
+  "SCDOC": [
+   "scdoc",
+   4
+  ],
+  "SH3D": [
+   "sh3d",
+   4
+  ],
+  "SLDASM": [
+   "sldasm",
+   1
+  ],
+  "SLDPRT": [
+   "sldprt",
+   3
   ],
   "STEP": [
    "iso 10303",
@@ -74,13 +158,29 @@
    "stereolithography",
    7
   ],
+  "TSCN": [
+   "tscn",
+   9
+  ],
   "USD": [
    "usdz",
    18
   ],
+  "Universal 3D": [
+   "universal 3d",
+   2
+  ],
+  "VOX": [
+   "magicavoxel",
+   7
+  ],
   "VRML": [
    "vrml",
    60
+  ],
+  "eDrawings Assembly (EASM)": [
+   "easm",
+   3
   ],
   "glTF": [
    "gltf",

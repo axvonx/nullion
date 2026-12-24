@@ -232,3 +232,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/template-engine.md: 0.
 - Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 03:58 UTC (Sonnet; its 3 unsure to Opus, which answered 2; precision check 9/10; flagged (stayed in the Inbox): ECR (No source; I know of no template engine named ECR. Crystal has ECR (Embedded Crystal), but the evidence is only an unrelated disambiguation page and a model guess. Crystal's ECR is real, though, so it is a real embedded-code engine.))
+
+- Accepted into their suggested tiers as (auto), no source names them (26): Heist, Ace, Airspeed, Amber, CL-EMB, Cosmo, Enlive, ErlyDTL, HEEx, Horrorshow, Jamon, Jtwig, NHaml, NVelocity, Nustache, Qute, Rinja, Ructe, Spark View Engine, Template::Alloy, Template::Tiny, Text::MicroTemplate, Yarte, bbmustache, fasttemplate, upon.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/template-engine.md: 1.
+- Left for you in the Inbox: 3 (3 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

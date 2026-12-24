@@ -1,0 +1,606 @@
+{
+ "cid": "cache-replacement-policy",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "CPU last-level-cache research policies",
+   "why": "Caffeine's simulator covers software caches and OS and database trees never name the insertion, dead-block and reuse-prediction policies of computer-architecture papers.",
+   "answers": [
+    {
+     "name": "SHiP",
+     "aliases": [
+      "Signature-based Hit Predictor",
+      "SHiP++"
+     ]
+    },
+    {
+     "name": "Hawkeye",
+     "aliases": [
+      "Hawkeye cache replacement"
+     ]
+    },
+    {
+     "name": "Mockingjay",
+     "aliases": [
+      "Mockingjay cache replacement"
+     ]
+    },
+    {
+     "name": "Glider",
+     "aliases": [
+      "Glider cache replacement"
+     ]
+    },
+    {
+     "name": "DIP",
+     "aliases": [
+      "Dynamic Insertion Policy"
+     ]
+    },
+    {
+     "name": "BIP",
+     "aliases": [
+      "Bimodal Insertion Policy"
+     ]
+    },
+    {
+     "name": "LIP",
+     "aliases": [
+      "LRU Insertion Policy"
+     ]
+    },
+    {
+     "name": "PDP",
+     "aliases": [
+      "Protecting Distance Policy",
+      "Protecting Distance based Policy"
+     ]
+    },
+    {
+     "name": "EVA",
+     "aliases": [
+      "Economic Value Added"
+     ]
+    },
+    {
+     "name": "RLR",
+     "aliases": [
+      "Reinforcement Learned Replacement"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "gem5/gem5",
+     "path": "src/mem/cache/replacement_policies",
+     "why": "one file per hardware replacement policy"
+    },
+    {
+     "kind": "github",
+     "ref": "ChampSim/ChampSim",
+     "path": "replacement",
+     "why": "replacement modules used in architecture research"
+    },
+    {
+     "kind": "url",
+     "ref": "https://dblp.org/search/publ/api?q=cache%20replacement&h=1000&format=json",
+     "path": "",
+     "why": "paper titles on cache replacement"
+    }
+   ]
+  },
+  {
+   "kind": "Virtual-memory page-replacement algorithms from textbooks and OS research",
+   "why": "The heads and wiki category target caches, while this literature says page replacement and kernel sources name only what they ship.",
+   "answers": [
+    {
+     "name": "WSClock",
+     "aliases": [
+      "Working Set Clock"
+     ]
+    },
+    {
+     "name": "Working set",
+     "aliases": [
+      "Working set page replacement",
+      "Working set algorithm"
+     ]
+    },
+    {
+     "name": "Aging",
+     "aliases": [
+      "Aging algorithm",
+      "Page aging"
+     ]
+    },
+    {
+     "name": "NFU",
+     "aliases": [
+      "Not Frequently Used"
+     ]
+    },
+    {
+     "name": "Page Fault Frequency",
+     "aliases": [
+      "PFF"
+     ]
+    },
+    {
+     "name": "VMIN",
+     "aliases": [
+      "Variable-space MIN"
+     ]
+    },
+    {
+     "name": "EELRU",
+     "aliases": [
+      "Early Eviction LRU"
+     ]
+    },
+    {
+     "name": "SEQ",
+     "aliases": [
+      "SEQ page replacement"
+     ]
+    },
+    {
+     "name": "GCLOCK",
+     "aliases": [
+      "Generalized CLOCK"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Page_replacement_algorithm",
+     "path": "",
+     "why": "enumerates page-replacement algorithms"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Virtual memory",
+     "path": "",
+     "why": "virtual-memory articles, including paging policy"
+    },
+    {
+     "kind": "url",
+     "ref": "https://dblp.org/search/publ/api?q=page%20replacement&h=1000&format=json",
+     "path": "",
+     "why": "paper titles on page replacement"
+    }
+   ]
+  },
+  {
+   "kind": "Web-proxy cache policies of the 1990s and 2000s",
+   "why": "This era survives mainly in web-caching papers and surveys, and a modern Java simulator implements only a few size-aware descendants.",
+   "answers": [
+    {
+     "name": "SIZE",
+     "aliases": [
+      "Largest file first"
+     ]
+    },
+    {
+     "name": "LRU-MIN",
+     "aliases": [
+      "LRU Min"
+     ]
+    },
+    {
+     "name": "LRU-Threshold",
+     "aliases": [
+      "LRU Threshold"
+     ]
+    },
+    {
+     "name": "Hyper-G",
+     "aliases": [
+      "Hyper-G policy"
+     ]
+    },
+    {
+     "name": "Pitkow/Recker",
+     "aliases": [
+      "Pitkow-Recker"
+     ]
+    },
+    {
+     "name": "Lowest Latency First",
+     "aliases": [
+      "Lowest-Latency-First"
+     ]
+    },
+    {
+     "name": "LRV",
+     "aliases": [
+      "Lowest Relative Value",
+      "Least Relative Value"
+     ]
+    },
+    {
+     "name": "LNC-R-W3",
+     "aliases": [
+      "Least Normalized Cost Replacement for the Web"
+     ]
+    },
+    {
+     "name": "GreedyDual*",
+     "aliases": [
+      "GD*",
+      "GreedyDual-Star"
+     ]
+    },
+    {
+     "name": "LUV",
+     "aliases": [
+      "Least Unified Value"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://dblp.org/search/publ/api?q=web%20cache%20replacement&h=1000&format=json",
+     "path": "",
+     "why": "paper titles on web cache replacement"
+    },
+    {
+     "kind": "url",
+     "ref": "https://dblp.org/search/publ/api?q=proxy%20caching&h=1000&format=json",
+     "path": "",
+     "why": "paper titles from the proxy-caching era"
+    }
+   ]
+  },
+  {
+   "kind": "Learned CDN and object-cache policies",
+   "why": "These ship as C++ or Python research prototypes, often with ML dependencies, so they fall outside a Java simulator and production source trees.",
+   "answers": [
+    {
+     "name": "LRB",
+     "aliases": [
+      "Learning Relaxed Belady"
+     ]
+    },
+    {
+     "name": "GL-Cache",
+     "aliases": [
+      "Group-level Learning Cache",
+      "GLCache"
+     ]
+    },
+    {
+     "name": "3L-Cache",
+     "aliases": [
+      "3LCache"
+     ]
+    },
+    {
+     "name": "HALP",
+     "aliases": [
+      "Heuristic Aided Learned Preference"
+     ]
+    },
+    {
+     "name": "CACHEUS",
+     "aliases": [
+      "Cacheus"
+     ]
+    },
+    {
+     "name": "LFO",
+     "aliases": [
+      "Learning From OPT"
+     ]
+    },
+    {
+     "name": "PARROT",
+     "aliases": [
+      "Parrot cache replacement"
+     ]
+    },
+    {
+     "name": "Raven",
+     "aliases": [
+      "Raven cache"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "1a1a11a/libCacheSim",
+     "path": "libCacheSim/cache/eviction",
+     "why": "one file per eviction algorithm, including learned ones"
+    },
+    {
+     "kind": "github",
+     "ref": "sunnyszy/lrb",
+     "path": "README.md",
+     "why": "lists the policies in the LRB simulator"
+    },
+    {
+     "kind": "url",
+     "ref": "https://dblp.org/search/publ/api?q=learning%20cache%20replacement&h=1000&format=json",
+     "path": "",
+     "why": "paper titles on learned replacement"
+    }
+   ]
+  },
+  {
+   "kind": "Flash- and SSD-aware buffer replacement",
+   "why": "Policies that weigh dirty-page write cost come from embedded and storage papers, which none of the current sources index.",
+   "answers": [
+    {
+     "name": "CFLRU",
+     "aliases": [
+      "Clean-First LRU"
+     ]
+    },
+    {
+     "name": "LRU-WSR",
+     "aliases": [
+      "LRU Write Sequence Reordering"
+     ]
+    },
+    {
+     "name": "CCF-LRU",
+     "aliases": [
+      "Cold-Clean-First LRU"
+     ]
+    },
+    {
+     "name": "AD-LRU",
+     "aliases": [
+      "Adaptive Double LRU"
+     ]
+    },
+    {
+     "name": "BPLRU",
+     "aliases": [
+      "Block Padding LRU"
+     ]
+    },
+    {
+     "name": "FAB",
+     "aliases": [
+      "Flash-Aware Buffer"
+     ]
+    },
+    {
+     "name": "LB-CLOCK",
+     "aliases": [
+      "Large Block CLOCK"
+     ]
+    },
+    {
+     "name": "CFDC",
+     "aliases": [
+      "Clean-First Dirty-Clustered"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://dblp.org/search/publ/api?q=flash%20buffer%20replacement&h=1000&format=json",
+     "path": "",
+     "why": "paper titles on flash buffer replacement"
+    },
+    {
+     "kind": "url",
+     "ref": "https://dblp.org/search/publ/api?q=flash%20buffer%20management&h=1000&format=json",
+     "path": "",
+     "why": "paper titles on flash buffer management"
+    }
+   ]
+  },
+  {
+   "kind": "Database buffer-pool and storage-controller policies",
+   "why": "Of the database trees only Postgres is read, and it ships a clock sweep, so query-aware, vendor and disk-array designs never appear.",
+   "answers": [
+    {
+     "name": "DBMIN",
+     "aliases": [
+      "DBMIN algorithm"
+     ]
+    },
+    {
+     "name": "Hot set",
+     "aliases": [
+      "Hot set algorithm",
+      "Hot set model"
+     ]
+    },
+    {
+     "name": "PBM",
+     "aliases": [
+      "Predictive Buffer Management",
+      "Predictive Buffer Manager"
+     ]
+    },
+    {
+     "name": "FBR",
+     "aliases": [
+      "Frequency-Based Replacement"
+     ]
+    },
+    {
+     "name": "SARC",
+     "aliases": [
+      "Sequential Prefetching in Adaptive Replacement Cache"
+     ]
+    },
+    {
+     "name": "DULO",
+     "aliases": [
+      "Dual Locality"
+     ]
+    },
+    {
+     "name": "UBM",
+     "aliases": [
+      "Unified Buffer Management"
+     ]
+    },
+    {
+     "name": "ULC",
+     "aliases": [
+      "Unified Level-aware Caching"
+     ]
+    },
+    {
+     "name": "WOW",
+     "aliases": [
+      "Wise Ordering for Writes"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://dblp.org/search/publ/api?q=buffer%20replacement&h=1000&format=json",
+     "path": "",
+     "why": "paper titles on buffer replacement"
+    },
+    {
+     "kind": "url",
+     "ref": "https://dblp.org/search/publ/api?q=buffer%20management%20database&h=1000&format=json",
+     "path": "",
+     "why": "paper titles on database buffer management"
+    }
+   ]
+  },
+  {
+   "kind": "Policies from caching theory and information-centric networking",
+   "why": "Online-algorithm and network-of-caches papers analyse idealised policies that production code and an application-cache simulator seldom implement.",
+   "answers": [
+    {
+     "name": "CLIMB",
+     "aliases": [
+      "Transposition rule",
+      "Transpose"
+     ]
+    },
+    {
+     "name": "Marking algorithm",
+     "aliases": [
+      "Marking"
+     ]
+    },
+    {
+     "name": "Randomized marking",
+     "aliases": [
+      "RMARK",
+      "Randomized marking algorithm"
+     ]
+    },
+    {
+     "name": "Flush When Full",
+     "aliases": [
+      "FWF",
+      "Flush-When-Full"
+     ]
+    },
+    {
+     "name": "q-LRU",
+     "aliases": [
+      "qLRU"
+     ]
+    },
+    {
+     "name": "Perfect LFU",
+     "aliases": [
+      "Perfect-LFU"
+     ]
+    },
+    {
+     "name": "In-cache LFU",
+     "aliases": [
+      "In-Cache-LFU"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "icarus-sim/icarus",
+     "path": "icarus/models/cache/policies.py",
+     "why": "ICN simulator's cache policy classes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Page_replacement_algorithm",
+     "path": "",
+     "why": "covers marking and conservative algorithms"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Online algorithms",
+     "path": "",
+     "why": "paging and competitive-analysis articles"
+    }
+   ]
+  },
+  {
+   "kind": "LLM key-value cache eviction policies",
+   "why": "They date from 2023 onward and evict attention tokens on accelerators, a platform none of the sources cover.",
+   "answers": [
+    {
+     "name": "H2O",
+     "aliases": [
+      "Heavy-Hitter Oracle",
+      "Heavy Hitter Oracle"
+     ]
+    },
+    {
+     "name": "Scissorhands",
+     "aliases": [
+      "Scissorhands KV cache"
+     ]
+    },
+    {
+     "name": "TOVA",
+     "aliases": [
+      "Token Omission Via Attention"
+     ]
+    },
+    {
+     "name": "SnapKV",
+     "aliases": [
+      "Snap KV"
+     ]
+    },
+    {
+     "name": "PyramidKV",
+     "aliases": [
+      "Pyramid KV"
+     ]
+    },
+    {
+     "name": "Ada-KV",
+     "aliases": [
+      "AdaKV"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "NVIDIA/kvpress",
+     "path": "README.md",
+     "why": "lists KV cache compression and eviction methods"
+    },
+    {
+     "kind": "github",
+     "ref": "HuangOwen/Awesome-LLM-Compression",
+     "path": "README.md",
+     "why": "paper list with KV cache methods"
+    }
+   ]
+  }
+ ]
+}

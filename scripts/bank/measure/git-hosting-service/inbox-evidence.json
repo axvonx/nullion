@@ -1,4 +1,12 @@
 {
+ "0xacab": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 0xacab.org",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Alibaba Cloud Codeup": [
   {
    "source": "model memory",
@@ -7,12 +15,88 @@
    "when": "2026-12-21"
   }
  ],
+ "Amazon CodeCatalyst": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AWS CodeCatalyst, CodeCatalyst",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Azure DevOps": [
   {
    "source": "https://t4d-gmbh.github.io/git-and-its-remotes/slides/content/remote_services/list.html",
    "text": "Azure DevOps",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Backlog": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Nulab Backlog, nulab backlog",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Baseline": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_source-code-hosting_facilities",
+   "text": "Baseline",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BerliOS": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Comparison_of_source-code-hosting_facilities",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Forge_(software)",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Project hosting websites",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:BerliOS",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called BerliOS Developer, berlios",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_source-code-hosting_facilities",
+   "text": "BerliOS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Forge_(software)",
+   "text": "BerliOS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Betavine": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_source-code-hosting_facilities",
+   "text": "Betavine",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Bonobo Git Server": [
@@ -107,12 +191,66 @@
    "when": "2026-12-06"
   }
  ],
+ "GitCafe": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called gitcafe, gitcafe.com",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "GitCode": [
+  {
+   "source": "url:https://zh.wikipedia.org/wiki/Gitee",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called CSDN GitCode, gitcode",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "GitFlic": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called gitflic, gitflic.ru",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "GitGud": [
   {
    "source": "model memory",
    "under": "calibration probe (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "GitPrep": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Git Prep",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "GitTorrent": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Git Torrent",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "GitVerse": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called gitverse, gitverse.ru, sber gitverse",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Gitano": [
@@ -123,12 +261,124 @@
    "when": "2026-12-21"
   }
  ],
+ "Gitdab": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called gitdab.com",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gitopia": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called gitopia, gitopia.com",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gna!": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Comparison_of_source-code-hosting_facilities",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Forge_(software)",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Gna!",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called gna",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_source-code-hosting_facilities",
+   "text": "Gna!",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gna.org": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Forge_(software)",
+   "text": "Gna.org",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Huawei Cloud CodeArts Repo": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CodeArts Repo, Huawei CodeHub",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Huawei CodeArts Repo": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called codearts repo, codehub, huawei codehub",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Hugging Face": [
   {
    "source": "https://en.wikipedia.org/wiki/Hugging_Face",
    "text": "American machine learning company",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "IBM Bluemix DevOps Services": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called IBM DevOps Services, JazzHub",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "IBM Cloud Git Repos and Issue Tracking": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ibm git repos",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "JiHu GitLab": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called gitlab china, jihulab, 极狐",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "JihuLab": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called JiHu GitLab, jihulab.com",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Joinup": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Forge_(software)",
+   "text": "Joinup collaboration platform",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "KDE Invent": [
@@ -139,12 +389,38 @@
    "when": "2026-12-21"
   }
  ],
+ "Mango": [
+  {
+   "source": "wiki:Mango (software)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called mango git",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Mozdev.org": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_source-code-hosting_facilities",
    "text": "Mozdev.org",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_source-code-hosting_facilities",
+   "text": "Mozdev.org",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_source-code-hosting_facilities",
+   "text": "mozdev.org",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "NotABug": [
@@ -153,6 +429,22 @@
    "text": "NotABug",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "OCI DevOps": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called OCI Code Repositories, Oracle Cloud DevOps",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "OCI DevOps Code Repositories": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called oracle cloud code repositories",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "OSDN": [
@@ -179,12 +471,42 @@
    "when": "2026-12-21"
   }
  ],
+ "Oracle Visual Builder Studio": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Oracle Developer Cloud Service, VB Studio",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ourproject.org": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_source-code-hosting_facilities",
+   "text": "Ourproject.org",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Perforce Helix": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_source-code-hosting_facilities",
    "text": "Perforce Helix",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_source-code-hosting_facilities",
+   "text": "Perforce",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Perforce Software": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_source-code-hosting_facilities",
+   "text": "Perforce Software",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Perforce TeamHub": [
@@ -193,6 +515,14 @@
    "text": "Perforce TeamHub",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Planio": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Plan.io",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "RocketGit": [
@@ -209,6 +539,20 @@
    "text": "SEUL",
    "via": "authority-finds.py (git-hosting-service.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_source-code-hosting_facilities",
+   "text": "SEUL",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SEUL.org": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_source-code-hosting_facilities",
+   "text": "SEUL.org",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Salsa": [
@@ -217,6 +561,14 @@
    "text": "salsa.debian.org",
    "via": "authority-finds.py (git-hosting-service.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Savane": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Forge_(software)",
+   "text": "Savane",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Savannah": [
@@ -231,6 +583,14 @@
    "text": "git.sv.gnu.org",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SourceCraft": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called yandex sourcecraft",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "SourceForge.JP": [
@@ -265,12 +625,48 @@
    "when": "2026-12-06"
   }
  ],
+ "Tangled": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called tangled.org, tangled.sh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Forge_(software)",
+   "text": "Tangled",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Vervis": [
+  {
+   "source": "url:https://forgefed.org/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called vervis",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Visual Studio Team Services": [
   {
    "source": "https://git.wiki.kernel.org/index.php/GitHosting",
    "text": "Visual Studio Team Services",
    "via": "authority-finds.py (git-hosting-service.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "git-ssb": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called git ssb, scuttlebutt git",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "git.debian.org": [
@@ -325,6 +721,14 @@
    "text": "repositoryhosting.com",
    "via": "authority-finds.py (git-hosting-service.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "tildegit": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called tildegit.org",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

@@ -28,3 +28,21 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Mangapedia (suggested: race) — Publisher-edited Shogakukan encyclopedia, not user-edited
 - Scandalpedia (suggested: heisenbug) — Party-run political attack site, not collaboratively edited
 - ScuttlePad (suggested: heisenbug) — Children's social networking site, not a wiki
+
+## 2026-12-23
+
+- Burn 451 (suggested: heisenbug) — Read-later bookmark app, not a wiki
+- DMX - The Context Machine (suggested: heisenbug) — DeepaMehta successor, semantic-network platform, not a wiki
+- El Grapho (suggested: race) — Graph visualization library, not a wiki
+- Hode (suggested: heisenbug) — Hypergraph database, not a wiki
+- LinkedDataHub (suggested: race) — RDF linked-data application platform, not a wiki
+- Loopy (suggested: heisenbug) — Loopy is a systems-thinking simulation tool, not a wiki.
+- TopicDB (suggested: heisenbug) — Python topic-maps library, not a wiki.
+- Topincs (suggested: heisenbug) — Topic-map web database builder, categorized as a framework, not a wiki.
+- Znote (suggested: heisenbug) — Markdown code notebook app, no wiki model.
+- hecat (suggested: heisenbug) — Tool that generates awesome-lists, not a wiki.
+- samarbeid (suggested: heisenbug) — Collaborative workflow and process tool, not a wiki.
+
+## 2026-12-23, taken out of play by accepted-audit.py
+
+- VimWiki — Vim plugin; the scope excludes plugins

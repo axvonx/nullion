@@ -53,5 +53,25 @@
   "title": "DivX",
   "verdict": "own",
   "about": "DivX brand video codec and its software"
+ },
+ "MPEG-4": {
+  "title": "MPEG-4",
+  "verdict": "own",
+  "about": "MPEG-4 standard family including video codecs"
+ },
+ "AV2": {
+  "title": "AV2",
+  "verdict": "own",
+  "about": "AV2 video codec by Alliance for Open Media"
+ },
+ "Snow": {
+  "title": "FFmpeg",
+  "verdict": "parent",
+  "about": "FFmpeg multimedia framework, which includes the Snow codec"
+ },
+ "Tarkin": {
+  "title": "Ogg",
+  "verdict": "parent",
+  "about": "Ogg container format from Xiph.org, Tarkin's project family"
  }
 }

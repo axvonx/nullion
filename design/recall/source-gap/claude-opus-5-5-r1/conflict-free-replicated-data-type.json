@@ -1,0 +1,371 @@
+{
+ "cid": "conflict-free-replicated-data-type",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Set, counter and register variants from the formal literature",
+   "why": "Wiki data-type categories and Redis source name only the few textbook types and never Shapiro-catalogue or later paper variants.",
+   "answers": [
+    {
+     "name": "Add-wins set",
+     "aliases": [
+      "AW-Set",
+      "AWSet",
+      "add-wins OR-Set"
+     ]
+    },
+    {
+     "name": "Remove-wins set",
+     "aliases": [
+      "RW-Set",
+      "RWSet"
+     ]
+    },
+    {
+     "name": "ORSWOT",
+     "aliases": [
+      "OR-Set without tombstones",
+      "Observed-Remove Set Without Tombstones"
+     ]
+    },
+    {
+     "name": "Optimized OR-Set",
+     "aliases": [
+      "Optimised OR-Set"
+     ]
+    },
+    {
+     "name": "U-Set",
+     "aliases": [
+      "Unique set"
+     ]
+    },
+    {
+     "name": "PN-Set",
+     "aliases": [
+      "Positive-Negative Set"
+     ]
+    },
+    {
+     "name": "C-Set",
+     "aliases": [
+      "Counter set"
+     ]
+    },
+    {
+     "name": "Handoff counter",
+     "aliases": [
+      "Handoff counters"
+     ]
+    },
+    {
+     "name": "Max-register",
+     "aliases": [
+      "MaxRegister",
+      "max register"
+     ]
+    },
+    {
+     "name": "Non-negative counter",
+     "aliases": [
+      "nonnegative counter"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://inria.hal.science/inria-00555588/document",
+     "path": "",
+     "why": "Shapiro et al. comprehensive study catalogue of counters, sets, registers and graphs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://crdt.tech/papers.html",
+     "path": "",
+     "why": "curated CRDT paper list naming the variants"
+    }
+   ]
+  },
+  {
+   "kind": "Sequence and text CRDTs from recent and follow-up papers",
+   "why": "Text sequence algorithms are published as research papers after the data-type categories were written, and Redis has none.",
+   "answers": [
+    {
+     "name": "Fugue",
+     "aliases": [
+      "Fugue CRDT"
+     ]
+    },
+    {
+     "name": "FugueMax",
+     "aliases": [
+      "Fugue Max"
+     ]
+    },
+    {
+     "name": "LogootSplit",
+     "aliases": [
+      "Logoot-Split"
+     ]
+    },
+    {
+     "name": "Logoot-Undo",
+     "aliases": [
+      "LogootUndo"
+     ]
+    },
+    {
+     "name": "RGASplit",
+     "aliases": [
+      "RGA-Split",
+      "string-wise RGA"
+     ]
+    },
+    {
+     "name": "WOOTO",
+     "aliases": [
+      "WOOT-O"
+     ]
+    },
+    {
+     "name": "WOOTH",
+     "aliases": [
+      "WOOT-H"
+     ]
+    },
+    {
+     "name": "Sync9",
+     "aliases": [
+      "Sync 9"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/2305.00583",
+     "path": "",
+     "why": "Fugue paper surveys and compares sequence CRDTs"
+    },
+    {
+     "kind": "github",
+     "ref": "alangibson/awesome-crdt",
+     "path": "README.md",
+     "why": "lists sequence CRDT papers and implementations"
+    },
+    {
+     "kind": "url",
+     "ref": "https://crdt.tech/papers.html",
+     "path": "",
+     "why": "paper list by topic"
+    }
+   ]
+  },
+  {
+   "kind": "Map, flag and composite types named in database CRDT libraries",
+   "why": "The harvest reads only the Redis tree, not the Riak, Akka or AntidoteDB codebases and docs where these types are named.",
+   "answers": [
+    {
+     "name": "Enable-wins flag",
+     "aliases": [
+      "EW-Flag",
+      "flag_ew",
+      "enable-wins flag"
+     ]
+    },
+    {
+     "name": "Disable-wins flag",
+     "aliases": [
+      "DW-Flag",
+      "flag_dw"
+     ]
+    },
+    {
+     "name": "OR-Map",
+     "aliases": [
+      "ORMap",
+      "observed-remove map"
+     ]
+    },
+    {
+     "name": "ORMultiMap",
+     "aliases": [
+      "OR-MultiMap"
+     ]
+    },
+    {
+     "name": "LWW-Map",
+     "aliases": [
+      "LWWMap"
+     ]
+    },
+    {
+     "name": "PNCounterMap",
+     "aliases": [
+      "PN-Counter map"
+     ]
+    },
+    {
+     "name": "Grow-only map",
+     "aliases": [
+      "G-Map",
+      "map_go"
+     ]
+    },
+    {
+     "name": "Recursive-resets map",
+     "aliases": [
+      "map_rr",
+      "remove-resets map"
+     ]
+    },
+    {
+     "name": "Fat counter",
+     "aliases": [
+      "counter_fat",
+      "resettable counter"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "AntidoteDB/antidote_crdt",
+     "path": "src",
+     "why": "one module per named CRDT type"
+    },
+    {
+     "kind": "github",
+     "ref": "basho/riak_dt",
+     "path": "src",
+     "why": "Riak DT type modules (orswot, od_flag, map)"
+    },
+    {
+     "kind": "url",
+     "ref": "https://doc.akka.io/docs/akka/current/typed/distributed-data.html",
+     "path": "",
+     "why": "Akka Distributed Data type list"
+    }
+   ]
+  },
+  {
+   "kind": "Graph and order CRDTs",
+   "why": "Graph types appear only in the CRDT specification papers and match none of the harvest heads (counter, register, set, sequence).",
+   "answers": [
+    {
+     "name": "2P2P-Graph",
+     "aliases": [
+      "2P2P Graph"
+     ]
+    },
+    {
+     "name": "Add-only monotonic DAG",
+     "aliases": [
+      "monotonic DAG"
+     ]
+    },
+    {
+     "name": "Add-remove partial order",
+     "aliases": [
+      "Add-Remove Partial Order"
+     ]
+    },
+    {
+     "name": "Replicated tree with move",
+     "aliases": [
+      "Kleppmann tree",
+      "move-op tree CRDT"
+     ]
+    },
+    {
+     "name": "G-Graph",
+     "aliases": [
+      "grow-only graph"
+     ]
+    },
+    {
+     "name": "Replicated Growable Array tree",
+     "aliases": [
+      "timestamped insertion tree"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://inria.hal.science/inria-00555588/document",
+     "path": "",
+     "why": "specifies the graph and partial-order CRDTs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Conflict-free_replicated_data_type",
+     "path": "",
+     "why": "overview listing known CRDTs"
+    }
+   ]
+  },
+  {
+   "kind": "CRDT families by construction",
+   "why": "Family names such as delta or pure op-based are research taxonomy, and no data-type category or code tree enumerates them.",
+   "answers": [
+    {
+     "name": "CvRDT",
+     "aliases": [
+      "state-based CRDT",
+      "convergent replicated data type"
+     ]
+    },
+    {
+     "name": "CmRDT",
+     "aliases": [
+      "op-based CRDT",
+      "operation-based CRDT",
+      "commutative replicated data type"
+     ]
+    },
+    {
+     "name": "Delta-state CRDT",
+     "aliases": [
+      "δ-CRDT",
+      "delta CRDT"
+     ]
+    },
+    {
+     "name": "Pure op-based CRDT",
+     "aliases": [
+      "pure operation-based CRDT"
+     ]
+    },
+    {
+     "name": "Computational CRDT",
+     "aliases": [
+      "computational CRDTs"
+     ]
+    },
+    {
+     "name": "Non-uniform replicated data type",
+     "aliases": [
+      "non-uniform CRDT"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://crdt.tech/papers.html",
+     "path": "",
+     "why": "paper list covering each family"
+    },
+    {
+     "kind": "github",
+     "ref": "alangibson/awesome-crdt",
+     "path": "README.md",
+     "why": "lists family papers"
+    }
+   ]
+  }
+ ]
+}

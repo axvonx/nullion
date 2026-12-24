@@ -8,5 +8,50 @@
   "title": "bencode",
   "verdict": "own",
   "about": "BitTorrent's bencode serialization format"
+ },
+ "UN/EDIFACT": {
+  "title": "edifact",
+  "verdict": "own",
+  "about": "EDI standard UN/EDIFACT for business documents"
+ },
+ "MFER": {
+  "title": "mfer",
+  "verdict": "namesake",
+  "about": "unclear; likely the word 'mfer' slang"
+ },
+ "HAR": {
+  "title": "http archive",
+  "verdict": "parent",
+  "about": "HTTP Archive, the web performance dataset/project"
+ },
+ "Hierarchical Data Format": {
+  "title": "hdf5",
+  "verdict": "own",
+  "about": "HDF5 file format (version of HDF)"
+ },
+ "Safetensors": {
+  "title": "safetensors",
+  "verdict": "own",
+  "about": "Hugging Face safetensors tensor file format"
+ },
+ "DOT": {
+  "title": "graphviz dot",
+  "verdict": "own",
+  "about": "Graphviz DOT graph description language"
+ },
+ "JSON Feed": {
+  "title": "json feed",
+  "verdict": "own",
+  "about": "JSON Feed syndication format, alternative to RSS"
+ },
+ "JWK Set": {
+  "title": "jwks",
+  "verdict": "own",
+  "about": "JSON Web Key Set endpoints for JWT verification"
+ },
+ "GGUF": {
+  "title": "gguf",
+  "verdict": "own",
+  "about": "GGUF model file format for llama.cpp"
  }
 }

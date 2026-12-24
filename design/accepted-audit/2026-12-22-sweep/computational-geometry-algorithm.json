@@ -1,0 +1,31 @@
+{
+ "since": "dfcdb507",
+ "new": 67,
+ "flags": [
+  {
+   "name": "Chazelle's linear-time polygon triangulation",
+   "v": "same",
+   "why": "Same linear-time polygon triangulation by Chazelle, longer name",
+   "of": "Chazelle's triangulation"
+  },
+  {
+   "name": "Clarkson–Shor segment intersection",
+   "v": "same",
+   "why": "Clarkson–Shor algorithm is their randomized segment intersection",
+   "of": "Clarkson–Shor algorithm"
+  },
+  {
+   "name": "Martínez–Rueda clipping",
+   "v": "same",
+   "why": "Same polygon clipping algorithm, accented spelling plus suffix",
+   "of": "Martinez–Rueda"
+  },
+  {
+   "name": "Zhao–Saalfeld simplification",
+   "v": "same",
+   "why": "Same line simplification algorithm with suffix added",
+   "of": "Zhao–Saalfeld"
+  }
+ ],
+ "applied": true
+}

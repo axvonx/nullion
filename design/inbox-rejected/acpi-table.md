@@ -16,3 +16,33 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-18
 
 - AmHealthy (suggested: heisenbug) — AmHealthy is not a table; likely a field or flag name in the spec.
+
+## 2026-12-23
+
+- MTMR (suggested: heisenbug) — MTMR is a Simple Firmware Interface table, not an ACPI table.
+- VRTC (suggested: heisenbug) — Intel MID vRTC belongs to the SFI platform, not an ACPI table.
+- S3 Performance Table | 5.2.24.10. S3 Performance Table (suggested: heisenbug) — A sub-record of FPDT, not a table with its own signature.
+- 5.2.24.11. Microcontroller Boot Performance Table (suggested: heisenbug) — FPDT sub-record heading with a section number.
+- 5.2.24.8. Host Firmware Boot Performance Table (suggested: heisenbug) — FPDT sub-record heading with a section number.
+- Clock Domain (suggested: heisenbug) — Clock Domain is a concept, not a table.
+- Common Memory Device (suggested: heisenbug) — Common Memory Device is a structure, not a table.
+- Common Memory Device Header (suggested: heisenbug) — A structure header, not a table.
+- MBPT Pointer (suggested: heisenbug) — A pointer record inside FPDT, not a table with its own signature.
+- _MAF (suggested: heisenbug) — AML object name (leading underscore), not a table.
+- _MBM (suggested: heisenbug) — AML object name, not a table.
+- _MEM (suggested: heisenbug) — AML object name, not a table.
+- _MIF (suggested: heisenbug) — AML object name, not a table.
+- _MOD (suggested: heisenbug) — AML object name, not a table.
+- _MSG (suggested: heisenbug) — AML object name, not a table.
+- _MSM (suggested: heisenbug) — AML object name, not a table.
+- _MTL (suggested: heisenbug) — AML object name, not a table.
+- _MTP (suggested: heisenbug) — AML object name, not a table.
+- _NTT (suggested: heisenbug) — AML object name, not a table.
+- _PAR (suggested: heisenbug) — AML object name, not a table.
+- _PSE (suggested: heisenbug) — AML object name, not a table.
+- _PTP (suggested: heisenbug) — AML object name, not a table.
+- _PUR (suggested: heisenbug) — AML object name, not a table.
+- _RBO (suggested: heisenbug) — AML object name, not a table.
+- _RBW (suggested: heisenbug) — AML object name, not a table.
+- _RDI (suggested: heisenbug) — AML object name, not a table.
+- _RNG (suggested: heisenbug) — AML object name, not a table.

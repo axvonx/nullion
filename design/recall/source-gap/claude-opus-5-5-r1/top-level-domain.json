@@ -1,0 +1,574 @@
+{
+ "cid": "top-level-domain",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Brand (.brand) gTLDs from the 2012 round",
+   "why": "Wikipedia categories list TLDs that have their own article, and most of the hundreds of corporate-owned gTLDs have none.",
+   "answers": [
+    {
+     "name": "bmw",
+     "aliases": [
+      ".bmw"
+     ]
+    },
+    {
+     "name": "canon",
+     "aliases": [
+      ".canon"
+     ]
+    },
+    {
+     "name": "hsbc",
+     "aliases": [
+      ".hsbc"
+     ]
+    },
+    {
+     "name": "barclays",
+     "aliases": [
+      ".barclays"
+     ]
+    },
+    {
+     "name": "audi",
+     "aliases": [
+      ".audi"
+     ]
+    },
+    {
+     "name": "microsoft",
+     "aliases": [
+      ".microsoft"
+     ]
+    },
+    {
+     "name": "sony",
+     "aliases": [
+      ".sony"
+     ]
+    },
+    {
+     "name": "ibm",
+     "aliases": [
+      ".ibm"
+     ]
+    },
+    {
+     "name": "toyota",
+     "aliases": [
+      ".toyota"
+     ]
+    },
+    {
+     "name": "youtube",
+     "aliases": [
+      ".youtube"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://data.iana.org/TLD/tlds-alpha-by-domain.txt",
+     "path": "",
+     "why": "authoritative list of every delegated TLD"
+    },
+    {
+     "kind": "github",
+     "ref": "publicsuffix/list",
+     "path": "public_suffix_list.dat",
+     "why": "ICANN section lists each gTLD with its registry"
+    },
+    {
+     "kind": "url",
+     "ref": "https://newgtlds.icann.org/en/program-status/delegated-strings",
+     "path": "",
+     "why": "ICANN's list of delegated new gTLD strings"
+    }
+   ]
+  },
+  {
+   "kind": "Dictionary-word new gTLDs without articles",
+   "why": "Hundreds of low-profile generic-word gTLDs from 2012 to 2016 never got Wikipedia pages, so the categories skip them.",
+   "answers": [
+    {
+     "name": "plumbing",
+     "aliases": [
+      ".plumbing"
+     ]
+    },
+    {
+     "name": "guru",
+     "aliases": [
+      ".guru"
+     ]
+    },
+    {
+     "name": "bike",
+     "aliases": [
+      ".bike"
+     ]
+    },
+    {
+     "name": "clothing",
+     "aliases": [
+      ".clothing"
+     ]
+    },
+    {
+     "name": "lighting",
+     "aliases": [
+      ".lighting"
+     ]
+    },
+    {
+     "name": "ventures",
+     "aliases": [
+      ".ventures"
+     ]
+    },
+    {
+     "name": "singles",
+     "aliases": [
+      ".singles"
+     ]
+    },
+    {
+     "name": "kitchen",
+     "aliases": [
+      ".kitchen"
+     ]
+    },
+    {
+     "name": "pizza",
+     "aliases": [
+      ".pizza"
+     ]
+    },
+    {
+     "name": "wtf",
+     "aliases": [
+      ".wtf"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://data.iana.org/TLD/tlds-alpha-by-domain.txt",
+     "path": "",
+     "why": "full current root-zone list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.iana.org/domains/root/db",
+     "path": "",
+     "why": "root-zone database with type per TLD"
+    }
+   ]
+  },
+  {
+   "kind": "IDN generic TLDs (non-Latin gTLDs)",
+   "why": "The IDN categories in the plan cover only country-code IDNs, not internationalised generic TLDs.",
+   "answers": [
+    {
+     "name": "在线",
+     "aliases": [
+      "xn--3ds443g"
+     ]
+    },
+    {
+     "name": "中文网",
+     "aliases": [
+      "xn--fiq228c5hs"
+     ]
+    },
+    {
+     "name": "онлайн",
+     "aliases": [
+      "xn--80asehdb"
+     ]
+    },
+    {
+     "name": "сайт",
+     "aliases": [
+      "xn--80aswg"
+     ]
+    },
+    {
+     "name": "みんな",
+     "aliases": [
+      "xn--q9jyb4c"
+     ]
+    },
+    {
+     "name": "游戏",
+     "aliases": [
+      "xn--unup4y"
+     ]
+    },
+    {
+     "name": "公司",
+     "aliases": [
+      "xn--55qx5d"
+     ]
+    },
+    {
+     "name": "网络",
+     "aliases": [
+      "xn--io0a7i"
+     ]
+    },
+    {
+     "name": "닷컴",
+     "aliases": [
+      "xn--mk1bu44c"
+     ]
+    },
+    {
+     "name": "шبكة",
+     "aliases": [
+      "شبكة",
+      "xn--ngbc5azd"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://data.iana.org/TLD/tlds-alpha-by-domain.txt",
+     "path": "",
+     "why": "lists every xn-- TLD"
+    },
+    {
+     "kind": "github",
+     "ref": "publicsuffix/list",
+     "path": "public_suffix_list.dat",
+     "why": "gives Unicode and punycode forms with comments"
+    }
+   ]
+  },
+  {
+   "kind": "Geographic city and region gTLDs",
+   "why": "Only a few city TLDs have articles, so smaller regional and city gTLDs are missing from the categories.",
+   "answers": [
+    {
+     "name": "ruhr",
+     "aliases": [
+      ".ruhr"
+     ]
+    },
+    {
+     "name": "nrw",
+     "aliases": [
+      ".nrw"
+     ]
+    },
+    {
+     "name": "saarland",
+     "aliases": [
+      ".saarland"
+     ]
+    },
+    {
+     "name": "okinawa",
+     "aliases": [
+      ".okinawa"
+     ]
+    },
+    {
+     "name": "ryukyu",
+     "aliases": [
+      ".ryukyu"
+     ]
+    },
+    {
+     "name": "yokohama",
+     "aliases": [
+      ".yokohama"
+     ]
+    },
+    {
+     "name": "nagoya",
+     "aliases": [
+      ".nagoya"
+     ]
+    },
+    {
+     "name": "osaka",
+     "aliases": [
+      ".osaka"
+     ]
+    },
+    {
+     "name": "gent",
+     "aliases": [
+      ".gent"
+     ]
+    },
+    {
+     "name": "brussels",
+     "aliases": [
+      ".brussels"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.iana.org/domains/root/db",
+     "path": "",
+     "why": "every delegated TLD with its sponsor"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Geographic top-level domains",
+     "path": "",
+     "why": "category for geoTLDs if present"
+    }
+   ]
+  },
+  {
+   "kind": "Terminated brand gTLDs removed from the root",
+   "why": "Brand TLDs that their owners gave up were deleted from the root and never had articles, so neither the current lists nor the categories show them.",
+   "answers": [
+    {
+     "name": "xperia",
+     "aliases": [
+      ".xperia"
+     ]
+    },
+    {
+     "name": "doosan",
+     "aliases": [
+      ".doosan"
+     ]
+    },
+    {
+     "name": "iinet",
+     "aliases": [
+      ".iinet"
+     ]
+    },
+    {
+     "name": "chloe",
+     "aliases": [
+      ".chloe"
+     ]
+    },
+    {
+     "name": "spiegel",
+     "aliases": [
+      ".spiegel"
+     ]
+    },
+    {
+     "name": "goodhands",
+     "aliases": [
+      ".goodhands"
+     ]
+    },
+    {
+     "name": "mcdonalds",
+     "aliases": [
+      ".mcdonalds"
+     ]
+    },
+    {
+     "name": "mcd",
+     "aliases": [
+      ".mcd"
+     ]
+    },
+    {
+     "name": "flsmidth",
+     "aliases": [
+      ".flsmidth"
+     ]
+    },
+    {
+     "name": "pamperedchef",
+     "aliases": [
+      ".pamperedchef"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.icann.org/resources/pages/gtld-registry-agreement-termination-2015-10-09-en",
+     "path": "",
+     "why": "ICANN notices of registry agreement terminations"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.iana.org/domains/root/db",
+     "path": "",
+     "why": "retired TLDs are kept with the status 'Not assigned'"
+    }
+   ]
+  },
+  {
+   "kind": "Non-Cyrillic IDN ccTLDs",
+   "why": "The plan has a Cyrillic-specific IDN category, while the parent category likely lacks Indic, Arabic, Thai and CJK ccTLDs that have no articles.",
+   "answers": [
+    {
+     "name": "भारत",
+     "aliases": [
+      "xn--h2brj9c"
+     ]
+    },
+    {
+     "name": "中國",
+     "aliases": [
+      "xn--fiqz9s"
+     ]
+    },
+    {
+     "name": "台灣",
+     "aliases": [
+      "xn--kprw13d"
+     ]
+    },
+    {
+     "name": "香港",
+     "aliases": [
+      "xn--j6w193g"
+     ]
+    },
+    {
+     "name": "مصر",
+     "aliases": [
+      "xn--wgbh1c"
+     ]
+    },
+    {
+     "name": "السعودية",
+     "aliases": [
+      "xn--mgberp4a5d4ar"
+     ]
+    },
+    {
+     "name": "ไทย",
+     "aliases": [
+      "xn--o3cw4h"
+     ]
+    },
+    {
+     "name": "한국",
+     "aliases": [
+      "xn--3e0b707e"
+     ]
+    },
+    {
+     "name": "ελ",
+     "aliases": [
+      "xn--qxam"
+     ]
+    },
+    {
+     "name": "қаз",
+     "aliases": [
+      "xn--80ao21a"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.iana.org/domains/root/db",
+     "path": "",
+     "why": "type 'country-code' rows with IDN names"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Internationalized_country_code_top-level_domain",
+     "path": "",
+     "why": "table of all delegated IDN ccTLDs"
+    }
+   ]
+  },
+  {
+   "kind": "IDN test TLDs (2007 to 2013)",
+   "why": "These eleven evaluation TLDs were briefly in the root and then removed; they appear in no TLD category.",
+   "answers": [
+    {
+     "name": "测试",
+     "aliases": [
+      "xn--0zwm56d"
+     ]
+    },
+    {
+     "name": "測試",
+     "aliases": [
+      "xn--g6w251d"
+     ]
+    },
+    {
+     "name": "испытание",
+     "aliases": [
+      "xn--80akhbyknj4f"
+     ]
+    },
+    {
+     "name": "परीक्षा",
+     "aliases": [
+      "xn--11b5bs3a9aj6g"
+     ]
+    },
+    {
+     "name": "δοκιμή",
+     "aliases": [
+      "xn--jxalpdlp"
+     ]
+    },
+    {
+     "name": "테스트",
+     "aliases": [
+      "xn--9t4b11yi5a"
+     ]
+    },
+    {
+     "name": "טעסט",
+     "aliases": [
+      "xn--deba0ad"
+     ]
+    },
+    {
+     "name": "テスト",
+     "aliases": [
+      "xn--zckzah"
+     ]
+    },
+    {
+     "name": "إختبار",
+     "aliases": [
+      "xn--kgbechtv"
+     ]
+    },
+    {
+     "name": "آزمایشی",
+     "aliases": [
+      "xn--hgbk6aj7f53bba"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+     "path": "",
+     "why": "has a section on test TLDs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.iana.org/domains/root/db",
+     "path": "",
+     "why": "keeps the retired test TLD entries"
+    }
+   ]
+  }
+ ]
+}

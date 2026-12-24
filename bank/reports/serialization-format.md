@@ -123,3 +123,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/serialization-format.md: 5.
 - Left for you in the Inbox: 49 (6 unsure, 0 proposed aliases, 43 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 00:47 UTC (Sonnet; its 10 unsure to Opus, which answered 10; precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.))
+
+- Accepted into their suggested tiers as (auto), no source names them (33): Apache Fory, BCS, Bebop, Binary property list, Bincode, Borsh, CSON, D-Bus wire format, Erlang External Term Format, Ethereum ABI encoding, FAST, FIX tag-value encoding, Feather, FlatGeobuf, GVariant, Geobuf, ISO 8583, Kiwi, NBT, OpenStep property list, Postcard, Recursive Length Prefix, SCALE, SDLang, SNBT, SWIFT MT, Safetensors, Simple Serialize, TOON, TRADACOMS, TopoJSON, Valve KeyValues, Well-known binary.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/serialization-format.md: 5.
+- Left for you in the Inbox: 53 (10 unsure, 0 proposed aliases, 43 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

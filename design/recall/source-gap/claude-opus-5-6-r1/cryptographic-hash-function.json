@@ -1,0 +1,571 @@
+{
+ "cid": "cryptographic-hash-function",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "SHA-3 competition entries that lost early",
+   "why": "The Wikipedia comparison and category cover mainly finalists and designs with their own article, while most of the 2008 submissions have none.",
+   "answers": [
+    {
+     "name": "ARIRANG",
+     "aliases": [
+      "ARIRANG-256"
+     ]
+    },
+    {
+     "name": "AURORA",
+     "aliases": [
+      "AURORA-256"
+     ]
+    },
+    {
+     "name": "CHI",
+     "aliases": [
+      "CHI hash"
+     ]
+    },
+    {
+     "name": "CRUNCH",
+     "aliases": [
+      "CRUNCH hash"
+     ]
+    },
+    {
+     "name": "Cheetah",
+     "aliases": [
+      "Cheetah hash"
+     ]
+    },
+    {
+     "name": "Dynamic SHA",
+     "aliases": [
+      "DynamicSHA"
+     ]
+    },
+    {
+     "name": "ESSENCE",
+     "aliases": [
+      "ESSENCE hash"
+     ]
+    },
+    {
+     "name": "LANE",
+     "aliases": [
+      "LANE hash"
+     ]
+    },
+    {
+     "name": "SANDstorm",
+     "aliases": [
+      "SANDstorm hash"
+     ]
+    },
+    {
+     "name": "Twister",
+     "aliases": [
+      "Twister hash"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ehash.iaik.tugraz.at/wiki/The_SHA-3_Zoo",
+     "path": "",
+     "why": "lists the submissions with status"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/NIST_hash_function_competition",
+     "path": "",
+     "why": "lists entrants by round reached"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:NIST hash function competition",
+     "path": "",
+     "why": "entrants with articles"
+    }
+   ]
+  },
+  {
+   "kind": "Arithmetization-oriented (zero-knowledge-friendly) hashes",
+   "why": "These recent prime-field designs live in proof-system papers and libraries, not in OS crypto code or general Wikipedia hash lists.",
+   "answers": [
+    {
+     "name": "Poseidon",
+     "aliases": [
+      "Poseidon hash"
+     ]
+    },
+    {
+     "name": "Poseidon2",
+     "aliases": [
+      "Poseidon 2"
+     ]
+    },
+    {
+     "name": "Rescue",
+     "aliases": [
+      "Rescue hash"
+     ]
+    },
+    {
+     "name": "Rescue-Prime",
+     "aliases": [
+      "Rescue Prime",
+      "RPO"
+     ]
+    },
+    {
+     "name": "MiMC",
+     "aliases": [
+      "MiMCHash",
+      "MiMC hash"
+     ]
+    },
+    {
+     "name": "Griffin",
+     "aliases": [
+      "Griffin hash"
+     ]
+    },
+    {
+     "name": "Anemoi",
+     "aliases": [
+      "Anemoi hash"
+     ]
+    },
+    {
+     "name": "Reinforced Concrete",
+     "aliases": [
+      "Reinforced Concrete hash"
+     ]
+    },
+    {
+     "name": "Monolith",
+     "aliases": [
+      "Monolith hash"
+     ]
+    },
+    {
+     "name": "Tip5",
+     "aliases": [
+      "Tip5 hash"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "HorizenLabs/poseidon2",
+     "path": "plain_implementations/src",
+     "why": "one module per compared ZK hash"
+    },
+    {
+     "kind": "github",
+     "ref": "Plonky3/Plonky3",
+     "path": "",
+     "why": "a crate per supported hash"
+    }
+   ]
+  },
+  {
+   "kind": "Lightweight hashes for constrained devices",
+   "why": "The sources favour general-purpose software hashes, while these come from RFID and IoT papers and NIST's lightweight cryptography project.",
+   "answers": [
+    {
+     "name": "PHOTON",
+     "aliases": [
+      "PHOTON hash"
+     ]
+    },
+    {
+     "name": "SPONGENT",
+     "aliases": [
+      "SPONGENT hash"
+     ]
+    },
+    {
+     "name": "QUARK",
+     "aliases": [
+      "U-Quark",
+      "D-Quark",
+      "S-Quark"
+     ]
+    },
+    {
+     "name": "GLUON",
+     "aliases": [
+      "GLUON hash"
+     ]
+    },
+    {
+     "name": "Lesamnta-LW",
+     "aliases": [
+      "Lesamnta LW"
+     ]
+    },
+    {
+     "name": "Ascon-Hash256",
+     "aliases": [
+      "Ascon-Hash",
+      "Ascon hash"
+     ]
+    },
+    {
+     "name": "Ascon-XOF128",
+     "aliases": [
+      "Ascon-XOF"
+     ]
+    },
+    {
+     "name": "Esch256",
+     "aliases": [
+      "Esch",
+      "Sparkle hash"
+     ]
+    },
+    {
+     "name": "Gimli-Hash",
+     "aliases": [
+      "Gimli hash"
+     ]
+    },
+    {
+     "name": "KNOT-Hash",
+     "aliases": [
+      "KNOT hash"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.cryptolux.org/index.php/Lightweight_Hash_Functions",
+     "path": "",
+     "why": "survey table of lightweight hashes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://csrc.nist.gov/projects/lightweight-cryptography/round-2-candidates",
+     "path": "",
+     "why": "NIST candidates, several with hashes"
+    }
+   ]
+  },
+  {
+   "kind": "Pre-SHA-3 academic designs, 1989 to 2007",
+   "why": "Mostly broken paper-only proposals that were never deployed, so kernel and OpenSSL code omit them and few have Wikipedia articles.",
+   "answers": [
+    {
+     "name": "FFT-Hash",
+     "aliases": [
+      "FFT-Hash I",
+      "FFT-Hash II"
+     ]
+    },
+    {
+     "name": "Cellhash",
+     "aliases": [
+      "Cell hash"
+     ]
+    },
+    {
+     "name": "Subhash",
+     "aliases": [
+      "Sub hash"
+     ]
+    },
+    {
+     "name": "SMASH",
+     "aliases": [
+      "SMASH-256"
+     ]
+    },
+    {
+     "name": "FORK-256",
+     "aliases": [
+      "FORK256"
+     ]
+    },
+    {
+     "name": "DHA-256",
+     "aliases": [
+      "DHA256"
+     ]
+    },
+    {
+     "name": "Grindahl",
+     "aliases": [
+      "Grindahl-256",
+      "Grindahl-512"
+     ]
+    },
+    {
+     "name": "LAKE",
+     "aliases": [
+      "LAKE-256"
+     ]
+    },
+    {
+     "name": "HAS-V",
+     "aliases": [
+      "HASV"
+     ]
+    },
+    {
+     "name": "StepRightUp",
+     "aliases": [
+      "Step Right Up"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ehash.iaik.tugraz.at/wiki/The_Hash_Function_Zoo",
+     "path": "",
+     "why": "catalogue of older hash designs"
+    }
+   ]
+  },
+  {
+   "kind": "Provably secure hashes built on hard maths problems",
+   "why": "They are theory papers based on lattices, codes, graphs or discrete logs, too slow for the libraries and tables harvested.",
+   "answers": [
+    {
+     "name": "Very smooth hash",
+     "aliases": [
+      "VSH"
+     ]
+    },
+    {
+     "name": "Fast syndrome-based hash",
+     "aliases": [
+      "FSB"
+     ]
+    },
+    {
+     "name": "Elliptic curve only hash",
+     "aliases": [
+      "ECOH"
+     ]
+    },
+    {
+     "name": "SWIFFTX",
+     "aliases": [
+      "SWIFFT-X"
+     ]
+    },
+    {
+     "name": "LASH",
+     "aliases": [
+      "LASH-160",
+      "LASH-256"
+     ]
+    },
+    {
+     "name": "Zémor–Tillich hash",
+     "aliases": [
+      "Tillich-Zemor",
+      "Zemor-Tillich"
+     ]
+    },
+    {
+     "name": "Charles–Goren–Lauter hash",
+     "aliases": [
+      "CGL hash",
+      "CGL"
+     ]
+    },
+    {
+     "name": "Chaum–van Heijst–Pfitzmann hash",
+     "aliases": [
+      "CvHP hash",
+      "Chaum-van Heijst-Pfitzmann"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Security_of_cryptographic_hash_functions",
+     "path": "",
+     "why": "section on provably secure hashes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://ehash.iaik.tugraz.at/wiki/The_Hash_Function_Zoo",
+     "path": "",
+     "why": "includes some provable designs"
+    }
+   ]
+  },
+  {
+   "kind": "Keccak derivatives and tree or extendable-output variants",
+   "why": "The sources name families at the FIPS 202 or BLAKE2 level, not the later SP 800-185, RFC 9861 and parallel-mode functions.",
+   "answers": [
+    {
+     "name": "KangarooTwelve",
+     "aliases": [
+      "K12",
+      "KT128"
+     ]
+    },
+    {
+     "name": "MarsupilamiFourteen",
+     "aliases": [
+      "M14"
+     ]
+    },
+    {
+     "name": "TurboSHAKE128",
+     "aliases": [
+      "TurboSHAKE"
+     ]
+    },
+    {
+     "name": "TurboSHAKE256",
+     "aliases": [
+      "Turbo SHAKE256"
+     ]
+    },
+    {
+     "name": "cSHAKE128",
+     "aliases": [
+      "cSHAKE"
+     ]
+    },
+    {
+     "name": "ParallelHash128",
+     "aliases": [
+      "ParallelHash"
+     ]
+    },
+    {
+     "name": "TupleHash128",
+     "aliases": [
+      "TupleHash"
+     ]
+    },
+    {
+     "name": "BLAKE2bp",
+     "aliases": [
+      "BLAKE2 bp"
+     ]
+    },
+    {
+     "name": "BLAKE2sp",
+     "aliases": [
+      "BLAKE2 sp"
+     ]
+    },
+    {
+     "name": "BLAKE2Xb",
+     "aliases": [
+      "BLAKE2X"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "XKCP/XKCP",
+     "path": "README.markdown",
+     "why": "lists the Keccak-based functions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.rfc-editor.org/rfc/rfc9861.html",
+     "path": "",
+     "why": "defines TurboSHAKE and KangarooTwelve"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.blake2.net/",
+     "path": "",
+     "why": "names the BLAKE2 variants"
+    }
+   ]
+  },
+  {
+   "kind": "Belarusian standards and ISO cipher-based or modular hashes",
+   "why": "The sources follow US-centred libraries and well-known national standards, missing Belarus's STB series and the older ISO/IEC 10118 parts.",
+   "answers": [
+    {
+     "name": "belt-hash",
+     "aliases": [
+      "BelT hash",
+      "STB 34.101.31"
+     ]
+    },
+    {
+     "name": "bash256",
+     "aliases": [
+      "bash-hash",
+      "STB 34.101.77"
+     ]
+    },
+    {
+     "name": "bash384",
+     "aliases": [
+      "bash-384"
+     ]
+    },
+    {
+     "name": "bash512",
+     "aliases": [
+      "bash-512"
+     ]
+    },
+    {
+     "name": "MASH-1",
+     "aliases": [
+      "MASH1"
+     ]
+    },
+    {
+     "name": "MASH-2",
+     "aliases": [
+      "MASH2"
+     ]
+    },
+    {
+     "name": "MDC-2",
+     "aliases": [
+      "MDC2",
+      "Meyer-Schilling"
+     ]
+    },
+    {
+     "name": "MDC-4",
+     "aliases": [
+      "MDC4"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "RustCrypto/hashes",
+     "path": "",
+     "why": "a crate per hash, including the Belarusian ones"
+    },
+    {
+     "kind": "github",
+     "ref": "agievich/bee2",
+     "path": "include/bee2/crypto",
+     "why": "reference library for the STB standards"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/ISO/IEC_10118",
+     "path": "",
+     "why": "may list hashes by ISO part"
+    }
+   ]
+  }
+ ]
+}

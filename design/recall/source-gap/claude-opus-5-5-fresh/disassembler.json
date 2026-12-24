@@ -1,0 +1,474 @@
+{
+ "cid": "disassembler",
+ "model": "claude-opus-5-5",
+ "run": "fresh",
+ "gaps": [
+  {
+   "kind": "JVM and Android decompilers and GUIs",
+   "why": "The C/kernel trees and Capstone's arch list hold no Java or Dalvik tooling beyond javap in openjdk, and Wikipedia's disassembler category barely covers decompilers.",
+   "answers": [
+    {
+     "name": "JD-GUI",
+     "aliases": [
+      "JD-Core",
+      "Java Decompiler"
+     ]
+    },
+    {
+     "name": "JAD",
+     "aliases": [
+      "Jad"
+     ]
+    },
+    {
+     "name": "Vineflower",
+     "aliases": [
+      "Quiltflower"
+     ]
+    },
+    {
+     "name": "Bytecode Viewer",
+     "aliases": [
+      "BCV"
+     ]
+    },
+    {
+     "name": "Recaf",
+     "aliases": []
+    },
+    {
+     "name": "JEB",
+     "aliases": [
+      "JEB Decompiler"
+     ]
+    },
+    {
+     "name": "jadx",
+     "aliases": [
+      "jadx-gui"
+     ]
+    },
+    {
+     "name": "baksmali",
+     "aliases": [
+      "smali"
+     ]
+    },
+    {
+     "name": "Procyon",
+     "aliases": []
+    },
+    {
+     "name": "Krakatau",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Konloch/bytecode-viewer",
+     "path": "README.md",
+     "why": "lists the bundled Java/Android decompilers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Decompilers",
+     "path": "",
+     "why": "decompiler category, separate from disassemblers"
+    }
+   ]
+  },
+  {
+   "kind": ".NET CIL decompilers",
+   "why": "The sources include no Microsoft or Mono codebase and no .NET-oriented list.",
+   "answers": [
+    {
+     "name": ".NET Reflector",
+     "aliases": [
+      "Reflector",
+      "Red Gate Reflector"
+     ]
+    },
+    {
+     "name": "dotPeek",
+     "aliases": [
+      "JetBrains dotPeek"
+     ]
+    },
+    {
+     "name": "JustDecompile",
+     "aliases": [
+      "Telerik JustDecompile"
+     ]
+    },
+    {
+     "name": "ILSpy",
+     "aliases": []
+    },
+    {
+     "name": "dnSpy",
+     "aliases": [
+      "dnSpyEx"
+     ]
+    },
+    {
+     "name": "ildasm",
+     "aliases": [
+      "IL Disassembler",
+      "ildasm.exe"
+     ]
+    },
+    {
+     "name": "monodis",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "wtsxDev/reverse-engineering",
+     "path": "README.md",
+     "why": "RE tool list with a .NET section"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Decompilers",
+     "path": "",
+     "why": "includes .NET decompilers"
+    }
+   ]
+  },
+  {
+   "kind": "Script-VM bytecode decompilers (Python, Lua)",
+   "why": "The cpython tree has only the dis module, and no Lua or third-party Python tooling is in the corpora.",
+   "answers": [
+    {
+     "name": "uncompyle6",
+     "aliases": []
+    },
+    {
+     "name": "decompyle3",
+     "aliases": []
+    },
+    {
+     "name": "uncompyle2",
+     "aliases": []
+    },
+    {
+     "name": "pycdc",
+     "aliases": [
+      "Decompyle++"
+     ]
+    },
+    {
+     "name": "pycdas",
+     "aliases": []
+    },
+    {
+     "name": "pydisasm",
+     "aliases": [
+      "xdis"
+     ]
+    },
+    {
+     "name": "unluac",
+     "aliases": []
+    },
+    {
+     "name": "luadec",
+     "aliases": []
+    },
+    {
+     "name": "ChunkSpy",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "rocky/python-uncompyle6",
+     "path": "README.rst",
+     "why": "compares related Python decompilers"
+    },
+    {
+     "kind": "github",
+     "ref": "rocky/python-xdis",
+     "path": "README.rst",
+     "why": "pydisasm cross-version disassembler"
+    }
+   ]
+  },
+  {
+   "kind": "Retro and 8-bit/DOS disassemblers",
+   "why": "Their era and platforms fall outside modern ISA engines and Unix trees, and they live in emulator and retro toolchains.",
+   "answers": [
+    {
+     "name": "da65",
+     "aliases": []
+    },
+    {
+     "name": "unidasm",
+     "aliases": []
+    },
+    {
+     "name": "z80dasm",
+     "aliases": []
+    },
+    {
+     "name": "dxa",
+     "aliases": []
+    },
+    {
+     "name": "d52",
+     "aliases": []
+    },
+    {
+     "name": "dcc",
+     "aliases": [
+      "DCC decompiler"
+     ]
+    },
+    {
+     "name": "Sourcer",
+     "aliases": [
+      "V Communications Sourcer"
+     ]
+    },
+    {
+     "name": "Regenerator",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/cc65",
+     "path": "doc/da65.sgml",
+     "why": "cc65's 6502 disassembler"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/tools/unidasm.cpp",
+     "why": "MAME universal disassembler and its CPU list"
+    }
+   ]
+  },
+  {
+   "kind": "Standalone x86 disassembly libraries",
+   "why": "The listing comes from Capstone's own arch dir, so rival engines are never enumerated.",
+   "answers": [
+    {
+     "name": "udis86",
+     "aliases": []
+    },
+    {
+     "name": "diStorm",
+     "aliases": [
+      "distorm3"
+     ]
+    },
+    {
+     "name": "BeaEngine",
+     "aliases": []
+    },
+    {
+     "name": "Intel XED",
+     "aliases": [
+      "XED"
+     ]
+    },
+    {
+     "name": "iced",
+     "aliases": [
+      "iced-x86"
+     ]
+    },
+    {
+     "name": "bddisasm",
+     "aliases": [
+      "Bitdefender disassembler"
+     ]
+    },
+    {
+     "name": "libopcodes",
+     "aliases": [
+      "opcodes"
+     ]
+    },
+    {
+     "name": "Zydis",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "wtsxDev/reverse-engineering",
+     "path": "README.md",
+     "why": "disassembler library section"
+    },
+    {
+     "kind": "github",
+     "ref": "rshipp/awesome-malware-analysis",
+     "path": "README.md",
+     "why": "lists disassembly frameworks"
+    }
+   ]
+  },
+  {
+   "kind": "Modern and research native decompilers",
+   "why": "They appeared recently or come from academia and vendors, so no system tree or older wiki category lists them.",
+   "answers": [
+    {
+     "name": "Reko",
+     "aliases": []
+    },
+    {
+     "name": "dewolf",
+     "aliases": []
+    },
+    {
+     "name": "angr",
+     "aliases": [
+      "angr decompiler"
+     ]
+    },
+    {
+     "name": "rev.ng",
+     "aliases": [
+      "revng"
+     ]
+    },
+    {
+     "name": "Relyze",
+     "aliases": []
+    },
+    {
+     "name": "Cutter",
+     "aliases": []
+    },
+    {
+     "name": "Snowman",
+     "aliases": []
+    },
+    {
+     "name": "RetDec",
+     "aliases": []
+    },
+    {
+     "name": "Boomerang",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "decompiler-explorer/decompiler-explorer",
+     "path": "README.md",
+     "why": "Dogbolt lists the decompilers it hosts"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Decompilers",
+     "path": "",
+     "why": "general decompiler roster"
+    }
+   ]
+  },
+  {
+   "kind": "GPU and shader disassemblers",
+   "why": "Vendor GPU SDKs and Khronos tooling are absent from the CPU-centric sources.",
+   "answers": [
+    {
+     "name": "nvdisasm",
+     "aliases": []
+    },
+    {
+     "name": "cuobjdump",
+     "aliases": []
+    },
+    {
+     "name": "spirv-dis",
+     "aliases": [
+      "SPIRV-Tools disassembler"
+     ]
+    },
+    {
+     "name": "spirv-cross",
+     "aliases": [
+      "SPIRV-Cross"
+     ]
+    },
+    {
+     "name": "Radeon GPU Analyzer",
+     "aliases": [
+      "RGA"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "KhronosGroup/SPIRV-Tools",
+     "path": "README.md",
+     "why": "lists spirv-dis"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.nvidia.com/cuda/cuda-binary-utilities/index.html",
+     "path": "",
+     "why": "documents cuobjdump and nvdisasm"
+    }
+   ]
+  },
+  {
+   "kind": "WebAssembly and smart-contract bytecode decompilers",
+   "why": "These formats are recent and web or blockchain based, outside every tree and ISA list given.",
+   "answers": [
+    {
+     "name": "wasm-decompile",
+     "aliases": []
+    },
+    {
+     "name": "wasm2wat",
+     "aliases": []
+    },
+    {
+     "name": "wasm-objdump",
+     "aliases": []
+    },
+    {
+     "name": "Panoramix",
+     "aliases": []
+    },
+    {
+     "name": "heimdall-rs",
+     "aliases": [
+      "heimdall"
+     ]
+    },
+    {
+     "name": "Dedaub decompiler",
+     "aliases": [
+      "Dedaub"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "WebAssembly/wabt",
+     "path": "README.md",
+     "why": "lists wabt's wasm tools"
+    },
+    {
+     "kind": "github",
+     "ref": "Jon-Becker/heimdall-rs",
+     "path": "README.md",
+     "why": "EVM decompiler"
+    }
+   ]
+  }
+ ]
+}

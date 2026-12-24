@@ -1,0 +1,26 @@
+--- opus call, 29s, exit 0, prompt 10183 chars, stdout 8887 chars
+ses": ["Elias-Fano list", "Elias-Fano encoded sequence"]},
+{"name": "Suffix automaton", "aliases": ["directed acyclic word graph"]},
+{"name": "Palindromic tree", "aliases": ["eertree"]},
+{"name": "r-index", "aliases": ["r index"]}
+], "sources": [
+{"kind": "github", "ref": "simongog/sdsl-lite", "path": "include/sdsl", "why": "one header per succinct structure"},
+{"kind": "wiki", "ref": "Category:String data structures", "path": "", "why": "text-index structures"}
+]},
+{"kind": "Recent probabilistic filters and streaming sketches", "why": "Many appeared in papers and libraries within the last decade or so and have no article in the small Wikipedia category.", "answers": [
+{"name": "Xor filter", "aliases": ["xor8"]},
+{"name": "Binary fuse filter", "aliases": ["fuse filter"]},
+{"name": "Ribbon filter", "aliases": []},
+{"name": "Blocked Bloom filter", "aliases": ["block Bloom filter", "split block Bloom filter"]},
+{"name": "t-digest", "aliases": ["tdigest"]},
+{"name": "KLL sketch", "aliases": ["KLL"]},
+{"name": "DDSketch", "aliases": ["DD sketch"]},
+{"name": "Theta sketch", "aliases": ["theta-sketch"]},
+{"name": "Count sketch", "aliases": ["CountSketch"]},
+{"name": "SuRF", "aliases": ["succinct range filter"]}
+], "sources": [
+{"kind": "github", "ref": "apache/datasketches-java", "path": "src/main/java/org/apache/datasketches", "why": "one package per sketch family"},
+{"kind": "github", "ref": "FastFilter/fastfilter_cpp", "path": "src", "why": "implements many modern filters"}
+]}
+]}
+stderr: usage: 7039 in, 3930 out

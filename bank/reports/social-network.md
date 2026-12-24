@@ -348,6 +348,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/social-network.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-23 01:03 UTC (Sonnet; its 29 unsure to Opus, which answered 26; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (29): Airchat, Akkoma, Arto, CloutHub, Damus, DeadJournal, Farcaster, Firefish, GoToSocial, Hubzilla, InsaneJournal, LibraryThing, Locals, Post News, Primal, Sharkey, Socialhome, Spill, Strava, Zing Me, friend.tech, noplace, Bonfire, Bookwyrm, Epicyon, Foundkey, Plume, Soundstorm, Takahē.
+- Folded into an existing answer as an alias (2): Hometown -> Mastodon, Mastodon Glitch Edition -> Mastodon.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/social-network.md: 6.
+- Left for you in the Inbox: 4 (4 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Precision sample
 
 20/20 sampled answers are members (100%); 18/20 also have an acceptable tier. Not members: none.

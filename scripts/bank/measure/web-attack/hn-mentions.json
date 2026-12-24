@@ -1,5 +1,5 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "Blind SQL injection": [
@@ -13,6 +13,14 @@
   "Blind XSS": [
    "blind xss",
    1
+  ],
+  "Broken Object Level Authorization (BOLA)": [
+   "broken object level authorization",
+   1
+  ],
+  "CAPTCHA defeat": [
+   "captcha bypass",
+   11
   ],
   "CRLF injection": [
    "crlf injection",
@@ -30,6 +38,22 @@
    "code injection",
    88
   ],
+  "Content Spoofing": [
+   "content spoofing",
+   1
+  ],
+  "Cookie bombing": [
+   "cookie bombing",
+   1
+  ],
+  "Cookie sandwich": [
+   "cookie sandwich",
+   1
+  ],
+  "Cross-Frame Scripting": [
+   "cross-frame scripting",
+   1
+  ],
   "Cross-site WebSocket hijacking": [
    "cswsh",
    1
@@ -46,9 +70,25 @@
    "dom-based xss",
    2
   ],
+  "Direct Dynamic Code Evaluation": [
+   "eval injection",
+   1
+  ],
+  "Double Encoding": [
+   "double url encoding",
+   2
+  ],
+  "Double-clickjacking": [
+   "doubleclickjacking",
+   4
+  ],
   "Drive-by download": [
    "drive-by downloads",
    11
+  ],
+  "FREAK": [
+   "cve-2015-0204",
+   1
   ],
   "HTTP parameter pollution": [
    "parameter pollution",
@@ -58,21 +98,61 @@
    "request smuggling",
    50
   ],
+  "HTTP response smuggling": [
+   "response smuggling",
+   1
+  ],
   "HTTP response splitting": [
    "response splitting",
    2
   ],
+  "HTTP/2 Rapid Reset attack": [
+   "http/2 rapid reset",
+   1
+  ],
+  "Hash flooding": [
+   "hash flooding",
+   9
+  ],
+  "History sniffing": [
+   "history sniffing",
+   1
+  ],
   "Host header injection": [
    "host header attack",
+   1
+  ],
+  "IDN homograph attack": [
+   "idn homograph attack",
+   3
+  ],
+  "JWT algorithm confusion": [
+   "jwt algorithm confusion",
    1
   ],
   "LDAP injection": [
    "ldap injection",
    2
   ],
+  "Log injection": [
+   "log injection",
+   4
+  ],
   "Login CSRF": [
    "login csrf",
    3
+  ],
+  "Logjam": [
+   "logjam attack",
+   1
+  ],
+  "Man-in-the-Browser": [
+   "man-in-the-browser",
+   1
+  ],
+  "Man-in-the-browser attack": [
+   "man-in-the-browser",
+   1
   ],
   "Mutation XSS": [
    "mxss",
@@ -90,13 +170,25 @@
    "orm leaks",
    1
   ],
+  "Padding oracle attack": [
+   "padding oracle",
+   12
+  ],
   "Password spraying": [
    "password spraying",
    17
   ],
+  "QRLJacking": [
+   "qrljacking",
+   1
+  ],
   "Reflected XSS": [
    "reflected xss",
    6
+  ],
+  "Regular expression denial of service": [
+   "redos",
+   65
   ],
   "Remote file inclusion": [
    "remote file inclusion",
@@ -109,6 +201,10 @@
   "SSL stripping": [
    "tls stripping",
    4
+  ],
+  "Self-XSS": [
+   "self-xss",
+   13
   ],
   "Stored XSS": [
    "stored xss",
@@ -126,6 +222,18 @@
    "uxss",
    6
   ],
+  "Web parameter tampering": [
+   "parameter tampering",
+   1
+  ],
+  "Web skimming": [
+   "magecart",
+   5
+  ],
+  "Website defacement": [
+   "web defacement",
+   1
+  ],
   "XML bomb": [
    "billion laughs",
    10
@@ -133,6 +241,10 @@
   "XML external entity injection": [
    "xml external entity",
    6
+  ],
+  "XML signature wrapping": [
+   "xml signature wrapping",
+   1
   ],
   "XPath injection": [
    "xpath injection",

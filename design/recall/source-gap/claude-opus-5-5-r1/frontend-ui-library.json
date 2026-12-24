@@ -1,0 +1,531 @@
+{
+ "cid": "frontend-ui-library",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "TypeScript-native view frameworks that ship their own types",
+   "why": "DefinitelyTyped only lists packages that lack bundled typings, so frameworks written in TypeScript never get a types/ entry.",
+   "answers": [
+    {
+     "name": "Angular",
+     "aliases": [
+      "Angular 2",
+      "@angular/core"
+     ]
+    },
+    {
+     "name": "SolidJS",
+     "aliases": [
+      "Solid",
+      "solid-js"
+     ]
+    },
+    {
+     "name": "Qwik",
+     "aliases": [
+      "Qwik City"
+     ]
+    },
+    {
+     "name": "Stencil",
+     "aliases": [
+      "StencilJS",
+      "Stencil.js"
+     ]
+    },
+    {
+     "name": "Lit",
+     "aliases": [
+      "lit-element",
+      "LitElement",
+      "lit-html"
+     ]
+    },
+    {
+     "name": "Svelte",
+     "aliases": [
+      "SvelteJS"
+     ]
+    },
+    {
+     "name": "Vue",
+     "aliases": [
+      "Vue.js",
+      "VueJS",
+      "Vue 3"
+     ]
+    },
+    {
+     "name": "Marko",
+     "aliases": [
+      "MarkoJS",
+      "Marko.js"
+     ]
+    },
+    {
+     "name": "Aurelia",
+     "aliases": [
+      "Aurelia 2"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/awesome-javascript",
+     "path": "README.md",
+     "why": "MVC/framework sections list view frameworks regardless of typings"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:JavaScript web frameworks",
+     "path": "",
+     "why": "enumerates JS front-end frameworks"
+    }
+   ]
+  },
+  {
+   "kind": "Vue and Chinese-ecosystem component kits",
+   "why": "Vue component kits are written in TypeScript and ship their own types, and the context filter favours React-era @types packages.",
+   "answers": [
+    {
+     "name": "Vuetify",
+     "aliases": []
+    },
+    {
+     "name": "Quasar",
+     "aliases": [
+      "Quasar Framework"
+     ]
+    },
+    {
+     "name": "Element Plus",
+     "aliases": [
+      "element-plus"
+     ]
+    },
+    {
+     "name": "Element UI",
+     "aliases": [
+      "ElementUI",
+      "element-ui"
+     ]
+    },
+    {
+     "name": "PrimeVue",
+     "aliases": []
+    },
+    {
+     "name": "Naive UI",
+     "aliases": [
+      "naive-ui"
+     ]
+    },
+    {
+     "name": "Vant",
+     "aliases": [
+      "Vant UI"
+     ]
+    },
+    {
+     "name": "Buefy",
+     "aliases": []
+    },
+    {
+     "name": "BootstrapVue",
+     "aliases": [
+      "Bootstrap-Vue"
+     ]
+    },
+    {
+     "name": "Ant Design Vue",
+     "aliases": [
+      "ant-design-vue"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/awesome-vue",
+     "path": "README.md",
+     "why": "Frameworks / UI Components sections enumerate Vue kits"
+    },
+    {
+     "kind": "github",
+     "ref": "vuejs/awesome-vue",
+     "path": "README.md",
+     "why": "canonical list of Vue UI libraries"
+    }
+   ]
+  },
+  {
+   "kind": "Pure-CSS frameworks with no JavaScript API",
+   "why": "CSS-only frameworks have no JS surface to type, so DefinitelyTyped has nothing to list for them.",
+   "answers": [
+    {
+     "name": "Bulma",
+     "aliases": []
+    },
+    {
+     "name": "Pure.css",
+     "aliases": [
+      "Pure",
+      "PureCSS"
+     ]
+    },
+    {
+     "name": "Skeleton",
+     "aliases": [
+      "Skeleton CSS"
+     ]
+    },
+    {
+     "name": "Milligram",
+     "aliases": []
+    },
+    {
+     "name": "Spectre.css",
+     "aliases": [
+      "Spectre"
+     ]
+    },
+    {
+     "name": "Tachyons",
+     "aliases": []
+    },
+    {
+     "name": "Pico CSS",
+     "aliases": [
+      "Pico",
+      "Pico.css"
+     ]
+    },
+    {
+     "name": "Water.css",
+     "aliases": [
+      "Water"
+     ]
+    },
+    {
+     "name": "Primer CSS",
+     "aliases": [
+      "Primer"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "troxler/awesome-css-frameworks",
+     "path": "readme.md",
+     "why": "enumerates CSS frameworks"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:CSS frameworks",
+     "path": "",
+     "why": "enumerates CSS frameworks"
+    }
+   ]
+  },
+  {
+   "kind": "Vendor design-system component libraries",
+   "why": "Corporate design systems are authored in TypeScript and ship their own types, so they never appear in DefinitelyTyped.",
+   "answers": [
+    {
+     "name": "Fluent UI",
+     "aliases": [
+      "Office UI Fabric",
+      "Fabric UI"
+     ]
+    },
+    {
+     "name": "React Spectrum",
+     "aliases": [
+      "Adobe Spectrum",
+      "Spectrum"
+     ]
+    },
+    {
+     "name": "Polaris",
+     "aliases": [
+      "Shopify Polaris"
+     ]
+    },
+    {
+     "name": "Primer React",
+     "aliases": [
+      "Primer"
+     ]
+    },
+    {
+     "name": "Atlaskit",
+     "aliases": [
+      "Atlassian Design System"
+     ]
+    },
+    {
+     "name": "Blueprint",
+     "aliases": [
+      "BlueprintJS",
+      "Blueprint.js"
+     ]
+    },
+    {
+     "name": "Mantine",
+     "aliases": []
+    },
+    {
+     "name": "Grommet",
+     "aliases": []
+    },
+    {
+     "name": "Base Web",
+     "aliases": [
+      "baseui",
+      "Base UI"
+     ]
+    },
+    {
+     "name": "Carbon",
+     "aliases": [
+      "Carbon Design System",
+      "carbon-components-react"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/awesome-react",
+     "path": "README.md",
+     "why": "UI component sections list React design systems"
+    },
+    {
+     "kind": "github",
+     "ref": "alexpate/awesome-design-systems",
+     "path": "README.md",
+     "why": "enumerates named design systems"
+    }
+   ]
+  },
+  {
+   "kind": "Meta-frameworks and SSR/islands layers",
+   "why": "Meta-frameworks bundle their own TypeScript types and are newer than most DefinitelyTyped entries.",
+   "answers": [
+    {
+     "name": "Next.js",
+     "aliases": [
+      "Next",
+      "NextJS"
+     ]
+    },
+    {
+     "name": "Nuxt",
+     "aliases": [
+      "Nuxt.js",
+      "NuxtJS"
+     ]
+    },
+    {
+     "name": "Remix",
+     "aliases": [
+      "Remix Run"
+     ]
+    },
+    {
+     "name": "SvelteKit",
+     "aliases": [
+      "Svelte Kit"
+     ]
+    },
+    {
+     "name": "Astro",
+     "aliases": []
+    },
+    {
+     "name": "Fresh",
+     "aliases": [
+      "Deno Fresh"
+     ]
+    },
+    {
+     "name": "SolidStart",
+     "aliases": [
+      "Solid Start"
+     ]
+    },
+    {
+     "name": "Analog",
+     "aliases": [
+      "AnalogJS"
+     ]
+    },
+    {
+     "name": "Gatsby",
+     "aliases": [
+      "GatsbyJS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/awesome-react",
+     "path": "README.md",
+     "why": "lists React frameworks such as Next.js, Remix, Gatsby"
+    },
+    {
+     "kind": "local",
+     "ref": "src/awesome-javascript",
+     "path": "README.md",
+     "why": "framework sections include newer meta-frameworks"
+    }
+   ]
+  },
+  {
+   "kind": "Modern state-management libraries",
+   "why": "Current state libraries are written in TypeScript with bundled types, so they skip DefinitelyTyped.",
+   "answers": [
+    {
+     "name": "Zustand",
+     "aliases": []
+    },
+    {
+     "name": "Jotai",
+     "aliases": []
+    },
+    {
+     "name": "Recoil",
+     "aliases": [
+      "RecoilJS"
+     ]
+    },
+    {
+     "name": "Valtio",
+     "aliases": []
+    },
+    {
+     "name": "XState",
+     "aliases": []
+    },
+    {
+     "name": "Redux Toolkit",
+     "aliases": [
+      "RTK",
+      "@reduxjs/toolkit"
+     ]
+    },
+    {
+     "name": "Pinia",
+     "aliases": []
+    },
+    {
+     "name": "MobX",
+     "aliases": [
+      "MobX State Tree"
+     ]
+    },
+    {
+     "name": "NgRx",
+     "aliases": [
+      "ngrx/store"
+     ]
+    },
+    {
+     "name": "Vuex",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/awesome-react",
+     "path": "README.md",
+     "why": "State management section"
+    },
+    {
+     "kind": "local",
+     "ref": "src/awesome-vue",
+     "path": "README.md",
+     "why": "State management section lists Vuex, Pinia"
+    }
+   ]
+  },
+  {
+   "kind": "Utility-first and CSS-in-JS styling libraries",
+   "why": "Styling tools are either build-time or TypeScript-native, so DefinitelyTyped rarely lists them.",
+   "answers": [
+    {
+     "name": "Tailwind CSS",
+     "aliases": [
+      "Tailwind",
+      "TailwindCSS"
+     ]
+    },
+    {
+     "name": "UnoCSS",
+     "aliases": []
+    },
+    {
+     "name": "Windi CSS",
+     "aliases": [
+      "WindiCSS"
+     ]
+    },
+    {
+     "name": "Panda CSS",
+     "aliases": [
+      "Panda"
+     ]
+    },
+    {
+     "name": "vanilla-extract",
+     "aliases": [
+      "Vanilla Extract"
+     ]
+    },
+    {
+     "name": "Stitches",
+     "aliases": []
+    },
+    {
+     "name": "Linaria",
+     "aliases": []
+    },
+    {
+     "name": "Emotion",
+     "aliases": [
+      "@emotion/react"
+     ]
+    },
+    {
+     "name": "styled-components",
+     "aliases": [
+      "Styled Components"
+     ]
+    },
+    {
+     "name": "JSS",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/awesome-react",
+     "path": "README.md",
+     "why": "Styling / CSS-in-JS section"
+    },
+    {
+     "kind": "github",
+     "ref": "MicheleBertoli/css-in-js",
+     "path": "README.md",
+     "why": "enumerates CSS-in-JS libraries"
+    }
+   ]
+  }
+ ]
+}

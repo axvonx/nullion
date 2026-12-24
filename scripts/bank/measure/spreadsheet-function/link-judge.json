@@ -8,5 +8,25 @@
   "title": "Kronecker_delta",
   "verdict": "own",
   "about": "Kronecker delta function, which spreadsheet DELTA implements"
+ },
+ "SQRT": {
+  "title": "Square_root",
+  "verdict": "own",
+  "about": "the square root mathematical operation"
+ },
+ "ABS": {
+  "title": "Absolute_value",
+  "verdict": "own",
+  "about": "the absolute value function"
+ },
+ "LN": {
+  "title": "Natural_logarithm",
+  "verdict": "own",
+  "about": "the natural logarithm function"
+ },
+ "ERFC": {
+  "title": "Error_function",
+  "verdict": "parent",
+  "about": "the error function, related to its complement"
  }
 }

@@ -1,0 +1,476 @@
+{
+ "cid": "bluetooth-profile",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "GATT health and medical profiles",
+   "why": "The BlueZ audio directory and the Wikipedia categories do not list Low Energy medical profiles, which rarely have their own article or a kernel implementation.",
+   "answers": [
+    {
+     "name": "Heart Rate Profile",
+     "aliases": [
+      "HRP"
+     ]
+    },
+    {
+     "name": "Health Thermometer Profile",
+     "aliases": [
+      "HTP"
+     ]
+    },
+    {
+     "name": "Blood Pressure Profile",
+     "aliases": [
+      "BLP"
+     ]
+    },
+    {
+     "name": "Glucose Profile",
+     "aliases": [
+      "GLP"
+     ]
+    },
+    {
+     "name": "Continuous Glucose Monitoring Profile",
+     "aliases": [
+      "CGMP"
+     ]
+    },
+    {
+     "name": "Pulse Oximeter Profile",
+     "aliases": [
+      "PLXP"
+     ]
+    },
+    {
+     "name": "Weight Scale Profile",
+     "aliases": [
+      "WSP"
+     ]
+    },
+    {
+     "name": "Insulin Delivery Profile",
+     "aliases": [
+      "IDP"
+     ]
+    },
+    {
+     "name": "Physical Activity Monitor Profile",
+     "aliases": [
+      "PAMP"
+     ]
+    },
+    {
+     "name": "Reconnection Configuration Profile",
+     "aliases": [
+      "RCP"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.bluetooth.com/specifications/specs/",
+     "path": "",
+     "why": "official list of adopted specifications"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Bluetooth_Low_Energy",
+     "path": "",
+     "why": "has a health care profiles section"
+    }
+   ]
+  },
+  {
+   "kind": "Withdrawn and early Classic profiles",
+   "why": "These date from the Bluetooth 1.x era, are mostly sections of one old specification, and lack their own articles or current audio code.",
+   "answers": [
+    {
+     "name": "LAN Access Profile",
+     "aliases": [
+      "LAP"
+     ]
+    },
+    {
+     "name": "Fax Profile",
+     "aliases": [
+      "FAX"
+     ]
+    },
+    {
+     "name": "Synchronization Profile",
+     "aliases": [
+      "SYNCP",
+      "SYNC"
+     ]
+    },
+    {
+     "name": "Service Discovery Application Profile",
+     "aliases": [
+      "SDAP"
+     ]
+    },
+    {
+     "name": "Generic Object Exchange Profile",
+     "aliases": [
+      "GOEP"
+     ]
+    },
+    {
+     "name": "Common ISDN Access Profile",
+     "aliases": [
+      "CIP"
+     ]
+    },
+    {
+     "name": "Extended Service Discovery Profile",
+     "aliases": [
+      "ESDP"
+     ]
+    },
+    {
+     "name": "Generic Audio/Video Distribution Profile",
+     "aliases": [
+      "GAVDP"
+     ]
+    },
+    {
+     "name": "Device ID Profile",
+     "aliases": [
+      "DIP",
+      "DID",
+      "Device Identification Profile"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Bluetooth_profiles",
+     "path": "",
+     "why": "lists Classic profiles including legacy ones"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/git/bluetooth",
+     "path": "",
+     "why": "probable SIG assigned numbers, with service class and profile UUIDs"
+    }
+   ]
+  },
+  {
+   "kind": "Proximity, alert, time and input LE profiles",
+   "why": "These small phone-accessory profiles sit outside the audio directory and are normally documented only inside list articles.",
+   "answers": [
+    {
+     "name": "Find Me Profile",
+     "aliases": [
+      "FMP"
+     ]
+    },
+    {
+     "name": "Proximity Profile",
+     "aliases": [
+      "PXP"
+     ]
+    },
+    {
+     "name": "Alert Notification Profile",
+     "aliases": [
+      "ANP"
+     ]
+    },
+    {
+     "name": "Phone Alert Status Profile",
+     "aliases": [
+      "PASP"
+     ]
+    },
+    {
+     "name": "Time Profile",
+     "aliases": [
+      "TIP"
+     ]
+    },
+    {
+     "name": "Scan Parameters Profile",
+     "aliases": [
+      "ScPP"
+     ]
+    },
+    {
+     "name": "HID over GATT Profile",
+     "aliases": [
+      "HOGP",
+      "HID over GATT"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Bluetooth_Low_Energy",
+     "path": "",
+     "why": "groups LE profiles by use"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.bluetooth.com/specifications/specs/",
+     "path": "",
+     "why": "official specification list"
+    }
+   ]
+  },
+  {
+   "kind": "IoT, sensing, networking and commercial LE profiles",
+   "why": "Their implementations live in embedded vendor SDKs rather than BlueZ audio code or Wikipedia categories.",
+   "answers": [
+    {
+     "name": "Environmental Sensing Profile",
+     "aliases": [
+      "ESP"
+     ]
+    },
+    {
+     "name": "Internet Protocol Support Profile",
+     "aliases": [
+      "IPSP"
+     ]
+    },
+    {
+     "name": "Automation IO Profile",
+     "aliases": [
+      "AIOP"
+     ]
+    },
+    {
+     "name": "Object Transfer Profile",
+     "aliases": [
+      "OTP"
+     ]
+    },
+    {
+     "name": "Electronic Shelf Label Profile",
+     "aliases": [
+      "ESLP",
+      "ESL Profile"
+     ]
+    },
+    {
+     "name": "Asset Tracking Profile",
+     "aliases": [
+      "ATP"
+     ]
+    },
+    {
+     "name": "Binary Sensor Profile",
+     "aliases": [
+      "BSP"
+     ]
+    },
+    {
+     "name": "Ranging Profile",
+     "aliases": [
+      "RAP"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.bluetooth.com/specifications/specs/",
+     "path": "",
+     "why": "official list, including recent adoptions"
+    }
+   ]
+  },
+  {
+   "kind": "Sports and fitness LE profiles",
+   "why": "They are used by bike sensors, watches and gym equipment, which neither the audio source tree nor the article categories cover.",
+   "answers": [
+    {
+     "name": "Cycling Speed and Cadence Profile",
+     "aliases": [
+      "CSCP"
+     ]
+    },
+    {
+     "name": "Cycling Power Profile",
+     "aliases": [
+      "CPP"
+     ]
+    },
+    {
+     "name": "Running Speed and Cadence Profile",
+     "aliases": [
+      "RSCP"
+     ]
+    },
+    {
+     "name": "Location and Navigation Profile",
+     "aliases": [
+      "LNP"
+     ]
+    },
+    {
+     "name": "Fitness Machine Profile",
+     "aliases": [
+      "FTMP"
+     ]
+    },
+    {
+     "name": "Heart Rate Profile",
+     "aliases": [
+      "HRP"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Bluetooth_Low_Energy",
+     "path": "",
+     "why": "has a sports and fitness profiles section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.bluetooth.com/specifications/specs/",
+     "path": "",
+     "why": "official specification list"
+    }
+   ]
+  },
+  {
+   "kind": "Recent LE Audio coordination and use-case profiles",
+   "why": "BlueZ names files after services or abbreviations and may lack some of these profiles, while Wikipedia has few articles on them.",
+   "answers": [
+    {
+     "name": "Media Control Profile",
+     "aliases": [
+      "MCP"
+     ]
+    },
+    {
+     "name": "Microphone Control Profile",
+     "aliases": [
+      "MICP"
+     ]
+    },
+    {
+     "name": "Coordinated Set Identification Profile",
+     "aliases": [
+      "CSIP"
+     ]
+    },
+    {
+     "name": "Gaming Audio Profile",
+     "aliases": [
+      "GMAP"
+     ]
+    },
+    {
+     "name": "Hearing Access Profile",
+     "aliases": [
+      "HAP"
+     ]
+    },
+    {
+     "name": "Public Broadcast Profile",
+     "aliases": [
+      "PBP"
+     ]
+    },
+    {
+     "name": "Telephony and Media Audio Profile",
+     "aliases": [
+      "TMAP"
+     ]
+    },
+    {
+     "name": "Call Control Profile",
+     "aliases": [
+      "CCP"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "zephyrproject-rtos/zephyr",
+     "path": "subsys/bluetooth/audio",
+     "why": "broad LE Audio profile implementation"
+    },
+    {
+     "kind": "github",
+     "ref": "zephyrproject-rtos/zephyr",
+     "path": "include/zephyr/bluetooth/audio",
+     "why": "one header per profile, with full names"
+    }
+   ]
+  },
+  {
+   "kind": "Later Classic niche profiles",
+   "why": "These 2010s additions serve cars, 3D TVs and multi-device setups, and mostly fall outside audio code and standalone articles.",
+   "answers": [
+    {
+     "name": "Global Navigation Satellite System Profile",
+     "aliases": [
+      "GNSS",
+      "GNSS Profile"
+     ]
+    },
+    {
+     "name": "3D Synchronization Profile",
+     "aliases": [
+      "3DSP",
+      "3DS"
+     ]
+    },
+    {
+     "name": "Calendar Tasks and Notes Profile",
+     "aliases": [
+      "CTN",
+      "CTNP",
+      "Calendar, Tasks and Notes Profile"
+     ]
+    },
+    {
+     "name": "Multi Profile Specification",
+     "aliases": [
+      "MPS",
+      "Multi-Profile"
+     ]
+    },
+    {
+     "name": "Health Device Profile",
+     "aliases": [
+      "HDP"
+     ]
+    },
+    {
+     "name": "Phone Book Access Profile",
+     "aliases": [
+      "PBAP",
+      "Phonebook Access Profile"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/git/bluetooth",
+     "path": "",
+     "why": "probable SIG assigned numbers, with Classic profile UUIDs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.bluetooth.com/specifications/specs/",
+     "path": "",
+     "why": "official list of Classic profile specifications"
+    }
+   ]
+  }
+ ]
+}

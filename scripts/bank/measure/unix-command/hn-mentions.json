@@ -1,14 +1,50 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "acctcms": [
+   "acctcms",
+   1
+  ],
+  "acpidump": [
+   "acpidump",
+   1
+  ],
   "addr2line": [
    "addr2line",
    6
   ],
+  "afplay": [
+   "afplay",
+   11
+  ],
+  "agetty": [
+   "agetty",
+   5
+  ],
+  "arp": [
+   "arp -a",
+   3
+  ],
+  "arping": [
+   "arping",
+   4
+  ],
   "at": [
    "at job",
    175
+  ],
+  "automount": [
+   "automount",
+   17
+  ],
+  "autopush": [
+   "autopush",
+   4
+  ],
+  "badblocks": [
+   "badblocks",
+   8
   ],
   "base32": [
    "base32",
@@ -26,6 +62,22 @@
    "bc -l",
    6
   ],
+  "beadm": [
+   "beadm",
+   3
+  ],
+  "bectl": [
+   "bectl",
+   8
+  ],
+  "bhyve": [
+   "bhyve",
+   108
+  ],
+  "bioctl": [
+   "bioctl",
+   2
+  ],
   "blkdiscard": [
    "blkdiscard",
    7
@@ -33,6 +85,10 @@
   "blkid": [
    "blkid",
    4
+  ],
+  "blockdev": [
+   "blockdev",
+   7
   ],
   "bmake": [
    "bmake",
@@ -42,6 +98,14 @@
    "bsdiff",
    7
   ],
+  "bunzip2": [
+   "bunzip2",
+   6
+  ],
+  "busctl": [
+   "busctl",
+   2
+  ],
   "bzip2": [
    "bzip2",
    126
@@ -50,17 +114,45 @@
    "c++filt",
    2
   ],
+  "caffeinate": [
+   "caffeinate",
+   53
+  ],
+  "camcontrol": [
+   "camcontrol",
+   1
+  ],
   "cap_mkdb": [
    "cap_mkdb",
    1
+  ],
+  "catman": [
+   "catman",
+   1
+  ],
+  "cc": [
+   "cc -o",
+   11
   ],
   "cd": [
    "cd into",
    96
   ],
+  "cfdisk": [
+   "cfdisk",
+   4
+  ],
+  "cfgadm": [
+   "cfgadm",
+   1
+  ],
   "cflow": [
    "cflow",
    1
+  ],
+  "chage": [
+   "chage",
+   9
   ],
   "chattr": [
    "chattr",
@@ -73,6 +165,10 @@
   "chflags": [
    "chflags",
    11
+  ],
+  "chfn": [
+   "chfn",
+   2
   ],
   "chgrp": [
    "chgrp",
@@ -90,6 +186,10 @@
    "chown",
    78
   ],
+  "chpasswd": [
+   "chpasswd",
+   1
+  ],
   "chroot": [
    "chroot",
    395
@@ -98,13 +198,29 @@
    "chrt",
    16
   ],
+  "chsh": [
+   "chsh",
+   19
+  ],
   "cksum": [
    "cksum",
    11
   ],
+  "clear": [
+   "clear command",
+   9
+  ],
+  "clri": [
+   "clri",
+   3
+  ],
   "command": [
    "command -v",
    27
+  ],
+  "coredumpctl": [
+   "coredumpctl",
+   3
   ],
   "coreutils": [
    "coreutils",
@@ -126,6 +242,10 @@
    "csplit",
    1
   ],
+  "csrutil": [
+   "csrutil",
+   12
+  ],
   "ctags": [
    "ctags",
    78
@@ -138,9 +258,17 @@
    "dd if=",
    62
   ],
+  "defaults": [
+   "defaults write",
+   77
+  ],
   "df": [
    "df -h",
    21
+  ],
+  "dhclient": [
+   "dhclient",
+   3
   ],
   "diff3": [
    "diff3",
@@ -154,17 +282,45 @@
    "dirname",
    37
   ],
+  "diskutil": [
+   "diskutil",
+   18
+  ],
   "dmesg": [
    "dmesg",
    82
+  ],
+  "dns-sd": [
+   "dns-sd",
+   22
   ],
   "domainname": [
    "domainname",
    8
   ],
+  "drutil": [
+   "drutil",
+   1
+  ],
+  "dtrace": [
+   "dtrace",
+   166
+  ],
+  "dtruss": [
+   "dtruss",
+   12
+  ],
   "du": [
    "du -sh",
    24
+  ],
+  "e2fsck": [
+   "e2fsck",
+   5
+  ],
+  "efibootmgr": [
+   "efibootmgr",
+   10
   ],
   "enosys": [
    "enosys",
@@ -177,6 +333,14 @@
   "fallocate": [
    "fallocate",
    15
+  ],
+  "fdesetup": [
+   "fdesetup",
+   3
+  ],
+  "fdisk": [
+   "fdisk",
+   26
   ],
   "file": [
    "file command",
@@ -198,9 +362,17 @@
    "freebsd-version",
    13
   ],
+  "fsck": [
+   "fsck",
+   212
+  ],
   "fsfreeze": [
    "fsfreeze",
    4
+  ],
+  "fsirand": [
+   "fsirand",
+   1
   ],
   "fstrim": [
    "fstrim",
@@ -230,6 +402,10 @@
    "getopt",
    34
   ],
+  "getty": [
+   "getty",
+   180
+  ],
   "gprof": [
    "gprof",
    8
@@ -238,13 +414,37 @@
    "grep",
    2814
   ],
+  "groupadd": [
+   "groupadd",
+   5
+  ],
+  "groupmod": [
+   "groupmod",
+   1
+  ],
   "groups": [
    "groups command",
    1
   ],
+  "gunzip": [
+   "gunzip",
+   31
+  ],
   "gzip": [
    "gzip",
    550
+  ],
+  "halt": [
+   "halt command",
+   1
+  ],
+  "hdiutil": [
+   "hdiutil",
+   12
+  ],
+  "hdparm": [
+   "hdparm",
+   11
   ],
   "hexdump": [
    "hexdump",
@@ -253,6 +453,10 @@
   "hostid": [
    "hostid",
    10
+  ],
+  "hostnamectl": [
+   "hostnamectl",
+   1
   ],
   "hwclock": [
    "hwclock",
@@ -266,6 +470,34 @@
    "id -u",
    20
   ],
+  "ifconfig": [
+   "ifconfig",
+   79
+  ],
+  "infocmp": [
+   "infocmp",
+   2
+  ],
+  "insmod": [
+   "insmod",
+   15
+  ],
+  "installboot": [
+   "installboot",
+   2
+  ],
+  "ionice": [
+   "ionice",
+   5
+  ],
+  "iostat": [
+   "iostat",
+   14
+  ],
+  "ip": [
+   "ip addr",
+   26
+  ],
   "ipcrm": [
    "ipcrm",
    1
@@ -274,9 +506,41 @@
    "ipcs",
    18
   ],
+  "ipfw": [
+   "ipfw",
+   15
+  ],
+  "iscsiadm": [
+   "iscsiadm",
+   1
+  ],
+  "java_home": [
+   "java_home",
+   18
+  ],
+  "jexec": [
+   "jexec",
+   3
+  ],
+  "journalctl": [
+   "journalctl",
+   146
+  ],
   "killall": [
    "killall",
    51
+  ],
+  "kldload": [
+   "kldload",
+   4
+  ],
+  "kldstat": [
+   "kldstat",
+   1
+  ],
+  "kmutil": [
+   "kmutil",
+   1
   ],
   "ktrace": [
    "ktrace",
@@ -286,13 +550,49 @@
    "kyua",
    1
   ],
+  "lastlog": [
+   "lastlog",
+   1
+  ],
+  "launchctl": [
+   "launchctl",
+   28
+  ],
+  "ldconfig": [
+   "ldconfig",
+   6
+  ],
+  "libtool": [
+   "libtool",
+   8
+  ],
+  "linux32": [
+   "linux32",
+   2
+  ],
+  "linux64": [
+   "linux64",
+   3
+  ],
   "ln": [
    "ln -s",
    64
   ],
+  "localectl": [
+   "localectl",
+   1
+  ],
   "lockf": [
    "lockf",
    2
+  ],
+  "lockfs": [
+   "lockfs",
+   1
+  ],
+  "loginctl": [
+   "loginctl",
+   8
   ],
   "logname": [
    "logname",
@@ -306,9 +606,25 @@
    "lp command",
    1
   ],
+  "lpadmin": [
+   "lpadmin",
+   1
+  ],
+  "lpstat": [
+   "lpstat",
+   1
+  ],
   "ls": [
    "ls -l",
    83
+  ],
+  "lsappinfo": [
+   "lsappinfo",
+   1
+  ],
+  "lsattr": [
+   "lsattr",
+   3
   ],
   "lsblk": [
    "lsblk",
@@ -318,13 +634,37 @@
    "lscpu",
    10
   ],
+  "lsmod": [
+   "lsmod",
+   8
+  ],
   "lsns": [
    "lsns",
    5
   ],
+  "lsof": [
+   "lsof",
+   96
+  ],
+  "lspci": [
+   "lspci",
+   24
+  ],
+  "lsusb": [
+   "lsusb",
+   17
+  ],
   "mailx": [
    "mailx",
    8
+  ],
+  "makedepend": [
+   "makedepend",
+   3
+  ],
+  "makemap": [
+   "makemap",
+   1
   ],
   "man": [
    "man pages",
@@ -342,6 +682,14 @@
    "md5sum",
    37
   ],
+  "mdfind": [
+   "mdfind",
+   15
+  ],
+  "mdutil": [
+   "mdutil",
+   8
+  ],
   "mesg": [
    "mesg",
    4
@@ -354,9 +702,25 @@
    "mkdir",
    239
   ],
+  "mke2fs": [
+   "mke2fs",
+   4
+  ],
   "mkfifo": [
    "mkfifo",
    16
+  ],
+  "mkfile": [
+   "mkfile",
+   3
+  ],
+  "mkfs": [
+   "mkfs",
+   37
+  ],
+  "mklost+found": [
+   "mklost+found",
+   5
   ],
   "mknod": [
    "mknod",
@@ -369,6 +733,18 @@
   "mktemp": [
    "mktemp",
    37
+  ],
+  "modinfo": [
+   "modinfo",
+   5
+  ],
+  "modprobe": [
+   "modprobe",
+   49
+  ],
+  "mount_nfs": [
+   "mount_nfs",
+   1
   ],
   "mv": [
    "mv command",
@@ -386,13 +762,41 @@
    "ncal",
    8
   ],
+  "netcat": [
+   "netcat",
+   122
+  ],
   "netstat": [
    "netstat",
    73
   ],
+  "networkctl": [
+   "networkctl",
+   1
+  ],
+  "networksetup": [
+   "networksetup",
+   11
+  ],
+  "newfs": [
+   "newfs",
+   3
+  ],
+  "newgidmap": [
+   "newgidmap",
+   1
+  ],
   "newgrp": [
    "newgrp",
    2
+  ],
+  "newuidmap": [
+   "newuidmap",
+   2
+  ],
+  "newusers": [
+   "newusers",
+   3
   ],
   "ngettext": [
    "ngettext",
@@ -402,9 +806,17 @@
    "nohup",
    38
   ],
+  "nologin": [
+   "nologin",
+   7
+  ],
   "nproc": [
    "nproc",
    23
+  ],
+  "nroff": [
+   "nroff",
+   18
   ],
   "nsenter": [
    "nsenter",
@@ -418,25 +830,89 @@
    "numfmt",
    4
   ],
+  "objdump": [
+   "objdump",
+   51
+  ],
   "od": [
    "od -c",
    1
+  ],
+  "opensnoop": [
+   "opensnoop",
+   2
+  ],
+  "osascript": [
+   "osascript",
+   35
   ],
   "passwd": [
    "passwd",
    182
   ],
+  "pbcopy": [
+   "pbcopy",
+   68
+  ],
+  "pbpaste": [
+   "pbpaste",
+   32
+  ],
+  "pciconf": [
+   "pciconf",
+   1
+  ],
+  "pfctl": [
+   "pfctl",
+   4
+  ],
+  "pfilctl": [
+   "pfilctl",
+   1
+  ],
+  "pgrep": [
+   "pgrep",
+   30
+  ],
   "pkgconf": [
    "pkgconf",
    9
+  ],
+  "pkgutil": [
+   "pkgutil",
+   2
   ],
   "pkill": [
    "pkill",
    52
   ],
+  "plutil": [
+   "plutil",
+   8
+  ],
+  "pmset": [
+   "pmset",
+   37
+  ],
+  "portsnap": [
+   "portsnap",
+   1
+  ],
+  "powermetrics": [
+   "powermetrics",
+   7
+  ],
+  "powertop": [
+   "powertop",
+   39
+  ],
   "pr": [
    "pr command",
    2
+  ],
+  "print-service": [
+   "print-service",
+   15
   ],
   "printenv": [
    "printenv",
@@ -454,6 +930,22 @@
    "ps aux",
    40
   ],
+  "pstack": [
+   "pstack",
+   15
+  ],
+  "pstree": [
+   "pstree",
+   9
+  ],
+  "rcorder": [
+   "rcorder",
+   2
+  ],
+  "rdate": [
+   "rdate",
+   2
+  ],
   "readelf": [
    "readelf",
    15
@@ -466,13 +958,41 @@
    "realpath",
    17
   ],
+  "reboot": [
+   "reboot command",
+   3
+  ],
+  "rename.ul": [
+   "rename.ul",
+   1
+  ],
   "renice": [
    "renice",
    11
   ],
+  "resize2fs": [
+   "resize2fs",
+   2
+  ],
+  "resolvconf": [
+   "resolvconf",
+   11
+  ],
+  "resolvectl": [
+   "resolvectl",
+   8
+  ],
+  "restore": [
+   "restore command",
+   6
+  ],
   "rfkill": [
    "rfkill",
    6
+  ],
+  "rlogin": [
+   "rlogin",
+   20
   ],
   "rm": [
    "rm -rf",
@@ -482,9 +1002,21 @@
    "rmdir",
    35
   ],
+  "route": [
+   "route add",
+   15
+  ],
+  "routeadm": [
+   "routeadm",
+   1
+  ],
   "rpcgen": [
    "rpcgen",
    2
+  ],
+  "rsh": [
+   "rsh command",
+   1
   ],
   "rtcwake": [
    "rtcwake",
@@ -493,6 +1025,10 @@
   "runat": [
    "runat",
    3
+  ],
+  "runuser": [
+   "runuser",
+   2
   ],
   "ruptime": [
    "ruptime",
@@ -514,9 +1050,21 @@
    "sccs",
    93
   ],
+  "screencapture": [
+   "screencapture",
+   18
+  ],
+  "scutil": [
+   "scutil",
+   1
+  ],
   "sdiff": [
    "sdiff",
    1
+  ],
+  "sendmail": [
+   "sendmail",
+   140
   ],
   "setfacl": [
    "setfacl",
@@ -562,17 +1110,57 @@
    "shuf",
    33
   ],
+  "shutdown": [
+   "shutdown command",
+   17
+  ],
+  "slabtop": [
+   "slabtop",
+   2
+  ],
+  "smbadm": [
+   "smbadm",
+   1
+  ],
+  "sntp": [
+   "sntp",
+   20
+  ],
   "sockstat": [
    "sockstat",
    1
+  ],
+  "softwareupdate": [
+   "softwareupdate",
+   11
+  ],
+  "spctl": [
+   "spctl",
+   12
+  ],
+  "spindump": [
+   "spindump",
+   4
+  ],
+  "ss": [
+   "ss -tulpn",
+   5
   ],
   "ssh-copy-id": [
    "ssh-copy-id",
    10
   ],
+  "ssh-keygen": [
+   "ssh-keygen",
+   52
+  ],
   "stdbuf": [
    "stdbuf",
    6
+  ],
+  "strace": [
+   "strace",
+   191
   ],
   "stty": [
    "stty",
@@ -586,6 +1174,14 @@
    "sudo",
    1953
   ],
+  "sulogin": [
+   "sulogin",
+   1
+  ],
+  "sw_vers": [
+   "sw_vers",
+   3
+  ],
   "swapoff": [
    "swapoff",
    13
@@ -594,6 +1190,18 @@
    "swapon",
    19
   ],
+  "sysctl": [
+   "sysctl",
+   161
+  ],
+  "sysrc": [
+   "sysrc",
+   4
+  ],
+  "systemctl": [
+   "systemctl",
+   243
+  ],
   "tail": [
    "tail -f",
    52
@@ -601,6 +1209,18 @@
   "tar": [
    "tar xvf",
    12
+  ],
+  "taskset": [
+   "taskset",
+   18
+  ],
+  "tccutil": [
+   "tccutil",
+   4
+  ],
+  "tcpdump": [
+   "tcpdump",
+   122
   ],
   "telnet": [
    "telnet",
@@ -614,6 +1234,18 @@
    "usr/bin/time",
    12
   ],
+  "timedatectl": [
+   "timedatectl",
+   5
+  ],
+  "tmutil": [
+   "tmutil",
+   13
+  ],
+  "tnftp": [
+   "tnftp",
+   2
+  ],
   "tput": [
    "tput",
    22
@@ -621,6 +1253,10 @@
   "tr": [
    "tr -d",
    27
+  ],
+  "tracepath": [
+   "tracepath",
+   6
   ],
   "traceroute": [
    "traceroute",
@@ -633,6 +1269,18 @@
   "tsort": [
    "tsort",
    7
+  ],
+  "tune2fs": [
+   "tune2fs",
+   2
+  ],
+  "tunefs": [
+   "tunefs",
+   4
+  ],
+  "uclampset": [
+   "uclampset",
+   1
   ],
   "umount": [
    "umount",
@@ -662,6 +1310,22 @@
    "unzip",
    248
   ],
+  "useradd": [
+   "useradd",
+   40
+  ],
+  "userdel": [
+   "userdel",
+   1
+  ],
+  "usermod": [
+   "usermod",
+   11
+  ],
+  "uucico": [
+   "uucico",
+   7
+  ],
   "uucp": [
    "uucp",
    106
@@ -682,13 +1346,25 @@
    "uustat",
    5
   ],
+  "uuxqt": [
+   "uuxqt",
+   5
+  ],
   "vdir": [
    "vdir",
    1
   ],
+  "veriexec": [
+   "veriexec",
+   5
+  ],
   "vi": [
    "in vi",
    84
+  ],
+  "vipw": [
+   "vipw",
+   1
   ],
   "visudo": [
    "visudo",
@@ -702,6 +1378,10 @@
    "w command",
    2
   ],
+  "watch": [
+   "watch -n",
+   10
+  ],
   "wc": [
    "wc -l",
    157
@@ -713,6 +1393,10 @@
   "wget": [
    "wget",
    433
+  ],
+  "whatis": [
+   "whatis command",
+   1
   ],
   "whereis": [
    "whereis",
@@ -734,9 +1418,33 @@
    "xargs",
    281
   ],
+  "xattr": [
+   "xattr",
+   86
+  ],
+  "xcode-select": [
+   "xcode-select",
+   9
+  ],
+  "xcodebuild": [
+   "xcodebuild",
+   46
+  ],
+  "xcrun": [
+   "xcrun",
+   18
+  ],
   "xgettext": [
    "xgettext",
    3
+  ],
+  "xinit": [
+   "xinit",
+   11
+  ],
+  "xrdb": [
+   "xrdb",
+   6
   ],
   "xz": [
    "xz utils",
@@ -749,6 +1457,26 @@
   "zcat": [
    "zcat",
    19
+  ],
+  "zgrep": [
+   "zgrep",
+   8
+  ],
+  "zip": [
+   "zip command",
+   4
+  ],
+  "zoneadm": [
+   "zoneadm",
+   1
+  ],
+  "zonecfg": [
+   "zonecfg",
+   1
+  ],
+  "zpool": [
+   "zpool",
+   81
   ],
   "zramctl": [
    "zramctl",

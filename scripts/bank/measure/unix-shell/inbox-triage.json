@@ -11,6 +11,57 @@
    "why": "ABS is a scripting language, not a command shell"
   }
  ],
+ "AT&T's Experimental Toolchest": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "Name of an AT&T toolchest, not a shell."
+  }
+ ],
+ "Adventure Shell": [
+  {
+   "first_why": "Real novelty text-adventure shell, but it's unclear whether it counts as a Unix shell.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "Can't confirm advsh as a real shell project without a source."
+  }
+ ],
+ "Akanga": [
+  {
+   "first_why": "Can't confirm Akanga as a real, notable shell.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "Possibly an rc-derived shell, but can't confirm without a source."
+  }
+ ],
+ "Android shell (mksh)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 04:43 UTC",
+   "why": ""
+  }
+ ],
+ "Cicada": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "Cicada is a real Unix shell written in Rust."
+  }
+ ],
  "Dancer's Shell": [
   {
    "outcome": "accepted",
@@ -34,6 +85,22 @@
    "verdict": "not asked",
    "when": "2026-12-22 06:07 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 04:43 UTC",
+   "why": ""
+  }
+ ],
+ "Hamilton": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "Company or person name, not a shell."
   }
  ],
  "Hamilton C shell": [
@@ -46,6 +113,18 @@
    "verdict": "reject",
    "when": "2026-12-18 03:04 UTC",
    "why": "Windows C shell; Windows command interpreters are out of scope"
+  }
+ ],
+ "Inferno sh": [
+  {
+   "first_why": "Inferno's shell is real, but Inferno is not clearly Unix-like.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "Inferno's shell; Plan 9 lineage, which scope counts as Unix-like."
   }
  ],
  "Inferno shell": [
@@ -70,6 +149,45 @@
    "verdict": "accept",
    "when": "2026-12-18 03:04 UTC",
    "why": "Janet Shell (janetsh): interactive Unix shell built on the Janet language"
+  }
+ ],
+ "KornShell (ksh)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 04:43 UTC",
+   "why": ""
+  }
+ ],
+ "KornShell 88 (ksh88)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 04:43 UTC",
+   "why": ""
+  }
+ ],
+ "KornShell 93 (ksh93)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 04:43 UTC",
+   "why": ""
+  }
+ ],
+ "MKS Korn Shell": [
+  {
+   "first_why": "Commercial ksh clone, mainly for Windows; may be a ksh variant.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "Korn shell clone for Windows/DOS; Windows interpreters are out."
   }
  ],
  "Mash": [
@@ -99,6 +217,15 @@
    "why": "Neugram is a Go-based language with a shell mode"
   }
  ],
+ "Omnium Software Engineering": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "Company name, not a shell."
+  }
+ ],
  "P.I.P.S": [
   {
    "first_why": "P.I.P.S. is a POSIX layer for OS/390 with a shell; unclear",
@@ -109,6 +236,30 @@
    "verdict": "reject",
    "when": "2026-12-18 03:04 UTC",
    "why": "P.I.P.S. is Symbian's POSIX library layer, not a shell"
+  }
+ ],
+ "Qshell": [
+  {
+   "first_why": "Qshell is IBM i's ksh-like shell; IBM i isn't clearly Unix-like.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "IBM i ksh-like shell; Wikipedia categorizes it under Unix shells."
+  }
+ ],
+ "SHCL": [
+  {
+   "first_why": "Shell Common Lisp is obscure; I can't confirm it as a shell.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "Real POSIX shell written in Common Lisp, a language-based shell."
   }
  ],
  "Shell++": [
@@ -127,6 +278,15 @@
    "verdict": "accept",
    "when": "2026-12-18 03:04 UTC",
    "why": "Shok is a real shell project listed in shell lists"
+  }
+ ],
+ "Tcl": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "Tcl is a language, not a Unix shell."
   }
  ],
  "Xiki": [
@@ -152,6 +312,22 @@
    "verdict": "not asked",
    "when": "2026-12-22 06:07 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 04:43 UTC",
+   "why": ""
+  }
+ ],
+ "Zoidberg": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "Zoidberg (zoid) is a real Perl-based Unix shell."
   }
  ],
  "Zrc": [
@@ -198,6 +374,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 06:07 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 04:43 UTC",
+   "why": ""
   }
  ],
  "dtksh": [
@@ -216,6 +399,27 @@
    "verdict": "accept",
    "when": "2026-12-18 03:04 UTC",
    "why": "execline is a real scripting language and command interpreter from skarnet"
+  }
+ ],
+ "git-shell": [
+  {
+   "first_why": "Restricted login shell for git, not a general interpreter.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "Restricted login shell limited to git commands, not a general interpreter."
+  }
+ ],
+ "github .com /att /ast": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "A URL fragment, not a shell name."
   }
  ],
  "ibsh": [
@@ -252,6 +456,30 @@
    "why": "klish: Cisco-style interactive command shell for Linux/BSD, in FreeBSD shells category"
   }
  ],
+ "ksh2020": [
+  {
+   "first_why": "AT&T ksh93 fork; could be an alias of ksh93.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "Named AT&T ksh93 fork; scope counts forks with their own name."
+  }
+ ],
+ "ksh86": [
+  {
+   "first_why": "Early 1986 Korn shell version; unclear if it counts separately.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "Named Korn shell release, like the listed ksh88 and ksh93."
+  }
+ ],
  "ksh93u+m": [
   {
    "of": "ksh93",
@@ -260,6 +488,15 @@
    "verdict": "alias",
    "when": "2026-12-22 06:07 UTC",
    "why": "ksh93u+m is a maintained version of ksh93, not a separate shell."
+  }
+ ],
+ "lash": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "lash was BusyBox's historical small shell."
   }
  ],
  "mash (Inferno shell)": [
@@ -276,6 +513,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 06:07 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 04:43 UTC",
+   "why": ""
   }
  ],
  "rash": [
@@ -287,6 +531,48 @@
    "why": "Rash is a real Racket-based shell, listed in openSUSE System/Shells."
   }
  ],
+ "rbash": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "Scope says rbash is a restricted mode, not a separate shell."
+  }
+ ],
+ "rksh": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "Restricted ksh mode, like rbash; not a separate shell."
+  }
+ ],
+ "rssh": [
+  {
+   "first_why": "Restricted scp/sftp shell, not a general command interpreter.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "Restricts logins to scp/sftp; not a command interpreter."
+  }
+ ],
+ "scponly": [
+  {
+   "first_why": "Restricted scp/sftp-only shell; borderline membership.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "scp/sftp-only restricted login, not a command interpreter."
+  }
+ ],
  "shed": [
   {
    "outcome": "accepted",
@@ -294,6 +580,60 @@
    "verdict": "accept",
    "when": "2026-12-18 03:04 UTC",
    "why": "shed is a listed Unix shell project on GitHub"
+  }
+ ],
+ "smrsh": [
+  {
+   "first_why": "Sendmail restricted shell for mail programs; borderline.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "Sendmail's restricted program launcher, not a general shell."
+  }
+ ],
+ "sudosh": [
+  {
+   "first_why": "Logging sudo shell wrapper; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "Logging wrapper that launches another shell; not itself one."
+  }
+ ],
+ "tksh": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "tksh is a real Korn shell variant with Tk."
+  }
+ ],
+ "wksh": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "wksh is a real windowing Korn shell."
+  }
+ ],
+ "xs": [
+  {
+   "first_why": "xs is an es-derived shell, but I can't confirm it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "xs, the extensible shell, is a real fork of es."
   }
  ]
 }

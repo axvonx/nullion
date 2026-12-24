@@ -1,0 +1,1329 @@
+# Missed-guess triage: 2026-12-22-source-gap.md (2026-12-22)
+
+## bug · Name a type of bug
+
+- lock order inversion (×1): **in the Inbox only: still rejected in play until promoted**
+- Y2K22 (×1): **to the Inbox** (judge unsure) as Y2K22 (leak): Possibly a real date-rollover bug name, but I can't verify it.
+- Year 2036 problem (×1): **to the Inbox** as Year 2036 problem (race): The NTP era rollover defect in 2036, a named time-handling bug.
+- alloc-dealloc mismatch (×1): **to the Inbox** as Alloc-dealloc mismatch (leak): A named memory defect where allocation and deallocation calls don't match, also a Clang analyzer checker.
+- arithmetic underflow (×1): the model's name 'Integer underflow' is already in the bank: A named class of arithmetic defect (CWE-191).
+- cache stampede (×1): **to the Inbox** as Cache stampede (race): A named concurrency problem where many requests miss a cache at once (also called dogpiling).
+- clipping (×1): **to the Inbox** as Clipping (npe): A named graphics and game defect where geometry passes through other geometry or gets cut off.
+- core leak (×1): **to the Inbox** (judge unsure) as core leak (leak): Not a term I recognise; it may be a loose variant of memory leak.
+- desync (×1): **to the Inbox** as Desync (race): A named multiplayer defect where clients' game states diverge.
+- dirty read (×1): **to the Inbox** as Dirty read (race): A named database concurrency anomaly reading uncommitted data.
+- double encoding (×1): **to the Inbox** as Double encoding (leak): A named encoding defect where data is encoded twice, common in URL and web handling.
+- endianness bug (×1): **to the Inbox** as Endianness bug (leak): A named defect from misreading byte order between systems.
+- goroutine leak (×1): **to the Inbox** as Goroutine leak (leak): A named Go defect where goroutines never terminate.
+- infinite recursion (×1): **to the Inbox** as Infinite recursion (npe): A named defect where a function calls itself without a base case, causing stack overflow.
+- leap second bug (×1): **to the Inbox** as Leap second bug (race): A named time defect caused by handling of leap seconds, such as the 2012 outages.
+- lock inversion (×1): **to the Inbox** as Lock inversion (race): A named deadlock-risk defect where locks are acquired in inconsistent order.
+- memory corruption glitch (×1): the model's name 'Memory corruption' is already in the bank: Names the recognised defect class of memory corruption; 'glitch' is filler.
+- memory smash (×1): **to the Inbox** (judge unsure) as memory smash (leak): Not a term I recognise; it resembles 'stack smashing' but may not be a named defect.
+- metastability (×1): **to the Inbox** as Metastability (heisenbug): A named hardware timing defect (metastability failure) in digital circuits and synchronizers.
+- misaligned access (×1): **to the Inbox** as Misaligned access (leak): A named defect where data is read or written at an address violating alignment rules.
+- misaligned pointer (×1): **to the Inbox** as Misaligned pointer (leak): A named undefined-behaviour defect, flagged by UBSan as misaligned-pointer-use.
+- missing break statement (×1): **to the Inbox** as Missing break statement (off-by-one): A well-known switch fallthrough defect that most programmers would recognise.
+- missing memory barrier (×1): **to the Inbox** as Missing memory barrier (heisenbug): A named concurrency defect where memory ordering guarantees are absent.
+- missing unlock (×1): **to the Inbox** as Missing unlock (leak): A named locking defect where a lock is never released.
+- obi-wan error (×1): **to the Inbox** (judge unsure) as obi-wan error (leak): Sounds like a pop-culture joke, and I can't verify it as a named defect.
+- operator precedence error (×1): **to the Inbox** as Operator precedence error (npe): A named class of expression defect where operators bind in an unintended order.
+- overrun screw (×1): **to the Inbox** as Overrun screw (race): Jargon File term for a bug where a loop overruns its bounds and overwrites code or data.
+- phantom read (×1): **to the Inbox** as Phantom read (race): A named database concurrency anomaly where a re-run query returns rows inserted by another transaction.
+- precedence lossage (×1): **to the Inbox** as Precedence lossage (race): Jargon File term for a bug caused by operator precedence errors, often in C macros.
+- refcount leak (×1): **to the Inbox** as Reference count leak (leak): A named memory-management defect where an object's reference count is never decremented, so it is never freed.
+- rowhammer (×1): **to the Inbox** as Rowhammer (race): A named DRAM defect where repeated row access flips bits in neighbouring rows.
+- secondary damage (×1): **to the Inbox** (judge unsure) as secondary damage (heisenbug): Possibly a Jargon File term for collateral damage from a bug, but I cannot confirm it is a named bug kind.
+- signed integer overflow (×1): **to the Inbox** as Signed integer overflow (npe): A named C/C++ undefined-behaviour defect class where a signed arithmetic result exceeds its type's range.
+- sleep in atomic context (×1): **to the Inbox** as Sleep in atomic context (race): A named Linux kernel bug class where a sleeping call runs while in an atomic section, logged as 'scheduling while atomic'.
+- soft error (×1): **to the Inbox** as Soft error (race): A named transient hardware fault, typically a radiation-induced bit flip, that corrupts data without permanent damage.
+- split brain (×1): **to the Inbox** as Split brain (leak): A named distributed-systems failure where a cluster partitions and multiple nodes each act as the primary.
+- stack exhaustion (×1): **to the Inbox** as Stack exhaustion (leak): A named defect where call-stack space runs out, usually from unbounded or deep recursion.
+- stale closure (×1): **to the Inbox** as Stale closure (race): A named JavaScript and React defect where a closure captures outdated variable values.
+- static initialization order fiasco (×1): **to the Inbox** as Static initialization order fiasco (race): A named C++ defect from the FAQ where globals in different translation units depend on undefined initialization order.
+- strict aliasing violation (×1): **to the Inbox** as Strict aliasing violation (race): A named C/C++ undefined-behaviour defect where an object is accessed through an incompatible pointer type.
+- stuck-at fault (×1): **to the Inbox** as Stuck-at fault (leak): A named hardware fault model where a signal or node is permanently stuck at logic 0 or 1.
+- truncation error (×1): **to the Inbox** (judge unsure) as truncation error (npe): Truncation error is a real term, but it may denote approximation error rather than a defect, so I cannot tell.
+- write hole (×1): **to the Inbox** as Write hole (race): A named RAID defect where a power failure during a stripe write leaves parity inconsistent with data.
+- write skew (×1): **to the Inbox** as Write skew (race): A named database concurrency anomaly where transactions read overlapping data and write disjoint rows, breaking an invariant.
+
+## cad-software · Name a CAD program
+
+- CGM (×1): **in the Inbox only: still rejected in play until promoted**
+- CLO 3D (×1): **in the Inbox only: still rejected in play until promoted**
+- AD-2000 (×1): not an answer: AD-2000 is a German pressure-vessel design code, not a CAD program.
+- Advance Steel (×1): **to the Inbox** as Advance Steel (leak): Autodesk's structural steel detailing CAD software.
+- Applicon BRAVO (×1): **to the Inbox** as Applicon BRAVO (heisenbug): Historical CAD/CAM system from Applicon, sold in the 1970s and 1980s.
+- Arcol (×1): **to the Inbox** (judge unsure) as Arcol (heisenbug): I cannot confidently identify a CAD program by this name.
+- AutoCAD Mechanical (×1): **to the Inbox** as AutoCAD Mechanical (leak): Autodesk's mechanical-drafting vertical product built on AutoCAD.
+- Autodesk Forma (×1): **to the Inbox** as Autodesk Forma (leak): Autodesk's building design and analysis tool for architectural massing, formerly Spacemaker.
+- Bentley OpenPlant (×1): **to the Inbox** as Bentley OpenPlant (leak): Bentley's 3D plant and piping design CAD application.
+- CADMATIC (×1): **to the Inbox** as CADMATIC (race): Finnish 3D plant design CAD software.
+- CADWorx (×1): **to the Inbox** as CADWorx (race): AutoCAD-based plant design CAD suite from Hexagon.
+- CADian (×1): **to the Inbox** (judge unsure) as CADian (heisenbug): I cannot confidently identify a CAD program by this name.
+- CAXA (×1): **to the Inbox** as CAXA (leak): CAXA is a Chinese CAD/CAM software company and its product line.
+- Cascade Studio (×1): **to the Inbox** as Cascade Studio (race): Browser-based CAD environment built on OpenCascade by Matt Ferraro.
+- Chili3D (×1): **to the Inbox** as Chili3D (race): Open-source web-based 3D CAD application.
+- Convergence Geometric Modeler (×1): **to the Inbox** (judge unsure) as Convergence Geometric Modeler (race): I cannot confidently identify a CAD program or kernel by this name.
+- Curv (×1): **to the Inbox** as Curv (race): Doug Moen's functional geometry language and CAD tool for 3D modeling.
+- Dune 3D (×1): **to the Inbox** as Dune 3D (race): Open-source parametric 3D CAD program for designing mechanical parts and electronics enclosures.
+- EPLAN Electric P8 (×1): **to the Inbox** as EPLAN Electric P8 (race): EPLAN's electrical control-system CAD software.
+- Fornjot (×1): **to the Inbox** as Fornjot (race): Open-source B-rep CAD kernel and application written in Rust.
+- Fujitsu ICAD (×1): **to the Inbox** as Fujitsu ICAD (heisenbug): Historical CAD system developed by Fujitsu.
+- Generic CADD (×1): **to the Inbox** as Generic CADD (race): Historical DOS-era CAD program by Generic Software, later part of Bentley.
+- Gerber AccuMark (×1): **to the Inbox** as Gerber AccuMark (race): Gerber Technology's CAD system for apparel pattern making and grading.
+- Granite (×1): **to the Inbox** (judge unsure) as Granite (heisenbug): I cannot confidently identify a CAD program by this name.
+- Jw_cad (×1): **to the Inbox** as Jw_cad (race): Free Japanese 2D architectural CAD program.
+- KLayout (×1): **to the Inbox** as KLayout (race): Open-source IC layout viewer and editor for chip design.
+- ManifoldCAD (×1): **to the Inbox** as ManifoldCAD (race): Browser-based CAD tool built on the Manifold geometry library.
+- MatrixGold (×1): **to the Inbox** as MatrixGold (heisenbug): Matrix Software's historical CAD/CAM system for mechanical design.
+- Maxsurf (×1): **to the Inbox** as Maxsurf (race): Bentley's naval architecture CAD tool for hull and ship surface design.
+- NAPA (×1): **to the Inbox** as NAPA (heisenbug): NAPA Ltd's ship design and naval architecture CAD software.
+- Ondsel ES (×1): **to the Inbox** as Ondsel ES (race): Ondsel's enterprise edition of the FreeCAD-based parametric 3D CAD.
+- OpenBuildings Designer (×1): **to the Inbox** as OpenBuildings Designer (race): Bentley's architectural and building CAD/BIM application.
+- OpenPlant Modeler (×1): **to the Inbox** as OpenPlant Modeler (heisenbug): Bentley's CAD application for plant and piping design.
+- Optitex (×1): **to the Inbox** as Optitex (race): CAD software for 2D pattern making and 3D garment design.
+- PDGS (×1): **to the Inbox** as PDGS (heisenbug): Intergraph's Plant Design Graphics System, a historical plant-design CAD.
+- Replicad (×1): **to the Inbox** as Replicad (race): Open-source JavaScript CAD library built on the OpenCascade geometry kernel.
+- SDS/2 (×1): **to the Inbox** as SDS/2 (race): Design Data's structural steel detailing CAD system.
+- SKiDL (×1): **to the Inbox** as SKiDL (heisenbug): Python library for describing electronic circuit schematics as code for electronic CAD.
+- STRIM (×1): **to the Inbox** (judge unsure) as STRIM (heisenbug): I do not recognise this as a CAD program.
+- Seamly2D (×1): **to the Inbox** as Seamly2D (heisenbug): Open-source pattern-making CAD for sewing patterns, forked from Valentina.
+- ShipConstructor (×1): **to the Inbox** as ShipConstructor (race): CAD system for shipbuilding and steel structure design, built on AutoCAD.
+- Sketchpad III (×1): **to the Inbox** as Sketchpad III (heisenbug): Historical 1960s 3D successor to Ivan Sutherland's Sketchpad drawing system.
+- Snaptrude (×1): **to the Inbox** as Snaptrude (race): Web-based BIM and architectural 3D design tool.
+- SolidPython (×1): **to the Inbox** as SolidPython (race): Python front end that generates OpenSCAD parametric CAD code.
+- Tanner L-Edit (×1): **to the Inbox** as Tanner L-Edit (race): Tanner EDA's integrated-circuit layout editor for electronic CAD.
+- VersaCAD (×1): **to the Inbox** as VersaCAD (race): Historical PC-based 2D and 3D CAD system from the 1980s.
+- Xschem (×1): **to the Inbox** as Xschem (heisenbug): Open-source schematic capture program for electronic circuit design.
+- Zoo Design Studio (×1): **to the Inbox** as Zoo Design Studio (race): Zoo (KittyCAD) CAD application, including text-to-CAD design.
+- exocad (×1): **to the Inbox** as exocad (race): Dental CAD software for designing restorations and prosthetics.
+- gdsfactory (×1): **to the Inbox** as gdsfactory (heisenbug): Python library for programmatic chip and photonic layout design in GDS.
+- nTop (×1): **to the Inbox** as nTop (race): nTopology's engineering design platform for implicit-geometry CAD.
+- openNURBS (×1): **to the Inbox** as openNURBS (heisenbug): Open-source C++ NURBS geometry library from McNeel, used as a geometry kernel.
+- pythonOCC (×1): **to the Inbox** as pythonOCC (race): A Python binding for the OpenCASCADE geometry kernel, used to build CAD models and documented on its project site.
+
+## chatbot · Name a chatbot or AI assistant
+
+- Claude Code (×1): **in the Inbox only: still rejected in play until promoted**
+- Aider (×1): **to the Inbox** as Aider (heisenbug): Open-source terminal AI pair-programming assistant that works as a conversational coding agent.
+- Anima (×1): **to the Inbox** as Anima (heisenbug): Anima AI, a conversational AI companion chat app.
+- Anna (×1): **to the Inbox** as Anna (race): IKEA's virtual shopping assistant chatbot, Anna.
+- Aria (×1): **to the Inbox** as Aria (race): Opera's built-in AI chatbot in its browser.
+- Ask Anna (×1): **to the Inbox** (judge unsure) as Ask Anna (heisenbug): Could be a regional or branded name for IKEA's Anna, but I can't confirm it.
+- Ask Jenn (×1): **to the Inbox** as Ask Jenn (heisenbug): Alaska Airlines' virtual assistant chatbot, Jenn.
+- Aura (×1): **to the Inbox** as Aura (race): Deutsche Telekom's conversational AI assistant, Aura.
+- AutoTutor (×1): **to the Inbox** as AutoTutor (heisenbug): Conversational intelligent tutoring agent developed at the University of Memphis.
+- Chip Vivant (×1): **to the Inbox** (judge unsure) as Chip Vivant (heisenbug): I don't recognise this as a chatbot or assistant.
+- Cline (×1): **to the Inbox** as Cline (heisenbug): Open-source AI coding agent with a chat interface, formerly Claude Dev.
+- Clova X (×1): **to the Inbox** as CLOVA X (heisenbug): Naver's conversational AI chatbot.
+- Cora (×1): **to the Inbox** (judge unsure) as Cora (heisenbug): There may be a bank or company assistant called Cora, but I can't confirm one.
+- Djingo (×1): **to the Inbox** (judge unsure) as Djingo (heisenbug): Possibly a French voice or chat assistant, but I can't confirm it.
+- Duck.ai (×1): **to the Inbox** as Duck.ai (heisenbug): DuckDuckGo's anonymous AI chat assistant.
+- DuerOS (×1): **to the Inbox** as DuerOS (heisenbug): Baidu's conversational AI voice assistant platform.
+- Einstein Copilot (×1): **to the Inbox** as Einstein Copilot (heisenbug): Salesforce's conversational AI assistant.
+- Ellie (×1): **to the Inbox** as Ellie (race): USC's SimSensei virtual human conversational agent.
+- Emma (×1): **to the Inbox** (judge unsure) as Emma (heisenbug): Several assistants may share this name, but I can't identify a specific one.
+- Fargo (×1): **to the Inbox** as Fargo (race): Wells Fargo's virtual assistant chatbot.
+- Gemini Code Assist (×1): **to the Inbox** as Gemini Code Assist (heisenbug): Google's AI coding assistant with a chat interface, built on Gemini.
+- GitHub Copilot (×1): **to the Inbox** as GitHub Copilot (npe): GitHub's AI coding assistant, with a conversational chat mode.
+- GitHub Copilot Chat (×1): **to the Inbox** as GitHub Copilot Chat (race): GitHub Copilot's conversational chat interface.
+- GitLab Duo Chat (×1): **to the Inbox** as GitLab Duo Chat (heisenbug): GitLab's conversational AI assistant.
+- JUPITER (×1): **to the Inbox** (judge unsure) as JUPITER (heisenbug): I don't recognise this as a chatbot or assistant.
+- Jabberwock (×1): the model's name 'Jabberwacky' is already in the bank: Near-miss spelling of Jabberwacky, Rollo Carpenter's 1997 conversational chatbot.
+- Jenn (×1): **to the Inbox** (judge unsure) as Jenn (race): I can't place a named chatbot called Jenn with confidence, so it goes to a reviewer.
+- Joule (×1): **to the Inbox** as Joule (race): SAP Joule is SAP's generative-AI conversational assistant.
+- Julie (×1): **to the Inbox** (judge unsure) as Julie (race): I can't identify a specific named chatbot called Julie, so it goes to a reviewer.
+- Khoj (×1): **to the Inbox** as Khoj (race): Khoj is an open-source AI personal assistant and chat app on GitHub (khoj-ai/khoj).
+- Kindroid (×1): **to the Inbox** as Kindroid (race): Kindroid is an AI companion chatbot app.
+- Leon (×1): **to the Inbox** as Leon (race): Leon is an open-source personal voice assistant project on GitHub (leon-ai/leon).
+- Rufus (×1): **to the Inbox** as Rufus (leak): Rufus is Amazon's conversational shopping assistant.
+- SHRDLU (×1): **to the Inbox** as SHRDLU (race): SHRDLU, by Terry Winograd (1970), is a natural-language program that converses about a blocks world.
+- SUSI.AI (×1): **to the Inbox** as SUSI.AI (heisenbug): SUSI.AI is an open-source voice assistant developed by FOSSASIA.
+- Slackbot (×1): **to the Inbox** as Slackbot (npe): Slackbot is Slack's built-in bot, which has conversational chat features.
+- Sourcegraph Cody (×1): **to the Inbox** as Sourcegraph Cody (race): Cody is Sourcegraph's conversational AI coding assistant.
+- SparkDesk (×1): **to the Inbox** as SparkDesk (heisenbug): SparkDesk is iFlytek's chatbot and large-model assistant.
+- Suzette (×1): **to the Inbox** (judge unsure) as Suzette (heisenbug): I can't identify a specific named chatbot called Suzette, so it goes to a reviewer.
+- TRAINS (×1): **to the Inbox** as TRAINS (heisenbug): TRAINS was a University of Rochester dialogue system for conversational planning in a railway domain.
+- Tess (×1): **to the Inbox** as Tess (heisenbug): Tess was X2AI's AI chatbot for mental health support.
+- Xiao AI (×1): **to the Inbox** as Xiao AI (race): Xiao AI (Xiaoai) is Xiaomi's voice assistant.
+- Youper (×1): **to the Inbox** as Youper (heisenbug): Youper is an AI-powered mental health chatbot app.
+- iFlytek Spark (×1): **to the Inbox** as iFlytek Spark (heisenbug): iFlytek Spark (Xinghuo) is iFlytek's chatbot and large-model assistant, also known as SparkDesk.
+
+## ci-service · Name a continuous integration service
+
+- 0-Day CI (×1): **to the Inbox** as 0-day CI (race): Intel's 0-day CI service builds and tests every patch posted to Linux kernel mailing lists.
+- 0-day kernel test robot (×1): **to the Inbox** as 0-day kernel test robot (race): Intel's kernel test robot, the same 0-day system, automatically builds and tests kernel changes.
+- Alibaba Cloud Flow (×1): **to the Inbox** as Alibaba Cloud Flow (race): Alibaba Cloud's DevOps platform (Yunxiao Flow) provides hosted CI/CD pipelines.
+- BK-CI (×1): **to the Inbox** as BK-CI (race): Tencent's BlueKing CI (BK-CI) is a hosted and self-hostable continuous integration platform.
+- BuildHive (×1): **to the Inbox** (judge unsure) as BuildHive (race): I do not recognise this as a known CI system.
+- CI Joe (×1): not an answer: A pun on GI Joe, not a named CI system.
+- CKI (×1): **to the Inbox** as CKI (race): Continuous Kernel Integration, Red Hat's project that automatically tests kernel changes.
+- CODING CI (×1): **to the Inbox** as CODING CI (race): Tencent CODING DevOps includes a hosted CI service that builds and tests on each commit.
+- CruiseControl.rb (×1): **to the Inbox** as CruiseControl.rb (race): ThoughtWorks' Ruby continuous integration server, a named CI tool.
+- Cuirass (×1): **to the Inbox** as Cuirass (heisenbug): GNU Guix's continuous integration tool that builds packages on each change.
+- Draco.NET (×1): **to the Inbox** as Draco.NET (heisenbug): An early open-source .NET continuous integration server.
+- Duty (×1): **to the Inbox** (judge unsure) as Duty (heisenbug): I do not recognise this as a known CI system.
+- ElectricCommander (×1): **to the Inbox** as ElectricCommander (heisenbug): Electric Cloud's build and release automation server, used for continuous integration.
+- Gaia (×1): **to the Inbox** (judge unsure) as Gaia (heisenbug): I do not recognise this as a specific CI system.
+- Garnix (×1): **to the Inbox** as Garnix (heisenbug): garnix.io is a hosted CI service for Nix flakes.
+- Gitee Go (×1): **to the Inbox** as Gitee Go (race): Gitee's built-in CI/CD product that runs pipelines on code changes.
+- Harbormaster (×1): **to the Inbox** as Harbormaster (race): Phabricator's build and CI component that builds and tests diffs.
+- IBM Cloud Continuous Delivery (×1): **to the Inbox** as IBM Cloud Continuous Delivery (race): IBM Cloud's hosted toolchain service providing CI build and test pipelines.
+- JetBrains Space Automation (×1): **to the Inbox** as JetBrains Space Automation (race): The CI/CD automation module of JetBrains Space.
+- Kokoro (×1): **to the Inbox** as Kokoro (race): Google's internal continuous integration system, described in published accounts.
+- Launchpad build farm (×1): **to the Inbox** (judge unsure) as Launchpad build farm (race): A package build service for Ubuntu uploads rather than a named CI system, so I cannot tell.
+- Luntbuild (×1): **to the Inbox** as Luntbuild (heisenbug): An open-source Java continuous build and integration tool.
+- OCI DevOps Build (×1): **to the Inbox** as OCI DevOps Build (heisenbug): Oracle Cloud Infrastructure DevOps build pipelines that automatically build and test code.
+- OCaml-CI (×1): **to the Inbox** as OCaml-CI (heisenbug): ocaml-ci, a continuous integration service for OCaml projects built on ocurrent.
+- OfBorg (×1): **to the Inbox** as OfBorg (heisenbug): The NixOS project's build bot that automatically builds pull requests.
+- OpenShift Pipelines (×1): **to the Inbox** as OpenShift Pipelines (leak): Red Hat's Tekton-based CI/CD system for OpenShift, which runs builds and tests on triggers such as code commits.
+- PHP Censor (×1): **to the Inbox** as PHP Censor (race): Open-source, self-hosted CI server for PHP projects that builds and tests on each push.
+- PHPCI (×1): **to the Inbox** as PHPCI (race): The original name of the PHP Censor project, a self-hosted CI server for PHP.
+- Parabuild (×1): **to the Inbox** as Parabuild (heisenbug): Commercial continuous integration and build server from Viewtier Systems.
+- PostgreSQL Buildfarm (×1): **to the Inbox** as PostgreSQL Buildfarm (heisenbug): Volunteer-run farm of machines that automatically builds and tests PostgreSQL on new commits.
+- Radicle CI (×1): **to the Inbox** as Radicle CI (heisenbug): CI component of the Radicle peer-to-peer code collaboration stack, which runs builds on repository changes.
+- Unity Build Automation (×1): **to the Inbox** as Unity Build Automation (race): Unity's hosted service (formerly Unity Cloud Build) that automatically builds projects when code changes.
+- Yandex Cloud CI (×1): **to the Inbox** (judge unsure) as Yandex Cloud CI (race): I can't confirm that Yandex Cloud offers a product by this exact name, so it needs review.
+- buildbot-nix (×1): **to the Inbox** as buildbot-nix (heisenbug): Self-hosted NixOS module and integration that runs Buildbot as a CI system for Nix flakes.
+- debci (×1): **to the Inbox** as debci (race): Debian's continuous integration system, which runs autopkgtests on packages whenever they or their dependencies change.
+- openQA (×1): **to the Inbox** as openQA (race): openSUSE's self-hosted automated testing system, run on each new build to test distribution images.
+
+## code-smell · Name a code smell
+
+- Resource Optimism (×1): **in the Inbox only: still rejected in play until promoted**
+- 31 Flavors (×1): **to the Inbox** as 31 Flavors (race): Named anti-pattern for a class or enum that accumulates too many enumerated values.
+- Admin by Default (×1): **to the Inbox** (judge unsure) as Admin by Default (heisenbug): I don't recognise this as a named code smell; it may be a security-config term.
+- Baklava Code (×1): **to the Inbox** as Baklava Code (leak): Named smell for code with many layers of nested conditionals, like pastry layers.
+- Broken Modularization (×1): **to the Inbox** as Broken Modularization (leak): Design smell from Suryanarayana et al.'s catalogue, where modules are split or grouped wrongly.
+- Busy Database (×1): **to the Inbox** as Busy Database (race): Database performance anti-pattern from Smith and Williams, where the database is overloaded with chatty requests.
+- Busy Front End (×1): **to the Inbox** (judge unsure) as Busy Front End (heisenbug): I don't recognise this as a named smell; it may be a web performance term.
+- Chain Indexing (×1): **to the Inbox** (judge unsure) as Chain Indexing (heisenbug): I don't recognise this as a named smell or anti-pattern.
+- Chatty I/O (×1): **to the Inbox** as Chatty I/O (race): Performance anti-pattern from Smith and Williams for many small I/O operations instead of batched ones.
+- Classitis (×1): **to the Inbox** as Classitis (leak): Ousterhout's smell for the belief that more classes are always better, causing needless fragmentation.
+- Constructor Initialization (×1): **to the Inbox** (judge unsure) as Constructor Initialization (heisenbug): I don't recognise this as a named smell; it may be a generic description rather than a catalogue entry.
+- Cyclic Hierarchy (×1): **to the Inbox** (judge unsure) as Cyclic Hierarchy (race): Cyclic dependencies are a known smell, but I can't confirm this exact name is a catalogued term.
+- Data Transmission Without Compression (×1): **to the Inbox** as Data Transmission Without Compression (heisenbug): Listed performance anti-pattern from Smith and Williams for sending uncompressed data over the network.
+- Deficient Encapsulation (×1): **to the Inbox** as Deficient Encapsulation (race): Design smell from Suryanarayana et al. where internal state is exposed rather than hidden.
+- Distributed Monolith (×1): **to the Inbox** as Distributed Monolith (leak): Widely cited microservices anti-pattern for tightly coupled services that must deploy together.
+- Div Soup (×1): **to the Inbox** as Div Soup (leak): Well-known HTML anti-pattern for markup built from many non-semantic div elements.
+- Does More Than It Says (×1): **to the Inbox** (judge unsure) as Does More Than It Says (heisenbug): This resembles a misleading-name smell, but I can't confirm it as a catalogued term.
+- Duplicate Assert (×1): **to the Inbox** as Duplicate Assert (heisenbug): Test smell from Meszaros's xUnit Test Patterns for repeating the same assertion.
+- Durable Wakelock (×1): **to the Inbox** (judge unsure) as Durable Wakelock (heisenbug): This may be an Android power-management anti-pattern, but I can't confirm it from memory.
+- Empty Password (×1): **to the Inbox** as Empty Password (race): Security smell in Rahman et al.'s infrastructure-as-code study for a blank password in config.
+- Empty Test (×1): **to the Inbox** as Empty Test (leak): Test smell in published catalogues for a test method that contains no assertions or logic.
+- Excessive Setup (×1): **to the Inbox** (judge unsure) as Excessive Setup (race): Test-setup complaints are common, but I can't confirm this exact name is in a published catalogue.
+- Extraneous Fetching (×1): **to the Inbox** as Extraneous Fetching (race): Database performance anti-pattern from Smith and Williams for loading more data than is needed.
+- Functional Decomposition (×1): **to the Inbox** as Functional Decomposition (leak): Object-oriented anti-pattern from Brown et al. for writing procedural code in an OO language.
+- Get Method Does Not Return (×1): **to the Inbox** (judge unsure) as Get Method Does Not Return (heisenbug): I don't recognise this as a named smell; it reads like a description of a bug.
+- God Component (×1): **to the Inbox** as God Component (leak): Architecture anti-pattern for a single component that takes on too many responsibilities, a relative of the God Object.
+- Gradients Not Cleared Before Backward Propagation (×1): **to the Inbox** (judge unsure) as Gradients Not Cleared Before Backward Propagation (race): Reads like an ML training pitfall, not a named smell from a catalogue I can confirm.
+- Hard-coded Secret (×1): **to the Inbox** as Hard-coded Secret (npe): A named security smell in Rahman et al.'s infrastructure-as-code smell catalogue.
+- Hardcoded Endpoints (×1): **to the Inbox** (judge unsure) as Hardcoded Endpoints (race): Plausible configuration smell, but I cannot place it in a published catalogue.
+- Heavy AsyncTask (×1): **to the Inbox** as Heavy AsyncTask (race): A named Android smell in Reimann et al.'s catalogue of Android code smells.
+- Hub-Like Dependency (×1): **to the Inbox** as Hub-like Dependency (race): A named architectural smell in Garcia et al.'s comparative analysis of architectural smells.
+- Hub-like Modularization (×1): **to the Inbox** as Hub-like Modularization (race): A named design smell in Suryanarayana et al.'s Refactoring for Software Design Smells.
+- Hydra Code (×1): **to the Inbox** (judge unsure) as Hydra Code (heisenbug): I do not recognise this name from any smell catalogue.
+- Hyperparameter Not Explicitly Set (×1): **to the Inbox** (judge unsure) as Hyperparameter Not Explicitly Set (race): Possibly an ML smell from a recent catalogue, but I cannot confirm it.
+- Ignored Test (×1): **to the Inbox** as Ignored Test (npe): A named test smell in published test-smell catalogues.
+- Imperative Abstraction (×1): **to the Inbox** as Imperative Abstraction (leak): A named object-oriented smell: an operation modelled as a class instead of a function.
+- Improper Instantiation (×1): **to the Inbox** as Improper Instantiation (leak): A named anti-pattern in published object-oriented anti-pattern lists.
+- In-Place APIs Misused (×1): **to the Inbox** (judge unsure) as In-Place APIs Misused (heisenbug): I do not recognise this name from any catalogue.
+- Inappropriate Service Intimacy (×1): **to the Inbox** as Inappropriate Service Intimacy (race): A named microservice anti-pattern in Taibi, Lenarduzzi and Pahl's catalogue.
+- Incomplete Conditional (×1): **to the Inbox** (judge unsure) as Incomplete Conditional (race): Plausible-sounding, but I cannot place it in a published smell list.
+- Init OnDraw (×1): **to the Inbox** as Init OnDraw (race): A named Android smell for allocating objects inside onDraw, in Reimann et al.'s catalogue.
+- Insufficient Modularization (×1): **to the Inbox** as Insufficient Modularization (race): A named design smell in Suryanarayana et al.'s Refactoring for Software Design Smells.
+- Internal Getter/Setter (×1): **to the Inbox** (judge unsure) as Internal Getter/Setter (leak): Could be an informal smell name, but I cannot confirm it in a catalogue.
+- Is Returns More Than a Boolean (×1): **to the Inbox** (judge unsure) as Is Returns More Than a Boolean (leak): Describes a plausible smell, but I cannot place it in a published list.
+- Leaking Inner Class (×1): **to the Inbox** as Leaking Inner Class (leak): A named Android smell where a non-static inner class holds an outer reference and leaks it.
+- Leaky Encapsulation (×1): **to the Inbox** (judge unsure) as Leaky Encapsulation (leak): Plausible design-smell wording, but I cannot confirm a published source.
+- Member Ignoring Method (×1): **to the Inbox** as Member Ignoring Method (leak): A named object-oriented smell in published anti-pattern lists: a method that never uses its object's members.
+- Memory Not Freed (×1): not an answer: This is a plain description of a memory-leak bug, not a named smell.
+- Method Name and Return Type Are Opposite (×1): **to the Inbox** (judge unsure) as Method Name and Return Type Are Opposite (heisenbug): I do not recognise this name from any smell catalogue.
+- Microservice Greedy (×1): **to the Inbox** as Greedy Microservice (race): A named microservice anti-pattern in Taibi, Lenarduzzi and Pahl's catalogue.
+- Misplaced Attribute (×1): **to the Inbox** (judge unsure) as Misplaced Attribute (race): Plausible design-smell name, but I cannot confirm it in a published catalogue.
+- Missing Abstraction (×1): **to the Inbox** (judge unsure) as Missing Abstraction (race): Plausible design-smell name, but I can't place it in Fowler and Beck or a known published list.
+- Monolithic Persistence (×1): **to the Inbox** (judge unsure) as Monolithic Persistence (race): May be a microservices or persistence anti-pattern, but I can't confirm a published source.
+- Multicolumn Attributes (×1): **to the Inbox** as Multicolumn Attributes (leak): A named SQL anti-pattern in Bill Karwin's SQL Antipatterns.
+- Multifaceted Abstraction (×1): **to the Inbox** as Multifaceted Abstraction (leak): A named class-design smell (one abstraction serving unrelated responsibilities) in published smell lists.
+- NaN Equivalence Comparison Misused (×1): **to the Inbox** (judge unsure) as NaN Equivalence Comparison Misused (heisenbug): Reads like a static-analysis bug pattern, but I can't identify its source.
+- Name Suggests Boolean But Type Does Not (×1): **to the Inbox** (judge unsure) as Name Suggests Boolean But Type Does Not (race): Plausible naming smell, but I can't identify a published source.
+- Nanoservice (×1): **to the Inbox** as Nanoservice (race): A named microservices anti-pattern (Taibi et al.) for services that are too small.
+- Nanoservices (×1): the model's name 'Nanoservice' is **in the Inbox only: still rejected in play**: Plural of the named microservices anti-pattern Nanoservice.
+- No Caching (×1): **to the Inbox** (judge unsure) as No Caching (npe): Common performance complaint, but I can't confirm it as a named entry in a published list.
+- No Low Memory Resolver (×1): **to the Inbox** (judge unsure) as No Low Memory Resolver (heisenbug): Possibly a platform-specific anti-pattern, but I can't identify a source.
+- No Scaling Before Scaling-sensitive Operation (×1): **to the Inbox** (judge unsure) as No Scaling Before Scaling-sensitive Operation (heisenbug): Sounds like a performance anti-pattern, but I can't identify a published source.
+- Not Answered Question (×1): not an answer: Not a code smell; it reads as page text or a joke.
+- Overqualified Selectors (×1): **to the Inbox** as Overqualified Selectors (race): A named CSS code smell flagged by CSS linters such as CSS Lint.
+- Pokémon Exception Handling (×1): **to the Inbox** as Pokémon Exception Handling (leak): A named exception-handling anti-pattern that catches 'em all.
+- Poor Man's Search Engine (×1): **to the Inbox** as Poor Man's Search Engine (race): A named anti-pattern from published anti-pattern lists, for hand-rolled search built on basic queries.
+- Prop Drilling (×1): **to the Inbox** as Prop Drilling (npe): A widely named React smell for passing props through many layers that don't use them.
+- Randomness Uncontrolled (×1): **to the Inbox** (judge unsure) as Randomness Uncontrolled (race): Resembles test-smell naming for nondeterminism, but I can't confirm a named entry.
+- Rebellious Hierarchy (×1): **to the Inbox** as Rebellious Hierarchy (race): A named object-oriented smell where subclasses override and undermine their superclass.
+- Redundant Assertion (×1): **to the Inbox** (judge unsure) as Redundant Assertion (race): Plausible test smell, but I can't confirm a named entry in a published list.
+- Redundant Print (×1): **to the Inbox** (judge unsure) as Redundant Print (npe): Could be a linter rule name, but I can't confirm it as a published smell.
+- Retry Storm (×1): **to the Inbox** (judge unsure) as Retry Storm (race): A known distributed-systems failure pattern, but not clearly a code-structure smell.
+- Says More Than It Does (×1): **to the Inbox** (judge unsure) as Says More Than It Does (race): Could be a paraphrase of a named smell, but I can't identify a source.
+- Says One But Contains Many (×1): **to the Inbox** (judge unsure) as Says One But Contains Many (race): Sounds like a paraphrase of a class-design smell, but I can't identify a source.
+- Scattered Functionality (×1): **to the Inbox** as Scattered Functionality (race): A named smell in published lists for one feature spread across many modules, similar to Shotgun Surgery.
+- Set Method Returns (×1): **to the Inbox** (judge unsure) as Set Method Returns (race): Could describe a setter-design smell, but I can't identify a named source.
+- Shared Persistence (×1): **to the Inbox** as Shared Persistence (race): Named microservice bad smell in Taibi, Lenarduzzi and Pahl's catalogue, where services share one database.
+- Sleepy Test (×1): **to the Inbox** as Sleepy Test (race): Test smell from Meszaros's xUnit Test Patterns for tests that rely on sleep calls.
+- Smurf Naming Convention (×1): **to the Inbox** (judge unsure) as Smurf Naming Convention (heisenbug): I don't recognise this as a named smell in any catalogue I know.
+- Specificity Wars (×1): **to the Inbox** (judge unsure) as Specificity Wars (heisenbug): I don't recognise this name from any smell or anti-pattern list.
+- Stovepipe Enterprise (×1): **to the Inbox** as Stovepipe Enterprise (leak): Named anti-pattern in Brown et al.'s AntiPatterns book, describing isolated, non-integrated systems.
+- Stringly Typed (×1): **to the Inbox** as Stringly typed (leak): Widely cited code smell for using strings where typed values or enums should be used.
+- Suspicious Comment (×1): **to the Inbox** as Suspicious comment (leak): Security smell in Rahman et al.'s infrastructure-as-code smell catalogue, flagging comments that hint at insecure code.
+- Tag Soup (×1): **to the Inbox** as Tag soup (leak): Named web anti-pattern for poorly structured, malformed HTML markup.
+- The Liar (×1): **to the Inbox** as The Liar (race): Test smell in the Greiler and van Deursen test smell catalogue for tests that pass without really verifying behaviour.
+- The Local Hero (×1): **to the Inbox** as The Local Hero (race): Test smell in the Greiler et al. catalogue for tests that only pass in a developer's local environment.
+- The Mockery (×1): **to the Inbox** as The Mockery (race): Test smell in the Greiler et al. catalogue for tests that over-use mocks and stubs.
+- Training / Evaluation Mode Improper Toggling (×1): **to the Inbox** as Training / evaluation mode improper toggling (heisenbug): Machine learning anti-pattern from ML code smell catalogues: forgetting to switch model between training and evaluation mode.
+- UI Overdraw (×1): not an answer: A rendering performance term for redundant pixel drawing, not a named code-structure smell.
+- Undoing Styles (×1): **to the Inbox** (judge unsure) as Undoing Styles (heisenbug): I don't recognise this as a named CSS or code smell.
+- Unknown Test (×1): **to the Inbox** (judge unsure) as Unknown Test (race): I can't place this in a test smell catalogue I know, though it may be a test smell name.
+- Unnecessary Iteration (×1): **to the Inbox** (judge unsure) as Unnecessary Iteration (leak): Reads like a descriptive phrase rather than a named smell, and I don't recognise it from a catalogue.
+- Unrestricted IP Address (×1): **to the Inbox** as Unrestricted IP address (heisenbug): Security smell in Rahman et al.'s infrastructure-as-code catalogue for binding services to any IP address.
+- Unstable Dependency (×1): **to the Inbox** as Unstable dependency (race): Named anti-pattern and design smell, where a module depends on a less stable component, as in Martin's stable dependencies principle.
+- Unutilized Abstraction (×1): **to the Inbox** as Unutilized abstraction (race): Named design anti-pattern for abstractions introduced but never used by any client code.
+- Use of HTTP without TLS (×1): **to the Inbox** as Use of HTTP without TLS (heisenbug): Security smell in Rahman et al.'s infrastructure-as-code catalogue for unencrypted HTTP traffic.
+- Use of Weak Cryptography Algorithms (×1): **to the Inbox** as Use of weak cryptography algorithms (heisenbug): Security smell in Rahman et al.'s infrastructure-as-code catalogue for weak cryptographic algorithms.
+- Wide Hierarchy (×1): **to the Inbox** (judge unsure) as Wide Hierarchy (heisenbug): I'm not confident this is a named smell in a catalogue I know, so it needs review.
+- Wrong Cuts (×1): **to the Inbox** as Wrong cuts (race): Named microservice bad smell in Taibi et al.'s catalogue, where services are split along the wrong boundaries.
+
+## database · Name a database
+
+- Bank Street Filer (×1): **to the Inbox** as Bank Street Filer (leak): An early 1980s microcomputer database program from the Bank Street Writer makers, Mindscape.
+- Cardbox (×1): **to the Inbox** as Cardbox (leak): A card-file style database program sold for Mac and Windows.
+- Couchbase Lite (×1): **to the Inbox** as Couchbase Lite (npe): Couchbase's embedded NoSQL database for mobile and desktop apps.
+- DB Master (×1): **to the Inbox** as DB Master (race): A dBase-style database management system from Stoneware for CP/M and DOS.
+- DM (×1): not an answer: Too generic an abbreviation to name a specific database system.
+- DMS-1100 (×1): **to the Inbox** as DMS-1100 (race): Univac's Data Management System for the 1100 series mainframes.
+- Dameng (×1): **to the Inbox** as Dameng (leak): The DM Database, a Chinese relational DBMS from Dameng (达梦).
+- HighGo (×1): **to the Inbox** as HighGo (race): HighGo Database, a PostgreSQL-based Chinese relational DBMS.
+- Hive (×1): the model's name 'Apache Hive' is **in the Inbox only: still rejected in play**: Apache Hive, a data warehouse database system built on Hadoop.
+- IDS/II (×1): **to the Inbox** as IDS/II (heisenbug): Honeywell's Integrated Data Store II, a network database for mainframes.
+- Isar (×1): **to the Inbox** as Isar (leak): An embedded NoSQL database for Flutter apps.
+- PFS:File (×1): **to the Inbox** as PFS:File (leak): Software Publishing Corporation's PFS:File, an early flat-file database for PCs.
+- Peloton (×1): not an answer: Peloton is a fitness company and its bike and app brand, not a database.
+- Postgres Pro (×1): **to the Inbox** as Postgres Pro (leak): Postgres Professional's enterprise distribution of PostgreSQL.
+- RapidFile (×1): **to the Inbox** (judge unsure) as RapidFile (race): I cannot place this name as a known database system, so it needs review.
+- ScarletDME (×1): **to the Inbox** as ScarletDME (heisenbug): An open-source multivalue DBMS descended from the Pick/D3 family.
+- ShenTong (×1): **to the Inbox** as ShenTong (race): Shentong (神通), a Chinese relational database management system.
+- System 1022 (×1): **to the Inbox** (judge unsure) as System 1022 (heisenbug): I do not recognise this as a named database system, so it needs review.
+- VAX DBMS (×1): **to the Inbox** as VAX DBMS (race): Digital Equipment Corporation's network database management system for VAX computers.
+- VP-Info (×1): **to the Inbox** as VP-Info (heisenbug): Paperback Software's database program, sold alongside VP-Planner.
+- WatermelonDB (×1): **to the Inbox** as WatermelonDB (race): A reactive database for React Native apps, built on SQLite.
+- Zilliz Cloud (×1): **to the Inbox** as Zilliz Cloud (leak): Zilliz's managed vector database service, built on Milvus.
+
+## documentation-generator · Name a documentation generator
+
+- API Documenter (×1): **to the Inbox** as API Documenter (leak): Microsoft's tool that generates API reference docs from API Extractor's output, which is built from TSDoc comments.
+- API Extractor (×1): **to the Inbox** as API Extractor (race): Microsoft's tool that reads TypeScript declarations and TSDoc comments to produce API doc models.
+- AutoGSDoc (×1): **to the Inbox** as AutoGSDoc (heisenbug): GNUstep tool that generates GSDoc documentation from Objective-C source comments.
+- DelphiCodeToDoc (×1): **to the Inbox** as DelphiCodeToDoc (heisenbug): Delphi tool that generates documentation from source code comments.
+- Dgeni (×1): **to the Inbox** as Dgeni (race): JavaScript documentation generator from the Angular team that builds API docs from source comments.
+- DocFlex/Javadoc (×1): **to the Inbox** as DocFlex/Javadoc (race): Commercial Javadoc doclet that generates Java API reference docs from source comments.
+- Doctave (×1): **to the Inbox** (judge unsure) as Doctave (heisenbug): Docs-site platform I can't confirm generates reference docs from source comments.
+- Document! X (×1): not an answer: Windows help-authoring tool, not a generator that reads source code comments.
+- Docus (×1): not an answer: Nuxt documentation theme built on Markdown content, not source code comments.
+- Docz (×1): **to the Inbox** (judge unsure) as Docz (race): MDX-based docs site builder that may pull component props, so borderline for source-comment generation.
+- Fumadocs (×1): not an answer: Next.js docs framework built on MDX content rather than source code comments.
+- Help & Manual (×1): not an answer: Help-authoring tool for manually written topics, not source-derived docs.
+- HelpNDoc (×1): not an answer: Help-authoring tool for manually written content, not source-derived docs.
+- HonKit (×1): not an answer: GitBook-style book builder from Markdown, not source code comments.
+- Literate.jl (×1): **to the Inbox** as Literate.jl (race): Julia package that turns commented source scripts into documentation pages.
+- MadCap Flare (×1): not an answer: Commercial help-authoring tool, not a generator from source code comments.
+- Marginalia (×1): **to the Inbox** as Marginalia (heisenbug): Clojure documentation generator that renders docs from source comments.
+- Nextra (×1): not an answer: Next.js documentation theme built on MDX pages, not source code comments.
+- Quarkdown (×1): **to the Inbox** (judge unsure) as Quarkdown (heisenbug): Markdown-based documentation system I can't confirm reads source code comments.
+- RapiDoc (×1): not an answer: Web component that renders OpenAPI specs, not a generator from source comments.
+- React Styleguidist (×1): **to the Inbox** as React Styleguidist (race): React component documentation generator that parses component source comments and props.
+- Retype (×1): not an answer: Static docs site generator from Markdown and API specs, not source code comments.
+- Rocco (×1): **to the Inbox** as Rocco (heisenbug): Clojure port of Docco that generates side-by-side docs from source comments.
+- SassDoc (×1): **to the Inbox** as SassDoc (race): Documentation generator for Sass that builds docs from comments in stylesheets.
+- Shocco (×1): **to the Inbox** as Shocco (heisenbug): Shell-script port of Docco that generates docs from source comments.
+- Spectacle (×1): **to the Inbox** (judge unsure) as Spectacle (npe): Spectacle is mainly known as a React presentation library, and I'm not certain which GraphQL schema documentation tool of that name the answer means.
+- Sphinx-Gallery (×1): **to the Inbox** as Sphinx-Gallery (leak): It is a Sphinx extension that builds example galleries from the comments and reST text in Python source scripts.
+- Spring REST Docs (×1): not an answer: It generates API docs from test-run snippets rather than from source code comments or annotations.
+- Stoplight Elements (×1): not an answer: It renders API docs from OpenAPI spec files rather than generating them from source code comments or annotations.
+- Vocs (×1): not an answer: It is a React/MDX documentation site framework that writes pages by hand and does not read source comments.
+- Writerside (×1): not an answer: It is JetBrains' topic-based authoring tool for hand-written documentation, not a generator from source comments.
+- Zensical (×1): not an answer: It is a Markdown static site generator, not a tool that builds reference docs from source comments.
+- ansible-doctor (×1): **to the Inbox** as ansible-doctor (heisenbug): It generates Ansible role documentation from annotations and comments in role files.
+- dumi (×1): **to the Inbox** as dumi (race): It is the UmiJS documentation tool that builds component docs for React and TypeScript projects from source code and comments.
+- handsdown (×1): **to the Inbox** as Handsdown (race): A Python tool that generates Markdown API docs from source docstrings.
+- helm-docs (×1): **to the Inbox** as helm-docs (leak): Generates chart reference docs from comments annotating Helm chart values.yaml files.
+- jsdoc-to-markdown (×1): **to the Inbox** as jsdoc-to-markdown (npe): Builds Markdown API docs from JSDoc comments in JavaScript source.
+- lazydocs (×1): **to the Inbox** as lazydocs (race): Generates Markdown API docs for Python modules from their docstrings.
+- pkgdown (×1): **to the Inbox** as pkgdown (leak): Builds a reference documentation website for R packages from roxygen comments and Rd files.
+- portray (×1): **to the Inbox** as Portray (race): A Python documentation-as-code tool that generates docs from docstrings and MkDocs.
+- postgresql_autodoc (×1): not an answer: A real tool, but it documents database schemas from metadata and COMMENT ON entries, not source code comments or annotations.
+- raml2html (×1): not an answer: A real tool that renders HTML from RAML API spec files, which are specifications rather than source code comments or annotations.
+- shdoc (×1): **to the Inbox** as shdoc (heisenbug): Generates Markdown documentation for shell scripts from specially formatted comments.
+- terraform-docs (×1): **to the Inbox** as terraform-docs (leak): Generates module reference docs from Terraform variable and output descriptions in .tf files.
+
+## fft-algorithm · Name an FFT algorithm
+
+- Nonuniform FFT (×1): **in the Inbox only: still rejected in play until promoted**
+- AAFFT (×1): **to the Inbox** (judge unsure) as AAFFT (heisenbug): I don't recognise this as a named DFT algorithm, so a reviewer should check it.
+- Additive FFT (×1): **to the Inbox** as Additive FFT (race): Additive FFTs over finite fields (Cantor, Gao-Mateer, Lin-Chung-Han) are established named fast transforms.
+- Bergland real FFT (×1): **to the Inbox** as Bergland real FFT (race): Bergland (1967) published a named fast Fourier algorithm for real-valued series.
+- Binary-exchange FFT (×1): **to the Inbox** as Binary-exchange FFT (race): Van Loan's binary-exchange algorithm is a named parallel FFT formulation.
+- Binary-exchange algorithm (×1): **to the Inbox** as Binary-exchange algorithm (race): Same named parallel FFT as the binary-exchange FFT entry.
+- Burrus-Eschenbacher algorithm (×1): **to the Inbox** as Burrus-Eschenbacher algorithm (heisenbug): Burrus and Eschenbacher (1981) published a named FFT algorithm for real data.
+- Cantor's additive FFT (×1): **to the Inbox** as Cantor's additive FFT (race): Cantor's additive FFT over characteristic-2 fields is a named fast transform.
+- Circle FFT (×1): **to the Inbox** as Circle FFT (heisenbug): The Circle FFT over the circle group is used in Haböck et al.'s Circle STARKs work.
+- Dutt-Rokhlin algorithm (×1): **to the Inbox** as Dutt-Rokhlin algorithm (race): Dutt and Rokhlin (1993) introduced a named fast algorithm for nonequispaced Fourier transforms.
+- ECFFT (×1): **to the Inbox** as ECFFT (race): ECFFT (elliptic curve FFT) is a named fast transform from recent work on Reed-Solomon codes.
+- Exponential of semicircle NUFFT (×1): **to the Inbox** as Exponential of semicircle NUFFT (heisenbug): Barnett et al. (2019) describe this named NUFFT with an exponential-of-semicircle kernel.
+- FFAST (×1): **to the Inbox** as FFAST (race): FFAST (Pawar and Ramchandran, 2013) is a named sparse fast Fourier transform algorithm.
+- FMM-FFT (×1): **to the Inbox** as FMM-FFT (heisenbug): FMM-FFT is a named algorithm that combines the fast multipole method with the FFT.
+- Fractional fast Fourier transform (×1): **to the Inbox** as Fractional FFT (race): Bailey and Swartztrauber's fractional FFT is a named fast algorithm for the fractional Fourier transform.
+- Frobenius FFT (×1): **to the Inbox** (judge unsure) as Frobenius FFT (heisenbug): I don't recognise this as a named FFT algorithm, so a reviewer should check it.
+- Gao-Mateer FFT (×1): **to the Inbox** as Gao-Mateer FFT (heisenbug): Gao and Mateer (2010) give a named additive FFT for characteristic-2 finite fields.
+- Gauss's FFT (×1): **to the Inbox** as Gauss's FFT (race): Gauss's 1805 unpublished method is the historical origin of the FFT and is named after him.
+- Good's algorithm (×1): **to the Inbox** as Good's algorithm (race): Good's algorithm (Good-Thomas) is the named prime-factor FFT from 1958.
+- Greengard-Lee NUFFT (×1): **to the Inbox** as Greengard-Lee NUFFT (heisenbug): Greengard and Lee (2004) introduced this named nonuniform FFT.
+- Hopping DFT (×1): **to the Inbox** (judge unsure) as Hopping DFT (heisenbug): I don't recognise this as a named fast DFT algorithm, so a reviewer should check it.
+- Kolba-Parks algorithm (×1): **to the Inbox** as Kolba-Parks algorithm (heisenbug): Kolba and Parks (1977) published a named prime-factor FFT algorithm.
+- Lin-Chung-Han FFT (×1): **to the Inbox** as Lin-Chung-Han FFT (heisenbug): Lin, Chung and Han (2014) describe a named additive FFT used for Reed-Solomon erasure codes.
+- Markel's pruned FFT (×1): **to the Inbox** as Markel's pruned FFT (heisenbug): Markel (1971) introduced a named pruned FFT for computing only some outputs.
+- Min-max NUFFT (×1): **to the Inbox** as Min-max NUFFT (heisenbug): Fessler and Sutton (2003) describe the named min-max interpolation NUFFT.
+- Modulated sliding DFT (×1): **to the Inbox** (judge unsure) as Modulated sliding DFT (heisenbug): I don't recognise this as a named fast DFT algorithm, so a reviewer should check it.
+- Nearly optimal sparse Fourier transform (×1): **to the Inbox** as Nearly optimal sparse Fourier transform (sFFT) (race): Hassanieh, Indyk, Katabi and Price's sparse FFT (2012) computes the DFT of sparse signals in sublinear time.
+- Non-uniform fast Fourier transform (×1): **to the Inbox** as Non-uniform FFT (NUFFT) (leak): A fast algorithm for evaluating the DFT at non-uniformly spaced points, widely used in imaging and signal processing.
+- Pencil decomposition FFT (×1): **to the Inbox** as Pencil decomposition FFT (race): A pencil (2D) data decomposition for parallel multidimensional FFT, contrasted with slab decomposition in the literature.
+- Polar FFT (×1): **to the Inbox** as Polar FFT (race): Fast Fourier transform computed on a polar sampling grid, as in Averbuch et al.'s fast polar Fourier transform work.
+- Pseudo-polar FFT (×1): **to the Inbox** as Pseudo-polar FFT (race): Averbuch, Coifman, Donoho, Israeli and Waldén's fast transform onto pseudo-polar grids (2006).
+- R-FFAST (×1): **to the Inbox** (judge unsure) as R-FFAST (race): I cannot confirm this as a named sparse-FFT algorithm, so it goes to review.
+- Radix-2/8 split-radix FFT (×1): **to the Inbox** (judge unsure) as Radix-2/8 split-radix FFT (race): I cannot confirm this exact hybrid name; radix-2/8 and split-radix variants exist, so it goes to review.
+- Radix-2^3 FFT (×1): **to the Inbox** as Radix-2^3 FFT (race): A radix-8 style FFT decomposition (2^3) described in the FFT architecture literature by Bi and Jones and others.
+- Recursive cyclotomic factorization (×1): **to the Inbox** as Recursive cyclotomic factorization (heisenbug): Tolimieri and colleagues' algorithm factoring the DFT via cyclotomic polynomials, a named prime-factor-style method.
+- Runge-König algorithm (×1): **to the Inbox** as Runge-König algorithm (heisenbug): Runge and König's early (1924) doubling-based method for the DFT, cited as a historical FFT precursor.
+- SOI FFT (×1): **to the Inbox** as SOI FFT (heisenbug): Tang, Park, Kim and Petrov's segmented-convolution FFT designed to reduce communication in parallel machines.
+- Singleton's FFT (×1): **to the Inbox** as Singleton's FFT (race): Richard Singleton's mixed-radix FFT, published as ACM Algorithm 339 (1969).
+- Skinner's pruned FFT (×1): **to the Inbox** (judge unsure) as Skinner's pruned FFT (leak): Pruned FFTs are real, but I cannot confirm a Skinner-attributed version, so it goes to review.
+- Slab decomposition FFT (×1): **to the Inbox** as Slab decomposition FFT (race): A slab (1D) data decomposition for parallel multidimensional FFT, described alongside pencil decomposition.
+- Sliding Goertzel (×1): **to the Inbox** as Sliding Goertzel (race): A sliding-window variant of the Goertzel algorithm that updates a single DFT bin per sample, used in tone detection.
+- Sorensen real-valued split-radix FFT (×1): **to the Inbox** as Sorensen real-valued split-radix FFT (heisenbug): Sorensen, Jones, Heideman and Burrus's 1986 real-input split-radix FFT.
+- Split vector-radix FFT (×1): **to the Inbox** as Split vector-radix FFT (heisenbug): A multidimensional FFT combining vector-radix with split-radix, from the Rivard and Mersereau/Speake literature.
+- Truncated Fourier transform (×1): **to the Inbox** as Truncated Fourier transform (heisenbug): Van der Hoeven's fast algorithm for DFTs where only a prefix of input or output is needed.
+
+## historical-cipher · Name a historical cipher
+
+- 5-UCO (×1): **to the Inbox** (judge unsure) as 5-UCO (heisenbug): I don't recognise this as a named historical cipher system.
+- Albam (×1): **to the Inbox** as Albam (race): A classical Hebrew alphabet-splitting substitution cipher, related to Atbash.
+- Atbah (×1): **to the Inbox** as Atbah (race): A classical Hebrew substitution cipher that pairs letters across the alphabet.
+- CORAL (×1): **to the Inbox** (judge unsure) as CORAL (heisenbug): I don't recognise this as a named historical cipher system.
+- Cadenus (×1): **to the Inbox** as Cadenus (race): A 16th-century transposition cipher described in cryptography references.
+- Cadenus cipher (×1): the model's name 'Cadenus' is **in the Inbox only: still rejected in play**: Another name for the Cadenus transposition cipher.
+- Cipher disk (×1): not an answer: A generic class of device, not a named cipher system (Alberti's disk would be).
+- Grandpré cipher (×1): **to the Inbox** (judge unsure) as Grandpré cipher (heisenbug): I'm not sure this named cipher is documented as a historical system.
+- Gromark (×1): **to the Inbox** as Gromark (race): A historical periodic running-key cipher in the Quagmire family, used in WWII-era cryptanalysis.
+- Gromark cipher (×1): the model's name 'Gromark' is **in the Inbox only: still rejected in play**: Same as the Gromark cipher in the Quagmire family.
+- KG-13 (×1): **to the Inbox** (judge unsure) as KG-13 (heisenbug): A real NSA crypto device, but electronic and from the 1970s, so it may not fit the classical or mechanical scope.
+- KW-7 (×1): **to the Inbox** (judge unsure) as KW-7 (heisenbug): A real 1960s-70s crypto device, electronic rather than classical or mechanical, so scope is unclear.
+- KY-28 (×1): **to the Inbox** (judge unsure) as KY-28 (heisenbug): A real secure voice device from the 1960s, electronic rather than classical or mechanical.
+- KY-8 (×1): **to the Inbox** (judge unsure) as KY-8 (heisenbug): A real secure voice device from the 1960s, electronic rather than classical or mechanical.
+- KY-9 (×1): **to the Inbox** (judge unsure) as KY-9 (heisenbug): A real secure voice device from the 1960s, electronic rather than classical or mechanical.
+- Mexican Army cipher disk (×1): **to the Inbox** as Mexican Army cipher disk (race): A 19th-century mechanical cipher disk used by the Mexican Army.
+- Nicodemus (×1): **to the Inbox** (judge unsure) as Nicodemus (heisenbug): I don't recognise this as a named historical cipher system.
+- Nomenclator (×1): **to the Inbox** as Nomenclator (leak): A Renaissance code-and-cipher system with symbols for words and letters, widely covered in cryptography history.
+- Orange (×1): not an answer: A colour, not a named cipher system.
+- Quagmire (×1): **to the Inbox** as Quagmire (race): The Quagmire family of keyed substitution ciphers, described in standard cryptography references.
+- Quagmire III (×1): **to the Inbox** as Quagmire III (race): A named member of the Quagmire family of keyed substitution ciphers.
+- Ragbaby (×1): **to the Inbox** (judge unsure) as Ragbaby (race): I'm not certain this cipher is documented as used before modern computing.
+- Ragbaby cipher (×1): the model's name 'Ragbaby' is **in the Inbox only: still rejected in play**: I'm not certain this cipher is documented as used before modern computing.
+- Saint-Cyr slide (×1): **to the Inbox** as Saint-Cyr slide (race): A 19th-century French military cipher slide used for substitution encryption.
+- Swagman (×1): **to the Inbox** (judge unsure) as Swagman (heisenbug): I don't recognise this as a named historical cipher system.
+- Swagman cipher (×1): **to the Inbox** (judge unsure) as Swagman cipher (heisenbug): I do not recognise this as a named historical cipher, so it needs reviewer checking.
+- Templar cipher (×1): **to the Inbox** as Templar cipher (leak): A named grid-based substitution cipher (a Pigpen variant) attributed to the Knights Templar and later Freemasons.
+- Type 97 Typewriter (×1): **to the Inbox** as Type 97 (Purple) (leak): The Japanese Type 97 Alphabetical Typewriter, a WWII-era cipher machine known as Purple.
+
+## linux-sysctl-key · Name a Linux sysctl key
+
+- abi.cp15_barrier (×1): **to the Inbox** as abi.cp15_barrier (heisenbug): ARM sysctl documented in Documentation/admin-guide/sysctl/abi.rst for CP15 barrier emulation.
+- abi.riscv_v_default_allow (×1): **to the Inbox** as abi.riscv_v_default_allow (heisenbug): RISC-V vector sysctl documented in Documentation/admin-guide/sysctl/abi.rst.
+- abi.setend (×1): **to the Inbox** as abi.setend (heisenbug): ARM SETEND emulation sysctl documented in Documentation/admin-guide/sysctl/abi.rst.
+- abi.sme_default_vector_length (×1): **to the Inbox** as abi.sme_default_vector_length (heisenbug): arm64 SME default vector length sysctl documented in Documentation/admin-guide/sysctl/abi.rst.
+- abi.sve_default_vector_length (×1): **to the Inbox** as abi.sve_default_vector_length (race): arm64 SVE default vector length sysctl documented in Documentation/admin-guide/sysctl/abi.rst.
+- abi.swp (×1): **to the Inbox** as abi.swp (heisenbug): ARM SWP instruction emulation sysctl documented in Documentation/admin-guide/sysctl/abi.rst.
+- abi.tagged_addr_disabled (×1): **to the Inbox** as abi.tagged_addr_disabled (heisenbug): arm64 tagged address ABI sysctl documented in Documentation/admin-guide/sysctl/abi.rst.
+- dev.cdrom.check_media (×1): **to the Inbox** as dev.cdrom.check_media (heisenbug): CD-ROM sysctl exposed under /proc/sys/dev/cdrom and documented in the cdrom standard docs.
+- dev.cdrom.info (×1): **to the Inbox** as dev.cdrom.info (heisenbug): CD-ROM driver info sysctl exposed under /proc/sys/dev/cdrom and documented in the cdrom standard docs.
+- dev.i915.oa_max_sample_rate (×1): **to the Inbox** as dev.i915.oa_max_sample_rate (heisenbug): Intel i915 perf sysctl under /proc/sys/dev/i915, described in the i915 perf documentation.
+- dev.i915.perf_stream_paranoid (×1): **to the Inbox** as dev.i915.perf_stream_paranoid (heisenbug): Intel i915 perf sysctl under /proc/sys/dev/i915, described in the i915 perf documentation.
+- dev.tty.legacy_tiocsti (×1): **to the Inbox** as dev.tty.legacy_tiocsti (race): TTY sysctl that gates the legacy TIOCSTI ioctl, documented in the kernel sysctl docs under dev.
+- fs.aio-nr (×1): **to the Inbox** as fs.aio-nr (leak): Current count of in-flight AIO requests, documented in Documentation/admin-guide/sysctl/fs.rst.
+- fs.dir-notify-enable (×1): **to the Inbox** as fs.dir-notify-enable (race): Toggle for directory change notifications (dnotify), documented in Documentation/admin-guide/sysctl/fs.rst.
+- fs.fuse.max_pages_limit (×1): **to the Inbox** as fs.fuse.max_pages_limit (heisenbug): FUSE per-request page limit sysctl documented in Documentation/admin-guide/sysctl/fs.rst.
+- fs.lease-break-time (×1): **to the Inbox** as fs.lease-break-time (leak): File lease break timeout sysctl documented in Documentation/admin-guide/sysctl/fs.rst.
+- fs.leases-enable (×1): **to the Inbox** as fs.leases-enable (leak): Toggle for file leases sysctl documented in Documentation/admin-guide/sysctl/fs.rst.
+- fs.mqueue.msgsize_max (×1): **to the Inbox** as fs.mqueue.msgsize_max (race): POSIX message queue limit sysctl documented in Documentation/admin-guide/sysctl/fs.rst.
+- fs.mqueue.queues_max (×1): **to the Inbox** as fs.mqueue.queues_max (race): POSIX message queue limit sysctl documented in Documentation/admin-guide/sysctl/fs.rst.
+- fs.nfs.nlm_grace_period (×1): **to the Inbox** as fs.nfs.nlm_grace_period (race): NFS lockd grace period sysctl registered by the lockd code under fs/nfs.
+- fs.nfs.nlm_tcpport (×1): **to the Inbox** as fs.nfs.nlm_tcpport (race): NFS lockd TCP port sysctl registered by the lockd code under fs/nfs.
+- fs.overflowuid (×1): **to the Inbox** as fs.overflowuid (leak): Overflow UID sysctl used when IDs cannot be mapped, documented with the fs sysctls.
+- fs.xfs.error_level (×1): **to the Inbox** as fs.xfs.error_level (heisenbug): XFS error verbosity sysctl documented in Documentation/admin-guide/xfs.rst.
+- fs.xfs.inherit_noatime (×1): **to the Inbox** as fs.xfs.inherit_noatime (heisenbug): XFS sysctl for inheriting the noatime flag, documented in Documentation/admin-guide/xfs.rst.
+- fs.xfs.panic_mask (×1): **to the Inbox** as fs.xfs.panic_mask (heisenbug): XFS sysctl controlling which errors trigger a panic, documented in Documentation/admin-guide/xfs.rst.
+- fs.xfs.rotorstep (×1): **to the Inbox** as fs.xfs.rotorstep (heisenbug): XFS inode-allocation rotor tunable documented in admin-guide/xfs.rst.
+- fs.xfs.xfssyncd_centisecs (×1): **to the Inbox** as fs.xfs.xfssyncd_centisecs (heisenbug): XFS sync-daemon interval tunable documented in admin-guide/xfs.rst.
+- kernel.keys.gc_delay (×1): **to the Inbox** as kernel.keys.gc_delay (leak): Keyring garbage-collection delay documented in security/keys/core.rst.
+- kernel.keys.maxkeys (×1): **to the Inbox** as kernel.keys.maxkeys (race): Per-user key count limit documented in security/keys/core.rst.
+- kernel.keys.root_maxbytes (×1): **to the Inbox** as kernel.keys.root_maxbytes (race): Root user keyring byte quota documented in security/keys/core.rst.
+- kernel.random.boot_id (×1): **to the Inbox** as kernel.random.boot_id (leak): Random UUID regenerated each boot, exposed under /proc/sys/kernel/random.
+- kernel.random.entropy_avail (×1): **to the Inbox** as kernel.random.entropy_avail (leak): Available entropy-pool estimate exposed under /proc/sys/kernel/random.
+- kernel.random.uuid (×1): **to the Inbox** as kernel.random.uuid (leak): Generates a fresh random UUID on each read under /proc/sys/kernel/random.
+- kernel.seccomp.actions_avail (×1): **to the Inbox** as kernel.seccomp.actions_avail (race): Lists seccomp filter actions supported by the kernel, under /proc/sys/kernel/seccomp.
+- kernel.seccomp.actions_logged (×1): **to the Inbox** as kernel.seccomp.actions_logged (race): Controls which seccomp actions are logged, under /proc/sys/kernel/seccomp.
+- net.bridge.bridge-nf-call-ip6tables (×1): **to the Inbox** as net.bridge.bridge-nf-call-ip6tables (leak): Passes bridged IPv6 traffic through ip6tables, documented in networking/bridge.rst.
+- net.bridge.bridge-nf-call-iptables (×1): **to the Inbox** as net.bridge.bridge-nf-call-iptables (npe): Passes bridged IPv4 traffic through iptables; widely cited in Kubernetes setup guides.
+- net.core.bpf_jit_harden (×1): **to the Inbox** as net.core.bpf_jit_harden (race): Hardens BPF JIT output against spraying, documented in admin-guide/sysctl/net.rst.
+- net.core.busy_read (×1): **to the Inbox** as net.core.busy_read (race): Busy-poll microseconds for socket reads, documented in admin-guide/sysctl/net.rst.
+- net.core.dev_weight (×1): **to the Inbox** as net.core.dev_weight (heisenbug): Per-CPU backlog packet budget for NAPI, documented in admin-guide/sysctl/net.rst.
+- net.core.rps_sock_flow_entries (×1): **to the Inbox** as net.core.rps_sock_flow_entries (race): Sizes the RFS socket flow table, documented in networking/scaling.rst.
+- net.ipv4.conf.all.accept_source_route (×1): **to the Inbox** as net.ipv4.conf.all.accept_source_route (leak): Controls acceptance of source-routed packets, documented in admin-guide/sysctl/net.rst.
+- net.ipv4.conf.all.arp_announce (×1): **to the Inbox** as net.ipv4.conf.all.arp_announce (leak): Chooses ARP source address restrictions, documented in admin-guide/sysctl/net.rst.
+- net.ipv4.conf.all.arp_ignore (×1): **to the Inbox** as net.ipv4.conf.all.arp_ignore (leak): Controls which ARP requests get replies, documented in admin-guide/sysctl/net.rst.
+- net.ipv4.conf.all.log_martians (×1): **to the Inbox** as net.ipv4.conf.all.log_martians (leak): Logs packets with impossible source addresses, documented in admin-guide/sysctl/net.rst.
+- net.ipv4.conf.all.proxy_arp (×1): **to the Inbox** as net.ipv4.conf.all.proxy_arp (leak): Enables proxy ARP responses, documented in admin-guide/sysctl/net.rst.
+- net.ipv4.conf.all.route_localnet (×1): **to the Inbox** as net.ipv4.conf.all.route_localnet (race): Allows routing to 127/8 addresses, documented in admin-guide/sysctl/net.rst.
+- net.ipv4.conf.all.rp_filter (×1): **to the Inbox** as net.ipv4.conf.all.rp_filter (npe): Reverse-path source validation, a widely known setting documented in admin-guide/sysctl/net.rst.
+- net.ipv4.conf.all.send_redirects (×1): **to the Inbox** as net.ipv4.conf.all.send_redirects (leak): Controls sending of ICMP redirects, documented in admin-guide/sysctl/net.rst.
+- net.ipv4.neigh.default.base_reachable_time_ms (×1): **to the Inbox** as net.ipv4.neigh.default.base_reachable_time_ms (race): Base neighbour reachability timeout in milliseconds, documented in admin-guide/sysctl/net.rst.
+- net.ipv4.neigh.default.gc_thresh1 (×1): **to the Inbox** as net.ipv4.neigh.default.gc_thresh1 (leak): Real neighbour-table GC threshold under /proc/sys/net/ipv4/neigh, documented in ip-sysctl.rst.
+- net.ipv4.tcp_window_scaling (×1): **to the Inbox** as net.ipv4.tcp_window_scaling (off-by-one): Well-known TCP window scaling toggle documented in ip-sysctl.rst.
+- net.ipv6.anycast_src_echo_reply (×1): **to the Inbox** as net.ipv6.anycast_src_echo_reply (race): Real IPv6 sysctl controlling ICMPv6 echo replies from anycast sources, documented in ip-sysctl.rst.
+- net.ipv6.auto_flowlabels (×1): **to the Inbox** as net.ipv6.auto_flowlabels (heisenbug): Real IPv6 flow label sysctl documented in ip-sysctl.rst.
+- net.ipv6.bindv6only (×1): **to the Inbox** as net.ipv6.bindv6only (leak): Real sysctl controlling whether AF_INET6 sockets bind IPv6 only, documented in ip-sysctl.rst.
+- net.ipv6.conf.all.accept_ra (×1): **to the Inbox** as net.ipv6.conf.all.accept_ra (npe): Real per-interface IPv6 router advertisement sysctl, documented in ip-sysctl.rst.
+- net.ipv6.conf.all.disable_ipv6 (×1): **to the Inbox** as net.ipv6.conf.all.disable_ipv6 (npe): Real sysctl for disabling IPv6 on all interfaces, documented in ip-sysctl.rst.
+- net.ipv6.conf.all.forwarding (×1): **to the Inbox** as net.ipv6.conf.all.forwarding (npe): Real IPv6 forwarding sysctl, documented in ip-sysctl.rst.
+- net.ipv6.conf.all.use_tempaddr (×1): **to the Inbox** as net.ipv6.conf.all.use_tempaddr (leak): Real privacy-extensions sysctl for temporary IPv6 addresses, documented in ip-sysctl.rst.
+- net.ipv6.fib_multipath_hash_policy (×1): **to the Inbox** as net.ipv6.fib_multipath_hash_policy (race): Real IPv6 multipath hash policy sysctl, documented in ip-sysctl.rst.
+- net.ipv6.flowlabel_consistency (×1): **to the Inbox** as net.ipv6.flowlabel_consistency (heisenbug): Real IPv6 flow label consistency sysctl, documented in ip-sysctl.rst.
+- net.ipv6.icmp.ratelimit (×1): **to the Inbox** as net.ipv6.icmp.ratelimit (race): Real ICMPv6 rate-limit sysctl, documented in ip-sysctl.rst.
+- net.ipv6.idgen_retries (×1): **to the Inbox** as net.ipv6.idgen_retries (heisenbug): Real IPv6 ID generation retry sysctl, documented in ip-sysctl.rst.
+- net.ipv6.ip_nonlocal_bind (×1): **to the Inbox** (judge unsure) as net.ipv6.ip_nonlocal_bind (race): I believe the nonlocal-bind knob is IPv4-only, so I cannot confirm this IPv6 path exists and it needs a reviewer.
+- net.ipv6.route.gc_thresh (×1): **to the Inbox** as net.ipv6.route.gc_thresh (race): Real IPv6 route cache GC threshold sysctl, documented in ip-sysctl.rst.
+- net.ipv6.seg6_flowlabel (×1): **to the Inbox** as net.ipv6.seg6_flowlabel (heisenbug): Real SRv6 flow label sysctl, documented in ip-sysctl.rst.
+- net.mpls.platform_labels (×1): **to the Inbox** as net.mpls.platform_labels (race): Real MPLS label-space sysctl, documented in mpls-sysctl.rst.
+- net.mptcp.add_addr_timeout (×1): **to the Inbox** as net.mptcp.add_addr_timeout (heisenbug): Real MPTCP sysctl for ADD_ADDR retransmission timeout, documented in mptcp-sysctl.rst.
+- net.mptcp.checksum_enabled (×1): **to the Inbox** as net.mptcp.checksum_enabled (heisenbug): Real MPTCP sysctl controlling DSS checksums, documented in mptcp-sysctl.rst.
+- net.mptcp.enabled (×1): **to the Inbox** as net.mptcp.enabled (race): Real MPTCP on/off sysctl, documented in mptcp-sysctl.rst.
+- net.mptcp.scheduler (×1): **to the Inbox** as net.mptcp.scheduler (heisenbug): Real MPTCP path scheduler sysctl, documented in mptcp-sysctl.rst.
+- net.netfilter.nf_conntrack_acct (×1): **to the Inbox** as net.netfilter.nf_conntrack_acct (race): Real conntrack per-flow byte/packet accounting sysctl under /proc/sys/net/netfilter.
+- net.netfilter.nf_conntrack_buckets (×1): not an answer: This is a conntrack module parameter under /sys/module, not a sysctl under /proc/sys.
+- net.netfilter.nf_conntrack_checksum (×1): **to the Inbox** as net.netfilter.nf_conntrack_checksum (race): Real conntrack checksum-validation sysctl under /proc/sys/net/netfilter.
+- net.netfilter.nf_conntrack_count (×1): **to the Inbox** as net.netfilter.nf_conntrack_count (race): Real read-only sysctl reporting the current conntrack entry count under /proc/sys/net/netfilter.
+- net.netfilter.nf_conntrack_events (×1): **to the Inbox** as net.netfilter.nf_conntrack_events (race): Conntrack event-delivery sysctl in net/netfilter/nf_conntrack_standalone.c, covered in the netfilter conntrack sysctl docs.
+- net.netfilter.nf_conntrack_helper (×1): **to the Inbox** as net.netfilter.nf_conntrack_helper (race): Sysctl that controls automatic conntrack helper assignment, defined in nf_conntrack_standalone.c.
+- net.netfilter.nf_conntrack_log_invalid (×1): **to the Inbox** as net.netfilter.nf_conntrack_log_invalid (race): Netfilter sysctl that enables logging of invalid conntrack packets, listed in the conntrack sysctl docs.
+- net.netfilter.nf_conntrack_tcp_be_liberal (×1): **to the Inbox** as net.netfilter.nf_conntrack_tcp_be_liberal (race): TCP conntrack sysctl that relaxes window checking, documented in the netfilter conntrack sysctl docs.
+- net.netfilter.nf_conntrack_tcp_loose (×1): **to the Inbox** as net.netfilter.nf_conntrack_tcp_loose (race): TCP conntrack sysctl that allows pickup of mid-stream connections, documented with the other conntrack tunables.
+- net.netfilter.nf_conntrack_tcp_timeout_established (×1): **to the Inbox** as net.netfilter.nf_conntrack_tcp_timeout_established (leak): Well-known conntrack timeout sysctl for established TCP connections, documented in the netfilter sysctl docs.
+- net.netfilter.nf_conntrack_timestamp (×1): **to the Inbox** as net.netfilter.nf_conntrack_timestamp (race): Sysctl that enables conntrack flow timestamping, defined in the netfilter conntrack code and its docs.
+- net.sctp.addip_enable (×1): **to the Inbox** as net.sctp.addip_enable (heisenbug): SCTP sysctl that enables dynamic address reconfiguration (ASCONF), defined in the kernel SCTP code.
+- net.sctp.auth_enable (×1): **to the Inbox** as net.sctp.auth_enable (race): SCTP sysctl that toggles chunk authentication, defined in the kernel SCTP sysctl code.
+- net.sctp.hb_interval (×1): **to the Inbox** as net.sctp.hb_interval (race): SCTP sysctl for the heartbeat interval, defined in the kernel SCTP code and docs.
+- net.sctp.rto_initial (×1): **to the Inbox** as net.sctp.rto_initial (race): SCTP sysctl for the initial retransmission timeout, defined in the kernel SCTP code and docs.
+- net.unix.max_dgram_qlen (×1): **to the Inbox** as net.unix.max_dgram_qlen (race): Unix-domain socket sysctl that limits datagram queue length, defined in net/unix/sysctl_net_unix.c.
+- sunrpc.rpc_debug (×1): **to the Inbox** as sunrpc.rpc_debug (race): SunRPC sysctl that sets RPC debug flags, exposed under /proc/sys/sunrpc in the kernel sunrpc code.
+- sunrpc.tcp_slot_table_entries (×1): **to the Inbox** as sunrpc.tcp_slot_table_entries (race): SunRPC sysctl that sets the TCP RPC slot table size, defined in the kernel sunrpc code.
+- vm.cmm_pages (×1): **to the Inbox** as vm.cmm_pages (heisenbug): Cooperative memory management (CMM) sysctl for the balloon page count, registered under vm in the s390 CMM code.
+- vm.cmm_timeout (×1): **to the Inbox** as vm.cmm_timeout (heisenbug): Cooperative memory management (CMM) sysctl for the balloon timeout, registered under vm in the s390 CMM code.
+
+## linux-system-call · Name a Linux system call
+
+- atomic_barrier (×1): not an answer: No such system call exists in the man-pages section 2 or the kernel syscall tables; the closest real call is membarrier(2).
+- kern_features (×1): **to the Inbox** (judge unsure) as kern_features (heisenbug): Possibly an Alpha kernel syscall-table entry, but I can't confirm it from memory, so it needs review.
+- old_adjtimex (×1): **to the Inbox** (judge unsure) as old_adjtimex (heisenbug): Possibly a legacy compat entry in some architecture's syscall table, but I can't confirm it, so it needs review.
+- osf_getdirentries (×1): **to the Inbox** as osf_getdirentries (heisenbug): A real Alpha OSF/1 compatibility system call in the Linux kernel's Alpha syscall table.
+- osf_getsysinfo (×1): **to the Inbox** as osf_getsysinfo (heisenbug): A real Alpha OSF/1 compatibility system call in the Linux kernel's Alpha syscall table.
+- osf_mount (×1): **to the Inbox** as osf_mount (heisenbug): A real Alpha OSF/1 compatibility system call in the Linux kernel's Alpha syscall table.
+- osf_select (×1): **to the Inbox** as osf_select (heisenbug): A real Alpha OSF/1 compatibility system call in the Linux kernel's Alpha syscall table.
+- osf_setsysinfo (×1): **to the Inbox** as osf_setsysinfo (heisenbug): A real Alpha OSF/1 compatibility system call in the Linux kernel's Alpha syscall table.
+- osf_sigprocmask (×1): **to the Inbox** as osf_sigprocmask (heisenbug): A real Alpha OSF/1 compatibility system call in the Linux kernel's Alpha syscall table.
+- osf_statfs (×1): **to the Inbox** as osf_statfs (heisenbug): A real Alpha OSF/1 compatibility system call in the Linux kernel's Alpha syscall table.
+- osf_usleep_thread (×1): **to the Inbox** as osf_usleep_thread (heisenbug): A real Alpha OSF/1 compatibility system call in the Linux kernel's Alpha syscall table.
+- osf_utsname (×1): **to the Inbox** as osf_utsname (heisenbug): A real Alpha OSF/1 compatibility system call in the Linux kernel's Alpha syscall table.
+- riscv_hwprobe (×1): **to the Inbox** as riscv_hwprobe (heisenbug): A real RISC-V system call added to the Linux kernel in version 6.4.
+
+## logging-library · Name a logging library
+
+- Analog (×1): **to the Inbox** (judge unsure) as Analog (heisenbug): I don't recognise a well-known logging library by this name, so a reviewer should check it.
+- ELMAH (×1): **to the Inbox** as ELMAH (leak): Error Logging Modules and Handlers, a published error-logging library for ASP.NET.
+- KLogger (×1): **to the Inbox** as KLogger (race): The logger type in the Kotlin logging library kotlin-logging (MicroUtils).
+- Kermit (×1): **to the Inbox** as Kermit (race): Touchlab's Kotlin Multiplatform logging library.
+- LibLog (×1): **to the Inbox** as LibLog (race): Damian Hickey's published .NET logging abstraction library.
+- Logary (×1): **to the Inbox** as Logary (heisenbug): An F# structured logging and telemetry library on GitHub.
+- Logging Application Block (×1): **to the Inbox** as Logging Application Block (leak): Microsoft Enterprise Library's logging block for .NET.
+- Lograge (×1): **to the Inbox** as Lograge (race): A Ruby gem that condenses Rails request logs into one line.
+- Logs (OCaml) (×1): **to the Inbox** as Logs (heisenbug): Daniel Bünzli's OCaml logging library, published on opam.
+- MinLog (×1): **to the Inbox** as MinLog (heisenbug): Nathan Sweet's minimal logging library for Java and C#.
+- NSLogger (×1): **to the Inbox** as NSLogger (heisenbug): Florent Pillet's logging library and viewer for iOS and macOS.
+- Napier (×1): **to the Inbox** as Napier (heisenbug): A Kotlin Multiplatform logging library by AAkira.
+- Pantheios (×1): **to the Inbox** as Pantheios (heisenbug): A C++ logging library with a published project and docs.
+- Willow (×1): **to the Inbox** (judge unsure) as Willow (heisenbug): I can't place a logging library by this name, so a reviewer should check it.
+- binlog (×1): **to the Inbox** (judge unsure) as binlog (heisenbug): It may refer to MSBuild's binary log format or logger, which is not clearly a logging library, so a reviewer should check it.
+- bole (×1): **to the Inbox** (judge unsure) as bole (heisenbug): I'm not confident which logging library this is, so a reviewer should check it.
+- co-log (×1): **to the Inbox** as co-log (heisenbug): A Haskell logging library by Kowainik.
+- defmt (×1): **to the Inbox** as defmt (race): Ferrous Systems' deferred-formatting logging framework for embedded Rust.
+- fast-logger (×1): **to the Inbox** (judge unsure) as fast-logger (heisenbug): Several packages share this name, and I can't confirm a specific published logging library, so a reviewer should check it.
+- fmtlog (×1): **to the Inbox** as fmtlog (heisenbug): MengRao's high-performance C++ logging library.
+- go-logging (×1): **to the Inbox** as go-logging (race): The go-logging library for Go, published by op on GitHub.
+- js-logger (×1): **to the Inbox** as js-logger (race): Jonny Reeves' lightweight JavaScript logging library.
+- log.c (×1): **to the Inbox** as log.c (heisenbug): rxi's single-file C logging library.
+- log4cats (×1): **to the Inbox** as log4cats (heisenbug): Typelevel's Scala logging library built on cats-effect.
+- log4php (×1): **to the Inbox** as log4php (race): Apache's PHP port of the log4j logging framework.
+- loguru (C++) (×1): the model's name 'loguru' is already in the bank: loguru is a published C++ logging library by Emil Ernerfeldt, with its own repository and docs.
+- logxi (×1): **to the Inbox** as logxi (heisenbug): logxi is a published Go structured logging library by mgutz on GitHub.
+- npmlog (×1): **to the Inbox** as npmlog (leak): npmlog is a Node.js logging library on npm, historically used by the npm CLI itself.
+- onelog (×1): **to the Inbox** as onelog (heisenbug): onelog is a published fast minimal Node.js logger distributed on npm.
+- pretty_env_logger (×1): **to the Inbox** as pretty_env_logger (heisenbug): pretty_env_logger is a published Rust crate that formats env_logger output prettily.
+- reckless (×1): **to the Inbox** (judge unsure) as reckless (heisenbug): I am not certain a logging library named reckless exists, so it goes to review.
+- roarr (×1): **to the Inbox** as roarr (heisenbug): Roarr is a published structured logger for Node.js by gajus on GitHub and npm.
+- simple_logger (×1): **to the Inbox** as simple_logger (race): simple_logger is a published Rust logging crate by borntyping that implements the log facade.
+- spdlog-rs (×1): **to the Inbox** as spdlog-rs (heisenbug): spdlog-rs is a published Rust port of the C++ spdlog logging library.
+
+## memory-allocator · Name a memory allocator
+
+- nano malloc (×1): **in the Inbox only: still rejected in play until promoted**
+- AllocSet (×1): **to the Inbox** as AllocSet (race): PostgreSQL's specialised memory-context allocator, AllocSetContext, in its source code.
+- Fibonacci buddy (×1): the model's name 'Fibonacci buddy system' is already in the bank: A known buddy-system variant that splits blocks by Fibonacci numbers, described by Knuth.
+- FreeGuard (×1): **to the Inbox** as FreeGuard (heisenbug): A secure heap allocator from Silvestro et al. (2017) that defends against heap exploits.
+- FreeRTOS heap_5 (×1): **to the Inbox** as FreeRTOS heap_5 (race): FreeRTOS's heap_5.c allocator, which manages multiple non-contiguous memory regions.
+- Guarder (×1): **to the Inbox** as Guarder (heisenbug): A tunable secure allocator from Silvestro et al. (CCS 2017).
+- Halloc (×1): **to the Inbox** as Halloc (heisenbug): A high-throughput dynamic memory allocator for GPUs, from Adinetz and Pleiter (2014).
+- IsoHeap (×1): **to the Inbox** as IsoHeap (heisenbug): WebKit's type-segregated isolated heap allocator, associated with Filip Pizlo's work.
+- Kingsley malloc (×1): **to the Inbox** as Kingsley malloc (race): Chris Kingsley's power-of-two segregated-fit allocator from BSD, catalogued in Wilson et al.'s allocator survey.
+- LRMalloc (×1): **to the Inbox** as LRMalloc (heisenbug): A lock-free general-purpose memory allocator described in a 2020 paper by Leite and Rocha.
+- LTalloc (×1): **to the Inbox** as LTalloc (heisenbug): Lockless Inc.'s thread-local allocator (ltalloc), a real drop-in malloc replacement.
+- NT Heap (×1): **to the Inbox** as NT Heap (race): The default heap allocator in Windows NT-based systems, documented by Microsoft.
+- OffsetAllocator (×1): **to the Inbox** as OffsetAllocator (heisenbug): Sebastian Aaltonen's offset-based GPU-friendly allocator, published in 2023.
+- Ouroboros (×1): **to the Inbox** as Ouroboros (heisenbug): A dynamic memory allocator for GPUs described by Winter et al. (2020).
+- ScatterAlloc (×1): **to the Inbox** as ScatterAlloc (heisenbug): A GPU dynamic allocator from Steinberger et al. (2012).
+- SlimGuard (×1): **to the Inbox** as SlimGuard (heisenbug): A secure, memory-efficient heap allocator from Silvestro et al.
+- TBBmalloc (×1): **to the Inbox** as TBBmalloc (race): Intel's scalable allocator from the Threading Building Blocks library.
+- XMalloc (×1): **to the Inbox** as XMalloc (heisenbug): A scalable lock-free GPU/many-core allocator from Huang and Rodrigues (2010).
+- Zig GeneralPurposeAllocator (×1): **to the Inbox** as Zig GeneralPurposeAllocator (race): The general-purpose allocator implementation in the Zig standard library.
+- address-ordered first fit (×1): **to the Inbox** as Address-ordered first fit (race): A classic free-list placement policy covered in Wilson et al.'s allocator survey.
+- binary buddy (×1): **to the Inbox** as Binary buddy system (leak): The standard binary buddy allocation algorithm, described by Knowlton and Knuth.
+- binary buddy system (×1): already added to the Inbox earlier in this run: The standard binary buddy allocation algorithm, described by Knowlton and Knuth.
+- boundary tag method (×1): **to the Inbox** as Boundary tag method (race): Knuth's boundary-tag technique for coalescing free blocks in a heap allocator.
+- bsdmalloc (×1): **to the Inbox** (judge unsure) as bsdmalloc (race): I can't confirm a specific, well-known allocator under this name, though BSD malloc variants exist.
+- bumpalo (×1): **to the Inbox** as bumpalo (heisenbug): A Rust crate providing a fast bump-pointer arena allocator.
+- double buddy (×1): **to the Inbox** (judge unsure) as double buddy (heisenbug): I don't recognise a specific named double buddy allocation algorithm and can't confirm one exists.
+- embedded-alloc (×1): **to the Inbox** as embedded-alloc (heisenbug): A named Rust crate providing a heap allocator for embedded (no_std) C-style heap memory.
+- emmalloc (×1): **to the Inbox** as emmalloc (race): Emscripten's minimal malloc implementation for WebAssembly heaps.
+- ffmalloc (×1): **to the Inbox** as FFmalloc (heisenbug): A use-after-free-preventing allocator described in a USENIX Security 2021 paper.
+- good-fit (×1): **to the Inbox** as good-fit (leak): A named free-list allocation algorithm (good fit) covered in Knuth's and Standish's data-structure texts.
+- heap_1 (×1): **to the Inbox** as heap_1 (leak): FreeRTOS's allocate-only heap implementation (heap_1.c).
+- heap_2 (×1): **to the Inbox** as heap_2 (race): FreeRTOS's best-fit heap implementation without coalescing (heap_2.c).
+- heap_5 (×1): **to the Inbox** as heap_5 (race): FreeRTOS's first-fit heap with coalescing across multiple memory regions (heap_5.c).
+- kalloc (×1): **to the Inbox** as kalloc (leak): The zone-based kernel memory allocator in Apple's XNU kernel.
+- kmem (×1): **to the Inbox** as kmem (race): Solaris's kmem, the slab-based kernel memory allocator described by Bonwick.
+- libmalloc (×1): **to the Inbox** as libmalloc (race): Apple's system allocator library underlying malloc on macOS and iOS.
+- libpas (×1): **to the Inbox** as libpas (heisenbug): A WebKit-lineage memory allocator library by Filip Pizlo.
+- linked_list_allocator (×1): **to the Inbox** as linked_list_allocator (race): A named Rust crate implementing a linked-list heap allocator for no_std heaps.
+- lockfree-malloc (×1): **to the Inbox** as lockfree-malloc (heisenbug): A named lock-free malloc implementation based on Maged Michael's lock-free allocator algorithm.
+- lwmem (×1): **to the Inbox** as lwmem (heisenbug): A named lightweight memory manager library for embedded systems by Tilen Majerle.
+- magazine layer (×1): **to the Inbox** as magazine layer (heisenbug): Bonwick's per-CPU magazine caching layer of the slab allocator, a named allocation technique.
+- magazine malloc (×1): **to the Inbox** as magazine malloc (heisenbug): The magazine-based allocator used inside Apple's libmalloc.
+- mallocMC (×1): **to the Inbox** as mallocMC (heisenbug): A named GPU memory allocator for CUDA developed at HZDR.
+- mapmalloc (×1): **to the Inbox** (judge unsure) as mapmalloc (heisenbug): I do not recognise this as a named allocator, so a reviewer should check where it was found.
+- memheap (×1): **to the Inbox** (judge unsure) as memheap (heisenbug): Possibly the OpenSHMEM or Open MPI symmetric heap component, but I cannot confirm it fits the C-style allocator criterion.
+- memsys5 (×1): **to the Inbox** as memsys5 (heisenbug): SQLite's power-of-two buddy-style memory allocator (memsys5).
+- mozjemalloc (×1): **to the Inbox** as mozjemalloc (race): Mozilla's fork of jemalloc used in Firefox.
+- mtmalloc (×1): **to the Inbox** as mtmalloc (race): Solaris's multithreaded malloc implementation (libmtmalloc).
+- nano malloc zone (×1): **to the Inbox** as nano malloc zone (heisenbug): The small-allocation nano zone within Apple's libmalloc.
+- newlib nano-malloc (×1): **to the Inbox** as newlib nano-malloc (race): The size-optimised nano-malloc allocator shipped with newlib-nano for embedded toolchains.
+- nginx slab allocator (×1): **to the Inbox** as nginx slab allocator (race): The ngx_slab allocator used for shared memory in the nginx web server.
+- oldmalloc (×1): **to the Inbox** (judge unsure) as oldmalloc (heisenbug): I don't recognise this as a named allocator, so it needs reviewer checking.
+- sequential fit (×1): **to the Inbox** as Sequential fit (race): A named allocation-algorithm family (first fit, best fit, next fit) from the Knuth and Wilson allocator surveys.
+- sys_heap (×1): **to the Inbox** as sys_heap (heisenbug): Zephyr RTOS's built-in heap allocator (sys_heap_alloc in lib/heap).
+- talc (×1): **to the Inbox** as Talc (heisenbug): A no_std Rust allocator crate named talc.
+- tinyalloc (×1): **to the Inbox** as tinyalloc (heisenbug): A small C allocator for embedded systems, published by thi-ng.
+- uClibc malloc-simple (×1): **to the Inbox** as uClibc malloc-simple (heisenbug): One of uClibc's selectable malloc implementations, in libc/stdlib/malloc-simple.
+- uClibc malloc-standard (×1): **to the Inbox** as uClibc malloc-standard (heisenbug): One of uClibc's selectable malloc implementations, in libc/stdlib/malloc-standard.
+- wee_alloc (×1): **to the Inbox** as wee_alloc (race): A small allocator for WebAssembly from the Rust and wasm community.
+- weighted buddy (×1): **to the Inbox** as Weighted buddy system (heisenbug): A named buddy-system variant from Shen and Peterson's weighted buddy method.
+- weighted buddy system (×1): already added to the Inbox earlier in this run: A named buddy-system variant from Shen and Peterson's weighted buddy method.
+- xzone malloc (×1): **to the Inbox** as xzone malloc (heisenbug): Apple's libmalloc hardened allocator introduced in its 2025 OS releases.
+
+## memory-consistency-model · Name a memory consistency model
+
+- Delta consistency (×1): **in the Inbox only: still rejected in play until promoted**
+- Flowing model (×1): **in the Inbox only: still rejected in play until promoted**
+- .NET memory model (×1): **to the Inbox** as .NET memory model (leak): The .NET/CLR memory model is specified in ECMA-335 and Microsoft's documentation.
+- C++20 memory model (×1): the model's name 'C++ memory model' is already in the bank: The C++ memory model, standardised from C++11 and refined in C++20, defines allowed orderings of atomic reads and writes across threads.
+- Chapel memory consistency model (×1): **to the Inbox** as Chapel memory consistency model (race): The Chapel language specification defines a memory consistency model for its parallel tasks.
+- DRFx (×1): **to the Inbox** as DRFx (heisenbug): DRFx is a language memory model from Lustig et al. (PLDI 2020) that extends the data-race-freedom guarantee.
+- Dag consistency (×1): **to the Inbox** as Dag consistency (heisenbug): Dag consistency, from Blumofe et al. for the Cilk runtime, is a published shared-memory consistency model.
+- GAM (×1): **to the Inbox** (judge unsure) as GAM (heisenbug): I cannot confidently identify a memory consistency model called GAM.
+- IBM 370 memory model (×1): **to the Inbox** as IBM 370 memory model (race): The IBM System/370 storage-ordering rules are documented in its Principles of Operation.
+- IBM System/370 memory model (×1): **to the Inbox** as IBM System/370 memory model (race): The IBM System/370 storage-ordering rules are documented in its Principles of Operation.
+- Kotlin memory model (×1): **to the Inbox** as Kotlin memory model (race): Kotlin documents its memory model, including the Kotlin/Native model introduced in 1.7.
+- MIPS memory model (×1): **to the Inbox** as MIPS memory model (race): MIPS architecture manuals specify a weak memory ordering model with explicit synchronisation.
+- MPI RMA memory model (×1): **to the Inbox** as MPI RMA memory model (heisenbug): MPI-3 defines unified and separate memory models for one-sided (RMA) communication.
+- Metal memory model (×1): **to the Inbox** as Metal memory model (race): The Metal Shading Language specification defines memory ordering and coherence rules for GPU threads.
+- Modular relaxed dependencies (×1): **to the Inbox** (judge unsure) as Modular relaxed dependencies (heisenbug): I recognise the phrase from recent research but cannot confirm it names a memory model.
+- ORC11 (×1): **to the Inbox** (judge unsure) as ORC11 (heisenbug): I cannot identify ORC11 as a named memory model with confidence.
+- OpenSHMEM memory model (×1): **to the Inbox** as OpenSHMEM memory model (heisenbug): The OpenSHMEM specification defines a memory model for one-sided puts, gets and synchronisation.
+- PA-RISC memory model (×1): **to the Inbox** as PA-RISC memory model (heisenbug): The PA-RISC architecture defines a weak memory ordering model in its architecture manual.
+- PLpc (×1): **to the Inbox** (judge unsure) as PLpc (heisenbug): I cannot identify PLpc as a named memory consistency model.
+- POP model (×1): **to the Inbox** (judge unsure) as POP model (heisenbug): I cannot identify a memory model called the POP model with confidence.
+- PTSO (×1): **to the Inbox** (judge unsure) as PTSO (heisenbug): PTSO may refer to a partial total store order variant, but I cannot confirm it as a named model.
+- Pomsets with preconditions (×1): **to the Inbox** (judge unsure) as Pomsets with preconditions (heisenbug): It sounds like a partial-order memory semantics from the literature, but I cannot confirm the name.
+- Promising 2.0 (×1): **to the Inbox** as Promising 2.0 (heisenbug): Promising 2.0 is the operational memory model of Kang et al. (POPL 2020), following the Promising semantics.
+- Promising-ARM (×1): **to the Inbox** as Promising-ARM (heisenbug): Promising-ARM (Pulte et al., PLDI 2019) is an operational model of ARMv8 relaxed memory.
+- SYCL memory model (×1): **to the Inbox** as SYCL memory model (race): The SYCL 2020 specification defines a memory model for heterogeneous device code.
+- Strong release-acquire (×1): **to the Inbox** (judge unsure) as Strong release-acquire (heisenbug): It resembles a strengthened release-acquire variant in the literature, but I cannot confirm it as a named model.
+- Titanium memory model (×1): **to the Inbox** as Titanium memory model (heisenbug): The Titanium language (a Java dialect from Berkeley) defines a memory consistency model in its specification.
+- WMM (×1): not an answer: Generic shorthand for 'weak memory model' as a class, not a specific named model.
+- WeakestMO (×1): **to the Inbox** as WeakestMO (race): A named C/C++-style weak memory model from the Lahav/Vafeiadis line of research.
+- WebGPU memory model (×1): **to the Inbox** as WebGPU memory model (race): The WGSL/WebGPU specification defines a named memory model governing orderings between invocations.
+- local DRF (×1): **to the Inbox** (judge unsure) as Local DRF (heisenbug): A named guarantee from the OCaml memory-model literature, but it is a property rather than a full model, so a reviewer should decide.
+- properly labeled (×1): not an answer: A programming discipline for labeled programs, not a memory consistency model itself.
+- view-based consistency (×1): **to the Inbox** (judge unsure) as view-based consistency (heisenbug): I do not recognise this as a specific named model, so it needs a reviewer.
+
+## monitoring-system · Name a monitoring system
+
+- AWS X-Ray (×1): **to the Inbox** as AWS X-Ray (leak): AWS distributed tracing and performance service that feeds CloudWatch monitoring and alerting.
+- Alibaba CloudMonitor (×1): **to the Inbox** as Alibaba Cloud CloudMonitor (race): Alibaba Cloud's managed service for collecting metrics and alerting on cloud resources.
+- Amazon Managed Service for Prometheus (×1): **to the Inbox** as Amazon Managed Service for Prometheus (race): AWS's hosted Prometheus-compatible service for collecting and querying metrics.
+- Application Insights (×1): **to the Inbox** as Azure Application Insights (leak): Microsoft Azure's application performance monitoring service with health alerts.
+- Atlas (×1): **to the Inbox** as Netflix Atlas (race): Netflix's open-source in-memory telemetry and monitoring system, described in its public docs.
+- Azure Log Analytics (×1): **to the Inbox** as Azure Log Analytics (race): Azure Monitor's log store and query service, with alert rules on collected data.
+- BMC Patrol (×1): **to the Inbox** as BMC PATROL (race): BMC's commercial infrastructure and application monitoring product.
+- Beszel (×1): **to the Inbox** as Beszel (heisenbug): Open-source lightweight server monitoring hub with alerts, on GitHub as henrygd/beszel.
+- Borgmon (×1): **to the Inbox** as Borgmon (heisenbug): Google's internal monitoring system, described in the SRE book and a precursor to Prometheus.
+- CA Unicenter (×1): **to the Inbox** as CA Unicenter (race): Computer Associates' enterprise systems management suite for monitoring and alerting.
+- CAT (×1): **to the Inbox** as CAT (heisenbug): Dianping's open-source real-time application monitoring system, on GitHub as dianping/cat.
+- Canopy (×1): **to the Inbox** as Canopy (heisenbug): Facebook's end-to-end performance tracing and analysis system, described in a 2017 SOSP paper.
+- Chronosphere (×1): **to the Inbox** as Chronosphere (race): Commercial cloud-native observability platform for metrics, with alerting.
+- Coroot (×1): **to the Inbox** as Coroot (race): Open-source observability tool using eBPF to monitor services and alert on issues.
+- Cortex (×1): **to the Inbox** as Cortex (leak): CNCF project providing horizontally scalable, long-term Prometheus metrics storage.
+- Crashlytics (×1): **to the Inbox** as Firebase Crashlytics (leak): Google's crash reporting service that collects app health data and sends alerts.
+- Dapper (×1): **to the Inbox** as Dapper (race): Google's production distributed tracing system, described in its 2010 paper and used for monitoring.
+- DeepFlow (×1): **to the Inbox** as DeepFlow (heisenbug): Open-source eBPF-based observability platform from Yunshan Networks, on GitHub as deepflowio/deepflow.
+- Errbit (×1): **to the Inbox** as Errbit (heisenbug): Open-source self-hosted error catcher compatible with Airbrake, which sends notifications on errors.
+- Freshping (×1): **to the Inbox** as Freshping (heisenbug): Freshworks' website and uptime monitoring service that alerts when sites go down.
+- GlitchTip (×1): **to the Inbox** as GlitchTip (heisenbug): Open-source error tracking and alerting platform compatible with Sentry SDKs.
+- Google Cloud Trace (×1): **to the Inbox** as Google Cloud Trace (race): Google Cloud's latency tracing service within its Cloud Operations monitoring suite.
+- Grafana Mimir (×1): **to the Inbox** as Grafana Mimir (race): Grafana Labs' open-source horizontally scalable long-term metrics store for Prometheus data.
+- Grafana Tempo (×1): **to the Inbox** as Grafana Tempo (race): Grafana Labs' open-source distributed tracing backend.
+- HyperDX (×1): **to the Inbox** as HyperDX (heisenbug): Open-source observability platform on ClickHouse for logs, traces and metrics, with alerting.
+- IBM Cloud Monitoring (×1): **to the Inbox** as IBM Cloud Monitoring (leak): IBM's commercial SaaS service for collecting metrics and alerting on cloud hosts and services.
+- M3 (×1): **to the Inbox** as M3 (race): Uber's open-source metrics platform, used as a monitoring backend for collecting and querying time-series data.
+- Mezmo (×1): **to the Inbox** as Mezmo (race): Commercial observability platform (formerly LogDNA) that collects logs and telemetry and alerts on them.
+- MonALISA (×1): **to the Inbox** as MonALISA (heisenbug): Monitoring Agents using a Large Integrated Services Architecture, a CERN/Caltech system for monitoring grid and distributed computing services.
+- Monarch (×1): **to the Inbox** as Monarch (race): Google's planet-scale in-memory time-series monitoring system, described in a VLDB 2020 paper.
+- NetIQ AppManager (×1): **to the Inbox** as NetIQ AppManager (heisenbug): Commercial application and server monitoring product from NetIQ (later Micro Focus, now OpenText).
+- OCI Monitoring (×1): **to the Inbox** as OCI Monitoring (leak): Oracle Cloud Infrastructure's managed service for collecting metrics and triggering alarms on cloud resources.
+- Open-Falcon (×1): **to the Inbox** as Open-Falcon (race): Open-source enterprise monitoring system originally developed at Xiaomi for collecting metrics and alerting on hosts.
+- OpenObserve (×1): **to the Inbox** as OpenObserve (race): Open-source observability platform that collects logs, metrics and traces and supports alerting.
+- Pixie (×1): **to the Inbox** as Pixie (race): CNCF open-source Kubernetes observability tool that automatically collects metrics and telemetry from running services.
+- Scuba (×1): **to the Inbox** as Scuba (heisenbug): Facebook's in-memory database for real-time monitoring and analysis of system data, described in a 2013 VLDB paper.
+- Site24x7 (×1): **to the Inbox** as Site24x7 (leak): Zoho's commercial cloud monitoring service for servers, websites and applications, with alerting.
+- Spong (×1): **to the Inbox** (judge unsure) as Spong (heisenbug): I do not recognise this as a named monitoring system, so it needs review.
+- SunNet Manager (×1): **to the Inbox** as SunNet Manager (heisenbug): Sun Microsystems' 1990s network management and monitoring product.
+- Supermon (×1): **to the Inbox** as Supermon (heisenbug): Cluster monitoring system developed at Los Alamos National Laboratory for monitoring large Linux clusters.
+- Thanos (×1): **to the Inbox** as Thanos (race): Open-source highly available long-term storage and query layer for Prometheus metrics.
+- TrackJS (×1): **to the Inbox** as TrackJS (leak): Commercial JavaScript error monitoring service that collects front-end errors from web services and alerts on them.
+
+## music-software · Name a music-making program
+
+- ACE Studio (×1): **to the Inbox** as ACE Studio (race): AI singing-voice synthesis and vocal production software by ACE Studio.
+- AUM (×1): **to the Inbox** as AUM (race): AUM (Audio Mixer) is an iOS app for routing and mixing music apps and plugins.
+- Addictive Drums (×1): **to the Inbox** as Addictive Drums (leak): XLN Audio's drum sampler and virtual drummer plugin for producing drum tracks.
+- Amped Studio (×1): **to the Inbox** (judge unsure) as Amped Studio (race): I do not recognise a music-making program by this name.
+- Arkos Tracker (×1): **to the Inbox** as Arkos Tracker (heisenbug): A chiptune tracker for composing music for Amstrad CPC and other PSG sound chips.
+- Bars & Pipes (×1): **to the Inbox** as Bars & Pipes (race): Blue Ribbon SoundWorks' sequencer and notation software for Macintosh.
+- Battery (×1): **to the Inbox** as Battery (leak): Native Instruments' drum sampler and beat-making software.
+- BeatMaker 3 (×1): **to the Inbox** as BeatMaker 3 (leak): Intua's beat-making and music production app for iOS.
+- C-Lab Creator (×1): **to the Inbox** as C-Lab Creator (heisenbug): A C-Lab sequencer and notation program for Atari and Macintosh, a forerunner of Notator and Logic.
+- CheeseCutter (×1): **to the Inbox** as CheeseCutter (heisenbug): A music tracker for composing SID music on the Commodore 64.
+- Drambo (×1): **to the Inbox** as Drambo (race): Bram Bos's modular sequencer and sound-design software for music production.
+- EZdrummer (×1): **to the Inbox** as EZdrummer (leak): Toontrack's virtual drummer and drum-production software.
+- Electroplankton (×1): **to the Inbox** as Electroplankton (race): Toshio Iwai's Nintendo DS music-creation software, which lets players compose and perform with sound.
+- Estuary (×1): **to the Inbox** as Estuary (heisenbug): A collaborative, multi-language live-coding environment for making music.
+- Figure (×1): **to the Inbox** as Figure (leak): Propellerhead's iOS music-making app for sketching beats and melodies.
+- GoatTracker (×1): **to the Inbox** as GoatTracker (heisenbug): A tracker for composing SID music on the Commodore 64.
+- JummBox (×1): **to the Inbox** as JummBox (race): A browser-based chiptune music composition tool, a fork of BeepBox.
+- Loopy Pro (×1): **to the Inbox** as Loopy Pro (race): A looping and audio-production app for iOS and macOS.
+- MPC Beats (×1): **to the Inbox** as MPC Beats (leak): Akai's beat-making software with sampler and sequencer.
+- MPC Software (×1): **to the Inbox** as MPC Software (leak): Akai's desktop music production software modelled on the MPC workflow.
+- Mario Paint (×1): **to the Inbox** as Mario Paint (race): The SNES paint program includes a Music Composer tool for sequencing melodies.
+- Mercury (×1): **to the Inbox** (judge unsure) as Mercury (heisenbug): Too generic a name for me to identify a specific music-making program.
+- Music (Jester Interactive) (×1): **to the Inbox** (judge unsure) as Music (Jester Interactive) (heisenbug): I cannot confirm this Jester Interactive title as a music-making program.
+- Music-X (×1): **to the Inbox** as Music-X (race): Dr. T's Music-X, a MIDI sequencer and notation program for Atari and Macintosh.
+- Music: Music Creation for the PlayStation (×1): **to the Inbox** as Music: Music Creation for the PlayStation (race): A PlayStation music-creation program that lets players compose and sequence tracks.
+- NEUTRINO (×1): **to the Inbox** as Neutrino (race): Open-source singing voice synthesizer from Team Neutrino, used to sing and compose vocal parts.
+- NanoStudio (×1): **to the Inbox** as NanoStudio (leak): Mobile and desktop DAW by Blip Interactive for composing and recording music.
+- Nanoloop (×1): **to the Inbox** as Nanoloop (leak): Game Boy cartridge music tracker by Oliver Wittchow.
+- Nexus (×1): **to the Inbox** as Nexus (npe): ROM-based virtual synthesizer by reFX.
+- Online Sequencer (×1): **to the Inbox** as Online Sequencer (race): Browser-based music sequencer at onlinesequencer.net.
+- OpenUtau (×1): **to the Inbox** as OpenUtau (race): Open-source singing voice synthesis editor compatible with UTAU voicebanks.
+- Phase Plant (×1): **to the Inbox** as Phase Plant (race): Modular software synthesizer by Kilohearts.
+- Piapro Studio (×1): **to the Inbox** as Piapro Studio (heisenbug): Japanese singing voice synthesis editor by Crypton Future Media.
+- Pigments (×1): **to the Inbox** as Pigments (race): Software synthesizer by Arturia.
+- Pixelh8 Music Tech (×1): **to the Inbox** (judge unsure) as Pixelh8 Music Tech (heisenbug): Name not recognised as a known music software product.
+- Renardo (×1): **to the Inbox** as Renardo (race): Python live-coding environment for making music.
+- Repro (×1): **to the Inbox** (judge unsure) as Repro (heisenbug): Name not recognised as a known music software product.
+- Rytmik (×1): **to the Inbox** as Rytmik (race): Rytmik Ultimate, a DAW for composing and recording music.
+- SID-Wizard (×1): **to the Inbox** as SID-Wizard (heisenbug): Music tracker for the Commodore 64 SID chip.
+- Sequencer Plus (×1): **to the Inbox** (judge unsure) as Sequencer Plus (race): Generic name; not confidently identified as a specific music product.
+- Steinberg Pro-24 (×1): **to the Inbox** as Steinberg Pro-24 (heisenbug): Early MIDI sequencer by Steinberg for Atari ST and PC.
+- Superior Drummer (×1): **to the Inbox** as Superior Drummer (leak): Toontrack drum sampler and virtual drummer for composing drum parts.
+- Synthesizer V (×1): **to the Inbox** as Synthesizer V (npe): Singing voice synthesizer by Dreamtonics.
+- TAL-U-NO-LX (×1): **to the Inbox** as TAL-U-NO-LX (heisenbug): Software synthesizer by TAL (Togu Audio Line) emulating the Roland Juno-106.
+- The Music Studio (×1): **to the Inbox** as The Music Studio (leak): Early music notation and composition program from Activision.
+- Trilian (×1): **to the Inbox** as Trilian (race): Bass software synthesizer by u-he.
+- UTAU (×1): **to the Inbox** as UTAU (race): Freeware singing voice synthesis software by Ameya/Embryo.
+- UltraBox (×1): **to the Inbox** as UltraBox (heisenbug): Browser-based chiptune music maker by John Nesky, a BeepBox fork.
+- VOCALOID Editor (×1): **to the Inbox** as VOCALOID Editor (npe): Yamaha singing synthesis editor for composing vocal tracks.
+- Vortex Tracker II (×1): **to the Inbox** as Vortex Tracker II (heisenbug): ZX Spectrum AY-chip music tracker by Sergey Bulba.
+- Zebra2 (×1): **to the Inbox** as Zebra2 (race): Zebra2 is u-he's modular-style software synthesizer, a real named instrument.
+- hUGETracker (×1): **to the Inbox** as hUGETracker (leak): hUGETracker is a real tracker for composing music for the Game Boy sound chip.
+- iMaschine (×1): **to the Inbox** (judge unsure) as iMaschine (race): I believe this was an iOS version of Native Instruments' Maschine, but I can't confirm it, so it needs review.
+- klystrack (×1): **to the Inbox** as Klystrack (race): Klystrack is a real chiptune tracker for making music by kometbomb.
+- openDAW (×1): **to the Inbox** as openDAW (heisenbug): openDAW is a real open-source, browser-based digital audio workstation.
+
+## operating-system · Name an operating system
+
+- ArceOS (×1): **to the Inbox** as ArceOS (race): A real Rust unikernel/modular OS framework from the rCore/ArceOS project.
+- Arrakis (×1): **to the Inbox** as Arrakis (heisenbug): A research library OS from the University of Washington (OSDI 2014).
+- CardOS (×1): **to the Inbox** as CardOS (race): A smart-card operating system developed by Siemens/Atos.
+- ClickOS (×1): **to the Inbox** as ClickOS (heisenbug): A minimal Xen-based unikernel OS for network function virtualisation, from NEC and Politecnico di Torino.
+- Comware (×1): **to the Inbox** as Comware (race): The network operating system used in H3C and HPE/Hewlett Packard Enterprise switches and routers.
+- Corey (×1): **to the Inbox** as Corey (heisenbug): A multicore research OS from MIT (OSDI 2008) with a Unix-like design.
+- DISPAK (×1): **to the Inbox** (judge unsure) as DISPAK (leak): I do not recognise this as a named OS, so it needs reviewer checking.
+- Diversi-DOS (×1): **to the Inbox** as Diversi-DOS (heisenbug): A DOS for TRS-80 Model I/III machines from Diversified CPU Systems.
+- DragonOS (×1): **to the Inbox** as DragonOS (race): An open-source, Linux-compatible kernel project developed in China.
+- Drawbridge (×1): **to the Inbox** as Drawbridge (heisenbug): Microsoft Research's library OS built around picoprocesses.
+- Dubna monitor system (×1): **to the Inbox** (judge unsure) as Dubna monitor system (leak): I cannot confirm this as a specific named Soviet-era OS, so it needs reviewer checking.
+- Hermit (×1): **to the Inbox** as Hermit (heisenbug): The Hermit unikernel from RWTH Aachen, the successor to HermitCore.
+- HermitCore (×1): **to the Inbox** as HermitCore (heisenbug): A lightweight unikernel from RWTH Aachen University, the predecessor of Hermit.
+- Kinibi (×1): **to the Inbox** as Kinibi (heisenbug): A trusted execution environment OS developed by Trustonic.
+- MultiDOS (×1): **to the Inbox** (judge unsure) as MultiDOS (leak): I do not recognise this specific DOS, so it needs reviewer checking.
+- MyDOS (×1): **to the Inbox** as MyDOS (race): A DOS for Atari 8-bit computers, compatible with Atari DOS 2.
+- OP-TEE (×1): **to the Inbox** as OP-TEE (race): The Open Portable Trusted Execution Environment, an open-source TEE OS for ARM.
+- OS RV (×1): **to the Inbox** (judge unsure) as OS RV (leak): I cannot identify a specific OS by this name, so it needs reviewer checking.
+- QSEE (×1): **to the Inbox** as QSEE (race): Qualcomm Secure Execution Environment, a trusted execution OS used on Snapdragon chips.
+- RAFOS (×1): **to the Inbox** (judge unsure) as RAFOS (leak): I do not recognise this as a named OS, so it needs reviewer checking.
+- STARCOS (×1): **to the Inbox** as STARCOS (heisenbug): A smart-card OS from Giesecke & Devrient.
+- TencentOS Tiny (×1): **to the Inbox** as TencentOS Tiny (race): Tencent's open-source real-time OS for IoT microcontrollers.
+- Unikraft (×1): **to the Inbox** as Unikraft (race): An open-source unikernel development kit for building specialised single-purpose OSes.
+- scmRTOS (×1): **to the Inbox** as scmRTOS (heisenbug): A small, open-source real-time OS for microcontrollers written in C++.
+
+## payment-system · Name a payment system
+
+- Agent Payments Protocol (×1): **to the Inbox** as Agent Payments Protocol (race): Google's open AP2 standard for agent-initiated payments, announced 2025.
+- Agentic Commerce Protocol (×1): **to the Inbox** as Agentic Commerce Protocol (race): OpenAI and Stripe's open checkout and payment protocol for AI agents, announced 2025.
+- BAHTNET (×1): **to the Inbox** as BAHTNET (heisenbug): Bank of Thailand's real-time gross settlement system for interbank baht transfers.
+- BI-FAST (×1): **to the Inbox** as BI-FAST (leak): Bank Indonesia's instant retail payment system.
+- BI-RTGS (×1): **to the Inbox** as BI-RTGS (race): Bank Indonesia's real-time gross settlement system.
+- BOJ-NET (×1): **to the Inbox** as BOJ-NET (race): Bank of Japan's financial network system for money transfer and settlement.
+- BOK-Wire+ (×1): **to the Inbox** as BOK-Wire+ (heisenbug): Bank of Korea's real-time settlement system for interbank funds transfers.
+- Bakong (×1): **to the Inbox** as Bakong (race): Cambodia's national interbank payment system run by the National Bank of Cambodia.
+- BankAxept (×1): **to the Inbox** as BankAxept (race): Norway's domestic debit card payment scheme.
+- CAFE (×1): **to the Inbox** (judge unsure) as CAFE (heisenbug): I can't identify a payment system by this name with confidence.
+- Chipknip (×1): **to the Inbox** as Chipknip (heisenbug): Dutch chip-based electronic purse scheme used for small cash-replacement payments.
+- CyberCoin (×1): **to the Inbox** as CyberCoin (heisenbug): CyberCash's 1990s micropayment system.
+- Cyclos (×1): **to the Inbox** as Cyclos (race): Open-source banking and payment software for community currencies and payment platforms.
+- DCash (×1): not an answer: The Eastern Caribbean central bank digital currency, which is a currency and so excluded.
+- Drex (×1): not an answer: Brazil's central bank digital currency project, which is a currency and so excluded.
+- DuitNow (×1): **to the Inbox** as DuitNow (race): Malaysia's instant payment network operated by PayNet.
+- EMVCo QR (×1): **to the Inbox** as EMVCo QR (race): EMVCo's QR code payment specification, a payment standard.
+- Express Elixir (×1): **to the Inbox** (judge unsure) as Express Elixir (heisenbug): I don't recognise this as a payment system.
+- ICOCA (×1): **to the Inbox** as ICOCA (race): JR West's prepaid IC card for transit and retail payments in the Kansai region.
+- JAM-DEX (×1): **to the Inbox** (judge unsure) as JAM-DEX (heisenbug): I don't recognise this as a payment system.
+- L402 (×1): **to the Inbox** as L402 (race): Lightning Network protocol that pairs HTTP 402 with Lightning payments, formerly LSAT.
+- Lynx (×1): **to the Inbox** as Lynx (race): UK high-value payment clearing and settlement platform.
+- Mastercard Agent Pay (×1): **to the Inbox** as Mastercard Agent Pay (race): Mastercard's agentic payments platform for AI agent transactions, announced 2025.
+- MicroMint (×1): **to the Inbox** as MicroMint (heisenbug): Rivest and Micali's micropayment scheme from 1996.
+- NetCash (×1): **to the Inbox** as NetCash (race): South African payment processing and gateway provider.
+- NetCheque (×1): **to the Inbox** as NetCheque (race): USC ISI's 1990s electronic check payment system, documented in the research literature.
+- PASMO (×1): **to the Inbox** as PASMO (leak): Japanese transit IC card and stored-value e-money scheme that settles fares.
+- Payum (×1): **to the Inbox** as Payum (race): Open-source PHP payment processing framework with a public codebase.
+- Project Nexus (×1): **to the Inbox** as Project Nexus (race): BIS Innovation Hub initiative building a multilateral platform to link national fast-payment systems.
+- RITS (×1): **to the Inbox** as RITS (race): Reserve Bank of Australia's Real-time Gross Settlement system for interbank payments.
+- RIX (×1): **to the Inbox** (judge unsure) as RIX (heisenbug): Not recognised as a payment system name; needs reviewer check.
+- SAMOS (×1): **to the Inbox** (judge unsure) as SAMOS (heisenbug): Not recognised as a payment system name; needs reviewer check.
+- SIC (×1): **to the Inbox** as SIC (race): Abbreviation of the Swiss Interbank Clearing system, which settles Swiss payments.
+- SORBNET2 (×1): **to the Inbox** as SORBNET2 (heisenbug): Banque de France's RTGS system for large-value euro payments.
+- Sand Dollar (×1): not an answer: The Bahamas central bank digital currency, which is a currency and so excluded.
+- Swiss Interbank Clearing (×1): **to the Inbox** as Swiss Interbank Clearing (race): Switzerland's interbank payment and securities clearing system, run by SIX.
+- Visa Intelligent Commerce (×1): **to the Inbox** as Visa Intelligent Commerce (race): Visa's named platform for AI-agent payments that routes transactions through Visa's network.
+- Web Monetization (×1): **to the Inbox** as Web Monetization (race): W3C Community Group payment standard for streaming micropayments, built on Interledger.
+- eNaira (×1): not an answer: Nigeria's central bank digital currency, which is a currency and so excluded.
+- iKP (×1): **to the Inbox** as iKP (heisenbug): IBM Zurich's Internet Keyed Payments family of secure electronic payment protocols.
+
+## penetration-testing-tool · Name a penetration testing tool
+
+- PyRIT (×1): **in the Inbox only: still rejected in play until promoted**
+- jadx (×1): **in the Inbox only: still rejected in play until promoted**
+- AADInternals (×1): **to the Inbox** as AADInternals (race): Open-source PowerShell toolkit by Dr Nestori Syynimaa for attacking and auditing Azure AD/Entra ID, widely used in red teaming.
+- AntSword (×1): **to the Inbox** as AntSword (race): Open-source webshell management and exploitation tool used in penetration testing and red teaming.
+- Behinder (×1): **to the Inbox** as Behinder (race): Webshell management client (Chinese: 冰蝎) used for post-exploitation in security testing.
+- Certify (×1): **to the Inbox** as Certify (leak): GhostPack C# tool by SpecterOps for finding and abusing misconfigured Active Directory Certificate Services templates.
+- CloudBrute (×1): **to the Inbox** as CloudBrute (race): Open-source cloud infrastructure enumeration tool that finds targets across major cloud providers for security assessments.
+- CloudFox (×1): **to the Inbox** as CloudFox (race): Open-source cloud security enumeration tool by BishopFox for finding attack paths during assessments.
+- Counterfit (×1): **to the Inbox** as Counterfit (race): Microsoft's open-source command-line tool for security testing of AI and machine learning systems.
+- Cycript (×1): **to the Inbox** as Cycript (race): Saurik's JavaScript/Objective-C hybrid tool for runtime inspection and manipulation of iOS apps, used in mobile pentesting.
+- Detectify (×1): **to the Inbox** as Detectify (leak): Commercial SaaS web application vulnerability scanner used for security testing.
+- GATTacker (×1): **to the Inbox** as GATTacker (heisenbug): Bluetooth Low Energy man-in-the-middle and pentesting tool from Securing, used to test BLE devices.
+- Goby (×1): **to the Inbox** as Goby (race): Network asset discovery and vulnerability scanning tool used in security assessments.
+- Godzilla (×1): **to the Inbox** as Godzilla (race): Webshell management and exploitation tool (Chinese: 哥斯拉) used in penetration testing and red teaming.
+- GraphRunner (×1): **to the Inbox** as GraphRunner (heisenbug): Microsoft 365 and Entra ID post-exploitation toolkit released by Black Hills Information Security for red teams.
+- InsightAppSec (×1): **to the Inbox** as InsightAppSec (leak): Rapid7's dynamic application security testing (DAST) scanner for web applications and APIs.
+- Intruder (×1): **to the Inbox** as Intruder (leak): Commercial cloud-based vulnerability scanning platform from Intruder.io used in security testing.
+- MicroBurst (×1): **to the Inbox** as MicroBurst (race): NetSPI's PowerShell toolkit for assessing Microsoft Azure security during penetration tests.
+- Nighthawk (×1): **to the Inbox** as Nighthawk (race): MDSec's commercial red team command-and-control and Active Directory attack framework.
+- PentAGI (×1): **to the Inbox** as PentAGI (race): Open-source AI-driven penetration testing system from vxcontrol that automates pentest workflows.
+- Qualys VMDR (×1): **to the Inbox** as Qualys VMDR (leak): Qualys's commercial Vulnerability Management, Detection and Response product used for scanning and assessing exposure.
+- SafetyKatz (×1): **to the Inbox** as SafetyKatz (heisenbug): GhostPack tool that wraps a modified Mimikatz to dump credentials from LSASS, used in red teaming.
+- SharpDPAPI (×1): **to the Inbox** as SharpDPAPI (race): GhostPack C# tool for extracting and decrypting DPAPI-protected secrets during post-exploitation.
+- SharpUp (×1): **to the Inbox** as SharpUp (race): GhostPack C# port of PowerUp for auditing Windows systems for privilege escalation weaknesses.
+- SharpView (×1): **to the Inbox** as SharpView (race): C# port of PowerView from the SharpSploit family for Active Directory enumeration during red teaming.
+- Stormspotter (×1): **to the Inbox** as Stormspotter (race): Microsoft's Azure resource graph visualisation tool for red teams to identify attack paths.
+- Strix (×1): **to the Inbox** as Strix (race): Open-source AI agent tool from usestrix for automated security testing and vulnerability validation.
+- Universal Radio Hacker (×1): **to the Inbox** as Universal Radio Hacker (race): Open-source SDR tool for analysing and attacking wireless protocols, widely used in radio security testing.
+- WebInspect (×1): **to the Inbox** as WebInspect (leak): Commercial dynamic application security scanner from HP/Micro Focus, used in web penetration testing.
+- Whisker (×1): **to the Inbox** as Whisker (heisenbug): Elad Shamir's C# tool for Active Directory Shadow Credentials attacks, used in red teaming.
+- Yakit (×1): **to the Inbox** as Yakit (heisenbug): Open-source security platform from the Yaklang project for web and penetration testing workflows.
+- pywhisker (×1): **to the Inbox** as pyWhisker (heisenbug): Python port of Whisker by ShutdownRepo for Shadow Credentials attacks on Active Directory.
+
+## profiler · Name a profiler
+
+- 0x (×1): **to the Inbox** as 0x (race): 0x is a real Node.js flamegraph profiler by David Clements.
+- ANTS Performance Profiler (×1): **to the Inbox** as ANTS Performance Profiler (race): Red Gate's commercial .NET performance profiler.
+- ATOM (×1): **to the Inbox** as ATOM (race): ATOM is a DEC binary-instrumentation toolkit used for program profiling and tracing.
+- AlgoProf (×1): **to the Inbox** as AlgoProf (heisenbug): AlgoProf is a research algorithmic profiler for Java by Zaparanuks and Hauswirth.
+- Amazon CodeGuru Profiler (×1): **to the Inbox** as Amazon CodeGuru Profiler (leak): AWS service that profiles running applications to find where CPU time goes.
+- Android Studio Profiler (×1): **to the Inbox** as Android Studio Profiler (npe): Built-in CPU, memory and energy profiler in Android Studio.
+- Caliper (×1): **to the Inbox** as Caliper (race): LLNL's Caliper is a performance-profiling library and toolbox for HPC codes.
+- Clinic.js (×1): **to the Inbox** as Clinic.js (race): NearForm's Node.js profiling suite that diagnoses CPU, event-loop and memory issues.
+- Coz (×1): **to the Inbox** as Coz (heisenbug): Coz is a causal profiler from Curtsinger and Berger (SOSP 2015).
+- DCPI (×1): **to the Inbox** as DCPI (heisenbug): DCPI (Digital Continuous Profiling Infrastructure) is a DEC system-wide sampling profiler from 1997.
+- DJXPerf (×1): **to the Inbox** as DJXPerf (heisenbug): DJXPerf is a research Java profiler for memory and cache performance.
+- Elastic Universal Profiling (×1): **to the Inbox** as Elastic Universal Profiling (leak): Elastic's continuous, system-wide profiling product.
+- Google Cloud Profiler (×1): **to the Inbox** as Google Cloud Profiler (leak): Google Cloud service for continuous CPU and heap profiling of production code.
+- Google-Wide Profiling (×1): **to the Inbox** as Google-Wide Profiling (race): Google's fleet-wide continuous profiler, described by Ren et al. in 2010.
+- NVIDIA Nsight Graphics (×1): **to the Inbox** as NVIDIA Nsight Graphics (race): NVIDIA's GPU graphics debugger and frame profiler.
+- Open|SpeedShop (×1): **to the Inbox** as Open SpeedShop (heisenbug): Open SpeedShop is an open-source HPC performance-analysis tool from Krell Institute.
+- PIX (×1): **to the Inbox** as PIX (race): Microsoft's PIX is a Windows and Xbox tool for GPU and CPU performance analysis.
+- Paradyn (×1): **to the Inbox** as Paradyn (heisenbug): Paradyn is the University of Wisconsin dynamic performance-measurement tool from the 1990s.
+- Prodfiler (×1): **to the Inbox** as Prodfiler (heisenbug): Prodfiler was a continuous profiling company, later acquired by Elastic.
+- QPT (×1): **to the Inbox** as QPT (heisenbug): QPT (Quick Profiling and Tracing) is Larus's program profiling and tracing tool.
+- RAD Telemetry (×1): **to the Inbox** (judge unsure) as RAD Telemetry (heisenbug): I do not recognise a profiler by this name, so it goes to a reviewer.
+- Radeon GPU Profiler (×1): **to the Inbox** as Radeon GPU Profiler (race): AMD's GPU profiler for DirectX, Vulkan and other graphics APIs.
+- SciTech .NET Memory Profiler (×1): **to the Inbox** as SciTech .NET Memory Profiler (race): SciTech Software's commercial .NET memory profiler.
+- Simpleperf (×1): **to the Inbox** as Simpleperf (race): Simpleperf is Android's native-code command-line profiler in the AOSP tree.
+- Snapdragon Profiler (×1): **to the Inbox** as Snapdragon Profiler (race): Qualcomm's performance profiler for Snapdragon devices.
+- SpeedShop (×1): **to the Inbox** as SpeedShop (race): Open|SpeedShop is an open-source performance profiling tool originally from SGI, documented on its project site.
+- Strobelight (×1): **to the Inbox** as Strobelight (race): Strobelight is Meta's profiling orchestration system for continuous production profiling, open-sourced in 2025.
+- Unreal Insights (×1): **to the Inbox** as Unreal Insights (leak): Unreal Insights is Epic's built-in profiling and trace analysis tool for Unreal Engine, documented in its engine docs.
+- Whodunit (×1): not an answer: A generic word and mystery-game term, not a known profiling tool.
+- easy_profiler (×1): **to the Inbox** as easy_profiler (race): easy_profiler is an open-source C++ hierarchical frame profiler library on GitHub under yse/easy_profiler.
+- gProfiler (×1): **to the Inbox** as gProfiler (race): gProfiler is an open-source continuous whole-system profiler from Granulate, now maintained under the Intel/Granulate project.
+- honest-profiler (×1): **to the Inbox** as honest-profiler (heisenbug): honest-profiler is a low-overhead sampling profiler for Java on GitHub, built on AsyncGetCallTrace, by Richard Warburton and Ben Evans.
+- microprofile (×1): **to the Inbox** as microprofile (heisenbug): MicroProfile is Jonas Meyer's lightweight C/C++ profiler for games and real-time code, on GitHub.
+- mpiP (×1): **to the Inbox** as mpiP (heisenbug): mpiP is a lightweight MPI profiling library for measuring communication and application time in parallel programs, from LLNL.
+
+## shading-technique · Name a shading technique
+
+- Christensen-Burley (×1): **to the Inbox** as Christensen-Burley (race): Diffuse BRDF from Disney's 'Physically-Based Shading at Disney' (2012 course notes, 2015 paper).
+- Marschner hair model (×1): **to the Inbox** as Marschner hair model (race): Physically based hair scattering model from Marschner et al., 'Light Scattering from Human Hair Fibers' (2003).
+- ReSTIR GI (×1): **to the Inbox** as ReSTIR GI (heisenbug): Global illumination extension of ReSTIR resampling by Ouyang et al. (2021).
+- Torrance-Sparrow model (×1): **to the Inbox** as Torrance-Sparrow model (race): Microfacet reflectance model from Torrance and Sparrow (1967), basis of Cook-Torrance.
+- Ward model (×1): **to the Inbox** as Ward model (race): Anisotropic BRDF model from Gregory Ward (1992).
+- X-Toon (×1): **to the Inbox** as X-Toon (heisenbug): Extended toon shading technique by Barla et al. (2006).
+- contact shadows (×1): **to the Inbox** as Contact shadows (leak): Screen-space shadowing technique for small-scale contact shadows used in real-time engines.
+- decoupled shading (×1): **to the Inbox** as Decoupled shading (race): Rendering technique that decouples shading rate from visibility sampling, from Ragan-Kelley et al. (2011).
+- deferred texturing (×1): **to the Inbox** as Deferred texturing (heisenbug): Visibility-buffer style technique that defers texture evaluation until after visibility resolve.
+- dipole approximation (×1): **to the Inbox** as Dipole approximation (race): Dipole BSSRDF approximation for subsurface scattering from Jensen et al. (2001).
+- dipole diffusion (×1): **to the Inbox** as Dipole diffusion (race): Diffusion-based dipole profile for subsurface light transport, from Jensen et al. (2001).
+- distance field ambient occlusion (×1): **to the Inbox** as Distance field ambient occlusion (race): Ambient occlusion computed from signed distance fields, described by Evans (2006) and used in Unreal Engine.
+- dual scattering (×1): **to the Inbox** as Dual scattering (heisenbug): Dual scattering model for hair and fibre lighting by Zinke et al. (2008).
+- dynamic diffuse global illumination (×1): **to the Inbox** as Dynamic diffuse global illumination (heisenbug): Probe-based real-time diffuse GI technique, DDGI, by Majercik et al. (2019).
+- energy redistribution path tracing (×1): **to the Inbox** as Energy redistribution path tracing (heisenbug): Metropolis-style light transport algorithm by Cline et al. (2005).
+- exponential shadow maps (×1): **to the Inbox** as Exponential shadow maps (race): Filterable shadow map technique by Annen et al. (2008).
+- exponential variance shadow maps (×1): **to the Inbox** as Exponential variance shadow maps (race): Variance-based soft shadow technique by Lauritzen (2008), extending exponential shadow maps.
+- gradient-domain path tracing (×1): **to the Inbox** as Gradient-domain path tracing (heisenbug): Path tracing in the gradient domain with screened Poisson reconstruction, by Kettunen et al. (2015).
+- ground-truth ambient occlusion (×1): **to the Inbox** as Ground-truth ambient occlusion (race): Horizon-based screen-space AO, GTAO, by Jimenez et al. (2016).
+- irradiance volumes (×1): **to the Inbox** as Irradiance volumes (leak): Precomputed volumetric irradiance lighting technique from Greger et al. (1998), common in game engines.
+- light space perspective shadow maps (×1): **to the Inbox** as Light space perspective shadow maps (heisenbug): Perspective shadow map variant that warps the light space, by Wimmer et al. (2004).
+- line-sweep ambient obscurance (×1): **to the Inbox** (judge unsure) as Line-sweep ambient obscurance (race): Not recognised as a named ambient obscurance method; needs reviewer check against its source.
+- manifold exploration (×1): **to the Inbox** as Manifold exploration (heisenbug): Light transport technique for specular paths, by Jakob and Marschner (2012).
+- moment shadow mapping (×1): **to the Inbox** as Moment shadow mapping (heisenbug): Shadow technique using statistical moments of depth, by Peters and Klein (2015).
+- multi-resolution screen-space ambient occlusion (×1): **to the Inbox** (judge unsure) as Multi-resolution screen-space ambient occlusion (race): Not sure this is a single named technique rather than a generic description; needs reviewer check.
+- multi-scale volumetric obscurance (×1): **to the Inbox** as Multi-scale volumetric obscurance (heisenbug): A published ambient-obscurance variant for computing surface occlusion in real-time rendering.
+- perspective shadow maps (×1): **to the Inbox** as Perspective shadow maps (leak): A shadow-mapping technique by Stamminger and Drettakis (2002) that reparameterises the shadow map to improve resolution.
+- photon beam diffusion (×1): **to the Inbox** as Photon beam diffusion (heisenbug): A subsurface scattering method by Habel et al. (2013) that computes light transport in translucent materials.
+- pre-integrated skin shading (×1): **to the Inbox** as Pre-integrated skin shading (leak): A GPU skin-lighting technique described by Penner and Borshukov in GPU Gems 2 that pre-integrates scattering into a lookup texture.
+- primary sample space Metropolis light transport (×1): **to the Inbox** as Primary sample space Metropolis light transport (heisenbug): A Monte Carlo light transport algorithm by Kelemen et al. (2002) that mutates samples in primary sample space.
+- progressive photon mapping (×1): **to the Inbox** as Progressive photon mapping (leak): A global illumination algorithm by Hachisuka et al. (2008) that repeatedly refines photon density estimates.
+- radiance cascades (×1): **to the Inbox** as Radiance cascades (race): A recent real-time global illumination method by Alexander Sannikov that uses cascaded radiance probes.
+- ramp shading (×1): **to the Inbox** as Ramp shading (leak): A toon or cel shading approach that maps lighting intensity through a 1D colour ramp texture.
+- random walk subsurface scattering (×1): **to the Inbox** as Random walk subsurface scattering (heisenbug): A subsurface scattering approach that estimates light transport by random walks through the volume, used in film and games.
+- ray-traced shadows (×1): **to the Inbox** as Ray-traced shadows (npe): A shadow computation technique that casts shadow rays against scene geometry to test light visibility.
+- scalable ambient obscurance (×1): **to the Inbox** as Scalable ambient obscurance (leak): McGuire's 2012 screen-space ambient occlusion method (SAO) for real-time rendering.
+- screen-space subsurface scattering (×1): **to the Inbox** as Screen-space subsurface scattering (leak): Jimenez et al.'s real-time method (SSSSS) that approximates skin subsurface scattering as a screen-space blur.
+- signed distance field global illumination (×1): **to the Inbox** as Signed distance field global illumination (leak): A global illumination approach that traces signed distance field representations of scene geometry, as in Godot's SDFGI.
+- stippling (×1): **to the Inbox** as Stippling (npe): A non-photorealistic shading technique that renders tone and lighting through dot density.
+- stochastic progressive photon mapping (×1): **to the Inbox** as Stochastic progressive photon mapping (race): Hachisuka and Jensen's 2009 variant (SPPM) of progressive photon mapping that uses stochastic photon sampling.
+- surfel global illumination (×1): **to the Inbox** as Surfel global illumination (leak): A real-time global illumination method that stores indirect lighting on surfel point-disc representations of geometry.
+- texture-space diffusion (×1): **to the Inbox** as Texture-space diffusion (heisenbug): Borshukov and Lewis's skin shading technique that blurs lighting in texture space, used in The Matrix Reloaded.
+- trapezoidal shadow maps (×1): **to the Inbox** as Trapezoidal shadow maps (leak): Martin and Tan's 2004 shadow mapping technique (TSM) that warps the shadow map to improve resolution.
+- vertex connection and merging (×1): **to the Inbox** as Vertex connection and merging (heisenbug): Georgiev et al.'s 2012 bidirectional light transport algorithm (VCM) that combines connection and photon merging.
+- voxel ambient occlusion (×1): **to the Inbox** as Voxel ambient occlusion (leak): An ambient occlusion method that estimates occlusion by sampling a voxelised representation of the scene.
+
+## sigint-codename · Name a leaked NSA or GCHQ program codename
+
+- AUTOASSOC (×1): **to the Inbox** (judge unsure) as AUTOASSOC (heisenbug): I can't place this codename in any NSA or GCHQ leak I can recall.
+- BANANAGLEE (×1): **to the Inbox** (judge unsure) as BANANAGLEE (heisenbug): I can't confirm this as a leaked NSA or GCHQ codename, though it has the house style of the ANT catalogue.
+- BENIGNCERTAIN (×1): **to the Inbox** as BENIGNCERTAIN (race): A Snowden-era NSA tool for collecting data from VPN and firewall traffic, documented in the leaked slides.
+- BLATSTING (×1): **to the Inbox** (judge unsure) as BLATSTING (heisenbug): I can't confirm this as a leaked NSA or GCHQ codename.
+- BUZZDIRECTION (×1): **to the Inbox** (judge unsure) as BUZZDIRECTION (heisenbug): I can't confirm this as a leaked NSA or GCHQ codename.
+- CHANGELING (×1): **to the Inbox** (judge unsure) as CHANGELING (heisenbug): The name is generic and I can't tie it to a leaked NSA or GCHQ tool.
+- CLEAN SWEEP (×1): **to the Inbox** (judge unsure) as CLEAN SWEEP (heisenbug): The name is generic and I can't tie it to a leaked NSA or GCHQ tool.
+- CONVEYANCE (×1): **to the Inbox** (judge unsure) as CONVEYANCE (heisenbug): The name is generic and I can't tie it to a leaked NSA or GCHQ tool.
+- DEWDROP (×1): **to the Inbox** as DEWDROP (race): An NSA ANT catalogue hardware product for exfiltrating data from air-gapped systems, documented in the Snowden leaks.
+- EARLYSHOVEL (×1): **to the Inbox** (judge unsure) as EARLYSHOVEL (heisenbug): I can't confirm this as a leaked NSA or GCHQ codename.
+- EBBISLAND (×1): **to the Inbox** (judge unsure) as EBBISLAND (heisenbug): I can't confirm this as a leaked NSA or GCHQ codename.
+- ECHOWRECKER (×1): **to the Inbox** as ECHOWRECKER (leak): An NSA-attributed exploitation tool published in the Shadow Brokers leak of Equation Group tools.
+- ELIGIBLEBACHELOR (×1): **to the Inbox** (judge unsure) as ELIGIBLEBACHELOR (heisenbug): I can't confirm this as a leaked NSA or GCHQ codename, though the style fits the NSA's naming habits.
+- ELIGIBLECANDIDATE (×1): **to the Inbox** (judge unsure) as ELIGIBLECANDIDATE (heisenbug): I can't confirm this as a leaked NSA or GCHQ codename, though the style fits the NSA's naming habits.
+- ENVISIONCOLLISION (×1): **to the Inbox** (judge unsure) as ENVISIONCOLLISION (heisenbug): I can't confirm this as a leaked NSA or GCHQ codename.
+- ESCALATEPLOWMAN (×1): **to the Inbox** (judge unsure) as ESCALATEPLOWMAN (heisenbug): I can't confirm this as a leaked NSA or GCHQ codename.
+- EXTREMEPARR (×1): **to the Inbox** (judge unsure) as EXTREMEPARR (heisenbug): I can't confirm this as a leaked NSA or GCHQ codename.
+- FALLOUT (×1): **to the Inbox** (judge unsure) as FALLOUT (heisenbug): The word is too generic to place, and I can't confirm an NSA or GCHQ codename by this name.
+- GESTATOR (×1): **to the Inbox** (judge unsure) as GESTATOR (heisenbug): I can't confirm this as a leaked NSA or GCHQ codename.
+- GHOSTHUNTER (×1): **to the Inbox** (judge unsure) as GHOSTHUNTER (heisenbug): I can't confirm this as a leaked NSA or GCHQ codename.
+- GHOSTWOLF (×1): **to the Inbox** (judge unsure) as GHOSTWOLF (heisenbug): I can't confirm this as a leaked NSA or GCHQ codename.
+- GILGAMESH (×1): **to the Inbox** (judge unsure) as GILGAMESH (heisenbug): I can't confirm this as a leaked NSA or GCHQ codename.
+- HAVOK (×1): **to the Inbox** (judge unsure) as HAVOK (heisenbug): It is best known as a physics engine, and I can't confirm an NSA or GCHQ codename by this name.
+- MARBLED GECKO (×1): **to the Inbox** (judge unsure) as MARBLED GECKO (heisenbug): I can't confirm this as a leaked NSA or GCHQ codename.
+- MINIATURE HERO (×1): **to the Inbox** (judge unsure) as MINIATURE HERO (heisenbug): I can't confirm this as a leaked NSA or GCHQ codename.
+- NOPEN (×1): **to the Inbox** as NOPEN (heisenbug): A covert screenshot-capture implant in the NSA's ANT catalogue, published in the 2013-2014 Snowden leaks.
+- OCTAVE (×1): **to the Inbox** (judge unsure) as OCTAVE (heisenbug): I can't place this as an NSA or GCHQ program codename from the leaks.
+- PITCHIMPAIR (×1): **to the Inbox** (judge unsure) as PITCHIMPAIR (heisenbug): I can't place this as an NSA or GCHQ program codename from the leaks.
+- QUANTUMBOT (×1): **to the Inbox** as QUANTUMBOT (race): A QUANTUM-suite IRC botnet takeover tool named in the Snowden documents.
+- QUANTUMDNS (×1): **to the Inbox** as QUANTUMDNS (leak): A DNS-injection tool in the NSA's QUANTUM suite, published in the Snowden documents.
+- QUANTUMSMACKDOWN (×1): **to the Inbox** as QUANTUMSMACKDOWN (race): A QUANTUM-family NSA tool for disrupting targeted connections, published in the Snowden documents.
+- RAMPART-I (×1): **to the Inbox** (judge unsure) as RAMPART-I (race): I know the RAMPART family from the leaks but can't confirm this variant name.
+- RAMPART-M (×1): **to the Inbox** (judge unsure) as RAMPART-M (race): I know the RAMPART family from the leaks but can't confirm this variant name.
+- RAMPART-T (×1): **to the Inbox** (judge unsure) as RAMPART-T (race): I know the RAMPART family from the leaks but can't confirm this variant name.
+- SALVAGERABBIT (×1): **to the Inbox** as SALVAGERABBIT (race): A GCHQ/NSA tool for covertly exfiltrating data through USB flash drives, published in the Snowden documents.
+- SKIDROWE (×1): **to the Inbox** (judge unsure) as SKIDROWE (heisenbug): I can't tell whether this is a leaked codename or a researcher-named malware.
+- SLIPSTREAM (×1): **to the Inbox** (judge unsure) as SLIPSTREAM (race): I can't place this as an NSA or GCHQ program codename from the leaks.
+- SOCIAL ANTHROPOID (×1): **to the Inbox** (judge unsure) as SOCIAL ANTHROPOID (heisenbug): I can't place this as an NSA or GCHQ program codename from the leaks.
+- SPRING BISHOP (×1): **to the Inbox** (judge unsure) as SPRING BISHOP (heisenbug): I can't place this as an NSA or GCHQ program codename from the leaks.
+- STOICSURGEON (×1): **to the Inbox** (judge unsure) as STOICSURGEON (race): I think this is from the NSA leaks but can't confirm it is a surveillance or hacking tool.
+- SWAMP DONKEY (×1): **to the Inbox** (judge unsure) as SWAMP DONKEY (heisenbug): I can't place this as an NSA or GCHQ program codename from the leaks.
+- TRANSIENT THURIBLE (×1): **to the Inbox** (judge unsure) as TRANSIENT THURIBLE (heisenbug): I can't place this as an NSA or GCHQ program codename from the leaks.
+- UNDERPASS (×1): **to the Inbox** (judge unsure) as UNDERPASS (race): I can't confirm this as a leaked NSA or GCHQ tool rather than a generic term.
+- VICTORYDANCE (×1): **to the Inbox** (judge unsure) as VICTORYDANCE (heisenbug): I can't place this as an NSA or GCHQ program codename from the leaks.
+- WARPATH (×1): **to the Inbox** (judge unsure) as WARPATH (race): I can't confirm this as a leaked NSA or GCHQ tool rather than a generic word.
+
+## software-metric · Name a software metric
+
+- SQALE index (×1): **in the Inbox only: still rejected in play until promoted**
+- Access to foreign data (×1): **to the Inbox** as Access to Foreign Data (ATFD) (race): A class-level design metric from Lanza and Marinescu's object-oriented metrics work, used in code smell detection.
+- All-uses coverage (×1): **to the Inbox** as All-uses coverage (race): A data-flow test coverage criterion defined by Rapps and Weyuker.
+- Attribute inheritance factor (×1): **to the Inbox** as Attribute inheritance factor (AIF) (heisenbug): One of Brito e Abreu's MOOD object-oriented metrics.
+- Boolean expression complexity (×1): **to the Inbox** (judge unsure) as Boolean expression complexity (heisenbug): I cannot confirm a canonical published definition for this name.
+- Bus factor (×1): **to the Inbox** as Bus factor (leak): A team-knowledge metric (truck factor) studied in the software engineering literature, e.g. Avelino et al. 2016.
+- CRAP score (×1): **to the Inbox** as CRAP score (leak): Change Risk Anti-Patterns metric by Alberto Savoia and Bob Evans, combining complexity and coverage.
+- Change entropy (×1): **to the Inbox** as Change entropy (heisenbug): A code change complexity measure defined by Hassan in 2009 for predicting faults.
+- Class fan-out complexity (×1): **to the Inbox** as Class fan-out complexity (race): A class coupling metric counting the classes a given class depends on, found in standard metrics tools.
+- Code age (×1): **to the Inbox** (judge unsure) as Code age (race): Code age appears in mining and decay studies, but I cannot confirm a canonical published definition.
+- Code ownership (×1): **to the Inbox** as Code ownership (leak): An authorship-concentration metric studied by Bird et al. in 'Don't Touch My Code'.
+- Cumulative Layout Shift (×1): **to the Inbox** as Cumulative Layout Shift (CLS) (race): A Core Web Vitals metric with a published definition on web.dev.
+- FIT rate (×1): not an answer: FIT is a failure-rate unit for hardware reliability, not a software metric.
+- First Contentful Paint (×1): **to the Inbox** as First Contentful Paint (FCP) (leak): A web performance metric with a published definition in the Web Vitals and Lighthouse documentation.
+- First Input Delay (×1): **to the Inbox** as First Input Delay (FID) (race): A former Core Web Vitals responsiveness metric, superseded by INP in 2024.
+- First Meaningful Paint (×1): **to the Inbox** as First Meaningful Paint (FMP) (heisenbug): A deprecated Lighthouse web performance metric with a published definition.
+- Flow time (×1): **to the Inbox** as Flow time (race): A Kanban and lean process metric for elapsed time from work start to finish.
+- IFPUG function points (×1): **to the Inbox** as IFPUG function points (leak): A size measure defined by the International Function Point Users Group Counting Practices Manual.
+- IOPS (×1): not an answer: Input/output operations per second is a storage hardware performance measure, not a software metric.
+- Interaction to Next Paint (×1): **to the Inbox** as Interaction to Next Paint (INP) (race): A Core Web Vitals responsiveness metric that replaced First Input Delay in 2024.
+- MTTA (×1): **to the Inbox** as Mean time to acknowledge (MTTA) (race): An incident response process metric standard in operations and DevOps practice.
+- Mean time to acknowledge (×1): the model's name 'Mean time to acknowledge (MTTA)' is **in the Inbox only: still rejected in play**: An incident response process metric standard in operations and DevOps practice.
+- Multiple condition coverage (×1): **to the Inbox** as Multiple condition coverage (race): A logic test coverage criterion defined in the testing literature by Myers and Jones.
+- NESMA function points (×1): **to the Inbox** as NESMA function points (heisenbug): A function point counting method from the Netherlands Software Metrics Association.
+- Non-commenting source statements (×1): **to the Inbox** as Non-commenting source statements (NCSS) (race): A size metric counting executable statements, used by JavaNCSS and similar tools.
+- Region coverage (×1): **to the Inbox** as Region coverage (race): A source-based code coverage metric documented in LLVM's coverage tooling.
+- Relative code churn (×1): **to the Inbox** as Relative code churn (race): Nagappan and Ball (2005) defined relative code churn as a normalised measure of code change used to predict defect density.
+- SQALE rating (×1): **to the Inbox** as SQALE rating (race): The SQALE method defines a rating (A to E) from remediation effort relative to development cost.
+- Speed Index (×1): **to the Inbox** as Speed Index (race): A published web performance metric from WebPageTest and Lighthouse that measures how quickly page content is visually populated.
+- Sum of coupling (×1): **to the Inbox** (judge unsure) as Sum of coupling (heisenbug): I do not recognise this as a named, published software metric, so it needs a reviewer.
+- Temporal coupling (×1): **to the Inbox** as Temporal coupling (race): A recognised software evolution measure of how often files change together in version control history, studied by Gall et al.
+- Time to Interactive (×1): **to the Inbox** as Time to Interactive (leak): A published web performance metric (TTI) defined in Lighthouse and related web performance documentation.
+- Total Blocking Time (×1): **to the Inbox** as Total Blocking Time (race): A published Lighthouse web performance metric measuring main-thread blocking between First Contentful Paint and Time to Interactive.
+- Weight of class (×1): **to the Inbox** as Weight of Class (heisenbug): Baxter et al. (2006) defined Weight of Class (WOC) as a class design metric based on public methods that are not accessors.
+- cost performance index (×1): **to the Inbox** as Cost Performance Index (race): A standard earned value management metric, defined in PMBOK and EVM literature as earned value divided by actual cost.
+- cost variance (×1): **to the Inbox** as Cost Variance (leak): A standard earned value management metric defined as earned value minus actual cost.
+- data access metric (×1): **to the Inbox** as Data Access Metric (race): Defined in the QMOOD quality model (Bansiya and Davis, 2002) as the ratio of private attributes to all attributes in a class.
+- defect injection rate (×1): **to the Inbox** as Defect injection rate (race): A process quality measure in defect-containment literature, giving defects introduced per phase or per unit of effort.
+- defect rejection ratio (×1): **to the Inbox** (judge unsure) as Defect rejection ratio (heisenbug): I cannot confirm a published definition of this name, so it needs a reviewer.
+- error budget burn rate (×1): **to the Inbox** as Error budget burn rate (race): An SRE metric from the Google SRE book that measures how fast a service consumes its error budget relative to its SLO.
+- failed deployment recovery time (×1): **to the Inbox** as Failed deployment recovery time (race): One of the DORA software delivery metrics, renamed from time to restore service in the 2023 State of DevOps report.
+- flow load (×1): **to the Inbox** (judge unsure) as Flow load (heisenbug): I do not recognise this as a named software metric, so it needs a reviewer.
+- flow velocity (×1): **to the Inbox** (judge unsure) as Flow velocity (race): It appears in flow-based agile metrics, but I cannot confirm a published definition, so it needs a reviewer.
+- loop coverage (×1): **to the Inbox** (judge unsure) as Loop coverage (race): Loop coverage is used in some testing tools, but I cannot confirm a standard published definition, so it needs a reviewer.
+- parameter value coverage (×1): **to the Inbox** as Parameter value coverage (heisenbug): A combinatorial testing coverage criterion described in Ammann and Offutt's Introduction to Software Testing.
+- phase containment effectiveness (×1): **to the Inbox** as Phase containment effectiveness (heisenbug): A defect-removal effectiveness metric in software quality literature, measuring the share of defects caught in the phase where they were introduced.
+- probability of failure on demand (×1): **to the Inbox** as Probability of failure on demand (race): A reliability metric (PFD) defined in IEC 61508 for safety-related systems.
+- queries per second (×1): **to the Inbox** as Queries per second (npe): A standard throughput metric for databases and servers, used in benchmark definitions such as those from TPC and SPEC.
+- reliability rating (×1): **to the Inbox** as Reliability rating (race): A SonarQube metric that grades reliability from A to E based on the bugs found in code.
+- remediation effort (×1): **to the Inbox** as Remediation effort (race): A core SQALE concept defined as the estimated time needed to fix technical debt items.
+- schedule performance index (×1): **to the Inbox** as Schedule Performance Index (race): A standard earned value management metric defined as earned value divided by planned value.
+- schedule variance (×1): **to the Inbox** as Schedule variance (race): Earned value management metric (EV minus PV) defined in the PMBOK and EVM literature.
+- security rating (×1): **to the Inbox** as Security rating (race): Named A–E quantitative rating metric documented in SonarQube's metric definitions.
+- unadjusted function points (×1): **to the Inbox** as Unadjusted function points (race): Unadjusted Function Point count is a defined step in IFPUG function point analysis.
+- work in progress (×1): **to the Inbox** as Work in progress (npe): WIP is a named flow metric in Kanban and lean software development, covered in Anderson's Kanban and Little's law literature.
+- work item age (×1): **to the Inbox** as Work item age (heisenbug): Kanban flow metric defined by Daniel Vacanti in Actionable Agile Metrics for Predictability.
+
+## static-analysis-tool · Name a static analysis tool
+
+- 2LS (×1): **to the Inbox** as 2LS (heisenbug): Two-level symbolic static verifier for C from the CPROVER group (Kroening et al.).
+- Aderyn (×1): **to the Inbox** as Aderyn (race): Cyfrin's Rust static analyzer for Solidity smart contracts.
+- Amandroid (×1): **to the Inbox** as Amandroid (heisenbug): Static dataflow and taint analysis framework for Android apps (Wei et al.).
+- AndroBugs (×1): **to the Inbox** as AndroBugs (race): Open-source static vulnerability scanner for Android APKs.
+- Androguard (×1): **to the Inbox** as Androguard (leak): Python toolkit for static analysis and reverse engineering of Android apps.
+- DroidSafe (×1): **to the Inbox** as DroidSafe (heisenbug): Static information-flow analysis for Android apps (Gordon et al., 2015).
+- Ethlint (×1): **to the Inbox** as Ethlint (race): Solidity linter for Ethereum contracts, formerly named Solium.
+- IccTA (×1): **to the Inbox** as IccTA (heisenbug): Static taint analysis of inter-component communication in Android apps (Li et al.).
+- MadMax (×1): **to the Inbox** as MadMax (heisenbug): Static analyzer detecting gas-related vulnerabilities in EVM bytecode (Grech et al., 2018).
+- Mariana Trench (×1): **to the Inbox** as Mariana Trench (race): Meta's static taint analysis tool for Android and Java code.
+- MobSF (×1): **to the Inbox** as MobSF (leak): Mobile Security Framework, an automated static analysis tool for mobile apps.
+- Mythril (×1): **to the Inbox** as Mythril (race): Symbolic-execution security analyzer for Ethereum smart contract bytecode.
+- NilAway (×1): **to the Inbox** as NilAway (race): Uber's static analyzer for nil-pointer panics in Go code.
+- Oyente (×1): **to the Inbox** as Oyente (heisenbug): Symbolic-execution analyzer for Ethereum smart contracts (Luu et al., 2016).
+- Periphery (×1): **to the Inbox** as Periphery (heisenbug): Swift tool that finds unused declarations in Swift packages and Xcode projects.
+- QARK (×1): **to the Inbox** as QARK (heisenbug): Quick Android Review Kit, a static scanner for Android app vulnerabilities.
+- SMACK (×1): **to the Inbox** as SMACK (heisenbug): LLVM-based software verifier for C and other languages (Rakamarić et al.).
+- Securify (×1): **to the Inbox** as Securify (heisenbug): ETH Zurich static security analyzer for Ethereum smart contracts.
+- SmartCheck (×1): **to the Inbox** as SmartCheck (race): Static analysis tool for Solidity smart contracts (Tikhomirov et al., 2018).
+- SpyGlass (×1): **to the Inbox** as SpyGlass (heisenbug): Synopsys (formerly Atrenta) static lint and CDC analysis tool for RTL source.
+- Tailor (×1): **to the Inbox** (judge unsure) as Tailor (heisenbug): Unsure whether this is a known named code-analysis tool; a reviewer should check.
+- Terrascan (×1): **to the Inbox** as Terrascan (race): Static analyzer for infrastructure-as-code such as Terraform and Kubernetes manifests.
+- Vandal (×1): **to the Inbox** as Vandal (heisenbug): Static analysis framework for Ethereum EVM bytecode (Brent et al., 2018).
+- Verible (×1): **to the Inbox** as Verible (race): Google's SystemVerilog tooling suite, including a static linter.
+- exhaustive (×1): not an answer: A common adjective, not the name of any program.
+- sqlcheck (×1): **to the Inbox** as sqlcheck (race): An open-source static checker that detects SQL anti-patterns in queries and code without executing them (github.com/jarulraj/sqlcheck).
+- svlint (×1): **to the Inbox** as svlint (heisenbug): An open-source linter for SystemVerilog source that reports style and correctness issues without simulating the design (github.com/dalance/svlint).
+
+## texture-compression-format · Name a texture compression format
+
+- ETC1A4 (×1): **in the Inbox only: still rejected in play until promoted**
+- 3Dc+ (×1): **to the Inbox** as 3Dc+ (race): ATI/AMD's 3Dc+ is a named two-channel normal-map block compression variant used on Radeon GPUs.
+- BCPack (×1): **to the Inbox** as BCPack (race): Microsoft's BCPack is a hardware-accelerated texture compression format on Xbox Series X|S.
+- BTC (×1): **to the Inbox** (judge unsure) as BTC (heisenbug): Block Truncation Coding is a real image method, but I can't confirm it as a GPU or engine texture format.
+- Block-Compressed Features (×1): not an answer: This reads as a descriptive phrase rather than a named texture compression format.
+- CCS (×1): **to the Inbox** (judge unsure) as CCS (heisenbug): Intel has a lossless color compression scheme under this name, but I can't confirm it is a named texture format.
+- CTX1 (×1): **to the Inbox** as CTX1 (heisenbug): NVIDIA's CTX1 is a two-channel normal-map block compression format.
+- DCC (×1): **to the Inbox** as DCC (leak): AMD's Delta Color Compression is a named lossless compression scheme applied to GPU textures and render targets.
+- DXT3A (×1): **to the Inbox** (judge unsure) as DXT3A (heisenbug): I don't recognise this as a standard DXT variant, so it needs review.
+- DXV (×1): **to the Inbox** as DXV (heisenbug): Resolume's DXV codec stores frames as GPU-native DXT-style block textures.
+- GST (×1): **to the Inbox** (judge unsure) as GST (heisenbug): I don't recognise this as a texture compression format.
+- Hap (×1): **to the Inbox** as Hap (race): Vidvox's Hap codec stores frames as GPU-decodable S3TC/BC textures.
+- Narrow Channel Compression (×1): **to the Inbox** (judge unsure) as Narrow Channel Compression (heisenbug): I don't recognise this as a named texture format, so it needs review.
+- Neural Texture Block Compression (×1): **to the Inbox** (judge unsure) as Neural Texture Block Compression (heisenbug): This may be a recent neural research format, but I can't confirm it is a named instance.
+- NotchLC (×1): **to the Inbox** as NotchLC (heisenbug): Notch's NotchLC is a GPU-friendly texture-based video codec.
+- PVRIC (×1): **to the Inbox** as PVRIC (race): PowerVR Image Compression is Imagination's lossless framebuffer and texture compression.
+- PowerVR VQ (×1): **to the Inbox** as PowerVR VQ (race): PowerVR VQ is the vector-quantized texture compression format used on PowerVR hardware, including the Dreamcast.
+- RGBD (×1): **to the Inbox** (judge unsure) as RGBD (heisenbug): RGBD is an HDR pixel encoding used in some engines, and I can't confirm it as a named compressed texture format.
+- RXGB (×1): **to the Inbox** (judge unsure) as RXGB (heisenbug): This looks like a DXT5 channel-swizzle convention for normal maps, not a distinct named format, so it needs review.
+- TREC (×1): **to the Inbox** (judge unsure) as TREC (heisenbug): I don't recognise this as a texture compression format.
+- Tex4x4 (×1): **to the Inbox** (judge unsure) as Tex4x4 (heisenbug): I don't recognise this as a texture compression format.
+- Texture Set Neural Compression (×1): **to the Inbox** (judge unsure) as Texture Set Neural Compression (heisenbug): This may be a recent neural research technique, but I can't confirm it is a named format.
+- UBWC (×1): **to the Inbox** as UBWC (race): Qualcomm's Universal Bandwidth Compression is a lossless compression scheme for Adreno GPU textures and surfaces.
+- VQ (×1): **to the Inbox** as VQ (leak): VQ is the vector-quantization texture compression format, used for example in the Dreamcast's PowerVR hardware.
+- VQ texture compression (×1): the model's name 'VQ' is **in the Inbox only: still rejected in play**: This is the vector-quantization texture compression format, also called VQ.
+- VTC (×1): **to the Inbox** as VTC (race): NVIDIA's VTC (GL_NV_texture_compression_vtc) is a volume texture block compression format.
+- XUASTC LDR (×1): **to the Inbox** as XUASTC LDR (heisenbug): A transcodable ASTC-family format in the Basis Universal / KTX2 ecosystem, an extended variant of UASTC LDR.
+
+## time-series-database · Name a time-series database
+
+- Alibaba Cloud TSDB (×1): **to the Inbox** as Alibaba Cloud TSDB (race): Alibaba Cloud's managed time-series database service, documented by Alibaba.
+- ArcticDB (×1): **to the Inbox** as ArcticDB (race): Man Group's open-source DataFrame store built for high-performance time-series data.
+- ByteSeries (×1): **to the Inbox** (judge unsure) as ByteSeries (heisenbug): I don't recognise a time-series database by this name.
+- CnosDB (×1): **to the Inbox** as CnosDB (race): Open-source time-series database for IoT and industrial workloads.
+- Exaquantum (×1): **to the Inbox** as Exaquantum (heisenbug): Industrial process historian that stores timestamped plant measurements.
+- FactoryTalk Historian (×1): **to the Inbox** as FactoryTalk Historian (race): Rockwell Automation's industrial time-series historian for process data.
+- FlashDB (×1): **to the Inbox** as FlashDB (heisenbug): Embedded database with a dedicated time-series mode for flash storage.
+- GaussDB(for Influx) (×1): **to the Inbox** as GaussDB(for Influx) (race): Huawei Cloud's managed time-series database compatible with InfluxDB.
+- Heracles (×1): **to the Inbox** (judge unsure) as Heracles (heisenbug): I can't place a time-series database by this name.
+- Hosted Graphite (×1): **to the Inbox** as Hosted Graphite (race): Hosted service built on Graphite, a time-series metrics store.
+- InfoPlus.21 (×1): **to the Inbox** as InfoPlus.21 (heisenbug): AspenTech's industrial historian (IP.21) for timestamped process data.
+- KWDB (×1): **to the Inbox** as KWDB (heisenbug): Multi-model database from Inspur with a time-series engine for IoT.
+- LittleTable (×1): **to the Inbox** as LittleTable (heisenbug): Meraki's time-series database, described in a published paper.
+- MarketStore (×1): **to the Inbox** as MarketStore (heisenbug): Alpaca's open-source time-series database for market data.
+- NetData dbengine (×1): **to the Inbox** as Netdata dbengine (race): Netdata's built-in time-series storage engine for metrics.
+- OneTick (×1): **to the Inbox** as OneTick (heisenbug): Commercial time-series database for tick and trading data.
+- Oracle TimeSeries (×1): **to the Inbox** (judge unsure) as Oracle TimeSeries (race): I'm not sure Oracle ships a product by this name as a time-series database.
+- Peregreen (×1): **to the Inbox** (judge unsure) as Peregreen (heisenbug): I can't confirm a time-series database by this name.
+- Shakti (×1): **to the Inbox** as Shakti (heisenbug): Column-oriented time-series database from Shakti Software, a kdb-style system.
+- TempoDB (×1): **to the Inbox** as TempoDB (heisenbug): Hosted time-series database service for sensor and metric data.
+- Tencent CTSDB (×1): **to the Inbox** as Tencent CTSDB (race): Tencent Cloud's managed time-series database service.
+- TimeUnion (×1): **to the Inbox** (judge unsure) as TimeUnion (heisenbug): I don't recognise a time-series database by this name.
+- Vhayu Velocity (×1): **to the Inbox** as Vhayu Velocity (heisenbug): Vhayu Technologies' high-speed time-series database for market data.
+- eDNA (×1): **to the Inbox** as eDNA (heisenbug): InStep's industrial historian for timestamped plant measurements.
+- tstorage (×1): **to the Inbox** as tstorage (heisenbug): Open-source Go library for local time-series storage.
+
+## typeface · Name a font or typeface
+
+- 28 Days Later (×1): **to the Inbox** (judge unsure) as 28 Days Later (race): Known as a film title; I can't confirm a typeface by this name.
+- Airbnb Cereal (×1): **to the Inbox** as Airbnb Cereal (race): Airbnb's custom brand typeface, designed with Dalton Maag.
+- Amazon Ember (×1): **to the Inbox** as Amazon Ember (race): Amazon's corporate typeface, designed with Dalton Maag.
+- Aniron (×1): **to the Inbox** as Aniron (heisenbug): A Tolkien-inspired display font in the Elvish-font family.
+- Antykwa Toruńska (×1): **to the Inbox** as Antykwa Toruńska (heisenbug): A Polish serif typeface by Zygfryd Gardzielewski.
+- Apercu (×1): **to the Inbox** as Apercu (race): A geometric sans-serif from Colophon Foundry.
+- Atlas Grotesk (×1): **to the Inbox** as Atlas Grotesk (race): A grotesque sans-serif from Commercial Type.
+- Avara (×1): **to the Inbox** (judge unsure) as Avara (heisenbug): I don't recognise this as a documented typeface.
+- BBC Reith (×1): **to the Inbox** as BBC Reith (race): The BBC's house typeface family, named after John Reith.
+- Baby Teeth (×1): **to the Inbox** (judge unsure) as Baby Teeth (race): I don't recognise this as a documented typeface.
+- Basteleur (×1): **to the Inbox** (judge unsure) as Basteleur (heisenbug): I don't recognise this as a documented typeface.
+- Bera Mono (×1): **to the Inbox** as Bera Mono (heisenbug): A monospace font in the Bera family, derived from Bitstream Vera.
+- Bleeding Cowboys (×1): **to the Inbox** (judge unsure) as Bleeding Cowboys (race): I don't recognise this as a documented typeface.
+- Block Up (×1): **to the Inbox** (judge unsure) as Block Up (race): I don't recognise this as a documented typeface.
+- Bottleneck (×1): **to the Inbox** (judge unsure) as Bottleneck (race): I don't recognise this as a documented typeface.
+- Calibre (×1): **to the Inbox** as Calibre (race): A humanist sans-serif from Colophon Foundry.
+- Cartograph CF (×1): **to the Inbox** as Cartograph CF (heisenbug): A display sans-serif by Connary Fagen.
+- Chirp (×1): **to the Inbox** (judge unsure) as Chirp (race): I don't recognise this as a documented typeface.
+- Chopin Script (×1): **to the Inbox** as Chopin Script (race): A script typeface shipped with Mac systems and Office.
+- Circular (×1): **to the Inbox** as Circular (race): A geometric sans-serif from Lineto.
+- Comic Code (×1): **to the Inbox** as Comic Code (race): A programmer's monospace font with a comic-style design, by Tosche.
+- Countdown (×1): **to the Inbox** (judge unsure) as Countdown (race): I can't confirm a typeface by this name; it may be a display font.
+- Dank Mono (×1): **to the Inbox** as Dank Mono (race): A commercial monospace font for coding, by Phil Pluckthun.
+- Dina (×1): **to the Inbox** as Dina (race): A bitmap-style monospace font for small screens, by Jørgen Hedenkamp.
+- Fluxisch Else (×1): **to the Inbox** (judge unsure) as Fluxisch Else (heisenbug): I don't recognise this as a documented typeface.
+- Frankfurter (×1): **to the Inbox** (judge unsure) as Frankfurter (race): Possibly a real display typeface, but I can't confirm it.
+- GT America (×1): **to the Inbox** as GT America (race): Real Grilli Type grotesque family.
+- GT Walsheim (×1): **to the Inbox** as GT Walsheim (race): Real Grilli Type sans family.
+- Gigi (×1): **to the Inbox** as Gigi (heisenbug): Real decorative script typeface shipped with Microsoft Office.
+- Gintronic (×1): **to the Inbox** (judge unsure) as Gintronic (heisenbug): Possibly a real display font, but I can't confirm it.
+- Grandview (×1): **to the Inbox** (judge unsure) as Grandview (race): Possibly a real typeface name, but I can't confirm it.
+- Happy Times at the IKOB (×1): **to the Inbox** (judge unsure) as Happy Times at the IKOB (heisenbug): Possibly a real typeface from an exhibition, but I can't confirm it.
+- Harry P (×1): **to the Inbox** (judge unsure) as Harry P (heisenbug): Not a name I recognise as a typeface.
+- IBM VGA (×1): **to the Inbox** as IBM VGA (race): Real bitmap font of IBM VGA display hardware.
+- Intel Clear (×1): **to the Inbox** as Intel Clear (race): Real corporate typeface used by Intel.
+- Iwona (×1): **to the Inbox** as Iwona (heisenbug): Real Polish typeface by Janusz Marian Nowacki.
+- Karrik (×1): **to the Inbox** (judge unsure) as Karrik (heisenbug): Possibly a real typeface, but I can't confirm it.
+- Kp-Fonts (×1): **to the Inbox** as kpfonts (race): Real LaTeX font family package (kpfonts).
+- Kurier (×1): **to the Inbox** (judge unsure) as Kurier (race): Possibly a real German typeface, but I can't confirm it.
+- MiSans (×1): **to the Inbox** as MiSans (race): Real Xiaomi typeface family.
+- Minecraftia (×1): **to the Inbox** as Minecraftia (race): Real free pixel font imitating Minecraft's style.
+- MonoLisa (×1): **to the Inbox** as MonoLisa (heisenbug): Real commercial monospaced programming font.
+- Netflix Sans (×1): **to the Inbox** as Netflix Sans (race): Real custom typeface used by Netflix.
+- Phosphate (×1): **to the Inbox** as Phosphate (heisenbug): Real decorative display typeface family.
+- PingFang (×1): **to the Inbox** as PingFang (race): Real Apple typeface for Chinese text.
+- Pricedown (×1): **to the Inbox** as Pricedown (race): Real font used for the Grand Theft Auto logo and HUD.
+- Pump (×1): **to the Inbox** (judge unsure) as Pump (race): Possibly a real typeface, but I can't confirm it.
+- Ravie (×1): **to the Inbox** (judge unsure) as Ravie (race): Possibly a real display typeface, but I can't confirm it.
+- Ringbearer (×1): **to the Inbox** (judge unsure) as Ringbearer (heisenbug): Possibly a real fantasy-style typeface, but I can't confirm it.
+- SamsungOne (×1): **to the Inbox** as SamsungOne (race): Real Samsung corporate typeface family.
+- Seaford (×1): **to the Inbox** (judge unsure) as Seaford (race): Possibly a real typeface, but I cannot confirm it from memory.
+- Sharp Grotesk (×1): **to the Inbox** as Sharp Grotesk (race): A commercial grotesque family from Sharp Type.
+- Shatter (×1): **to the Inbox** (judge unsure) as Shatter (race): May be a display font, but I cannot confirm it.
+- Skeena (×1): **to the Inbox** (judge unsure) as Skeena (heisenbug): I do not recognise this as a typeface and cannot rule it out.
+- Star Jedi (×1): **to the Inbox** as Star Jedi (leak): A Star Wars-style display font distributed in fan font collections.
+- Sun 12x22 (×1): **to the Inbox** as Sun 12x22 (heisenbug): A bitmap console and X11 font shipped with Sun Microsystems systems.
+- Söhne (×1): **to the Inbox** as Söhne (leak): A grotesque typeface by Klim Type Foundry.
+- Tenorite (×1): **to the Inbox** as Tenorite (race): A sans-serif typeface from Microsoft used in Office designs.
+- Terminal Grotesque (×1): **to the Inbox** (judge unsure) as Terminal Grotesque (race): Plausibly a real grotesque family, but I cannot confirm it.
+- Tewi (×1): not an answer: Tewi is a Touhou character name, not a typeface.
+- Tiempos (×1): **to the Inbox** as Tiempos (race): A serif typeface family (Tiempos Text and Headline) from Klim Type Foundry.
+- Uber Move (×1): **to the Inbox** as Uber Move (race): Uber's proprietary sans-serif typeface, designed with Dalton Maag.
+- Venturis ADF (×1): **to the Inbox** (judge unsure) as Venturis ADF (heisenbug): Possibly an Agfa Digital Fonts family, but I cannot confirm it.
+- Viner Hand ITC (×1): **to the Inbox** as Viner Hand ITC (leak): An ITC script typeface bundled with Microsoft and Apple systems.
+- Waltograph (×1): **to the Inbox** (judge unsure) as Waltograph (heisenbug): I do not recognise this name and cannot rule it out as a typeface.
+- YouTube Sans (×1): **to the Inbox** as YouTube Sans (race): YouTube's custom sans-serif typeface, released in 2024.
+
+## video-game-console-1990s · Name a video game console from the 1990s
+
+- Dendy (×1): **in the Inbox only: still rejected in play until promoted**
+- Pegasus (×1): **in the Inbox only: still rejected in play until promoted**
+- CPS Changer (×1): **to the Inbox** as CPS Changer (race): Capcom's 1993 Japanese add-on for playing CPS arcade games at home, a real named 1990s home hardware product.
+- Capcom Power System Changer (×1): **to the Inbox** as Capcom Power System Changer (race): Full name of Capcom's CPS Changer, the same real 1993 home hardware product.
+- Golden China (×1): **to the Inbox** (judge unsure) as Golden China (heisenbug): I do not recognise this as a named 1990s console, so it needs a reviewer.
+- Koei PasoGo (×1): **to the Inbox** (judge unsure) as Koei PasoGo (heisenbug): I do not recognise this name with confidence as a 1990s console, so it needs a reviewer.
+- Konami Picno (×1): **to the Inbox** (judge unsure) as Konami Picno (race): I believe Konami made a Picno children's device in the 1990s but cannot confirm it, so it needs a reviewer.
+- PolyStation (×1): **to the Inbox** (judge unsure) as PolyStation (race): I cannot confirm a named 1990s console by this name, so it needs a reviewer.
+- Sega Multi-Mega (×1): **to the Inbox** as Sega Multi-Mega (leak): Sega's 1992 Mega Drive and Mega CD combined console, a real named 1990s home console.
+- Subor (×1): **to the Inbox** as Subor (leak): Chinese maker of 1990s Famicom-style home consoles, a real named console line.
+- Wondermega (×1): **to the Inbox** as Wondermega (race): JVC's 1994 Mega Drive and Mega CD combined console, a real named 1990s home console.
+- Yamaha Copera (×1): **to the Inbox** (judge unsure) as Yamaha Copera (race): I do not recognise this as a named 1990s console with confidence, so it needs a reviewer.
+
+## xr-headset · Name a VR or AR headset
+
+- Even Realities G1 (×1): **in the Inbox only: still rejected in play until promoted**
+- Lenovo ThinkReality A3 (×1): **in the Inbox only: still rejected in play until promoted**
+- RealWear HMT-1 (×1): **in the Inbox only: still rejected in play until promoted**
+- RealWear Navigator (×1): **in the Inbox only: still rejected in play until promoted**
+- ThirdEye X2 (×1): **in the Inbox only: still rejected in play until promoted**
+- Atheer AiR Glasses (×1): **to the Inbox** as Atheer AiR Glasses (race): Atheer's AiR Glasses are a named AR smart-glasses product line.
+- BAE Striker (×1): **to the Inbox** as BAE Striker (race): The Striker is a named BAE Systems helmet-mounted display line for fighter pilots.
+- Baofeng Mojing (×1): **to the Inbox** as Baofeng Mojing (race): Mojing is a named VR headset line sold under the Baofeng brand.
+- Durovis Dive (×1): **to the Inbox** as Durovis Dive (race): Durovis Dive is a named smartphone VR headset line.
+- Elbit DASH (×1): **to the Inbox** as Elbit DASH (race): DASH is a named Elbit Systems helmet-mounted display line.
+- Everysight Maverick (×1): **to the Inbox** as Everysight Maverick (race): Everysight Maverick is a named smart-glasses product line for cyclists.
+- Everysight Raptor (×1): **to the Inbox** as Everysight Raptor (race): Everysight Raptor is a named AR smart-glasses product line.
+- F-35 Gen III HMDS (×1): **to the Inbox** as F-35 HMDS (leak): The F-35 HMDS is a named helmet-mounted display system; Gen III is only a version of it.
+- F-35 HMDS (×1): already added to the Inbox earlier in this run: The F-35 Helmet Mounted Display System is a named helmet-mounted display line.
+- FORM Smart Swim Goggles (×1): **to the Inbox** (judge unsure) as FORM Smart Swim Goggles (heisenbug): These are head-worn goggles with an in-lens display, which may or may not count as a headset or glasses; a reviewer should decide.
+- Freefly VR (×1): not an answer: Freefly VR is a VR camera system from Freefly Systems, not a head-worn headset.
+- Garmin Varia Vision (×1): **to the Inbox** as Garmin Varia Vision (race): Garmin Varia Vision is a named head-up display eyewear line for cyclists.
+- Gentex Scorpion (×1): **to the Inbox** as Gentex Scorpion (race): Scorpion is a named Gentex helmet-mounted display line for military pilots.
+- Halliday (×1): **to the Inbox** (judge unsure) as Halliday (heisenbug): Halliday may be a smart-glasses brand, but I cannot confirm it, so a reviewer should check.
+- Holocake (×1): **to the Inbox** (judge unsure) as Holocake (heisenbug): I do not recognise Holocake as a headset line, so a reviewer should check where it was found.
+- Holocake 2 (×1): **to the Inbox** (judge unsure) as Holocake 2 (heisenbug): I do not recognise Holocake 2 as a headset, and it may be a version of Holocake; a reviewer should check.
+- Homido (×1): **to the Inbox** as Homido (race): Homido is a named VR viewer and headset brand (Homido Grab, Homido Center).
+- IHADSS (×1): **to the Inbox** as IHADSS (leak): IHADSS (Integrated Helmet and Display Sight System) is the named helmet display system of the AH-64 Apache.
+- INMO Air (×1): **to the Inbox** as INMO Air (race): INMO Air is a named AR smart-glasses product line from INMO.
+- Iristick (×1): **to the Inbox** as Iristick (race): Iristick is a named industrial smart-glasses product line.
+- JHMCS (×1): **to the Inbox** as JHMCS (leak): JHMCS (Joint Helmet Mounted Cueing System) is a named helmet-mounted display line for US fighters.
+- Joint Helmet Mounted Cueing System (×1): **to the Inbox** as Joint Helmet Mounted Cueing System (leak): This is the full name of the JHMCS helmet-mounted display line.
+- Kaiser ProView (×1): **to the Inbox** as Kaiser ProView (race): ProView is a named Kaiser Electro-Optics helmet-mounted display line.
+- LEEP Cyberface (×1): **to the Inbox** as LEEP Cyberface (race): Cyberface is a named historical VR headset line from LEEP Systems.
+- MAD Gaze (×1): **to the Inbox** as MAD Gaze (race): MAD Gaze is a named AR smart-glasses product line.
+- MeganeX (×1): **to the Inbox** as MeganeX (race): Shiftall's MeganeX is a named VR headset product line.
+- Meizu MYVU (×1): **to the Inbox** as Meizu MYVU (race): Meizu's MYVU is a named smart-glasses product line.
+- Mirror Lake (×1): **to the Inbox** (judge unsure) as Mirror Lake (heisenbug): I don't recognise this as a headset or glasses line.
+- Nolo (×1): **to the Inbox** (judge unsure) as Nolo (race): Nolo may be a VR tracking or headset brand, but I can't confirm it as a headset line.
+- Nolo Sonic (×1): **to the Inbox** (judge unsure) as Nolo Sonic (heisenbug): I can't confirm whether Nolo Sonic is a headset product line.
+- OPPO Air Glass (×1): **to the Inbox** as OPPO Air Glass (race): OPPO's Air Glass is a named AR glasses product line.
+- Optinvent ORA (×1): **to the Inbox** as Optinvent ORA (race): Optinvent's ORA is a named smart-glasses product line.
+- Philips Scuba (×1): **to the Inbox** (judge unsure) as Philips Scuba (heisenbug): I can't confirm a Philips Scuba headset or glasses line.
+- Private Eye (×1): **to the Inbox** as Private Eye (heisenbug): Reflection Technology's Private Eye was a named head-mounted display line from 1989.
+- Recon Jet (×1): **to the Inbox** as Recon Jet (race): Recon Jet is a named sport smart-glasses product line.
+- Recon Snow2 (×1): **to the Inbox** as Recon Snow2 (race): Recon's Snow line is a head-worn HUD goggles line; Snow2 is its second generation.
+- Scorpion HMCS (×1): **to the Inbox** as Scorpion HMCS (heisenbug): Thales' Scorpion helmet-mounted cueing system is a named head-worn display line.
+- Sensics piSight (×1): **to the Inbox** as Sensics piSight (heisenbug): Sensics piSight is a named head-mounted display line.
+- Sensics zSight (×1): **to the Inbox** as Sensics zSight (heisenbug): Sensics zSight is a named head-mounted display line.
+- Shiftall MeganeX (×1): **to the Inbox** as Shiftall MeganeX (race): Shiftall's MeganeX is a named VR headset product line.
+- Skully AR-1 (×1): **to the Inbox** as Skully AR-1 (race): The Skully AR-1 is a named head-worn AR display helmet product.
+- Sony SmartEyeglass (×1): **to the Inbox** as Sony SmartEyeglass (race): Sony's SmartEyeglass is a named AR glasses product line.
+- Starburst (×1): **to the Inbox** (judge unsure) as Starburst (heisenbug): I don't recognise Starburst as a headset or glasses line.
+- Striker (×1): **to the Inbox** (judge unsure) as Striker (heisenbug): I can't confirm Striker as a VR or AR headset line.
+- Super Cockpit (×1): **to the Inbox** as Super Cockpit (race): Super Cockpit was a named 1980s head-mounted virtual display system from Wright-Patterson AFB.
+- Thales Scorpion (×1): **to the Inbox** as Thales Scorpion (race): Thales' Scorpion is a named helmet-mounted display line.
+- Thales TopOwl (×1): **to the Inbox** as Thales TopOwl (race): Thales' TopOwl is a named helmet-mounted display line for helicopter pilots.
+- ThirdEye Gen X2 (×1): **to the Inbox** as ThirdEye Gen X2 (race): ThirdEye's Gen line is a named mixed-reality glasses line; X2 is its version.
+- TopOwl (×1): the model's name 'Thales TopOwl' is **in the Inbox only: still rejected in play**: TopOwl is Thales' named helmet-mounted display line.
+- Toshiba dynaEdge (×1): **to the Inbox** as Toshiba dynaEdge (heisenbug): Toshiba's dynaEdge is a named head-worn AR wearable line.
+- VCASS (×1): **to the Inbox** (judge unsure) as VCASS (heisenbug): I don't recognise this as a named VR or AR headset line, so it needs reviewer checking.
+- VR Box (×1): **to the Inbox** (judge unsure) as VR Box (race): 'VR Box' is mostly a generic name for phone-holder viewers, so it may not be a named product line.
+- VictorMaxx CyberMaxx (×1): **to the Inbox** as VictorMaxx CyberMaxx (heisenbug): A named 1990s VictorMaxx head-mounted display product line.
+- VictorMaxx StuntMaster (×1): **to the Inbox** as VictorMaxx StuntMaster (heisenbug): A named VictorMaxx VR headset product from the 1990s.
+- View-Master VR (×1): **to the Inbox** as View-Master VR (race): A named Mattel View-Master VR headset line, sold as a phone-based viewer.
+- Virtual Research V8 (×1): not an answer: V8 is an individual model from the Virtual Research line, which the prompt excludes.
+- Virtuality Visette (×1): **to the Inbox** as Virtuality Visette (heisenbug): A named Virtuality head-mounted display product line from the 1990s.
+- iQIYI Qiyu (×1): **to the Inbox** as iQIYI Qiyu (race): A named iQIYI smart VR headset line.
+- n-Vision Datavisor (×1): **to the Inbox** as n-Vision Datavisor (heisenbug): A named n-Vision head-mounted display product line from the 1990s.

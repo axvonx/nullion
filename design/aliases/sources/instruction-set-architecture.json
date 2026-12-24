@@ -3047,6 +3047,13 @@
    "redirect": true,
    "to": "Zilog Z80"
   },
+  "DDP-316": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Honeywell 316"
+  },
   "DG Eclipse": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -3231,6 +3238,13 @@
    "redirect": false,
    "to": null
   },
+  "GBZ80": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "GCN 5th gen": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -3244,6 +3258,13 @@
    "rcats": [],
    "redirect": true,
    "to": "X86"
+  },
+  "GSU": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "GSU"
   },
   "HP PA-RISC": {
    "disambiguation": false,
@@ -3385,6 +3406,13 @@
    ],
    "redirect": true,
    "to": "IBM System/370"
+  },
+  "IBM RT PC": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "IBM RT PC"
   },
   "IBM mainframe expanded storage": {
    "disambiguation": false,
@@ -3565,6 +3593,20 @@
    "rcats": [],
    "redirect": true,
    "to": "ARM architecture family"
+  },
+  "KDF9": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "English Electric KDF9"
+  },
+  "LMC": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "LMC"
   },
   "LPAE": {
    "disambiguation": false,
@@ -4214,6 +4256,13 @@
    "redirect": true,
    "to": "AVR microcontrollers"
   },
+  "SW64": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "SX-Aurora TSUBASA": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -4584,6 +4633,13 @@
    "redirect": true,
    "to": "Intel 8086"
   },
+  "nSP": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "NSP"
+  },
   "uCOM-87": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -4597,6 +4653,15 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "μCOM-4": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "NEC μCOM series"
   }
  }
 }

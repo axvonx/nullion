@@ -1,10 +1,14 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "AGI": [
    "adventure game interpreter",
    2
+  ],
+  "Action Game Maker": [
+   "action game maker",
+   1
   ],
   "Adventure Game Studio": [
    "adventure game studio",
@@ -18,6 +22,14 @@
    "anvil engine",
    1
   ],
+  "Armory3D": [
+   "armory3d",
+   3
+  ],
+  "Away3D": [
+   "away3d",
+   1
+  ],
   "Babylon.js": [
    "babylon.js",
    34
@@ -25,6 +37,10 @@
   "Bevy": [
    "bevy engine",
    14
+  ],
+  "Blam Engine": [
+   "blam engine",
+   1
   ],
   "Blender Game Engine": [
    "blender game engine",
@@ -42,6 +58,14 @@
    "c4 engine",
    2
   ],
+  "Castle Game Engine": [
+   "castle-engine",
+   12
+  ],
+  "CatSystem2": [
+   "catsystem2",
+   1
+  ],
   "Clickteam Fusion": [
    "multimedia fusion",
    1
@@ -54,6 +78,10 @@
    "scirra construct",
    1
   ],
+  "CopperCube": [
+   "coppercube",
+   1
+  ],
   "Creation Engine": [
    "creation engine",
    17
@@ -62,6 +90,10 @@
    "cryengine",
    16
   ],
+  "Cube 2": [
+   "sauerbraten",
+   21
+  ],
   "DGDS": [
    "dgds",
    1
@@ -69,6 +101,14 @@
   "Dagor Engine": [
    "dagor engine",
    1
+  ],
+  "Dark Basic": [
+   "darkbasic",
+   4
+  ],
+  "DarkPlaces": [
+   "darkplaces",
+   8
   ],
   "Decima": [
    "decima engine",
@@ -82,6 +122,50 @@
    "doom engine",
    38
   ],
+  "DragonRuby Game Toolkit": [
+   "dragonruby",
+   22
+  ],
+  "EDuke32": [
+   "eduke32",
+   7
+  ],
+  "Ebitengine": [
+   "ebitengine",
+   27
+  ],
+  "Excalibur.js": [
+   "excalibur.js",
+   1
+  ],
+  "FTEQW": [
+   "fteqw",
+   2
+  ],
+  "FXGL": [
+   "fxgl",
+   2
+  ],
+  "Flame": [
+   "flame engine",
+   3
+  ],
+  "Flax Engine": [
+   "flax engine",
+   1
+  ],
+  "Flixel": [
+   "flixel",
+   1
+  ],
+  "ForzaTech": [
+   "forzatech",
+   1
+  ],
+  "FreeSpace Open": [
+   "freespace open",
+   1
+  ],
   "Freescape": [
    "freescape",
    4
@@ -90,9 +174,25 @@
    "frostbite engine",
    7
   ],
+  "Future Pinball": [
+   "future pinball",
+   1
+  ],
+  "Fyrox": [
+   "fyrox",
+   28
+  ],
+  "GB Studio": [
+   "gb studio",
+   13
+  ],
   "GDevelop": [
    "gdevelop",
    7
+  ],
+  "GZDoom": [
+   "gzdoom",
+   25
   ],
   "GameMaker": [
    "gamemaker",
@@ -101,6 +201,10 @@
   "Gamebryo": [
    "gamebryo",
    2
+  ],
+  "Gideros": [
+   "gideros",
+   1
   ],
   "Glacier": [
    "glacier engine",
@@ -114,6 +218,18 @@
    "goldsrc",
    41
   ],
+  "HaxeFlixel": [
+   "haxeflixel",
+   3
+  ],
+  "Hazel": [
+   "hazel engine",
+   1
+  ],
+  "Hedgehog Engine": [
+   "hedgehog engine",
+   2
+  ],
   "HeroEngine": [
    "heroengine",
    1
@@ -122,9 +238,17 @@
    "horde3d",
    3
   ],
+  "HypeHype": [
+   "hypehype",
+   3
+  ],
   "IW Engine": [
    "iw engine",
    1
+  ],
+  "Impact": [
+   "impactjs",
+   2
   ],
   "Infinity Engine": [
    "infinity engine",
@@ -138,6 +262,10 @@
    "jedi engine",
    1
   ],
+  "Kaboom.js": [
+   "kaboom.js",
+   2
+  ],
   "Kirikiri": [
    "kirikiri",
    4
@@ -150,9 +278,17 @@
    "lithtech",
    3
   ],
+  "LittleJS": [
+   "littlejs",
+   12
+  ],
   "Luanti": [
    "luanti",
    88
+  ],
+  "LumixEngine": [
+   "lumix engine",
+   1
   ],
   "LÖVE": [
    "love2d",
@@ -162,17 +298,41 @@
    "m.u.g.e.n",
    1
   ],
+  "Mach Engine": [
+   "hexops mach",
+   1
+  ],
   "Macromedia Director": [
    "macromedia director",
    11
+  ],
+  "MegaZeux": [
+   "megazeux",
+   1
+  ],
+  "Microsoft MakeCode Arcade": [
+   "makecode arcade",
+   4
   ],
   "MonoGame": [
    "monogame",
    105
   ],
+  "NESmaker": [
+   "nesmaker",
+   1
+  ],
   "NScripter": [
    "nscripter",
    2
+  ],
+  "NeoAxis": [
+   "neoaxis",
+   1
+  ],
+  "Northlight Engine": [
+   "northlight engine",
+   1
   ],
   "O3DE": [
    "o3de",
@@ -181,6 +341,18 @@
   "OHRRPGCE": [
    "ohrrpgce",
    6
+  ],
+  "OpenMW": [
+   "openmw",
+   54
+  ],
+  "Oryol": [
+   "oryol",
+   1
+  ],
+  "PICO-8": [
+   "pico-8",
+   166
   ],
   "Panda3D": [
    "panda3d",
@@ -193,6 +365,18 @@
   "PlayCanvas": [
    "playcanvas",
    26
+  ],
+  "Polycode": [
+   "polycode",
+   2
+  ],
+  "PuzzleScript": [
+   "puzzlescript",
+   18
+  ],
+  "Pyxel": [
+   "pyxel",
+   13
   ],
   "Quake II engine": [
    "quake 2 engine",
@@ -210,9 +394,21 @@
    "redengine",
    4
   ],
+  "REDengine 3": [
+   "redengine",
+   4
+  ],
   "RPG Maker": [
    "rpg maker",
    57
+  ],
+  "RPG in a Box": [
+   "rpg in a box",
+   6
+  ],
+  "RavEngine": [
+   "ravengine",
+   1
   ],
   "Ren'Py": [
    "renpy",
@@ -234,6 +430,10 @@
    "serious engine",
    9
   ],
+  "Slipspace Engine": [
+   "slipspace engine",
+   2
+  ],
   "Solar2D": [
    "solar2d",
    2
@@ -241,6 +441,10 @@
   "Source": [
    "source engine",
    136
+  ],
+  "Spartan Engine": [
+   "spartan engine",
+   1
   ],
   "Spring": [
    "spring engine",
@@ -262,9 +466,29 @@
    "xenko",
    2
   ],
+  "TIC-80": [
+   "tic-80",
+   39
+  ],
+  "The Games Factory": [
+   "the games factory",
+   1
+  ],
+  "Torque": [
+   "torque game engine",
+   2
+  ],
   "Torque 3D": [
    "torque game engine",
    2
+  ],
+  "TyranoScript": [
+   "tyranoscript",
+   1
+  ],
+  "UPBGE": [
+   "upbge",
+   5
   ],
   "Unigine": [
    "unigine",
@@ -278,13 +502,45 @@
    "unreal engine",
    599
   ],
+  "Vectarine": [
+   "vectarine",
+   1
+  ],
+  "Visionaire Studio": [
+   "visionaire studio",
+   1
+  ],
   "Visual Pinball": [
    "visual pinball",
    8
   ],
+  "Wicked Engine": [
+   "wickedengine",
+   7
+  ],
+  "Wolf RPG Editor": [
+   "wolf rpg",
+   1
+  ],
+  "Wonderland Engine": [
+   "wonderland engine",
+   1
+  ],
+  "X-Ray Engine": [
+   "x-ray engine",
+   1
+  ],
+  "Xash3D": [
+   "xash3d",
+   17
+  ],
   "Xconq": [
    "xconq",
    2
+  ],
+  "YU-RIS": [
+   "yu-ris",
+   1
   ],
   "Z-Vision": [
    "zvision",
@@ -293,6 +549,14 @@
   "Z-machine": [
    "z-machine",
    55
+  ],
+  "ZDoom": [
+   "zdoom",
+   7
+  ],
+  "cubacadabra": [
+   "cubacadabra",
+   3
   ],
   "id Tech": [
    "id tech",
@@ -305,6 +569,18 @@
   "mTropolis": [
    "mtropolis",
    1
+  ],
+  "melonJS": [
+   "melonjs",
+   1
+  ],
+  "microStudio": [
+   "microstudio",
+   1
+  ],
+  "nCine": [
+   "ncine",
+   3
   ]
  },
  "since": "2024-12-01"

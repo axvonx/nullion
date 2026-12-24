@@ -1,7 +1,15 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "*Lisp": [
+   "starlisp",
+   2
+  ],
+  "05AB1E": [
+   "05ab1e",
+   1
+  ],
   "1C:Enterprise programming language": [
    "1c:enterprise",
    1
@@ -242,6 +250,10 @@
    "arkts",
    11
   ],
+  "ArnoldC": [
+   "arnoldc",
+   3
+  ],
   "AspectJ": [
    "aspectj",
    10
@@ -350,6 +362,14 @@
    "befunge",
    18
   ],
+  "Bigloo": [
+   "bigloo",
+   5
+  ],
+  "BitBitJump": [
+   "bitbitjump",
+   1
+  ],
   "BitC": [
    "bitc",
    4
@@ -382,9 +402,17 @@
    "/bin/sh",
    206
   ],
+  "Brachylog": [
+   "brachylog",
+   1
+  ],
   "Brief Code": [
    "unix bc",
    3
+  ],
+  "BrookGPU": [
+   "brookgpu",
+   5
   ],
   "Business Process Execution Language": [
    "bpel",
@@ -450,6 +478,10 @@
    "cics",
    50
   ],
+  "CJam": [
+   "cjam",
+   1
+  ],
   "CLISP": [
    "clisp",
    36
@@ -460,6 +492,10 @@
   ],
   "CLtL2": [
    "cltl2",
+   2
+  ],
+  "CMS Pipelines": [
+   "cms pipelines",
    2
   ],
   "CMS-2": [
@@ -938,6 +974,10 @@
    "ansi basic",
    2
   ],
+  "Function Block Diagram": [
+   "function block diagram",
+   1
+  ],
   "Futhark": [
    "futhark",
    74
@@ -1042,6 +1082,10 @@
    "graalvm",
    238
   ],
+  "Grain": [
+   "grain-lang",
+   1
+  ],
   "Grammatical Framework": [
    "grammatical framework",
    2
@@ -1097,6 +1141,14 @@
   "Haxe": [
    "haxe",
    100
+  ],
+  "Hexagony": [
+   "hexagony",
+   1
+  ],
+  "HiLog": [
+   "hilog",
+   1
   ],
   "High Level Assembly": [
    "high level assembly",
@@ -1189,6 +1241,10 @@
   "Information Processing Language": [
    "information processing language",
    1
+  ],
+  "Informix-4GL": [
+   "informix-4gl",
+   4
   ],
   "Integer BASIC": [
    "integer basic",
@@ -1350,6 +1406,10 @@
    "lisp flavored erlang",
    7
   ],
+  "LIL": [
+   "little interpreted language",
+   2
+  ],
   "LIPS": [
    "lips scheme",
    2
@@ -1381,6 +1441,10 @@
   "LibreOffice Basic": [
    "libreoffice basic",
    1
+  ],
+  "Lightweight Java": [
+   "lightweight java",
+   7
   ],
   "Linden Scripting Language": [
    "linden scripting language",
@@ -1490,6 +1554,10 @@
    "standard ml",
    112
   ],
+  "ML/I": [
+   "macro language/one",
+   1
+  ],
   "MSX BASIC": [
    "msx-basic",
    3
@@ -1549,6 +1617,10 @@
   "MetaQuotes Language": [
    "mql5",
    8
+  ],
+  "Metafont": [
+   "metafont",
+   38
   ],
   "Metal Shading Language": [
    "metal shading language",
@@ -1622,6 +1694,10 @@
    "mojo programming language",
    8
   ],
+  "MoonBit": [
+   "moonbit",
+   43
+  ],
   "MoonScript": [
    "moonscript",
    20
@@ -1681,6 +1757,10 @@
   "Nemerle": [
    "nemerle",
    1
+  ],
+  "NeoBook": [
+   "neobook",
+   2
   ],
   "NetLogo": [
    "netlogo",
@@ -1782,6 +1862,10 @@
    "gnu octave",
    28
   ],
+  "Oils": [
+   "oil shell",
+   13
+  ],
   "Open Roberta": [
    "open roberta",
    1
@@ -1829,6 +1913,10 @@
   "PARI/GP": [
    "pari/gp",
    9
+  ],
+  "PBASIC": [
+   "parallax basic",
+   4
   ],
   "PL/0": [
    "pl/0",
@@ -1938,9 +2026,17 @@
    "phoenix object basic",
    1
   ],
+  "Picat": [
+   "picat",
+   20
+  ],
   "PicoLisp": [
    "picolisp",
    16
+  ],
+  "Pine Script": [
+   "pinescript",
+   7
   ],
   "Pkl": [
    "pkl-lang",
@@ -1994,6 +2090,10 @@
    "powerscript",
    3
   ],
+  "ProbLog": [
+   "problog",
+   7
+  ],
   "Processing": [
    "proce55ing",
    1
@@ -2021,6 +2121,10 @@
   "Prolog": [
    "prolog",
    838
+  ],
+  "Prolog++": [
+   "prolog++",
+   1
   ],
   "Promela": [
    "promela",
@@ -2066,6 +2170,10 @@
    "qbasic",
    242
   ],
+  "QUIKSCRIPT": [
+   "quikscript",
+   2
+  ],
   "QUIKTRAN": [
    "quiktran",
    1
@@ -2092,6 +2200,10 @@
   ],
   "QuickPascal": [
    "quickpascal",
+   2
+  ],
+  "Quil": [
+   "pyquil",
    2
   ],
   "R": [
@@ -2146,6 +2258,10 @@
    "perl 6",
    165
   ],
+  "RapidQ": [
+   "rapidq",
+   1
+  ],
   "Rapira": [
    "rapira",
    7
@@ -2185,6 +2301,10 @@
   "Ren'Py": [
    "renpy",
    50
+  ],
+  "RenderMan Shading Language": [
+   "renderman shading language",
+   3
   ],
   "Ring": [
    "ring programming language",
@@ -2274,6 +2394,10 @@
    "sparql",
    83
   ],
+  "SPITBOL": [
+   "spitbol",
+   8
+  ],
   "SQL*Plus": [
    "sql*plus",
    7
@@ -2334,6 +2458,14 @@
    "script-fu",
    9
   ],
+  "ScriptX": [
+   "scriptx",
+   2
+  ],
+  "SdlBasic": [
+   "sdlbasic",
+   1
+  ],
   "Seed7": [
    "seed7",
    9
@@ -2386,6 +2518,10 @@
    "sinclair basic",
    11
   ],
+  "Small-C": [
+   "small-c",
+   132
+  ],
   "SmallBASIC": [
    "small basic",
    28
@@ -2401,6 +2537,10 @@
   "SolidThinking Embed": [
    "vissim",
    1
+  ],
+  "SourcePawn": [
+   "sourcepawn",
+   5
   ],
   "Speedcoding": [
    "speedcoding",
@@ -2526,6 +2666,10 @@
    "telescript",
    6
   ],
+  "TidalCycles": [
+   "tidalcycles",
+   42
+  ],
   "Tiny BASIC": [
    "tiny basic",
    14
@@ -2622,6 +2766,10 @@
    "unrealscript",
    8
   ],
+  "Ur": [
+   "ur/web",
+   8
+  ],
   "Ur/Web": [
    "ur/web",
    8
@@ -2650,6 +2798,10 @@
    "visicalc",
    150
   ],
+  "Visual Basic": [
+   "visual basic",
+   586
+  ],
   "Visual Basic .NET": [
    "vb.net",
    132
@@ -2677,6 +2829,10 @@
   "Visual J++": [
    "visual j++",
    15
+  ],
+  "Vyper": [
+   "vyper",
+   3
   ],
   "WATFIV": [
    "watfor",
@@ -2745,6 +2901,10 @@
   "Xojo": [
    "xojo",
    21
+  ],
+  "Xonsh": [
+   "xonsh",
+   47
   ],
   "Yarn Spinner": [
    "yarn spinner",
@@ -2842,6 +3002,10 @@
    "makefile",
    683
   ],
+  "miniKanren": [
+   "minikanren",
+   62
+  ],
   "nesC": [
    "nesc",
    5
@@ -2897,6 +3061,10 @@
   "x86 assembly language": [
    "x86 assembly",
    200
+  ],
+  "xBase": [
+   "xbase",
+   21
   ],
   "xHarbour": [
    "xharbour",

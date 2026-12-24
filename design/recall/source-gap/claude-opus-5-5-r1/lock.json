@@ -1,0 +1,579 @@
+{
+ "cid": "lock",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Language runtime and library lock classes",
+   "why": "The sources list kernel internals and textbook algorithms, not the lock types that standard libraries and runtimes such as Java, C++, Go, Rust, Python, Abseil and folly expose by name.",
+   "answers": [
+    {
+     "name": "reentrant lock",
+     "aliases": [
+      "ReentrantLock",
+      "recursive mutex",
+      "recursive lock",
+      "RLock",
+      "std::recursive_mutex"
+     ]
+    },
+    {
+     "name": "StampedLock",
+     "aliases": [
+      "stamped lock"
+     ]
+    },
+    {
+     "name": "ReentrantReadWriteLock",
+     "aliases": [
+      "reentrant read-write lock"
+     ]
+    },
+    {
+     "name": "shared mutex",
+     "aliases": [
+      "std::shared_mutex",
+      "shared_timed_mutex",
+      "folly SharedMutex"
+     ]
+    },
+    {
+     "name": "timed mutex",
+     "aliases": [
+      "std::timed_mutex"
+     ]
+    },
+    {
+     "name": "RWMutex",
+     "aliases": [
+      "sync.RWMutex"
+     ]
+    },
+    {
+     "name": "RwLock",
+     "aliases": [
+      "std::sync::RwLock"
+     ]
+    },
+    {
+     "name": "parking lot",
+     "aliases": [
+      "parking_lot",
+      "WTF::Lock",
+      "ParkingLot"
+     ]
+    },
+    {
+     "name": "MicroLock",
+     "aliases": [
+      "folly MicroLock"
+     ]
+    },
+    {
+     "name": "inflated monitor",
+     "aliases": [
+      "fat lock",
+      "heavyweight lock",
+      "inflated lock",
+      "lightweight locking",
+      "stack lock"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/openjdk",
+     "path": "src/java.base/share/classes/java/util/concurrent/locks",
+     "why": "Java lock classes"
+    },
+    {
+     "kind": "local",
+     "ref": "src/folly",
+     "path": "folly/synchronization",
+     "why": "folly lock types"
+    },
+    {
+     "kind": "local",
+     "ref": "src/openjdk",
+     "path": "src/hotspot/share/runtime",
+     "why": "HotSpot monitor and locking modes"
+    }
+   ]
+  },
+  {
+   "kind": "Vendor-specific database lock modes",
+   "why": "The concurrency-control category gives generic theory, not each engine's own named lock modes, such as the PostgreSQL table modes or the InnoDB and SQL Server lock types.",
+   "answers": [
+    {
+     "name": "ACCESS SHARE lock",
+     "aliases": [
+      "AccessShareLock"
+     ]
+    },
+    {
+     "name": "ROW EXCLUSIVE lock",
+     "aliases": [
+      "RowExclusiveLock"
+     ]
+    },
+    {
+     "name": "SHARE UPDATE EXCLUSIVE lock",
+     "aliases": [
+      "ShareUpdateExclusiveLock"
+     ]
+    },
+    {
+     "name": "SHARE ROW EXCLUSIVE lock",
+     "aliases": [
+      "ShareRowExclusiveLock"
+     ]
+    },
+    {
+     "name": "ROW SHARE lock",
+     "aliases": [
+      "RowShareLock"
+     ]
+    },
+    {
+     "name": "insert intention lock",
+     "aliases": [
+      "insert intention gap lock"
+     ]
+    },
+    {
+     "name": "metadata lock",
+     "aliases": [
+      "MDL"
+     ]
+    },
+    {
+     "name": "AUTO-INC lock",
+     "aliases": [
+      "auto-increment lock"
+     ]
+    },
+    {
+     "name": "key-range lock",
+     "aliases": [
+      "key range lock"
+     ]
+    },
+    {
+     "name": "schema modification lock",
+     "aliases": [
+      "Sch-M lock",
+      "schema stability lock",
+      "Sch-S lock"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/postgres",
+     "path": "doc/src/sgml/mvcc.sgml",
+     "why": "PostgreSQL table-level lock modes"
+    },
+    {
+     "kind": "local",
+     "ref": "src/postgres",
+     "path": "src/backend/storage/lmgr/README",
+     "why": "lock manager modes and LWLocks"
+    },
+    {
+     "kind": "url",
+     "ref": "https://dev.mysql.com/doc/refman/8.0/en/innodb-locking.html",
+     "path": "",
+     "why": "InnoDB lock types"
+    }
+   ]
+  },
+  {
+   "kind": "BSD, Darwin and illumos kernel locks",
+   "why": "The only kernel listing is Linux's kernel/locking, so the lock primitives of other Unix kernels are missing.",
+   "answers": [
+    {
+     "name": "sx lock",
+     "aliases": [
+      "shared/exclusive lock",
+      "sx(9)"
+     ]
+    },
+    {
+     "name": "rmlock",
+     "aliases": [
+      "read-mostly lock",
+      "rmlock(9)"
+     ]
+    },
+    {
+     "name": "lockmgr lock",
+     "aliases": [
+      "lockmgr"
+     ]
+    },
+    {
+     "name": "sleep mutex",
+     "aliases": [
+      "MTX_DEF"
+     ]
+    },
+    {
+     "name": "spin mutex",
+     "aliases": [
+      "MTX_SPIN"
+     ]
+    },
+    {
+     "name": "lck_mtx",
+     "aliases": [
+      "lck_mtx_t"
+     ]
+    },
+    {
+     "name": "lck_rw",
+     "aliases": [
+      "lck_rw_t"
+     ]
+    },
+    {
+     "name": "os_unfair_lock",
+     "aliases": [
+      "unfair lock"
+     ]
+    },
+    {
+     "name": "OSSpinLock",
+     "aliases": []
+    },
+    {
+     "name": "turnstile",
+     "aliases": [
+      "turnstile lock"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/freebsd",
+     "path": "sys/kern",
+     "why": "kern_sx.c, kern_rmlock.c, kern_lock.c, kern_mutex.c"
+    },
+    {
+     "kind": "local",
+     "ref": "src/xnu",
+     "path": "osfmk/kern",
+     "why": "lck_* lock types"
+    },
+    {
+     "kind": "local",
+     "ref": "src/illumos-gate",
+     "path": "usr/src/uts/common/os",
+     "why": "turnstiles and mutexes"
+    }
+   ]
+  },
+  {
+   "kind": "Windows kernel and Win32 synchronization objects",
+   "why": "Linux and Wikipedia sources name few of the Windows-specific lock objects that drivers and Win32 code use.",
+   "answers": [
+    {
+     "name": "queued spin lock",
+     "aliases": [
+      "in-stack queued spin lock",
+      "KeAcquireInStackQueuedSpinLock"
+     ]
+    },
+    {
+     "name": "guarded mutex",
+     "aliases": [
+      "KGUARDED_MUTEX"
+     ]
+    },
+    {
+     "name": "kernel mutex",
+     "aliases": [
+      "KMUTEX",
+      "mutant"
+     ]
+    },
+    {
+     "name": "interrupt spin lock",
+     "aliases": [
+      "ISR spin lock"
+     ]
+    },
+    {
+     "name": "reader/writer spin lock",
+     "aliases": [
+      "EX_SPIN_LOCK",
+      "ExAcquireSpinLockShared"
+     ]
+    },
+    {
+     "name": "executive resource",
+     "aliases": [
+      "ERESOURCE"
+     ]
+    },
+    {
+     "name": "slim reader/writer lock",
+     "aliases": [
+      "SRWLOCK",
+      "SRW lock"
+     ]
+    },
+    {
+     "name": "kernel semaphore",
+     "aliases": [
+      "KSEMAPHORE"
+     ]
+    },
+    {
+     "name": "remove lock",
+     "aliases": [
+      "IO_REMOVE_LOCK",
+      "IoAcquireRemoveLock"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/windows-driver-docs",
+     "path": "windows-driver-docs-pr/kernel",
+     "why": "kernel synchronization object pages"
+    },
+    {
+     "kind": "local",
+     "ref": "src/win32",
+     "path": "desktop-src/Sync",
+     "why": "Win32 synchronization objects"
+    }
+   ]
+  },
+  {
+   "kind": "Named mutual-exclusion algorithms from the literature",
+   "why": "The Lock article links only the best-known algorithms, so the academic shared-memory and message-passing mutual-exclusion algorithms are absent.",
+   "answers": [
+    {
+     "name": "Eisenberg–McGuire algorithm",
+     "aliases": [
+      "Eisenberg and McGuire algorithm"
+     ]
+    },
+    {
+     "name": "Szymański's algorithm",
+     "aliases": [
+      "Szymanski's algorithm"
+     ]
+    },
+    {
+     "name": "Lamport's fast mutual exclusion",
+     "aliases": [
+      "Lamport fast mutex"
+     ]
+    },
+    {
+     "name": "Ricart–Agrawala algorithm",
+     "aliases": [
+      "Ricart-Agrawala"
+     ]
+    },
+    {
+     "name": "Maekawa's algorithm",
+     "aliases": [
+      "Maekawa"
+     ]
+    },
+    {
+     "name": "Suzuki–Kasami algorithm",
+     "aliases": [
+      "Suzuki-Kasami"
+     ]
+    },
+    {
+     "name": "Raymond's algorithm",
+     "aliases": [
+      "Raymond's tree algorithm"
+     ]
+    },
+    {
+     "name": "Lamport's distributed mutual exclusion algorithm",
+     "aliases": [
+      "Lamport's distributed mutex"
+     ]
+    },
+    {
+     "name": "tournament lock",
+     "aliases": [
+      "tree lock",
+      "Peterson tournament"
+     ]
+    },
+    {
+     "name": "Naimi–Trehel algorithm",
+     "aliases": [
+      "Naimi-Trehel"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Concurrency control algorithms",
+     "path": "",
+     "why": "named mutual-exclusion algorithm articles"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_algorithms.links.txt",
+     "path": "",
+     "why": "distributed-systems algorithm links"
+    }
+   ]
+  },
+  {
+   "kind": "Linux locks defined outside kernel/locking",
+   "why": "The listing covers only one directory, so lock types defined under include/linux, lib and kernel/rcu are missed.",
+   "answers": [
+    {
+     "name": "bit spinlock",
+     "aliases": [
+      "bit_spin_lock"
+     ]
+    },
+    {
+     "name": "lockref",
+     "aliases": []
+    },
+    {
+     "name": "raw spinlock",
+     "aliases": [
+      "raw_spinlock_t"
+     ]
+    },
+    {
+     "name": "seqcount",
+     "aliases": [
+      "seqcount_t",
+      "seqcount latch"
+     ]
+    },
+    {
+     "name": "SRCU",
+     "aliases": [
+      "sleepable RCU"
+     ]
+    },
+    {
+     "name": "Tasks RCU",
+     "aliases": []
+    },
+    {
+     "name": "hlist_bl lock",
+     "aliases": [
+      "bit-locked list"
+     ]
+    },
+    {
+     "name": "optimistic spin queue",
+     "aliases": [
+      "OSQ",
+      "osq_lock"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src",
+     "path": "include/linux",
+     "why": "bit_spinlock.h, lockref.h, seqlock.h, list_bl.h"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src",
+     "path": "Documentation/locking",
+     "why": "lock type docs"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src",
+     "path": "kernel/rcu",
+     "why": "RCU flavours"
+    }
+   ]
+  },
+  {
+   "kind": "Distributed lock services and client locks",
+   "why": "Wikipedia and the Linux kernel barely touch distributed lock services built on coordination systems and caches.",
+   "answers": [
+    {
+     "name": "Chubby",
+     "aliases": [
+      "Chubby lock service"
+     ]
+    },
+    {
+     "name": "ZooKeeper lock",
+     "aliases": [
+      "ZooKeeper lock recipe",
+      "InterProcessMutex"
+     ]
+    },
+    {
+     "name": "etcd lock",
+     "aliases": [
+      "etcd mutex",
+      "concurrency.Mutex"
+     ]
+    },
+    {
+     "name": "Consul lock",
+     "aliases": []
+    },
+    {
+     "name": "Redisson lock",
+     "aliases": [
+      "RLock",
+      "RedissonLock"
+     ]
+    },
+    {
+     "name": "ShedLock",
+     "aliases": []
+    },
+    {
+     "name": "fair lock",
+     "aliases": [
+      "RedissonFairLock"
+     ]
+    },
+    {
+     "name": "fenced lock",
+     "aliases": [
+      "fencing token lock",
+      "FencedLock"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "redisson/redisson",
+     "path": "redisson/src/main/java/org/redisson",
+     "why": "named Redis lock types"
+    },
+    {
+     "kind": "github",
+     "ref": "apache/curator",
+     "path": "curator-recipes/src/main/java/org/apache/curator/framework/recipes/locks",
+     "why": "ZooKeeper lock recipes"
+    }
+   ]
+  }
+ ]
+}

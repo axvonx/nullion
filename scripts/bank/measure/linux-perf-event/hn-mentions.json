@@ -1,7 +1,11 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "UOPS_ISSUED.ANY": [
+   "uops_issued.any",
+   1
+  ],
   "alignment-faults": [
    "alignment-faults",
    1
@@ -9,6 +13,10 @@
   "branch-instructions": [
    "branch-instructions",
    29
+  ],
+  "branch-loads": [
+   "branch-loads",
+   1
   ],
   "branch-misses": [
    "branch-misses",
@@ -42,6 +50,10 @@
    "node-loads",
    1
   ],
+  "node-stores": [
+   "node-stores",
+   2
+  ],
   "page-faults": [
    "page-faults",
    99
@@ -54,8 +66,20 @@
    "energy-ram",
    2
   ],
+  "raw_syscalls:sys_enter": [
+   "raw_syscalls:sys_enter",
+   1
+  ],
   "ref-cycles": [
    "ref-cycles",
+   1
+  ],
+  "sched:sched_process_exit": [
+   "sched_process_exit",
+   1
+  ],
+  "sched:sched_process_fork": [
+   "sched_process_fork",
    1
   ],
   "sched:sched_switch": [

@@ -1258,5 +1258,665 @@
    "nopat",
    null
   ]
+ ],
+ "adlib": [
+  [
+   "adlib",
+   "sound"
+  ]
+ ],
+ "mpu401": [
+  [
+   "mpu401",
+   null
+  ]
+ ],
+ "noinitrd": [
+  [
+   "noinitrd",
+   null
+  ]
+ ],
+ "amdgpu.gpu_recovery": [
+  [
+   "amdgpu.gpu_recovery",
+   null
+  ]
+ ],
+ "cdu31a": [
+  [
+   "cdu31a",
+   null
+  ]
+ ],
+ "amdgpu.dc": [
+  [
+   "amdgpu.dc",
+   null
+  ]
+ ],
+ "switches": [
+  [
+   "switches",
+   "atari"
+  ]
+ ],
+ "nvme_core.default_ps_max_latency_us": [
+  [
+   "nvme_core.default_ps_max_latency_us",
+   null
+  ]
+ ],
+ "no387": [
+  [
+   "no387",
+   null
+  ]
+ ],
+ "initcall_blacklist": [
+  [
+   "initcall_blacklist",
+   null
+  ]
+ ],
+ "kasan.stacktrace": [
+  [
+   "kasan.stacktrace",
+   null
+  ]
+ ],
+ "aic7xxx": [
+  [
+   "aic7xxx",
+   null
+  ]
+ ],
+ "aha152x": [
+  [
+   "aha152x",
+   null
+  ]
+ ],
+ "zswap.compressor": [
+  [
+   "zswap.compressor",
+   null
+  ]
+ ],
+ "stram_pool": [],
+ "amdgpu.audio": [
+  [
+   "amdgpu.audio",
+   null
+  ]
+ ],
+ "sbpcd": [
+  [
+   "sbpcd",
+   null
+  ]
+ ],
+ "ramoops.mem_address": [
+  [
+   "ramoops.mem_address",
+   null
+  ]
+ ],
+ "amdgpu.si_support": [
+  [
+   "amdgpu.si_support",
+   null
+  ]
+ ],
+ "gbpages": [
+  [
+   "gbpages",
+   "kernel"
+  ]
+ ],
+ "nogbpages": [
+  [
+   "nogbpages",
+   null
+  ]
+ ],
+ "ataflop": [
+  [
+   "ataflop",
+   null
+  ]
+ ],
+ "md_mod.start_dirty_degraded": [
+  [
+   "md_mod.start_dirty_degraded",
+   null
+  ]
+ ],
+ "amdgpu.ppfeaturemask": [
+  [
+   "amdgpu.ppfeaturemask",
+   null
+  ]
+ ],
+ "disable_timer_pin_1": [],
+ "acpi_backlight": [
+  [
+   "acpi_backlight",
+   null
+  ]
+ ],
+ "amdgpu.dpm": [
+  [
+   "amdgpu.dpm",
+   null
+  ]
+ ],
+ "blkdevparts": [
+  [
+   "blkdevparts",
+   null
+  ]
+ ],
+ "pstore_blk.blkdev": [
+  [
+   "pstore_blk.blkdev",
+   null
+  ]
+ ],
+ "BusLogic": [
+  [
+   "buslogic",
+   "scsi"
+  ]
+ ],
+ "ramoops.mem_size": [
+  [
+   "ramoops.mem_size",
+   null
+  ]
+ ],
+ "ramoops.ecc": [
+  [
+   "ramoops.ecc",
+   null
+  ]
+ ],
+ "nordrand": [
+  [
+   "nordrand",
+   null
+  ]
+ ],
+ "raid": [
+  [
+   "raid=noautodetect",
+   null
+  ],
+  [
+   "raid",
+   "noautodetect"
+  ]
+ ],
+ "i8042.nopnp": [
+  [
+   "i8042.nopnp",
+   null
+  ]
+ ],
+ "zswap.enabled": [
+  [
+   "zswap.enabled",
+   null
+  ]
+ ],
+ "ubi.mtd": [
+  [
+   "ubi.mtd",
+   null
+  ]
+ ],
+ "printk.devkmsg": [
+  [
+   "printk.devkmsg",
+   null
+  ]
+ ],
+ "ima_hash": [
+  [
+   "ima_hash",
+   null
+  ]
+ ],
+ "sonycd535": [
+  [
+   "sonycd535",
+   null
+  ]
+ ],
+ "loop.max_loop": [
+  [
+   "loop.max_loop",
+   null
+  ],
+  [
+   "max_loop",
+   "loop"
+  ]
+ ],
+ "md_mod.start_ro": [
+  [
+   "md_mod.start_ro",
+   null
+  ]
+ ],
+ "gscd": [
+  [
+   "gscd",
+   null
+  ]
+ ],
+ "gus": [
+  [
+   "gus",
+   "sound"
+  ],
+  [
+   "gravis ultrasound",
+   null
+  ]
+ ],
+ "noapictimer": [
+  [
+   "noapictimer",
+   null
+  ]
+ ],
+ "atamouse": [
+  [
+   "atamouse",
+   null
+  ]
+ ],
+ "acpi_osi": [
+  [
+   "acpi_osi",
+   null
+  ]
+ ],
+ "optcd": [
+  [
+   "optcd",
+   null
+  ]
+ ],
+ "memhp_default_state": [
+  [
+   "memhp_default_state",
+   null
+  ]
+ ],
+ "module_blacklist": [
+  [
+   "module_blacklist",
+   null
+  ]
+ ],
+ "amdgpu.aspm": [
+  [
+   "amdgpu.aspm",
+   null
+  ]
+ ],
+ "dmasound": [
+  [
+   "dmasound",
+   null
+  ]
+ ],
+ "prompt_ramdisk": [
+  [
+   "prompt_ramdisk",
+   null
+  ]
+ ],
+ "sim710": [
+  [
+   "sim710",
+   null
+  ]
+ ],
+ "opl3sa2": [
+  [
+   "opl3sa2",
+   null
+  ]
+ ],
+ "atascsi": [
+  [
+   "atascsi",
+   null
+  ]
+ ],
+ "dm-mod.waitfor": [
+  [
+   "dm-mod.waitfor",
+   null
+  ]
+ ],
+ "cm206": [
+  [
+   "cm206",
+   null
+  ]
+ ],
+ "aic79xx": [
+  [
+   "aic79xx",
+   null
+  ]
+ ],
+ "amdgpu.dcdebugmask": [
+  [
+   "amdgpu.dcdebugmask",
+   null
+  ]
+ ],
+ "load_ramdisk": [
+  [
+   "load_ramdisk",
+   null
+  ]
+ ],
+ "irqaffinity": [
+  [
+   "irqaffinity",
+   null
+  ]
+ ],
+ "sjcd": [
+  [
+   "sjcd",
+   null
+  ]
+ ],
+ "md": [
+  [
+   "md= kernel parameter",
+   null
+  ]
+ ],
+ "fd_def_df0": [
+  [
+   "fd_def_df0",
+   null
+  ]
+ ],
+ "noxsaveopt": [
+  [
+   "noxsaveopt",
+   null
+  ]
+ ],
+ "53c7xx": [
+  [
+   "53c7xx",
+   null
+  ]
+ ],
+ "mcdx": [
+  [
+   "mcdx",
+   null
+  ]
+ ],
+ "sb": [],
+ "default_hugepagesz": [
+  [
+   "default_hugepagesz",
+   null
+  ]
+ ],
+ "sscape": [
+  [
+   "sscape",
+   null
+  ],
+  [
+   "soundscape",
+   "kernel"
+  ]
+ ],
+ "kfence.deferrable": [
+  [
+   "kfence.deferrable",
+   null
+  ]
+ ],
+ "vga": [
+  [
+   "vga",
+   "kernel"
+  ],
+  [
+   "vga",
+   "grub"
+  ]
+ ],
+ "initcall_debug": [
+  [
+   "initcall_debug",
+   null
+  ]
+ ],
+ "pas2": [
+  [
+   "pas2",
+   "sound"
+  ],
+  [
+   "pro audio spectrum",
+   null
+  ]
+ ],
+ "wd33c93": [
+  [
+   "wd33c93",
+   null
+  ]
+ ],
+ "aha1542": [
+  [
+   "aha1542",
+   null
+  ]
+ ],
+ "nomce": [
+  [
+   "nomce",
+   null
+  ]
+ ],
+ "intel_pstate": [
+  [
+   "intel_pstate",
+   null
+  ]
+ ],
+ "amdgpu.runpm": [
+  [
+   "amdgpu.runpm",
+   null
+  ]
+ ],
+ "no_console_suspend": [],
+ "gvp11": [
+  [
+   "gvp11",
+   null
+  ]
+ ],
+ "mtdparts": [
+  [
+   "mtdparts",
+   null
+  ]
+ ],
+ "audit_backlog_limit": [],
+ "kasan.fault": [
+  [
+   "kasan.fault",
+   null
+  ]
+ ],
+ "kasan.mode": [
+  [
+   "kasan.mode",
+   null
+  ]
+ ],
+ "kasan.vmalloc": [
+  [
+   "kasan.vmalloc",
+   null
+  ]
+ ],
+ "nosmep": [
+  [
+   "nosmep",
+   null
+  ]
+ ],
+ "ad1848": [
+  [
+   "ad1848",
+   null
+  ]
+ ],
+ "aztcd": [
+  [
+   "aztcd",
+   null
+  ]
+ ],
+ "nohpet": [
+  [
+   "nohpet",
+   null
+  ]
+ ],
+ "mcd": [
+  [
+   "mcd",
+   "cdrom"
+  ]
+ ],
+ "amdgpu.sg_display": [
+  [
+   "amdgpu.sg_display",
+   null
+  ]
+ ],
+ "ramoops.record_size": [
+  [
+   "ramoops.record_size",
+   null
+  ]
+ ],
+ "dm-mod.create": [
+  [
+   "dm-mod.create",
+   null
+  ]
+ ],
+ "resume_offset": [],
+ "nolapic": [
+  [
+   "nolapic",
+   null
+  ]
+ ],
+ "log_buf_len": [
+  [
+   "log_buf_len",
+   null
+  ]
+ ],
+ "nr_cpus": [
+  [
+   "nr_cpus",
+   null
+  ]
+ ],
+ "nompx": [
+  [
+   "nompx",
+   null
+  ]
+ ],
+ "nofxsr": [
+  [
+   "nofxsr",
+   null
+  ]
+ ],
+ "page_owner": [],
+ "amdgpu.cik_support": [
+  [
+   "amdgpu.cik_support",
+   null
+  ]
+ ],
+ "zswap.max_pool_percent": [
+  [
+   "zswap.max_pool_percent",
+   null
+  ]
+ ],
+ "spec_rstack_overflow": [
+  [
+   "spec_rstack_overflow",
+   null
+  ]
+ ],
+ "skew_tick": [],
+ "cma": [
+  [
+   "cma",
+   "kernel"
+  ],
+  [
+   "contiguous memory allocator",
+   null
+  ]
+ ],
+ "checkreqprot": [
+  [
+   "checkreqprot",
+   null
+  ]
+ ],
+ "ips": [
+  [
+   "ips",
+   "serveraid"
+  ]
+ ],
+ "isp16": [
+  [
+   "isp16",
+   null
+  ]
+ ],
+ "opl3": [
+  [
+   "opl3",
+   null
+  ]
+ ],
+ "nosmp": [
+  [
+   "nosmp",
+   null
+  ]
  ]
 }

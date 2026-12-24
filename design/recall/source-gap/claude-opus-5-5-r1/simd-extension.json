@@ -1,0 +1,465 @@
+{
+ "cid": "simd-extension",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "RISC-V vector subsets, profiles and vendor vector extensions",
+   "why": "The GCC riscv listing gives source file names, not ISA extension strings, so the Zve*/Zv* sub-extensions, the packed-SIMD P draft and vendor extensions like T-Head's pre-ratification vector are never surfaced.",
+   "answers": [
+    {
+     "name": "Zve32x",
+     "aliases": [
+      "zve32x"
+     ]
+    },
+    {
+     "name": "Zve32f",
+     "aliases": [
+      "zve32f"
+     ]
+    },
+    {
+     "name": "Zve64x",
+     "aliases": [
+      "zve64x"
+     ]
+    },
+    {
+     "name": "Zve64f",
+     "aliases": [
+      "zve64f"
+     ]
+    },
+    {
+     "name": "Zve64d",
+     "aliases": [
+      "zve64d"
+     ]
+    },
+    {
+     "name": "Zvfh",
+     "aliases": [
+      "zvfh"
+     ]
+    },
+    {
+     "name": "Zvfhmin",
+     "aliases": [
+      "zvfhmin"
+     ]
+    },
+    {
+     "name": "Zvbb",
+     "aliases": [
+      "zvbb",
+      "Vector Basic Bit-manipulation"
+     ]
+    },
+    {
+     "name": "XTheadVector",
+     "aliases": [
+      "xtheadvector",
+      "RVV 0.7.1",
+      "T-Head vector"
+     ]
+    },
+    {
+     "name": "P extension",
+     "aliases": [
+      "RVP",
+      "RISC-V Packed SIMD",
+      "Zpn"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/git/riscv-opcodes",
+     "path": "extensions",
+     "why": "one opcode file per ratified/draft extension incl. rv_zvbb, rv_v"
+    },
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "llvm/lib/Target/RISCV/RISCVFeatures.td",
+     "why": "defines every Zve/Zv* and XThead feature string"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/RISC-V.json",
+     "path": "",
+     "why": "extension table of the RISC-V article"
+    }
+   ]
+  },
+  {
+   "kind": "Historical non-Intel and retired x86 vector variants",
+   "why": "GCC i386 and SIMDe only carry extensions current compilers still support, so Cyrix/AMD-era variants, Knights Corner's ISA and dropped AVX-512 subsets fall out.",
+   "answers": [
+    {
+     "name": "Extended MMX",
+     "aliases": [
+      "MMX+",
+      "MMXEXT",
+      "AMD extended MMX"
+     ]
+    },
+    {
+     "name": "EMMI",
+     "aliases": [
+      "Cyrix EMMI",
+      "Extended Multi-Media Instructions"
+     ]
+    },
+    {
+     "name": "Extended 3DNow!",
+     "aliases": [
+      "3DNow!+",
+      "Enhanced 3DNow!",
+      "3DNowExt"
+     ]
+    },
+    {
+     "name": "3DNow! Professional",
+     "aliases": [
+      "3DNow! Pro"
+     ]
+    },
+    {
+     "name": "IMCI",
+     "aliases": [
+      "Knights Corner instructions",
+      "KNC",
+      "Initial Many Core Instructions"
+     ]
+    },
+    {
+     "name": "SSE5",
+     "aliases": [
+      "AMD SSE5"
+     ]
+    },
+    {
+     "name": "AVX-512 4FMAPS",
+     "aliases": [
+      "AVX512_4FMAPS",
+      "4FMAPS"
+     ]
+    },
+    {
+     "name": "AVX-512 4VNNIW",
+     "aliases": [
+      "AVX512_4VNNIW",
+      "4VNNIW"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/x86-extensions.tsv",
+     "path": "",
+     "why": "flat list of x86 ISA extensions incl. retired ones"
+    },
+    {
+     "kind": "local",
+     "ref": "src/linux",
+     "path": "arch/x86/include/asm/cpufeatures.h",
+     "why": "CPUID flags incl. MMXEXT, 3DNOWEXT, CXMMX, AVX512_4FMAPS"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/3DNow!",
+     "path": "",
+     "why": "covers Extended 3DNow! and 3DNow! Professional"
+    }
+   ]
+  },
+  {
+   "kind": "Defunct RISC and console/supercomputer PowerPC multimedia extensions",
+   "why": "The harvest lists only live GCC backends (no alpha, pa) and mainline rs6000, missing Alpha, PA-RISC, early MIPS ASEs and embedded/console PowerPC variants.",
+   "answers": [
+    {
+     "name": "MVI",
+     "aliases": [
+      "Motion Video Instructions",
+      "Alpha MVI"
+     ]
+    },
+    {
+     "name": "MAX-1",
+     "aliases": [
+      "MAX",
+      "Multimedia Acceleration eXtensions"
+     ]
+    },
+    {
+     "name": "MAX-2",
+     "aliases": [
+      "PA-RISC MAX-2"
+     ]
+    },
+    {
+     "name": "MDMX",
+     "aliases": [
+      "MaDMaX",
+      "MIPS Digital Media eXtension"
+     ]
+    },
+    {
+     "name": "MIPS-3D",
+     "aliases": [
+      "MIPS-3D ASE"
+     ]
+    },
+    {
+     "name": "MIPS DSP ASE",
+     "aliases": [
+      "MIPS DSP",
+      "DSP ASE"
+     ]
+    },
+    {
+     "name": "SPE",
+     "aliases": [
+      "Signal Processing Engine",
+      "e500 SPE"
+     ]
+    },
+    {
+     "name": "Paired Singles",
+     "aliases": [
+      "paired-single",
+      "Gekko paired singles"
+     ]
+    },
+    {
+     "name": "QPX",
+     "aliases": [
+      "Quad Processing eXtension"
+     ]
+    },
+    {
+     "name": "VMX128",
+     "aliases": [
+      "Xenon VMX128"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Multimedia_Acceleration_eXtensions",
+     "path": "",
+     "why": "MAX-1/MAX-2 and sibling extensions"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Comparison_of_instruction_set_architectures.json",
+     "path": "",
+     "why": "SIMD column names per architecture"
+    },
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "llvm/lib/Target/PowerPC/PPC.td",
+     "why": "SPE and other PowerPC feature defs"
+    }
+   ]
+  },
+  {
+   "kind": "Licensable DSP IP core SIMD extensions",
+   "why": "Only Hexagon is in the plan; Cadence Tensilica DSP extensions live in vendor toolchains outside GCC/LLVM mainline listings.",
+   "answers": [
+    {
+     "name": "HiFi 2",
+     "aliases": [
+      "HiFi2"
+     ]
+    },
+    {
+     "name": "HiFi 3",
+     "aliases": [
+      "HiFi3"
+     ]
+    },
+    {
+     "name": "HiFi 4",
+     "aliases": [
+      "HiFi4"
+     ]
+    },
+    {
+     "name": "HiFi 5",
+     "aliases": [
+      "HiFi5"
+     ]
+    },
+    {
+     "name": "Vision P6",
+     "aliases": [
+      "Tensilica Vision P6"
+     ]
+    },
+    {
+     "name": "Vision Q7",
+     "aliases": [
+      "Tensilica Vision Q7"
+     ]
+    },
+    {
+     "name": "Fusion F1",
+     "aliases": [
+      "Tensilica Fusion F1"
+     ]
+    },
+    {
+     "name": "ConnX BBE16EP",
+     "aliases": [
+      "BBE16EP"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Tensilica",
+     "path": "",
+     "why": "lists HiFi, Vision, Fusion, ConnX DSP families"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Digital signal processors",
+     "path": "",
+     "why": "enumerates DSP cores and their extensions"
+    }
+   ]
+  },
+  {
+   "kind": "IBM mainframe vector facilities",
+   "why": "The plan omits gcc/config/s390, so the z/Architecture vector facility family, named as facilities rather than brand names, is absent.",
+   "answers": [
+    {
+     "name": "Vector Facility for z/Architecture",
+     "aliases": [
+      "z/Architecture vector facility",
+      "VX",
+      "z13 vector"
+     ]
+    },
+    {
+     "name": "Vector-Enhancements Facility 1",
+     "aliases": [
+      "VXE",
+      "vxe"
+     ]
+    },
+    {
+     "name": "Vector-Enhancements Facility 2",
+     "aliases": [
+      "VXE2",
+      "vxe2"
+     ]
+    },
+    {
+     "name": "Vector-Packed-Decimal Facility",
+     "aliases": [
+      "VXD",
+      "VXRS_BCD"
+     ]
+    },
+    {
+     "name": "Vector-Packed-Decimal-Enhancement Facility",
+     "aliases": [
+      "VXP",
+      "vxp"
+     ]
+    },
+    {
+     "name": "System/370 Vector Facility",
+     "aliases": [
+      "IBM 3090 Vector Facility"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/linux",
+     "path": "arch/s390/include/asm/elf.h",
+     "why": "HWCAP_S390_VXRS* names for each vector facility"
+    },
+    {
+     "kind": "github",
+     "ref": "gcc-mirror/gcc",
+     "path": "gcc/config/s390",
+     "why": "vx/vxe/vxe2 builtins and options"
+    }
+   ]
+  },
+  {
+   "kind": "Legacy Arm-ecosystem SIMD",
+   "why": "Current GCC arm/aarch64 has dropped iWMMXt and never names ARMv6 media SIMD or VFP short vectors as extensions.",
+   "answers": [
+    {
+     "name": "iWMMXt",
+     "aliases": [
+      "Wireless MMX",
+      "Intel Wireless MMX",
+      "WMMX"
+     ]
+    },
+    {
+     "name": "iWMMXt2",
+     "aliases": [
+      "Wireless MMX 2",
+      "WMMX2"
+     ]
+    },
+    {
+     "name": "ARMv6 SIMD",
+     "aliases": [
+      "ARMv6 media extensions",
+      "ARM media instructions"
+     ]
+    },
+    {
+     "name": "VFP short vectors",
+     "aliases": [
+      "VFP vector mode"
+     ]
+    },
+    {
+     "name": "SVE2.1",
+     "aliases": [
+      "SVE2p1",
+      "FEAT_SVE2p1"
+     ]
+    },
+    {
+     "name": "MVE-F",
+     "aliases": [
+      "MVE floating point",
+      "Helium floating point"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/linux",
+     "path": "arch/arm/include/uapi/asm/hwcap.h",
+     "why": "HWCAP_IWMMXT and VFP/NEON caps"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/ARM_architecture_family",
+     "path": "",
+     "why": "covers ARMv6 SIMD, iWMMXt, VFP vector mode"
+    }
+   ]
+  }
+ ]
+}

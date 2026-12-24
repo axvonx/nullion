@@ -1,0 +1,25 @@
+{
+ "since": "e4d86daa402eb551b51c156c3549f92fb2de24f1",
+ "new": 17,
+ "flags": [
+  {
+   "name": "heap_5",
+   "v": "same",
+   "why": "Same FreeRTOS scheme without its project prefix",
+   "of": "FreeRTOS heap_5"
+  },
+  {
+   "name": "newlib nano-malloc",
+   "v": "same",
+   "why": "Same newlib allocator, with its library prefix added",
+   "of": "nano-malloc"
+  },
+  {
+   "name": "ptmalloc3",
+   "v": "same",
+   "why": "Version-numbered form of ptmalloc",
+   "of": "ptmalloc"
+  }
+ ],
+ "applied": true
+}

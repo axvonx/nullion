@@ -1,0 +1,13 @@
+{
+ "since": "dfcdb507",
+ "new": 60,
+ "flags": [
+  {
+   "name": "Intel HAXM",
+   "v": "same",
+   "why": "Same hypervisor with vendor prefix; players type HAXM",
+   "of": "HAXM"
+  }
+ ],
+ "applied": true
+}

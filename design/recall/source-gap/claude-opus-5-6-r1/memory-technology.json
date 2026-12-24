@@ -1,0 +1,649 @@
+{
+ "cid": "memory-technology",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Historical main memory of the 1940s-1970s",
+   "why": "Kernel trees and driver docs only cover hardware a modern OS drives, so memories that died before Unix-era PCs never appear.",
+   "answers": [
+    {
+     "name": "Williams tube",
+     "aliases": [
+      "Williams-Kilburn tube",
+      "CRT memory",
+      "electrostatic storage tube"
+     ]
+    },
+    {
+     "name": "Selectron tube",
+     "aliases": [
+      "Selectron"
+     ]
+    },
+    {
+     "name": "Mercury delay line",
+     "aliases": [
+      "mercury delay-line memory",
+      "acoustic delay line"
+     ]
+    },
+    {
+     "name": "Magnetostrictive delay line",
+     "aliases": [
+      "torsion wire delay line",
+      "wire delay line"
+     ]
+    },
+    {
+     "name": "Plated-wire memory",
+     "aliases": [
+      "plated wire"
+     ]
+    },
+    {
+     "name": "Twistor memory",
+     "aliases": [
+      "twistor"
+     ]
+    },
+    {
+     "name": "Thin-film memory",
+     "aliases": [
+      "magnetic thin-film memory"
+     ]
+    },
+    {
+     "name": "Bubble memory",
+     "aliases": [
+      "magnetic bubble memory"
+     ]
+    },
+    {
+     "name": "Dekatron",
+     "aliases": [
+      "dekatron memory"
+     ]
+    },
+    {
+     "name": "Drum memory",
+     "aliases": [
+      "magnetic drum",
+      "drum storage"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer memory",
+     "path": "",
+     "why": "holds the articles on obsolete main memories"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Template:Memory_types",
+     "path": "",
+     "why": "navbox with a historical memory section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.computerhistory.org/timeline/memory-storage/",
+     "path": "",
+     "why": "year-by-year memory history"
+    }
+   ]
+  },
+  {
+   "kind": "Emerging and research non-volatile memories",
+   "why": "Drivers exist only for shipped parts, so cell technologies known from papers and startups are not named in them.",
+   "answers": [
+    {
+     "name": "STT-MRAM",
+     "aliases": [
+      "spin-transfer torque MRAM",
+      "STT-RAM",
+      "spin-transfer torque RAM"
+     ]
+    },
+    {
+     "name": "SOT-MRAM",
+     "aliases": [
+      "spin-orbit torque MRAM"
+     ]
+    },
+    {
+     "name": "Racetrack memory",
+     "aliases": [
+      "domain-wall memory",
+      "DWM"
+     ]
+    },
+    {
+     "name": "Nano-RAM",
+     "aliases": [
+      "NRAM",
+      "carbon nanotube RAM"
+     ]
+    },
+    {
+     "name": "Conductive-bridging RAM",
+     "aliases": [
+      "CBRAM",
+      "programmable metallization cell",
+      "PMC"
+     ]
+    },
+    {
+     "name": "Millipede memory",
+     "aliases": [
+      "IBM Millipede",
+      "Millipede"
+     ]
+    },
+    {
+     "name": "FeFET memory",
+     "aliases": [
+      "FeFET",
+      "ferroelectric FET memory"
+     ]
+    },
+    {
+     "name": "Ferroelectric tunnel junction",
+     "aliases": [
+      "FTJ",
+      "FTJ memory"
+     ]
+    },
+    {
+     "name": "ECRAM",
+     "aliases": [
+      "electrochemical RAM",
+      "electrochemical random-access memory"
+     ]
+    },
+    {
+     "name": "UltraRAM",
+     "aliases": [
+      "ULTRARAM"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Non-volatile memory",
+     "path": "",
+     "why": "groups the non-volatile technologies"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Non-volatile random-access memory",
+     "path": "",
+     "why": "narrower set of NVRAM cell types"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Non-volatile_random-access_memory",
+     "path": "",
+     "why": "surveys the newer approaches"
+    }
+   ]
+  },
+  {
+   "kind": "Pre-DDR asynchronous, video and graphics DRAM types",
+   "why": "These 1980s-1990s types were handled by the BIOS or board, so mtd and the driver docs rarely name them.",
+   "answers": [
+    {
+     "name": "FPM DRAM",
+     "aliases": [
+      "fast page mode DRAM",
+      "fast page mode RAM",
+      "FPM RAM",
+      "page mode DRAM"
+     ]
+    },
+    {
+     "name": "EDO DRAM",
+     "aliases": [
+      "EDO RAM",
+      "extended data out DRAM",
+      "hyper page mode DRAM"
+     ]
+    },
+    {
+     "name": "BEDO DRAM",
+     "aliases": [
+      "burst EDO DRAM",
+      "burst EDO",
+      "BEDO"
+     ]
+    },
+    {
+     "name": "WRAM",
+     "aliases": [
+      "Window RAM",
+      "Window DRAM"
+     ]
+    },
+    {
+     "name": "SGRAM",
+     "aliases": [
+      "synchronous graphics RAM"
+     ]
+    },
+    {
+     "name": "MDRAM",
+     "aliases": [
+      "multibank DRAM",
+      "Multibank Dynamic RAM"
+     ]
+    },
+    {
+     "name": "3D RAM",
+     "aliases": [
+      "3DRAM"
+     ]
+    },
+    {
+     "name": "Cached DRAM",
+     "aliases": [
+      "CDRAM"
+     ]
+    },
+    {
+     "name": "Enhanced DRAM",
+     "aliases": [
+      "EDRAM",
+      "enhanced dynamic RAM"
+     ]
+    },
+    {
+     "name": "SLDRAM",
+     "aliases": [
+      "SyncLink DRAM",
+      "synchronous-link DRAM"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Dynamic_random-access_memory",
+     "path": "",
+     "why": "has sections on the asynchronous and graphics variants"
+    },
+    {
+     "kind": "github",
+     "ref": "mirror/dmidecode",
+     "path": "dmidecode.c",
+     "why": "SMBIOS memory type and type detail tables"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "1990s dictionary with DRAM type entries"
+    }
+   ]
+  },
+  {
+   "kind": "ROM, floating-gate and flash cell technologies",
+   "why": "The mtd sources name chips, buses and drivers, not the physics or fabrication of the cell underneath.",
+   "answers": [
+    {
+     "name": "Mask ROM",
+     "aliases": [
+      "MROM",
+      "mask-programmed ROM"
+     ]
+    },
+    {
+     "name": "Core rope memory",
+     "aliases": [
+      "core rope",
+      "rope memory"
+     ]
+    },
+    {
+     "name": "Diode matrix ROM",
+     "aliases": [
+      "diode matrix"
+     ]
+    },
+    {
+     "name": "Transformer read-only storage",
+     "aliases": [
+      "TROS",
+      "transformer ROM"
+     ]
+    },
+    {
+     "name": "Capacitor read-only storage",
+     "aliases": [
+      "CROS",
+      "CCROS",
+      "card capacitor read-only storage"
+     ]
+    },
+    {
+     "name": "Antifuse memory",
+     "aliases": [
+      "antifuse",
+      "antifuse PROM"
+     ]
+    },
+    {
+     "name": "FAMOS",
+     "aliases": [
+      "floating-gate avalanche-injection MOS"
+     ]
+    },
+    {
+     "name": "SONOS",
+     "aliases": [
+      "silicon-oxide-nitride-oxide-silicon"
+     ]
+    },
+    {
+     "name": "MNOS memory",
+     "aliases": [
+      "MNOS",
+      "metal-nitride-oxide-silicon"
+     ]
+    },
+    {
+     "name": "V-NAND",
+     "aliases": [
+      "3D NAND",
+      "vertical NAND"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Read-only_memory",
+     "path": "",
+     "why": "covers solid-state and historical ROM types"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Flash_memory",
+     "path": "",
+     "why": "covers floating-gate, charge trap and vertical cells"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Non-volatile memory",
+     "path": "",
+     "why": "includes ROM and flash cell articles"
+    }
+   ]
+  },
+  {
+   "kind": "Named DRAM generations and specialty high-bandwidth or low-latency DRAM",
+   "why": "Memory controllers live outside drivers/mtd, and networking, console and brand-new JEDEC parts seldom surface in OS documentation.",
+   "answers": [
+    {
+     "name": "LPDDR5X",
+     "aliases": [
+      "LPDDR5X SDRAM"
+     ]
+    },
+    {
+     "name": "GDDR6X",
+     "aliases": [
+      "GDDR6X SDRAM"
+     ]
+    },
+    {
+     "name": "GDDR7",
+     "aliases": [
+      "GDDR7 SDRAM"
+     ]
+    },
+    {
+     "name": "HBM3",
+     "aliases": [
+      "High Bandwidth Memory 3"
+     ]
+    },
+    {
+     "name": "HBM4",
+     "aliases": [
+      "High Bandwidth Memory 4"
+     ]
+    },
+    {
+     "name": "Hybrid Memory Cube",
+     "aliases": [
+      "HMC"
+     ]
+    },
+    {
+     "name": "RLDRAM",
+     "aliases": [
+      "reduced-latency DRAM",
+      "Reduced Latency DRAM"
+     ]
+    },
+    {
+     "name": "FCRAM",
+     "aliases": [
+      "Fast Cycle RAM",
+      "fast cycle DRAM"
+     ]
+    },
+    {
+     "name": "XDR DRAM",
+     "aliases": [
+      "XDR",
+      "extreme data rate DRAM"
+     ]
+    },
+    {
+     "name": "Wide I/O",
+     "aliases": [
+      "Wide I/O DRAM",
+      "Wide IO"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Types of RAM",
+     "path": "",
+     "why": "one article per RAM type or generation"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src/include/linux/edac.h",
+     "path": "",
+     "why": "mem_type enum lists DRAM generations"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Template:DRAM",
+     "path": "",
+     "why": "navbox of DRAM standards"
+    }
+   ]
+  },
+  {
+   "kind": "SRAM variants and capacitorless or embedded RAM cells",
+   "why": "Software sees these only as RAM or cache, so the cell design and vendor SRAM family names stay in datasheets and papers.",
+   "answers": [
+    {
+     "name": "1T-SRAM",
+     "aliases": [
+      "one-transistor SRAM",
+      "MoSys 1T-SRAM"
+     ]
+    },
+    {
+     "name": "PSRAM",
+     "aliases": [
+      "pseudostatic RAM",
+      "pseudo-static RAM",
+      "pseudo SRAM"
+     ]
+    },
+    {
+     "name": "Z-RAM",
+     "aliases": [
+      "ZRAM",
+      "zero-capacitor RAM"
+     ]
+    },
+    {
+     "name": "T-RAM",
+     "aliases": [
+      "thyristor RAM",
+      "TRAM"
+     ]
+    },
+    {
+     "name": "TTRAM",
+     "aliases": [
+      "twin transistor RAM"
+     ]
+    },
+    {
+     "name": "A-RAM",
+     "aliases": [
+      "advanced random-access memory"
+     ]
+    },
+    {
+     "name": "QDR SRAM",
+     "aliases": [
+      "quad data rate SRAM",
+      "QDR"
+     ]
+    },
+    {
+     "name": "ZBT SRAM",
+     "aliases": [
+      "zero bus turnaround SRAM",
+      "NoBL SRAM"
+     ]
+    },
+    {
+     "name": "Pipelined burst SRAM",
+     "aliases": [
+      "pipeline burst cache",
+      "PB SRAM"
+     ]
+    },
+    {
+     "name": "nvSRAM",
+     "aliases": [
+      "non-volatile SRAM"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Types of RAM",
+     "path": "",
+     "why": "includes the minor cell types"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Static_random-access_memory",
+     "path": "",
+     "why": "classifies SRAM by function and feature"
+    }
+   ]
+  },
+  {
+   "kind": "Memory module and package standards",
+   "why": "Module form factors are mechanical standards that drivers do not need to name, and the newest postdate most of the docs.",
+   "answers": [
+    {
+     "name": "SIMM",
+     "aliases": [
+      "single in-line memory module"
+     ]
+    },
+    {
+     "name": "SIPP",
+     "aliases": [
+      "SIPP memory",
+      "single in-line pin package"
+     ]
+    },
+    {
+     "name": "RIMM",
+     "aliases": [
+      "Rambus in-line memory module"
+     ]
+    },
+    {
+     "name": "SO-DIMM",
+     "aliases": [
+      "SODIMM",
+      "small outline DIMM"
+     ]
+    },
+    {
+     "name": "MicroDIMM",
+     "aliases": [
+      "Micro-DIMM"
+     ]
+    },
+    {
+     "name": "FB-DIMM",
+     "aliases": [
+      "FBDIMM",
+      "fully buffered DIMM"
+     ]
+    },
+    {
+     "name": "LRDIMM",
+     "aliases": [
+      "load-reduced DIMM"
+     ]
+    },
+    {
+     "name": "CAMM2",
+     "aliases": [
+      "CAMM",
+      "Compression Attached Memory Module",
+      "LPCAMM2"
+     ]
+    },
+    {
+     "name": "MRDIMM",
+     "aliases": [
+      "multiplexed rank DIMM",
+      "MCRDIMM"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mirror/dmidecode",
+     "path": "dmidecode.c",
+     "why": "SMBIOS memory device form factor table"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Memory_module",
+     "path": "",
+     "why": "lists the module types"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/DIMM",
+     "path": "",
+     "why": "lists DIMM variants"
+    }
+   ]
+  }
+ ]
+}

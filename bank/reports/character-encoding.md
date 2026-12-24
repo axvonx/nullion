@@ -687,3 +687,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/character-encoding.md: 135.
 - Left for you in the Inbox: 103 (86 unsure, 0 proposed aliases, 17 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 00:50 UTC (Sonnet; its 23 unsure to Opus, which answered 23; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (36): Japanese EBCDIC, CEA-608 character set, DEC SIXBIT, EACC, ITA3, MacExpertEncoding, PDFDocEncoding, SKATS, SQUOZE, Six-bit Transcode, T2A, TS1, US TTY, UTF-18, UTF-5, UTF-6, UTF-9, WTF-8, Zawgyi, BSCII, Barents Cyrillic, CER-GS, CSX Indic, CSX+ Indic, ECMA-1, Greek (ISO 8859-7), IBM Transcode, INIS 7-bit, MOD40, DEC Multinational Character Set, SEASCII, Six-bit BCD, Stanford/ITS, Teletypesetter code, Teletext, Videotex.
+- Folded into an existing answer as an alias (7): Apple II -> Apple II character set, DEC RADIX 50 / MOD40 -> DEC RADIX 50, GEM -> GEM character set, NeXT -> NeXTSTEP, Roman -> Mac OS Roman, Sámi -> Mac OS Sami, Teletex -> T.61.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/character-encoding.md: 26.
+- Left for you in the Inbox: 103 (85 unsure, 0 proposed aliases, 18 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

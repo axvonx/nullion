@@ -1,0 +1,18 @@
+{
+ "since": "dfcdb507",
+ "new": 68,
+ "flags": [
+  {
+   "name": "Machine outlining",
+   "v": "same",
+   "why": "Same transformation as machine code outlining, shorter alternate name",
+   "of": "machine code outlining"
+  },
+  {
+   "name": "Bufferization",
+   "v": "out",
+   "why": "MLIR lowering from tensors to buffers, not a code-improving optimization"
+  }
+ ],
+ "applied": true
+}

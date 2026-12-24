@@ -158,3 +158,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/memory-technology.md: 11.
 - Left for you in the Inbox: 10 (10 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 02:12 UTC (Sonnet; its 9 unsure to Opus, which answered 9; precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.))
+
+- Accepted into their suggested tiers as (auto), no source names them (34): Spin-transfer torque RAM, 3D NAND, 3D-RAM, A-RAM, BEDO DRAM, Cached DRAM, FPM DRAM, Ferroelectric tunnel junction, GDDR6X, HBM4, LPDDR5X, LRDIMM, MDRAM, MRDIMM, Magnetostrictive delay line, PSRAM, RIMM, SLDRAM, SO-DIMM, SOT-MRAM, TTRAM, WRAM, Wide I/O, ZBT SRAM, Penta-level cell (PLC), Quad-level cell (QLC), Single-level cell (SLC), Triple-level cell (TLC), CAMM2, GDDR2, HBM-PIM, HBM2E, HBM3E, Multi-port Cache DRAM.
+- Folded into an existing answer as an alias (14): DDR-200 -> DDR, DDR-266 -> DDR, DDR-333 -> DDR, DDR-400 -> DDR, 184-pin DIMM -> DIMM, 240-pin DIMM -> DIMM, 288-pin DIMM -> DIMM, GDDR5X -> GDDR, Nano-RAM -> NRAM, Rambus DRAM (RDRAM) -> RDRAM, 30-pin SIMM -> SIMM, UDIMM -> DIMM, Programmable fuse ROM -> PROM, unbuffered DIMM -> DIMM.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/memory-technology.md: 22.
+- Left for you in the Inbox: 24 (22 unsure, 0 proposed aliases, 2 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

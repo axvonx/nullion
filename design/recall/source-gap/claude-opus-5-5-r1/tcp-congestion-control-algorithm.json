@@ -1,0 +1,347 @@
+{
+ "cid": "tcp-congestion-control-algorithm",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Research-paper high-speed variants never merged into Linux",
+   "why": "The sources list only kernel modules and Wikipedia-linked articles, so 2000s long-fat-network proposals that exist only in papers and ns-2 patches drop out.",
+   "answers": [
+    {
+     "name": "TCP Africa",
+     "aliases": [
+      "Africa"
+     ]
+    },
+    {
+     "name": "TCP Libra",
+     "aliases": [
+      "Libra"
+     ]
+    },
+    {
+     "name": "TCP Fusion",
+     "aliases": [
+      "Fusion"
+     ]
+    },
+    {
+     "name": "Layered TCP",
+     "aliases": [
+      "LTCP"
+     ]
+    },
+    {
+     "name": "TCP-Adaptive Reno",
+     "aliases": [
+      "TCP-AReno",
+      "AReno"
+     ]
+    },
+    {
+     "name": "HSTCP-LP",
+     "aliases": [
+      "HighSpeed TCP Low Priority"
+     ]
+    },
+    {
+     "name": "TCP-FIT",
+     "aliases": [
+      "FIT"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/TCP_congestion_control.json",
+     "path": "",
+     "why": "article prose names unlinked variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/TCP_congestion_control",
+     "path": "",
+     "why": "full article text, not only links"
+    }
+   ]
+  },
+  {
+   "kind": "Wireless, satellite and lossy-link research variants",
+   "why": "These were built in simulators for wireless or satellite links and rarely got a kernel module or a Wikipedia article.",
+   "answers": [
+    {
+     "name": "TCP Jersey",
+     "aliases": [
+      "Jersey"
+     ]
+    },
+    {
+     "name": "TCP New Jersey",
+     "aliases": [
+      "New Jersey"
+     ]
+    },
+    {
+     "name": "TCP Peach",
+     "aliases": [
+      "Peach"
+     ]
+    },
+    {
+     "name": "TCP Peach+",
+     "aliases": [
+      "Peach+"
+     ]
+    },
+    {
+     "name": "TCP Santa Cruz",
+     "aliases": [
+      "Santa Cruz"
+     ]
+    },
+    {
+     "name": "Freeze-TCP",
+     "aliases": [
+      "Freeze TCP"
+     ]
+    },
+    {
+     "name": "TCP-Real",
+     "aliases": [
+      "TCP Real"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/TCP_congestion_control.json",
+     "path": "",
+     "why": "prose mentions of research variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/TCP_congestion_control",
+     "path": "",
+     "why": "full article text"
+    }
+   ]
+  },
+  {
+   "kind": "RFC-defined window rules that are not modules",
+   "why": "Linux and FreeBSD expose only pluggable modules, so cwnd rules specified in RFCs and built into every stack never appear as names.",
+   "answers": [
+    {
+     "name": "Limited Slow-Start",
+     "aliases": [
+      "RFC 3742"
+     ]
+    },
+    {
+     "name": "Appropriate Byte Counting",
+     "aliases": [
+      "ABC",
+      "RFC 3465"
+     ]
+    },
+    {
+     "name": "Congestion Window Validation",
+     "aliases": [
+      "CWV",
+      "RFC 2861"
+     ]
+    },
+    {
+     "name": "New-CWV",
+     "aliases": [
+      "RFC 7661"
+     ]
+    },
+    {
+     "name": "Quick-Start",
+     "aliases": [
+      "RFC 4782"
+     ]
+    },
+    {
+     "name": "HyStart++",
+     "aliases": [
+      "RFC 9406"
+     ]
+    },
+    {
+     "name": "LEDBAT",
+     "aliases": [
+      "Low Extra Delay Background Transport",
+      "RFC 6817"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/rfc-index.xml",
+     "path": "",
+     "why": "titles of every RFC, including the cwnd algorithms"
+    }
+   ]
+  },
+  {
+   "kind": "Multipath TCP coupled algorithms",
+   "why": "These live in the out-of-tree MPTCP kernel fork and in RFC 6356, not in mainline net/ipv4 or FreeBSD cc.",
+   "answers": [
+    {
+     "name": "LIA",
+     "aliases": [
+      "Linked Increases Algorithm",
+      "Coupled",
+      "mptcp_coupled"
+     ]
+    },
+    {
+     "name": "OLIA",
+     "aliases": [
+      "Opportunistic Linked Increases Algorithm",
+      "mptcp_olia"
+     ]
+    },
+    {
+     "name": "BALIA",
+     "aliases": [
+      "Balanced Linked Adaptation",
+      "mptcp_balia"
+     ]
+    },
+    {
+     "name": "wVegas",
+     "aliases": [
+      "Weighted Vegas",
+      "mptcp_wvegas"
+     ]
+    },
+    {
+     "name": "EWTCP",
+     "aliases": [
+      "Equally Weighted TCP"
+     ]
+    },
+    {
+     "name": "ecMTCP",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "multipath-tcp/mptcp",
+     "path": "net/mptcp",
+     "why": "mptcp_coupled/olia/balia/wvegas modules"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/rfc-index.xml",
+     "path": "",
+     "why": "RFC 6356 coupled congestion control"
+    }
+   ]
+  },
+  {
+   "kind": "Recent out-of-tree and draft algorithms (post-2016)",
+   "why": "These ship in vendor or IETF-team kernel forks or appeared after the Wikipedia list was written, so mainline sources lag behind them.",
+   "answers": [
+    {
+     "name": "BBRv3",
+     "aliases": [
+      "BBR v3",
+      "BBR3"
+     ]
+    },
+    {
+     "name": "TCP Prague",
+     "aliases": [
+      "Prague",
+      "tcp_prague"
+     ]
+    },
+    {
+     "name": "TCP LoLa",
+     "aliases": [
+      "LoLa"
+     ]
+    },
+    {
+     "name": "C2TCP",
+     "aliases": [
+      "Cellular Controlled Delay TCP"
+     ]
+    },
+    {
+     "name": "SEARCH",
+     "aliases": [
+      "SEARCH slow start"
+     ]
+    },
+    {
+     "name": "Nimbus",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "google/bbr",
+     "path": "net/ipv4",
+     "why": "BBRv3 tcp_bbr.c (v3 branch)"
+    },
+    {
+     "kind": "github",
+     "ref": "L4STeam/linux",
+     "path": "net/ipv4",
+     "why": "tcp_prague.c"
+    }
+   ]
+  },
+  {
+   "kind": "Learning-based congestion controllers",
+   "why": "Machine-learned controllers exist only in papers and research repos, outside both kernels and Wikipedia's list.",
+   "answers": [
+    {
+     "name": "RemyCC",
+     "aliases": [
+      "Remy",
+      "TCP ex Machina"
+     ]
+    },
+    {
+     "name": "Orca",
+     "aliases": []
+    },
+    {
+     "name": "DeepCC",
+     "aliases": []
+    },
+    {
+     "name": "Sage",
+     "aliases": []
+    },
+    {
+     "name": "MOCC",
+     "aliases": []
+    },
+    {
+     "name": "QTCP",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "StanfordSNR/pantheon",
+     "path": "src/wrappers",
+     "why": "wrappers name the research schemes, including RemyCC (taova)"
+    }
+   ]
+  }
+ ]
+}

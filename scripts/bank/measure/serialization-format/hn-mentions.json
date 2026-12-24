@@ -1,7 +1,23 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "AIXM": [
+   "aixm",
+   1
+  ],
+  "ALTO": [
+   "alto xml",
+   1
+  ],
+  "ANSI X12": [
+   "edi-x12",
+   2
+  ],
+  "ARINC 424": [
+   "arinc 424",
+   1
+  ],
   "ASN.1": [
    "asn.1",
    162
@@ -10,13 +26,29 @@
    "amf3",
    1
   ],
+  "Activity Streams": [
+   "activitystreams",
+   12
+  ],
   "Apache Arrow": [
    "apache arrow",
    119
   ],
+  "Apache Fory": [
+   "apache fory",
+   11
+  ],
+  "Apache ORC": [
+   "apache orc",
+   1
+  ],
   "Avro": [
    "avro",
    108
+  ],
+  "BAML": [
+   "binary application markup language",
+   1
   ],
   "BER": [
    "asn.1 ber",
@@ -26,13 +58,49 @@
    "bson",
    51
   ],
+  "BUFR": [
+   "bufr",
+   2
+  ],
+  "BeerXML": [
+   "beerxml",
+   1
+  ],
   "Bencode": [
    "bencode",
    18
   ],
+  "Binary HTTP": [
+   "binary http",
+   5
+  ],
+  "Binary XML": [
+   "binary xml",
+   9
+  ],
+  "Binary property list": [
+   "binary plist",
+   8
+  ],
+  "Bincode": [
+   "bincode",
+   9
+  ],
+  "Borsh": [
+   "borsh",
+   4
+  ],
   "CBOR": [
    "cbor",
    150
+  ],
+  "CBOR Sequences": [
+   "cbor sequences",
+   1
+  ],
+  "COMTRADE": [
+   "comtrade",
+   15
   ],
   "CSV": [
    "comma-separated values",
@@ -42,13 +110,61 @@
    "capn proto",
    80
   ],
+  "CityGML": [
+   "citygml",
+   1
+  ],
+  "Colfer": [
+   "colfer",
+   4
+  ],
+  "Common Data Format (CDF)": [
+   "common data format",
+   2
+  ],
+  "Compound File Binary Format": [
+   "compound file binary format",
+   1
+  ],
   "D-Bus": [
    "dbus",
    253
   ],
+  "DAG-CBOR": [
+   "dag-cbor",
+   5
+  ],
   "DER": [
    "asn.1 der",
    9
+  ],
+  "DGML": [
+   "dgml",
+   1
+  ],
+  "DOCX": [
+   "docx",
+   746
+  ],
+  "DOT": [
+   "graphviz dot",
+   30
+  ],
+  "DSML": [
+   "dsml",
+   6
+  ],
+  "Darwin Core Archive": [
+   "darwin core archive",
+   1
+  ],
+  "EDI": [
+   "electronic data interchange",
+   8
+  ],
+  "EDIF": [
+   "edif",
+   3
   ],
   "EDIFACT": [
    "edifact",
@@ -58,29 +174,113 @@
    "extensible data notation",
    5
   ],
+  "EULUMDAT": [
+   "eulumdat",
+   1
+  ],
+  "EXI": [
+   "efficient xml interchange",
+   2
+  ],
   "Efficient XML Interchange": [
    "efficient xml interchange",
    2
   ],
+  "Erlang External Term Format": [
+   "external term format",
+   1
+  ],
+  "Extensible Binary Meta Language": [
+   "ebml",
+   5
+  ],
+  "Extensible Configuration Checklist Description Format": [
+   "xccdf",
+   3
+  ],
+  "FASTA": [
+   "fasta format",
+   2
+  ],
+  "FASTQ": [
+   "fastq",
+   21
+  ],
+  "FHIR": [
+   "fhir",
+   94
+  ],
   "Fast Infoset": [
    "fastinfoset",
+   1
+  ],
+  "Feather": [
+   "feather format",
    1
   ],
   "FlatBuffers": [
    "flatbuffers",
    94
   ],
+  "FlatGeobuf": [
+   "flatgeobuf",
+   5
+  ],
+  "FlexBuffers": [
+   "flexbuffers",
+   1
+  ],
+  "FpML": [
+   "fpml",
+   1
+  ],
+  "GDSII": [
+   "gdsii",
+   10
+  ],
+  "GEDCOM": [
+   "gedcom",
+   15
+  ],
+  "GGUF": [
+   "gguf",
+   882
+  ],
   "GSER": [
    "gser",
    2
+  ],
+  "GTFS": [
+   "gtfs",
+   51
+  ],
+  "GTFS Realtime": [
+   "gtfs-rt",
+   14
   ],
   "GeoJSON": [
    "geojson",
    146
   ],
+  "Geobuf": [
+   "geobuf",
+   1
+  ],
   "Gob": [
    "encoding/gob",
    3
+  ],
+  "GraphML": [
+   "graphml",
+   2
+  ],
+  "Green Building XML": [
+   "gbxml",
+   1
+  ],
+  "HAR": [
+   "http archive",
+   250
   ],
   "HDF5": [
    "hdf5",
@@ -89,6 +289,10 @@
   "HOCON": [
    "hocon",
    11
+  ],
+  "Hierarchical Data Format": [
+   "hdf5",
+   28
   ],
   "Hjson": [
    "hjson",
@@ -102,6 +306,30 @@
    "ini file",
    64
   ],
+  "IPTC Information Interchange Model": [
+   "iptc information interchange model",
+   1
+  ],
+  "ISO 8583": [
+   "iso 8583",
+   14
+  ],
+  "IXML": [
+   "invisible xml",
+   4
+  ],
+  "Incident Object Description Exchange Format": [
+   "iodef",
+   2
+  ],
+  "Intel HEX": [
+   "intel hex",
+   2
+  ],
+  "Interchange File Format (IFF)": [
+   "interchange file format",
+   5
+  ],
   "Ion": [
    "amazon ion",
    8
@@ -110,9 +338,21 @@
    "json",
    11022
   ],
+  "JSON Feed": [
+   "json feed",
+   32
+  ],
   "JSON Lines": [
    "jsonl",
    456
+  ],
+  "JSON Patch": [
+   "json-patch",
+   17
+  ],
+  "JSON Web Token": [
+   "json web token",
+   11
   ],
   "JSON-LD": [
    "json-ld",
@@ -122,9 +362,21 @@
    "json5",
    130
   ],
+  "JSON:API": [
+   "json:api",
+   232
+  ],
   "JSONC": [
    "jsonc",
    67
+  ],
+  "JUMBF": [
+   "jumbf",
+   4
+  ],
+  "JWK Set": [
+   "jwks",
+   39
   ],
   "Java properties": [
    "java properties",
@@ -138,9 +390,61 @@
    "jsonml",
    1
   ],
+  "KDL": [
+   "kdl document language",
+   2
+  ],
+  "LDAP Data Interchange Format (LDIF)": [
+   "ldif",
+   3
+  ],
+  "LandXML": [
+   "landxml",
+   1
+  ],
+  "MARC": [
+   "marc21",
+   1
+  ],
+  "MDF4": [
+   "mdf4",
+   1
+  ],
+  "MFER": [
+   "mfer",
+   27
+  ],
+  "Mapbox Vector Tile": [
+   "mapbox vector tile",
+   4
+  ],
+  "MaxMind DB": [
+   "maxmind db",
+   3
+  ],
   "MessagePack": [
    "messagepack",
    97
+  ],
+  "Metalink": [
+   "metalink",
+   1
+  ],
+  "MusicXML": [
+   "musicxml",
+   28
+  ],
+  "N-Triples": [
+   "n-triples",
+   3
+  ],
+  "N3": [
+   "n3 rdf",
+   1
+  ],
+  "NestedText": [
+   "nestedtext",
+   4
   ],
   "NetCDF": [
    "netcdf",
@@ -150,13 +454,45 @@
    "netstrings",
    6
   ],
+  "Newick": [
+   "newick format",
+   1
+  ],
+  "Notation3": [
+   "notation3",
+   2
+  ],
+  "ODB++": [
+   "odb++",
+   4
+  ],
+  "ONNX": [
+   "onnx",
+   507
+  ],
+  "OPML": [
+   "opml",
+   105
+  ],
+  "Office Open XML": [
+   "ooxml",
+   140
+  ],
   "PER": [
    "asn.1 per",
    2
   ],
+  "PGN": [
+   "portable game notation",
+   1
+  ],
   "PHP serialize": [
    "php serialize",
    3
+  ],
+  "PMML": [
+   "pmml",
+   1
   ],
   "Parquet": [
    "apache parquet",
@@ -170,53 +506,217 @@
    "protobuf",
    841
   ],
+  "RDF/XML": [
+   "rdf/xml",
+   5
+  ],
+  "RINEX": [
+   "rinex",
+   5
+  ],
+  "RON": [
+   "rusty object notation",
+   2
+  ],
   "Recutils": [
    "recutils",
    25
+  ],
+  "Requirements Interchange Format": [
+   "reqif",
+   2
+  ],
+  "SAF-T": [
+   "saf-t",
+   2
+  ],
+  "SCALE": [
+   "scale codec",
+   1
+  ],
+  "SDLang": [
+   "sdlang",
+   1
+  ],
+  "SEG-Y": [
+   "seg-y",
+   1
   ],
   "SGML": [
    "sgml",
    128
   ],
+  "STEP Part 21": [
+   "iso 10303-21",
+   1
+  ],
+  "SWIFT MT": [
+   "swift mt messages",
+   1
+  ],
+  "Safetensors": [
+   "safetensors",
+   115
+  ],
+  "Short Payment Descriptor": [
+   "spayd",
+   3
+  ],
   "Simple Binary Encoding": [
    "simple binary encoding",
    4
+  ],
+  "TNEF": [
+   "tnef",
+   3
   ],
   "TOML": [
    "toml",
    1086
   ],
+  "TOON": [
+   "token-oriented object notation",
+   11
+  ],
+  "TRADACOMS": [
+   "tradacoms",
+   1
+  ],
   "TSV": [
    "tab-separated values",
    5
+  ],
+  "TTML": [
+   "ttml",
+   9
+  ],
+  "TopoJSON": [
+   "topojson",
+   17
+  ],
+  "Transit": [
+   "transit-format",
+   2
+  ],
+  "Trivial Graph Format": [
+   "trivial graph format",
+   1
+  ],
+  "Two-Line Element Set": [
+   "two-line element",
+   1
   ],
   "UBJSON": [
    "ubjson",
    2
   ],
+  "UN/EDIFACT": [
+   "edifact",
+   21
+  ],
+  "URDF": [
+   "urdf",
+   12
+  ],
+  "URL-encoded form data": [
+   "x-www-form-urlencoded",
+   13
+  ],
+  "USD": [
+   "openusd",
+   10
+  ],
+  "WBXML": [
+   "wap binary xml",
+   1
+  ],
   "WDDX": [
    "wddx",
    1
+  ],
+  "Well-known binary": [
+   "well-known binary",
+   2
+  ],
+  "Well-known text (WKT)": [
+   "well-known text",
+   5
   ],
   "XER": [
    "xml encoding rules",
    1
   ],
+  "XLSB": [
+   "xlsb",
+   4
+  ],
+  "XLSX": [
+   "xlsx",
+   393
+  ],
   "XML": [
    "extensible markup language",
    12
+  ],
+  "XML Telemetric and Command Exchange (XTCE)": [
+   "xtce",
+   3
+  ],
+  "XML-RPC": [
+   "xml-rpc",
+   31
+  ],
+  "XMLTV": [
+   "xmltv",
+   4
   ],
   "YAML": [
    "yaml",
    3398
   ],
+  "Zarr": [
+   "zarr",
+   20
+  ],
+  "application/x-www-form-urlencoded": [
+   "x-www-form-urlencoded",
+   13
+  ],
   "delimiter-separated values": [
    "delimiter-separated values",
    1
   ],
+  "hOCR": [
+   "hocr",
+   4
+  ],
+  "iCalendar": [
+   "icalendar",
+   37
+  ],
+  "jCard": [
+   "jcard",
+   1
+  ],
+  "multipart/form-data": [
+   "multipart/form-data",
+   24
+  ],
+  "pcap": [
+   "pcap",
+   135
+  ],
   "plist": [
    "plist",
    146
+  ],
+  "tnetstrings": [
+   "tnetstrings",
+   5
+  ],
+  "vCard": [
+   "vcard",
+   42
   ]
  },
  "since": "2024-12-01"

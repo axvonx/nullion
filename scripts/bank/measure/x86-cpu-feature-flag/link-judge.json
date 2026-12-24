@@ -33,5 +33,20 @@
   "title": "Page_(computer_memory)",
   "verdict": "parent",
   "about": "memory pages in general; 1 GB pages are a size variant"
+ },
+ "CX8": {
+  "title": "X86-64",
+  "verdict": "parent",
+  "about": "64-bit x86 architecture extension (AMD64)"
+ },
+ "APX": {
+  "title": "X86",
+  "verdict": "parent",
+  "about": "x86 instruction set architecture family"
+ },
+ "AMD Secure Memory Encryption": {
+  "title": "Zen_(first_generation)",
+  "verdict": "parent",
+  "about": "AMD Zen first-generation CPU microarchitecture"
  }
 }

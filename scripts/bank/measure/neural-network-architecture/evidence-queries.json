@@ -958,5 +958,2075 @@
    "bi-rnn",
    null
   ]
+ ],
+ "XLNet": [
+  [
+   "xlnet",
+   null
+  ]
+ ],
+ "Mask R-CNN": [
+  [
+   "mask r-cnn",
+   null
+  ],
+  [
+   "mask rcnn",
+   null
+  ]
+ ],
+ "CrossViT": [
+  [
+   "crossvit",
+   null
+  ]
+ ],
+ "MAE": [
+  [
+   "masked autoencoder",
+   null
+  ],
+  [
+   "masked autoencoders",
+   null
+  ],
+  [
+   "mae",
+   "masked"
+  ]
+ ],
+ "SSD": [
+  [
+   "single shot multibox detector",
+   null
+  ],
+  [
+   "ssd",
+   "detection"
+  ],
+  [
+   "single shot detector",
+   null
+  ]
+ ],
+ "EfficientFormer": [
+  [
+   "efficientformer",
+   null
+  ]
+ ],
+ "InfoGAN": [
+  [
+   "infogan",
+   null
+  ]
+ ],
+ "Integral neural operator": [
+  [
+   "integral neural operator",
+   null
+  ],
+  [
+   "integral neural operators",
+   null
+  ]
+ ],
+ "BEiT": [
+  [
+   "beit",
+   null
+  ]
+ ],
+ "Dehaene–Changeux model": [
+  [
+   "dehaene-changeux model",
+   null
+  ],
+  [
+   "global neuronal workspace",
+   null
+  ],
+  [
+   "global workspace",
+   "neuronal"
+  ]
+ ],
+ "Growing self-organizing map": [
+  [
+   "growing self-organizing map",
+   null
+  ],
+  [
+   "gsom",
+   "map"
+  ]
+ ],
+ "State space model": [
+  [
+   "state space model",
+   "sequence"
+  ],
+  [
+   "state space models",
+   "mamba"
+  ],
+  [
+   "ssm",
+   "mamba"
+  ]
+ ],
+ "Tacotron": [
+  [
+   "tacotron",
+   null
+  ],
+  [
+   "tacotron 2",
+   null
+  ]
+ ],
+ "Sparse Distributed Memory": [
+  [
+   "sparse distributed memory",
+   null
+  ],
+  [
+   "sdm",
+   "kanerva"
+  ]
+ ],
+ "EdgeNeXt": [
+  [
+   "edgenext",
+   null
+  ]
+ ],
+ "SENet": [
+  [
+   "senet",
+   "squeeze"
+  ],
+  [
+   "squeeze-and-excitation",
+   null
+  ]
+ ],
+ "Flow-based generative model": [
+  [
+   "normalizing flow",
+   null
+  ],
+  [
+   "flow-based generative model",
+   null
+  ],
+  [
+   "normalizing flows",
+   null
+  ]
+ ],
+ "CSPNet": [
+  [
+   "cspnet",
+   null
+  ],
+  [
+   "cross stage partial network",
+   null
+  ]
+ ],
+ "BigGAN": [
+  [
+   "biggan",
+   null
+  ]
+ ],
+ "Masked autoregressive flow": [
+  [
+   "masked autoregressive flow",
+   null
+  ],
+  [
+   "maf",
+   "flow"
+  ]
+ ],
+ "MLP-Mixer": [
+  [
+   "mlp-mixer",
+   null
+  ],
+  [
+   "mlp mixer",
+   null
+  ]
+ ],
+ "BiSeNetV2": [
+  [
+   "bisenetv2",
+   null
+  ],
+  [
+   "bisenet v2",
+   null
+  ]
+ ],
+ "BART": [
+  [
+   "bart",
+   "bert"
+  ],
+  [
+   "bidirectional and auto-regressive transformers",
+   null
+  ]
+ ],
+ "Linformer": [
+  [
+   "linformer",
+   null
+  ]
+ ],
+ "Quantum neural network": [
+  [
+   "quantum neural network",
+   null
+  ],
+  [
+   "qnn",
+   "quantum"
+  ]
+ ],
+ "Pulse-coupled neural network": [
+  [
+   "pulse-coupled neural network",
+   null
+  ],
+  [
+   "pcnn",
+   "pulse"
+  ],
+  [
+   "pulse coupled neural network",
+   null
+  ]
+ ],
+ "Autoformer": [
+  [
+   "autoformer",
+   "forecasting"
+  ]
+ ],
+ "HRNet": [
+  [
+   "hrnet",
+   null
+  ]
+ ],
+ "Conformer": [
+  [
+   "conformer",
+   "speech"
+  ],
+  [
+   "convolution-augmented transformer",
+   null
+  ]
+ ],
+ "Optical neural network": [
+  [
+   "optical neural network",
+   null
+  ],
+  [
+   "photonic neural network",
+   null
+  ]
+ ],
+ "ConViT": [
+  [
+   "convit",
+   null
+  ]
+ ],
+ "LightTS": [
+  [
+   "lightts",
+   null
+  ]
+ ],
+ "Performer": [
+  [
+   "performer",
+   "attention"
+  ],
+  [
+   "performer",
+   "transformer"
+  ]
+ ],
+ "RetNet": [
+  [
+   "retnet",
+   null
+  ],
+  [
+   "retentive network",
+   null
+  ]
+ ],
+ "LightGCN": [
+  [
+   "lightgcn",
+   null
+  ]
+ ],
+ "MetaFormer": [
+  [
+   "metaformer",
+   null
+  ]
+ ],
+ "Glow": [
+  [
+   "glow",
+   "flow"
+  ],
+  [
+   "glow",
+   "normalizing"
+  ]
+ ],
+ "ESRGAN": [
+  [
+   "esrgan",
+   null
+  ]
+ ],
+ "Dual Path Network": [
+  [
+   "dual path network",
+   null
+  ],
+  [
+   "dual path networks",
+   null
+  ]
+ ],
+ "Generative topographic map": [
+  [
+   "generative topographic mapping",
+   null
+  ],
+  [
+   "generative topographic map",
+   null
+  ],
+  [
+   "gtm",
+   "topographic"
+  ]
+ ],
+ "CoaT": [
+  [
+   "coat",
+   "transformer"
+  ]
+ ],
+ "Deep Stacking Network": [
+  [
+   "deep stacking network",
+   null
+  ],
+  [
+   "deep convex network",
+   null
+  ],
+  [
+   "dsn",
+   "deep"
+  ]
+ ],
+ "BigBird": [
+  [
+   "bigbird",
+   null
+  ],
+  [
+   "big bird",
+   "attention"
+  ]
+ ],
+ "MADALINE": [
+  [
+   "madaline",
+   null
+  ]
+ ],
+ "T5": [
+  [
+   "text-to-text transfer transformer",
+   null
+  ],
+  [
+   "flan-t5",
+   null
+  ]
+ ],
+ "Diffusion model": [
+  [
+   "diffusion model",
+   "generative"
+  ],
+  [
+   "diffusion models",
+   "image"
+  ]
+ ],
+ "DCGAN": [
+  [
+   "dcgan",
+   null
+  ],
+  [
+   "deep convolutional generative adversarial network",
+   null
+  ]
+ ],
+ "Time-aware LSTM": [
+  [
+   "time-aware lstm",
+   null
+  ],
+  [
+   "t-lstm",
+   "time"
+  ]
+ ],
+ "DaViT": [
+  [
+   "davit",
+   "neural"
+  ]
+ ],
+ "NFNet": [
+  [
+   "nfnet",
+   null
+  ],
+  [
+   "nfnets",
+   null
+  ],
+  [
+   "normalizer-free network",
+   null
+  ]
+ ],
+ "Conditional GAN": [
+  [
+   "conditional gan",
+   null
+  ],
+  [
+   "cgan",
+   null
+  ],
+  [
+   "conditional generative adversarial network",
+   null
+  ]
+ ],
+ "Neural operators": [
+  [
+   "neural operator",
+   null
+  ],
+  [
+   "neural operators",
+   null
+  ]
+ ],
+ "CGNet": [
+  [
+   "cgnet",
+   "segmentation"
+  ],
+  [
+   "context guided network",
+   null
+  ]
+ ],
+ "DLA": [
+  [
+   "deep layer aggregation",
+   null
+  ],
+  [
+   "dla",
+   "aggregation"
+  ]
+ ],
+ "CSPNeXt": [
+  [
+   "cspnext",
+   null
+  ]
+ ],
+ "EMANet": [
+  [
+   "emanet",
+   null
+  ],
+  [
+   "expectation-maximization attention",
+   null
+  ]
+ ],
+ "CenterNet": [
+  [
+   "centernet",
+   null
+  ]
+ ],
+ "ACGAN": [
+  [
+   "acgan",
+   null
+  ],
+  [
+   "auxiliary classifier gan",
+   null
+  ]
+ ],
+ "BiSeNetV1": [
+  [
+   "bisenetv1",
+   null
+  ],
+  [
+   "bisenet",
+   null
+  ]
+ ],
+ "Relational Graph Convolutional Network": [
+  [
+   "relational graph convolutional network",
+   null
+  ],
+  [
+   "r-gcn",
+   null
+  ],
+  [
+   "rgcn",
+   "relational"
+  ]
+ ],
+ "MobileViT": [
+  [
+   "mobilevit",
+   null
+  ]
+ ],
+ "efficientvim": [
+  [
+   "efficientvim",
+   null
+  ]
+ ],
+ "DDRNet": [
+  [
+   "ddrnet",
+   null
+  ]
+ ],
+ "DeepLab": [
+  [
+   "deeplab",
+   null
+  ]
+ ],
+ "DiscoGAN": [
+  [
+   "discogan",
+   null
+  ]
+ ],
+ "Seq2seq": [
+  [
+   "seq2seq",
+   null
+  ],
+  [
+   "sequence-to-sequence",
+   null
+  ]
+ ],
+ "EfficientViT": [
+  [
+   "efficientvit",
+   null
+  ]
+ ],
+ "xLSTM": [
+  [
+   "xlstm",
+   null
+  ],
+  [
+   "extended lstm",
+   null
+  ]
+ ],
+ "Mask2Former": [
+  [
+   "mask2former",
+   null
+  ]
+ ],
+ "HiFi-GAN": [
+  [
+   "hifi-gan",
+   null
+  ],
+  [
+   "hifigan",
+   null
+  ]
+ ],
+ "Res2Net": [
+  [
+   "res2net",
+   null
+  ]
+ ],
+ "ConvMixer": [
+  [
+   "convmixer",
+   null
+  ]
+ ],
+ "Sparse autoencoder": [
+  [
+   "sparse autoencoder",
+   null
+  ],
+  [
+   "sparse autoencoders",
+   null
+  ]
+ ],
+ "RealNVP": [
+  [
+   "realnvp",
+   null
+  ],
+  [
+   "real nvp",
+   null
+  ]
+ ],
+ "Mixture of experts": [
+  [
+   "mixture of experts",
+   null
+  ],
+  [
+   "mixture-of-experts",
+   null
+  ],
+  [
+   "moe",
+   "experts"
+  ]
+ ],
+ "Word2Vec": [
+  [
+   "word2vec",
+   null
+  ]
+ ],
+ "Inverse autoregressive flow": [
+  [
+   "inverse autoregressive flow",
+   null
+  ],
+  [
+   "iaf",
+   "flow"
+  ]
+ ],
+ "Pix2pix": [
+  [
+   "pix2pix",
+   null
+  ]
+ ],
+ "ELECTRA": [
+  [
+   "electra",
+   "bert"
+  ],
+  [
+   "electra",
+   "pre-training"
+  ]
+ ],
+ "GhostNet": [
+  [
+   "ghostnet",
+   null
+  ]
+ ],
+ "WaveRNN": [
+  [
+   "wavernn",
+   null
+  ]
+ ],
+ "Liquid neural network": [
+  [
+   "liquid neural network",
+   null
+  ],
+  [
+   "liquid time-constant network",
+   null
+  ],
+  [
+   "liquid neural networks",
+   null
+  ]
+ ],
+ "StyleGAN": [
+  [
+   "stylegan",
+   null
+  ]
+ ],
+ "YOLO": [
+  [
+   "yolo",
+   "detection"
+  ],
+  [
+   "you only look once",
+   null
+  ]
+ ],
+ "Reservoir computing": [
+  [
+   "reservoir computing",
+   null
+  ]
+ ],
+ "DeiT": [
+  [
+   "deit",
+   "vision"
+  ],
+  [
+   "data-efficient image transformer",
+   null
+  ]
+ ],
+ "Detection Transformer (DETR)": [
+  [
+   "detection transformer",
+   null
+  ],
+  [
+   "detr",
+   "detection"
+  ]
+ ],
+ "SRGAN": [
+  [
+   "srgan",
+   null
+  ]
+ ],
+ "Segmenter": [
+  [
+   "segmenter",
+   "transformer"
+  ],
+  [
+   "segmenter",
+   "segmentation"
+  ]
+ ],
+ "ALBERT": [
+  [
+   "albert",
+   "bert"
+  ],
+  [
+   "a lite bert",
+   null
+  ]
+ ],
+ "Gated Graph Neural Network": [
+  [
+   "gated graph neural network",
+   null
+  ],
+  [
+   "ggnn",
+   "graph"
+  ]
+ ],
+ "Wide & Deep": [
+  [
+   "wide and deep",
+   "recommendation"
+  ]
+ ],
+ "DANet": [
+  [
+   "danet",
+   "attention"
+  ],
+  [
+   "dual attention network",
+   null
+  ]
+ ],
+ "APCNet": [
+  [
+   "apcnet",
+   null
+  ],
+  [
+   "adaptive pyramid context network",
+   null
+  ]
+ ],
+ "Informer": [
+  [
+   "informer",
+   "forecasting"
+  ]
+ ],
+ "Neural field": [
+  [
+   "implicit neural representation",
+   null
+  ],
+  [
+   "neural fields",
+   "rendering"
+  ],
+  [
+   "inr",
+   "implicit"
+  ]
+ ],
+ "Fully convolutional network": [
+  [
+   "fully convolutional network",
+   null
+  ],
+  [
+   "fcn",
+   "segmentation"
+  ]
+ ],
+ "LAMSTAR": [
+  [
+   "lamstar",
+   null
+  ]
+ ],
+ "MaskFormer": [
+  [
+   "maskformer",
+   null
+  ]
+ ],
+ "Faster R-CNN": [
+  [
+   "faster r-cnn",
+   null
+  ],
+  [
+   "faster rcnn",
+   null
+  ]
+ ],
+ "NICE": [
+  [
+   "non-linear independent components estimation",
+   null
+  ],
+  [
+   "nice",
+   "flow"
+  ]
+ ],
+ "Temporal Fusion Transformer": [
+  [
+   "temporal fusion transformer",
+   null
+  ],
+  [
+   "tft",
+   "temporal"
+  ]
+ ],
+ "PointNet": [
+  [
+   "pointnet",
+   null
+  ]
+ ],
+ "Latent diffusion model": [
+  [
+   "latent diffusion model",
+   null
+  ],
+  [
+   "latent diffusion",
+   null
+  ],
+  [
+   "ldm",
+   "diffusion"
+  ]
+ ],
+ "PiT": [
+  [
+   "pit",
+   "vision"
+  ],
+  [
+   "pooling-based vision transformer",
+   null
+  ]
+ ],
+ "CycleGAN": [
+  [
+   "cyclegan",
+   null
+  ]
+ ],
+ "DeepFM": [
+  [
+   "deepfm",
+   null
+  ]
+ ],
+ "PointNet++": [
+  [
+   "pointnet++",
+   null
+  ],
+  [
+   "pointnet2",
+   null
+  ]
+ ],
+ "SegFormer": [
+  [
+   "segformer",
+   null
+  ]
+ ],
+ "CCNet": [
+  [
+   "ccnet",
+   "segmentation"
+  ],
+  [
+   "criss-cross attention",
+   null
+  ]
+ ],
+ "RetinaNet": [
+  [
+   "retinanet",
+   null
+  ]
+ ],
+ "StarGAN": [
+  [
+   "stargan",
+   null
+  ]
+ ],
+ "FastSpeech": [
+  [
+   "fastspeech",
+   null
+  ]
+ ],
+ "FCOS": [
+  [
+   "fcos",
+   "detection"
+  ],
+  [
+   "fully convolutional one-stage",
+   null
+  ]
+ ],
+ "DPT": [
+  [
+   "dense prediction transformer",
+   null
+  ],
+  [
+   "dpt",
+   "depth"
+  ]
+ ],
+ "McCulloch–Pitts neural network": [
+  [
+   "mcculloch-pitts neuron",
+   null
+  ],
+  [
+   "mcculloch-pitts neural network",
+   null
+  ],
+  [
+   "mcculloch pitts",
+   "neuron"
+  ]
+ ],
+ "Neuro-fuzzy": [
+  [
+   "neuro-fuzzy",
+   null
+  ],
+  [
+   "fuzzy neural network",
+   null
+  ],
+  [
+   "neurofuzzy",
+   null
+  ]
+ ],
+ "Committee machine": [
+  [
+   "committee machine",
+   null
+  ],
+  [
+   "committee machines",
+   null
+  ]
+ ],
+ "DeBERTa": [
+  [
+   "deberta",
+   null
+  ]
+ ],
+ "DeepLabv3+": [
+  [
+   "deeplabv3",
+   null
+  ],
+  [
+   "deeplab v3",
+   null
+  ]
+ ],
+ "iFormer": [
+  [
+   "iformer",
+   "inception"
+  ],
+  [
+   "inception transformer",
+   null
+  ]
+ ],
+ "Crossformer": [
+  [
+   "crossformer",
+   null
+  ]
+ ],
+ "GCNet": [
+  [
+   "gcnet",
+   "context"
+  ],
+  [
+   "global context network",
+   null
+  ]
+ ],
+ "LowFormer": [
+  [
+   "lowformer",
+   null
+  ]
+ ],
+ "xDeepFM": [
+  [
+   "xdeepfm",
+   null
+  ]
+ ],
+ "PIDNet": [
+  [
+   "pidnet",
+   null
+  ]
+ ],
+ "VoVNet": [
+  [
+   "vovnet",
+   null
+  ]
+ ],
+ "WaveGrad": [
+  [
+   "wavegrad",
+   null
+  ]
+ ],
+ "Griffin": [
+  [
+   "griffin",
+   "recurrent"
+  ]
+ ],
+ "MSGNet": [
+  [
+   "msgnet",
+   "time"
+  ]
+ ],
+ "CPUBone": [
+  [
+   "cpubone",
+   null
+  ]
+ ],
+ "iTransformer": [
+  [
+   "itransformer",
+   null
+  ]
+ ],
+ "FastViT": [
+  [
+   "fastvit",
+   null
+  ]
+ ],
+ "Next-ViT": [
+  [
+   "next-vit",
+   null
+  ],
+  [
+   "nextvit",
+   null
+  ]
+ ],
+ "GCViT": [
+  [
+   "gcvit",
+   null
+  ],
+  [
+   "global context vision transformer",
+   null
+  ]
+ ],
+ "Pyraformer": [
+  [
+   "pyraformer",
+   null
+  ]
+ ],
+ "DMNet": [
+  [
+   "dmnet",
+   "segmentation"
+  ]
+ ],
+ "MambaOut": [
+  [
+   "mambaout",
+   null
+  ]
+ ],
+ "Koopa": [
+  [
+   "koopa",
+   "forecasting"
+  ]
+ ],
+ "LeViT": [
+  [
+   "levit",
+   null
+  ]
+ ],
+ "UPerNet": [
+  [
+   "upernet",
+   null
+  ]
+ ],
+ "SchNet": [
+  [
+   "schnet",
+   null
+  ]
+ ],
+ "Neural modeling fields": [
+  [
+   "neural modeling fields",
+   null
+  ]
+ ],
+ "Heterogeneous Graph Transformer": [
+  [
+   "heterogeneous graph transformer",
+   null
+  ],
+  [
+   "hgt",
+   "graph"
+  ]
+ ],
+ "FocalNet": [
+  [
+   "focalnet",
+   null
+  ],
+  [
+   "focal modulation network",
+   null
+  ]
+ ],
+ "InceptionNeXt": [
+  [
+   "inceptionnext",
+   null
+  ]
+ ],
+ "SegRNN": [
+  [
+   "segrnn",
+   null
+  ]
+ ],
+ "MelGAN": [
+  [
+   "melgan",
+   null
+  ]
+ ],
+ "CoDi": [
+  [
+   "codi",
+   "diffusion"
+  ],
+  [
+   "composable diffusion",
+   null
+  ]
+ ],
+ "NonLocalNet": [
+  [
+   "nonlocalnet",
+   null
+  ],
+  [
+   "non-local neural network",
+   null
+  ],
+  [
+   "non-local neural networks",
+   null
+  ]
+ ],
+ "SKNet": [
+  [
+   "sknet",
+   null
+  ],
+  [
+   "selective kernel network",
+   null
+  ]
+ ],
+ "RepGhost": [
+  [
+   "repghost",
+   null
+  ]
+ ],
+ "Graph U-Net": [
+  [
+   "graph u-net",
+   null
+  ],
+  [
+   "graph u-nets",
+   null
+  ]
+ ],
+ "PatchTST": [
+  [
+   "patchtst",
+   null
+  ]
+ ],
+ "FFJORD": [
+  [
+   "ffjord",
+   null
+  ]
+ ],
+ "Holographic associative memory": [
+  [
+   "holographic associative memory",
+   null
+  ]
+ ],
+ "APPNP": [
+  [
+   "appnp",
+   null
+  ]
+ ],
+ "Extension neural network": [
+  [
+   "extension neural network",
+   null
+  ]
+ ],
+ "RAMnets": [
+  [
+   "ramnets",
+   null
+  ],
+  [
+   "ramnet",
+   null
+  ]
+ ],
+ "Squeezeformer": [
+  [
+   "squeezeformer",
+   null
+  ]
+ ],
+ "TiDE": [
+  [
+   "tide",
+   "forecasting"
+  ],
+  [
+   "time-series dense encoder",
+   null
+  ]
+ ],
+ "ReXNet": [
+  [
+   "rexnet",
+   null
+  ]
+ ],
+ "QuartzNet": [
+  [
+   "quartznet",
+   null
+  ]
+ ],
+ "DimeNet": [
+  [
+   "dimenet",
+   null
+  ],
+  [
+   "directional message passing",
+   null
+  ]
+ ],
+ "WPMixer": [
+  [
+   "wpmixer",
+   null
+  ]
+ ],
+ "PointCNN": [
+  [
+   "pointcnn",
+   null
+  ]
+ ],
+ "PVTv2": [
+  [
+   "pvtv2",
+   null
+  ],
+  [
+   "pvt v2",
+   null
+  ]
+ ],
+ "NaFlexViT": [
+  [
+   "naflexvit",
+   null
+  ],
+  [
+   "naflex",
+   "timm"
+  ]
+ ],
+ "VoxNet": [
+  [
+   "voxnet",
+   null
+  ]
+ ],
+ "HGNet": [
+  [
+   "hgnet",
+   "backbone"
+  ]
+ ],
+ "Funnel Transformer": [
+  [
+   "funnel transformer",
+   null
+  ]
+ ],
+ "CSATv2": [
+  [
+   "csatv2",
+   null
+  ]
+ ],
+ "Outstar": [
+  [
+   "outstar",
+   "grossberg"
+  ]
+ ],
+ "FasterNet": [
+  [
+   "fasternet",
+   null
+  ]
+ ],
+ "DGCNN": [
+  [
+   "dgcnn",
+   null
+  ],
+  [
+   "dynamic graph cnn",
+   null
+  ]
+ ],
+ "Point Transformer": [
+  [
+   "point transformer",
+   null
+  ]
+ ],
+ "Cognitron": [
+  [
+   "cognitron",
+   null
+  ]
+ ],
+ "PSANet": [
+  [
+   "psanet",
+   null
+  ],
+  [
+   "point-wise spatial attention",
+   null
+  ]
+ ],
+ "DNLNet": [
+  [
+   "dnlnet",
+   null
+  ],
+  [
+   "disentangled non-local",
+   null
+  ]
+ ],
+ "SCINet": [
+  [
+   "scinet",
+   null
+  ]
+ ],
+ "ChebNet": [
+  [
+   "chebnet",
+   null
+  ]
+ ],
+ "PNASNet": [
+  [
+   "pnasnet",
+   null
+  ]
+ ],
+ "Branchformer": [
+  [
+   "branchformer",
+   null
+  ]
+ ],
+ "CaiT": [
+  [
+   "cait",
+   "transformer"
+  ],
+  [
+   "class-attention in image transformers",
+   null
+  ]
+ ],
+ "PAttn": [
+  [
+   "pattn",
+   "time"
+  ]
+ ],
+ "HardCoRe-NAS": [
+  [
+   "hardcore-nas",
+   null
+  ]
+ ],
+ "NesT": [
+  [
+   "nest",
+   "transformer"
+  ],
+  [
+   "nested transformer",
+   null
+  ]
+ ],
+ "TSMixer": [
+  [
+   "tsmixer",
+   null
+  ]
+ ],
+ "MICN": [
+  [
+   "micn",
+   "time"
+  ]
+ ],
+ "FEDformer": [
+  [
+   "fedformer",
+   null
+  ]
+ ],
+ "PP-LCNetV2": [
+  [
+   "pp-lcnetv2",
+   null
+  ],
+  [
+   "lcnetv2",
+   null
+  ]
+ ],
+ "ETSformer": [
+  [
+   "etsformer",
+   null
+  ]
+ ],
+ "ERFNet": [
+  [
+   "erfnet",
+   null
+  ]
+ ],
+ "BCPNN": [
+  [
+   "bcpnn",
+   null
+  ],
+  [
+   "bayesian confidence propagation neural network",
+   null
+  ]
+ ],
+ "BEGAN": [
+  [
+   "began",
+   "gan"
+  ],
+  [
+   "boundary equilibrium gan",
+   null
+  ]
+ ],
+ "Hiera": [
+  [
+   "hiera",
+   "transformer"
+  ]
+ ],
+ "Glow-TTS": [
+  [
+   "glow-tts",
+   null
+  ]
+ ],
+ "Nonstationary Transformer": [
+  [
+   "nonstationary transformer",
+   null
+  ],
+  [
+   "non-stationary transformer",
+   null
+  ]
+ ],
+ "MultiPatchFormer": [
+  [
+   "multipatchformer",
+   null
+  ]
+ ],
+ "RepViT": [
+  [
+   "repvit",
+   null
+  ]
+ ],
+ "Fuzzy ARTMAP": [
+  [
+   "fuzzy artmap",
+   null
+  ]
+ ],
+ "ISANet": [
+  [
+   "isanet",
+   null
+  ],
+  [
+   "interlaced sparse self-attention",
+   null
+  ]
+ ],
+ "FastFCN": [
+  [
+   "fastfcn",
+   null
+  ]
+ ],
+ "TimeMixer": [
+  [
+   "timemixer",
+   null
+  ]
+ ],
+ "AutoInt": [
+  [
+   "autoint",
+   null
+  ]
+ ],
+ "Hybrid Kohonen self-organizing map": [
+  [
+   "hybrid kohonen som",
+   null
+  ],
+  [
+   "hybrid kohonen self-organizing map",
+   null
+  ]
+ ],
+ "ICNet": [
+  [
+   "icnet",
+   null
+  ],
+  [
+   "image cascade network",
+   null
+  ]
+ ],
+ "ResNeSt": [
+  [
+   "resnest",
+   null
+  ]
+ ],
+ "ContextNet": [
+  [
+   "contextnet",
+   null
+  ]
+ ],
+ "PSPNet": [
+  [
+   "pspnet",
+   null
+  ],
+  [
+   "pyramid scene parsing network",
+   null
+  ]
+ ],
+ "emo": [
+  [
+   "emo",
+   "mobile"
+  ],
+  [
+   "emo",
+   "irmb"
+  ]
+ ],
+ "KANAD": [
+  [
+   "kanad",
+   null
+  ]
+ ],
+ "S5": [
+  [
+   "s5 layer",
+   null
+  ],
+  [
+   "s5 model",
+   null
+  ],
+  [
+   "s5 ssm",
+   null
+  ],
+  [
+   "simplified state space layers",
+   null
+  ]
+ ],
+ "Lernmatrix": [
+  [
+   "lernmatrix",
+   null
+  ]
+ ],
+ "FreTS": [
+  [
+   "frets",
+   "time"
+  ]
+ ],
+ "EncNet": [
+  [
+   "encnet",
+   null
+  ]
+ ],
+ "DLinear": [
+  [
+   "dlinear",
+   null
+  ]
+ ],
+ "PoolFormer": [
+  [
+   "poolformer",
+   null
+  ]
+ ],
+ "Brain-State-in-a-Box": [
+  [
+   "brain-state-in-a-box",
+   null
+  ],
+  [
+   "brain state in a box",
+   null
+  ]
+ ],
+ "E-Branchformer": [
+  [
+   "e-branchformer",
+   null
+  ]
+ ],
+ "Leabra": [
+  [
+   "leabra",
+   null
+  ]
+ ],
+ "SegNeXt": [
+  [
+   "segnext",
+   null
+  ]
+ ],
+ "Unorganised machine": [
+  [
+   "unorganized machine",
+   null
+  ],
+  [
+   "unorganised machine",
+   null
+  ]
+ ],
+ "Instantaneously trained neural networks": [
+  [
+   "instantaneously trained neural networks",
+   null
+  ]
+ ],
+ "TimeFilter": [
+  [
+   "timefilter",
+   null
+  ]
+ ],
+ "TimeXer": [
+  [
+   "timexer",
+   null
+  ]
+ ],
+ "Fast-SCNN": [
+  [
+   "fast-scnn",
+   null
+  ],
+  [
+   "fast scnn",
+   null
+  ]
+ ],
+ "Sequencer": [
+  [
+   "sequencer",
+   "lstm"
+  ]
+ ],
+ "TimesNet": [
+  [
+   "timesnet",
+   null
+  ]
+ ],
+ "SNARC": [
+  [
+   "snarc",
+   "minsky"
+  ],
+  [
+   "stochastic neural analog reinforcement calculator",
+   null
+  ]
+ ],
+ "Twins": [
+  [
+   "twins",
+   "transformer"
+  ]
+ ],
+ "OCRNet": [
+  [
+   "ocrnet",
+   null
+  ]
+ ],
+ "Deep Lambertian Networks": [
+  [
+   "deep lambertian networks",
+   null
+  ]
+ ],
+ "Jasper": [
+  [
+   "jasper",
+   "asr"
+  ]
+ ],
+ "Principal Neighbourhood Aggregation": [
+  [
+   "principal neighbourhood aggregation",
+   null
+  ],
+  [
+   "pna",
+   "graph"
+  ]
+ ],
+ "Semantic FPN": [
+  [
+   "semantic fpn",
+   null
+  ],
+  [
+   "sem_fpn",
+   null
+  ]
+ ],
+ "Spatial neural network": [
+  [
+   "spatial neural network",
+   "regression"
+  ]
+ ],
+ "RDNet": [
+  [
+   "rdnet",
+   "densenet"
+  ]
+ ],
+ "SAN": [
+  [
+   "san",
+   "attention"
+  ]
+ ],
+ "K-Net": [
+  [
+   "k-net",
+   "segmentation"
+  ]
+ ],
+ "SHViT": [
+  [
+   "shvit",
+   null
+  ]
+ ],
+ "TNT": [
+  [
+   "transformer in transformer",
+   null
+  ],
+  [
+   "tnt",
+   "transformer"
+  ]
+ ],
+ "SwiftFormer": [
+  [
+   "swiftformer",
+   null
+  ]
+ ],
+ "ViTamin": [
+  [
+   "vitamin",
+   "vision"
+  ]
+ ],
+ "VOLO": [
+  [
+   "vision outlooker",
+   null
+  ],
+  [
+   "volo",
+   "outlooker"
+  ]
+ ],
+ "SETR": [
+  [
+   "setr",
+   "segmentation"
+  ],
+  [
+   "segmentation transformer",
+   "setr"
+  ]
+ ],
+ "TResNet": [
+  [
+   "tresnet",
+   null
+  ]
+ ],
+ "Visformer": [
+  [
+   "visformer",
+   null
+  ],
+  [
+   "vision-friendly transformer",
+   null
+  ]
+ ],
+ "TinyNeXt": [
+  [
+   "tinynext",
+   null
+  ]
+ ],
+ "TinyViT": [
+  [
+   "tinyvit",
+   null
+  ]
+ ],
+ "STDC": [
+  [
+   "stdc",
+   "segmentation"
+  ],
+  [
+   "stdcnet",
+   null
+  ],
+  [
+   "short-term dense concatenate",
+   null
+  ]
+ ],
+ "XCiT": [
+  [
+   "xcit",
+   null
+  ],
+  [
+   "cross-covariance image transformer",
+   null
+  ]
+ ],
+ "SelecSLS": [
+  [
+   "selecsls",
+   null
+  ]
+ ],
+ "VPD": [
+  [
+   "vpd",
+   "diffusion"
+  ]
+ ],
+ "StarNet": [
+  [
+   "starnet",
+   "network"
+  ]
  ]
 }

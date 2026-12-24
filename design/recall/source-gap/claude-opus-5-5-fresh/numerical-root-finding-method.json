@@ -1,0 +1,501 @@
+{
+ "cid": "numerical-root-finding-method",
+ "model": "claude-opus-5-5",
+ "run": "fresh",
+ "gaps": [
+  {
+   "kind": "High-order multipoint methods from research papers",
+   "why": "GSL ships only textbook one-step solvers, and the Wikipedia category gives few pages to the many optimal-order methods that live only in journal papers.",
+   "answers": [
+    {
+     "name": "Ostrowski's method",
+     "aliases": [
+      "Ostrowski method"
+     ]
+    },
+    {
+     "name": "Jarratt's method",
+     "aliases": [
+      "Jarratt method"
+     ]
+    },
+    {
+     "name": "King's method",
+     "aliases": [
+      "King's family",
+      "King method"
+     ]
+    },
+    {
+     "name": "Kung–Traub method",
+     "aliases": [
+      "Kung-Traub method",
+      "Kung–Traub family"
+     ]
+    },
+    {
+     "name": "Traub's method",
+     "aliases": [
+      "Traub–Ostrowski method",
+      "Traub method"
+     ]
+    },
+    {
+     "name": "Potra–Pták method",
+     "aliases": [
+      "Potra-Ptak method"
+     ]
+    },
+    {
+     "name": "Weerakoon–Fernando method",
+     "aliases": [
+      "Weerakoon-Fernando method",
+      "arithmetic mean Newton method"
+     ]
+    },
+    {
+     "name": "Thukral's method",
+     "aliases": [
+      "Thukral method"
+     ]
+    },
+    {
+     "name": "Chun's method",
+     "aliases": [
+      "Chun method"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "JuliaMath/Roots.jl",
+     "path": "src",
+     "why": "implements and names Order5/8/16 methods (King, Thukral, Kung–Traub, Esser)"
+    },
+    {
+     "kind": "github",
+     "ref": "JuliaMath/Roots.jl",
+     "path": "docs/src/reference.md",
+     "why": "lists every method with its paper citation"
+    }
+   ]
+  },
+  {
+   "kind": "Modern bracketing variants",
+   "why": "GSL's roots directory has only bisection, false position and Brent, so later safeguarded bracketing schemes in Boost, SciPy and Julia go unlisted.",
+   "answers": [
+    {
+     "name": "Chandrupatla's method",
+     "aliases": [
+      "Chandrupatla method"
+     ]
+    },
+    {
+     "name": "TOMS 748",
+     "aliases": [
+      "Alefeld–Potra–Shi method",
+      "Alefeld-Potra-Shi",
+      "Algorithm 748"
+     ]
+    },
+    {
+     "name": "Anderson–Björck method",
+     "aliases": [
+      "Anderson-Bjorck method",
+      "Anderson–Björck algorithm"
+     ]
+    },
+    {
+     "name": "Pegasus method",
+     "aliases": [
+      "Pegasus algorithm"
+     ]
+    },
+    {
+     "name": "Illinois algorithm",
+     "aliases": [
+      "Illinois method"
+     ]
+    },
+    {
+     "name": "Ridders' method",
+     "aliases": [
+      "Ridders method",
+      "Ridder's method"
+     ]
+    },
+    {
+     "name": "ITP method",
+     "aliases": [
+      "Interpolate Truncate Project",
+      "ITP"
+     ]
+    },
+    {
+     "name": "Dekker's method",
+     "aliases": [
+      "Dekker method",
+      "Dekker–Brent"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "JuliaMath/Roots.jl",
+     "path": "src/Bracketing",
+     "why": "one file per bracketing method, with false-position variants named"
+    },
+    {
+     "kind": "github",
+     "ref": "boostorg/math",
+     "path": "doc/roots",
+     "why": "Boost.Math root-finding docs: TOMS 748, bisection, Halley, Schröder"
+    },
+    {
+     "kind": "github",
+     "ref": "scipy/scipy",
+     "path": "scipy/optimize",
+     "why": "Chandrupatla, Ridders, TOMS 748 and Brent implementations, documented by method name"
+    }
+   ]
+  },
+  {
+   "kind": "Nonlinear-system solvers beyond MINPACK",
+   "why": "GSL multiroots covers only the hybrid, Newton and Broyden solvers, missing the Krylov and acceleration methods of SciPy, PETSc and Julia.",
+   "answers": [
+    {
+     "name": "Newton–Krylov method",
+     "aliases": [
+      "Jacobian-free Newton–Krylov",
+      "JFNK"
+     ]
+    },
+    {
+     "name": "Anderson acceleration",
+     "aliases": [
+      "Anderson mixing"
+     ]
+    },
+    {
+     "name": "Inexact Newton method",
+     "aliases": [
+      "Dembo–Eisenstat–Steihaug method"
+     ]
+    },
+    {
+     "name": "Schubert's method",
+     "aliases": [
+      "sparse Broyden method"
+     ]
+    },
+    {
+     "name": "Shamanskii method",
+     "aliases": [
+      "Shamanskii's method",
+      "Shamanskii iteration"
+     ]
+    },
+    {
+     "name": "Chord method",
+     "aliases": [
+      "simplified Newton method"
+     ]
+    },
+    {
+     "name": "Broyden's method",
+     "aliases": [
+      "good Broyden",
+      "bad Broyden"
+     ]
+    },
+    {
+     "name": "Powell's dogleg method",
+     "aliases": [
+      "Powell hybrid method",
+      "dogleg method"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "scipy/scipy",
+     "path": "scipy/optimize/_nonlin.py",
+     "why": "broyden1/2, anderson, newton_krylov, each docstring-named"
+    },
+    {
+     "kind": "github",
+     "ref": "petsc/petsc",
+     "path": "src/snes/impls",
+     "why": "one directory per SNES nonlinear method"
+    },
+    {
+     "kind": "github",
+     "ref": "JuliaNLSolvers/NLsolve.jl",
+     "path": "src/solvers",
+     "why": "newton, trust region, anderson"
+    }
+   ]
+  },
+  {
+   "kind": "Classical and historical polynomial root-finders",
+   "why": "GSL has no polynomial-roots directory, and pre-computer methods such as Graeffe's or Bernoulli's are outside the GSL and kernel sources.",
+   "answers": [
+    {
+     "name": "Graeffe's method",
+     "aliases": [
+      "Dandelin–Graeffe method",
+      "Lobachevsky method",
+      "root-squaring method"
+     ]
+    },
+    {
+     "name": "Bernoulli's method",
+     "aliases": [
+      "Bernoulli method"
+     ]
+    },
+    {
+     "name": "Horner's method",
+     "aliases": [
+      "Ruffini–Horner method"
+     ]
+    },
+    {
+     "name": "Splitting circle method",
+     "aliases": [
+      "Schönhage splitting circle"
+     ]
+    },
+    {
+     "name": "Lehmer–Schur algorithm",
+     "aliases": [
+      "Lehmer-Schur method"
+     ]
+    },
+    {
+     "name": "Jenkins–Traub algorithm",
+     "aliases": [
+      "Jenkins-Traub",
+      "RPOLY",
+      "CPOLY"
+     ]
+    },
+    {
+     "name": "Bairstow's method",
+     "aliases": [
+      "Lin–Bairstow method"
+     ]
+    },
+    {
+     "name": "Aberth method",
+     "aliases": [
+      "Ehrlich–Aberth method",
+      "Aberth–Ehrlich"
+     ]
+    },
+    {
+     "name": "Durand–Kerner method",
+     "aliases": [
+      "Weierstrass method",
+      "Weierstrass–Durand–Kerner"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Polynomial_root-finding",
+     "path": "",
+     "why": "history and survey section names each classical method"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Graeffe%27s_method",
+     "path": "",
+     "why": "Graeffe/Dandelin/Lobachevsky naming"
+    }
+   ]
+  },
+  {
+   "kind": "Named Newton-family variants",
+   "why": "GSL ships only plain Newton, so the named higher-order derivative methods appear only in Boost, Julia and the numerical-analysis literature.",
+   "answers": [
+    {
+     "name": "Halley's method",
+     "aliases": [
+      "Halley method"
+     ]
+    },
+    {
+     "name": "Householder's method",
+     "aliases": [
+      "Householder's methods"
+     ]
+    },
+    {
+     "name": "Chebyshev's method",
+     "aliases": [
+      "Euler–Chebyshev method",
+      "Chebyshev iteration"
+     ]
+    },
+    {
+     "name": "Super-Halley method",
+     "aliases": [
+      "super Halley"
+     ]
+    },
+    {
+     "name": "Schröder's method",
+     "aliases": [
+      "Schroder's method",
+      "Schröder iteration"
+     ]
+    },
+    {
+     "name": "Whittaker's method",
+     "aliases": [
+      "Whittaker iteration"
+     ]
+    },
+    {
+     "name": "Damped Newton method",
+     "aliases": [
+      "Newton line search"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "JuliaMath/Roots.jl",
+     "path": "src/DerivativeFree",
+     "why": "higher-order and derivative-based method names"
+    },
+    {
+     "kind": "github",
+     "ref": "boostorg/math",
+     "path": "doc/roots/roots.qbk",
+     "why": "documents Newton, Halley and Schröder iterations"
+    }
+   ]
+  },
+  {
+   "kind": "Verified and global (interval, homotopy) methods",
+   "why": "Verified and global methods come from interval-arithmetic and algebraic-geometry libraries, which none of the current sources cover.",
+   "answers": [
+    {
+     "name": "Interval Newton method",
+     "aliases": [
+      "Moore's interval Newton"
+     ]
+    },
+    {
+     "name": "Krawczyk method",
+     "aliases": [
+      "Krawczyk operator"
+     ]
+    },
+    {
+     "name": "Hansen–Sengupta method",
+     "aliases": [
+      "Hansen-Sengupta operator"
+     ]
+    },
+    {
+     "name": "Homotopy continuation",
+     "aliases": [
+      "numerical continuation method"
+     ]
+    },
+    {
+     "name": "Polyhedral homotopy",
+     "aliases": [
+      "Huber–Sturmfels homotopy"
+     ]
+    },
+    {
+     "name": "Davidenko's method",
+     "aliases": [
+      "Davidenko continuation"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "JuliaIntervals/IntervalRootFinding.jl",
+     "path": "src",
+     "why": "Newton, Krawczyk contractors"
+    },
+    {
+     "kind": "github",
+     "ref": "JuliaHomotopyContinuation/HomotopyContinuation.jl",
+     "path": "src",
+     "why": "polyhedral and total-degree homotopies"
+    }
+   ]
+  },
+  {
+   "kind": "Fixed-point iteration schemes",
+   "why": "Fixed-point schemes such as Mann and Ishikawa iteration come from analysis papers, not root-finding library code.",
+   "answers": [
+    {
+     "name": "Mann iteration",
+     "aliases": [
+      "Mann iterative process"
+     ]
+    },
+    {
+     "name": "Ishikawa iteration",
+     "aliases": [
+      "Ishikawa process"
+     ]
+    },
+    {
+     "name": "Krasnoselskii iteration",
+     "aliases": [
+      "Krasnosel'skii–Mann iteration",
+      "KM iteration"
+     ]
+    },
+    {
+     "name": "Halpern iteration",
+     "aliases": [
+      "Halpern's method"
+     ]
+    },
+    {
+     "name": "Picard iteration",
+     "aliases": [
+      "fixed-point iteration"
+     ]
+    },
+    {
+     "name": "Aitken's delta-squared process",
+     "aliases": [
+      "Aitken acceleration",
+      "Aitken's method"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Fixed-point_iteration",
+     "path": "",
+     "why": "names Mann, Krasnoselskii, Ishikawa iterations"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Iterative methods",
+     "path": "",
+     "why": "fixed-point and acceleration schemes"
+    }
+   ]
+  }
+ ]
+}

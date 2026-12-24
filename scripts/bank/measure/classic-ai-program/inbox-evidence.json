@@ -31,6 +31,14 @@
    "when": "2026-12-06"
   }
  ],
+ "ACRONYM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Brooks's ACRONYM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "ALVINN": [
   {
    "source": "unknown",
@@ -43,6 +51,14 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Absity": [
+  {
+   "source": "https://en.wikipedia.org/wiki/History_of_natural_language_processing",
+   "text": "Absity",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Aleph": [
@@ -83,6 +99,26 @@
    "when": "2026-12-06"
   }
  ],
+ "BACON": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Timeline_of_artificial_intelligence",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Babel Fish": [
   {
    "source": "unknown",
@@ -96,6 +132,28 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "BlackBox": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Blackbox planner",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Boss": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/DARPA_Grand_Challenge",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called CMU Boss",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "C4.5": [
@@ -122,6 +180,22 @@
    "when": "2026-12-07"
   }
  ],
+ "CARMEN": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Carnegie Mellon Robot Navigation Toolkit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CHORAL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Ebcioglu's CHORAL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "CLARAty": [
   {
    "source": "model memory",
@@ -143,6 +217,20 @@
    "text": "Caïssa",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Chaff": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called mChaff, zChaff",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Chaff",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Chess Champion 2175": [
@@ -296,6 +384,32 @@
    "when": "2026-12-07"
   }
  ],
+ "CuneiForm": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Comparison_of_optical_character_recognition_software",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Optical character recognition software",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:CuneiForm (software)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Cuneiform OCR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Cyber Chess": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_chess_software",
@@ -318,6 +432,20 @@
    "text": "Artificial intelligence program used by the U.S. military",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "DLV": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Answer_set_programming",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Deep Junior": [
@@ -380,12 +508,48 @@
    "when": "2026-12-06"
   }
  ],
+ "Emily Howell": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Eurotra": [
+  {
+   "source": "wiki:Eurotra",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Evi": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_chatbots",
    "text": "Evi",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Experiments in Musical Intelligence": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Computational_creativity",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called EMI, Emmy",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "FF": [
@@ -436,6 +600,22 @@
    "when": "2026-12-07"
   }
  ],
+ "Freddy": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Freddy II, Freddy robot",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FreeLing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Fritz": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_chess_software",
@@ -460,12 +640,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Fuego": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "GIDEON": [
   {
    "source": "https://en.wikipedia.org/wiki/Global_Infectious_Disease_Epidemiology_Network",
    "text": "Medical decision support system (GIDEON)",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "GIZA++": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GIZA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "GNU Backgammon": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called gnubg",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "GNU Chess": [
@@ -482,12 +686,74 @@
    "when": "2026-12-06"
   }
  ],
+ "GOCR": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Comparison_of_optical_character_recognition_software",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Optical character recognition software",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:GOCR",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called JOCR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "GRASP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GRASP SAT solver",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gecode": [
+  {
+   "source": "wiki:Category:Constraint programming",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Gecode",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Geometry Expert": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Theorem_proving_software_systems",
    "text": "Geometry Expert",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Glaurung": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Golem": [
@@ -533,6 +799,14 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Handtalk": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Harpy": [
@@ -668,6 +942,14 @@
    "when": "2026-12-06"
   }
  ],
+ "KODIAK": [
+  {
+   "source": "https://en.wikipedia.org/wiki/History_of_natural_language_processing",
+   "text": "KODIAK",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Kaissa": [
   {
    "source": "unknown",
@@ -699,6 +981,26 @@
    "when": "2026-12-07"
   }
  ],
+ "Kismet": [
+  {
+   "source": "wiki:Category:Robots",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Kismet (software)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "KnightCap": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_chess_software",
@@ -723,6 +1025,14 @@
    "when": "2026-12-06"
   }
  ],
+ "LAMA": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called LAMA planner",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "LOLITA": [
   {
    "source": "https://en.wikipedia.org/wiki/LOLITA",
@@ -731,12 +1041,34 @@
    "when": "2026-12-07"
   }
  ],
+ "LUNAR": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called LSNLIS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Larch Prover": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Theorem_proving_software_systems",
    "text": "Larch Prover",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "LingPipe": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Lisp-based Intelligent Software Agents": [
@@ -753,6 +1085,14 @@
    "text": "MAD-SLIP",
    "via": "authority-finds.py (classic-ai-program.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "MARGIE": [
+  {
+   "source": "https://en.wikipedia.org/wiki/History_of_natural_language_processing",
+   "text": "MARGIE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "MASON": [
@@ -779,11 +1119,71 @@
    "when": "2026-12-06"
   }
  ],
+ "METEO": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called METEO System, TAUM-METEO",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MEXICA": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Computational_creativity",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MINSTREL": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Computational_creativity",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "MOLGEN": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "MOOS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MOPTRANS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/History_of_natural_language_processing",
+   "text": "MOPTRANS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MUMBLE": [
+  {
+   "source": "https://en.wikipedia.org/wiki/History_of_natural_language_processing",
+   "text": "MUMBLE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Mac Hack": [
@@ -826,6 +1226,14 @@
    "when": "2026-12-07"
   }
  ],
+ "MiniSat": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Mini Sat",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "MoGo": [
   {
    "source": "model memory",
@@ -856,11 +1264,27 @@
    "when": "2026-12-06"
   }
  ],
+ "NLTK": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Natural Language Toolkit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "NOAH": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "NONLIN": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Naum": [
@@ -884,6 +1308,14 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "O-Plan": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called OPlan",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "OBJ": [
@@ -917,11 +1349,67 @@
    "when": "2026-12-06"
   }
  ],
+ "Orocos": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PAM": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/History_of_natural_language_processing",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Plan Applier Mechanism",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/History_of_natural_language_processing",
+   "text": "PAM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "POLITICS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/History_of_natural_language_processing",
+   "text": "Politics",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "POP-2": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "PROMT": [
+  {
+   "source": "wiki:PROMT",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "PROPHET": [
@@ -986,6 +1474,22 @@
    "when": "2026-12-07"
   }
  ],
+ "QUALM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/History_of_natural_language_processing",
+   "text": "QUALM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Quackle": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "REBEL": [
   {
    "source": "https://en.wikipedia.org/wiki/REBEL_%28chess%29",
@@ -1024,12 +1528,106 @@
    "when": "2026-12-06"
   }
  ],
+ "SAINT": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Timeline_of_artificial_intelligence",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:SAINT (software)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Symbolic Automatic INTegrator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SAM": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/History_of_natural_language_processing",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Timeline_of_artificial_intelligence",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Script Applier Mechanism",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/History_of_natural_language_processing",
+   "text": "SAM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SATPLAN": [
+  {
+   "source": "wiki:Category:Automated planning and scheduling",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Blackbox, SATPlan04",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SETHEO": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SHOP": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SIPE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SIPE-2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "SNARC": [
@@ -1113,6 +1711,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Simplify": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Sjeng": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_chess_software",
@@ -1127,6 +1733,20 @@
    "text": "Chess engine",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Smodels": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Answer_set_programming",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Socrates": [
@@ -1169,6 +1789,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Stanford CoreNLP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called CoreNLP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Stanford Parser": [
   {
    "source": "unknown",
@@ -1207,6 +1835,20 @@
    "when": "2026-12-07"
   }
  ],
+ "TALE-SPIN": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/History_of_natural_language_processing",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Talespin",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "TAUM": [
   {
    "source": "https://en.wikipedia.org/wiki/TAUM_system",
@@ -1215,12 +1857,68 @@
    "when": "2026-12-07"
   }
  ],
+ "TLPlan": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Tesseract": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Comparison_of_optical_character_recognition_software",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Optical character recognition software",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Tesseract (software)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Tesseract OCR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "The Eureka": [
   {
    "source": "https://en.wikipedia.org/wiki/The_Eureka",
    "text": "Machine for generating Latin verses",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "The Many Faces of Go": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Many Faces of Go",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "The Painting Fool": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Computational_creativity",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Painting Fool",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Theorem Proving System": [
@@ -1255,6 +1953,50 @@
    "when": "2026-12-06"
   }
  ],
+ "UCPOP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "VISIONS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called VISIONS image understanding system",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "VLFeat": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "VXL": [
+  {
+   "source": "wiki:Category:Computer vision software",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:VXL",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Vampire": [
   {
    "source": "model memory",
@@ -1287,6 +2029,42 @@
    "when": "2026-12-07"
   }
  ],
+ "WISARD": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Waldmeister": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "WalkSAT": [
+  {
+   "source": "wiki:Category:Constraint programming",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:WalkSAT",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "WebCrow": [
   {
    "source": "https://en.wikipedia.org/wiki/WebCrow",
@@ -1310,6 +2088,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Yices": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Z3": [
   {
    "source": "unknown",
@@ -1325,12 +2111,46 @@
    "when": "2026-12-07"
   }
  ],
+ "Zen": [
+  {
+   "source": "wiki:Category:Go engines",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Zen (software)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Zen Go",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Zillions of Games": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_chess_software",
    "text": "Zillions of Games",
    "via": "authority-finds.py (classic-ai-program.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "clasp": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Answer_set_programming",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called clasp ASP solver",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

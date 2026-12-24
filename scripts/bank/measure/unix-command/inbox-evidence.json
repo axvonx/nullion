@@ -1,4 +1,12 @@
 {
+ "6to4relay": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "6to4relay",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Dsw": [
   {
    "source": "https://en.wikipedia.org/wiki/Dsw_%28command%29",
@@ -15,12 +23,124 @@
    "when": "2026-12-07"
   }
  ],
+ "SetFile": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "setfile",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Speak": [
   {
    "source": "https://en.wikipedia.org/wiki/Speak_%28Unix%29",
    "text": "Unix utility",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Uutry": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "Uutry",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "accept": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "accept",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "acctadm": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "acctadm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "acctcms": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "acctcms",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "acctcon": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "acctcon",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "acctmerg": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "acctmerg",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "acctprc": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "acctprc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "acpidump": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "acpidump",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "acpixtract": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "acpixtract",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "adbgen": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "adbgen",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "add_allocatable": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "add_allocatable",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "add_drv": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "add_drv",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "addbadsec": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "addbadsec",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "addpart": [
@@ -31,12 +151,44 @@
    "when": "2026-12-06"
   }
  ],
+ "adjkerntz": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "adjkerntz",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "afinfo": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "afinfo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "afplay": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "afplay",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "agetty": [
   {
    "source": "https://manpages.debian.org/unstable/util-linux/index.html",
    "text": "agetty",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "airport": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "airport",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "aplay": [
@@ -71,12 +223,178 @@
    "when": "2026-12-07"
   }
  ],
+ "asr": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "asr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "atohexlabel": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "atohexlabel",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "audit": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "audit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "auditconfig": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "auditconfig",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "auditrecord": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "auditrecord",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "auditreduce": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "auditreduce",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "auditstat": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "auditstat",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "automount": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "automount",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "automount",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "autopush": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "autopush",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "auvaltool": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "auvaltool",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "b2sum": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gb2sum",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "badblocks": [
   {
    "source": "https://en.wikipedia.org/wiki/Badblocks",
    "text": "Linux utility",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "bart": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "bart",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "base32": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gbase32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "base64": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gbase64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "basename": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gbasename",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "basenc": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gbasenc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "beadm": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "beadm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "bectl": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "bectl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "bhyve": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "bhyve",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "bhyvectl": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "bhyvectl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "bioctl": [
@@ -87,12 +405,36 @@
    "when": "2026-12-07"
   }
  ],
+ "bless": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "bless",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "blockdev": [
   {
    "source": "https://manpages.debian.org/unstable/util-linux/index.html",
    "text": "blockdev",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "bootadm": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "bootadm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "bsdlabel": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "bsdlabel",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "bunzip2": [
@@ -103,12 +445,116 @@
    "when": "2026-12-06"
   }
  ],
+ "busctl": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "busstat": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "busstat",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "caffeinate": [
+  {
+   "source": "github:tldr-pages/tldr pages/osx",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "caffeinate",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "camcontrol": [
+  {
+   "source": "github:freebsd/freebsd-src sbin",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "camcontrol",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "captoinfo": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "captoinfo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "cat": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gcat",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "catman": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "catman",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ccdconfig": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "ccdconfig",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ccidadm": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "ccidadm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "cfdisk": [
   {
    "source": "https://manpages.debian.org/unstable/util-linux/index.html",
    "text": "cfdisk",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "cfgadm": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "cfgadm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "chage": [
@@ -119,12 +565,100 @@
    "when": "2026-12-21"
   }
  ],
+ "chcon": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gchcon",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "check-hostname": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "check-hostname",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "check-permissions": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "check-permissions",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "chfn": [
+  {
+   "source": "https://github.com/shadow-maint/shadow/src",
+   "text": "chfn",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "chgpasswd": [
+  {
+   "source": "https://github.com/shadow-maint/shadow/src",
+   "text": "chgpasswd",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "chgrp": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gchgrp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "chmod": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gchmod",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "chown": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gchown",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "chpasswd": [
+  {
+   "source": "https://github.com/shadow-maint/shadow/src",
+   "text": "chpasswd",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "chroot": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gchroot",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "chsh": [
   {
    "source": "https://en.wikipedia.org/wiki/Chsh",
    "text": "Command on Unix-like operating systems",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "cksum": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gcksum",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "clear": [
@@ -135,12 +669,146 @@
    "when": "2026-12-07"
   }
  ],
+ "clear_locks": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "clear_locks",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "clri": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "clri",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "clri",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "comcontrol": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "comcontrol",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "comm": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gcomm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "connstat": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "connstat",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "consadm": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "consadm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "conscontrol": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "conscontrol",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "conv_lp": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "conv_lp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "conv_lpd": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "conv_lpd",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "coreadm": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "coreadm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "coredumpctl": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "cp": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gcp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "cpustat": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "cpustat",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "crypt": [
   {
    "source": "https://en.wikipedia.org/wiki/Crypt_%28Unix%29",
    "text": "Obsolete encryption program",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "cryptoadm": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "cryptoadm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "csplit": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gcsplit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "csrutil": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "csrutil",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "cu": [
@@ -151,12 +819,212 @@
    "when": "2026-12-07"
   }
  ],
+ "cut": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gcut",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "datadm": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "datadm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "date": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gdate",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "dcheck": [
+  {
+   "source": "url:https://www.tuhs.org/cgi-bin/utree.pl?file=V7/usr/man/man1",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "dd": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gdd",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "decryptcore": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "decryptcore",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "defaults": [
+  {
+   "source": "wiki:Defaults (software)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "defaults",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "delpart": [
   {
    "source": "https://manpages.debian.org/unstable/util-linux/index.html",
    "text": "delpart",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "devattr": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "devattr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "devfree": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "devfree",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "devfsadm": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "devfsadm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "devinfo": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "devinfo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "devlinks": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "devlinks",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "devmatch": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "devmatch",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "devnm": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "devnm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "devprop": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "devprop",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "devreserv": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "devreserv",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "df": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "df_ufs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gdf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "dfmounts": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "dfmounts",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "dfmounts_nfs": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "dfmounts_nfs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "dfshares": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "dfshares",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "dfshares_nfs": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "dfshares_nfs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "dhclient": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "dhclient",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "dig": [
@@ -167,12 +1035,190 @@
    "when": "2026-12-07"
   }
  ],
+ "dir": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gdir",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "dircolors": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gdircolors",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "dirname": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gdirname",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "diskinfo": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "diskinfo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "diskscan": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "diskscan",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "diskutil": [
+  {
+   "source": "github:tldr-pages/tldr pages/osx",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "diskutil",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "dispadmin": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "dispadmin",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ditto": [
+  {
+   "source": "github:tldr-pages/tldr pages/osx",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "ditto",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "dladm": [
+  {
+   "source": "github:illumos/illumos-gate usr/src/man/man8",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "dladm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "dminfo": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "dminfo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "dns-sd": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "dns-sd",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "doas": [
   {
    "source": "https://en.wikipedia.org/wiki/Doas",
    "text": "Computer software",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "dot_clean": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "dot_clean",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "drutil": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "drutil",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "drvconfig": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "drvconfig",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "dscl": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "dtrace": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "dtrace",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "dtrace",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "dtruss": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "dtruss",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "dump": [
@@ -183,12 +1229,208 @@
    "when": "2026-12-07"
   }
  ],
+ "dumpadm": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "dumpadm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "dumpe2fs": [
+  {
+   "source": "github:tytso/e2fsprogs misc",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/tytso/e2fsprogs/misc",
+   "text": "dumpe2fs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "dumpfs": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "dumpfs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "dumpon": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "dumpon",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "e2freefrag": [
+  {
+   "source": "https://github.com/tytso/e2fsprogs/misc",
+   "text": "e2freefrag",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "e2fsck": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "e2image": [
+  {
+   "source": "https://github.com/tytso/e2fsprogs/misc",
+   "text": "e2image",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "e2label": [
+  {
+   "source": "https://github.com/tytso/e2fsprogs/misc",
+   "text": "e2label",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "e2undo": [
+  {
+   "source": "https://github.com/tytso/e2fsprogs/misc",
+   "text": "e2undo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "e4crypt": [
+  {
+   "source": "https://github.com/tytso/e2fsprogs/misc",
+   "text": "e4crypt",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "e4defrag": [
+  {
+   "source": "https://github.com/tytso/e2fsprogs/misc",
+   "text": "e4defrag",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "echo": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gecho",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ed": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "ged",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "edquota": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "edquota",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "eeprom": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "eeprom",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "efibootmgr": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "efibootmgr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "embedded_su": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "embedded_su",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "env": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "genv",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "eqn": [
   {
    "source": "https://en.wikipedia.org/wiki/Eqn_%28software%29",
    "text": "Preprocessor that formats equations for drawing",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "etherswitchcfg": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "etherswitchcfg",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "faillog": [
+  {
+   "source": "https://github.com/shadow-maint/shadow/src",
+   "text": "faillog",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "fcinfo": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "fcinfo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "fdesetup": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "fdesetup",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "fdetach": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "fdetach",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "fdformat": [
@@ -205,6 +1447,110 @@
    "text": "fdisk",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ff": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "ff",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ff_ufs": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "ff_ufs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ffsinfo": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "ffsinfo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "filefrag": [
+  {
+   "source": "https://github.com/tytso/e2fsprogs/misc",
+   "text": "filefrag",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "findsuper": [
+  {
+   "source": "https://github.com/tytso/e2fsprogs/misc",
+   "text": "findsuper",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "fiocompress": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "fiocompress",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "flowadm": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "flowadm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "fm": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "fm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "fmadm": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "fmadm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "fmdump": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "fmdump",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "fmstat": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "fmstat",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "fmthard": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "fmthard",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "format": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "format",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "fsck": [
@@ -231,12 +1577,280 @@
    "when": "2026-12-06"
   }
  ],
+ "fsck_ffs": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "fsck_ffs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "fsck_msdosfs": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "fsck_msdosfs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "fsck_pcfs": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "fsck_pcfs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "fsck_udfs": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "fsck_udfs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "fsck_ufs": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "fsck_ufs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "fsdb": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "fsdb",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "fsdb",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "fsdb_udfs": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "fsdb_udfs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "fsdb_ufs": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "fsdb_ufs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "fsirand": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "fsirand",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "fsirand",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "fsmap": [
+  {
+   "source": "https://github.com/tytso/e2fsprogs/misc",
+   "text": "fsmap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "fssnap": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "fssnap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "fssnap_ufs": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "fssnap_ufs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "fsstat": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "fsstat",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "fstyp": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "fstyp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "fuse2fs": [
+  {
+   "source": "https://github.com/tytso/e2fsprogs/misc",
+   "text": "fuse2fs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "fwflash": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "fwflash",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "fwtmp": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "fwtmp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "g[": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "g[",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "gdnsdomainname": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gdnsdomainname",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "gegrep": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gegrep",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "geom": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "geom",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "getdev": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "getdev",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "getdevpolicy": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "getdevpolicy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "getdgrp": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "getdgrp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "getsubids": [
+  {
+   "source": "https://github.com/shadow-maint/shadow/src",
+   "text": "getsubids",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "getty": [
   {
    "source": "https://manpages.debian.org/unstable/util-linux/index.html",
    "text": "getty",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "getvol": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "getvol",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "gpart": [
+  {
+   "source": "wiki:Gpart",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "gpasswd": [
+  {
+   "source": "github:shadow-maint/shadow man",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:shadow-maint/shadow src",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/shadow-maint/shadow/src",
+   "text": "gpasswd",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "gpioadm": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "gpioadm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "groff": [
@@ -247,12 +1861,166 @@
    "when": "2026-12-07"
   }
  ],
+ "groupadd": [
+  {
+   "source": "github:shadow-maint/shadow man",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:shadow-maint/shadow src",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/shadow-maint/shadow/src",
+   "text": "groupadd",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "groupadd",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "groupdel": [
+  {
+   "source": "https://github.com/shadow-maint/shadow/src",
+   "text": "groupdel",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "groupdel",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "groupmod": [
+  {
+   "source": "https://github.com/shadow-maint/shadow/src",
+   "text": "groupmod",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "groupmod",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "growfs": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "growfs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "growfs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "grpck": [
+  {
+   "source": "https://github.com/shadow-maint/shadow/src",
+   "text": "grpck",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "grpconv": [
+  {
+   "source": "https://github.com/shadow-maint/shadow/src",
+   "text": "grpconv",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "grpunconv": [
+  {
+   "source": "https://github.com/shadow-maint/shadow/src",
+   "text": "grpunconv",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "gsscred": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "gsscred",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "gunzip": [
   {
    "source": "model memory",
    "under": "memory.json (?)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "gupdatedb": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gupdatedb",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "gyes": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gyes",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "halt": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "halt",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "hastctl": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "hastctl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "hdid": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "hdid",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "hdiutil": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "hdiutil",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "hdparm": [
@@ -263,6 +2031,84 @@
    "when": "2026-12-07"
   }
  ],
+ "hextoalabel": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "hextoalabel",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "hostconfig": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "hostconfig",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "hostnamectl": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "hotplug": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "hotplug",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "i2cadm": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "i2cadm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "icheck": [
+  {
+   "source": "url:https://www.tuhs.org/cgi-bin/utree.pl?file=V7/usr/man/man1",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "idmap": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "idmap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "idsconfig": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "idsconfig",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "if_mpadm": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "if_mpadm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "ifconfig": [
   {
    "source": "https://en.wikipedia.org/wiki/Ifconfig",
@@ -271,12 +2117,136 @@
    "when": "2026-12-07"
   }
  ],
+ "ifparse": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "ifparse",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ikeadm": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "ikeadm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ikecert": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "ikecert",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "inetadm": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "inetadm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "inetconv": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "inetconv",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "info": [
   {
    "source": "https://en.wikipedia.org/wiki/Info_%28Unix%29",
    "text": "Command-line documentation and help utility",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "infocmp": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "infocmp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "init": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "init",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "init",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "inityp2l": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "inityp2l",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "insmod": [
+  {
+   "source": "github:kmod-project/kmod man",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "installboot": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "installboot",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "installer": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "installer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "installf": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "installf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "installgrub": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "installgrub",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "intrstat": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "intrstat",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "ionice": [
@@ -295,12 +2265,410 @@
    "when": "2026-12-07"
   }
  ],
+ "ip": [
+  {
+   "source": "github:iproute2/iproute2 man/man8",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ipaddrsel": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "ipaddrsel",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ipadm": [
+  {
+   "source": "github:illumos/illumos-gate usr/src/man/man8",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "ipadm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ipconfig": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "ipconfig",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ipdadm": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "ipdadm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ipf": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "ipf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "ipf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ipfstat": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "ipfstat",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ipfw": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "ipfw",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ipmon": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "ipmon",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ipmpstat": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "ipmpstat",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ipnat": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "ipnat",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ippool": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "ippool",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ipqosconf": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "ipqosconf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ipsecalgs": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "ipsecalgs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ipsecconf": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "ipsecconf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ipseckey": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "ipseckey",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "iscsiadm": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "iscsiadm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "isnsadm": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "isnsadm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "isosize": [
   {
    "source": "https://manpages.debian.org/unstable/util-linux/index.html",
    "text": "isosize",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "itadm": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "itadm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "java_home": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "java_home",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "jexec": [
+  {
+   "source": "github:freebsd/freebsd-src usr.sbin",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "jls": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "journalctl": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "k5srvutil": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "k5srvutil",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "kadmin": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "kadmin",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "kclient": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "kclient",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "kdb5_ldap_util": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "kdb5_ldap_util",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "kdb5_util": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "kdb5_util",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "kdcmgr": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "kdcmgr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "kill": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gkill",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "kldconfig": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "kldconfig",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "kldload": [
+  {
+   "source": "github:freebsd/freebsd-src sbin",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "kldload",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "kldstat": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "kldstat",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "kldunload": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "kldunload",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "kmutil": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "kmutil",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "kprop": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "kprop",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "kproplog": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "kproplog",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "kstat": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "kstat",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ktest": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "ktest",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "labelit": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "labelit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "labelit_hsfs": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "labelit_hsfs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "labelit_udfs": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "labelit_udfs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "labelit_ufs": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "labelit_ufs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "lastb": [
@@ -319,6 +2687,82 @@
    "when": "2026-12-07"
   }
  ],
+ "latencytop": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "latencytop",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "launchctl": [
+  {
+   "source": "github:tldr-pages/tldr pages/osx",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "launchctl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ldapaddent": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "ldapaddent",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ldapclient": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "ldapclient",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ldconfig": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "ldconfig",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "leaks": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "leaks",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "learn": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "libtool": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "glibtool",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "linux32": [
   {
    "source": "https://manpages.debian.org/unstable/util-linux/index.html",
@@ -335,12 +2779,244 @@
    "when": "2026-12-06"
   }
  ],
+ "lipo": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "lipo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "listdgrp": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "listdgrp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "llvm-lipo": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "llvm-lipo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "localectl": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "locator": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "locator",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "lockfs": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "lockfs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "lockstat": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "lockstat",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "lofiadm": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "lofiadm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "log": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "log",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "logadm": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "logadm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "logger": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "glogger",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "loginctl": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "logsave": [
+  {
+   "source": "https://github.com/tytso/e2fsprogs/misc",
+   "text": "logsave",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "lpadmin": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "lpadmin",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "lpfilter": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "lpfilter",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "lpforms": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "lpforms",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "lpget": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "lpget",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "lpmove": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "lpmove",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "lpset": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "lpset",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "lpshut": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "lpshut",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "lpstat": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "lpstat",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "lpsystem": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "lpsystem",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "lpusers": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "lpusers",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "lsappinfo": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "lsappinfo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "lsattr": [
+  {
+   "source": "github:tytso/e2fsprogs misc",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/tytso/e2fsprogs/misc",
+   "text": "lsattr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "lslogins": [
   {
    "source": "https://manpages.debian.org/unstable/util-linux/index.html",
    "text": "lslogins",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "lsmod": [
+  {
+   "source": "github:kmod-project/kmod man",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Lsmod",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "lsof": [
@@ -359,6 +3035,46 @@
    "when": "2026-12-07"
   }
  ],
+ "lsusb": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "luxadm": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "luxadm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mail.local": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "mail.local",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mailwrapper": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "mailwrapper",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "makedbm": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "makedbm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "makedepend": [
   {
    "source": "https://en.wikipedia.org/wiki/Makedepend",
@@ -367,12 +3083,120 @@
    "when": "2026-12-07"
   }
  ],
+ "makemap": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "makemap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "md5": [
   {
    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
    "text": "MD5",
    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "mdconfig": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "mdconfig",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mdfind": [
+  {
+   "source": "github:tldr-pages/tldr pages/osx",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "mdfind",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mdls": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "mdls",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mdmfs": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "mdmfs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mdutil": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "mdutil",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mk_hugefiles": [
+  {
+   "source": "https://github.com/tytso/e2fsprogs/misc",
+   "text": "mk_hugefiles",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mkdevalloc": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "mkdevalloc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mkdevmaps": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "mkdevmaps",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mke2fs": [
+  {
+   "source": "https://github.com/tytso/e2fsprogs/misc",
+   "text": "mke2fs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mke2fs-hurd": [
+  {
+   "source": "https://github.com/tytso/e2fsprogs/misc",
+   "text": "mke2fs-hurd",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mkfile": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "mkfile",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "mkfs": [
@@ -407,12 +3231,210 @@
    "when": "2026-12-06"
   }
  ],
+ "mkfs_pcfs": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "mkfs_pcfs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mkfs_udfs": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "mkfs_udfs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mkfs_ufs": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "mkfs_ufs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mklost+found": [
+  {
+   "source": "https://github.com/tytso/e2fsprogs/misc",
+   "text": "mklost+found",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mkpwdict": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "mkpwdict",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mksnap_ffs": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "mksnap_ffs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "modinfo": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "modinfo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "modload": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "modload",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "modprobe": [
   {
    "source": "https://en.wikipedia.org/wiki/Modprobe",
    "text": "Linux program",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "modunload": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "modunload",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mount_cd9660": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "mount_cd9660",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mount_fusefs": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "mount_fusefs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mount_hsfs": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "mount_hsfs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mount_msdosfs": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "mount_msdosfs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mount_nfs": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "mount_nfs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "mount_nfs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mount_nullfs": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "mount_nullfs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mount_pcfs": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "mount_pcfs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mount_smbfs": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "mount_smbfs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mount_tmpfs": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "mount_tmpfs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mount_udf": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "mount_udf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mount_udfs": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "mount_udfs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mount_ufs": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "mount_ufs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mount_unionfs": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "mount_unionfs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mountall": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "mountall",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mpathadm": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "mpathadm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "mpstat": [
@@ -423,12 +3445,210 @@
    "when": "2026-12-07"
   }
  ],
+ "msgid": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "msgid",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mvdir": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "mvdir",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ncheck": [
+  {
+   "source": "url:https://www.tuhs.org/cgi-bin/utree.pl?file=V7/usr/man/man1",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "ncheck",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ncheck_ufs": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "ncheck_ufs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ndd": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "ndd",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ndp": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "ndp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "netcat": [
   {
    "source": "https://en.wikipedia.org/wiki/Netcat",
    "text": "Computer networking utility",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "netstrategy": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "netstrategy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "nettop": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "nettop",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "networkctl": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "networkquality": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "networkquality",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "networksetup": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "networksetup",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "new_subid_range": [
+  {
+   "source": "https://github.com/shadow-maint/shadow/src",
+   "text": "new_subid_range",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "newaliases": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "newaliases",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "newfs": [
+  {
+   "source": "github:freebsd/freebsd-src sbin",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called newfs_ufs",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "newfs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "newfs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "newfs_msdos": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "newfs_msdos",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "newgidmap": [
+  {
+   "source": "https://github.com/shadow-maint/shadow/src",
+   "text": "newgidmap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "newkey": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "newkey",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "newuidmap": [
+  {
+   "source": "https://github.com/shadow-maint/shadow/src",
+   "text": "newuidmap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "newusers": [
+  {
+   "source": "https://github.com/shadow-maint/shadow/src",
+   "text": "newusers",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "nlsadmin": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "nlsadmin",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "nologin": [
+  {
+   "source": "https://github.com/shadow-maint/shadow/src",
+   "text": "nologin",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "nroff": [
@@ -439,6 +3659,30 @@
    "when": "2026-12-07"
   }
  ],
+ "nvmeadm": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "nvmeadm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "nvmecontrol": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "nvmecontrol",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "nvram": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "nvram",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "objdump": [
   {
    "source": "https://en.wikipedia.org/wiki/Objdump",
@@ -447,12 +3691,180 @@
    "when": "2026-12-07"
   }
  ],
+ "open": [
+  {
+   "source": "wiki:Open Programming Language",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "open",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "opensnoop": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "opensnoop",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "osascript": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "osascript",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pargs": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "partx": [
   {
    "source": "https://manpages.debian.org/unstable/util-linux/index.html",
    "text": "partx",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "passmgmt": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "passmgmt",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pathchk": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gpathchk",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pbcopy": [
+  {
+   "source": "github:tldr-pages/tldr pages/osx",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "pbcopy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pbind": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "pbind",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pbpaste": [
+  {
+   "source": "github:tldr-pages/tldr pages/osx",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "pbpaste",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pciconf": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "pcitool": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "pcitool",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pfctl": [
+  {
+   "source": "github:freebsd/freebsd-src sbin",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "pfctl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pfilctl": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "pfilctl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pfiles": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "pflowctl": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "pflowctl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "pgrep": [
@@ -471,12 +3883,152 @@
    "when": "2026-12-07"
   }
  ],
+ "pinky": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gpinky",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pkgadd": [
+  {
+   "source": "github:illumos/illumos-gate usr/src/man/man8",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "pkgadd",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pkgadm": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "pkgadm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pkgask": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "pkgask",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pkgchk": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "pkgchk",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pkgrm": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "pkgrm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pkgutil": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "pkgutil",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "plockstat": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "plockstat",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "plutil": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "plutil",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pmadm": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "pmadm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "pmap": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "pmconfig": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "pmconfig",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pmset": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "pmset",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pooladm": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "pooladm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "poolbind": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "poolbind",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "poolcfg": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "poolcfg",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "poolstat": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "poolstat",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "portsnap": [
@@ -487,12 +4039,378 @@
    "when": "2026-12-07"
   }
  ],
+ "powermetrics": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "powermetrics",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "powertop": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "powertop",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ppdmgr": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "ppdmgr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pppdump": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "pppdump",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pppoec": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "pppoec",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pppstats": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "pppstats",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pptadm": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "pptadm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "praudit": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "praudit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "print-service": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "print-service",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "printenv": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gprintenv",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "printf": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gprintf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "projadd": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "projadd",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "projdel": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "projdel",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "projmod": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "projmod",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "prstat": [
+  {
+   "source": "github:illumos/illumos-gate usr/src/man/man8",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "prstat",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "prtconf": [
+  {
+   "source": "github:illumos/illumos-gate usr/src/man/man8",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "prtconf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "prtdiag": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "prtdiag",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "prtpicl": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "prtpicl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "prtvtoc": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "prtvtoc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "psradm": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "psradm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "psrinfo": [
+  {
+   "source": "github:illumos/illumos-gate usr/src/man/man8",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "psrinfo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "psrset": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "psrset",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pstack": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "pstree": [
   {
    "source": "https://en.wikipedia.org/wiki/Pstree",
    "text": "Unix command that shows the running processes as a tree",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "ptree": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ptx": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gptx",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "purge": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "purge",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "putdev": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "putdev",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "putdgrp": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "putdgrp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pwck": [
+  {
+   "source": "https://github.com/shadow-maint/shadow/src",
+   "text": "pwck",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "pwck",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pwconv": [
+  {
+   "source": "https://github.com/shadow-maint/shadow/src",
+   "text": "pwconv",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "pwconv",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pwd": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gpwd",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pwpolicy": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "pwpolicy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pwunconv": [
+  {
+   "source": "https://github.com/shadow-maint/shadow/src",
+   "text": "pwunconv",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "qlmanage": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "qlmanage",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "quot": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "quot",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "quotacheck": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "quotacheck",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "quotacheck",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "quotaon": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "quotaon",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "raidctl": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "raidctl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ramdiskadm": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "ramdiskadm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "raw": [
@@ -503,12 +4421,36 @@
    "when": "2026-12-06"
   }
  ],
+ "rcapadm": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "rcapadm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rcorder": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "rcorder",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "rcp": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "rctladm": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "rctladm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "rdate": [
@@ -519,12 +4461,80 @@
    "when": "2026-12-07"
   }
  ],
+ "readlink": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "greadlink",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "realpath": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "grealpath",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "reboot": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "reboot",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "reboot",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "reboot",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "recoverdisk": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "recoverdisk",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "refer": [
   {
    "source": "https://en.wikipedia.org/wiki/Refer_%28software%29",
    "text": "Reference management software",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "rem_drv": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "rem_drv",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "remove_allocatable": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "remove_allocatable",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "removef": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "removef",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "rename.ul": [
@@ -535,12 +4545,124 @@
    "when": "2026-12-06"
   }
  ],
+ "repquota": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "repquota",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "reroot_seed": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "reroot_seed",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "resize2fs": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "resolvconf": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "resolvconf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "resolvectl": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "restore": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "restore",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "rlogin": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "rm": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "grm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rmdir": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "grmdir",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rmt": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "rmt",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rmvolmgr": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "rmvolmgr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "roleadd": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "roleadd",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "roledel": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "roledel",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rolemod": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "rolemod",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "root_archive": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "root_archive",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "route": [
@@ -551,12 +4673,60 @@
    "when": "2026-12-07"
   }
  ],
+ "routeadm": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "routeadm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "rsh": [
   {
    "source": "https://en.wikipedia.org/wiki/Remote_Shell",
    "text": "Command-line program",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "rtc": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "rtc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rtquery": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "rtquery",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rtsol": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "rtsol",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "runacct": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "runacct",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "runcon": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gruncon",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "runuser": [
@@ -567,12 +4737,156 @@
    "when": "2026-12-06"
   }
  ],
+ "sacadm": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "sacadm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "safeejectgpu": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "safeejectgpu",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "sar": [
   {
    "source": "https://en.wikipedia.org/wiki/Sar_%28Unix%29",
    "text": "Unix command to collect, report or save system activity information",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "sasinfo": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "sasinfo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "savecore": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "savecore",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "savecore",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "say": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "say",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sbdadm": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "sbdadm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "screencapture": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "screencapture",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "scutil": [
+  {
+   "source": "github:tldr-pages/tldr pages/osx",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "scutil",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sdef": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "sdef",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sdpadm": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "sdpadm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "security": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "security",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sed": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gsed",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sendmail": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "sendmail",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "seq": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gseq",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "setkey": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "setkey",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "setterm": [
@@ -591,6 +4905,130 @@
    "when": "2026-12-06"
   }
  ],
+ "sha1sum": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gsha1sum",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sha224sum": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gsha224sum",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sha256sum": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gsha256sum",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sha384sum": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gsha384sum",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sha512sum": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gsha512sum",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "share": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "share",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "shareall": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "shareall",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sharectl": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "sharectl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sharemgr": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "sharemgr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "shortcuts": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "shortcuts",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "shred": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gshred",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "shuf": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gshuf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "shutdown": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "shutdown",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "shutdown",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "shutdown",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sips": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "sips",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "slabtop": [
   {
    "source": "model memory",
@@ -599,12 +5037,124 @@
    "when": "2026-12-21"
   }
  ],
+ "sleep": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gsleep",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "smbadm": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "smbadm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "smbios": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "smbios",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "smbstat": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "smbstat",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "snoop": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "snoop",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sntp": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "sntp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "soconfig": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "soconfig",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "softwareupdate": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "softwareupdate",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sort": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gsort",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "spctl": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "spctl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "spell": [
   {
    "source": "https://en.wikipedia.org/wiki/Spell_%28Unix%29",
    "text": "Unix spell checking utility",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "spindump": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "spindump",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "split": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gsplit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sppptun": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "sppptun",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "spray": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "spray",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "ss": [
@@ -623,12 +5173,146 @@
    "when": "2026-12-07"
   }
  ],
+ "stat": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gstat",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "stdbuf": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gstdbuf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "stmfadm": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "stmfadm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "stmsboot": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "stmsboot",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "strace": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "strace",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "strclean": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "strclean",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "stty": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gstty",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sttydefs": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "sttydefs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "sulogin": [
   {
    "source": "https://manpages.debian.org/unstable/util-linux/index.html",
    "text": "sulogin",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "sum": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gsum",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "svcadm": [
+  {
+   "source": "github:illumos/illumos-gate usr/src/man/man8",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "svcadm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "svccfg": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "svccfg",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "svcs": [
+  {
+   "source": "github:illumos/illumos-gate usr/src/man/man1",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "sw_vers": [
+  {
+   "source": "github:tldr-pages/tldr pages/osx",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "sw_vers",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "swaplabel": [
@@ -639,12 +5323,130 @@
    "when": "2026-12-06"
   }
  ],
+ "sync": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gsync",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "syncinit": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "syncinit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "syncloop": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "syncloop",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "syncstat": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "syncstat",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "sysctl": [
   {
    "source": "https://en.wikipedia.org/wiki/Sysctl",
    "text": "Unix-like software that manages kernel attributes",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "sysdef": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "sysdef",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "syseventadm": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "syseventadm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sysrc": [
+  {
+   "source": "github:freebsd/freebsd-src usr.sbin",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "system_profiler": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "system_profiler",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "systemctl": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "systemsetup": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "systemsetup",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tac": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gtac",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tail": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gtail",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tapes": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "tapes",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tar": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gtar",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "taskset": [
@@ -663,12 +5465,124 @@
    "when": "2026-12-07"
   }
  ],
+ "tccutil": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "tccutil",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tcpdchk": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "tcpdchk",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tcpdmatch": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "tcpdmatch",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "tcpdump": [
   {
    "source": "https://en.wikipedia.org/wiki/Tcpdump",
    "text": "Data-network packet analyzer",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "tcpkey": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "tcpkey",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tee": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gtee",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "textutil": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "textutil",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "th_manage": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "th_manage",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tic": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "tic",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "time": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gtime",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "timedatectl": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "timeout": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gtimeout",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tmutil": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "tmutil",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tnchkdb": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "tnchkdb",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tnctl": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "tnctl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "tnftp": [
@@ -679,12 +5593,290 @@
    "when": "2026-12-07"
   }
  ],
+ "tninfo": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "tninfo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "touch": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gtouch",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tpmadm": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "tpmadm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tr": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gtr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tracepath": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "traceroute": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gtraceroute",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "trapstat": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "trapstat",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "true": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gtrue",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "truncate": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gtruncate",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tsort": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gtsort",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tty": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gtty",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ttyadm": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "ttyadm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tune2fs": [
+  {
+   "source": "github:tytso/e2fsprogs misc",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/tytso/e2fsprogs/misc",
+   "text": "tune2fs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tunefs": [
+  {
+   "source": "github:freebsd/freebsd-src sbin",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "tunefs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "tunefs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "txzonemgr": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "txzonemgr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tzreload": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "tzreload",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tzselect": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "tzselect",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "uadmin": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "uadmin",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "uclampset": [
   {
    "source": "https://manpages.debian.org/unstable/util-linux/index.html",
    "text": "uclampset",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ucodeadm": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "ucodeadm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ufsdump": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "ufsdump",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ufsrestore": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "ufsrestore",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "umbctl": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "umbctl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "uname": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "guname",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "unexpand": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gunexpand",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "uniq": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "guniq",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "units": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gunits",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "unlink": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gunlink",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "unshare_nfs": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "unshare_nfs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "update_drv": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "update_drv",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "updatehome": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "updatehome",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "uptime": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "guptime",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "useradd": [
@@ -695,12 +5887,134 @@
    "when": "2026-12-21"
   }
  ],
+ "userdel": [
+  {
+   "source": "github:shadow-maint/shadow src",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/shadow-maint/shadow/src",
+   "text": "userdel",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "userdel",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "usermod": [
+  {
+   "source": "github:shadow-maint/shadow man",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:shadow-maint/shadow src",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/shadow-maint/shadow/src",
+   "text": "usermod",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "usermod",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "users": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gusers",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "utmpdump": [
   {
    "source": "https://manpages.debian.org/unstable/util-linux/index.html",
    "text": "utmpdump",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "uucheck": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "uucheck",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "uucico": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "uucico",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "uucleanup": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "uucleanup",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "uusched": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "uusched",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "uuxqt": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "uuxqt",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "vdir": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gvdir",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "veriexec": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "veriexec",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "vipw": [
@@ -711,6 +6025,22 @@
    "when": "2026-12-07"
   }
  ],
+ "volcopy": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "volcopy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "vscanadm": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "vscanadm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "watch": [
   {
    "source": "https://en.wikipedia.org/wiki/Watch_%28command%29",
@@ -719,12 +6049,132 @@
    "when": "2026-12-07"
   }
  ],
+ "wc": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gwc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "whatis": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "whatis",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "which": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gwhich",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "who": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gwho",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "whoami": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gwhoami",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "whodo": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "whodo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "whois": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gwhois",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "wificonfig": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "wificonfig",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "wracct": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "wracct",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xargs": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "gxargs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xattr": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "xattr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xcode-select": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "xcode-select",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xcodebuild": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "xcodebuild",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xcrun": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "xcrun",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "xinit": [
   {
    "source": "https://en.wikipedia.org/wiki/Xinit",
    "text": "Xinit",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "xip": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "xip",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "xrdb": [
@@ -751,6 +6201,102 @@
    "when": "2026-12-21"
   }
  ],
+ "yaa": [
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "yaa",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ypinit": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "ypinit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ypmap2src": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "ypmap2src",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "yppoll": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "yppoll",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "yppush": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "yppush",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ypset": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "ypset",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ypstart": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "ypstart",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ypxfr": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "ypxfr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "zdb": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "zdb",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "zdump": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "zdump",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "zfs": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "zfs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "zfsbootcfg": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/sbin",
+   "text": "zfsbootcfg",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "zgrep": [
   {
    "source": "model memory",
@@ -759,12 +6305,84 @@
    "when": "2026-12-21"
   }
  ],
+ "zic": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "zic",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "zip": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "zoneadm": [
+  {
+   "source": "github:illumos/illumos-gate usr/src/man/man8",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "zoneadm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "zonecfg": [
+  {
+   "source": "github:illumos/illumos-gate usr/src/man/man8",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "zonecfg",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "zpool": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "zpool",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "zstreamdump": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "zstreamdump",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ztest": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "ztest",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ]
 }

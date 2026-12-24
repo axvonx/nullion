@@ -274,5 +274,201 @@
  "LIFO": {
   "score": 2.34,
   "confidence": 0.51
+ },
+ "Round-robin": {
+  "score": 2.23,
+  "confidence": 0.53
+ },
+ "Working Set": {
+  "score": 2.08,
+  "confidence": 0.63
+ },
+ "Aging": {
+  "score": 2.08,
+  "confidence": 0.61
+ },
+ "NFU": {
+  "score": 1.32,
+  "confidence": 0.68
+ },
+ "Enhanced second chance": {
+  "score": 1.7,
+  "confidence": 0.58
+ },
+ "Flush When Full": {
+  "score": 1.33,
+  "confidence": 0.57
+ },
+ "Marking algorithm": {
+  "score": 1.3,
+  "confidence": 0.66
+ },
+ "WSClock": {
+  "score": 1.28,
+  "confidence": 0.68
+ },
+ "AD-LRU": {
+  "score": 1.29,
+  "confidence": 0.38
+ },
+ "BPLRU": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "CART": {
+  "score": 0.83,
+  "confidence": 0.57
+ },
+ "CCF-LRU": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "CFDC": {
+  "score": 1.48,
+  "confidence": 0.24
+ },
+ "CFLRU": {
+  "score": 0.93,
+  "confidence": 0.7
+ },
+ "DBMIN": {
+  "score": 0.99,
+  "confidence": 0.52
+ },
+ "EAF": {
+  "score": 0.3,
+  "confidence": 0.88
+ },
+ "FAB": {
+  "score": 1.66,
+  "confidence": 0.16
+ },
+ "H2O": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "LFO": {
+  "score": 2.12,
+  "confidence": 0.0
+ },
+ "LRU-Threshold": {
+  "score": 1.03,
+  "confidence": 0.66
+ },
+ "LRU-WSR": {
+  "score": 1.34,
+  "confidence": 0.52
+ },
+ "Log2-SIZE": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "Lowest Latency First": {
+  "score": 0.5,
+  "confidence": 0.77
+ },
+ "S4LRU": {
+  "score": 0.98,
+  "confidence": 0.51
+ },
+ "SARC": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ "SEQ": {
+  "score": 0.92,
+  "confidence": 0.56
+ },
+ "EVA": {
+  "score": 0.93,
+  "confidence": 0.54
+ },
+ "LNC-R-W3": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "Leeway": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "CLIMB": {
+  "score": 0.52,
+  "confidence": 0.72
+ },
+ "DULO": {
+  "score": 1.8,
+  "confidence": 0.31
+ },
+ "FRD": {
+  "score": 2.16,
+  "confidence": 0.0
+ },
+ "HALP": {
+  "score": 1.91,
+  "confidence": 0.05
+ },
+ "LB-CLOCK": {
+  "score": 1.44,
+  "confidence": 0.56
+ },
+ "LRV": {
+  "score": 3.61,
+  "confidence": 0.12
+ },
+ "LUV": {
+  "score": 1.61,
+  "confidence": 0.19
+ },
+ "PBM": {
+  "score": 0.88,
+  "confidence": 0.57
+ },
+ "Parrot": {
+  "score": 0.51,
+  "confidence": 0.77
+ },
+ "Pitkow/Recker": {
+  "score": 0.3,
+  "confidence": 0.87
+ },
+ "RLR": {
+  "score": 1.51,
+  "confidence": 0.24
+ },
+ "Randomized marking": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "Raven": {
+  "score": 0.9,
+  "confidence": 0.53
+ },
+ "Scissorhands": {
+  "score": 0.76,
+  "confidence": 0.6
+ },
+ "SnapKV": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "UBM": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "ULC": {
+  "score": 2.23,
+  "confidence": 0.0
+ },
+ "VMIN": {
+  "score": 1.03,
+  "confidence": 0.5
+ },
+ "WOW": {
+  "score": 1.22,
+  "confidence": 0.37
+ },
+ "q-LRU": {
+  "score": 0.84,
+  "confidence": 0.72
  }
 }

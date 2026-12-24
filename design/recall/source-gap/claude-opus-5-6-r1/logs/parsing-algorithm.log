@@ -1,0 +1,20 @@
+--- opus call, 42s, exit 0, prompt 9910 chars, stdout 8471 chars
+ climbing method", "precedence-climbing"]}
+], "sources": [
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Parser_combinator", "path": "", "why": "combinator techniques and references"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Operator-precedence_parser", "path": "", "why": "describes precedence climbing and relatives"},
+{"kind": "url", "ref": "https://matt.might.net/articles/parsing-with-derivatives/", "path": "", "why": "derivative parsing overview"}
+]},
+{"kind": "Parsing for mildly context-sensitive grammars", "why": "The sources stop at context-free grammars, while these methods parse the richer formalisms used in linguistics.", "answers": [
+{"name": "TAG parsing", "aliases": ["tree-adjoining grammar parsing", "Vijay-Shanker and Joshi algorithm"]},
+{"name": "CCG parsing", "aliases": ["combinatory categorial grammar parsing", "CCG CKY"]},
+{"name": "LCFRS parsing", "aliases": ["linear context-free rewriting system parsing"]},
+{"name": "MCFG parsing", "aliases": ["multiple context-free grammar parsing"]},
+{"name": "PMCFG parsing", "aliases": ["parallel multiple context-free grammar parsing"]},
+{"name": "Range concatenation grammar parsing", "aliases": ["RCG parsing", "Boullier's algorithm"]}
+], "sources": [
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Mildly_context-sensitive_grammar_formalism", "path": "", "why": "lists the formalisms and their parsing"},
+{"kind": "github", "ref": "nltk/nltk", "path": "nltk/ccg", "why": "CCG chart parser"}
+]}
+]}
+stderr: usage: 7100 in, 5079 out

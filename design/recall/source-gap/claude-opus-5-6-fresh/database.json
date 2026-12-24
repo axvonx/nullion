@@ -1,0 +1,682 @@
+{
+ "cid": "database",
+ "model": "claude-opus-5-6",
+ "run": "fresh",
+ "gaps": [
+  {
+   "kind": "Recent vector databases",
+   "why": "Mostly post-2020 startup products without Wikipedia articles, and Superset and Trino connect to few of them.",
+   "answers": [
+    {
+     "name": "Qdrant",
+     "aliases": [
+      "qdrant db"
+     ]
+    },
+    {
+     "name": "Weaviate",
+     "aliases": []
+    },
+    {
+     "name": "Chroma",
+     "aliases": [
+      "ChromaDB",
+      "Chroma DB"
+     ]
+    },
+    {
+     "name": "LanceDB",
+     "aliases": [
+      "Lance DB"
+     ]
+    },
+    {
+     "name": "Vespa",
+     "aliases": [
+      "Vespa.ai"
+     ]
+    },
+    {
+     "name": "Marqo",
+     "aliases": []
+    },
+    {
+     "name": "Vald",
+     "aliases": []
+    },
+    {
+     "name": "Turbopuffer",
+     "aliases": [
+      "turbo puffer"
+     ]
+    },
+    {
+     "name": "MyScale",
+     "aliases": [
+      "MyScaleDB"
+     ]
+    },
+    {
+     "name": "Deep Lake",
+     "aliases": [
+      "DeepLake",
+      "Activeloop Deep Lake"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Vector databases",
+     "path": "",
+     "why": "category for this kind"
+    },
+    {
+     "kind": "github",
+     "ref": "langchain-ai/langchain-community",
+     "path": "libs/community/langchain_community/vectorstores",
+     "why": "one file per vector store integration"
+    },
+    {
+     "kind": "url",
+     "ref": "https://db-engines.com/en/ranking/vector+dbms",
+     "path": "",
+     "why": "ranked list of vector DBMSs"
+    }
+   ]
+  },
+  {
+   "kind": "Research prototypes named in papers",
+   "why": "Academic systems rarely get Wikipedia articles and never get BI or query-engine connectors.",
+   "answers": [
+    {
+     "name": "H-Store",
+     "aliases": [
+      "HStore"
+     ]
+    },
+    {
+     "name": "HyPer",
+     "aliases": [
+      "Hyper DB"
+     ]
+    },
+    {
+     "name": "Umbra",
+     "aliases": [
+      "Umbra DB"
+     ]
+    },
+    {
+     "name": "Peloton",
+     "aliases": [
+      "Peloton DB"
+     ]
+    },
+    {
+     "name": "NoisePage",
+     "aliases": [
+      "Noise Page"
+     ]
+    },
+    {
+     "name": "C-Store",
+     "aliases": [
+      "CStore"
+     ]
+    },
+    {
+     "name": "Volcano",
+     "aliases": []
+    },
+    {
+     "name": "Silo",
+     "aliases": [
+      "Silo DB"
+     ]
+    },
+    {
+     "name": "LeanStore",
+     "aliases": [
+      "Lean Store"
+     ]
+    },
+    {
+     "name": "GAMMA",
+     "aliases": [
+      "Gamma database machine"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://dbdb.io/browse?type=academic",
+     "path": "",
+     "why": "Database of Databases, academic project type"
+    },
+    {
+     "kind": "url",
+     "ref": "https://dbdb.io/browse",
+     "path": "",
+     "why": "full encyclopedia of DBMSs, including prototypes"
+    }
+   ]
+  },
+  {
+   "kind": "Embedded key-value libraries for one language ecosystem",
+   "why": "They live in GitHub repos and package registries, not in encyclopedia categories or SQL connector lists.",
+   "answers": [
+    {
+     "name": "BoltDB",
+     "aliases": [
+      "Bolt",
+      "bbolt"
+     ]
+    },
+    {
+     "name": "BadgerDB",
+     "aliases": [
+      "Badger"
+     ]
+    },
+    {
+     "name": "sled",
+     "aliases": [
+      "sled db"
+     ]
+    },
+    {
+     "name": "redb",
+     "aliases": []
+    },
+    {
+     "name": "NutsDB",
+     "aliases": [
+      "Nuts DB"
+     ]
+    },
+    {
+     "name": "BuntDB",
+     "aliases": [
+      "Bunt DB"
+     ]
+    },
+    {
+     "name": "MapDB",
+     "aliases": [
+      "Map DB"
+     ]
+    },
+    {
+     "name": "TinyDB",
+     "aliases": [
+      "Tiny DB"
+     ]
+    },
+    {
+     "name": "LiteDB",
+     "aliases": [
+      "Lite DB"
+     ]
+    },
+    {
+     "name": "UnQLite",
+     "aliases": [
+      "UnQL ite"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "avelino/awesome-go",
+     "path": "README.md",
+     "why": "section on databases implemented in Go"
+    },
+    {
+     "kind": "github",
+     "ref": "rust-unofficial/awesome-rust",
+     "path": "README.md",
+     "why": "database section lists Rust stores"
+    },
+    {
+     "kind": "url",
+     "ref": "https://dbdb.io/browse?type=open-source",
+     "path": "",
+     "why": "open-source DBMS listing"
+    }
+   ]
+  },
+  {
+   "kind": "Mobile, browser and local-first databases",
+   "why": "They are shipped as app-side SDKs or npm packages, which server connector lists and DBMS categories largely ignore.",
+   "answers": [
+    {
+     "name": "PouchDB",
+     "aliases": [
+      "Pouch DB"
+     ]
+    },
+    {
+     "name": "RxDB",
+     "aliases": [
+      "Rx DB"
+     ]
+    },
+    {
+     "name": "WatermelonDB",
+     "aliases": [
+      "Watermelon DB"
+     ]
+    },
+    {
+     "name": "ObjectBox",
+     "aliases": [
+      "Object Box"
+     ]
+    },
+    {
+     "name": "LokiJS",
+     "aliases": [
+      "Loki",
+      "Loki.js"
+     ]
+    },
+    {
+     "name": "NeDB",
+     "aliases": [
+      "Ne DB"
+     ]
+    },
+    {
+     "name": "GunDB",
+     "aliases": [
+      "GUN",
+      "gun.js"
+     ]
+    },
+    {
+     "name": "PGlite",
+     "aliases": [
+      "PG lite"
+     ]
+    },
+    {
+     "name": "Isar",
+     "aliases": [
+      "Isar Database"
+     ]
+    },
+    {
+     "name": "AlaSQL",
+     "aliases": [
+      "Ala SQL"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "alexanderop/awesome-local-first",
+     "path": "README.md",
+     "why": "lists local-first databases and sync engines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://rxdb.info/alternatives.html",
+     "path": "",
+     "why": "enumerates client-side database alternatives"
+    }
+   ]
+  },
+  {
+   "kind": "Chinese and other East Asian databases",
+   "why": "The sources are English-language and connector-led, so vendors known mainly in their home market are thinly covered.",
+   "answers": [
+    {
+     "name": "GaussDB",
+     "aliases": [
+      "Huawei GaussDB",
+      "Gauss DB"
+     ]
+    },
+    {
+     "name": "openGauss",
+     "aliases": [
+      "open Gauss"
+     ]
+    },
+    {
+     "name": "PolarDB",
+     "aliases": [
+      "Alibaba PolarDB",
+      "Polar DB"
+     ]
+    },
+    {
+     "name": "TDSQL",
+     "aliases": [
+      "Tencent TDSQL"
+     ]
+    },
+    {
+     "name": "KingbaseES",
+     "aliases": [
+      "Kingbase"
+     ]
+    },
+    {
+     "name": "GBase",
+     "aliases": [
+      "GBase 8a",
+      "GBase 8s"
+     ]
+    },
+    {
+     "name": "Dameng",
+     "aliases": [
+      "DM8",
+      "Dameng Database",
+      "DMDB"
+     ]
+    },
+    {
+     "name": "NebulaGraph",
+     "aliases": [
+      "Nebula Graph"
+     ]
+    },
+    {
+     "name": "Tibero",
+     "aliases": [
+      "TmaxSoft Tibero"
+     ]
+    },
+    {
+     "name": "Altibase",
+     "aliases": [
+      "Altibase HDB"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.modb.pro/dbRank",
+     "path": "",
+     "why": "ranking of Chinese databases"
+    },
+    {
+     "kind": "url",
+     "ref": "https://dbdb.io/browse?country=CN",
+     "path": "",
+     "why": "DBMSs by country of origin, China"
+    }
+   ]
+  },
+  {
+   "kind": "Recent serverless and cloud-native database services",
+   "why": "Young startup and hyperscaler services often lack their own Wikipedia article or are folded into the vendor's page.",
+   "answers": [
+    {
+     "name": "Neon",
+     "aliases": [
+      "Neon Postgres",
+      "NeonDB"
+     ]
+    },
+    {
+     "name": "PlanetScale",
+     "aliases": [
+      "Planet Scale"
+     ]
+    },
+    {
+     "name": "Turso",
+     "aliases": [
+      "Turso Database"
+     ]
+    },
+    {
+     "name": "Cloudflare D1",
+     "aliases": [
+      "D1"
+     ]
+    },
+    {
+     "name": "Xata",
+     "aliases": []
+    },
+    {
+     "name": "Google Cloud AlloyDB",
+     "aliases": [
+      "AlloyDB",
+      "Alloy DB"
+     ]
+    },
+    {
+     "name": "Amazon Aurora DSQL",
+     "aliases": [
+      "Aurora DSQL",
+      "DSQL"
+     ]
+    },
+    {
+     "name": "Amazon Timestream",
+     "aliases": [
+      "Timestream",
+      "AWS Timestream"
+     ]
+    },
+    {
+     "name": "Amazon Keyspaces",
+     "aliases": [
+      "AWS Keyspaces",
+      "Keyspaces"
+     ]
+    },
+    {
+     "name": "Nile",
+     "aliases": [
+      "Nile Postgres",
+      "thenile"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://aws.amazon.com/products/databases/",
+     "path": "",
+     "why": "lists every AWS database service"
+    },
+    {
+     "kind": "url",
+     "ref": "https://cloud.google.com/products/databases",
+     "path": "",
+     "why": "lists Google Cloud databases"
+    },
+    {
+     "kind": "url",
+     "ref": "https://dbdb.io/browse?type=commercial",
+     "path": "",
+     "why": "commercial DBMS listing"
+    }
+   ]
+  },
+  {
+   "kind": "Time-series databases from monitoring and IoT",
+   "why": "They are filed under time series or monitoring rather than relational or NoSQL, and many have no article.",
+   "answers": [
+    {
+     "name": "VictoriaMetrics",
+     "aliases": [
+      "Victoria Metrics"
+     ]
+    },
+    {
+     "name": "QuestDB",
+     "aliases": [
+      "Quest DB"
+     ]
+    },
+    {
+     "name": "TDengine",
+     "aliases": [
+      "TD engine"
+     ]
+    },
+    {
+     "name": "Apache IoTDB",
+     "aliases": [
+      "IoTDB"
+     ]
+    },
+    {
+     "name": "GreptimeDB",
+     "aliases": [
+      "Greptime"
+     ]
+    },
+    {
+     "name": "OpenTSDB",
+     "aliases": [
+      "Open TSDB"
+     ]
+    },
+    {
+     "name": "KairosDB",
+     "aliases": [
+      "Kairos DB"
+     ]
+    },
+    {
+     "name": "M3DB",
+     "aliases": [
+      "M3"
+     ]
+    },
+    {
+     "name": "CnosDB",
+     "aliases": [
+      "Cnos DB"
+     ]
+    },
+    {
+     "name": "RRDtool",
+     "aliases": [
+      "RRD",
+      "round-robin database tool"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Time series software",
+     "path": "",
+     "why": "category for time-series systems"
+    },
+    {
+     "kind": "github",
+     "ref": "xephonhq/awesome-time-series-database",
+     "path": "README.md",
+     "why": "curated list of time-series databases"
+    },
+    {
+     "kind": "url",
+     "ref": "https://db-engines.com/en/ranking/time+series+dbms",
+     "path": "",
+     "why": "ranked list of time-series DBMSs"
+    }
+   ]
+  },
+  {
+   "kind": "Home-computer and DOS-era database programs",
+   "why": "Consumer packages of the 1980s and early 1990s are filed under platform or office software, if they are documented at all.",
+   "answers": [
+    {
+     "name": "PC-File",
+     "aliases": [
+      "PC File",
+      "PCFile"
+     ]
+    },
+    {
+     "name": "pfs:File",
+     "aliases": [
+      "PFS File"
+     ]
+    },
+    {
+     "name": "DB Master",
+     "aliases": [
+      "DBMaster"
+     ]
+    },
+    {
+     "name": "Superbase",
+     "aliases": [
+      "Superbase 64"
+     ]
+    },
+    {
+     "name": "Reflex",
+     "aliases": [
+      "Borland Reflex"
+     ]
+    },
+    {
+     "name": "Q&A",
+     "aliases": [
+      "Symantec Q&A",
+      "Q and A"
+     ]
+    },
+    {
+     "name": "Lotus Approach",
+     "aliases": [
+      "Approach"
+     ]
+    },
+    {
+     "name": "Cardbox",
+     "aliases": []
+    },
+    {
+     "name": "DataEase",
+     "aliases": [
+      "Data Ease"
+     ]
+    },
+    {
+     "name": "Masterfile",
+     "aliases": [
+      "Campbell Masterfile"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://winworldpc.com/library/applications",
+     "path": "",
+     "why": "archive of vintage applications, including databases"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Desktop database application development tools",
+     "path": "",
+     "why": "desktop database packages"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "dictionary with entries for older database products"
+    }
+   ]
+  }
+ ]
+}

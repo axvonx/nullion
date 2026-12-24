@@ -1,0 +1,21 @@
+--- opus call, 36s, exit 0, prompt 9467 chars, stdout 8674 chars
+["RTS", "test impact analysis"]},
+{"name": "test suite minimization", "aliases": ["test suite reduction"]},
+{"name": "bounded exhaustive testing", "aliases": ["small scope testing"]}],
+"sources": [
+{"kind": "github", "ref": "uds-se/fuzzingbook", "path": "notebooks", "why": "one chapter per generation technique"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Regression_testing", "path": "", "why": "covers selection, minimization and prioritization"}]},
+{"kind": "security testing methods", "why": "Wikipedia files these under computer security instead of software testing, and the security source trees were not harvested.", "answers": [
+{"name": "penetration testing", "aliases": ["pentesting", "pen testing", "pentest"]},
+{"name": "dynamic application security testing", "aliases": ["DAST"]},
+{"name": "interactive application security testing", "aliases": ["IAST"]},
+{"name": "red teaming", "aliases": ["red team testing", "red team exercise"]},
+{"name": "vulnerability scanning", "aliases": ["vulnerability assessment"]},
+{"name": "breach and attack simulation", "aliases": ["BAS"]},
+{"name": "authorization testing", "aliases": ["access control testing"]},
+{"name": "abuse case testing", "aliases": ["misuse case testing"]}],
+"sources": [
+{"kind": "github", "ref": "OWASP/wstg", "path": "document", "why": "OWASP Web Security Testing Guide"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Application_security", "path": "", "why": "names DAST, IAST and related methods"}]}
+]}
+stderr: usage: 6685 in, 4864 out

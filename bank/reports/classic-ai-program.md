@@ -458,3 +458,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/classic-ai-program.md: 4.
 - Left for you in the Inbox: 3 (2 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 02:01 UTC (Sonnet; its 6 unsure to Opus, which answered 6; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (68): ACRONYM, BACON, BlackBox, Boss, CARMEN, CHORAL, Chaff, CuneiForm, DLV, Emily Howell, Eurotra, Freddy, FreeLing, Fuego, GIZA++, GNU Backgammon, GOCR, GRASP, Gecode, Glaurung, Handtalk, Kismet, LAMA, LUNAR, LingPipe, METEO, MEXICA, MINSTREL, MOOS, MiniSat, NLTK, NONLIN, O-Plan, Orocos, PAM, PROMT, Quackle, SAINT, SAM, SATPLAN, SETHEO, SIPE, Simplify, Smodels, Stanford CoreNLP, TALE-SPIN, TLPlan, Tesseract, The Many Faces of Go, The Painting Fool, UCPOP, VISIONS, VLFeat, VXL, WISARD, Waldmeister, WalkSAT, Yices, Zen, clasp, zChaff, Absity, KODIAK, MARGIE, MOPTRANS, MUMBLE, POLITICS, QUALM.
+- Folded into an existing answer as an alias (1): SHOP2 -> SHOP.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/classic-ai-program.md: 2.
+- Left for you in the Inbox: 4 (3 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

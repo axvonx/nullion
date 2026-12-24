@@ -1,0 +1,25 @@
+{
+ "since": "dfcdb507",
+ "new": 33,
+ "flags": [
+  {
+   "name": "Kolba-Parks algorithm",
+   "v": "same",
+   "why": "Same Kolba-Parks prime-factor algorithm under another suffix",
+   "of": "Kolba-Parks FFT"
+  },
+  {
+   "name": "Radix-2^3 FFT",
+   "v": "same",
+   "why": "Same radix-2^3 algorithm, with and without the FFT suffix",
+   "of": "Radix-2^3"
+  },
+  {
+   "name": "Singleton's FFT",
+   "v": "same",
+   "why": "Same Singleton mixed-radix FFT, possessive spelling",
+   "of": "Singleton FFT"
+  }
+ ],
+ "applied": true
+}

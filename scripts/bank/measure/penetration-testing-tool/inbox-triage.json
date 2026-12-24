@@ -19,6 +19,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": "Separate arp-scan program that fingerprints hosts over ARP"
+  },
+  {
+   "first_why": "Script bundled with arp-scan; unclear if it counts separately.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Separate arp-scan program that fingerprints hosts over ARP"
   }
  ],
  "$ arpfetch": [
@@ -64,6 +74,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
+   "why": "netsniff-ng autonomous system traceroute used for network recon"
+  },
+  {
+   "first_why": "netsniff-ng toolkit component; may be a command inside a tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
    "why": "netsniff-ng autonomous system traceroute used for network recon"
   }
  ],
@@ -123,6 +143,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": "Aircrack-ng suite helper server program used with easside-ng"
+  },
+  {
+   "first_why": "Aircrack-ng suite helper; may be a command inside a tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Aircrack-ng suite helper server program used with easside-ng"
   }
  ],
  "$ calc_stat": [
@@ -144,6 +174,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Cannot identify the source package or purpose"
+  },
+  {
+   "first_why": "Helper script, probably not a standalone named tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Cannot identify the source package or purpose"
   }
  ],
@@ -178,6 +218,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Cisco Global Exploiter; cge.pl is its program name"
+  },
+  {
+   "first_why": "Cisco Global Exploiter script; real but listed by filename.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Cisco Global Exploiter; cge.pl is its program name"
   }
  ],
@@ -237,6 +287,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
    "why": "Cannot identify the tool or its parent package"
+  },
+  {
+   "first_why": "Obscure Kali tool; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Cannot identify the tool or its parent package"
   }
  ],
  "$ dcrack": [
@@ -271,6 +331,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
    "why": "Unknown Kali entry; identity unclear"
+  },
+  {
+   "first_why": "Obscure Kali entry; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Unknown Kali entry; identity unclear"
   }
  ],
  "$ dhcpig-web": [
@@ -293,6 +363,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
    "why": "Cannot confirm a separate DHCPig web front-end exists"
+  },
+  {
+   "first_why": "Web front-end for DHCPig, a DHCP exhaustion tool; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Cannot confirm a separate DHCPig web front-end exists"
   }
  ],
  "$ dhcpx": [
@@ -314,6 +394,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Unknown DHCP tool; identity unclear"
+  },
+  {
+   "first_why": "Obscure DHCP tool; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Unknown DHCP tool; identity unclear"
   }
  ],
@@ -349,6 +439,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
    "why": "Unknown Kali listing"
+  },
+  {
+   "first_why": "Obscure Kali listing; unclear what it is, and the name carries a stray '$ ' prefix.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Unknown Kali listing"
   }
  ],
  "$ hURL": [
@@ -370,6 +470,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
+   "why": "hURL, Kali hex/URL encoding utility used in web testing"
+  },
+  {
+   "first_why": "hURL is a hex/URL encoder utility; marginal pentest tool, name has '$ ' prefix artifact",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
    "why": "hURL, Kali hex/URL encoding utility used in web testing"
   }
  ],
@@ -405,6 +515,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
    "why": "Kali command of unknown package; cannot tell if standalone tool"
+  },
+  {
+   "first_why": "Unknown utility; cannot confirm",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Kali command of unknown package; cannot tell if standalone tool"
   }
  ],
  "$ mfbc": [
@@ -427,6 +547,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
    "why": "Unknown Kali command; possibly component of an NFC package"
+  },
+  {
+   "first_why": "Obscure; likely NFC/Mifare utility",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Unknown Kali command; possibly component of an NFC package"
   }
  ],
  "$ mfile": [
@@ -448,6 +578,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Unknown Kali command; package unclear"
+  },
+  {
+   "first_why": "Obscure utility; cannot confirm",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Unknown Kali command; package unclear"
   }
  ],
@@ -474,6 +614,13 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": "mitmrelay is a real MITM relay tool (Kali), name is typable as mitmrelay."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "mitmrelay is a real MITM relay tool packaged in Kali."
   }
  ],
  "$ mkvcalcproba": [
@@ -541,6 +688,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": "Standalone Kali packet display tool"
+  },
+  {
+   "first_why": "Obscure packet utility",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Standalone Kali packet display tool"
   }
  ],
  "$ procan": [
@@ -599,6 +756,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
    "why": "Unknown Kali command; package unclear"
+  },
+  {
+   "first_why": "Obscure; cannot confirm",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Unknown Kali command; package unclear"
   }
  ],
  "$ sd-c": [
@@ -620,6 +787,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Unknown Kali command; package unclear"
+  },
+  {
+   "first_why": "Obscure; cannot confirm",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Unknown Kali command; package unclear"
   }
  ],
@@ -643,6 +820,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
    "why": "Unknown Kali command; cannot tell its parent package or purpose"
+  },
+  {
+   "first_why": "Obscure; cannot confirm",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Unknown Kali command; cannot tell its parent package or purpose"
   }
  ],
  "$ strato": [
@@ -664,6 +851,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Unknown Kali command; purpose unclear"
+  },
+  {
+   "first_why": "Kali-listed IPv6 tool from the Strato set? unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Unknown Kali command; purpose unclear"
   }
  ],
@@ -687,6 +884,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
    "why": "Unknown Kali command; purpose unclear"
+  },
+  {
+   "first_why": "Obscure Kali-listed tool; unclear purpose",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Unknown Kali command; purpose unclear"
   }
  ],
  "$ userchan-tester": [
@@ -709,6 +916,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
    "why": "Unknown Kali command; purpose unclear"
+  },
+  {
+   "first_why": "Obscure Kali tool; unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Unknown Kali command; purpose unclear"
   }
  ],
  "$ webfuzz": [
@@ -730,6 +947,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Generic-sounding name; cannot identify the specific tool"
+  },
+  {
+   "first_why": "Web fuzzer in Kali; generic name, uncertain",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Generic-sounding name; cannot identify the specific tool"
   }
  ],
@@ -755,6 +982,15 @@
    "verdict": "reject",
    "when": "2026-12-18 02:54 UTC",
    "why": "Shell-prompt fragment of a command, not a tool name as typed"
+  }
+ ],
+ "AADInternals": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "AADInternals is a real Azure AD admin/offensive toolkit."
   }
  ],
  "APKStudio": [
@@ -791,6 +1027,18 @@
    "verdict": "reject",
    "when": "2026-12-18 02:54 UTC",
    "why": "Collection of AWS tools and scripts, not one tool"
+  }
+ ],
+ "AWS-IAM-Privilege-Escalation": [
+  {
+   "first_why": "Rhino Security's repo of escalation methods and scripts; unclear tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Repository of escalation methods and scripts, not a named tool."
   }
  ],
  "Androguard": [
@@ -841,6 +1089,15 @@
    "why": "Android app static analysis tool used in mobile security assessments"
   }
  ],
+ "AntSword": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "AntSword is a real webshell management tool used in pentests."
+  }
+ ],
  "Appmon": [
   {
    "first_why": "Frida-based mobile app monitor; borderline.",
@@ -881,6 +1138,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Named DoD vulnerability scanning suite built on Tenable Nessus"
+  },
+  {
+   "first_why": "ACAS is a DoD vulnerability scanning suite built on Nessus; plausible but a program suite.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Named DoD vulnerability scanning suite built on Tenable Nessus"
   }
  ],
@@ -979,6 +1246,25 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": "Python security code scanner listed in awesome-pentest"
+  },
+  {
+   "first_why": "Python static security linter; code analysis, not pentesting proper.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Python security code scanner listed in awesome-pentest"
+  }
+ ],
+ "Behinder": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Behinder is a real webshell management tool used by red teams."
   }
  ],
  "BinDiff": [
@@ -1000,6 +1286,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Binary diffing tool used for patch analysis in exploit work"
+  },
+  {
+   "first_why": "Binary diffing tool; reverse engineering, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Binary diffing tool used for patch analysis in exploit work"
   }
  ],
@@ -1034,6 +1330,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Reverse engineering platform used in exploit development"
+  },
+  {
+   "first_why": "Reverse engineering platform; scope includes debugger-like exploit aids but unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Reverse engineering platform used in exploit development"
   }
  ],
@@ -1192,6 +1498,18 @@
    "why": "COPS is a historic Unix vulnerability scanner, in scope as vulnerability scanner"
   }
  ],
+ "CS Suite": [
+  {
+   "first_why": "CS Suite is a cloud security auditing tool; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Cloud security assessment suite that finds misconfigurations."
+  }
+ ],
  "Caido CLI": [
   {
    "of": "Caido",
@@ -1244,6 +1562,25 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": "Internet-scan search platform widely used for pentest recon"
+  },
+  {
+   "first_why": "Internet search engine for recon; a service rather than program",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Internet-scan search platform widely used for pentest recon"
+  }
+ ],
+ "Certify": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Certify is a real SpecterOps AD CS attack tool."
   }
  ],
  "Chainsaw": [
@@ -1294,6 +1631,87 @@
    "why": "MITRE traffic decoder framework for analysis, not testing"
   }
  ],
+ "Cloud Sniper": [
+  {
+   "first_why": "Cloud Sniper is more a defensive security operations platform.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Defensive cloud incident-response and SOC platform, not a testing tool."
+  }
+ ],
+ "Cloud-Katana": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Cloud-Katana is a real tool for simulating cloud attacks."
+  }
+ ],
+ "CloudBrute": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "CloudBrute is a real cloud enumeration tool."
+  }
+ ],
+ "CloudFox": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "CloudFox is a real cloud pentest enumeration tool."
+  }
+ ],
+ "CloudGoat": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Intentionally vulnerable AWS environment for training."
+  }
+ ],
+ "CloudMapper": [
+  {
+   "first_why": "CloudMapper is an AWS visualization and auditing tool, not clearly offensive.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Duo Labs AWS mapping and audit tool used in cloud assessments."
+  }
+ ],
+ "Cloudmarker": [
+  {
+   "first_why": "Cloudmarker is a cloud monitoring and audit framework, defensive.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Defensive cloud monitoring framework."
+  }
+ ],
+ "Counterfit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Counterfit is Microsoft's real AI security assessment tool."
+  }
+ ],
  "CryptHook": [
   {
    "first_why": "Obscure crypto hooking tool; fit uncertain.",
@@ -1338,6 +1756,28 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": "Rizin reverse engineering GUI used in exploit work"
+  },
+  {
+   "first_why": "Reverse engineering GUI for Rizin; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Rizin reverse engineering GUI used in exploit work"
+  }
+ ],
+ "Cycript": [
+  {
+   "first_why": "Cycript is a runtime inspection tool; pentest use on iOS but borderline.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "iOS runtime manipulation tool widely used in iOS app pentesting."
   }
  ],
  "DET (Data Exfiltration Toolkit)": [
@@ -1353,6 +1793,13 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:47 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:18 UTC",
    "why": ""
   }
  ],
@@ -1382,6 +1829,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:47 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:18 UTC",
+   "why": ""
   }
  ],
  "Decker": [
@@ -1408,6 +1862,15 @@
    "why": "Encoding and decoding tool built for pentesters"
   }
  ],
+ "Deepfence ThreatMapper": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Cloud security posture/vulnerability platform, not a penetration testing tool; same as ThreatMapper."
+  }
+ ],
  "DefectDojo": [
   {
    "outcome": "rejected",
@@ -1427,6 +1890,18 @@
    "verdict": "reject",
    "when": "2026-12-18 02:54 UTC",
    "why": "File type and packer identifier for reverse engineering, not pentesting"
+  }
+ ],
+ "Detectify": [
+  {
+   "first_why": "Detectify is a commercial web vulnerability scanner; fits vuln scanners, but SaaS.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Commercial web vulnerability scanner; vulnerability scanners are an in-scope sub-kind."
   }
  ],
  "Dharma": [
@@ -1461,6 +1936,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": "Named Docker host weakness auditor, listed in Awesome-Pentest"
+  },
+  {
+   "first_why": "Docker security auditing script; defensive benchmark, not clearly pentesting",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Named Docker host weakness auditor, listed in Awesome-Pentest"
   }
  ],
  "Dradis": [
@@ -1491,6 +1976,15 @@
    "verdict": "reject",
    "when": "2026-12-18 02:54 UTC",
    "why": "General-purpose dynamic binary instrumentation framework, not a pentest tool"
+  }
+ ],
+ "ElectricEye": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "AWS security posture monitoring tool, not pentesting."
   }
  ],
  "Endgame": [
@@ -1524,6 +2018,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Metadata extractor used in OSINT recon"
+  },
+  {
+   "first_why": "Metadata tool; used in OSINT but general purpose",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Metadata extractor used in OSINT recon"
   }
  ],
@@ -1559,6 +2063,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
    "why": "Cannot identify which tool this name refers to"
+  },
+  {
+   "first_why": "Obscure; unclear identity",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Cannot identify which tool this name refers to"
   }
  ],
  "Faraday Agent Dispatcher": [
@@ -1571,6 +2085,18 @@
    "verdict": "reject",
    "when": "2026-12-18 02:54 UTC",
    "why": "Supporting component of the Faraday platform"
+  }
+ ],
+ "FestIN": [
+  {
+   "first_why": "FestIN is an S3 bucket discovery tool; recon, but obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "S3 bucket discovery tool for reconnaissance."
   }
  ],
  "Fing": [
@@ -1615,6 +2141,15 @@
    "why": "Fridump is a Frida-based memory dumper used in mobile testing."
   }
  ],
+ "GATTacker": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "GATTacker is a real BLE man-in-the-middle testing tool."
+  }
+ ],
  "GDB": [
   {
    "first_why": "General-purpose debugger; scope counts debuggers only when used in exploit work.",
@@ -1634,6 +2169,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
+   "why": "GNU Debugger, a named debugger widely used in exploit development"
+  },
+  {
+   "first_why": "General-purpose debugger; scope counts debuggers only when used in exploit work.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
    "why": "GNU Debugger, a named debugger widely used in exploit development"
   }
  ],
@@ -1685,6 +2230,42 @@
    "why": "Named secret scanner used in pentest recon"
   }
  ],
+ "Goby": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Goby is a real attack surface and vulnerability scanner."
+  }
+ ],
+ "Godzilla": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Godzilla is a real webshell management tool used by red teams."
+  }
+ ],
+ "GraphRunner": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "GraphRunner is a real Microsoft Graph post-exploitation toolset."
+  }
+ ],
+ "GrayhatWarfare": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "GrayhatWarfare is a real public bucket search engine used in recon."
+  }
+ ],
  "H26Forge": [
   {
    "first_why": "H.264/H.265 video fuzzing tool; niche but real",
@@ -1729,6 +2310,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": "Website copier used in recon and phishing site cloning"
+  },
+  {
+   "first_why": "Website copier; used in recon but general purpose",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Website copier used in recon and phishing site cloning"
   }
  ],
  "Haiti": [
@@ -1759,6 +2350,15 @@
    "verdict": "accept",
    "when": "2026-12-18 02:54 UTC",
    "why": "Security-oriented network traffic language and framework for testing."
+  }
+ ],
+ "Hammer": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Hammer is a cloud security posture scanner, not pentesting."
   }
  ],
  "HiddenEye-Legacy": [
@@ -1842,6 +2442,15 @@
    "why": "PE crypter for AV evasion, packaged in Kali"
   }
  ],
+ "IAM Zero": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "IAM policy least-privilege tool, defensive."
+  }
+ ],
  "IDA Pro": [
   {
    "first_why": "Disassembler used in reverse engineering and exploit work; not squarely pentest",
@@ -1915,6 +2524,24 @@
    "why": "General-purpose hex editor, not a pentest tool"
   }
  ],
+ "InfraScan": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Defensive infrastructure scanning tool."
+  }
+ ],
+ "InsightAppSec": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Rapid7 InsightAppSec is a real web vulnerability scanner."
+  }
+ ],
  "Intensio Obfuscator": [
   {
    "first_why": "Obfuscator, not clearly a pentest tool",
@@ -1925,6 +2552,18 @@
    "verdict": "reject",
    "when": "2026-12-18 02:54 UTC",
    "why": "Generic Python code obfuscator, not a testing tool"
+  }
+ ],
+ "Intruder": [
+  {
+   "first_why": "Intruder is a commercial vulnerability scanner; name ambiguous with Burp Intruder.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Intruder.io is a real commercial vulnerability scanner, distinct from Burp's module."
   }
  ],
  "Inzider": [
@@ -1958,6 +2597,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Joomla Vulnerability Component Scanner, listed in awesome-pentest"
+  },
+  {
+   "first_why": "JCS ambiguous; likely Java Class Sniffer-like tool, unclear identity",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Joomla Vulnerability Component Scanner, listed in awesome-pentest"
   }
  ],
@@ -2007,6 +2656,17 @@
    "verdict": "alias",
    "when": "2026-12-22 05:47 UTC",
    "why": "Edition of the JEB decompiler"
+  },
+  {
+   "first_why": "JEB decompiler variant; reverse engineering, unclear scope",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "JEB",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Edition of the JEB decompiler"
   }
  ],
  "JEB Android": [
@@ -2031,6 +2691,17 @@
    "verdict": "alias",
    "when": "2026-12-22 05:47 UTC",
    "why": "Edition of the JEB decompiler"
+  },
+  {
+   "first_why": "JEB decompiler variant; reverse engineering, unclear scope",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "JEB",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Edition of the JEB decompiler"
   }
  ],
  "JS LOIC": [
@@ -2040,6 +2711,15 @@
    "verdict": "accept",
    "when": "2026-12-18 02:54 UTC",
    "why": "JavaScript LOIC DoS stress tool, listed in pentest lists"
+  }
+ ],
+ "KICS": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "IaC static analysis, defensive."
   }
  ],
  "KLEE": [
@@ -2089,6 +2769,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:47 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:18 UTC",
+   "why": ""
   }
  ],
  "Kismet capture for TI CC2540 (kismet_cap_ti_cc_2540)": [
@@ -2104,6 +2791,13 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:47 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:18 UTC",
    "why": ""
   }
  ],
@@ -2121,6 +2815,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:47 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:18 UTC",
+   "why": ""
   }
  ],
  "Kismet logtools (kismetdb_clean)": [
@@ -2136,6 +2837,13 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:47 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:18 UTC",
    "why": ""
   }
  ],
@@ -2214,6 +2922,15 @@
    "why": "Low Orbit Ion Cannon, named network stress/DoS testing tool"
   }
  ],
+ "Lambda Guard": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Lambda auditing tool, defensive."
+  }
+ ],
  "Laudanum": [
   {
    "first_why": "Collection of injectable web shells; scripts, borderline",
@@ -2224,6 +2941,18 @@
    "verdict": "accept",
    "when": "2026-12-18 02:54 UTC",
    "why": "Named web shell injection toolkit used in pentests, like PowerSploit"
+  }
+ ],
+ "Leonidas": [
+  {
+   "first_why": "Leonidas simulates AWS attacks for detection testing; red-team-ish.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Cloud attack simulation framework used in red teaming."
   }
  ],
  "Lunar": [
@@ -2286,6 +3015,15 @@
    "why": "Server component of Merlin C2"
   }
  ],
+ "Metabadger": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Defensive tool for AWS metadata service hardening."
+  }
+ ],
  "Metaforge": [
   {
    "first_why": "Metaforge obscure; purpose unverified",
@@ -2327,6 +3065,25 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": "Standalone MCP server program driving Metasploit, packaged in Kali"
+  },
+  {
+   "first_why": "MetasploitMCP is an MCP server wrapper for Metasploit; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Standalone MCP server program driving Metasploit, packaged in Kali"
+  }
+ ],
+ "MicroBurst": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "MicroBurst is a real NetSPI Azure security testing toolkit."
   }
  ],
  "Microsoft Baseline Security Analyzer": [
@@ -2348,6 +3105,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Named Windows vulnerability scanner for missing patches; fits vulnerability scanners sub-kind"
+  },
+  {
+   "first_why": "MBSA is a defensive configuration scanner, borderline vulnerability scanner",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Named Windows vulnerability scanner for missing patches; fits vulnerability scanners sub-kind"
   }
  ],
@@ -2421,6 +3188,15 @@
    "verdict": "accept",
    "when": "2026-12-18 02:54 UTC",
    "why": "Network sniffing and forensic analysis tool, widely used."
+  }
+ ],
+ "Nighthawk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Nighthawk is a real commercial red team C2 framework."
   }
  ],
  "OWASP Dependency-Check": [
@@ -2529,6 +3305,15 @@
    "verdict": "accept",
    "when": "2026-12-18 02:54 UTC",
    "why": "Finds vulnerabilities from patch diffs, a vulnerability discovery tool"
+  }
+ ],
+ "PentAGI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "PentAGI is a real autonomous AI pentesting system."
   }
  ],
  "Pentera": [
@@ -2668,6 +3453,13 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": "Pyrit WPA cracker; Microsoft PyRIT is also a red-teaming tool"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Pyrit is a real WPA/WPA2 cracking tool, formerly in Kali."
   }
  ],
  "QBDI": [
@@ -2680,6 +3472,18 @@
    "verdict": "reject",
    "when": "2026-12-18 02:54 UTC",
    "why": "Generic dynamic binary instrumentation framework, reverse engineering"
+  }
+ ],
+ "Qualys VMDR": [
+  {
+   "first_why": "Commercial vulnerability management suite; scanner, but broader than pentest tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Qualys vulnerability scanner, comparable to Nessus and Nexpose."
   }
  ],
  "Quark Engine": [
@@ -2739,6 +3543,18 @@
    "why": "Metasploit's internal Ruby library, a component rather than a standalone tool."
   }
  ],
+ "S3 Inspector": [
+  {
+   "first_why": "S3 Inspector audits bucket permissions; borderline assessment tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Probes S3 bucket permissions for exposure weaknesses."
+  }
+ ],
  "SET (Social-Engineer Toolkit)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
@@ -2752,6 +3568,13 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:47 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:18 UTC",
    "why": ""
   }
  ],
@@ -2769,6 +3592,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:47 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:18 UTC",
+   "why": ""
   }
  ],
  "SQLmate": [
@@ -2778,6 +3608,24 @@
    "verdict": "accept",
    "when": "2026-12-18 02:54 UTC",
    "why": "SQLmate: real SQL injection scanner, a sqlmap companion."
+  }
+ ],
+ "SadCloud": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Generates insecure cloud infrastructure for testing, not a pentest tool."
+  }
+ ],
+ "SafetyKatz": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "SafetyKatz is a real Mimikatz-derived tool by GhostPack."
   }
  ],
  "SavvyCAN": [
@@ -2825,6 +3673,15 @@
    "why": "Named pivoting and tunneling tool packaged in Kali for pentesters."
   }
  ],
+ "Security Monkey": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Defensive monitoring tool for AWS policies."
+  }
+ ],
  "Semgrep": [
   {
    "first_why": "Static code analysis tool, not clearly a pentest tool.",
@@ -2845,6 +3702,52 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": "Widely used static analysis tool for finding security bugs in code."
+  },
+  {
+   "first_why": "Static code analysis tool, not clearly a pentest tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Widely used static analysis tool for finding security bugs in code."
+  }
+ ],
+ "Serverless Goat": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Intentionally vulnerable training app, not a pentest tool."
+  }
+ ],
+ "SharpDPAPI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "SharpDPAPI is a real GhostPack DPAPI tool."
+  }
+ ],
+ "SharpUp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "SharpUp is a real GhostPack privilege escalation checker."
+  }
+ ],
+ "SharpView": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "SharpView is a real .NET port of PowerView."
   }
  ],
  "ShieldsUP!": [
@@ -2893,6 +3796,30 @@
    "why": "GUI front end of the SIPPTS VoIP pentest suite"
   }
  ],
+ "SkyArk": [
+  {
+   "first_why": "SkyArk finds privileged cloud entities; used by both red and blue teams.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "CyberArk tool finding shadow admins; used by pentesters."
+  }
+ ],
+ "SkyWrapper": [
+  {
+   "first_why": "SkyWrapper analyzes suspicious AWS tokens; mostly defensive.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Defensive tool detecting abuse of AWS temporary tokens."
+  }
+ ],
  "Slither": [
   {
    "first_why": "Solidity static analyzer; borderline.",
@@ -2913,6 +3840,25 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": "Trail of Bits Solidity security analyzer used in smart-contract audits"
+  },
+  {
+   "first_why": "Solidity static analyzer; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Trail of Bits Solidity security analyzer used in smart-contract audits"
+  }
+ ],
+ "Smogcloud": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Smogcloud finds cloud assets across providers, an OSINT/recon tool."
   }
  ],
  "SoapUI": [
@@ -2943,6 +3889,15 @@
    "verdict": "accept",
    "when": "2026-12-18 02:54 UTC",
    "why": "Password-cracking mask generator (hashcat-related), listed by Kali and BlackArch"
+  }
+ ],
+ "Steampipe": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Queries cloud APIs with SQL; not a pentest tool."
   }
  ],
  "StegSnow": [
@@ -3001,6 +3956,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": "Kali steganography hiding tool usable for covert exfiltration"
+  },
+  {
+   "first_why": "Steganography tool; more CTF/forensics than pentest",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Kali steganography hiding tool usable for covert exfiltration"
   }
  ],
  "Stegseek": [
@@ -3022,6 +3987,51 @@
    "verdict": "reject",
    "when": "2026-12-18 02:54 UTC",
    "why": "Image steganography analysis for CTF/forensics; not probing or exploiting systems"
+  }
+ ],
+ "Stormspotter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Stormspotter is a real Azure attack graph tool from Microsoft."
+  }
+ ],
+ "Strix": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Strix is a real open-source AI pentesting agent."
+  }
+ ],
+ "TerraGoat": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Intentionally vulnerable Terraform training project."
+  }
+ ],
+ "Terrascan": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Static analysis for IaC, defensive."
+  }
+ ],
+ "ThreatMapper": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Cloud security platform, not a pentest tool."
   }
  ],
  "Tiger": [
@@ -3056,6 +4066,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": "Dave Jones's Linux syscall fuzzer; Wikipedia article is a namesake"
+  },
+  {
+   "first_why": "Linux syscall fuzzer; name ambiguous",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Dave Jones's Linux syscall fuzzer; Wikipedia article is a namesake"
   }
  ],
  "Ubertooth firmware": [
@@ -3068,6 +4088,15 @@
    "verdict": "reject",
    "when": "2026-12-18 02:54 UTC",
    "why": "Firmware source package for Ubertooth hardware, not a testing tool"
+  }
+ ],
+ "Universal Radio Hacker": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Universal Radio Hacker is a real wireless protocol analysis/attack tool."
   }
  ],
  "Viper": [
@@ -3118,6 +4147,24 @@
    "why": "Web technology fingerprinting tool used in recon"
   }
  ],
+ "WebInspect": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "WebInspect is a real commercial web application scanner."
+  }
+ ],
+ "Whisker": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Whisker is a real tool for shadow credentials attacks."
+  }
+ ],
  "WiGLE.net": [
   {
    "first_why": "Wireless network database website, not clearly a tool.",
@@ -3142,6 +4189,15 @@
    "why": "Windows packet capture and divert framework used in network attack tooling"
   }
  ],
+ "WrongSecrets": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Intentionally vulnerable training app."
+  }
+ ],
  "XRay": [
   {
    "outcome": "accepted",
@@ -3149,6 +4205,15 @@
    "verdict": "accept",
    "when": "2026-12-18 02:54 UTC",
    "why": "XRay: real recon and OSINT tool for mapping networks."
+  }
+ ],
+ "Yakit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Yakit is a real web security testing platform."
   }
  ],
  "Yar": [
@@ -3161,6 +4226,18 @@
    "verdict": "accept",
    "when": "2026-12-18 02:54 UTC",
    "why": "Tool searching git history for leaked secrets"
+  }
+ ],
+ "Zeus": [
+  {
+   "first_why": "Zeus is ambiguous; AWS Zeus audit tool or the banking trojan.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "AWS best-practice compliance auditor; ambiguous name, defensive."
   }
  ],
  "airolib-ng": [
@@ -3342,6 +4419,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
    "why": "Purpose unknown; cannot confirm it is an offensive tool"
+  },
+  {
+   "first_why": "Anonymity tool; unclear fit.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Purpose unknown; cannot confirm it is an offensive tool"
   }
  ],
  "antiransom": [
@@ -3493,6 +4580,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
    "why": "Unknown tool; the Wikipedia hit is a wall coating"
+  },
+  {
+   "first_why": "Obscure tool; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Unknown tool; the Wikipedia hit is a wall coating"
   }
  ],
  "artlas": [
@@ -3526,6 +4623,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Unknown purpose; cannot verify"
+  },
+  {
+   "first_why": "Obscure tool; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Unknown purpose; cannot verify"
   }
  ],
@@ -3563,6 +4670,15 @@
    "verdict": "reject",
    "when": "2026-12-18 02:54 UTC",
    "why": "Trend Micro Anti-Threat Toolkit, a malware cleanup scanner, not pentest"
+  }
+ ],
+ "auditkube": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Kubernetes audit tool, defensive."
   }
  ],
  "auto-eap": [
@@ -3622,6 +4738,24 @@
    "why": "VPN connection helper, not a testing tool"
   }
  ],
+ "aws-allowlister": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Policy allowlist generator, defensive."
+  }
+ ],
+ "aws-firewall-factory": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Firewall management tool, defensive."
+  }
+ ],
  "aws-inventory": [
   {
    "outcome": "left: the precision guard flagged it (AWS resource inventory utility, not clearly a pentest tool; listed on BlackArch but a generic descriptive name.)",
@@ -3639,6 +4773,39 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": "NCC Group tool that enumerates AWS resources for recon"
+  }
+ ],
+ "aws_pwn": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "aws_pwn is an AWS offensive security toolkit for pentesters."
+  }
+ ],
+ "awspx": [
+  {
+   "first_why": "awspx graphs AWS IAM attack paths, BloodHound-like; used by pentesters.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Graphs AWS IAM attack paths, like BloodHound."
+  }
+ ],
+ "azucar": [
+  {
+   "first_why": "Azucar is an Azure security auditing tool; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Azure security assessment tool used in security reviews."
   }
  ],
  "backhack": [
@@ -3745,6 +4912,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": "Aircrack-ng suite program that extracts handshakes from captures"
+  },
+  {
+   "first_why": "Aircrack-ng suite helper; may be a command inside a tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Aircrack-ng suite program that extracts handshakes from captures"
   }
  ],
  "bgrep": [
@@ -3803,6 +4980,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": "Extracts database data through blind SQL injection"
+  },
+  {
+   "first_why": "Bit dump utility; not clearly pentest.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Extracts database data through blind SQL injection"
   }
  ],
  "bluez-hcidump": [
@@ -3824,6 +5011,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
+   "why": "hcidump Bluetooth sniffer, a named sniffing tool like tcpdump"
+  },
+  {
+   "first_why": "Bluetooth HCI dump utility; sniffing but generic",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
    "why": "hcidump Bluetooth sniffer, a named sniffing tool like tcpdump"
   }
  ],
@@ -3882,6 +5079,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Cannot recall this BlackArch tool's purpose"
+  },
+  {
+   "first_why": "Obscure BlackArch tool; purpose uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Cannot recall this BlackArch tool's purpose"
   }
  ],
@@ -3988,6 +5195,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Cannot identify this BlackArch tool's purpose"
+  },
+  {
+   "first_why": "Obscure BlackArch tool; purpose uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Cannot identify this BlackArch tool's purpose"
   }
  ],
@@ -4295,6 +5512,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": "Scans systems for known CVE vulnerabilities"
+  },
+  {
+   "first_why": "Vulnerability checker; borderline scanner.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Scans systems for known CVE vulnerabilities"
   }
  ],
  "cvemap": [
@@ -4377,6 +5604,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": ".NET deobfuscator used in reverse engineering during app testing"
+  },
+  {
+   "first_why": ".NET deobfuscator; reverse engineering rather than pentesting",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": ".NET deobfuscator used in reverse engineering during app testing"
   }
  ],
  "de4dotex": [
@@ -4422,6 +5659,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Purpose not known; no source describes it"
+  },
+  {
+   "first_why": "Obscure BlackArch tool; purpose uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Purpose not known; no source describes it"
   }
  ],
@@ -4469,6 +5716,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": "Google tool for crafting malformed DER inputs to test parsers"
+  },
+  {
+   "first_why": "der-ascii is a DER/BER editing language and tools; marginal for pentesting.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Google tool for crafting malformed DER inputs to test parsers"
   }
  ],
  "detect-secrets": [
@@ -4490,6 +5747,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Yelp scanner that finds leaked secrets in codebases"
+  },
+  {
+   "first_why": "detect-secrets is a secret scanner for code; defensive, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Yelp scanner that finds leaked secrets in codebases"
   }
  ],
@@ -4536,6 +5803,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Android dex patching tool used in mobile app testing"
+  },
+  {
+   "first_why": "dexpatcher is an Android dex patching tool; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Android dex patching tool used in mobile app testing"
   }
  ],
@@ -4667,6 +5944,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": "Standalone dsniff program, commonly named by practitioners"
+  },
+  {
+   "first_why": "Command in the dsniff suite; a single command may be out of scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Standalone dsniff program, commonly named by practitioners"
   }
  ],
  "dnstool.py": [
@@ -4749,6 +6036,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
    "why": "Cannot confirm whether this is a PE parser or a password tool"
+  },
+  {
+   "first_why": "dpeparser is a PE parsing tool; unclear pentest use.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Cannot confirm whether this is a PE parser or a password tool"
   }
  ],
  "dragonrepo": [
@@ -4770,6 +6067,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Unknown tool; function cannot be confirmed"
+  },
+  {
+   "first_why": "dragonrepo is obscure; can't confirm its function.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Unknown tool; function cannot be confirmed"
   }
  ],
@@ -4804,6 +6111,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Cannot identify which tool this is"
+  },
+  {
+   "first_why": "Obscure Kali listing; identity and role unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Cannot identify which tool this is"
   }
  ],
@@ -4907,6 +6224,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Unknown tool; function cannot be confirmed"
+  },
+  {
+   "first_why": "dutas is obscure; can't confirm its function.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Unknown tool; function cannot be confirmed"
   }
  ],
@@ -5026,6 +6353,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
    "why": "Cannot identify this tool's function"
+  },
+  {
+   "first_why": "evil-opencode is obscure; can't confirm its function.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Cannot identify this tool's function"
   }
  ],
  "evilqr3": [
@@ -5047,6 +6384,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Unknown QR phishing tool; cannot verify"
+  },
+  {
+   "first_why": "QR-code phishing tool; obscure, needs owner review.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Unknown QR phishing tool; cannot verify"
   }
  ],
@@ -5130,6 +6477,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
    "why": "Ambiguous name; cannot confirm function"
+  },
+  {
+   "first_why": "BlackArch 'expose' is ambiguous; role unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Ambiguous name; cannot confirm function"
   }
  ],
  "extracthosts": [
@@ -5188,6 +6545,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
    "why": "Kali fang is unclear; the Wikipedia article is unrelated"
+  },
+  {
+   "first_why": "Obscure Kali tool; the Wikipedia namesake is unrelated.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Kali fang is unclear; the Wikipedia article is unrelated"
   }
  ],
  "fantaip": [
@@ -5245,6 +6612,13 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Findomain is a real subdomain enumeration recon tool."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Findomain is a real subdomain enumeration recon tool."
   }
  ],
@@ -5482,6 +6856,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
    "why": "Cannot confirm what gdir.pl does."
+  },
+  {
+   "first_why": "Perl script, likely a Google dir tool; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Cannot confirm what gdir.pl does."
   }
  ],
  "genlist": [
@@ -5570,6 +6954,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": "Ghost Framework, an Android post-exploitation framework over ADB."
+  },
+  {
+   "first_why": "Ambiguous name; BlackArch ghost tool unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Ghost Framework, an Android post-exploitation framework over ADB."
   }
  ],
  "go-donut": [
@@ -5612,6 +7006,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Cannot confirm what gocabrito does."
+  },
+  {
+   "first_why": "Unclear what gocabrito does; cannot confirm it is a pentest tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Cannot confirm what gocabrito does."
   }
  ],
@@ -5685,6 +7089,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
+   "why": "GPS signal simulator used for GNSS spoofing security tests."
+  },
+  {
+   "first_why": "GPS signal simulator; spoofing tool, but not clearly pentest.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
    "why": "GPS signal simulator used for GNSS spoofing security tests."
   }
  ],
@@ -5768,6 +7182,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": "Finds GTFOBins privilege-escalation binaries; post-exploitation helper"
+  },
+  {
+   "first_why": "GTFOBins lookup helper; a lookup utility, not clearly a tool in scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Finds GTFOBins privilege-escalation binaries; post-exploitation helper"
   }
  ],
  "gwcheck": [
@@ -5842,6 +7266,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": "Named hash-identification tool used in password attacks"
+  },
+  {
+   "first_why": "hashID identifies hash types; helper for password attacks, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Named hash-identification tool used in password attacks"
   }
  ],
  "hashcat-utils": [
@@ -5864,6 +7298,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": "Named password-cracking utility package, distinct program set"
+  },
+  {
+   "first_why": "Utility collection for Hashcat; not a standalone tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Named password-cracking utility package, distinct program set"
   }
  ],
  "hashcheck": [
@@ -5885,6 +7329,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Checks passwords against leaked hashes; password attack support"
+  },
+  {
+   "first_why": "Function unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Checks passwords against leaked hashes; password attack support"
   }
  ],
@@ -6067,6 +7521,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
    "why": "Unidentified Kali binary; cannot place its parent tool"
+  },
+  {
+   "first_why": "Bluetooth hands-free profile tool; obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Unidentified Kali binary; cannot place its parent tool"
   }
  ],
  "hharp": [
@@ -6170,6 +7634,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": "horst, a wireless radio scanning tool; the $ is a scrape artifact"
+  },
+  {
+   "first_why": "Kali horst wireless scanner with scrape artifact in the name",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "horst, a wireless radio scanning tool; the $ is a scrape artifact"
   }
  ],
  "host-extract": [
@@ -6216,6 +7690,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": "hotpatch, a Linux process library-injection tool; listing text garbled"
+  },
+  {
+   "first_why": "Garbled Kali listing with scrape artifact",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "hotpatch, a Linux process library-injection tool; listing text garbled"
   }
  ],
  "hotpatcher": [
@@ -6237,6 +7721,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Unknown tool; cannot verify what it is"
+  },
+  {
+   "first_why": "Obscure binary patching tool; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Unknown tool; cannot verify what it is"
   }
  ],
@@ -6332,6 +7826,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
    "why": "Cannot identify this tool's purpose"
+  },
+  {
+   "first_why": "Obscure BlackArch tool; not verified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Cannot identify this tool's purpose"
   }
  ],
  "imagegrep": [
@@ -6353,6 +7857,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Text-in-image grep utility; pentest use unclear"
+  },
+  {
+   "first_why": "Obscure BlackArch tool; scope fit unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Text-in-image grep utility; pentest use unclear"
   }
  ],
@@ -6412,6 +7926,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Cannot confirm purpose; possibly a defensive netstat RBL checker"
+  },
+  {
+   "first_why": "Obscure BlackArch tool; not verified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Cannot confirm purpose; possibly a defensive netstat RBL checker"
   }
  ],
@@ -6592,6 +8116,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": "Android decompiler standard in mobile app pentesting"
+  },
+  {
+   "first_why": "Android decompiler; reverse engineering tool, in Kali, but not clearly pentesting.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Android decompiler used in mobile app pentesting; in Kali's tool list."
   }
  ],
  "jadx-gui": [
@@ -6616,6 +8150,17 @@
    "verdict": "alias",
    "when": "2026-12-22 05:47 UTC",
    "why": "GUI front end of jadx"
+  },
+  {
+   "first_why": "GUI front end of jadx; may be an alias of jadx.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "jadx",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "GUI front end of jadx"
   }
  ],
  "jaidam": [
@@ -6637,6 +8182,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Purpose cannot be confirmed from memory"
+  },
+  {
+   "first_why": "Obscure BlackArch tool; not verified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Purpose cannot be confirmed from memory"
   }
  ],
@@ -6719,6 +8274,17 @@
    "verdict": "alias",
    "when": "2026-12-22 05:47 UTC",
    "why": "Edition of the JEB decompiler"
+  },
+  {
+   "first_why": "JEB decompiler variant; reverse engineering, unclear scope",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "JEB",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Edition of the JEB decompiler"
   }
  ],
  "jeb-mips": [
@@ -6742,6 +8308,17 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "alias",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Edition of the JEB decompiler"
+  },
+  {
+   "first_why": "JEB decompiler variant; reverse engineering, unclear scope",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "JEB",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Edition of the JEB decompiler"
   }
  ],
@@ -6767,6 +8344,17 @@
    "verdict": "alias",
    "when": "2026-12-22 05:47 UTC",
    "why": "Edition of the JEB decompiler"
+  },
+  {
+   "first_why": "JEB decompiler variant; reverse engineering, unclear scope",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "JEB",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Edition of the JEB decompiler"
   }
  ],
  "jinjector": [
@@ -6788,6 +8376,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Purpose cannot be confirmed from memory"
+  },
+  {
+   "first_why": "Obscure injector; can't confirm its purpose",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Purpose cannot be confirmed from memory"
   }
  ],
@@ -6931,6 +8529,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
    "why": "Unknown Kali tool; the Wikipedia article is about the fish"
+  },
+  {
+   "first_why": "Obscure Kali listing; the Wikipedia namesake is unrelated.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Unknown Kali tool; the Wikipedia article is about the fish"
   }
  ],
  "koifuscator": [
@@ -6953,6 +8561,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
    "why": "Unknown tool, possibly part of a koi suite"
+  },
+  {
+   "first_why": "Obfuscator tool; obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Unknown tool, possibly part of a koi suite"
   }
  ],
  "koireview": [
@@ -6974,6 +8592,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Unknown tool, possibly part of a koi suite"
+  },
+  {
+   "first_why": "Obscure koi-family tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Unknown tool, possibly part of a koi suite"
   }
  ],
@@ -7009,6 +8637,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
    "why": "Unidentified Kali binary"
+  },
+  {
+   "first_why": "Obscure kernel stats utility.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Unidentified Kali binary"
   }
  ],
  "kubolt": [
@@ -7043,6 +8681,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": "Login Area Finder scans hosts for login panels"
+  },
+  {
+   "first_why": "Obscure; purpose uncertain",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Login Area Finder scans hosts for login panels"
   }
  ],
  "lanmap2": [
@@ -7076,6 +8724,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
+   "why": "LANs.py, a multithreaded ARP spoofer and packet injector"
+  },
+  {
+   "first_why": "Obscure; purpose uncertain",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
    "why": "LANs.py, a multithreaded ARP spoofer and packet injector"
   }
  ],
@@ -7123,6 +8781,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
    "why": "Possibly a JavaScript symbolic execution engine; cannot confirm"
+  },
+  {
+   "first_why": "Obscure; purpose uncertain",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Possibly a JavaScript symbolic execution engine; cannot confirm"
   }
  ],
  "leo": [
@@ -7144,6 +8812,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Cannot identify which BlackArch tool this is"
+  },
+  {
+   "first_why": "Ambiguous name; uncertain",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Cannot identify which BlackArch tool this is"
   }
  ],
@@ -7228,6 +8906,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": "BlackArch utility that extracts links from web pages for recon"
+  },
+  {
+   "first_why": "Generic utility name; uncertain",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "BlackArch utility that extracts links from web pages for recon"
   }
  ],
  "loadlibrary": [
@@ -7297,6 +8985,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Purpose unknown; cannot confirm it is offensive tooling"
+  },
+  {
+   "first_why": "m3-gen, obscure BlackArch tool; purpose unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Purpose unknown; cannot confirm it is offensive tooling"
   }
  ],
@@ -7388,6 +9086,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Unknown tool; may be malware analysis, not pentest"
+  },
+  {
+   "first_why": "maldoctrace is a malicious document tracing tool; malware analysis, not pentest",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Unknown tool; may be malware analysis, not pentest"
   }
  ],
@@ -7501,6 +9209,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
    "why": "Unidentified Kali binary; parent package unknown"
+  },
+  {
+   "first_why": "Obscure Kali listing; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Unidentified Kali binary; parent package unknown"
   }
  ],
  "masscan-automation": [
@@ -7523,6 +9241,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": "Named project combining masscan with Shodan"
+  },
+  {
+   "first_why": "masscan-automation is a wrapper script; unclear named tool",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Named project combining masscan with Shodan"
   }
  ],
  "mcp-kali-server": [
@@ -7544,6 +9272,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Named Kali tool exposing pentest tools to AI agents"
+  },
+  {
+   "first_why": "MCP server for Kali; glue component, borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Named Kali tool exposing pentest tools to AI agents"
   }
  ],
@@ -7576,6 +9314,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
    "why": "Unknown tool; relation to Medusa unclear"
+  },
+  {
+   "first_why": "medusa-ai obscure; possibly distinct from Medusa brute-forcer",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Unknown tool; relation to Medusa unclear"
   }
  ],
  "minikerberos": [
@@ -7588,6 +9336,18 @@
    "verdict": "accept",
    "when": "2026-12-18 02:54 UTC",
    "why": "skelsec's Kerberos attack library and tools used in AD testing"
+  }
+ ],
+ "mkit": [
+  {
+   "first_why": "mkit is a Metasploit-style cloud assessment/pentest framework.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Darkbit managed Kubernetes inspection tool that finds misconfigurations."
   }
  ],
  "modifycerttemplate": [
@@ -7620,6 +9380,17 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "alias",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Moloch is the old name of Arkime packet capture"
+  },
+  {
+   "first_why": "Moloch (now Arkime) is packet capture; ambiguous with old name",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Arkime",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Moloch is the old name of Arkime packet capture"
   }
  ],
@@ -7678,6 +9449,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Key formatting utility; offensive purpose unclear"
+  },
+  {
+   "first_why": "morxkeyfmt obscure key formatter; unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Key formatting utility; offensive purpose unclear"
   }
  ],
@@ -8077,6 +9858,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
    "why": "Cannot identify this tool's function"
+  },
+  {
+   "first_why": "Obscure; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Cannot identify this tool's function"
   }
  ],
  "nkiller2": [
@@ -8263,6 +10054,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Cannot confirm what osert does"
+  },
+  {
+   "first_why": "Obscure; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Cannot confirm what osert does"
   }
  ],
@@ -8640,6 +10441,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
    "why": "Unknown Kali command; package unclear"
+  },
+  {
+   "first_why": "Obscure phishing tool; cannot confirm",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Unknown Kali command; package unclear"
   }
  ],
  "phoss": [
@@ -8754,6 +10565,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Cannot identify this BlackArch script's purpose."
+  },
+  {
+   "first_why": "Obscure script; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Cannot identify this BlackArch script's purpose."
   }
  ],
@@ -8886,6 +10707,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
    "why": "Cannot verify what this tool does."
+  },
+  {
+   "first_why": "Process tracing tool; pentest status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Cannot verify what this tool does."
   }
  ],
  "proctal": [
@@ -8930,6 +10761,17 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "alias",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Stray prompt '$' on the Proximoth wireless vulnerability tool name."
+  },
+  {
+   "first_why": "Name has stray '$'; tool real but form questionable.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Proximoth",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Stray prompt '$' on the Proximoth wireless vulnerability tool name."
   }
  ],
@@ -9042,6 +10884,15 @@
    "why": "Pwned Passwords lookup utility, not a testing tool."
   }
  ],
+ "pyWhisker": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "pyWhisker is a real Python shadow credentials tool."
+  }
+ ],
  "python-mmbot": [
   {
    "first_why": "Obscure; purpose unclear.",
@@ -9121,6 +10972,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Reverse engineering framework used in exploit work"
+  },
+  {
+   "first_why": "Reverse engineering framework; borderline like IDA",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Reverse engineering framework used in exploit work"
   }
  ],
@@ -9312,6 +11173,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
    "why": "Cannot identify this BlackArch tool's purpose"
+  },
+  {
+   "first_why": "Unknown tool; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Cannot identify this BlackArch tool's purpose"
   }
  ],
  "replayproxy": [
@@ -9425,6 +11296,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": "rp++ ROP gadget finder, used in exploit development."
+  },
+  {
+   "first_why": "rp++ ROP gadget finder; exploit-dev utility.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "rp++ ROP gadget finder, used in exploit development."
   }
  ],
  "rpak": [
@@ -9446,6 +11327,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Toolkit for attacking routing protocols."
+  },
+  {
+   "first_why": "Obscure; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Toolkit for attacking routing protocols."
   }
  ],
@@ -9565,6 +11456,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
    "why": "Ambiguous name; cannot identify which BlackArch package this is."
+  },
+  {
+   "first_why": "Ambiguous name; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Ambiguous name; cannot identify which BlackArch package this is."
   }
  ],
  "rtlizer": [
@@ -9641,6 +11542,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:47 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:18 UTC",
+   "why": ""
   }
  ],
  "rz-asm (Rizin)": [
@@ -9656,6 +11564,13 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:47 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:18 UTC",
    "why": ""
   }
  ],
@@ -9673,6 +11588,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:47 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:18 UTC",
+   "why": ""
   }
  ],
  "rz-bin (Rizin)": [
@@ -9688,6 +11610,13 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:47 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:18 UTC",
    "why": ""
   }
  ],
@@ -9705,6 +11634,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:47 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:18 UTC",
+   "why": ""
   }
  ],
  "rz-find (Rizin)": [
@@ -9720,6 +11656,13 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:47 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:18 UTC",
    "why": ""
   }
  ],
@@ -9737,6 +11680,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:47 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:18 UTC",
+   "why": ""
   }
  ],
  "rz-hash (Rizin)": [
@@ -9752,6 +11702,13 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:47 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:18 UTC",
    "why": ""
   }
  ],
@@ -9769,6 +11726,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:47 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:18 UTC",
+   "why": ""
   }
  ],
  "rz-sign (Rizin)": [
@@ -9784,6 +11748,13 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:47 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:18 UTC",
    "why": ""
   }
  ],
@@ -9801,6 +11772,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:47 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:18 UTC",
+   "why": ""
   }
  ],
  "rzsh (Rizin shell)": [
@@ -9816,6 +11794,13 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:47 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 19:18 UTC",
    "why": ""
   }
  ],
@@ -9875,6 +11860,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": "BlackArch tool automating shellcode creation steps for exploit work."
+  },
+  {
+   "first_why": "Obscure; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "BlackArch tool automating shellcode creation steps for exploit work."
   }
  ],
  "scan6": [
@@ -9905,6 +11900,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Unknown Kali command; cannot tell its parent package or purpose"
+  },
+  {
+   "first_why": "Obscure; cannot confirm",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Unknown Kali command; cannot tell its parent package or purpose"
   }
  ],
@@ -9966,6 +11971,17 @@
    "verdict": "alias",
    "when": "2026-12-22 05:47 UTC",
    "why": "Script filename of searchfy"
+  },
+  {
+   "first_why": "Script filename of searchfy",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "searchfy",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Script filename of searchfy"
   }
  ],
  "seccomp-tools": [
@@ -10024,6 +12040,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
    "why": "Cannot confirm whether this is a standalone tool or a helper"
+  },
+  {
+   "first_why": "Helper in msrpcfuzz suite",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Cannot confirm whether this is a standalone tool or a helper"
   }
  ],
  "sendprobe": [
@@ -10045,6 +12071,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Unknown probe utility; parent package unclear"
+  },
+  {
+   "first_why": "Obscure probe utility",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Unknown probe utility; parent package unclear"
   }
  ],
@@ -10137,6 +12173,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": "Command-line tool that detects shared or reused passwords across sites."
+  },
+  {
+   "first_why": "Unclear identity.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Command-line tool that detects shared or reused passwords across sites."
   }
  ],
  "sharesniffer": [
@@ -10170,6 +12216,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
+   "why": "enkomio's .NET runtime inspector that extracts heap objects."
+  },
+  {
+   "first_why": "Unclear identity.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
    "why": "enkomio's .NET runtime inspector that extracts heap objects."
   }
  ],
@@ -10340,6 +12396,17 @@
    "verdict": "alias",
    "when": "2026-12-22 05:47 UTC",
    "why": "Python 3 version of simple-lan-scan"
+  },
+  {
+   "first_why": "Python 3 variant of simple-lan-scan; unclear alias.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "simple-lan-scan",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Python 3 version of simple-lan-scan"
   }
  ],
  "sipi": [
@@ -10394,6 +12461,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Staple SMB enumeration tool in pentests; also in Impacket"
+  },
+  {
+   "first_why": "Samba client utility; used in pentesting but generic admin tool",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Staple SMB enumeration tool in pentests; also in Impacket"
   }
  ],
@@ -10477,6 +12554,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": "Standard SNMP enumeration tool practitioners name directly"
+  },
+  {
+   "first_why": "Net-SNMP utility command; used in recon but generic admin tool",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Standard SNMP enumeration tool practitioners name directly"
   }
  ],
  "snscrape": [
@@ -10499,6 +12586,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": "Social network scraper used for OSINT recon"
+  },
+  {
+   "first_why": "Social media scraper; OSINT borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Social network scraper used for OSINT recon"
   }
  ],
  "socat": [
@@ -10520,6 +12617,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Netcat-like relay widely used for shells and pivoting"
+  },
+  {
+   "first_why": "General relay utility; netcat-like, used in pentests but generic",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Netcat-like relay widely used for shells and pivoting"
   }
  ],
@@ -10615,6 +12722,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": "Static token and credential scanner"
+  },
+  {
+   "first_why": "Obscure; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Static token and credential scanner"
   }
  ],
  "staekka": [
@@ -10658,6 +12775,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": "Steganography data-hiding tool usable for covert exfiltration"
+  },
+  {
+   "first_why": "Obscure stego tool; pentest scope unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Steganography data-hiding tool usable for covert exfiltration"
   }
  ],
  "stegosip": [
@@ -10679,6 +12806,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
+   "why": "TCP tunnel over RTP/SIP covert channel tool"
+  },
+  {
+   "first_why": "Obscure stego tool; pentest scope unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
    "why": "TCP tunnel over RTP/SIP covert channel tool"
   }
  ],
@@ -10723,6 +12860,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
    "why": "Unknown BlackArch tool; purpose cannot be verified"
+  },
+  {
+   "first_why": "Obscure tool; purpose unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Unknown BlackArch tool; purpose cannot be verified"
   }
  ],
  "streamfinder": [
@@ -10744,6 +12891,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Unknown BlackArch tool; purpose cannot be verified"
+  },
+  {
+   "first_why": "Obscure tool; purpose unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Unknown BlackArch tool; purpose cannot be verified"
   }
  ],
@@ -10803,6 +12960,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
    "why": "Unknown BlackArch tool; Wikipedia article is a namesake"
+  },
+  {
+   "first_why": "Obscure tool; purpose unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Unknown BlackArch tool; Wikipedia article is a namesake"
   }
  ],
  "tbear": [
@@ -10849,6 +13016,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
    "why": "Netcat-like utility; security use unclear"
+  },
+  {
+   "first_why": "Obscure network utility; unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Netcat-like utility; security use unclear"
   }
  ],
  "tcpextract": [
@@ -10892,6 +13069,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": "Named TCP stream capture tool for sniffing, packaged in Kali"
+  },
+  {
+   "first_why": "tcpflow is a TCP stream capture tool; sniffing, but more forensic than pentest.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Named TCP stream capture tool for sniffing, packaged in Kali"
   }
  ],
  "tcpflow-nox": [
@@ -10915,6 +13102,17 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "alias",
    "when": "2026-12-22 05:47 UTC",
+   "why": "No-X11 package build of tcpflow"
+  },
+  {
+   "first_why": "Package variant of tcpflow; tcpflow not confirmed in category",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "tcpflow",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 19:18 UTC",
    "why": "No-X11 package build of tcpflow"
   }
  ],
@@ -10991,6 +13189,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
    "why": "Unknown traceroute-like command; parent package unclear"
+  },
+  {
+   "first_why": "Obscure traceroute-like tool in Kali; unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Unknown traceroute-like command; parent package unclear"
   }
  ],
  "teredo-mire": [
@@ -11003,6 +13211,15 @@
    "verdict": "reject",
    "when": "2026-12-18 02:54 UTC",
    "why": "Miredo Teredo tunnelling utility, not a pentest tool"
+  }
+ ],
+ "tfsec": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Terraform static analysis, defensive."
   }
  ],
  "tftp-proxy": [
@@ -11037,6 +13254,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
    "why": "Possibly defensive IOC hunting; purpose unverified"
+  },
+  {
+   "first_why": "Obscure tool; purpose unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Possibly defensive IOC hunting; purpose unverified"
   }
  ],
  "timegen": [
@@ -11058,6 +13285,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Unknown BlackArch tool; purpose cannot be verified"
+  },
+  {
+   "first_why": "Obscure tool; purpose unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Unknown BlackArch tool; purpose cannot be verified"
   }
  ],
@@ -11155,6 +13392,17 @@
    "verdict": "alias",
    "when": "2026-12-22 05:47 UTC",
    "why": "SCTP variant of the Tiny SHell backdoor"
+  },
+  {
+   "first_why": "Tsh variant over SCTP; unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "tsh",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "SCTP variant of the Tiny SHell backdoor"
   }
  ],
  "turner": [
@@ -11176,6 +13424,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
+   "why": "BlackArch tunneling/proxy entry; exact purpose not confirmed"
+  },
+  {
+   "first_why": "Ambiguous name; purpose unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
    "why": "BlackArch tunneling/proxy entry; exact purpose not confirmed"
   }
  ],
@@ -11258,6 +13516,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Purpose unknown; namesake possible"
+  },
+  {
+   "first_why": "Obscure BlackArch tool; purpose unclear, namesake possible.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Purpose unknown; namesake possible"
   }
  ],
@@ -11439,6 +13707,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
    "why": "Clear-text protocol simulator; pentest role unclear"
+  },
+  {
+   "first_why": "Obscure uw-* tool; purpose uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
+   "why": "Clear-text protocol simulator; pentest role unclear"
   }
  ],
  "uw-zone": [
@@ -11460,6 +13738,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Randomized IP zoner; scanning role unclear"
+  },
+  {
+   "first_why": "Obscure uw-* tool; purpose uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Randomized IP zoner; scanning role unclear"
   }
  ],
@@ -11518,6 +13806,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "unsure",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Unknown tool; purpose unverified"
+  },
+  {
+   "first_why": "Obscure BlackArch tool; purpose uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Unknown tool; purpose unverified"
   }
  ],
@@ -11720,6 +14018,16 @@
    "run": "precision check 6/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PyRIT (Kali's pyrit is the WPA/WPA2 cracking tool (GPU), but the answer 'PyRIT' is also Microsoft's AI red-teaming toolkit. Either reading is a real tool, so it is a member; tier race is plausible.); $ mitmrelay (Scraped with a stray '$ ' prefix; it is a malformed spelling of mitmrelay, not a clean answer name.); Assured Compliance Assessment Solution (ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.); hashID (Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.); findomain $ (Scraped line with a stray '$'. Findomain is a real subdomain recon tool, but this entry is a spelling variant of the clean name.); tcpflow tcpflow $ tcpflow (Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.)",
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
+   "why": "Kali wordlistraider filters wordlists to password policy; '$' is a listing artifact"
+  },
+  {
+   "first_why": "Wordlist tool; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:18 UTC",
    "why": "Kali wordlistraider filters wordlists to password policy; '$' is a listing artifact"
   }
  ],

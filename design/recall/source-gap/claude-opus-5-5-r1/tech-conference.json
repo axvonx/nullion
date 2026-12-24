@@ -1,0 +1,447 @@
+{
+ "cid": "tech-conference",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Language and framework community conferences",
+   "why": "Wiki categories cover Linux, free-software and ACM venues, and dblp covers academic venues, so language-ecosystem community conferences without those tags fall between them.",
+   "answers": [
+    {
+     "name": "RustConf",
+     "aliases": []
+    },
+    {
+     "name": "GopherCon",
+     "aliases": [
+      "Gophercon"
+     ]
+    },
+    {
+     "name": "JSConf",
+     "aliases": [
+      "JSConf EU",
+      "JSConf US"
+     ]
+    },
+    {
+     "name": "React Conf",
+     "aliases": [
+      "ReactConf"
+     ]
+    },
+    {
+     "name": "VueConf",
+     "aliases": [
+      "VueConf US"
+     ]
+    },
+    {
+     "name": "EmberConf",
+     "aliases": []
+    },
+    {
+     "name": "RubyConf",
+     "aliases": []
+    },
+    {
+     "name": "RailsConf",
+     "aliases": []
+    },
+    {
+     "name": "KotlinConf",
+     "aliases": []
+    },
+    {
+     "name": "ElixirConf",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "tech-conferences/conference-data",
+     "path": "conferences",
+     "why": "per-year JSON lists of developer conferences by topic"
+    },
+    {
+     "kind": "local",
+     "ref": "src/awesome-javascript",
+     "path": "",
+     "why": "conference section lists JS events"
+    },
+    {
+     "kind": "local",
+     "ref": "src/awesome-react",
+     "path": "",
+     "why": "conference section lists React events"
+    }
+   ]
+  },
+  {
+   "kind": "Vendor customer and user conferences",
+   "why": "Vendor events are filed under company categories rather than trade-show or conference categories, and dblp ignores them.",
+   "answers": [
+    {
+     "name": "Dreamforce",
+     "aliases": []
+    },
+    {
+     "name": "VMworld",
+     "aliases": [
+      "VMware Explore"
+     ]
+    },
+    {
+     "name": "SAP Sapphire",
+     "aliases": [
+      "Sapphire Now"
+     ]
+    },
+    {
+     "name": "Microsoft Ignite",
+     "aliases": [
+      "Ignite"
+     ]
+    },
+    {
+     "name": "Google Cloud Next",
+     "aliases": [
+      "Cloud Next"
+     ]
+    },
+    {
+     "name": "Adobe MAX",
+     "aliases": []
+    },
+    {
+     "name": "Snowflake Summit",
+     "aliases": []
+    },
+    {
+     "name": "Data + AI Summit",
+     "aliases": [
+      "Spark + AI Summit",
+      "Spark Summit"
+     ]
+    },
+    {
+     "name": "GitHub Universe",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Technology conferences",
+     "path": "",
+     "why": "broader category holding vendor events"
+    },
+    {
+     "kind": "github",
+     "ref": "tech-conferences/conference-data",
+     "path": "conferences",
+     "why": "includes vendor and cloud events"
+    }
+   ]
+  },
+  {
+   "kind": "Non-English regional developer conferences",
+   "why": "English Wikipedia categories and dblp barely cover community conferences in Japan, China and Russia, which are documented in local languages.",
+   "answers": [
+    {
+     "name": "RubyKaigi",
+     "aliases": []
+    },
+    {
+     "name": "Developers Summit",
+     "aliases": [
+      "Devsumi"
+     ]
+    },
+    {
+     "name": "JJUG CCC",
+     "aliases": []
+    },
+    {
+     "name": "CEDEC",
+     "aliases": [
+      "Computer Entertainment Developers Conference"
+     ]
+    },
+    {
+     "name": "PyCon JP",
+     "aliases": []
+    },
+    {
+     "name": "Gopher China",
+     "aliases": []
+    },
+    {
+     "name": "HighLoad++",
+     "aliases": [
+      "Highload"
+     ]
+    },
+    {
+     "name": "JPoint",
+     "aliases": []
+    },
+    {
+     "name": "Heisenbug",
+     "aliases": []
+    },
+    {
+     "name": "HolyJS",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://jugru.org/en/",
+     "path": "",
+     "why": "lists JUG Ru Group conference series"
+    },
+    {
+     "kind": "url",
+     "ref": "https://ja.wikipedia.org/wiki/Category:コンピュータ関連の会議",
+     "path": "",
+     "why": "Japanese computing-conference category"
+    }
+   ]
+  },
+  {
+   "kind": "Security conferences outside hacker-con tagging",
+   "why": "Only Category:Hacker conventions covers security, and industry, research and regional security cons often have no article or sit in other categories.",
+   "answers": [
+    {
+     "name": "Security BSides",
+     "aliases": [
+      "BSides"
+     ]
+    },
+    {
+     "name": "OffensiveCon",
+     "aliases": []
+    },
+    {
+     "name": "Troopers",
+     "aliases": [
+      "TROOPERS"
+     ]
+    },
+    {
+     "name": "REcon",
+     "aliases": []
+    },
+    {
+     "name": "CanSecWest",
+     "aliases": []
+    },
+    {
+     "name": "Ekoparty",
+     "aliases": []
+    },
+    {
+     "name": "HITCON",
+     "aliases": [
+      "Hacks in Taiwan Conference"
+     ]
+    },
+    {
+     "name": "BlueHat",
+     "aliases": []
+    },
+    {
+     "name": "Security Analyst Summit",
+     "aliases": [
+      "SAS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://infosec-conferences.com",
+     "path": "",
+     "why": "directory of security conferences"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer security conferences",
+     "path": "",
+     "why": "security-specific category"
+    }
+   ]
+  },
+  {
+   "kind": "Demoscene parties",
+   "why": "Demoparties are filed as demoscene culture, not as trade shows or conferences.",
+   "answers": [
+    {
+     "name": "Assembly",
+     "aliases": [
+      "Assembly Summer"
+     ]
+    },
+    {
+     "name": "Revision",
+     "aliases": []
+    },
+    {
+     "name": "The Gathering",
+     "aliases": [
+      "TG"
+     ]
+    },
+    {
+     "name": "Evoke",
+     "aliases": []
+    },
+    {
+     "name": "Breakpoint",
+     "aliases": []
+    },
+    {
+     "name": "Solskogen",
+     "aliases": []
+    },
+    {
+     "name": "Outline",
+     "aliases": []
+    },
+    {
+     "name": "Tokyo Demo Fest",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Demoparties",
+     "path": "",
+     "why": "enumerates demoparties"
+    },
+    {
+     "kind": "url",
+     "ref": "https://demozoo.org/parties/",
+     "path": "",
+     "why": "full party database"
+    }
+   ]
+  },
+  {
+   "kind": "Retrocomputing and vintage computer festivals",
+   "why": "Hobbyist retro events are small, rarely have articles, and fall outside trade-show and academic categories.",
+   "answers": [
+    {
+     "name": "Vintage Computer Festival",
+     "aliases": [
+      "VCF"
+     ]
+    },
+    {
+     "name": "VCF East",
+     "aliases": [
+      "Vintage Computer Festival East"
+     ]
+    },
+    {
+     "name": "VCF West",
+     "aliases": [
+      "Vintage Computer Festival West"
+     ]
+    },
+    {
+     "name": "VCF Midwest",
+     "aliases": []
+    },
+    {
+     "name": "KansasFest",
+     "aliases": []
+    },
+    {
+     "name": "World of Commodore",
+     "aliases": []
+    },
+    {
+     "name": "AmiWest",
+     "aliases": []
+    },
+    {
+     "name": "Commodore Vegas Expo",
+     "aliases": [
+      "CommVEx"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://vcfed.org/events/",
+     "path": "",
+     "why": "lists VCF regional events"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Retrocomputing",
+     "path": "",
+     "why": "retro events and festivals"
+    }
+   ]
+  },
+  {
+   "kind": "Recently founded and online-first series",
+   "why": "New series lack Wikipedia articles and dblp entries until they have run for years.",
+   "answers": [
+    {
+     "name": "AI Engineer World's Fair",
+     "aliases": [
+      "AI Engineer Summit"
+     ]
+    },
+    {
+     "name": "Next.js Conf",
+     "aliases": []
+    },
+    {
+     "name": "Config",
+     "aliases": [
+      "Figma Config"
+     ]
+    },
+    {
+     "name": "P99 CONF",
+     "aliases": []
+    },
+    {
+     "name": "Rust Nation UK",
+     "aliases": []
+    },
+    {
+     "name": "Ray Summit",
+     "aliases": []
+    },
+    {
+     "name": "Open Source Summit",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "tech-conferences/conference-data",
+     "path": "conferences",
+     "why": "current-year developer event lists"
+    },
+    {
+     "kind": "url",
+     "ref": "https://confs.tech",
+     "path": "",
+     "why": "frontend for the same data"
+    }
+   ]
+  }
+ ]
+}

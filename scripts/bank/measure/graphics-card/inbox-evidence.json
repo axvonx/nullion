@@ -129,11 +129,63 @@
    "when": "2026-12-06"
   }
  ],
+ "AMD Instinct MI100": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AMD_Instinct",
+   "text": "AMD Instinct MI100",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "AMD Instinct MI210": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AMD_Instinct",
+   "text": "AMD Instinct MI210",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "AMD Instinct MI250": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AMD_Instinct",
+   "text": "AMD Instinct MI250",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "AMD Instinct MI250X": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "AMD Instinct MI300A": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AMD_Instinct",
+   "text": "AMD Instinct MI300A",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "AMD Instinct MI325X": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/AMD_Instinct",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called MI325X",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/AMD_Instinct",
+   "text": "AMD Instinct MI325X",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "AMD Instinct MI350X": [
@@ -142,6 +194,26 @@
    "text": "AMD Instinct MI350X [ 688 ] [ 689 ] [ 690 ]",
    "via": "authority-finds.py (graphics-card.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "AMD Instinct MI355X": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/AMD_Instinct",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called MI355X",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/AMD_Instinct",
+   "text": "AMD Instinct MI355X",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "AMD MxGPU": [
@@ -208,6 +280,22 @@
    "when": "2026-12-06"
   }
  ],
+ "ASPEED AST2400": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AST2400",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ASPEED AST2500": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AST2500",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "ATI 8514/Ultra": [
   {
    "source": "https://en.wikipedia.org/wiki/IBM_8514/A",
@@ -215,6 +303,14 @@
    "under": "IBM 8514/A; it has no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
+  }
+ ],
+ "ATI Graphics Solution": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ATI Small Wonder, Graphics Solution",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "ATI Graphics Wonder": [
@@ -268,6 +364,12 @@
    "under": "List of AMD graphics processing units; it has no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/AMD_Instinct",
+   "text": "Mach",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "ATI Radeon Xpress 200": [
@@ -1358,6 +1460,22 @@
    "when": "2026-12-21"
   }
  ],
+ "Biren BR100": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called BR100",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Biren BR104": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BR104",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Chips & Technologies 82C480": [
   {
    "source": "https://en.wikipedia.org/wiki/IBM_8514/A",
@@ -1365,6 +1483,14 @@
    "under": "IBM 8514/A; it has no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
+  }
+ ],
+ "Chips and Technologies 65550": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called C&T 65550, CT65550",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Chips and Technologies F82C481": [
@@ -1589,6 +1715,14 @@
    "text": "Cromemco Octart",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "DEC TGA": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ZLXp, tgafb",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Dell NEC MVA-1024": [
@@ -2238,6 +2372,20 @@
    "when": "2026-12-21"
   }
  ],
+ "Flipper": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ATI Flipper, GameCube GPU",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/AMD_Instinct",
+   "text": "Flipper",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "GB200": [
   {
    "source": "unknown",
@@ -2584,6 +2732,13 @@
    "under": "List of Nvidia graphics processing units; it has no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units",
+   "text": "GeForce 6800 LE AGP | July 21, 2004",
+   "under": "List of Nvidia graphics processing units; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "GeForce 600M series": [
@@ -2700,12 +2855,24 @@
    "under": "List of Nvidia graphics processing units; it has no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
-  }
- ],
- "GeForce 6200 AGP": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units",
    "text": "GeForce 6200 AGP | December 14, 2003",
+   "under": "List of Nvidia graphics processing units; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units",
+   "text": "GeForce 6200 LE 512 | October 11, 2004",
+   "under": "List of Nvidia graphics processing units; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units",
+   "text": "GeForce 6200 PCI | January 16, 2008",
    "under": "List of Nvidia graphics processing units; it has no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
@@ -2722,24 +2889,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units",
    "text": "GeForce 6200 LE | October 11, 2004",
-   "under": "List of Nvidia graphics processing units; it has no article of its own",
-   "via": "sibling-pass.py",
-   "when": "2026-12-21"
-  }
- ],
- "GeForce 6200 LE 512": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units",
-   "text": "GeForce 6200 LE 512 | October 11, 2004",
-   "under": "List of Nvidia graphics processing units; it has no article of its own",
-   "via": "sibling-pass.py",
-   "when": "2026-12-21"
-  }
- ],
- "GeForce 6200 PCI": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units",
-   "text": "GeForce 6200 PCI | January 16, 2008",
    "under": "List of Nvidia graphics processing units; it has no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
@@ -2888,15 +3037,6 @@
    "when": "2026-12-21"
   }
  ],
- "GeForce 6800 LE AGP": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units",
-   "text": "GeForce 6800 LE AGP | July 21, 2004",
-   "under": "List of Nvidia graphics processing units; it has no article of its own",
-   "via": "sibling-pass.py",
-   "when": "2026-12-21"
-  }
- ],
  "GeForce 6800 Ultra Extreme Edition": [
   {
    "source": "https://en.wikipedia.org/wiki/GeForce_6_series",
@@ -3019,9 +3159,7 @@
    "under": "List of Nvidia graphics processing units; it has no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
-  }
- ],
- "GeForce 7300 GT AGP": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units",
    "text": "GeForce 7300 GT AGP | rowspan=\"4\" | May 15, 2006",
@@ -3082,9 +3220,7 @@
    "under": "List of Nvidia graphics processing units; it has no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
-  }
- ],
- "GeForce 7600 GT AGP": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units",
    "text": "GeForce 7600 GT AGP | January 8, 2007",
@@ -3154,9 +3290,7 @@
    "under": "List of Nvidia graphics processing units; it has no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
-  }
- ],
- "GeForce 7900 GS AGP": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units",
    "text": "GeForce 7900 GS AGP | April 2, 2006",
@@ -3206,9 +3340,7 @@
    "under": "List of Nvidia graphics processing units; it has no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
-  }
- ],
- "GeForce 7950 GT AGP": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units",
    "text": "GeForce 7950 GT AGP | April 2, 2007",
@@ -5319,9 +5451,7 @@
    "under": "List of Nvidia graphics processing units; it has no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
-  }
- ],
- "GeForce GT 720 OEM": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units",
    "text": "GeForce GT 720 OEM | October 29, 2017",
@@ -5373,9 +5503,7 @@
    "under": "List of Nvidia graphics processing units; it has no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
-  }
- ],
- "GeForce GT 740 OEM": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units",
    "text": "GeForce GT 740 OEM | rowspan=\"2\" | April 14 2015",
@@ -6078,9 +6206,7 @@
    "under": "GeForce 900 series; it has no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
-  }
- ],
- "GeForce GTX 745 OEM": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units",
    "text": "GeForce GTX 745 OEM | rowspan=\"2\" | February 18, 2014",
@@ -6689,6 +6815,20 @@
    "under": "GeForce RTX 40 series; it has no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units",
+   "text": "GeForce RTX 4080 Mobile/ Laptop",
+   "under": "List of Nvidia graphics processing units; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units",
+   "text": "GeForce RTX 4090 Mobile/ Laptop",
+   "under": "List of Nvidia graphics processing units; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "GeForce RTX 4050": [
@@ -6698,9 +6838,7 @@
    "under": "GeForce RTX 40 series; it has no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
-  }
- ],
- "GeForce RTX 4050 Mobile": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units",
    "text": "GeForce RTX 4050 Mobile/ Laptop",
@@ -6727,24 +6865,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units",
    "text": "GeForce RTX 4070 Ti Super | January 24, 2024",
-   "under": "List of Nvidia graphics processing units; it has no article of its own",
-   "via": "sibling-pass.py",
-   "when": "2026-12-21"
-  }
- ],
- "GeForce RTX 4080 Mobile": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units",
-   "text": "GeForce RTX 4080 Mobile/ Laptop",
-   "under": "List of Nvidia graphics processing units; it has no article of its own",
-   "via": "sibling-pass.py",
-   "when": "2026-12-21"
-  }
- ],
- "GeForce RTX 4090 Mobile": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units",
-   "text": "GeForce RTX 4090 Mobile/ Laptop",
    "under": "List of Nvidia graphics processing units; it has no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
@@ -6913,6 +7033,22 @@
    "when": "2026-12-21"
   }
  ],
+ "Glenfly Arise": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Arise GT10C0",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Graphics Synthesizer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Emotion Engine GS, PS2 GS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "H200": [
   {
    "source": "unknown",
@@ -6963,6 +7099,14 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "IBM GXT4500P": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GXT4500, GXT4500P",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "IMG AXE-1-16": [
@@ -7125,6 +7269,14 @@
    "under": "Mali (processor); it has no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
+  }
+ ],
+ "Innosilicon Fantasy One": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Fantasy I, Fenghua 1, Fenghua No. 1, Fenghua No.1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Intel 82720": [
@@ -7846,6 +7998,30 @@
    "when": "2026-12-21"
   }
  ],
+ "Jingjia Micro JM5400": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called JM5400",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Jingjia Micro JM7200": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called JM7200",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Jingjia Micro JM9271": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called JM9271",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Kyro II": [
   {
    "source": "model memory",
@@ -7867,6 +8043,14 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Latte": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AMD Latte, Wii U GPU",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "MI300X": [
@@ -7892,6 +8076,22 @@
    "text": "Graphics processor for the Commodore 128DCR personal computer",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Macintosh Display Card 8•24": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called 8*24 GC, Display Card 8-24",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Macintosh Display Card 8•24 GC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 8.24 GC, Apple 8*24 GC, Display Card 8-24 GC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Mali-200": [
@@ -8490,6 +8690,14 @@
    "under": "Matrox G200; it has no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
+  }
+ ],
+ "Merlin": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called X-Calibur Merlin",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Microsoft Basic Display Adapter": [
@@ -9478,6 +9686,38 @@
    "when": "2026-12-21"
   }
  ],
+ "Moore Threads MTT S3000": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called MTT S3000",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Moore Threads MTT S4000": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MTT S4000",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Moore Threads MTT S70": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MTT S70",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Moore Threads MTT S80": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MTT S80",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Motorola 6845": [
   {
    "source": "batch-00.txt line 185",
@@ -9514,24 +9754,28 @@
    "under": "Motorola 6847; it has no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
-  }
- ],
- "Motorola MC6847T1": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/Motorola_6847",
    "text": "The updated version of the chip ( MC6847T1 ) had a 96 character ROM",
    "under": "Motorola 6847; it has no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
-  }
- ],
- "Motorola MC6847Y": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/Motorola_6847",
    "text": "there are non-interlaced (6847) and interlaced (6847Y) variants, plus the 6847T1",
    "under": "Motorola 6847; it has no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
+  }
+ ],
+ "NV2A": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Nvidia NV2A, Xbox GPU",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "NVIDIA Ion": [
@@ -9620,6 +9864,22 @@
    "when": "2026-12-06"
   }
  ],
+ "NeoMagic MagicGraph 256": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called MagicGraph, NM2200",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "NeoMagic MagicGraph 256AV": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MagicGraph 256AV, NM2200",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Number Nine Imagine 128": [
   {
    "source": "unknown",
@@ -9632,6 +9892,30 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Oak Technology OTI-077": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called OTI-077, OTI077, Oak OTI-077",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Oberon": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AMD_Instinct",
+   "text": "Oberon",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Oberon Plus": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AMD_Instinct",
+   "text": "Oberon Plus",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Paradise PVGA1A": [
@@ -9647,6 +9931,30 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Picasso II": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Picasso 2, Village Tronic Picasso II",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Picasso IV": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Picasso 4, Village Tronic Picasso IV",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Piccolo SD64": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Ingenieurbüro Helfrich Piccolo SD64, Piccolo",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Ponte Vecchio": [
@@ -11326,9 +11634,7 @@
    "under": "List of Nvidia graphics processing units; it has no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
-  }
- ],
- "RTX PRO 4000 Blackwell SFF Edition": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units",
    "text": "RTX PRO 4000 Blackwell SFF Edition |Aug 11, 2025",
@@ -12130,12 +12436,26 @@
    "when": "2026-12-21"
   }
  ],
+ "Radeon HD 4000": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AMD_Instinct",
+   "text": "HD 4000",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Radeon HD 5000": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units",
    "text": "Radeon HD 5870 Eyefinity Edition [ c ] [ 55 ]",
    "via": "authority-finds.py (graphics-card.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/AMD_Instinct",
+   "text": "HD 5000",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Radeon HD 5400 series": [
@@ -12907,6 +13227,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Radeon Instinct MI60": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AMD_Instinct",
+   "text": "Radeon Instinct MI60",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Radeon M300": [
   {
    "source": "https://en.wikipedia.org/wiki/Radeon_400_series",
@@ -13621,9 +13949,7 @@
    "under": "Radeon RX 5000 series; it has no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
-  }
- ],
- "Radeon RX 5700 XT 50th Anniversary Edition": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/Radeon_RX_5000_series",
    "text": "Radeon RX 5700 XT|Radeon RX 5700 XT 50th Anniversary Edition",
@@ -13794,6 +14120,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Radeon Sky": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AMD_Instinct",
+   "text": "Radeon Sky series",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Radeon Vega Frontier Edition": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AMD_Instinct",
+   "text": "Frontier",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Radeon X550": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units",
@@ -13866,6 +14208,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Reality Coprocessor": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called N64 RCP, RCP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Rendition Verite": [
   {
    "source": "model memory",
@@ -13897,6 +14247,14 @@
    "under": "RIVA 128; it has no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
+  }
+ ],
+ "Retina Z3": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MacroSystem Retina Z3, Retina BLT Z3",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "S3 801": [
@@ -14021,6 +14379,14 @@
    "when": "2026-12-21"
   }
  ],
+ "S3 Savage4": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Savage 4, Savage4",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "S3 SuperSavage": [
   {
    "source": "https://en.wikipedia.org/wiki/S3_Graphics",
@@ -14084,6 +14450,14 @@
    "when": "2026-12-21"
   }
  ],
+ "SGI Newport": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Indy XL, Newport, Newport graphics, SGI XL24, XL24",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Samsung Xclipse": [
   {
    "source": "unknown",
@@ -14098,6 +14472,14 @@
    "under": "SiS 630/730; it has no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
+  }
+ ],
+ "SiS 315": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SiS315",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "SiS 530": [
@@ -14127,6 +14509,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Sigma Color 400": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Sigma Designs Color 400",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Spectre 1000": [
   {
    "source": "https://en.wikipedia.org/wiki/3dfx",
@@ -14154,6 +14544,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Sun CG3": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called cgthree",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Sun CG5": [
   {
    "source": "https://en.wikipedia.org/wiki/TMS34010",
@@ -14178,11 +14576,27 @@
    "when": "2026-12-06"
   }
  ],
+ "Sun GX": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called CG6, GXplus, TurboGX, cg6, cgsix",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Sun XVR-1000": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Sun ZX": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Leo, SunZX",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "TMS34020": [
@@ -14273,6 +14687,22 @@
    "when": "2026-12-21"
   }
  ],
+ "Trident Blade3D": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Blade 3D, Blade3D",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Trident TGUI9440": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called TGUI 9440, TGUI9440",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Trident TVGA9000": [
   {
    "source": "unknown",
@@ -14312,6 +14742,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Tseng Labs ET6000": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ET6000, Tseng ET6000",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "ULTRAY2000": [
   {
    "source": "batch-00.txt line 677",
@@ -14335,6 +14773,28 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "VBoxVGA": [
+  {
+   "source": "url:https://www.virtualbox.org/manual/ch03.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called VirtualBox Graphics Adapter",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "VIA UniChrome": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called UniChrome Pro",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Velocity 100": [
@@ -14407,6 +14867,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Viola": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AMD_Instinct",
+   "text": "Viola",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "VirGL": [
   {
    "source": "unknown",
@@ -14420,6 +14888,14 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Vivante GC2000": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called GC2000",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Voodoo4-2 4000": [
@@ -14467,6 +14943,14 @@
    "when": "2026-12-21"
   }
  ],
+ "XGI Volari Z7": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Volari Z7, XGI Z7",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Yamaha V9958": [
   {
    "source": "https://en.wikipedia.org/wiki/Yamaha_V9958",
@@ -14481,6 +14965,20 @@
    "text": "810-DC100",
    "via": "authority-finds.py (graphics-card.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "ramfb": [
+  {
+   "source": "github:qemu/qemu hw/display",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called QEMU ramfb",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

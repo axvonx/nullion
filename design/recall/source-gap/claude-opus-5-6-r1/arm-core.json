@@ -1,0 +1,627 @@
+{
+ "cid": "arm-core",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Apple custom cores after and before Firestorm",
+   "why": "Kernel and firmware sources name Apple parts by SoC or only list M-series cores, so iPhone, iPad and Watch core codenames are absent.",
+   "answers": [
+    {
+     "name": "Swift",
+     "aliases": [
+      "Apple Swift"
+     ]
+    },
+    {
+     "name": "Cyclone",
+     "aliases": [
+      "Apple Cyclone"
+     ]
+    },
+    {
+     "name": "Typhoon",
+     "aliases": [
+      "Apple Typhoon"
+     ]
+    },
+    {
+     "name": "Twister",
+     "aliases": [
+      "Apple Twister"
+     ]
+    },
+    {
+     "name": "Hurricane",
+     "aliases": [
+      "Apple Hurricane"
+     ]
+    },
+    {
+     "name": "Zephyr",
+     "aliases": [
+      "Apple Zephyr"
+     ]
+    },
+    {
+     "name": "Monsoon",
+     "aliases": [
+      "Apple Monsoon"
+     ]
+    },
+    {
+     "name": "Mistral",
+     "aliases": [
+      "Apple Mistral"
+     ]
+    },
+    {
+     "name": "Vortex",
+     "aliases": [
+      "Apple Vortex"
+     ]
+    },
+    {
+     "name": "Tempest",
+     "aliases": [
+      "Apple Tempest"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Apple_silicon",
+     "path": "",
+     "why": "SoC tables name each core"
+    },
+    {
+     "kind": "local",
+     "ref": "src/xnu",
+     "path": "osfmk/arm/cpuid.h",
+     "why": "Apple core part numbers by codename"
+    },
+    {
+     "kind": "local",
+     "ref": "src/linux",
+     "path": "arch/arm64/include/asm/cputype.h",
+     "why": "Apple M-series part names"
+    }
+   ]
+  },
+  {
+   "kind": "Classic ARM cores by exact variant",
+   "why": "Linux arch/arm/mm and U-Boot use one file per family or MMU type, so cores without an MMU, synthesizable variants and pre-ARM7 parts are not listed.",
+   "answers": [
+    {
+     "name": "ARM250",
+     "aliases": [
+      "ARM 250"
+     ]
+    },
+    {
+     "name": "ARM60",
+     "aliases": [
+      "ARM 60"
+     ]
+    },
+    {
+     "name": "ARM610",
+     "aliases": [
+      "ARM 610"
+     ]
+    },
+    {
+     "name": "ARM710a",
+     "aliases": [
+      "ARM 710a"
+     ]
+    },
+    {
+     "name": "ARM7EJ-S",
+     "aliases": [
+      "ARM7EJ"
+     ]
+    },
+    {
+     "name": "ARM810",
+     "aliases": [
+      "ARM 810",
+      "ARM8"
+     ]
+    },
+    {
+     "name": "ARM968E-S",
+     "aliases": [
+      "ARM968"
+     ]
+    },
+    {
+     "name": "ARM996HS",
+     "aliases": [
+      "ARM996"
+     ]
+    },
+    {
+     "name": "ARM1156T2-S",
+     "aliases": [
+      "ARM1156",
+      "ARM1156T2F-S"
+     ]
+    },
+    {
+     "name": "ARM11 MPCore",
+     "aliases": [
+      "ARM11MPCore"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+     "path": "",
+     "why": "full table of classic cores"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:ARM processors",
+     "path": "",
+     "why": "articles on individual cores"
+    },
+    {
+     "kind": "github",
+     "ref": "gcc-mirror/gcc",
+     "path": "gcc/config/arm/arm-cpus.in",
+     "why": "every -mcpu name, old ones included"
+    }
+   ]
+  },
+  {
+   "kind": "Android phone vendors' custom cores",
+   "why": "The sources cover Arm's own designs plus a Kryo seed, while Qualcomm, Samsung and Nvidia cores appear under codenames or only as part numbers.",
+   "answers": [
+    {
+     "name": "Scorpion",
+     "aliases": [
+      "Qualcomm Scorpion"
+     ]
+    },
+    {
+     "name": "Krait",
+     "aliases": [
+      "Qualcomm Krait"
+     ]
+    },
+    {
+     "name": "Oryon",
+     "aliases": [
+      "Qualcomm Oryon"
+     ]
+    },
+    {
+     "name": "Mongoose",
+     "aliases": [
+      "Exynos M1",
+      "Samsung Mongoose",
+      "Mongoose 1"
+     ]
+    },
+    {
+     "name": "Meerkat",
+     "aliases": [
+      "Exynos M3",
+      "Mongoose 3"
+     ]
+    },
+    {
+     "name": "Cheetah",
+     "aliases": [
+      "Exynos M4",
+      "Mongoose 4"
+     ]
+    },
+    {
+     "name": "Denver",
+     "aliases": [
+      "Nvidia Denver",
+      "Project Denver"
+     ]
+    },
+    {
+     "name": "Denver 2",
+     "aliases": [
+      "Nvidia Denver 2",
+      "Denver2"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+     "path": "",
+     "why": "compares licensee cores by name"
+    },
+    {
+     "kind": "github",
+     "ref": "util-linux/util-linux",
+     "path": "sys-utils/lscpu-arm.c",
+     "why": "part names per implementer"
+    },
+    {
+     "kind": "local",
+     "ref": "src/llvm",
+     "path": "llvm/lib/Target/AArch64/AArch64Processors.td",
+     "why": "custom core tuning models"
+    }
+   ]
+  },
+  {
+   "kind": "Licensee server and HPC cores",
+   "why": "Trusted Firmware lists mostly Arm's own cores and the 32-bit Linux and U-Boot folders predate or omit 64-bit server designs.",
+   "answers": [
+    {
+     "name": "ThunderX2",
+     "aliases": [
+      "Cavium ThunderX2",
+      "Vulcan",
+      "Broadcom Vulcan"
+     ]
+    },
+    {
+     "name": "ThunderX",
+     "aliases": [
+      "Cavium ThunderX"
+     ]
+    },
+    {
+     "name": "Falkor",
+     "aliases": [
+      "Qualcomm Falkor"
+     ]
+    },
+    {
+     "name": "Saphira",
+     "aliases": [
+      "Qualcomm Saphira"
+     ]
+    },
+    {
+     "name": "A64FX",
+     "aliases": [
+      "Fujitsu A64FX"
+     ]
+    },
+    {
+     "name": "TaiShan v110",
+     "aliases": [
+      "TSV110",
+      "HiSilicon TSV110"
+     ]
+    },
+    {
+     "name": "AmpereOne",
+     "aliases": [
+      "Ampere-1",
+      "Ampere1"
+     ]
+    },
+    {
+     "name": "Potenza",
+     "aliases": [
+      "X-Gene",
+      "APM Potenza"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "gcc-mirror/gcc",
+     "path": "gcc/config/aarch64/aarch64-cores.def",
+     "why": "all AArch64 -mcpu names by vendor"
+    },
+    {
+     "kind": "local",
+     "ref": "src/linux",
+     "path": "arch/arm64/include/asm/cputype.h",
+     "why": "server implementer part numbers"
+    },
+    {
+     "kind": "github",
+     "ref": "util-linux/util-linux",
+     "path": "sys-utils/lscpu-arm.c",
+     "why": "names per server implementer"
+    }
+   ]
+  },
+  {
+   "kind": "Recent Arm cores under new naming",
+   "why": "The C1 and latest Neoverse and Cortex names are new, and firmware and CMSIS 5 list them late, under codenames or not at all.",
+   "answers": [
+    {
+     "name": "C1-Ultra",
+     "aliases": [
+      "Arm C1-Ultra",
+      "C1 Ultra"
+     ]
+    },
+    {
+     "name": "C1-Premium",
+     "aliases": [
+      "Arm C1-Premium",
+      "C1 Premium"
+     ]
+    },
+    {
+     "name": "C1-Pro",
+     "aliases": [
+      "Arm C1-Pro",
+      "C1 Pro"
+     ]
+    },
+    {
+     "name": "C1-Nano",
+     "aliases": [
+      "Arm C1-Nano",
+      "C1 Nano"
+     ]
+    },
+    {
+     "name": "Cortex-A320",
+     "aliases": [
+      "A320"
+     ]
+    },
+    {
+     "name": "Cortex-M52",
+     "aliases": [
+      "M52"
+     ]
+    },
+    {
+     "name": "Neoverse V3AE",
+     "aliases": [
+      "V3AE"
+     ]
+    },
+    {
+     "name": "Cortex-A725",
+     "aliases": [
+      "A725"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "gcc-mirror/gcc",
+     "path": "gcc/config/aarch64/aarch64-cores.def",
+     "why": "tracks new Arm cores"
+    },
+    {
+     "kind": "github",
+     "ref": "ARM-software/CMSIS_6",
+     "path": "CMSIS/Core/Include",
+     "why": "successor to CMSIS 5 with newer M cores"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+     "path": "",
+     "why": "updated with new launches"
+    }
+   ]
+  },
+  {
+   "kind": "Real-time and automotive-enhanced cores",
+   "why": "Cortex-R cores run no Linux or AArch64 Trusted Firmware by default and CMSIS 5 Core covers only M profile, so most are unlisted.",
+   "answers": [
+    {
+     "name": "Cortex-R4F",
+     "aliases": [
+      "R4F"
+     ]
+    },
+    {
+     "name": "Cortex-R5F",
+     "aliases": [
+      "R5F"
+     ]
+    },
+    {
+     "name": "Cortex-R7",
+     "aliases": [
+      "R7"
+     ]
+    },
+    {
+     "name": "Cortex-R8",
+     "aliases": [
+      "R8"
+     ]
+    },
+    {
+     "name": "Cortex-R52+",
+     "aliases": [
+      "R52+",
+      "Cortex-R52 Plus"
+     ]
+    },
+    {
+     "name": "Cortex-R82",
+     "aliases": [
+      "R82"
+     ]
+    },
+    {
+     "name": "Cortex-R82AE",
+     "aliases": [
+      "R82AE"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/ARM_Cortex-R",
+     "path": "",
+     "why": "lists the R-profile cores"
+    },
+    {
+     "kind": "github",
+     "ref": "gcc-mirror/gcc",
+     "path": "gcc/config/arm/arm-cpus.in",
+     "why": "R-profile -mcpu names"
+    },
+    {
+     "kind": "local",
+     "ref": "src/llvm",
+     "path": "llvm/lib/Target/ARM/ARMProcessors.td",
+     "why": "R-profile processor definitions"
+    }
+   ]
+  },
+  {
+   "kind": "Third-party ARMv4 and ARMv5 cores",
+   "why": "Linux names these files by terse part codes such as fa526 or mohawk, and vendor core names rarely appear beside the word Cortex.",
+   "answers": [
+    {
+     "name": "FA526",
+     "aliases": [
+      "Faraday FA526"
+     ]
+    },
+    {
+     "name": "FA626TE",
+     "aliases": [
+      "Faraday FA626TE"
+     ]
+    },
+    {
+     "name": "FA726TE",
+     "aliases": [
+      "Faraday FA726TE"
+     ]
+    },
+    {
+     "name": "Feroceon",
+     "aliases": [
+      "Marvell Feroceon"
+     ]
+    },
+    {
+     "name": "Mohawk",
+     "aliases": [
+      "Marvell Mohawk",
+      "PJ1"
+     ]
+    },
+    {
+     "name": "Sheeva PJ4",
+     "aliases": [
+      "PJ4",
+      "Marvell PJ4"
+     ]
+    },
+    {
+     "name": "PJ4B",
+     "aliases": [
+      "Sheeva PJ4B",
+      "Marvell PJ4B"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/linux",
+     "path": "arch/arm/mm/Kconfig",
+     "why": "CPU options with vendor names"
+    },
+    {
+     "kind": "github",
+     "ref": "gcc-mirror/gcc",
+     "path": "gcc/config/arm/arm-cpus.in",
+     "why": "Faraday and Marvell -mcpu names"
+    },
+    {
+     "kind": "github",
+     "ref": "util-linux/util-linux",
+     "path": "sys-utils/lscpu-arm.c",
+     "why": "Faraday and Marvell part names"
+    }
+   ]
+  },
+  {
+   "kind": "Secure and soft-core FPGA ARM cores",
+   "why": "SecurCore and FPGA cores ship under NDA or as vendor IP, with no Linux, U-Boot or Trusted Firmware port to name them.",
+   "answers": [
+    {
+     "name": "SC000",
+     "aliases": [
+      "SecurCore SC000"
+     ]
+    },
+    {
+     "name": "SC100",
+     "aliases": [
+      "SecurCore SC100"
+     ]
+    },
+    {
+     "name": "SC110",
+     "aliases": [
+      "SecurCore SC110"
+     ]
+    },
+    {
+     "name": "SC200",
+     "aliases": [
+      "SecurCore SC200"
+     ]
+    },
+    {
+     "name": "SC210",
+     "aliases": [
+      "SecurCore SC210"
+     ]
+    },
+    {
+     "name": "SC300",
+     "aliases": [
+      "SecurCore SC300"
+     ]
+    },
+    {
+     "name": "Cortex-M1",
+     "aliases": [
+      "M1",
+      "ARM Cortex-M1"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+     "path": "",
+     "why": "has SecurCore rows"
+    },
+    {
+     "kind": "github",
+     "ref": "ARM-software/CMSIS_5",
+     "path": "Device/ARM",
+     "why": "device folders for SC000, SC300 and M1"
+    },
+    {
+     "kind": "local",
+     "ref": "src/llvm",
+     "path": "llvm/lib/Target/ARM/ARMProcessors.td",
+     "why": "sc000 and sc300 definitions"
+    }
+   ]
+  }
+ ]
+}

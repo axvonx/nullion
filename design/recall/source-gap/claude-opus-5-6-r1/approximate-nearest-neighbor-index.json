@@ -1,0 +1,579 @@
+{
+ "cid": "approximate-nearest-neighbor-index",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "proximity-graph indexes from research papers",
+   "why": "Faiss implements only a few graph indexes and Wikipedia has no category for the rest, so graph designs published with their own code are missed.",
+   "answers": [
+    {
+     "name": "NSSG",
+     "aliases": [
+      "SSG",
+      "Navigating Satellite System Graph",
+      "Satellite System Graph"
+     ]
+    },
+    {
+     "name": "HCNNG",
+     "aliases": [
+      "Hierarchical Clustering-based Nearest Neighbor Graph"
+     ]
+    },
+    {
+     "name": "DPG",
+     "aliases": [
+      "Diversified Proximity Graph"
+     ]
+    },
+    {
+     "name": "EFANNA",
+     "aliases": []
+    },
+    {
+     "name": "FANNG",
+     "aliases": [
+      "Fast Approximate Nearest Neighbour Graphs"
+     ]
+    },
+    {
+     "name": "KGraph",
+     "aliases": [
+      "K-Graph"
+     ]
+    },
+    {
+     "name": "tau-MNG",
+     "aliases": [
+      "τ-MNG",
+      "tau-monotonic neighborhood graph"
+     ]
+    },
+    {
+     "name": "ELPIS",
+     "aliases": []
+    },
+    {
+     "name": "SymphonyQG",
+     "aliases": [
+      "Symphony QG"
+     ]
+    },
+    {
+     "name": "ip-NSW",
+     "aliases": [
+      "ipNSW"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Lsyhprum/WEAVESS",
+     "path": "README.md",
+     "why": "graph ANN survey code listing the compared algorithms"
+    },
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/2101.12631",
+     "path": "",
+     "why": "survey of graph-based ANN search; open the full text"
+    },
+    {
+     "kind": "github",
+     "ref": "matchyc/vector-search-papers",
+     "path": "README.md",
+     "why": "list of vector search papers"
+    }
+   ]
+  },
+  {
+   "kind": "database-community LSH schemes",
+   "why": "The LSH and hashing heads reach generic families and Wikipedia topics, not the named external-memory and query-aware schemes from database papers.",
+   "answers": [
+    {
+     "name": "C2LSH",
+     "aliases": [
+      "Collision Counting LSH"
+     ]
+    },
+    {
+     "name": "QALSH",
+     "aliases": [
+      "Query-Aware LSH"
+     ]
+    },
+    {
+     "name": "SRS",
+     "aliases": []
+    },
+    {
+     "name": "PM-LSH",
+     "aliases": [
+      "PMLSH"
+     ]
+    },
+    {
+     "name": "LSB-tree",
+     "aliases": [
+      "LSB-forest",
+      "Locality Sensitive B-tree"
+     ]
+    },
+    {
+     "name": "SK-LSH",
+     "aliases": [
+      "SortingKeys-LSH"
+     ]
+    },
+    {
+     "name": "DB-LSH",
+     "aliases": [
+      "DBLSH"
+     ]
+    },
+    {
+     "name": "R2LSH",
+     "aliases": []
+    },
+    {
+     "name": "LazyLSH",
+     "aliases": [
+      "Lazy LSH"
+     ]
+    },
+    {
+     "name": "Entropy-based LSH",
+     "aliases": [
+      "Entropy LSH"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/2102.08942",
+     "path": "",
+     "why": "survey of LSH algorithms; open the full text"
+    },
+    {
+     "kind": "github",
+     "ref": "matchyc/vector-search-papers",
+     "path": "README.md",
+     "why": "list of vector search papers"
+    }
+   ]
+  },
+  {
+   "kind": "standalone libraries outside Faiss",
+   "why": "The only library repository harvested is Faiss itself, which does not list its competitors.",
+   "answers": [
+    {
+     "name": "NGT",
+     "aliases": [
+      "Neighborhood Graph and Tree",
+      "Yahoo NGT"
+     ]
+    },
+    {
+     "name": "PyNNDescent",
+     "aliases": [
+      "pynndescent"
+     ]
+    },
+    {
+     "name": "Voyager",
+     "aliases": [
+      "Spotify Voyager"
+     ]
+    },
+    {
+     "name": "N2",
+     "aliases": [
+      "Kakao N2"
+     ]
+    },
+    {
+     "name": "MRPT",
+     "aliases": [
+      "Multiple Random Projection Trees"
+     ]
+    },
+    {
+     "name": "PUFFINN",
+     "aliases": []
+    },
+    {
+     "name": "RPForest",
+     "aliases": [
+      "rpforest"
+     ]
+    },
+    {
+     "name": "JVector",
+     "aliases": []
+    },
+    {
+     "name": "NearPy",
+     "aliases": []
+    },
+    {
+     "name": "PANNS",
+     "aliases": [
+      "panns"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "erikbern/ann-benchmarks",
+     "path": "README.md",
+     "why": "lists the evaluated libraries"
+    },
+    {
+     "kind": "github",
+     "ref": "erikbern/ann-benchmarks",
+     "path": "ann_benchmarks/algorithms",
+     "why": "one directory per library or method"
+    }
+   ]
+  },
+  {
+   "kind": "filtered and range-constrained indexes",
+   "why": "Mostly 2020s designs for vector search with attribute predicates, too recent and specialised for Faiss file names or Wikipedia categories.",
+   "answers": [
+    {
+     "name": "ACORN",
+     "aliases": [
+      "ACORN-1",
+      "ACORN-gamma"
+     ]
+    },
+    {
+     "name": "Filtered-DiskANN",
+     "aliases": [
+      "FilteredDiskANN"
+     ]
+    },
+    {
+     "name": "FilteredVamana",
+     "aliases": [
+      "Filtered Vamana"
+     ]
+    },
+    {
+     "name": "StitchedVamana",
+     "aliases": [
+      "Stitched Vamana"
+     ]
+    },
+    {
+     "name": "SeRF",
+     "aliases": [
+      "Segment Graph for Range-Filtering"
+     ]
+    },
+    {
+     "name": "iRangeGraph",
+     "aliases": [
+      "iRange Graph"
+     ]
+    },
+    {
+     "name": "NHQ",
+     "aliases": [
+      "Native Hybrid Query"
+     ]
+    },
+    {
+     "name": "CAPS",
+     "aliases": []
+    },
+    {
+     "name": "HQANN",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "matchyc/vector-search-papers",
+     "path": "README.md",
+     "why": "paper list that includes filtered search"
+    },
+    {
+     "kind": "github",
+     "ref": "harsha-simhadri/big-ann-benchmarks",
+     "path": "neurips23",
+     "why": "competition entries, including a filter track"
+    }
+   ]
+  },
+  {
+   "kind": "SSD, tiered-memory and updatable indexes",
+   "why": "Faiss is mainly an in-memory library, so storage-resident and streaming designs from systems papers do not appear as its files.",
+   "answers": [
+    {
+     "name": "SPFresh",
+     "aliases": []
+    },
+    {
+     "name": "Starling",
+     "aliases": []
+    },
+    {
+     "name": "HM-ANN",
+     "aliases": [
+      "HMANN"
+     ]
+    },
+    {
+     "name": "LM-DiskANN",
+     "aliases": [
+      "Low Memory DiskANN"
+     ]
+    },
+    {
+     "name": "AiSAQ",
+     "aliases": [
+      "KIOXIA AiSAQ"
+     ]
+    },
+    {
+     "name": "PipeANN",
+     "aliases": []
+    },
+    {
+     "name": "FreshDiskANN",
+     "aliases": [
+      "Fresh-DiskANN",
+      "FreshVamana"
+     ]
+    },
+    {
+     "name": "SPANN",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "matchyc/vector-search-papers",
+     "path": "README.md",
+     "why": "paper list that includes disk-based search"
+    },
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/2310.14021",
+     "path": "",
+     "why": "vector database survey covering disk-resident indexes; open the full text"
+    }
+   ]
+  },
+  {
+   "kind": "GPU and accelerator-specific indexes",
+   "why": "These come from hardware vendors and GPU papers with separate codebases, while the harvest reads only Faiss's top-level CPU-oriented file listing.",
+   "answers": [
+    {
+     "name": "CAGRA",
+     "aliases": [
+      "cuVS CAGRA"
+     ]
+    },
+    {
+     "name": "SONG",
+     "aliases": []
+    },
+    {
+     "name": "GGNN",
+     "aliases": [
+      "Graph-based GPU Nearest Neighbor Search"
+     ]
+    },
+    {
+     "name": "GANNS",
+     "aliases": []
+    },
+    {
+     "name": "BANG",
+     "aliases": []
+    },
+    {
+     "name": "CXL-ANNS",
+     "aliases": [
+      "CXL-ANN"
+     ]
+    },
+    {
+     "name": "cuVS",
+     "aliases": [
+      "RAPIDS cuVS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "rapidsai/cuvs",
+     "path": "README.md",
+     "why": "NVIDIA library that names its GPU indexes"
+    },
+    {
+     "kind": "github",
+     "ref": "matchyc/vector-search-papers",
+     "path": "README.md",
+     "why": "paper list that includes GPU and hardware work"
+    }
+   ]
+  },
+  {
+   "kind": "learned hashing and quantization methods from vision and ML papers",
+   "why": "Wikipedia's quantization and hashing categories cover general concepts, and Faiss implements only a selection of the published encoders.",
+   "answers": [
+    {
+     "name": "Spectral Hashing",
+     "aliases": []
+    },
+    {
+     "name": "Semantic Hashing",
+     "aliases": []
+    },
+    {
+     "name": "Kernelized LSH",
+     "aliases": [
+      "KLSH",
+      "Kernelized Locality-Sensitive Hashing"
+     ]
+    },
+    {
+     "name": "Composite Quantization",
+     "aliases": [
+      "CQ"
+     ]
+    },
+    {
+     "name": "Inverted Multi-Index",
+     "aliases": [
+      "IMI"
+     ]
+    },
+    {
+     "name": "Anchor Graph Hashing",
+     "aliases": [
+      "AGH"
+     ]
+    },
+    {
+     "name": "Spherical Hashing",
+     "aliases": [
+      "SpH"
+     ]
+    },
+    {
+     "name": "K-means Hashing",
+     "aliases": [
+      "KMH"
+     ]
+    },
+    {
+     "name": "Cartesian k-means",
+     "aliases": [
+      "ck-means"
+     ]
+    },
+    {
+     "name": "Neural LSH",
+     "aliases": [
+      "NeuralLSH"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/1606.00185",
+     "path": "",
+     "why": "survey on learning to hash; open the full text"
+    },
+    {
+     "kind": "url",
+     "ref": "https://learning2hash.github.io/",
+     "path": "",
+     "why": "catalogue of learning-to-hash papers"
+    }
+   ]
+  },
+  {
+   "kind": "metric-space, permutation and randomized-tree methods",
+   "why": "The tree heads name only three classic structures, missing older similarity-search work and approximate tree variants.",
+   "answers": [
+    {
+     "name": "Spill tree",
+     "aliases": [
+      "sp-tree",
+      "hybrid spill tree"
+     ]
+    },
+    {
+     "name": "NAPP",
+     "aliases": [
+      "Neighborhood Approximation Index"
+     ]
+    },
+    {
+     "name": "MI-File",
+     "aliases": [
+      "Metric Inverted File"
+     ]
+    },
+    {
+     "name": "PP-Index",
+     "aliases": [
+      "Permutation Prefix Index"
+     ]
+    },
+    {
+     "name": "BBD tree",
+     "aliases": [
+      "Balanced Box-Decomposition tree"
+     ]
+    },
+    {
+     "name": "Random projection tree",
+     "aliases": [
+      "RP tree",
+      "RP-tree"
+     ]
+    },
+    {
+     "name": "Best Bin First",
+     "aliases": [
+      "BBF"
+     ]
+    },
+    {
+     "name": "Hierarchical k-means tree",
+     "aliases": [
+      "k-means tree"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "nmslib/nmslib",
+     "path": "manual/methods.md",
+     "why": "describes the library's tree and permutation methods"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Nearest_neighbor_search",
+     "path": "",
+     "why": "overview naming approximate tree methods"
+    }
+   ]
+  }
+ ]
+}

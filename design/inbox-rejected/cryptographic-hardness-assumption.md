@@ -20,3 +20,11 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-18
 
 - One-way functions (suggested: npe) — Scope excludes one-way functions; a general primitive, not a specific named problem.
+
+## 2026-12-22
+
+- Circular security assumption (suggested: leak) — Assumes a scheme is KDM-secure; a security notion, not a hard problem.
+
+## 2026-12-24
+
+- Learning with errors with rounding over fields (suggested: heisenbug) — Descriptive phrase, not an established assumption name; LWR is the answer

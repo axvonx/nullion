@@ -1,4 +1,12 @@
 {
+ "Aldon LMi": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Aldon, Aldon Lifecycle Manager",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Alienbrain": [
   {
    "source": "model memory",
@@ -13,6 +21,34 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Arc": [
+  {
+   "source": "wiki:Arc (programming language)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Arc VCS, Yandex Arc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ark": [
+  {
+   "source": "wiki:Ark (software)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Ark VCS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Autodesk Vault": [
@@ -64,6 +100,14 @@
    "text": "CMVC",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Cliosoft SOS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ClioSoft, Keysight SOS, SOS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Cogito": [
@@ -118,6 +162,14 @@
    "when": "2026-12-06"
   }
  ],
+ "DataLad": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Diversion": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_version-control_software",
@@ -126,12 +178,64 @@
    "when": "2026-12-06"
   }
  ],
+ "Dolt": [
+  {
+   "source": "github:EthicalML/awesome-production-machine-learning README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called DoltDB, DoltHub",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ENVY/Developer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ENVY, OTI ENVY",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Game of Trees": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called gameoftrees, got",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "GeoGig": [
+  {
+   "source": "github:sacridini/Awesome-Geospatial README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GeoGit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Got": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Grace": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Grace VCS, Grace Version Control, Grace Version Control System",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "IBM Configuration Management Version Control": [
@@ -148,6 +252,42 @@
    "text": "IBM Rational Team Concert",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ISPW": [
+  {
+   "source": "wiki:ISPW",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called BMC AMI DevX Code Pipeline, BMC ISPW, Compuware ISPW",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kart": [
+  {
+   "source": "github:sacridini/Awesome-Geospatial README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Kart geospatial, Sno",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Lix": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called lix version control",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "MKS Integrity": [
@@ -172,12 +312,58 @@
    "when": "2026-12-21"
   }
  ],
+ "Monticello": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Monticello Smalltalk",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "NSE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Network Software Environment, Sun NSE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "OSTree": [
   {
    "source": "https://en.wikipedia.org/wiki/OSTree",
    "text": "System for versioning updates of Linux-based operating systems",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "OpenCM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Oxen": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Oxen.ai, oxen vcs",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pachyderm": [
+  {
+   "source": "github:EthicalML/awesome-production-machine-learning README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Pachyderm File System",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Perforce": [
@@ -214,6 +400,50 @@
    "when": "2026-12-06"
   }
  ],
+ "Quilt": [
+  {
+   "source": "github:EthicalML/awesome-production-machine-learning README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Quilt (software)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Quilt Data",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "RCS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ComponentSoftware RCS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SCLM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called IBM SCLM, ISPF SCLM, Software Configuration and Library Manager",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SLM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Microsoft SLM, Slime, Source Library Manager",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SRC": [
   {
    "source": "model memory",
@@ -222,12 +452,64 @@
    "when": "2026-12-21"
   }
  ],
+ "Sablime": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Bell Labs Sablime",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SnowFS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called snow-fs",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SourceAnywhere": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_version-control_software",
    "text": "Sourceanywhere",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "StORE": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Cincom Store, VisualWorks Store",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Stellation": [
+  {
+   "source": "wiki:Stellation",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Eclipse Stellation",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sturdy": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Synergy": [
@@ -244,12 +526,36 @@
    "when": "2026-12-06"
   }
  ],
+ "TLIB": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Burton TLIB, TLIB Version Control",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Unity Asset Server": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Asset Server",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Vault": [
   {
    "source": "https://en.wikipedia.org/wiki/Vault_%28version_control_system%29",
    "text": "Vault (version control system)",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Xit": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called xit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "lakeFS": [
@@ -265,6 +571,20 @@
    "under": "Wikipedia Category:Version control systems (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "shapeTools": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Shape, shape, shape toolkit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

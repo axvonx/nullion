@@ -358,5 +358,361 @@
  "CRC-32K": {
   "score": 0.57,
   "confidence": 0.72
+ },
+ "HEDGES": {
+  "score": 0.68,
+  "confidence": 0.63
+ },
+ "Helberg code": {
+  "score": 0.65,
+  "confidence": 0.7
+ },
+ "LDPC-Staircase": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "LDPC-Triangle": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "marker code": {
+  "score": 0.62,
+  "confidence": 0.72
+ },
+ "Moore code": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "Sliding Window RLC": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "Tenengolts code": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "watermark code": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "Zipper code": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "bivariate bicycle code": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "cat code": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "oFEC": {
+  "score": 0.94,
+  "confidence": 0.52
+ },
+ "spinal codes": {
+  "score": 0.57,
+  "confidence": 0.69
+ },
+ "random linear network coding": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "toric code": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "Algebraic geometry code": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "Binary Goppa code": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "Serially concatenated convolutional codes": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "ISO/IEC 7064": {
+  "score": 1.04,
+  "confidence": 0.66
+ },
+ "Bacon–Shor code": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "CCIR 476": {
+  "score": 0.23,
+  "confidence": 0.88
+ },
+ "CSS code": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "Five-qubit error-correcting code": {
+  "score": 0.38,
+  "confidence": 0.83
+ },
+ "Gottesman–Kitaev–Preskill code": {
+  "score": 0.14,
+  "confidence": 0.93
+ },
+ "Hexacode": {
+  "score": 0.38,
+  "confidence": 0.81
+ },
+ "Lifted-product code": {
+  "score": 0.27,
+  "confidence": 0.87
+ },
+ "Online codes": {
+  "score": 0.96,
+  "confidence": 0.53
+ },
+ "Quantum convolutional code": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "Space-time trellis code": {
+  "score": 0.23,
+  "confidence": 0.89
+ },
+ "Sudoku code": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "Bose-Lin code": {
+  "score": 0.73,
+  "confidence": 0.65
+ },
+ "Cauchy Reed-Solomon code": {
+  "score": 1.58,
+  "confidence": 0.55
+ },
+ "Duo-binary turbo code": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "Knuth balanced code": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "Punctured convolutional code": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "Recursive systematic convolutional code": {
+  "score": 0.38,
+  "confidence": 0.81
+ },
+ "Tail-biting convolutional code": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "Two-rail code": {
+  "score": 0.71,
+  "confidence": 0.65
+ },
+ "Linear code": {
+  "score": 1.39,
+  "confidence": 0.63
+ },
+ "Even-weight code": {
+  "score": 2.38,
+  "confidence": 0.28
+ },
+ "UPC check digit": {
+  "score": 2.45,
+  "confidence": 0.54
+ },
+ "Cyclic code": {
+  "score": 1.5,
+  "confidence": 0.66
+ },
+ "Two-out-of-five code": {
+  "score": 1.01,
+  "confidence": 0.72
+ },
+ "CUSIP check digit": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "Concatenated code": {
+  "score": 0.93,
+  "confidence": 0.72
+ },
+ "EAN-13 check digit": {
+  "score": 1.68,
+  "confidence": 0.62
+ },
+ "IBAN check digits": {
+  "score": 1.66,
+  "confidence": 0.64
+ },
+ "VIN check digit": {
+  "score": 1.15,
+  "confidence": 0.77
+ },
+ "Chipkill": {
+  "score": 0.98,
+  "confidence": 0.68
+ },
+ "CRC-16/MODBUS": {
+  "score": 1.85,
+  "confidence": 0.53
+ },
+ "CRC-16/XMODEM": {
+  "score": 2.14,
+  "confidence": 0.6
+ },
+ "ISO 7064 MOD 97-10": {
+  "score": 1.18,
+  "confidence": 0.66
+ },
+ "Varshamov-Tenengolts code": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "residue code": {
+  "score": 1.03,
+  "confidence": 0.72
+ },
+ "Perfect code": {
+  "score": 1.07,
+  "confidence": 0.46
+ },
+ "Shor code": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Stabilizer code": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "Steane code": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "Surface code": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "ABA routing number check digit": {
+  "score": 1.16,
+  "confidence": 0.74
+ },
+ "BASE-R FEC": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "CRC-15-CAN": {
+  "score": 1.09,
+  "confidence": 0.67
+ },
+ "CRC-16/DNP": {
+  "score": 0.9,
+  "confidence": 0.68
+ },
+ "CRC-32/BZIP2": {
+  "score": 2.17,
+  "confidence": 0.3
+ },
+ "CRC-32/MPEG-2": {
+  "score": 2.61,
+  "confidence": 0.14
+ },
+ "CRC-32Q": {
+  "score": 0.81,
+  "confidence": 0.62
+ },
+ "CRC-64/XZ": {
+  "score": 1.04,
+  "confidence": 0.72
+ },
+ "CRC-8/AUTOSAR": {
+  "score": 0.83,
+  "confidence": 0.59
+ },
+ "CRC-8/MAXIM-DOW": {
+  "score": 0.87,
+  "confidence": 0.74
+ },
+ "Clay code": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "DNA Fountain": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "EVENODD": {
+  "score": 0.99,
+  "confidence": 0.66
+ },
+ "G.709 FEC": {
+  "score": 0.29,
+  "confidence": 0.87
+ },
+ "ISIN check digit": {
+  "score": 0.84,
+  "confidence": 0.74
+ },
+ "ISO 6346 check digit": {
+  "score": 0.62,
+  "confidence": 0.71
+ },
+ "ISO 7064 MOD 11-10": {
+  "score": 0.69,
+  "confidence": 0.65
+ },
+ "ISO 7064 MOD 11-2": {
+  "score": 0.8,
+  "confidence": 0.68
+ },
+ "ISO 7064 MOD 37,36": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "ISSN check digit": {
+  "score": 0.95,
+  "confidence": 0.73
+ },
+ "KP4 FEC": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "KR4 FEC": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Liberation code": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "regenerating code": {
+  "score": 0.72,
+  "confidence": 0.62
+ },
+ "Row-Diagonal Parity": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "STAR code": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "X-Code": {
+  "score": 1.39,
+  "confidence": 0.29
+ },
+ "cFEC": {
+  "score": 1.5,
+  "confidence": 0.24
+ },
+ "color code": {
+  "score": 1.16,
+  "confidence": 0.42
  }
 }

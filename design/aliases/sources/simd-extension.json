@@ -969,6 +969,13 @@
    "redirect": false,
    "to": null
   },
+  "High Performance Computing Arithmetic Computational Extensions": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "ISSE": {
    "disambiguation": true,
    "fetched": "2026-12-21",
@@ -991,6 +998,13 @@
    ],
    "redirect": true,
    "to": "Streaming SIMD Extensions"
+  },
+  "Larrabee New Instructions": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Larrabee (microarchitecture)"
   },
   "LoongArch Advanced SIMD Extension": {
    "disambiguation": false,
@@ -1045,6 +1059,13 @@
    "redirect": true,
    "to": "Ingenic Semiconductor"
   },
+  "Motion Video Instructions": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "DEC Alpha"
+  },
   "MultiMedia Instructions": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1062,6 +1083,13 @@
   "Penryn New Instructions": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Processor Instruction Extensions": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -1101,6 +1129,13 @@
    "redirect": true,
    "to": "Streaming SIMD Extensions"
   },
+  "Signal Processing Engine 2": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Streaming SIMD Extensions version 5": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1111,6 +1146,20 @@
   "T-Head Vector Extension": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "VXE2": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "VXE3": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -1158,6 +1207,20 @@
    "rcats": [],
    "redirect": true,
    "to": "Streaming SIMD Extensions"
+  },
+  "z/Architecture Vector Facility": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "zVector": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   }
  }
 }

@@ -1,0 +1,398 @@
+{
+ "cid": "cpu-socket",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Intel letter-code socket names",
+   "why": "Wiki categories title each socket by its pin count, so the parallel letter names survive only as redirects or infobox text.",
+   "answers": [
+    {
+     "name": "Socket H2",
+     "aliases": [
+      "LGA 1155",
+      "LGA1155"
+     ]
+    },
+    {
+     "name": "Socket H",
+     "aliases": [
+      "Socket H1",
+      "LGA 1156",
+      "LGA1156"
+     ]
+    },
+    {
+     "name": "Socket H3",
+     "aliases": [
+      "LGA 1150",
+      "LGA1150"
+     ]
+    },
+    {
+     "name": "Socket H4",
+     "aliases": [
+      "LGA 1151",
+      "LGA1151"
+     ]
+    },
+    {
+     "name": "Socket T",
+     "aliases": [
+      "LGA 775",
+      "LGA775"
+     ]
+    },
+    {
+     "name": "Socket B",
+     "aliases": [
+      "LGA 1366",
+      "LGA1366"
+     ]
+    },
+    {
+     "name": "Socket B2",
+     "aliases": [
+      "LGA 1356",
+      "LGA1356"
+     ]
+    },
+    {
+     "name": "Socket R",
+     "aliases": [
+      "LGA 2011",
+      "LGA2011"
+     ]
+    },
+    {
+     "name": "Socket R4",
+     "aliases": [
+      "LGA 2066",
+      "LGA2066"
+     ]
+    },
+    {
+     "name": "Socket LS",
+     "aliases": [
+      "LGA 1567",
+      "LGA1567"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/CPU_socket",
+     "path": "",
+     "why": "table lists alternate names beside pin counts"
+    },
+    {
+     "kind": "github",
+     "ref": "mirror/dmidecode",
+     "path": "dmidecode.c",
+     "why": "processor upgrade table enumerates SMBIOS socket names"
+    }
+   ]
+  },
+  {
+   "kind": "Intel laptop sockets",
+   "why": "The sources lean to desktop and server platforms, and mobile sockets go by several competing letter, pin-count and package names.",
+   "answers": [
+    {
+     "name": "Socket M",
+     "aliases": [
+      "mPGA478MT"
+     ]
+    },
+    {
+     "name": "Socket P",
+     "aliases": [
+      "mPGA478MN"
+     ]
+    },
+    {
+     "name": "Socket G1",
+     "aliases": [
+      "rPGA988A",
+      "Socket rPGA988A"
+     ]
+    },
+    {
+     "name": "Socket G2",
+     "aliases": [
+      "rPGA988B",
+      "Socket rPGA988B"
+     ]
+    },
+    {
+     "name": "Socket G3",
+     "aliases": [
+      "rPGA947",
+      "Socket rPGA947"
+     ]
+    },
+    {
+     "name": "Socket 479",
+     "aliases": [
+      "mPGA479M"
+     ]
+    },
+    {
+     "name": "Socket 495",
+     "aliases": [
+      "PPGA495"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/CPU_socket",
+     "path": "",
+     "why": "table includes notebook sockets"
+    },
+    {
+     "kind": "github",
+     "ref": "coreboot/coreboot",
+     "path": "src/cpu/intel",
+     "why": "per-socket directories include mobile sockets"
+    }
+   ]
+  },
+  {
+   "kind": "AMD laptop sockets",
+   "why": "The AMD categories centre on desktop and server parts, and mobile revisions appear mainly in driver documentation rather than as article titles.",
+   "answers": [
+    {
+     "name": "Socket S1",
+     "aliases": [
+      "S1",
+      "S1g1"
+     ]
+    },
+    {
+     "name": "Socket S1g2",
+     "aliases": [
+      "S1g2"
+     ]
+    },
+    {
+     "name": "Socket S1g3",
+     "aliases": [
+      "S1g3"
+     ]
+    },
+    {
+     "name": "Socket S1g4",
+     "aliases": [
+      "S1g4"
+     ]
+    },
+    {
+     "name": "Socket FS1",
+     "aliases": [
+      "FS1"
+     ]
+    },
+    {
+     "name": "Socket FS1r2",
+     "aliases": [
+      "FS1r2"
+     ]
+    },
+    {
+     "name": "Socket 563",
+     "aliases": [
+      "Socket A compact"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/linux/Documentation/hwmon/k10temp.rst",
+     "path": "",
+     "why": "supported chips listed by AMD socket"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/CPU_socket",
+     "path": "",
+     "why": "table includes AMD notebook sockets"
+    }
+   ]
+  },
+  {
+   "kind": "Recent server and workstation sockets",
+   "why": "New platforms often lack their own categorised article and are rarely named by socket in kernel source.",
+   "answers": [
+    {
+     "name": "LGA 4189",
+     "aliases": [
+      "LGA4189",
+      "Socket P+"
+     ]
+    },
+    {
+     "name": "LGA 4677",
+     "aliases": [
+      "LGA4677",
+      "Socket E"
+     ]
+    },
+    {
+     "name": "LGA 4710",
+     "aliases": [
+      "LGA4710",
+      "LGA 4710-2",
+      "Socket E2"
+     ]
+    },
+    {
+     "name": "LGA 7529",
+     "aliases": [
+      "LGA7529"
+     ]
+    },
+    {
+     "name": "Socket SP6",
+     "aliases": [
+      "SP6",
+      "LGA 4844"
+     ]
+    },
+    {
+     "name": "Socket SP5",
+     "aliases": [
+      "SP5",
+      "LGA 6096"
+     ]
+    },
+    {
+     "name": "Socket sTR5",
+     "aliases": [
+      "sTR5",
+      "Socket TR5"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mirror/dmidecode",
+     "path": "dmidecode.c",
+     "why": "processor upgrade table tracks new SMBIOS sockets"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/CPU_socket",
+     "path": "",
+     "why": "table includes recent server sockets"
+    }
+   ]
+  },
+  {
+   "kind": "486 and Pentium-era numbered sockets",
+   "why": "These predate modern platform naming, and bare numbers such as \"Socket 3\" are easily lost or filtered as noise when harvesting source trees.",
+   "answers": [
+    {
+     "name": "Socket 1",
+     "aliases": []
+    },
+    {
+     "name": "Socket 2",
+     "aliases": []
+    },
+    {
+     "name": "Socket 3",
+     "aliases": []
+    },
+    {
+     "name": "Socket 4",
+     "aliases": []
+    },
+    {
+     "name": "Socket 5",
+     "aliases": []
+    },
+    {
+     "name": "Socket 6",
+     "aliases": []
+    },
+    {
+     "name": "Socket 8",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/CPU_socket",
+     "path": "",
+     "why": "table starts with the early numbered sockets"
+    }
+   ]
+  },
+  {
+   "kind": "Itanium, Alpha, Arm and other non-mainstream sockets",
+   "why": "The vendor categories cover Intel and AMD, and source trees name these platforms by CPU or architecture rather than by socket.",
+   "answers": [
+    {
+     "name": "PAC418",
+     "aliases": [
+      "Socket PAC418",
+      "Socket 418"
+     ]
+    },
+    {
+     "name": "PAC611",
+     "aliases": [
+      "Socket PAC611",
+      "Socket 611"
+     ]
+    },
+    {
+     "name": "LGA 1248",
+     "aliases": [
+      "LGA1248",
+      "Socket 1248"
+     ]
+    },
+    {
+     "name": "Socket 463",
+     "aliases": [
+      "NexGen socket"
+     ]
+    },
+    {
+     "name": "Socket 499",
+     "aliases": []
+    },
+    {
+     "name": "Socket 587",
+     "aliases": []
+    },
+    {
+     "name": "LGA 4926",
+     "aliases": [
+      "LGA4926"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/CPU_socket",
+     "path": "",
+     "why": "table covers Itanium, Alpha and NexGen sockets"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Ampere_Computing",
+     "path": "",
+     "why": "may name the Altra server socket"
+    }
+   ]
+  }
+ ]
+}

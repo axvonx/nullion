@@ -1,4 +1,22 @@
 {
+ "AHA programming": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "AHA (avoid hasty abstractions) is a named design principle by Kent C. Dodds."
+  }
+ ],
+ "Amplification principle": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "RFC 3439 names the amplification principle as a network design principle."
+  }
+ ],
  "Avoid premature optimization": [
   {
    "of": "Premature optimization",
@@ -15,6 +33,56 @@
    "verdict": "alias",
    "when": "2026-12-22 05:21 UTC",
    "why": "Variant phrasing of the avoid-premature-optimization principle; if no such answer exists, accept instead."
+  },
+  {
+   "first_why": "Listed as principle on java-design-patterns; maxim-like, close to excluded Knuth quote.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Restates the excluded Knuth maxim; a description rather than a principle name"
+  }
+ ],
+ "Broken Windows": [
+  {
+   "of": "Broken Windows",
+   "outcome": "left: alias of 'Broken Windows', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Variant title of broken windows; but out of scope anyway."
+  }
+ ],
+ "Broken Windows Theory": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Broken windows theory is a metaphor about decay, not design principle."
+  }
+ ],
+ "CAP Theorem": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "A theorem, not a design principle."
+  }
+ ],
+ "Claasen's law": [
+  {
+   "first_why": "Obscure law about computer architecture; unclear if cited as design principle.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Adage on technology usefulness, not design guidance for structuring software"
   }
  ],
  "Codd's information principle": [
@@ -61,6 +129,103 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:21 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 03:40 UTC",
+   "why": ""
+  }
+ ],
+ "Decoupling": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Concept without principle name; coupling-related."
+  }
+ ],
+ "Doherty Threshold": [
+  {
+   "first_why": "UX law about response times; borderline design principle.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Named UI design law on response times; UI is in scope"
+  }
+ ],
+ "Duck Typing": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Typing technique/concept, not a principle."
+  }
+ ],
+ "Eliminate Waste (Lean Software Development)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 03:40 UTC",
+   "why": ""
+  }
+ ],
+ "Fate-sharing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Fate-sharing is a named Internet design principle (Clark)."
+  }
+ ],
+ "Fitts's Law": [
+  {
+   "first_why": "HCI law used in UI design; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Well-known HCI law widely cited as a UI design principle"
+  }
+ ],
+ "Flow": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Psychological concept, not a software design principle."
+  }
+ ],
+ "Functional core, imperative shell": [
+  {
+   "first_why": "Named by Gary Bernhardt; arguably architecture pattern rather than principle.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Bernhardt's architecture pattern; scope excludes architectures"
+  }
+ ],
+ "Golden Hammer": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Anti-pattern, out of scope."
   }
  ],
  "Guaranteed access rule": [
@@ -72,6 +237,57 @@
    "why": "Codd's relational database rule, not a software design principle."
   }
  ],
+ "Hutber's Law": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Observation about expectations, not design principle."
+  }
+ ],
+ "Input-Process-Output": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "A model of computation, not a principle."
+  }
+ ],
+ "Kernighan's Law": [
+  {
+   "first_why": "Maxim on debugging difficulty; implies simplicity but is not design-named.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Named law arguing for simple code; cited in engineering sources"
+  }
+ ],
+ "Law of Common Region": [
+  {
+   "first_why": "Gestalt UX law; borderline design principle.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Named Gestalt UI design principle from Laws of UX"
+  }
+ ],
+ "Lehman's laws of software evolution": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Lehman's laws of software evolution are named laws on software evolution."
+  }
+ ],
  "Let it crash": [
   {
    "outcome": "accepted",
@@ -79,6 +295,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:21 UTC",
    "why": "Erlang's named design philosophy, widely cited as a principle."
+  }
+ ],
+ "Linus's Law": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "About bug finding with many eyes, not design guidance."
   }
  ],
  "Local-first software": [
@@ -91,6 +316,36 @@
    "verdict": "accept",
    "when": "2026-12-18 02:12 UTC",
    "why": "Kleppmann et al.'s named design ideals; listed as a software development philosophy"
+  }
+ ],
+ "Locality of behaviour": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Locality of Behaviour is a named design principle (Carson Gross)."
+  }
+ ],
+ "Make illegal states unrepresentable": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Named design principle, widely cited (Yaron Minsky)."
+  }
+ ],
+ "Mooers's law": [
+  {
+   "first_why": "Mooers's law on information use; unclear design principle.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Named law guiding information retrieval system design"
   }
  ],
  "Offensive programming": [
@@ -114,6 +369,54 @@
    "why": "Kiczales's named design principle that exposes implementation strategy, beyond the black box"
   }
  ],
+ "Paradox of the Active User": [
+  {
+   "first_why": "UX principle on user behaviour; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Named UX principle by Carroll and Rosson, cited in design sources"
+  }
+ ],
+ "Pareto Principle": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "General 80/20 observation, not software design principle."
+  }
+ ],
+ "Parkinson's Law": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "General adage about work expanding, not design principle."
+  }
+ ],
+ "Parse, don't validate": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Alexis King's named design principle, widely cited."
+  }
+ ],
+ "Peak-End Rule": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Psychology heuristic, not software design principle."
+  }
+ ],
  "Physical data independence": [
   {
    "first_why": "Database concept; Codd-derived, arguably concept rather than design principle.",
@@ -124,6 +427,34 @@
    "verdict": "accept",
    "when": "2026-12-22 05:21 UTC",
    "why": "Codd's rule 8 and an ANSI/SPARC design principle for databases"
+  },
+  {
+   "first_why": "Database concept; Codd-derived, arguably concept rather than design principle.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Codd's rule 8 and an ANSI/SPARC design principle for databases"
+  }
+ ],
+ "Premature Optimization": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Unnamed maxim variant, out of scope."
+  }
+ ],
+ "Privacy by default": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Privacy by default is a named principle (GDPR Article 25, Cavoukian)."
   }
  ],
  "Program to an interface": [
@@ -133,6 +464,42 @@
    "verdict": "accept",
    "when": "2026-12-22 05:21 UTC",
    "why": "GoF named principle: program to an interface, not an implementation."
+  }
+ ],
+ "Recognition rather than recall": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Nielsen usability heuristic, named design principle."
+  }
+ ],
+ "Rule of Extensibility": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Rule of Extensibility is one of Raymond's Unix philosophy rules."
+  }
+ ],
+ "Rule of Generation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Rule of Generation is one of Raymond's Unix rules."
+  }
+ ],
+ "Rule of Transparency": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Rule of Transparency is one of Raymond's Unix rules."
   }
  ],
  "Rule of clarity": [
@@ -198,6 +565,73 @@
    "why": "Unix philosophy rule from Raymond's Art of Unix Programming."
   }
  ],
+ "Saltzer and Schroeder's design principles": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Paper title, not a principle name; the principles set is a collection."
+  }
+ ],
+ "Secure by default": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Secure by default is a named security design principle."
+  }
+ ],
+ "Separation of Privilege": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Saltzer and Schroeder security principle, listed on their design principles article."
+  }
+ ],
+ "Simplicity principle": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "RFC 3439 simplicity principle, named network design principle."
+  }
+ ],
+ "Single choice principle": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Single choice principle is Meyer's named design principle."
+  }
+ ],
+ "Tesler's Law of Conservation of Complexity": [
+  {
+   "of": "Tesler's law",
+   "outcome": "aliased to Tesler's law",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Same as Tesler's law (conservation of complexity), named in scope."
+  }
+ ],
+ "The Fallacies of Distributed Computing": [
+  {
+   "first_why": "Named list of fallacies, not clearly a principle; scope ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "A list of false assumptions, not a design principle"
+  }
+ ],
  "The Zen of Python": [
   {
    "outcome": "accepted",
@@ -224,6 +658,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:21 UTC",
    "why": "Fowler's named consumer-side robustness principle; listed in programming-principles collections"
+  }
+ ],
+ "Visibility of system status": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Nielsen usability heuristic, named design principle."
+  }
+ ],
+ "Zero trust": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Zero trust is a named security design principle/model."
   }
  ],
  "Zero-overhead principle": [

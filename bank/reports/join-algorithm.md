@@ -368,3 +368,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/join-algorithm.md: 1.
 - Left for you in the Inbox: 5 (5 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 23:07 UTC (Sonnet; its 12 unsure to Opus, which answered 10; precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.))
+
+- Accepted into their suggested tiers as (auto), no source names them (46): Parallel hash join, TwigStack, Concise hash table join, Forward scan join, Staircase join, AllPairs, BiGJoin, Cached Leapfrog Triejoin, CellJoin, Disjoint Interval Partitioning (DIP) join, Ed-Join, Endpoint-Based Interval Join (EBI), Hash trie join, Jive join, Lazy Endpoint-Based Interval Join, MESHJOIN, MPJoin, MPMGJN, Minesweeper, PANDA, PPJoin, PPJoin+, PRPD, PartEnum, Partial merge join, Pass-Join, PathStack, Quickjoin, R-tree join, Rate-based progressive join, Scalable Sweeping-Based Spatial Join, ScaleJoin, Seeded tree join, Slot index spatial join, Stack-Tree-Anc, TOUCH, Tetris, Timeline join, TreeTracker join, Trie-Join, diag-join, exclusion merge join, hybrid join, Invisible join, Plane-sweep join, Size Separation Spatial Join.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/join-algorithm.md: 5.
+- Left for you in the Inbox: 5 (4 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

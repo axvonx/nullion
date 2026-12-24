@@ -1,0 +1,558 @@
+{
+ "cid": "static-site-generator",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Pre-Jamstack generators (1990s-2000s)",
+   "why": "The jamstack.org directory was started in the 2010s and takes submissions of living projects, so tools that predate the term were rarely added.",
+   "answers": [
+    {
+     "name": "Movable Type",
+     "aliases": [
+      "MT",
+      "MovableType"
+     ]
+    },
+    {
+     "name": "Website META Language",
+     "aliases": [
+      "WML",
+      "Web Meta Language"
+     ]
+    },
+    {
+     "name": "ikiwiki",
+     "aliases": [
+      "iki wiki"
+     ]
+    },
+    {
+     "name": "Blosxom",
+     "aliases": [
+      "blosxom static mode"
+     ]
+    },
+    {
+     "name": "Greymatter",
+     "aliases": [
+      "Grey Matter"
+     ]
+    },
+    {
+     "name": "Radio UserLand",
+     "aliases": [
+      "Userland Radio"
+     ]
+    },
+    {
+     "name": "WebMake",
+     "aliases": [
+      "Web Make"
+     ]
+    },
+    {
+     "name": "rest2web",
+     "aliases": [
+      "rest 2 web"
+     ]
+    },
+    {
+     "name": "Webby",
+     "aliases": [
+      "webby ruby"
+     ]
+    },
+    {
+     "name": "NanoBlogger",
+     "aliases": [
+      "nb",
+      "Nano Blogger"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Blog software",
+     "path": "",
+     "why": "lists early blog publishers, including static ones"
+    },
+    {
+     "kind": "url",
+     "ref": "https://staticsitegenerators.net/",
+     "path": "",
+     "why": "broad list that includes old and dead generators"
+    }
+   ]
+  },
+  {
+   "kind": "Documentation and book site generators",
+   "why": "The directory centres on Jamstack marketing sites and blogs, so tools that call themselves docs or book tools often are not submitted.",
+   "answers": [
+    {
+     "name": "mdBook",
+     "aliases": [
+      "md book",
+      "rust mdbook"
+     ]
+    },
+    {
+     "name": "HonKit",
+     "aliases": [
+      "Hon Kit"
+     ]
+    },
+    {
+     "name": "DocFX",
+     "aliases": [
+      "doc fx"
+     ]
+    },
+    {
+     "name": "Starlight",
+     "aliases": [
+      "Astro Starlight"
+     ]
+    },
+    {
+     "name": "Rspress",
+     "aliases": [
+      "rs press"
+     ]
+    },
+    {
+     "name": "Daux.io",
+     "aliases": [
+      "Daux"
+     ]
+    },
+    {
+     "name": "Retype",
+     "aliases": [
+      "retypeapp"
+     ]
+    },
+    {
+     "name": "Zensical",
+     "aliases": []
+    },
+    {
+     "name": "Writerside",
+     "aliases": [
+      "JetBrains Writerside"
+     ]
+    },
+    {
+     "name": "Nextra",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Free documentation generators",
+     "path": "",
+     "why": "documentation tools; filter out API extractors"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/documentation-generator",
+     "path": "",
+     "why": "repositories tagged as documentation generators"
+    }
+   ]
+  },
+  {
+   "kind": "Scientific and notebook publishing systems",
+   "why": "These come from the R, Python and Julia data communities and are described as publishing tools, not Jamstack generators.",
+   "answers": [
+    {
+     "name": "Quarto",
+     "aliases": [
+      "quarto website"
+     ]
+    },
+    {
+     "name": "Jupyter Book",
+     "aliases": [
+      "jupyter-book",
+      "jupyterbook"
+     ]
+    },
+    {
+     "name": "bookdown",
+     "aliases": [
+      "R bookdown"
+     ]
+    },
+    {
+     "name": "blogdown",
+     "aliases": [
+      "R blogdown"
+     ]
+    },
+    {
+     "name": "pkgdown",
+     "aliases": [
+      "package down"
+     ]
+    },
+    {
+     "name": "Distill",
+     "aliases": [
+      "distill for R Markdown"
+     ]
+    },
+    {
+     "name": "Franklin.jl",
+     "aliases": [
+      "Franklin"
+     ]
+    },
+    {
+     "name": "Documenter.jl",
+     "aliases": [
+      "Documenter"
+     ]
+    },
+    {
+     "name": "nbdev",
+     "aliases": [
+      "nb dev"
+     ]
+    },
+    {
+     "name": "workflowr",
+     "aliases": [
+      "workflow r"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://cran.r-project.org/web/views/ReproducibleResearch.html",
+     "path": "",
+     "why": "CRAN task view covering R publishing packages"
+    },
+    {
+     "kind": "github",
+     "ref": "mcanouil/awesome-quarto",
+     "path": "README.md",
+     "why": "Quarto and related publishing tools"
+    }
+   ]
+  },
+  {
+   "kind": "Shell-script and minimalist Unix generators",
+   "why": "Small personal or suckless-style tools live on their own sites and are seldom submitted to a web-industry directory.",
+   "answers": [
+    {
+     "name": "bashblog",
+     "aliases": [
+      "bash blog",
+      "bb.sh"
+     ]
+    },
+    {
+     "name": "ssg",
+     "aliases": [
+      "ssg5",
+      "ssg6",
+      "Roman Zolotarev's ssg"
+     ]
+    },
+    {
+     "name": "makesite.py",
+     "aliases": [
+      "makesite"
+     ]
+    },
+    {
+     "name": "sblg",
+     "aliases": []
+    },
+    {
+     "name": "saait",
+     "aliases": []
+    },
+    {
+     "name": "mkws",
+     "aliases": []
+    },
+    {
+     "name": "zodiac",
+     "aliases": [
+      "zodiac awk"
+     ]
+    },
+    {
+     "name": "blogit",
+     "aliases": [
+      "blog it"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "myles/awesome-static-generators",
+     "path": "README.md",
+     "why": "generators grouped by language, including shell"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/static-site-generator?l=shell",
+     "path": "",
+     "why": "shell repositories tagged static-site-generator"
+    }
+   ]
+  },
+  {
+   "kind": "Emacs, Org-mode and Lisp publishers",
+   "why": "They ship as editor packages or Lisp libraries announced in their own communities, outside the Jamstack audience.",
+   "answers": [
+    {
+     "name": "org-publish",
+     "aliases": [
+      "ox-publish",
+      "Org mode publishing"
+     ]
+    },
+    {
+     "name": "org-static-blog",
+     "aliases": [
+      "org static blog"
+     ]
+    },
+    {
+     "name": "weblorg",
+     "aliases": [
+      "web lorg"
+     ]
+    },
+    {
+     "name": "Haunt",
+     "aliases": [
+      "Guile Haunt"
+     ]
+    },
+    {
+     "name": "Coleslaw",
+     "aliases": [
+      "cl-coleslaw"
+     ]
+    },
+    {
+     "name": "Emacs Muse",
+     "aliases": [
+      "Muse"
+     ]
+    },
+    {
+     "name": "Firn",
+     "aliases": []
+    },
+    {
+     "name": "o-blog",
+     "aliases": [
+      "oblog"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://orgmode.org/worg/org-blog-wiki.html",
+     "path": "",
+     "why": "Worg list of Org blog and wiki publishers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/static-site-generator?l=emacs-lisp",
+     "path": "",
+     "why": "Emacs Lisp repositories tagged static-site-generator"
+    }
+   ]
+  },
+  {
+   "kind": "Static photo gallery generators",
+   "why": "Their content is image folders and they are filed under photo galleries, not site generators.",
+   "answers": [
+    {
+     "name": "sigal",
+     "aliases": [
+      "Simple Static Gallery Generator"
+     ]
+    },
+    {
+     "name": "thumbsup",
+     "aliases": [
+      "thumbs up"
+     ]
+    },
+    {
+     "name": "jAlbum",
+     "aliases": [
+      "j album"
+     ]
+    },
+    {
+     "name": "Fussel",
+     "aliases": []
+    },
+    {
+     "name": "Expose",
+     "aliases": [
+      "expose.sh"
+     ]
+    },
+    {
+     "name": "PhotoFloat",
+     "aliases": [
+      "photo float"
+     ]
+    },
+    {
+     "name": "llgal",
+     "aliases": []
+    },
+    {
+     "name": "igal",
+     "aliases": [
+      "igal2"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://awesome-selfhosted.net/tags/photo-galleries.html",
+     "path": "",
+     "why": "gallery software, including static generators"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/gallery-generator",
+     "path": "",
+     "why": "repositories tagged as gallery generators"
+    }
+   ]
+  },
+  {
+   "kind": "Digital garden and linked-notes publishers",
+   "why": "They are recent and grew out of the Obsidian and Zettelkasten communities, which list them as note tools.",
+   "answers": [
+    {
+     "name": "Quartz",
+     "aliases": [
+      "Quartz 4",
+      "jackyzha0 quartz"
+     ]
+    },
+    {
+     "name": "Emanote",
+     "aliases": [
+      "ema note"
+     ]
+    },
+    {
+     "name": "Neuron",
+     "aliases": [
+      "neuron zettelkasten"
+     ]
+    },
+    {
+     "name": "Flowershow",
+     "aliases": [
+      "flower show"
+     ]
+    },
+    {
+     "name": "Forester",
+     "aliases": [
+      "forester ocaml"
+     ]
+    },
+    {
+     "name": "Ema",
+     "aliases": [
+      "ema haskell"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MaggieAppleton/digital-gardeners",
+     "path": "README.md",
+     "why": "lists digital garden tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/digital-garden",
+     "path": "",
+     "why": "repositories tagged digital-garden"
+    }
+   ]
+  },
+  {
+   "kind": "Desktop GUI site generators",
+   "why": "Commercial or point-and-click desktop apps are not open-source command-line projects, which is what the directory mostly collects.",
+   "answers": [
+    {
+     "name": "Publii",
+     "aliases": [
+      "Publii CMS"
+     ]
+    },
+    {
+     "name": "CityDesk",
+     "aliases": [
+      "Fog Creek CityDesk",
+      "City Desk"
+     ]
+    },
+    {
+     "name": "iWeb",
+     "aliases": [
+      "Apple iWeb"
+     ]
+    },
+    {
+     "name": "RapidWeaver",
+     "aliases": [
+      "Rapid Weaver"
+     ]
+    },
+    {
+     "name": "Sandvox",
+     "aliases": [
+      "Karelia Sandvox"
+     ]
+    },
+    {
+     "name": "Zeta Producer",
+     "aliases": [
+      "Zeta Producer Desktop"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Web design software",
+     "path": "",
+     "why": "desktop site-building applications"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:HTML editors",
+     "path": "",
+     "why": "desktop web authoring tools; needs filtering"
+    }
+   ]
+  }
+ ]
+}

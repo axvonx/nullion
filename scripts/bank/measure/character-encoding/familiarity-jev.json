@@ -1690,5 +1690,753 @@
  "Stanford/ITS character set": {
   "score": 0.29,
   "confidence": 0.86
+ },
+ "IBM01146": {
+  "score": 0.27,
+  "confidence": 0.87
+ },
+ "IBM01147": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "IBM01148": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "IBM01149": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "KOI7-switched": {
+  "score": 0.3,
+  "confidence": 0.85
+ },
+ "Mac Central European": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ "Mac Icelandic": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "CP1131": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "CP1137": {
+  "score": 0.38,
+  "confidence": 0.81
+ },
+ "TCA Taiwan": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "Eten Taiwan": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "IBM5550 Taiwan": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "TeleText Taiwan": {
+  "score": 0.21,
+  "confidence": 0.92
+ },
+ "Wang Taiwan": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "IBM EBCDIC Japanese Katakana Extended (CP290)": {
+  "score": 0.18,
+  "confidence": 0.9
+ },
+ "IBM EBCDIC French (CP297)": {
+  "score": 0.29,
+  "confidence": 0.87
+ },
+ "IBM EBCDIC Arabic (CP420)": {
+  "score": 0.29,
+  "confidence": 0.87
+ },
+ "IBM EBCDIC Greek (CP423)": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "IBM EBCDIC Hebrew (CP424)": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "IBM EBCDIC Korean Extended (CP833)": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "IBM EBCDIC Thai (CP838)": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "IBM EBCDIC Icelandic (CP871)": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "IBM EBCDIC Cyrillic Russian (CP880)": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "IBM EBCDIC Turkish (CP905)": {
+  "score": 0.19,
+  "confidence": 0.9
+ },
+ "Korean Wansung (CP20949)": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "CP853": {
+  "score": 0.82,
+  "confidence": 0.69
+ },
+ "CP854": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "CP870": {
+  "score": 0.86,
+  "confidence": 0.7
+ },
+ "CP871": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "CP872": {
+  "score": 0.46,
+  "confidence": 0.77
+ },
+ "IBM CP880": {
+  "score": 0.46,
+  "confidence": 0.79
+ },
+ "CP922": {
+  "score": 0.51,
+  "confidence": 0.75
+ },
+ "CP924": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "CP930": {
+  "score": 0.81,
+  "confidence": 0.71
+ },
+ "CP931": {
+  "score": 0.83,
+  "confidence": 0.73
+ },
+ "CP933": {
+  "score": 0.61,
+  "confidence": 0.72
+ },
+ "CP934": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "CP938": {
+  "score": 0.79,
+  "confidence": 0.72
+ },
+ "CP939": {
+  "score": 0.86,
+  "confidence": 0.7
+ },
+ "CP941": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "CP947": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "CP948": {
+  "score": 0.86,
+  "confidence": 0.68
+ },
+ "Mojikyō": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "x-user-defined": {
+  "score": 0.61,
+  "confidence": 0.71
+ },
+ "IA5 IRV": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "IA5 German": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "IA5 Norwegian": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "IBM CP893": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "CP1008": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "CP1009": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "CP1010": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "CP1012": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "CP1013": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "CP1014": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "CP1015": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "CP1016": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "CP1017": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "CP1018": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "CP1019": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "Code page 1058": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "CP1098": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "CP1116": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "CP1117": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "CP1118": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "CP1124": {
+  "score": 0.34,
+  "confidence": 0.83
+ },
+ "CP1133": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "Code page 867": {
+  "score": 0.68,
+  "confidence": 0.67
+ },
+ "CP895": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "Code page 896": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "Code page 899": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "CP912": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "CP915": {
+  "score": 0.58,
+  "confidence": 0.7
+ },
+ "Extended Latin-8": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "GB 12052": {
+  "score": 0.9,
+  "confidence": 0.68
+ },
+ "ISO-IR-182": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Iran System": {
+  "score": 0.26,
+  "confidence": 0.9
+ },
+ "KPS 9566": {
+  "score": 0.89,
+  "confidence": 0.66
+ },
+ "KS X 1002": {
+  "score": 0.85,
+  "confidence": 0.76
+ },
+ "Kamenický encoding": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "Mazovia": {
+  "score": 0.19,
+  "confidence": 0.9
+ },
+ "NEC APC character set": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "RACE encoding": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "RPL character set": {
+  "score": 0.44,
+  "confidence": 0.82
+ },
+ "OML encoding": {
+  "score": 0.31,
+  "confidence": 0.88
+ },
+ "OMS encoding": {
+  "score": 0.26,
+  "confidence": 0.89
+ },
+ "OT1 encoding": {
+  "score": 0.5,
+  "confidence": 0.74
+ },
+ "IBM code page 29": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "IBM EBCDIC code page 30": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "IBM code page 3001": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "IBM code page 3002": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "IBM EBCDIC code page 301": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "IBM code page 3012": {
+  "score": 0.37,
+  "confidence": 0.81
+ },
+ "IBM code page 3021": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "321": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "322": {
+  "score": 1.19,
+  "confidence": 0.42
+ },
+ "330": {
+  "score": 1.33,
+  "confidence": 0.36
+ },
+ "340": {
+  "score": 1.13,
+  "confidence": 0.42
+ },
+ "351": {
+  "score": 1.38,
+  "confidence": 0.31
+ },
+ "352": {
+  "score": 1.84,
+  "confidence": 0.06
+ },
+ "353": {
+  "score": 1.2,
+  "confidence": 0.41
+ },
+ "357": {
+  "score": 1.11,
+  "confidence": 0.44
+ },
+ "358": {
+  "score": 1.1,
+  "confidence": 0.46
+ },
+ "359": {
+  "score": 0.92,
+  "confidence": 0.58
+ },
+ "Japanese EBCDIC": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "ITA3": {
+  "score": 0.85,
+  "confidence": 0.6
+ },
+ "SQUOZE": {
+  "score": 0.52,
+  "confidence": 0.77
+ },
+ "T2A": {
+  "score": 1.21,
+  "confidence": 0.4
+ },
+ "TS1": {
+  "score": 0.67,
+  "confidence": 0.64
+ },
+ "Barents Cyrillic": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "CER-GS": {
+  "score": 1.11,
+  "confidence": 0.45
+ },
+ "MOD40": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "Stanford/ITS": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "Zawgyi": {
+  "score": 0.91,
+  "confidence": 0.76
+ },
+ "Teletext": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "CP932": {
+  "score": 1.23,
+  "confidence": 0.73
+ },
+ "Modified UTF-8": {
+  "score": 1.26,
+  "confidence": 0.7
+ },
+ "Hollerith code": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "Amiga-1251": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "CP50220": {
+  "score": 0.5,
+  "confidence": 0.75
+ },
+ "CP51932": {
+  "score": 0.76,
+  "confidence": 0.62
+ },
+ "IBM00924": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "IBM01140": {
+  "score": 0.34,
+  "confidence": 0.83
+ },
+ "CP1025": {
+  "score": 0.86,
+  "confidence": 0.66
+ },
+ "JIS X 0208 (CP20932)": {
+  "score": 0.65,
+  "confidence": 0.7
+ },
+ "CP420": {
+  "score": 0.8,
+  "confidence": 0.6
+ },
+ "IBM CP875": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ "CP921": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "CP943": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "KS X 1001": {
+  "score": 0.82,
+  "confidence": 0.74
+ },
+ "Main code page": {
+  "score": 2.09,
+  "confidence": 0.34
+ },
+ "CEA-608 character set": {
+  "score": 0.5,
+  "confidence": 0.77
+ },
+ "DEC SIXBIT": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "EACC": {
+  "score": 0.78,
+  "confidence": 0.6
+ },
+ "MacExpertEncoding": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "PDFDocEncoding": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "SKATS": {
+  "score": 0.59,
+  "confidence": 0.73
+ },
+ "US TTY": {
+  "score": 0.83,
+  "confidence": 0.59
+ },
+ "IBM EBCDIC Cyrillic Serbian-Bulgarian (CP1025)": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "IBM CCSID 274": {
+  "score": 0.47,
+  "confidence": 0.77
+ },
+ "IBM CCSID 275": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "IBM CCSID 277": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "IBM CCSID 278": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "IBM CCSID 280": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "IBM CCSID 281": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ "IBM CCSID 282": {
+  "score": 0.47,
+  "confidence": 0.77
+ },
+ "IBM CCSID 284": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "IBM CCSID 285": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "IBM CCSID 286": {
+  "score": 0.7,
+  "confidence": 0.68
+ },
+ "IBM EBCDIC code page 287": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "IBM EBCDIC code page 288": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "IBM EBCDIC code page 289": {
+  "score": 0.6,
+  "confidence": 0.71
+ },
+ "IBM EBCDIC code page 290": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "IBM EBCDIC code page 293": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "IBM EBCDIC code page 297": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "IBM EBCDIC code page 298": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "IBM EBCDIC code page 300": {
+  "score": 0.74,
+  "confidence": 0.62
+ },
+ "ISO-8859-8-I": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "CP423": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "ASMO-708": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "CP709": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "CP710": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "DOS-720": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "UTF-18": {
+  "score": 0.3,
+  "confidence": 0.88
+ },
+ "UTF-5": {
+  "score": 0.26,
+  "confidence": 0.87
+ },
+ "UTF-6": {
+  "score": 0.29,
+  "confidence": 0.84
+ },
+ "UTF-9": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "WTF-8": {
+  "score": 0.88,
+  "confidence": 0.57
+ },
+ "BSCII": {
+  "score": 1.88,
+  "confidence": 0.28
+ },
+ "CSX Indic": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "CSX+ Indic": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "ECMA-1": {
+  "score": 0.21,
+  "confidence": 0.91
+ },
+ "IBM Transcode": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "SEASCII": {
+  "score": 3.08,
+  "confidence": 0.0
+ },
+ "Six-bit BCD": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "Teletypesetter code": {
+  "score": 0.65,
+  "confidence": 0.7
+ },
+ "Videotex": {
+  "score": 0.43,
+  "confidence": 0.81
+ },
+ "MIK": {
+  "score": 0.2,
+  "confidence": 0.91
+ },
+ "LY1 encoding": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "ITA1": {
+  "score": 0.88,
+  "confidence": 0.68
+ },
+ "IBM 029 card code": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "IBM 026 card code": {
+  "score": 0.3,
+  "confidence": 0.87
+ },
+ "Baudot-Murray code": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "IBM01141": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "IBM01142": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "IBM01143": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "IBM01144": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "IBM01145": {
+  "score": 0.12,
+  "confidence": 0.96
  }
 }

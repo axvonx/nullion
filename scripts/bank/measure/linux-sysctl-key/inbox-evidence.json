@@ -1,4 +1,60 @@
 {
+ "abi.cp15_barrier": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called cp15_barrier",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "abi.riscv_v_default_allow": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called riscv_v_default_allow",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "abi.setend": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /proc/sys/abi/setend",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "abi.sme_default_vector_length": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called sme_default_vector_length",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "abi.sve_default_vector_length": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called sve_default_vector_length",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "abi.swp": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /proc/sys/abi/swp",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "abi.tagged_addr_disabled": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called tagged_addr_disabled",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "compact_memory": [
   {
    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
@@ -69,6 +125,28 @@
    "when": "2026-12-21"
   }
  ],
+ "dev.cdrom.check_media": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /proc/sys/dev/cdrom/check_media",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "dev.cdrom.info": [
+  {
+   "source": "github:torvalds/linux drivers/cdrom/cdrom.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /proc/sys/dev/cdrom/info",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "dev.hpet.max-user-freq": [
   {
    "source": "model memory",
@@ -83,6 +161,34 @@
    "when": "2026-12-21"
   }
  ],
+ "dev.i915.oa_max_sample_rate": [
+  {
+   "source": "github:torvalds/linux drivers/gpu/drm/i915/i915_perf.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called oa_max_sample_rate",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "dev.i915.perf_stream_paranoid": [
+  {
+   "source": "github:torvalds/linux drivers/gpu/drm/i915/i915_perf.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called perf_stream_paranoid",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "dev.scsi.logging_level": [
   {
    "source": "model memory",
@@ -95,6 +201,14 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "dev.tty.legacy_tiocsti": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called legacy_tiocsti",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "dirty_background_bytes": [
@@ -169,6 +283,22 @@
    "when": "2026-12-06"
   }
  ],
+ "fs.aio-nr": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called /proc/sys/fs/aio-nr",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "fs.dir-notify-enable": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called /proc/sys/fs/dir-notify-enable",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "fs.file-nr": [
   {
    "source": "model memory",
@@ -181,6 +311,14 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "fs.fuse.max_pages_limit": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /proc/sys/fs/fuse/max_pages_limit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "fs.inotify.max_user_instances": [
@@ -197,6 +335,22 @@
    "when": "2026-12-21"
   }
  ],
+ "fs.lease-break-time": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called /proc/sys/fs/lease-break-time",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "fs.leases-enable": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called /proc/sys/fs/leases-enable",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "fs.mqueue.msg_max": [
   {
    "source": "model memory",
@@ -209,6 +363,116 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "fs.mqueue.msgsize_max": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /proc/sys/fs/mqueue/msgsize_max",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "fs.mqueue.queues_max": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /proc/sys/fs/mqueue/queues_max",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "fs.nfs.nlm_grace_period": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called nlm_grace_period",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "fs.nfs.nlm_tcpport": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called nlm_tcpport",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "fs.overflowuid": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called /proc/sys/fs/overflowuid",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "fs.xfs.error_level": [
+  {
+   "source": "github:torvalds/linux Documentation/admin-guide/xfs.rst",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /proc/sys/fs/xfs/error_level",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "fs.xfs.inherit_noatime": [
+  {
+   "source": "github:torvalds/linux Documentation/admin-guide/xfs.rst",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called inherit_noatime",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "fs.xfs.panic_mask": [
+  {
+   "source": "github:torvalds/linux Documentation/admin-guide/xfs.rst",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /proc/sys/fs/xfs/panic_mask",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "fs.xfs.rotorstep": [
+  {
+   "source": "github:torvalds/linux Documentation/admin-guide/xfs.rst",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called rotorstep",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "fs.xfs.xfssyncd_centisecs": [
+  {
+   "source": "github:torvalds/linux Documentation/admin-guide/xfs.rst",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called xfssyncd_centisecs",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "ftrace_enabled": [
@@ -403,6 +667,30 @@
    "when": "2026-12-06"
   }
  ],
+ "kernel.keys.gc_delay": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /proc/sys/kernel/keys/gc_delay",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "kernel.keys.maxkeys": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /proc/sys/kernel/keys/maxkeys",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "kernel.keys.root_maxbytes": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called root_maxbytes",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "kernel.modprobe": [
   {
    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
@@ -563,6 +851,30 @@
    "when": "2026-12-06"
   }
  ],
+ "kernel.random.boot_id": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /proc/sys/kernel/random/boot_id",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "kernel.random.entropy_avail": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called entropy_avail",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "kernel.random.uuid": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /proc/sys/kernel/random/uuid",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "kernel.sched_autogroup_enabled": [
   {
    "source": "model memory",
@@ -599,6 +911,22 @@
    "text": "sched_util_clamp_max",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "kernel.seccomp.actions_avail": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called actions_avail",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "kernel.seccomp.actions_logged": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called actions_logged",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "kernel.shmall": [
@@ -785,12 +1113,52 @@
    "when": "2026-12-06"
   }
  ],
+ "net.bridge.bridge-nf-call-ip6tables": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called bridge-nf-call-ip6tables",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "net.bridge.bridge-nf-call-iptables": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called bridge-nf-call-iptables",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "net.core.bpf_jit_harden": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called /proc/sys/net/core/bpf_jit_harden",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "net.core.busy_poll": [
   {
    "source": "model memory",
    "under": "claude-opus-5-5",
    "via": "probe-tail.py (claude-opus-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "net.core.busy_read": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called /proc/sys/net/core/busy_read",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "net.core.dev_weight": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called /proc/sys/net/core/dev_weight",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "net.core.netdev_budget": [
@@ -815,12 +1183,84 @@
    "when": "2026-12-21"
   }
  ],
+ "net.core.rps_sock_flow_entries": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called /proc/sys/net/core/rps_sock_flow_entries",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "net.core.wmem_default": [
   {
    "source": "model memory",
    "under": "claude-opus-5-5",
    "via": "probe-tail.py (claude-opus-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "net.ipv4.conf.all.accept_source_route": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called accept_source_route, net.ipv4.conf.default.accept_source_route",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "net.ipv4.conf.all.arp_announce": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called arp_announce, net.ipv4.conf.default.arp_announce",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "net.ipv4.conf.all.arp_ignore": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called arp_ignore, net.ipv4.conf.default.arp_ignore",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "net.ipv4.conf.all.log_martians": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called log_martians, net.ipv4.conf.default.log_martians",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "net.ipv4.conf.all.proxy_arp": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called net.ipv4.conf.default.proxy_arp, proxy_arp",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "net.ipv4.conf.all.route_localnet": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called net.ipv4.conf.default.route_localnet, route_localnet",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "net.ipv4.conf.all.rp_filter": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called net.ipv4.conf.default.rp_filter, rp_filter",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "net.ipv4.conf.all.send_redirects": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called net.ipv4.conf.default.send_redirects, send_redirects",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "net.ipv4.icmp_echo_ignore_broadcasts": [
@@ -845,6 +1285,22 @@
    "under": "claude-opus-5-5",
    "via": "probe-tail.py (claude-opus-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "net.ipv4.neigh.default.base_reachable_time_ms": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called base_reachable_time_ms",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "net.ipv4.neigh.default.gc_thresh1": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called gc_thresh1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "net.ipv4.tcp_congestion_control": [
@@ -941,12 +1397,320 @@
    "when": "2026-12-21"
   }
  ],
+ "net.ipv4.tcp_window_scaling": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called /proc/sys/net/ipv4/tcp_window_scaling, tcp_window_scaling",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "net.ipv4.tcp_wmem": [
   {
    "source": "model memory",
    "under": "claude-opus-5-5",
    "via": "probe-tail.py (claude-opus-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "net.ipv6.anycast_src_echo_reply": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called /proc/sys/net/ipv6/anycast_src_echo_reply, anycast_src_echo_reply",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "net.ipv6.auto_flowlabels": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called /proc/sys/net/ipv6/auto_flowlabels, auto_flowlabels",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "net.ipv6.bindv6only": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called /proc/sys/net/ipv6/bindv6only, bindv6only",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "net.ipv6.conf.all.accept_ra": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called accept_ra, net.ipv6.conf.default.accept_ra",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "net.ipv6.conf.all.disable_ipv6": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called disable_ipv6, net.ipv6.conf.default.disable_ipv6",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "net.ipv6.conf.all.forwarding": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called net.ipv6.conf.default.forwarding",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "net.ipv6.conf.all.use_tempaddr": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called net.ipv6.conf.default.use_tempaddr, use_tempaddr",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "net.ipv6.fib_multipath_hash_policy": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called /proc/sys/net/ipv6/fib_multipath_hash_policy",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "net.ipv6.flowlabel_consistency": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called /proc/sys/net/ipv6/flowlabel_consistency, flowlabel_consistency",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "net.ipv6.icmp.ratelimit": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called /proc/sys/net/ipv6/icmp/ratelimit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "net.ipv6.idgen_retries": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called /proc/sys/net/ipv6/idgen_retries, idgen_retries",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "net.ipv6.ip_nonlocal_bind": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called /proc/sys/net/ipv6/ip_nonlocal_bind",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "net.ipv6.route.gc_thresh": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /proc/sys/net/ipv6/route/gc_thresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "net.ipv6.seg6_flowlabel": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called /proc/sys/net/ipv6/seg6_flowlabel",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "net.mpls.platform_labels": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called platform_labels",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "net.mptcp.add_addr_timeout": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called add_addr_timeout",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "net.mptcp.checksum_enabled": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /proc/sys/net/mptcp/checksum_enabled",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "net.mptcp.enabled": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /proc/sys/net/mptcp/enabled",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "net.mptcp.scheduler": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /proc/sys/net/mptcp/scheduler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "net.netfilter.nf_conntrack_acct": [
+  {
+   "source": "github:torvalds/linux net/netfilter/nf_conntrack_standalone.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called /proc/sys/net/netfilter/nf_conntrack_acct, nf_conntrack_acct",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "net.netfilter.nf_conntrack_checksum": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called /proc/sys/net/netfilter/nf_conntrack_checksum, nf_conntrack_checksum",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "net.netfilter.nf_conntrack_count": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called nf_conntrack_count",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "net.netfilter.nf_conntrack_events": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called /proc/sys/net/netfilter/nf_conntrack_events, nf_conntrack_events",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "net.netfilter.nf_conntrack_log_invalid": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called /proc/sys/net/netfilter/nf_conntrack_log_invalid, nf_conntrack_log_invalid",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "net.netfilter.nf_conntrack_tcp_be_liberal": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called nf_conntrack_tcp_be_liberal",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "net.netfilter.nf_conntrack_tcp_loose": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called /proc/sys/net/netfilter/nf_conntrack_tcp_loose, nf_conntrack_tcp_loose",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "net.netfilter.nf_conntrack_tcp_timeout_established": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called /proc/sys/net/netfilter/nf_conntrack_tcp_timeout_established, nf_conntrack_tcp_timeout_established",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "net.netfilter.nf_conntrack_timestamp": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called /proc/sys/net/netfilter/nf_conntrack_timestamp, nf_conntrack_timestamp",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "net.sctp.addip_enable": [
+  {
+   "source": "github:torvalds/linux net/sctp/sysctl.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called addip_enable",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "net.sctp.auth_enable": [
+  {
+   "source": "github:torvalds/linux net/sctp/sysctl.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /proc/sys/net/sctp/auth_enable",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "net.sctp.hb_interval": [
+  {
+   "source": "github:torvalds/linux net/sctp/sysctl.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called hb_interval",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "net.sctp.rto_initial": [
+  {
+   "source": "github:torvalds/linux net/sctp/sysctl.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called rto_initial",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "net.unix.max_dgram_qlen": [
+  {
+   "source": "github:torvalds/linux Documentation/networking/ip-sysctl.rst",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called /proc/sys/net/unix/max_dgram_qlen, max_dgram_qlen",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "nmi_wd_lpm_factor": [
@@ -1125,6 +1889,22 @@
    "when": "2026-12-06"
   }
  ],
+ "sunrpc.rpc_debug": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called rpc_debug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "sunrpc.tcp_slot_table_entries": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called tcp_slot_table_entries",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "unaligned-trap": [
   {
    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
@@ -1209,6 +1989,22 @@
    "text": "admin_reserve_kbytes",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "vm.cmm_pages": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called cmm_pages",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "vm.cmm_timeout": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called cmm_timeout",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "vm.laptop_mode": [

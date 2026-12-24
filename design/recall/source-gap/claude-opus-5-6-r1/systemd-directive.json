@@ -1,0 +1,329 @@
+{
+ "cid": "systemd-directive",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Legacy cgroup v1 resource-control keys",
+   "why": "The parser table lists these on templated {{type}}.Key lines, which the ^[A-Za-z]+ regex skips, and the current man pages have dropped or reduced their documentation.",
+   "answers": [
+    {
+     "name": "CPUShares",
+     "aliases": [
+      "CPUShares="
+     ]
+    },
+    {
+     "name": "StartupCPUShares",
+     "aliases": [
+      "StartupCPUShares="
+     ]
+    },
+    {
+     "name": "MemoryLimit",
+     "aliases": [
+      "MemoryLimit="
+     ]
+    },
+    {
+     "name": "BlockIOAccounting",
+     "aliases": [
+      "BlockIOAccounting="
+     ]
+    },
+    {
+     "name": "BlockIOWeight",
+     "aliases": [
+      "BlockIOWeight="
+     ]
+    },
+    {
+     "name": "StartupBlockIOWeight",
+     "aliases": [
+      "StartupBlockIOWeight="
+     ]
+    },
+    {
+     "name": "BlockIODeviceWeight",
+     "aliases": [
+      "BlockIODeviceWeight="
+     ]
+    },
+    {
+     "name": "BlockIOReadBandwidth",
+     "aliases": [
+      "BlockIOReadBandwidth="
+     ]
+    },
+    {
+     "name": "BlockIOWriteBandwidth",
+     "aliases": [
+      "BlockIOWriteBandwidth="
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://raw.githubusercontent.com/systemd/systemd/v228/man/systemd.resource-control.xml",
+     "path": "",
+     "why": "old man page documenting the v1 keys"
+    },
+    {
+     "kind": "local",
+     "ref": "src/systemd/src/core/load-fragment-gperf.gperf.in",
+     "path": "",
+     "why": "templated {{type}}.Key lines the regex skips"
+    }
+   ]
+  },
+  {
+   "kind": "Renamed or retired execution keys",
+   "why": "These old names sit on templated {{type}}.Key compatibility lines the regex skips, and the current man pages mostly give only the modern names.",
+   "answers": [
+    {
+     "name": "ReadWriteDirectories",
+     "aliases": [
+      "ReadWriteDirectories="
+     ]
+    },
+    {
+     "name": "ReadOnlyDirectories",
+     "aliases": [
+      "ReadOnlyDirectories="
+     ]
+    },
+    {
+     "name": "InaccessibleDirectories",
+     "aliases": [
+      "InaccessibleDirectories="
+     ]
+    },
+    {
+     "name": "Capabilities",
+     "aliases": [
+      "Capabilities="
+     ]
+    },
+    {
+     "name": "TCPWrapName",
+     "aliases": [
+      "TCPWrapName="
+     ]
+    },
+    {
+     "name": "NetClass",
+     "aliases": [
+      "NetClass="
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/systemd/src/core/load-fragment-gperf.gperf.in",
+     "path": "",
+     "why": "templated legacy and compatibility lines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://raw.githubusercontent.com/systemd/systemd/v228/man/systemd.exec.xml",
+     "path": "",
+     "why": "old man page with the *Directories= names and Capabilities="
+    },
+    {
+     "kind": "url",
+     "ref": "https://raw.githubusercontent.com/systemd/systemd/v208/man/systemd.exec.xml",
+     "path": "",
+     "why": "older man page with TCPWrapName="
+    }
+   ]
+  },
+  {
+   "kind": "Recent BPF and namespace delegation keys",
+   "why": "They arrived in recent releases, so an older systemd checkout lacks them, and their templated parser lines are skipped by the regex.",
+   "answers": [
+    {
+     "name": "PrivateBPF",
+     "aliases": [
+      "PrivateBPF="
+     ]
+    },
+    {
+     "name": "BPFDelegateCommands",
+     "aliases": [
+      "BPFDelegateCommands="
+     ]
+    },
+    {
+     "name": "BPFDelegateMaps",
+     "aliases": [
+      "BPFDelegateMaps="
+     ]
+    },
+    {
+     "name": "BPFDelegatePrograms",
+     "aliases": [
+      "BPFDelegatePrograms="
+     ]
+    },
+    {
+     "name": "BPFDelegateAttachments",
+     "aliases": [
+      "BPFDelegateAttachments="
+     ]
+    },
+    {
+     "name": "DelegateNamespaces",
+     "aliases": [
+      "DelegateNamespaces="
+     ]
+    },
+    {
+     "name": "UserNamespacePath",
+     "aliases": [
+      "UserNamespacePath="
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "systemd/systemd",
+     "path": "man/systemd.exec.xml",
+     "why": "current upstream execution keys"
+    },
+    {
+     "kind": "github",
+     "ref": "systemd/systemd",
+     "path": "src/core/load-fragment-gperf.gperf.in",
+     "why": "current upstream parser table"
+    }
+   ]
+  },
+  {
+   "kind": "Recent service, socket, timer and slice keys",
+   "why": "They were added in recent releases, so a pinned or older checkout of the same files would not contain them.",
+   "answers": [
+    {
+     "name": "ConcurrencyHardMax",
+     "aliases": [
+      "ConcurrencyHardMax="
+     ]
+    },
+    {
+     "name": "ConcurrencySoftMax",
+     "aliases": [
+      "ConcurrencySoftMax="
+     ]
+    },
+    {
+     "name": "DeferReactivation",
+     "aliases": [
+      "DeferReactivation="
+     ]
+    },
+    {
+     "name": "AcceptFileDescriptors",
+     "aliases": [
+      "AcceptFileDescriptors="
+     ]
+    },
+    {
+     "name": "PassPIDFD",
+     "aliases": [
+      "PassPIDFD="
+     ]
+    },
+    {
+     "name": "PassFileDescriptorsToExec",
+     "aliases": [
+      "PassFileDescriptorsToExec="
+     ]
+    },
+    {
+     "name": "ManagedOOMMemoryPressureDurationSec",
+     "aliases": [
+      "ManagedOOMMemoryPressureDurationSec="
+     ]
+    },
+    {
+     "name": "ExecReloadPost",
+     "aliases": [
+      "ExecReloadPost="
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "systemd/systemd",
+     "path": "src/core/load-fragment-gperf.gperf.in",
+     "why": "current upstream keys for all unit types"
+    },
+    {
+     "kind": "github",
+     "ref": "systemd/systemd",
+     "path": "NEWS",
+     "why": "names new settings by release"
+    }
+   ]
+  },
+  {
+   "kind": "Per-directory quota and accounting keys",
+   "why": "This recent family is absent from older checkouts, and its templated parser lines are skipped by the regex.",
+   "answers": [
+    {
+     "name": "StateDirectoryQuota",
+     "aliases": [
+      "StateDirectoryQuota="
+     ]
+    },
+    {
+     "name": "StateDirectoryAccounting",
+     "aliases": [
+      "StateDirectoryAccounting="
+     ]
+    },
+    {
+     "name": "CacheDirectoryQuota",
+     "aliases": [
+      "CacheDirectoryQuota="
+     ]
+    },
+    {
+     "name": "CacheDirectoryAccounting",
+     "aliases": [
+      "CacheDirectoryAccounting="
+     ]
+    },
+    {
+     "name": "LogsDirectoryQuota",
+     "aliases": [
+      "LogsDirectoryQuota="
+     ]
+    },
+    {
+     "name": "LogsDirectoryAccounting",
+     "aliases": [
+      "LogsDirectoryAccounting="
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "systemd/systemd",
+     "path": "man/systemd.exec.xml",
+     "why": "documents the quota and accounting family"
+    },
+    {
+     "kind": "github",
+     "ref": "systemd/systemd",
+     "path": "src/core/load-fragment-gperf.gperf.in",
+     "why": "templated parser lines for the family"
+    }
+   ]
+  }
+ ]
+}

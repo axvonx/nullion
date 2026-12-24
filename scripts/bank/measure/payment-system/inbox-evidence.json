@@ -40,6 +40,20 @@
    "when": "2026-12-06"
   }
  ],
+ "AT HOP": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "AT HOP card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "AT HOP card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Access": [
   {
    "source": "https://en.wikipedia.org/wiki/Access_%28credit_card%29",
@@ -64,6 +78,34 @@
    "when": "2026-12-06"
   }
  ],
+ "Agent Payments Protocol": [
+  {
+   "source": "github:google-agentic-commerce/AP2 README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called AP2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Agentic Commerce Protocol": [
+  {
+   "source": "github:agentic-commerce-protocol/agentic-commerce-protocol README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ACP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "AirPlus International": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Payment_systems",
@@ -86,6 +128,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Akbil": [
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Akbil",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Alelo": [
   {
    "source": "batch-00.txt line 4",
@@ -101,6 +151,20 @@
    "text": "allpay",
    "via": "authority-finds.py (payment-system.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Andante": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "Andante ticket",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Andante ticket",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Angadia": [
@@ -133,6 +197,20 @@
    "text": "Credit card developed by Apple Inc.",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Arc": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "Arc card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Arc card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Archipel": [
@@ -184,12 +262,98 @@
    "when": "2026-12-06"
   }
  ],
+ "BAHTNET": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Real-time_gross_settlement",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Bank of Thailand Automated High-value Transfer Network",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "BC Card": [
   {
    "source": "https://en.wikipedia.org/wiki/BC_Card",
    "text": "Payment processing company",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "BI-FAST": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BI FAST",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BI-RTGS": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Real-time_gross_settlement",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Bank Indonesia RTGS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BOJ-NET": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Real-time_gross_settlement",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called BOJNET, Bank of Japan Financial Network System",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Real-time_gross_settlement",
+   "text": "BOJ-NET",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BOK-Wire+": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Real-time_gross_settlement",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called BOK-Wire",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bakong": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BakıKART": [
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "BakıKART",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Bancomat Pay": [
@@ -216,12 +380,40 @@
    "when": "2026-12-07"
   }
  ],
+ "BankAxept": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Debit_card",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Interbank_network",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Bank Axept",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Bankcard": [
   {
    "source": "https://en.wikipedia.org/wiki/Bankcard",
    "text": "Australian credit card, 1974–2006",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Bankers' Clearing House": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Real-time_gross_settlement",
+   "text": "Bankers' Clearing House",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Barclaycard": [
@@ -246,6 +438,42 @@
    "text": "Rechargeable pay card for public transport in Biscay, Spain",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Bee Card": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "Bee Card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Bee Card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Beep": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "Beep",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bilhete Único": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "Bilhete Único",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Bilhete Único",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Bill.com": [
@@ -287,6 +515,20 @@
    "text": "Bre-B",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Breeze Card": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "Breeze Card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Breeze Card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "BroBizz": [
@@ -341,11 +583,27 @@
    "when": "2026-12-07"
   }
  ],
+ "CAFE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Conditional Access for Europe",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "CCAvenue": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "CHATS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Real-time_gross_settlement",
+   "text": "CHATS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "CIPURSE": [
@@ -380,6 +638,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Calypso": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "Calypso",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Carte Bancaire (CB)": [
   {
    "source": "https://en.wikipedia.org/wiki/CB_Bank_Card_Group",
@@ -404,6 +670,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Cartio Micropayments": [
+  {
+   "source": "https://www.w3.org/ECommerce/Micropayments/",
+   "text": "Cartio Micropayments",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Cashnet": [
   {
    "source": "batch-00.txt line 34",
@@ -419,6 +693,20 @@
    "text": "U.S.-based payment processing company",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "CharlieCard": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "CharlieCard",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "CharlieCard",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Chase Paymentech": [
@@ -437,12 +725,40 @@
    "when": "2026-12-06"
   }
  ],
+ "Chicago Card": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "Chicago Card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Chicago Card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "China T-Union": [
   {
    "source": "https://en.wikipedia.org/wiki/China_T-Union",
    "text": "Contactless transport card used in China",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Chipknip": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Electronic_money",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "ChronoPay": [
@@ -478,6 +794,42 @@
    "when": "2026-12-07"
   }
  ],
+ "Common Markup for Micropayment Per-Fee-Links": [
+  {
+   "source": "https://www.w3.org/ECommerce/Micropayments/",
+   "text": "Common Markup for Micropayment per-fee-links",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Compass Card": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "Compass Card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Compass Card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Copper Card": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "Copper Card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Copper Card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "CurrencyFair": [
   {
    "source": "https://en.wikipedia.org/wiki/Mobile_payment",
@@ -491,6 +843,36 @@
    "under": "Wikipedia Category:Payment systems (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "CyberCoin": [
+  {
+   "source": "url:https://www.w3.org/ECommerce/Micropayments/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Cyber Coin",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cyclos": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DCash": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Central_bank_digital_currency",
+   "text": "DCash",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "DESUCA": [
@@ -540,6 +922,18 @@
    "text": "Digital currency issued by China's central bank",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Central_bank_digital_currency",
+   "text": "Digital renminbi",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Central_bank_digital_currency",
+   "text": "digital renminbi",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Digital ruble": [
@@ -581,6 +975,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Drex": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Central_bank_digital_currency",
+   "text": "Drex",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DuitNow": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Duit Now",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "E-Toll": [
   {
    "source": "https://en.wikipedia.org/wiki/E-Toll_%28Indonesia%29",
@@ -619,6 +1029,14 @@
    "text": "Digital gold currency provider",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "EMVCo QR": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called EMV QR Code",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "EPC QR code": [
@@ -675,6 +1093,20 @@
    "when": "2026-12-07"
   }
  ],
+ "Ecomyca": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "Ecomyca",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Ecomyca",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Electronic Benefit Transfer": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Payment_systems",
@@ -713,6 +1145,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Enition": [
+  {
+   "source": "https://www.w3.org/ECommerce/Micropayments/",
+   "text": "Enition",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Escrow.com": [
   {
    "source": "https://en.wikipedia.org/wiki/Escrow.com",
@@ -727,6 +1167,14 @@
    "text": "Credit card",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Express Elixir": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Elixir Express",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Express Payment System": [
@@ -767,6 +1215,14 @@
    "text": "Facebook Payments",
    "via": "authority-finds.py (payment-system.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Farepay": [
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Farepay",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "FasTrak": [
@@ -854,6 +1310,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Flowbird": [
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Flowbird",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Fonix": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Mobile_payments",
@@ -885,12 +1349,62 @@
    "when": "2026-12-06"
   }
  ],
+ "Freedom Card": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "Freedom Card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Freedom Card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GC-Tech": [
+  {
+   "source": "https://www.w3.org/ECommerce/Micropayments/",
+   "text": "GC-Tech",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Geldkarte": [
   {
    "source": "https://en.wikipedia.org/wiki/Geldkarte",
    "text": "German electronic card payment system",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Go To card": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "Go To card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Go To card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Go card": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "Go card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Go card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "GoPago": [
@@ -947,12 +1461,82 @@
    "when": "2026-12-07"
   }
  ],
+ "HOLO card": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "HOLO card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "HOLO card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hanaro Card": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "Hanaro Card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Hanaro Card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hareca": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "Hareca",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Hareca",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hayakaken": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "Hayakaken",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Hayakaken",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Hi-pass": [
   {
    "source": "https://en.wikipedia.org/wiki/Hi-pass",
    "text": "Wireless toll payment system",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Hop Fastpass": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "Hop Fastpass",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Hop Fastpass",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Hypur": [
@@ -977,6 +1561,94 @@
    "text": "Contactless smart card system in Matsuyama, Japan",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "ICOCA": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_smart_cards",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:ICOCA",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "ICOCA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "ICOCA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ICa": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "ICa",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "ICa",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "IESERV": [
+  {
+   "source": "https://www.w3.org/ECommerce/Micropayments/",
+   "text": "IESERV",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ITSO": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "ITSO Ltd",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "ITSO Ltd",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Iff card": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "Iff card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "InstaPay": [
@@ -1010,12 +1682,46 @@
    "when": "2026-12-07"
   }
  ],
+ "IruCa": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "IruCa",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "IruCa",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Istanbulkart": [
   {
    "source": "https://en.wikipedia.org/wiki/Istanbulkart",
    "text": "Public transit payment card",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "JAM-DEX": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Central_bank_digital_currency",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called JamDex",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Central_bank_digital_currency",
+   "text": "Jam-Dex",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "JCB": [
@@ -1056,6 +1762,22 @@
    "when": "2026-12-07"
   }
  ],
+ "Jalda": [
+  {
+   "source": "https://www.w3.org/ECommerce/Micropayments/",
+   "text": "Jalda",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "KGS": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "KGS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Kill Bill": [
   {
    "source": "model memory",
@@ -1072,6 +1794,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Koku": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Central_bank_digital_currency",
+   "text": "Koku",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Kuapay": [
   {
    "source": "batch-01.txt line 543",
@@ -1086,6 +1816,14 @@
    "under": "Wikipedia Category:Mobile payments (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "L402": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called LSAT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "LBCoin": [
@@ -1143,6 +1881,20 @@
    "when": "2026-12-06"
   }
  ],
+ "LisboaViva": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "LisboaViva",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "LisboaViva",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "LuLuCa": [
   {
    "source": "https://en.wikipedia.org/wiki/LuLuCa",
@@ -1151,12 +1903,54 @@
    "when": "2026-12-07"
   }
  ],
+ "Lynx": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Real-time_gross_settlement",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Lynx (programming language)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Lynx Canada",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Lítačka": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "Lítačka",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Lítačka",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "MB WAY": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Mobile_payments",
    "text": "MB Way",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "METRO Q Card": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "METRO Q Card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "MMQR": [
@@ -1184,6 +1978,20 @@
    "when": "2026-12-07"
   }
  ],
+ "MRT Pass": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "MRT Pass",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "MRT Pass",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Macau Pass": [
   {
    "source": "https://en.wikipedia.org/wiki/Macau_Pass",
@@ -1209,6 +2017,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Manaca": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "Manaca",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Manaca",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Mangmoom card": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "Mangmoom card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Mastercard Agent Pay": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Agent Pay",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Maya": [
   {
    "source": "batch-01.txt line 587",
@@ -1231,6 +2069,52 @@
    "text": "Contactless smart card system in Oita Prefecture, Japan",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "MetCard": [
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Metcard",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Metrebus": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "Metrebus Card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MetroCard": [
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "MetroCARD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MicroMint": [
+  {
+   "source": "url:https://www.w3.org/ECommerce/Micropayments/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Micro Mint",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Micropayment Transfer Protocol (MPTP)": [
+  {
+   "source": "https://www.w3.org/ECommerce/Micropayments/",
+   "text": "Micropayments Transfer Protocol MPTP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Millicent": [
@@ -1263,12 +2147,62 @@
    "when": "2026-12-07"
   }
  ],
+ "More Card": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "More Card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "More Card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Motu Move": [
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Motu Move",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Multivía": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "Multivía",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Multivía",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "MyRapid Card": [
   {
    "source": "https://en.wikipedia.org/wiki/MyRapid_Card",
    "text": "Smart card for payment on Kuala Lumpur public transport",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "MyWay": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "MyWay",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "MyWay",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "MyanmarPay": [
@@ -1279,12 +2213,76 @@
    "when": "2026-12-07"
   }
  ],
+ "Mybi": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "Mybi",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Mybi",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Myki": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "Myki",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Myki",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "NTSys": [
+  {
+   "source": "https://www.w3.org/ECommerce/Micropayments/",
+   "text": "NTSys",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Nagasaki Smart Card": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "Nagasaki Smart Card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Nagasaki Smart Card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Naranja X": [
   {
    "source": "https://en.wikipedia.org/wiki/Naranja_X",
    "text": "Argentine fintech company",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "National Common Mobility Card (NCMC)": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "National Common Mobility Card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "National Common Mobility Card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "National Parking Platform": [
@@ -1303,6 +2301,20 @@
    "when": "2026-12-07"
   }
  ],
+ "Navigo": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "Navigo card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Navigo card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "NetBill": [
   {
    "source": "unknown",
@@ -1310,11 +2322,61 @@
    "when": "2026-12-06"
   }
  ],
+ "NetCash": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Net Cash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "NetCheque": [
+  {
+   "source": "url:https://www.w3.org/ECommerce/Micropayments/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Net Cheque",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://www.w3.org/ECommerce/Micropayments/",
+   "text": "NetCheque",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "NewGenPay MicroPayments": [
+  {
+   "source": "https://www.w3.org/ECommerce/Micropayments/",
+   "text": "NewGenPay MicroPayments",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "NextGenPSD2": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Nice Pass": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "Nice Pass",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Nice Pass",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Nimoca": [
@@ -1348,12 +2410,48 @@
    "when": "2026-12-07"
   }
  ],
+ "Nol": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "Nol Card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Nol Card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "North": [
   {
    "source": "https://en.wikipedia.org/wiki/North_%28payment_processing_company%29",
    "text": "Payments technology company",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "OKICA": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "OKICA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "OKICA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "OMNY": [
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "OMNY",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "OPay": [
@@ -1364,12 +2462,34 @@
    "when": "2026-12-07"
   }
  ],
+ "ORCA card": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "ORCA card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "ORCA card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "OV-chipkaart": [
   {
    "source": "https://en.wikipedia.org/wiki/OV-chipkaart",
    "text": "Dutch public transport card",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "OVpay": [
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "OVpay",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Octopus": [
@@ -1386,6 +2506,20 @@
    "text": "American payment processor",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Opal": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "Opal 2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Opal 2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Open Banking": [
@@ -1420,6 +2554,28 @@
    "when": "2026-12-06"
   }
  ],
+ "OpenMarket": [
+  {
+   "source": "https://www.w3.org/ECommerce/Micropayments/",
+   "text": "OpenMarket",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Opus card": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "Opus card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Opus card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Oyster": [
   {
    "source": "https://en.wikipedia.org/wiki/Oyster_card",
@@ -1434,6 +2590,64 @@
    "text": "Ozow",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "PASMO": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_smart_cards",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Pasmo",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "Pasmo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Pasmo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PASPY": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "PASPY",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "PASPY",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "PESONet": [
@@ -1467,6 +2681,36 @@
    "text": "Parking payment mobile application",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Passca": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "Passca",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Passca",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Passnet": [
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Passnet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pay2See": [
+  {
+   "source": "https://www.w3.org/ECommerce/Micropayments/",
+   "text": "Pay2See",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "PayDirect": [
@@ -1547,6 +2791,14 @@
    "under": "Wikipedia Category:Payments (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Payum": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Payzone": [
@@ -1650,12 +2902,34 @@
    "when": "2026-12-07"
   }
  ],
+ "Project Nexus": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Nexus",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "PromptPay": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Pronto": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "Pronto",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Pronto",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Proton": [
@@ -1697,6 +2971,34 @@
    "when": "2026-12-07"
   }
  ],
+ "RITS": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Real-time_gross_settlement",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Reserve Bank Information and Transfer System",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "RIX": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Real-time_gross_settlement",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "RTP": [
   {
    "source": "model memory",
@@ -1728,12 +3030,40 @@
    "when": "2026-12-07"
   }
  ],
+ "RapiCa": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "RapiCa",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "RapiCa",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Rapid Pass": [
   {
    "source": "https://en.wikipedia.org/wiki/Rapid_Pass",
    "text": "Smart card fare system in Bangladesh",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Rav Kav": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "Rav Kav",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Rav Kav",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "RecargaPay": [
@@ -1759,6 +3089,34 @@
    "when": "2026-12-06"
   }
  ],
+ "Reisekort": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "Reisekort",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Reisekort",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Rejsekort": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "Rejsekort",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Rejsekort",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Ria Money Transfer": [
   {
    "source": "batch-01.txt line 840",
@@ -1766,6 +3124,62 @@
    "under": "Wikipedia Category:Payment systems (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "RioCard": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "RioCard",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "RioCard",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ryuto": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "Ryuto",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Ryuto",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SAMOS": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Real-time_gross_settlement",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SAPICA": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "SAPICA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "SAPICA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "SBPay": [
@@ -1784,6 +3198,14 @@
    "when": "2026-12-06"
   }
  ],
+ "SEMPER": [
+  {
+   "source": "https://www.w3.org/ECommerce/Micropayments/",
+   "text": "SEMPER -- Secure Electronic Marketplace for Europe",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "SEPA Instant": [
   {
    "source": "model memory",
@@ -1796,6 +3218,42 @@
    "text": "SEPA Instant Credit Transfer",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SEPTA Key": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "SEPTA Key",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "SEPTA Key",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SIC": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Real-time_gross_settlement",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Swiss Interbank Clearing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SORBNET2": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SORBNET",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "SPEI": [
@@ -1825,6 +3283,20 @@
    "text": "Card system for public transport in Argentina",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "SUGOCA": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "SUGOCA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "SUGOCA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Scalapay": [
@@ -1859,12 +3331,42 @@
    "when": "2026-12-07"
   }
  ],
+ "Shere SMART": [
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Shere SMART",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Silesian Public Services Card": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "Silesian Public Services Card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "SmarTrip": [
   {
    "source": "https://en.wikipedia.org/wiki/SmarTrip",
    "text": "Contactless transit card system used in the Washington, D.C. metro area",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "SmartLink": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "SmartLink",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "SmartLink",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "SmartRider": [
@@ -1891,12 +3393,34 @@
    "when": "2026-12-06"
   }
  ],
+ "Snapper": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "Snapper card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Snapper card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Solo": [
   {
    "source": "https://en.wikipedia.org/wiki/Solo_%28debit_card%29",
    "text": "Debit card in the United Kingdom",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Steam Wallet": [
+  {
+   "source": "model memory",
+   "under": "a simulated player's guess, called a bank gap: A named stored-value wallet that moves money for purchases fits the wallets sub-kind; the bank just lacks it. A gamer would sensibly type it.",
+   "via": "gap-finds.py vet",
+   "when": "2026-12-22"
   }
  ],
  "StormPay": [
@@ -1931,6 +3455,82 @@
    "when": "2026-12-07"
   }
  ],
+ "Suzhoutong": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "Suzhoutong",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Suzhoutong",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Swift card": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "Swift card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Swift card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Swiss Interbank Clearing": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Real-time_gross_settlement",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SIC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Real-time_gross_settlement",
+   "text": "Swiss Interbank Clearing",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "T kort": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "T kort",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "T kort",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "T-mobilitat": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "T mobilitat",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "T mobilitat",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "T-money": [
   {
    "source": "https://en.wikipedia.org/wiki/Tmoney",
@@ -1939,12 +3539,54 @@
    "when": "2026-12-07"
   }
  ],
+ "TAP card": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "TAP card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "TAP card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TFI Leap Card": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "TFI Leap Card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "TFI Leap Card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "TOICA": [
   {
    "source": "https://en.wikipedia.org/wiki/TOICA",
    "text": "Contactless smart card used in Japan",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "TaiwanMoney Card": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "TaiwanMoney Card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "TaiwanMoney Card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Tarjeta Transporte Público": [
@@ -1963,6 +3605,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Tarjeta de Movilidad Integrada": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "Tarjeta de Movilidad Integrada",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Telepass": [
   {
    "source": "https://en.wikipedia.org/wiki/Telepass",
@@ -1979,12 +3629,34 @@
    "when": "2026-12-06"
   }
  ],
+ "The Key": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "The Key",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "The Key",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Tipalti": [
   {
    "source": "https://en.wikipedia.org/wiki/Tipalti",
    "text": "American financial technology company",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Tranpass": [
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Tranpass",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "TransferMate": [
@@ -2008,6 +3680,28 @@
    "text": "E-commerce payment system",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Trivnet": [
+  {
+   "source": "https://www.w3.org/ECommerce/Micropayments/",
+   "text": "Trivnet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Troika": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "Troika card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Troika card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Troy": [
@@ -2034,12 +3728,48 @@
    "when": "2026-12-07"
   }
  ],
+ "Técély card": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "Técély card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Técély card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "UNIS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Real-time_gross_settlement",
+   "text": "UNIS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Ualá": [
   {
    "source": "https://en.wikipedia.org/wiki/Ual%C3%A1",
    "text": "Argentine financial services company",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Urbana": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "Urbana",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Urbana",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "V PAY": [
@@ -2071,6 +3801,14 @@
    "under": "Wikipedia Category:Payment systems (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Vem": [
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Vem",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Ventra": [
@@ -2150,6 +3888,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Visa Intelligent Commerce": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "VisionPLUS": [
   {
    "source": "https://en.wikipedia.org/wiki/VisionPLUS",
@@ -2172,6 +3918,14 @@
    "text": "VugaPay",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Web Monetization": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Weve": [
@@ -2223,12 +3977,54 @@
    "when": "2026-12-06"
   }
  ],
+ "Yang Cheng Tong": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "Yang Cheng Tong",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Yang Cheng Tong",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Yikatong": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "Yikatong",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Yikatong",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "YooKassa": [
   {
    "source": "https://en.wikipedia.org/wiki/YooKassa",
    "text": "Russian online payment system",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Yorcard": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "Yorcard",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "Yorcard",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Zengin": [
@@ -2262,6 +4058,14 @@
    "when": "2026-12-06"
   }
  ],
+ "digital RMB (e-CNY)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Central_bank_digital_currency",
+   "text": "digital RMB",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "e-CNY": [
   {
    "source": "model memory",
@@ -2276,6 +4080,14 @@
    "text": "Ghana digital currency",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "e-Naira": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Central_bank_digital_currency",
+   "text": "e-Naira",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "eFaktura": [
@@ -2328,6 +4140,14 @@
    "when": "2026-12-06"
   }
  ],
+ "iKP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Internet Keyed Payments, iKP protocols",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "jPOS": [
   {
    "source": "https://en.wikipedia.org/wiki/JPOS",
@@ -2358,6 +4178,34 @@
    "text": "x402",
    "via": "owner ruling (2026-12-18 playtest miss, payment-system)",
    "when": "2026-12-18"
+  }
+ ],
+ "İzmir Kentkart": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "İzmir Kentkart",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "İzmir Kentkart",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "İzmirim Kart": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "text": "İzmirim Kart",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Fare collection systems",
+   "text": "İzmirim Kart",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ]
 }

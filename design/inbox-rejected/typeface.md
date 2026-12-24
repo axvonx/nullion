@@ -210,3 +210,143 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-18
 
 - Humanist 521 | and clones like Humanist 521 (suggested: heisenbug) — Sentence fragment; Humanist 521 is a Gill Sans clone name, fragment line.
+
+## 2026-12-22
+
+- Asphalt Medium 13.1d1e1 (suggested: heisenbug) — Weight name plus version string, not a family name
+- HeadLineA Regular 13.0d3e1 (suggested: race) — Weight plus version string
+- Hei Regular 13.0d1e4 (suggested: heisenbug) — Weight plus version string
+- Kai Regular 13.0d1e2 (suggested: heisenbug) — Weight plus version string
+- October Compressed Odia Hairline 18.0d1e3 (suggested: heisenbug) — Individual weight plus version string
+- October Compressed Odia Heavy 18.0d1e3 (suggested: heisenbug) — Individual weight plus version string
+- October Compressed Odia Light 18.0d1e3 (suggested: heisenbug) — Individual weight plus version string
+- October Compressed Odia Medium 18.0d1e3 (suggested: heisenbug) — Individual weight plus version string
+- October Compressed Odia Regular 18.0d1e3 (suggested: heisenbug) — Individual weight plus version string
+- October Compressed Odia Thin 18.0d1e3 (suggested: heisenbug) — Individual weight plus version string
+- October Compressed Ol Chiki Black 18.0d1e3 (suggested: heisenbug) — Individual weight plus version string
+- AMS Fonts (suggested: race) — Collection of several font families, not one family
+- Adfsymbols (suggested: heisenbug) — Bundle of ADF arrow and bullet symbol fonts
+- Aecc (suggested: heisenbug) — Support package for the AE fonts, not a family
+- Aeguill (suggested: heisenbug) — Guillemets add-on package for the AE fonts
+- Aesupp (suggested: heisenbug) — Supplement package for the AE fonts
+- Arabi (suggested: heisenbug) — Arabic language-support package, not a single family
+- Aramaic (suggested: heisenbug) — Language name, not a typeface
+- Aramaic-serto (suggested: heisenbug) — Syriac Serto script-support package
+- Arial Narrow Special (suggested: heisenbug) — Fragment of Arial Narrow Special G1/G2 symbol fonts
+- Arial Special (suggested: heisenbug) — Fragment of Arial Special G1/G2 symbol fonts
+- ArmTeX (suggested: heisenbug) — Armenian TeX language-support bundle
+- Arphic (suggested: race) — Foundry name, not a typeface
+- BaKoMa Fonts (suggested: heisenbug) — Font collection, not a single family
+- Bangla (suggested: race) — Bengali language-support package
+- Bengali Omega (suggested: heisenbug) — Script-support package
+- Bgreek (suggested: heisenbug) — Greek language-support package
+- Bguq (suggested: heisenbug) — Symbol-only utility set for Begriffsschrift quantifiers
+- Browse (suggested: heisenbug) — Not a typeface
+- Ccicons (suggested: heisenbug) — Symbol-only Creative Commons icon set
+- China2e (suggested: heisenbug) — China2e is a symbol/macro package, not a typeface family.
+- Circ (suggested: heisenbug) — Circ is a circuit-diagram macro package, not a typeface.
+- Cmcyralt-fonts (suggested: heisenbug) — Package name, not a design name.
+- Cmll (suggested: heisenbug) — CTAN symbol package for linear logic, not a typeface family
+- Cmoefont (suggested: heisenbug) — CTAN package name, not a typeface family
+- Cmolddig (suggested: heisenbug) — CTAN package for old-style digits, not a family
+- Cmoutlines (suggested: heisenbug) — CTAN package of CM outlines, not a family name
+- Cmslup (suggested: heisenbug) — CTAN package, not a typeface family
+- Cmsrb (suggested: heisenbug) — CTAN Serbian CM support package, not a family
+- Cmtiup (suggested: heisenbug) — CTAN package, not a typeface family
+- Committee-font (suggested: heisenbug) — CTAN package name, not a typeface
+- Computer Concrete with Concrete Math (suggested: heisenbug) — Font and math-font combination, not a family
+- Computer Concrete with Euler Math (suggested: heisenbug) — Font and math-font combination, not a family
+- Computer Modern Sans Serif with Sansmathfonts (suggested: heisenbug) — Font plus math package combination, not a family
+- Concrete-vec (suggested: heisenbug) — CTAN vector package, not a family name
+- Cookingsymbols (suggested: heisenbug) — Symbol-only utility set of cooking symbols
+- Cryst (suggested: heisenbug) — Crystallography symbol package, not a typeface family
+- CSfonts (suggested: heisenbug) — CTAN package for Czech/Slovak fonts, not a family
+- DANTElogo (suggested: heisenbug) — Logo font package, not a typeface family
+- DM-fonts (suggested: heisenbug) — Package of fonts, not a family name
+- Dos-dc (suggested: heisenbug) — DOS code-page encoding support for DC fonts, not a typeface
+- Eco (suggested: heisenbug) — Oldstyle-figure virtual fonts for EC, not a distinct typeface
+- Ega2mf (suggested: heisenbug) — Conversion tool for EGA bitmap fonts, not a typeface
+- English (suggested: leak) — Bare 'English' is a language/menu label; actual fonts are English Towne or IM Fell English.
+- esint (suggested: heisenbug) — Integral-sign utility symbol set, not a typeface
+- esrelation (suggested: heisenbug) — Math relation symbol utility set, not a typeface
+- esvect (suggested: heisenbug) — Vector-arrow symbol utility set, not a typeface
+- Eth T e X (suggested: heisenbug) — Garbled listing of Ethiopic TeX, a package not a typeface.
+- Euro-ce (suggested: heisenbug) — Euro-ce is a LaTeX euro symbol package, not a family.
+- European Computer Concrete with Concrete Math (suggested: heisenbug) — Package combination of Concrete fonts, not a single family.
+- European Computer Concrete with Euler Math (suggested: heisenbug) — Package combination of Concrete fonts, not a single family.
+- Eurosym (suggested: race) — Euro-sign utility font package, not a typeface family
+- Feyn (suggested: race) — Feynman diagram drawing symbol set, not a typeface family
+- Folarrow (suggested: heisenbug) — Arrow symbol-only utility package
+- Futhark (suggested: leak) — Runic script-support package named after the script
+- Futhorc (suggested: race) — Runic script-support package named after the script
+- Genealogy (suggested: heisenbug) — Genealogical symbol-only utility set
+- Gothic (suggested: npe) — Generic style term, not a specific typeface.
+- GreekTeX (suggested: race) — Greek typesetting system, not a typeface
+- Gurmukhi-singh (suggested: heisenbug) — Gurmukhi script-support package
+- HLaTeX | H L a T e X fonts (suggested: heisenbug) — Korean LaTeX system, not a typeface
+- HEP-font (suggested: heisenbug) — Font-loading support package, not a typeface
+- HEP-math-font (suggested: heisenbug) — Math font support package, not a typeface
+- Hacm (suggested: heisenbug) — Language support package, not a named typeface
+- Hangulmath (suggested: heisenbug) — Korean math-mode support package
+- Haranoaji-extra (suggested: heisenbug) — Extra weights add-on for Harano Aji
+- Heb T e X (suggested: heisenbug) — Hebrew TeX system, not a typeface
+- Hfbright (suggested: heisenbug) — Format conversion of CM Bright, not its own face
+- Hfoldsty (suggested: heisenbug) — Old-style figures support package
+- Hieroglyph (suggested: heisenbug) — Hieroglyph script-support package
+- Igo (suggested: heisenbug) — LaTeX package for Go board diagrams, not a typeface name.
+- IndicType1 (suggested: heisenbug) — Bundle of Indic fonts, not a single family.
+- Inriafonts (suggested: heisenbug) — Bundle of Inria Sans and Inria Serif, not one family.
+- Lilyglyphs (suggested: heisenbug) — Package accessing LilyPond Emmentaler glyphs, not a typeface
+- Math Design (suggested: heisenbug) — Math font collection package, not one family
+- mathpazo (suggested: race) — LaTeX package name, not a typeface name
+- mathptmx (suggested: race) — LaTeX package name, not a typeface name
+- Minion2newtx (suggested: heisenbug) — LaTeX math-support package for Minion, not a typeface
+- Mon T e X (suggested: heisenbug) — Mon T e X is a TeX distribution, not a font.
+- Moonphase (suggested: race) — LaTeX moon-phase symbol utility package, not a typeface
+- Morse (suggested: npe) — LaTeX package for typesetting Morse code, not a typeface
+- Mpfonts (suggested: heisenbug) — Bundle of MetaPost-built Computer Modern fonts, not a family
+- Msx2msa (suggested: heisenbug) — LaTeX package mapping msx symbols to msa, not a typeface
+- Msym (suggested: heisenbug) — Math-symbol utility set, not a named typeface family
+- MusiXTeX fonts (suggested: leak) — Font collection for music typesetting, not a single family
+- Mxedruli (suggested: race) — Georgian script-support package; the name is the script
+- Nabatean (suggested: leak) — Script-support font package named after the Nabataean script
+- Nanumtype1 (suggested: heisenbug) — Type 1 packaging of Nanum fonts; a package name
+- newtxsf (suggested: heisenbug) — LaTeX sans math-support package, not a family
+- Nimbus15 (suggested: race) — LaTeX package name wrapping Nimbus fonts
+- Notocondensed (suggested: race) — LaTeX support package for Noto condensed faces
+- Nycbullets (suggested: race) — Bullet-symbol utility package, not a typeface
+- OandS (suggested: heisenbug) — Small symbol utility package, not a typeface family
+- Ogham (suggested: race) — Script name; the face is Noto Sans Ogham, not 'Ogham' alone
+- PL46 fonts (suggested: heisenbug) — PL46 fonts is a package collection, not a single family.
+- Phoenician (suggested: heisenbug) — Script name; the face is Noto Sans Phoenician
+- Pl-mf (suggested: heisenbug) — Pl-mf is a Metafont package name, not a typeface name.
+- Plimsoll (suggested: heisenbug) — Symbol-only utility package for the Plimsoll sign
+- Plpsfont (suggested: heisenbug) — Bundle of Polish-extended PostScript fonts, not one family
+- Qfonts (suggested: heisenbug) — CTAN package name for a font bundle, not a single family.
+- QualiType (suggested: heisenbug) — Foundry name and CTAN collection of many families, not one face
+- Recycle (suggested: heisenbug) — CTAN recycling-logo symbol utility, not a named typeface
+- Rit-fonts (suggested: heisenbug) — CTAN font package bundle name, not a single family.
+- Sanskrit-t1 (suggested: heisenbug) — Type 1 format conversion package of skt Sanskrit fonts, not a design name.
+- Schola-otf (suggested: heisenbug) — LaTeX support package for TeX Gyre Schola, not a typeface name.
+- Shavian (suggested: race) — Script name; the CTAN entry is a script-support package, not a named family.
+- Srbtiks (suggested: heisenbug) — Serbian Cyrillic language-support font bundle for TeX.
+- TeX Gyre (suggested: race) — A collection of families, not a single family.
+- TeX Gyre Math (suggested: race) — Collection of several math font families, not one family.
+- T1-fraktur (suggested: race) — T1-encoding variant package of Fraktur fonts, not a design name.
+- Tamil-omega (suggested: heisenbug) — Omega Tamil language-support bundle, not a named family
+- Temp Installer Font (suggested: heisenbug) — A utility installer font, not a named typeface.
+- Trade Gothic Inline Bold (suggested: heisenbug) — Individual weight/style of Trade Gothic Inline.
+- Trade Gothic Inline Regular (suggested: heisenbug) — Individual weight/style of Trade Gothic Inline.
+- Trsym (suggested: heisenbug) — Symbol-only utility set for transformation symbols
+- Tt2001 (suggested: heisenbug) — Package of Type 1 conversions, not a single family
+- Ulsy (suggested: heisenbug) — Lille symbol-only utility set
+- Ulsy-ps (suggested: heisenbug) — PostScript packaging of the ulsy symbol set
+- Uppunctlm (suggested: heisenbug) — Uppunctlm is a TeX font file/package name, not a typeface name.
+- Util-half (suggested: heisenbug) — Util-half is a TeX utility package, not a typeface.
+- VnTeX (suggested: heisenbug) — Vietnamese language-support bundle
+- Vn T e X -nonfree (suggested: race) — Vn T e X -nonfree is a package bundle listing, not a typeface name.
+- XCharter-Math (suggested: heisenbug) — XCharter-Math is a math-support variant package, not a separate family.
+
+## 2026-12-23, taken out of play by accepted-audit.py
+
+- IPAex — Collection name covering IPAex Gothic and IPAex Mincho, not one family

@@ -1,7 +1,11 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "ASDF": [
+   "another system definition facility",
+   3
+  ],
   "Ant": [
    "apache ant",
    9
@@ -14,6 +18,26 @@
    "automake",
    56
   ],
+  "Autotools": [
+   "autotools",
+   157
+  ],
+  "B2": [
+   "bjam",
+   1
+  ],
+  "BitBake": [
+   "bitbake",
+   23
+  ],
+  "Blade": [
+   "blade-build",
+   1
+  ],
+  "Browserify": [
+   "browserify",
+   10
+  ],
   "Buck2": [
    "buck2",
    62
@@ -21,6 +45,14 @@
   "BuildStream": [
    "buildstream",
    6
+  ],
+  "BuildXL": [
+   "buildxl",
+   2
+  ],
+  "Buildroot": [
+   "buildroot",
+   103
   ],
   "CMake": [
    "cmake",
@@ -34,9 +66,29 @@
    "rust cargo",
    93
   ],
+  "Earthly": [
+   "earthfile",
+   3
+  ],
   "EasyBuild": [
    "easybuild",
    6
+  ],
+  "ElectricAccelerator": [
+   "electricaccelerator",
+   1
+  ],
+  "FASTBuild": [
+   "fastbuild",
+   9
+  ],
+  "FlubuCore": [
+   "flubu",
+   1
+  ],
+  "GPRbuild": [
+   "gprbuild",
+   4
   ],
   "GYP": [
    "generate your projects",
@@ -53,6 +105,14 @@
   "Imake": [
    "imake",
    4
+  ],
+  "Invoke": [
+   "pyinvoke",
+   6
+  ],
+  "Invoke-Build": [
+   "invoke-build",
+   1
   ],
   "Just": [
    "justfile",
@@ -90,6 +150,10 @@
    "nmake",
    14
   ],
+  "NUKE": [
+   "nuke.build",
+   1
+  ],
   "Ninja": [
    "ninja-build",
    15
@@ -102,9 +166,21 @@
    "omake",
    2
   ],
+  "OpenEmbedded": [
+   "openembedded",
+   18
+  ],
+  "Opus Make": [
+   "opus make",
+   9
+  ],
   "Pants": [
    "pantsbuild",
    7
+  ],
+  "PlatformIO": [
+   "platformio",
+   79
   ],
   "Premake": [
    "premake5",
@@ -122,13 +198,49 @@
    "rolldown",
    81
   ],
+  "Rspack": [
+   "rspack",
+   47
+  ],
+  "Rush": [
+   "rush.js",
+   1
+  ],
   "SCons": [
    "scons",
    20
   ],
+  "Sharpmake": [
+   "sharpmake",
+   1
+  ],
+  "Snowpack": [
+   "snowpack",
+   61
+  ],
+  "Soong": [
+   "soong build",
+   1
+  ],
   "Stack": [
    "haskell stack",
    2
+  ],
+  "Swift Package Manager": [
+   "swiftpm",
+   38
+  ],
+  "Task": [
+   "taskfile",
+   46
+  ],
+  "Tuist": [
+   "tuist",
+   17
+  ],
+  "Turbopack": [
+   "turbopack",
+   73
   ],
   "Turborepo": [
    "turborepo",
@@ -138,9 +250,29 @@
    "bsd make",
    13
   ],
+  "build2": [
+   "build2",
+   10
+  ],
   "cargo-make": [
    "cargo-make",
    3
+  ],
+  "clearmake": [
+   "clearmake",
+   3
+  ],
+  "colcon": [
+   "colcon",
+   7
+  ],
+  "doit": [
+   "pydoit",
+   1
+  ],
+  "erlang.mk": [
+   "erlang.mk",
+   1
   ],
   "esbuild": [
    "esbuild",
@@ -150,9 +282,21 @@
    "gnu make",
    98
   ],
+  "moon": [
+   "moonrepo",
+   11
+  ],
+  "ndk-build": [
+   "ndk-build",
+   2
+  ],
   "node-gyp": [
    "node-gyp",
    16
+  ],
+  "ocamlbuild": [
+   "ocamlbuild",
+   4
   ],
   "pdpmake": [
    "pdpmake",
@@ -177,6 +321,10 @@
   "xmake": [
    "xmake",
    28
+  ],
+  "xmkmf": [
+   "xmkmf",
+   2
   ]
  },
  "since": "2024-12-01"

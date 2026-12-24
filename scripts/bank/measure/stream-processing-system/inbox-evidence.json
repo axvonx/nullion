@@ -7,6 +7,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Alibaba Cloud Realtime Compute for Apache Flink": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Realtime Compute",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Apache Edgent": [
   {
    "source": "https://github.com/manuzhang/awesome-streaming",
@@ -55,6 +63,22 @@
    "text": "Apache Pekko",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Apache Pekko Streams": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Pekko Streams",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Apache RocketMQ Streams": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Apache SAMOA": [
@@ -123,6 +147,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Bacon.js": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Bacon",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Beava": [
   {
    "source": "https://github.com/manuzhang/awesome-streaming",
@@ -143,6 +175,30 @@
    "text": "Benthos",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Blink": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Alibaba Blink",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BriskStream": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Broadway": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Elixir Broadway",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "BrookGPU": [
@@ -177,6 +233,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Cloudera Streaming Analytics": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CSA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Coast": [
   {
    "source": "https://github.com/manuzhang/awesome-streaming",
@@ -201,12 +265,106 @@
    "when": "2026-12-21"
   }
  ],
+ "Coral8": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DBSP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DBToaster": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DataTorrent RTS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Decodable": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Delta Live Tables": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DLT, Databricks Delta Live Tables",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DeltaStream": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Denormalized": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Drizzle": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Embiot": [
   {
    "source": "https://en.wikipedia.org/wiki/Stream_processing",
    "text": "Embiot",
    "via": "authority-finds.py (stream-processing-system.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Epsio": [
+  {
+   "source": "wiki:Epsio",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Estuary Flow": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "FS2": [
@@ -229,6 +387,14 @@
    "text": "FastStream",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Feldera": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called DBSP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Flotilla": [
@@ -255,12 +421,36 @@
    "when": "2026-12-06"
   }
  ],
+ "GenStage": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called gen_stage",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Goka": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "HStreamDB": [
   {
    "source": "https://github.com/manuzhang/awesome-streaming",
    "text": "HStreamDB",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Highland.js": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Highland",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Hydroflow": [
@@ -277,6 +467,14 @@
    "text": "SPL",
    "via": "authority-finds.py (stream-processing-system.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "JStorm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Alibaba JStorm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Jubatus": [
@@ -323,6 +521,46 @@
    "text": "Maki Nage",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Microsoft StreamInsight": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Complex_event_processing",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called StreamInsight",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Complex_event_processing",
+   "text": "Microsoft StreamInsight",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Monix": [
+  {
+   "source": "github:lauris/awesome-scala README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:manuzhang/awesome-streaming README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "NVIDIA DeepStream SDK": [
@@ -385,6 +623,48 @@
    "when": "2026-12-06"
   }
  ],
+ "Oracle CEP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Oracle Event Processing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Oracle Event Processing": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Complex_event_processing",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Oracle CEP, Oracle Complex Event Processing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Complex_event_processing",
+   "text": "Oracle Event Processing",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Puma": [
+  {
+   "source": "url:https://research.facebook.com/publications/realtime-data-processing-at-facebook/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Facebook Puma",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "PySAD": [
   {
    "source": "https://github.com/manuzhang/awesome-streaming",
@@ -425,6 +705,34 @@
    "when": "2026-12-06"
   }
  ],
+ "RxJS": [
+  {
+   "source": "url:https://reactivex.io/languages.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "RxJava": [
+  {
+   "source": "url:https://reactivex.io/languages.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ReactiveX, Rx",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SABER": [
   {
    "source": "https://github.com/manuzhang/awesome-streaming",
@@ -437,6 +745,20 @@
    "text": "SABER",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SAP ESP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Complex_event_processing",
+   "text": "SAP ESP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SAP ESP, Sybase ESP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "SEEP": [
@@ -477,6 +799,14 @@
    "when": "2026-12-06"
   }
  ],
+ "SmallRye Mutiny": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Mutiny",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Spark Structured Streaming": [
   {
    "source": "https://github.com/manuzhang/awesome-streaming",
@@ -495,6 +825,20 @@
    "text": "Apache Spark Streaming",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "a simulated player's guess, called a bank gap: Spark is the project name people use, and its streaming engine is in scope; bare 'Spark' is ambiguous (batch) but a near-miss alias to Spark Structured Streaming is plausible. Marginal.",
+   "via": "gap-finds.py vet",
+   "when": "2026-12-22"
+  }
+ ],
+ "Spring Cloud Data Flow": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SCDF, Spring XD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Squall": [
@@ -553,6 +897,14 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "StreamBox": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "StreamDM": [
@@ -627,6 +979,26 @@
    "when": "2026-12-06"
   }
  ],
+ "Stylus": [
+  {
+   "source": "url:https://research.facebook.com/publications/realtime-data-processing-at-facebook/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Stylus (computing)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Facebook Stylus",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Summingbird": [
   {
    "source": "https://github.com/manuzhang/awesome-streaming",
@@ -655,6 +1027,20 @@
    "when": "2026-12-06"
   }
  ],
+ "TIBCO BusinessEvents": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Complex_event_processing",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BusinessEvents",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Teknek": [
   {
    "source": "https://github.com/manuzhang/awesome-streaming",
@@ -667,6 +1053,14 @@
    "text": "Teknek",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Tencent Cloud Oceanus": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Oceanus",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Tigon": [
@@ -691,12 +1085,42 @@
    "when": "2026-12-21"
   }
  ],
+ "Timeplus": [
+  {
+   "source": "github:manuzhang/awesome-streaming README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Proton, Timeplus Proton",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Timeplus Proton": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Proton, Timeplus",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Tremor": [
   {
    "source": "https://en.wikipedia.org/wiki/Tremor_%28software%29",
    "text": "Tremor (software)",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Tribeca": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Tributary": [
@@ -735,6 +1159,22 @@
    "text": "Turbine",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Ververica Platform": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Ververica, dA Platform",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "WebSphere Business Events": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Complex_event_processing",
+   "text": "WebSphere Business Events",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "WindFlow": [
@@ -805,6 +1245,22 @@
    "text": "mq-bridge",
    "via": "authority-finds.py (stream-processing-system.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "openPDC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Complex_event_processing",
+   "text": "openPDC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "psi": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Complex_event_processing",
+   "text": "psi",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "yasdb": [

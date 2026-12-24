@@ -9,6 +9,120 @@
    "verdict": "accept",
    "when": "2026-12-22 05:26 UTC",
    "why": "System.Decimal has its own 128-bit decimal float layout; in-scope library decimal format"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "System.Decimal is a real 128-bit decimal floating format, like BigDecimal."
+  }
+ ],
+ "20e4 depth float": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "Xbox 360 20e4 24-bit float depth format is real."
+  }
+ ],
+ "AMD Am9511 floating point": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "Am9511 APU had its own floating-point format."
+  }
+ ],
+ "Applesoft BASIC floating point": [
+  {
+   "first_why": "Applesoft 5-byte float resembles MBF; may be a variant of it.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Microsoft Binary Format",
+   "outcome": "left: proposed as an alias of Microsoft Binary Format (a confirmed line: the owner applies)",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "Applesoft is Microsoft BASIC; its 5-byte float is 40-bit MBF."
+  }
+ ],
+ "Atari BASIC BCD floating point": [
+  {
+   "of": "Atari BCD floating point",
+   "outcome": "left: alias of 'Atari BCD floating point', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "Same Atari 6-byte BCD format, different name."
+  }
+ ],
+ "Atari BCD floating point": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "Atari 6-byte BCD floating-point package is a real format."
+  }
+ ],
+ "BBC BASIC 40-bit float": [
+  {
+   "of": "BBC BASIC floating point",
+   "outcome": "left: alias of 'BBC BASIC floating point', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "Same 5-byte BBC BASIC format."
+  }
+ ],
+ "BBC BASIC floating point": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "Acorn BBC BASIC 5-byte float is a real distinct format."
+  }
+ ],
+ "Commodore BASIC 40-bit float": [
+  {
+   "first_why": "Commodore 40-bit is MBF-derived; unclear if separate from MBF.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Microsoft Binary Format",
+   "outcome": "left: proposed as an alias of Microsoft Binary Format (a confirmed line: the owner applies)",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "Commodore BASIC is Microsoft-derived; its 40-bit float is MBF."
+  }
+ ],
+ "Commodore BASIC floating point": [
+  {
+   "first_why": "Commodore 5-byte float is MBF-derived; may be a variant of MBF.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Microsoft Binary Format",
+   "outcome": "left: proposed as an alias of Microsoft Binary Format (a confirmed line: the owner applies)",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "Commodore 5-byte float is the 40-bit MBF variant."
+  }
+ ],
+ "DECFLOAT": [
+  {
+   "first_why": "DB2 DECFLOAT is a data type mapping to decimal64/128.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "SQL data type mapping to IEEE decimal64/decimal128; data types are out."
   }
  ],
  "DPD encoding": [
@@ -46,6 +160,39 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:26 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 02:06 UTC",
+   "why": ""
+  }
+ ],
+ "FP10": [
+  {
+   "first_why": "FP10 is a GPU small-float format, but it is obscure and the evidence is a namesake.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "R11G11B10F",
+   "outcome": "aliased to R11G11B10F",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "10-bit unsigned float is the blue channel of R11G11B10F."
+  }
+ ],
+ "FP11": [
+  {
+   "first_why": "FP11 is a GPU small-float format component; obscure and unsourced.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "R11G11B10F",
+   "outcome": "aliased to R11G11B10F",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "11-bit unsigned float is the red and green channels of R11G11B10F."
   }
  ],
  "FP16 half precision (HIP_R_16F)": [
@@ -61,6 +208,13 @@
    "run": "precision check 4/8; flagged (stayed in the Inbox): takum (Takum is a tapered-precision number format and an alternative to posits, not strictly floating point. It is a real format with a Wikipedia article, but its logarithmic representation puts it outside the floating-point category.); Java BigDecimal (A library class for arbitrary-precision decimals, not a fixed floating-point format. It is an API type, not a format.); Python decimal (A module and context-based arbitrary-precision implementation, not a named bit-layout format. It is a library binding, which the Out rules exclude.); .NET decimal (A language data type (System.Decimal) that maps to a 128-bit decimal format; it is a type binding, not a named format of its own.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:26 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 02:06 UTC",
    "why": ""
   }
  ],
@@ -78,6 +232,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:26 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 02:06 UTC",
+   "why": ""
   }
  ],
  "FP4 E2M1 (HIP_R_4F_E2M1)": [
@@ -94,6 +255,22 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:26 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 02:06 UTC",
+   "why": ""
+  }
+ ],
+ "FP6 E2M3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "FP6 E2M3 is an OCP MX element format."
   }
  ],
  "FP6 E2M3 (HIP_R_6F_E2M3)": [
@@ -110,6 +287,22 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:26 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 02:06 UTC",
+   "why": ""
+  }
+ ],
+ "FP6 E3M2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "FP6 E3M2 is an OCP MX element format."
   }
  ],
  "FP6 E3M2 (HIP_R_6F_E3M2)": [
@@ -125,6 +318,13 @@
    "run": "precision check 4/8; flagged (stayed in the Inbox): takum (Takum is a tapered-precision number format and an alternative to posits, not strictly floating point. It is a real format with a Wikipedia article, but its logarithmic representation puts it outside the floating-point category.); Java BigDecimal (A library class for arbitrary-precision decimals, not a fixed floating-point format. It is an API type, not a format.); Python decimal (A module and context-based arbitrary-precision implementation, not a named bit-layout format. It is a library binding, which the Out rules exclude.); .NET decimal (A language data type (System.Decimal) that maps to a 128-bit decimal format; it is a type binding, not a named format of its own.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:26 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 02:06 UTC",
    "why": ""
   }
  ],
@@ -142,6 +342,22 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:26 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 02:06 UTC",
+   "why": ""
+  }
+ ],
+ "FP8 E3M4": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "E3M4 is a real 8-bit float variant, supported in ML frameworks."
   }
  ],
  "FP8 E4M3 (HIP_R_8F_E4M3)": [
@@ -157,6 +373,13 @@
    "run": "precision check 4/8; flagged (stayed in the Inbox): takum (Takum is a tapered-precision number format and an alternative to posits, not strictly floating point. It is a real format with a Wikipedia article, but its logarithmic representation puts it outside the floating-point category.); Java BigDecimal (A library class for arbitrary-precision decimals, not a fixed floating-point format. It is an API type, not a format.); Python decimal (A module and context-based arbitrary-precision implementation, not a named bit-layout format. It is a library binding, which the Out rules exclude.); .NET decimal (A language data type (System.Decimal) that maps to a 128-bit decimal format; it is a type binding, not a named format of its own.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:26 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 02:06 UTC",
    "why": ""
   }
  ],
@@ -174,6 +397,22 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:26 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 02:06 UTC",
+   "why": ""
+  }
+ ],
+ "FP8 E4M3FNUZ": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "E4M3FNUZ is a real named FP8 variant."
   }
  ],
  "FP8 E5M2 (HIP_R_8F_E5M2)": [
@@ -189,6 +428,13 @@
    "run": "precision check 4/8; flagged (stayed in the Inbox): takum (Takum is a tapered-precision number format and an alternative to posits, not strictly floating point. It is a real format with a Wikipedia article, but its logarithmic representation puts it outside the floating-point category.); Java BigDecimal (A library class for arbitrary-precision decimals, not a fixed floating-point format. It is an API type, not a format.); Python decimal (A module and context-based arbitrary-precision implementation, not a named bit-layout format. It is a library binding, which the Out rules exclude.); .NET decimal (A language data type (System.Decimal) that maps to a 128-bit decimal format; it is a type binding, not a named format of its own.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:26 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 02:06 UTC",
    "why": ""
   }
  ],
@@ -206,6 +452,22 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:26 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 02:06 UTC",
+   "why": ""
+  }
+ ],
+ "FP8 E5M2FNUZ": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "E5M2FNUZ is a real named FP8 variant."
   }
  ],
  "Flexpoint": [
@@ -215,6 +477,60 @@
    "verdict": "accept",
    "when": "2026-12-22 05:26 UTC",
    "why": "Flexpoint is a named Intel Nervana shared-exponent numeric format from a paper."
+  }
+ ],
+ "HFP8": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "IBM hybrid 8-bit float (HFP8) is a published format."
+  }
+ ],
+ "HP Saturn BCD float": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "HP Saturn calculators use a distinct BCD real format."
+  }
+ ],
+ "HP-41 BCD float": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "HP-41 has a distinct BCD number format."
+  }
+ ],
+ "HiFloat8": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "Huawei HiFloat8 is a published 8-bit format."
+  }
+ ],
+ "IBM 1620 floating point": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "IBM 1620 had a distinct variable-length decimal floating-point format."
+  }
+ ],
+ "IBM 704 floating point": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "IBM 704/7090 36-bit floating-point format is real and historical."
   }
  ],
  "IEEE 754 binary32 (single precision)": [
@@ -230,6 +546,13 @@
    "run": "precision check 4/8; flagged (stayed in the Inbox): takum (Takum is a tapered-precision number format and an alternative to posits, not strictly floating point. It is a real format with a Wikipedia article, but its logarithmic representation puts it outside the floating-point category.); Java BigDecimal (A library class for arbitrary-precision decimals, not a fixed floating-point format. It is an API type, not a format.); Python decimal (A module and context-based arbitrary-precision implementation, not a named bit-layout format. It is a library binding, which the Out rules exclude.); .NET decimal (A language data type (System.Decimal) that maps to a 128-bit decimal format; it is a type binding, not a named format of its own.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:26 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 02:06 UTC",
    "why": ""
   }
  ],
@@ -247,6 +570,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:26 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 02:06 UTC",
+   "why": ""
   }
  ],
  "IEEE 754 single-precision (binary32)": [
@@ -263,6 +593,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:26 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 02:06 UTC",
+   "why": ""
   }
  ],
  "IEEE 854-1987": [
@@ -274,6 +611,15 @@
    "why": "IEEE 854 is a radix-independent standard document, not a named format; out of scope."
   }
  ],
+ "Itanium 82-bit register format": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "Itanium 82-bit register format is a real hardware format."
+  }
+ ],
  "Java BigDecimal": [
   {
    "outcome": "left: the precision guard flagged it (A library class for arbitrary-precision decimals, not a fixed floating-point format. It is an API type, not a format.)",
@@ -281,6 +627,13 @@
    "verdict": "accept",
    "when": "2026-12-22 05:26 UTC",
    "why": "Scope sub-kinds explicitly list Java BigDecimal as a decimal library format."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "Explicitly listed in the scope's library decimal sub-kind."
   }
  ],
  "Largenum": [
@@ -295,6 +648,42 @@
    "why": "Named entry on Munafo's floating-point formats list; obscure software format still counts"
   }
  ],
+ "Locomotive BASIC 40-bit float": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "Locomotive BASIC 5-byte float is a real distinct format."
+  }
+ ],
+ "MIL-STD-1750A 48-bit extended": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "MIL-STD-1750A defines a 48-bit extended float format."
+  }
+ ],
+ "MSX BASIC BCD float": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "MSX BASIC uses a BCD floating-point format."
+  }
+ ],
+ "Microsoft Binary Floating-Point (MSFP)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "Microsoft MSFP is a real block floating-point format family."
+  }
+ ],
  "Minifloat": [
   {
    "outcome": "accepted",
@@ -304,6 +693,48 @@
    "why": "Minifloat is a named class of reduced-precision floating-point formats, listed on Wikipedia."
   }
  ],
+ "Motorola 68881 packed decimal real": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "68881 packed decimal real is a real named format."
+  }
+ ],
+ "NormalFloat 4 (NF4)": [
+  {
+   "first_why": "NF4 is a quantile 4-bit lookup type; arguably not floating point.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "Quantile codebook quantization type with no exponent or mantissa; not floating point."
+  }
+ ],
+ "PDP-11 FP11 floating-point format": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "PDP-11 FP11 floating-point formats are real and historical."
+  }
+ ],
+ "Pixar PXR24": [
+  {
+   "first_why": "PXR24 is an OpenEXR compression scheme using 24-bit floats; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "OpenEXR lossy compression scheme, not a named float format."
+  }
+ ],
  "Python decimal": [
   {
    "outcome": "left: the precision guard flagged it (A module and context-based arbitrary-precision implementation, not a named bit-layout format. It is a library binding, which the Out rules exclude.)",
@@ -311,6 +742,13 @@
    "verdict": "accept",
    "when": "2026-12-22 05:26 UTC",
    "why": "Scope sub-kinds explicitly list Python decimal as a decimal library format."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "Scope lists Python decimal context precisions."
   }
  ],
  "RGB9E5": [
@@ -320,6 +758,161 @@
    "verdict": "accept",
    "when": "2026-12-22 05:26 UTC",
    "why": "RGB9E5 is a real shared-exponent graphics format, like Radiance RGBE and R11G11B10F."
+  }
+ ],
+ "Radiance XYZE": [
+  {
+   "first_why": "XYZE is a Radiance encoding variant; may count under RGBE.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Radiance RGBE",
+   "outcome": "aliased to Radiance RGBE",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "XYZ variant of Radiance's shared-exponent RGBE encoding."
+  }
+ ],
+ "SHARC 40-bit extended float": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "SHARC 40-bit extended float is a real hardware format."
+  }
+ ],
+ "Sinclair ZX Spectrum 5-byte float": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "ZX Spectrum 5-byte float is a real distinct format."
+  }
+ ],
+ "TI-83 BCD float": [
+  {
+   "first_why": "TI-83 real format is real BCD float, but name is descriptive, not established.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "TI-83 9-byte BCD real is a distinct documented format, named by product."
+  }
+ ],
+ "TI-89 SMAP II BCD float": [
+  {
+   "first_why": "TI-89 BCD float exists, but 'SMAP II' naming is dubious; no source.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "TIGCC documents the TI-89 SMAP II BCD floating-point format."
+  }
+ ],
+ "TI-99/4A radix-100 float": [
+  {
+   "first_why": "TI-99/4A uses radix-100 floating point; real but name is descriptive.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "Distinct radix-100 floating-point format of the TI-99/4A."
+  }
+ ],
+ "TMS320C3x floating point": [
+  {
+   "first_why": "TMS320C3x has a distinct 32-bit float format; named by architecture, plausible member.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "TI DSP's own non-IEEE 32-bit float format, named by architecture."
+  }
+ ],
+ "TMS320C4x 40-bit extended": [
+  {
+   "first_why": "C3x/C4x 40-bit extended precision is real; naming as C4x-specific is uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "TMS320C3x floating point",
+   "outcome": "left: alias of 'TMS320C3x floating point', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "40-bit extended precision of the same TI C3x/C4x format family."
+  }
+ ],
+ "Tapered floating point": [
+  {
+   "first_why": "Wikipedia article exists; tapered floating point is a family concept, posit-related, not one format.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "Generic family concept, not one named format."
+  }
+ ],
+ "Triple-double": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "Triple-double is a real extended-precision technique, analogous to double-double and quad-double."
+  }
+ ],
+ "Unsigned 10-bit float": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "Unsigned 10-bit float (UF10) is a real Vulkan/graphics format, no sign bit."
+  }
+ ],
+ "Unsigned 11-bit float": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "Unsigned 11-bit float is a real format, used in R11G11B10F."
+  }
+ ],
+ "Wozniak 6502 floating point": [
+  {
+   "first_why": "Woz's Apple II FP routines used a real format, but naming is informal.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "Woz/Rankin 1976 Apple II 4-byte float, distinct from MBF."
+  }
+ ],
+ "Xbox 360 7e3 float": [
+  {
+   "first_why": "Xbox 360 7e3 float is a real 10-bit format; name usage plausible but unsourced.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "Real Xbox 360 GPU 10-bit float format with 7 mantissa, 3 exponent bits."
   }
  ],
  "bfloat16 (HIP_R_16BF)": [
@@ -336,6 +929,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:26 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 02:06 UTC",
+   "why": ""
   }
  ],
  "binary80": [
@@ -346,6 +946,13 @@
    "verdict": "alias",
    "when": "2026-12-22 05:26 UTC",
    "why": "binary80 is the IEEE 754 name for x87 80-bit extended, listed in scope."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "binary80 is a named IEEE 754 extended format in the scope."
   }
  ],
  "decNumber": [
@@ -373,6 +980,13 @@
    "verdict": "accept",
    "when": "2026-12-22 05:26 UTC",
    "why": "Takum is a real named tapered-precision number format, like posits, with logarithmic exponent."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:06 UTC",
+   "why": "Takum is a real published tapered-precision format (Hunhold, 2024)."
   }
  ]
 }

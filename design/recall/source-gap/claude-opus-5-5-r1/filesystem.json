@@ -1,0 +1,279 @@
+{
+ "cid": "filesystem",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Linux in-tree pseudo and niche filesystems",
+   "why": "Wikipedia lists and categories cover filesystems notable enough for articles, so kernel-only pseudo filesystems and minor in-tree drivers that are documented only in the kernel source tree are missing.",
+   "answers": [
+    {
+     "name": "securityfs",
+     "aliases": []
+    },
+    {
+     "name": "efivarfs",
+     "aliases": []
+    },
+    {
+     "name": "tracefs",
+     "aliases": []
+    },
+    {
+     "name": "bpffs",
+     "aliases": [
+      "bpf filesystem",
+      "bpf"
+     ]
+    },
+    {
+     "name": "hugetlbfs",
+     "aliases": []
+    },
+    {
+     "name": "pstore",
+     "aliases": [
+      "pstorefs"
+     ]
+    },
+    {
+     "name": "binderfs",
+     "aliases": []
+    },
+    {
+     "name": "devpts",
+     "aliases": []
+    },
+    {
+     "name": "zonefs",
+     "aliases": []
+    },
+    {
+     "name": "omfs",
+     "aliases": [
+      "Optimized MPEG Filesystem"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux/Documentation/filesystems",
+     "path": "",
+     "why": "one doc per in-tree filesystem"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux/fs",
+     "path": "",
+     "why": "directory per filesystem implementation"
+    }
+   ]
+  },
+  {
+   "kind": "BSD and illumos native pseudo filesystems",
+   "why": "The Wikipedia sources center on Linux and on mainstream disk formats, so OS-specific virtual filesystems from FreeBSD and Solaris/illumos have no articles and are not listed.",
+   "answers": [
+    {
+     "name": "fdescfs",
+     "aliases": [
+      "fdesc"
+     ]
+    },
+    {
+     "name": "linprocfs",
+     "aliases": []
+    },
+    {
+     "name": "linsysfs",
+     "aliases": []
+    },
+    {
+     "name": "tarfs",
+     "aliases": []
+    },
+    {
+     "name": "mqueuefs",
+     "aliases": []
+    },
+    {
+     "name": "ctfs",
+     "aliases": [
+      "contract filesystem"
+     ]
+    },
+    {
+     "name": "objfs",
+     "aliases": [
+      "kernel object filesystem"
+     ]
+    },
+    {
+     "name": "mntfs",
+     "aliases": []
+    },
+    {
+     "name": "sharefs",
+     "aliases": []
+    },
+    {
+     "name": "dcfs",
+     "aliases": [
+      "decompression filesystem"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/freebsd/sys/fs",
+     "path": "",
+     "why": "directory per FreeBSD filesystem"
+    },
+    {
+     "kind": "local",
+     "ref": "src/illumos-gate/usr/src/uts/common/fs",
+     "path": "",
+     "why": "directory per illumos filesystem"
+    }
+   ]
+  },
+  {
+   "kind": "8-bit and early micro disk filesystems",
+   "why": "Wikipedia coverage of floppy-era home computer and microcomputer DOS formats is patchy, and most of these appear only in emulator and file-magic sources.",
+   "answers": [
+    {
+     "name": "Commodore DOS",
+     "aliases": [
+      "CBM DOS"
+     ]
+    },
+    {
+     "name": "Atari DOS",
+     "aliases": []
+    },
+    {
+     "name": "TRSDOS",
+     "aliases": []
+    },
+    {
+     "name": "TR-DOS",
+     "aliases": []
+    },
+    {
+     "name": "RS-DOS",
+     "aliases": [
+      "Disk Extended Color BASIC"
+     ]
+    },
+    {
+     "name": "OS-9 RBF",
+     "aliases": [
+      "RBF"
+     ]
+    },
+    {
+     "name": "HP LIF",
+     "aliases": [
+      "LIF",
+      "Logical Interchange Format"
+     ]
+    },
+    {
+     "name": "ISIS-II",
+     "aliases": []
+    },
+    {
+     "name": "Apple DOS",
+     "aliases": [
+      "Apple DOS 3.3"
+     ]
+    },
+    {
+     "name": "Oric Jasmin",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/mame/src/lib/formats",
+     "path": "",
+     "why": "fs_*.cpp filesystem handlers for retro formats"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/git/libmagic/magic/Magdir/filesystems",
+     "path": "",
+     "why": "magic entries for many disk formats"
+    }
+   ]
+  },
+  {
+   "kind": "RTOS and microcontroller filesystems",
+   "why": "Embedded RTOS filesystems are vendor or project components with few Wikipedia articles, so the flash-filesystem category lists only a handful of them.",
+   "answers": [
+    {
+     "name": "SPIFFS",
+     "aliases": []
+    },
+    {
+     "name": "FatFs",
+     "aliases": [
+      "Chan FatFs"
+     ]
+    },
+    {
+     "name": "Reliance Edge",
+     "aliases": []
+    },
+    {
+     "name": "Reliance Nitro",
+     "aliases": []
+    },
+    {
+     "name": "HRFS",
+     "aliases": [
+      "Highly Reliable File System"
+     ]
+    },
+    {
+     "name": "dosFs",
+     "aliases": []
+    },
+    {
+     "name": "NXFFS",
+     "aliases": []
+    },
+    {
+     "name": "SmartFS",
+     "aliases": []
+    },
+    {
+     "name": "FileX",
+     "aliases": [
+      "Azure RTOS FileX"
+     ]
+    },
+    {
+     "name": "UFFS",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "apache/nuttx",
+     "path": "fs",
+     "why": "NuttX filesystem implementations"
+    },
+    {
+     "kind": "github",
+     "ref": "zephyrproject-rtos/zephyr",
+     "path": "subsys/fs",
+     "why": "Zephyr filesystem backends"
+    }
+   ]
+  }
+ ]
+}

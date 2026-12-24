@@ -1,0 +1,19 @@
+{
+ "since": "dfcdb507",
+ "new": 38,
+ "flags": [
+  {
+   "name": "binary80",
+   "v": "same",
+   "why": "binary80 is the 80-bit x87 extended format",
+   "of": "x87 extended"
+  },
+  {
+   "name": "Microsoft Binary Floating-Point (MSFP)",
+   "v": "same",
+   "why": "Microsoft Binary Floating-Point is another name for MBF",
+   "of": "Microsoft Binary Format"
+  }
+ ],
+ "applied": true
+}

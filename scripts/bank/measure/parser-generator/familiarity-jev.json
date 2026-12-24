@@ -246,5 +246,569 @@
  "Pegged": {
   "score": 0.92,
   "confidence": 0.72
+ },
+ "Yacc++": {
+  "score": 1.12,
+  "confidence": 0.76
+ },
+ "kmyacc": {
+  "score": 1.07,
+  "confidence": 0.7
+ },
+ "rust-peg": {
+  "score": 1.39,
+  "confidence": 0.74
+ },
+ "YAEP": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "APG": {
+  "score": 1.29,
+  "confidence": 0.62
+ },
+ "Beaver": {
+  "score": 0.37,
+  "confidence": 0.81
+ },
+ "CL-Yacc": {
+  "score": 0.74,
+  "confidence": 0.73
+ },
+ "Hyacc": {
+  "score": 0.77,
+  "confidence": 0.7
+ },
+ "PEGTL": {
+  "score": 1.08,
+  "confidence": 0.79
+ },
+ "Parrot Grammar Engine": {
+  "score": 0.63,
+  "confidence": 0.73
+ },
+ "REX": {
+  "score": 0.84,
+  "confidence": 0.58
+ },
+ "SDF/SGLR": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "TP Yacc": {
+  "score": 2.37,
+  "confidence": 0.18
+ },
+ "Toy Parser Generator": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "Parsley": {
+  "score": 0.82,
+  "confidence": 0.74
+ },
+ "Arpeggio": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "LPeg": {
+  "score": 1.36,
+  "confidence": 0.74
+ },
+ "PyPy rlib": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "lrparsing": {
+  "score": 0.62,
+  "confidence": 0.74
+ },
+ "Accent": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "Bisonc++": {
+  "score": 0.84,
+  "confidence": 0.6
+ },
+ "CWIC": {
+  "score": 1.0,
+  "confidence": 0.51
+ },
+ "Instaparse": {
+  "score": 1.41,
+  "confidence": 0.73
+ },
+ "Jacc": {
+  "score": 2.55,
+  "confidence": 0.09
+ },
+ "Langium": {
+  "score": 0.98,
+  "confidence": 0.8
+ },
+ "ML-Yacc": {
+  "score": 1.5,
+  "confidence": 0.66
+ },
+ "Treetop": {
+  "score": 1.05,
+  "confidence": 0.81
+ },
+ "textX": {
+  "score": 1.29,
+  "confidence": 0.74
+ },
+ "Parsimonious": {
+  "score": 0.97,
+  "confidence": 0.81
+ },
+ "Parboiled": {
+  "score": 0.76,
+  "confidence": 0.74
+ },
+ "ASF+SDF": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "Brooker-Morris Compiler Compiler": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "META 5": {
+  "score": 1.15,
+  "confidence": 0.43
+ },
+ "MKS Yacc": {
+  "score": 1.1,
+  "confidence": 0.64
+ },
+ "PCYACC": {
+  "score": 1.13,
+  "confidence": 0.64
+ },
+ "Spirit Parser Framework": {
+  "score": 1.51,
+  "confidence": 0.68
+ },
+ "CookCC": {
+  "score": 0.48,
+  "confidence": 0.75
+ },
+ "DParser": {
+  "score": 0.86,
+  "confidence": 0.68
+ },
+ "JS/CC": {
+  "score": 1.88,
+  "confidence": 0.46
+ },
+ "LISA": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "LLLPG": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "LPG": {
+  "score": 0.97,
+  "confidence": 0.74
+ },
+ "Lezer": {
+  "score": 1.03,
+  "confidence": 0.79
+ },
+ "NPEG": {
+  "score": 2.94,
+  "confidence": 0.34
+ },
+ "Nemerle.Peg": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "PackCC": {
+  "score": 0.93,
+  "confidence": 0.78
+ },
+ "Pegasus": {
+  "score": 0.51,
+  "confidence": 0.78
+ },
+ "QLALR": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "SmaCC": {
+  "score": 0.91,
+  "confidence": 0.8
+ },
+ "TinyPG": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "UltraGram": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "UniCC": {
+  "score": 1.64,
+  "confidence": 0.44
+ },
+ "CTPG": {
+  "score": 1.0,
+  "confidence": 0.49
+ },
+ "Neotoma": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "GGLL": {
+  "score": 2.3,
+  "confidence": 0.19
+ },
+ "pegc": {
+  "score": 1.54,
+  "confidence": 0.67
+ },
+ "XPL": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "TWS": {
+  "score": 1.15,
+  "confidence": 0.42
+ },
+ "SPARK": {
+  "score": 1.1,
+  "confidence": 0.46
+ },
+ "DMS Software Reengineering Toolkit": {
+  "score": 0.69,
+  "confidence": 0.67
+ },
+ "Lime": {
+  "score": 0.98,
+  "confidence": 0.5
+ },
+ "CppCC": {
+  "score": 0.64,
+  "confidence": 0.69
+ },
+ "IronText": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "SLK [ 31 ]": {
+  "score": 1.01,
+  "confidence": 0.48
+ },
+ "Sweet Parser": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "Tunnel Grammar Studio": {
+  "score": 0.43,
+  "confidence": 0.82
+ },
+ "Visual BNF": {
+  "score": 1.39,
+  "confidence": 0.71
+ },
+ "peg/leg": {
+  "score": 2.19,
+  "confidence": 0.59
+ },
+ "vembyr": {
+  "score": 0.86,
+  "confidence": 0.58
+ },
+ "cpp-peglib": {
+  "score": 0.87,
+  "confidence": 0.78
+ },
+ "Essence": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "CSLY": {
+  "score": 2.02,
+  "confidence": 0.4
+ },
+ "PyLeri": {
+  "score": 1.12,
+  "confidence": 0.65
+ },
+ "Lambda PEG": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "Parser Objects": {
+  "score": 1.05,
+  "confidence": 0.48
+ },
+ "Marpa": {
+  "score": 0.84,
+  "confidence": 0.78
+ },
+ "Ohm": {
+  "score": 1.09,
+  "confidence": 0.63
+ },
+ "Parse::RecDescent": {
+  "score": 1.35,
+  "confidence": 0.74
+ },
+ "Spoofax": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "Cocktail": {
+  "score": 0.88,
+  "confidence": 0.58
+ },
+ "Copper": {
+  "score": 0.64,
+  "confidence": 0.69
+ },
+ "parol": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "Rustemo": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "Visual Parse++": {
+  "score": 0.75,
+  "confidence": 0.74
+ },
+ "brag": {
+  "score": 1.05,
+  "confidence": 0.5
+ },
+ "lalr-scm": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "tsPEG": {
+  "score": 1.01,
+  "confidence": 0.72
+ },
+ "Epsilon Grammar Studio": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "MyParser": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ "Eli": {
+  "score": 1.9,
+  "confidence": 0.42
+ },
+ "BtYacc": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "CL-peg": {
+  "score": 0.99,
+  "confidence": 0.82
+ },
+ "Hime Parser Generator": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "IronMeta": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "KDevelop-PG-Qt": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "LLnextgen": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "Lapg": {
+  "score": 2.8,
+  "confidence": 0.3
+ },
+ "ModelCC": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "Mouse": {
+  "score": 1.39,
+  "confidence": 0.34
+ },
+ "php-peg": {
+  "score": 0.75,
+  "confidence": 0.78
+ },
+ "Frisby": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "Kelbt": {
+  "score": 0.82,
+  "confidence": 0.62
+ },
+ "Laja": {
+  "score": 0.79,
+  "confidence": 0.61
+ },
+ "META III": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "Pappy": {
+  "score": 0.86,
+  "confidence": 0.58
+ },
+ "Parsnip": {
+  "score": 0.51,
+  "confidence": 0.78
+ },
+ "PlyPlus": {
+  "score": 1.15,
+  "confidence": 0.78
+ },
+ "TextTransformer": {
+  "score": 0.38,
+  "confidence": 0.84
+ },
+ "UrchinCC": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "Whale Calf": {
+  "score": 0.59,
+  "confidence": 0.74
+ },
+ "YooParse": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "bnf2xml": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "lars::Parser": {
+  "score": 0.98,
+  "confidence": 0.52
+ },
+ "Nez": {
+  "score": 1.27,
+  "confidence": 0.64
+ },
+ "parsepp": {
+  "score": 0.85,
+  "confidence": 0.57
+ },
+ "tacc": {
+  "score": 2.55,
+  "confidence": 0.14
+ },
+ "chilon": {
+  "score": 0.82,
+  "confidence": 0.62
+ },
+ "grammar::peg": {
+  "score": 1.06,
+  "confidence": 0.7
+ },
+ "peg.rkt": {
+  "score": 1.61,
+  "confidence": 0.64
+ },
+ "xtc": {
+  "score": 1.33,
+  "confidence": 0.6
+ },
+ "MSTA": {
+  "score": 0.97,
+  "confidence": 0.53
+ },
+ "PQCC": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "AnaGram": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "Elegant": {
+  "score": 1.19,
+  "confidence": 0.58
+ },
+ "Frown": {
+  "score": 0.86,
+  "confidence": 0.7
+ },
+ "GENTLE": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "LRSTAR": {
+  "score": 1.5,
+  "confidence": 0.54
+ },
+ "Ox": {
+  "score": 0.92,
+  "confidence": 0.55
+ },
+ "PRECC": {
+  "score": 2.54,
+  "confidence": 0.14
+ },
+ "ProGrammar": {
+  "score": 1.08,
+  "confidence": 0.48
+ },
+ "SID": {
+  "score": 0.28,
+  "confidence": 0.85
+ },
+ "Styx": {
+  "score": 0.76,
+  "confidence": 0.64
+ },
+ "XPL Analyzer": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "langcc": {
+  "score": 0.94,
+  "confidence": 0.55
+ },
+ "ml-antlr": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "APaGeD": {
+  "score": 1.2,
+  "confidence": 0.41
+ },
+ "Astir": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "Aurochs": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "AustenX": {
+  "score": 1.41,
+  "confidence": 0.32
+ },
+ "BNFlite": {
+  "score": 0.3,
+  "confidence": 0.85
+ },
+ "Drat!": {
+  "score": 0.95,
+  "confidence": 0.52
  }
 }

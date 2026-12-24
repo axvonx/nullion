@@ -15,6 +15,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Analogue": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Analogue ORM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Apache Empire-db": [
   {
    "source": "https://en.wikipedia.org/wiki/Apache_Empire-db",
@@ -29,6 +37,28 @@
    "text": "Java software tool",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Apache Torque": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Torque",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Atlas.Orm": [
+  {
+   "source": "github:ziadoz/awesome-php README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Atlas, Atlas ORM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Base One Foundation Component Library": [
@@ -103,6 +133,64 @@
    "when": "2026-12-06"
   }
  ],
+ "CakePHP ORM": [
+  {
+   "source": "github:ziadoz/awesome-php README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_object%E2%80%93relational_mapping_software",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Cake ORM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Castor": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Castor JDO",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Class::DBI": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Class DBI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CocoBase": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Coco Base",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cycle ORM": [
+  {
+   "source": "github:ziadoz/awesome-php README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Cycle",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "DBFlow": [
   {
    "source": "model memory",
@@ -131,6 +219,22 @@
    "text": "DBvolution",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Deepkit ORM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Deepkit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DevExpress XPO": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called XPO, eXpress Persistent Objects",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Django": [
@@ -179,6 +283,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Floor": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Flutter Floor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "FreeSql": [
   {
    "source": "https://www.sourceforge.net/directory/object-relational-mapping-orm",
@@ -187,12 +299,58 @@
    "when": "2026-12-06"
   }
  ],
+ "GLORP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Generic Lightweight Object-Relational Persistence",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "GRDB.swift": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Granite": [
+  {
+   "source": "github:veelenga/awesome-crystal README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Granite ORM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hanami Model": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called hanami-model",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Idiorm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "InstantObjects": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Isar": [
@@ -227,6 +385,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Joist": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Joist ORM, joist-orm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "JugglingDB": [
   {
    "source": "model memory",
@@ -241,6 +407,14 @@
    "text": "Kodo",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Korma": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Ktorm": [
@@ -259,6 +433,28 @@
    "when": "2026-12-07"
   }
  ],
+ "MagicalRecord": [
+  {
+   "source": "github:vsouza/awesome-ios README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Magical Record",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Mito": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called cl-mito",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "MongoMapper": [
   {
    "source": "model memory",
@@ -275,12 +471,42 @@
    "when": "2026-12-21"
   }
  ],
+ "Norm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Nim Norm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ODB": [
+  {
+   "source": "github:fffaraz/awesome-cpp README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CodeSynthesis ODB, ODB C++",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "OpenRecord": [
   {
    "source": "https://awesome.ecosyste.ms/lists/correia-jpv%2Ffucking-awesome-nodejs?topic=orm",
    "text": "OpenRecord",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Orange ORM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called OrangeORM, rdb",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Orator": [
@@ -291,12 +517,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Paris": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Paris ORM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "PetaPoco": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Piccolo": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Piccolo ORM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Pop": [
@@ -321,6 +563,14 @@
    "text": "Qcodo",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "QxOrm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Qx ORM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "ROM-rb": [
@@ -363,6 +613,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Rose::DB::Object": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called RDBO, Rose DB Object",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SQLBoiler": [
   {
    "source": "https://www.Github.com/d-tsuji/awesome-go-orms",
@@ -385,6 +643,12 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Slick": [
@@ -403,12 +667,48 @@
    "when": "2026-12-21"
   }
  ],
+ "Spot": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Spot ORM, Spot2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Spot2": [
+  {
+   "source": "github:ziadoz/awesome-php README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Spot, Spot ORM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Sql2o": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "SqlSugar": [
+  {
+   "source": "github:quozd/awesome-dotnet README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SqlSugar ORM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Squeryl": [
@@ -419,12 +719,28 @@
    "when": "2026-12-21"
   }
  ],
+ "SubSonic": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SubSonic ORM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Sugar ORM": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Sutando": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Sutando ORM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "SwiftData": [
@@ -435,12 +751,36 @@
    "when": "2026-12-21"
   }
  ],
+ "TMS Aurelius": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Aurelius",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Telerik Data Access": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called OpenAccess ORM, Telerik OpenAccess",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "TopLink for Smalltalk": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_object%E2%80%93relational_mapping_software",
    "text": "TOPLink/Smalltalk",
    "via": "authority-finds.py (orm.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Toucan": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Typegoose": [
@@ -465,6 +805,14 @@
    "text": "WebObjects",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "XPO": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called DevExpress XPO, eXpress Persistent Objects",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "beego": [
@@ -515,6 +863,14 @@
    "when": "2026-12-21"
   }
  ],
+ "mORMot": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Synopse mORMot",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "qbs": [
   {
    "source": "https://www.Github.com/d-tsuji/awesome-go-orms",
@@ -545,6 +901,20 @@
    "text": "relate",
    "via": "authority-finds.py (orm.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "sqlite_orm": [
+  {
+   "source": "github:fffaraz/awesome-cpp README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called sqlite orm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "upper/db": [

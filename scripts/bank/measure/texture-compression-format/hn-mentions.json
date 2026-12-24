@@ -1,13 +1,21 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "ASTC": [
    "astc",
    17
   ],
+  "Arm Frame Buffer Compression (AFBC)": [
+   "afbc",
+   2
+  ],
   "BC6H": [
    "bc6h",
+   1
+  ],
+  "BCPack": [
+   "bcpack",
    1
   ],
   "Basis Universal": [
@@ -53,6 +61,10 @@
   "UASTC": [
    "uastc",
    2
+  ],
+  "XUASTC": [
+   "xuastc",
+   1
   ]
  },
  "since": "2024-12-01"

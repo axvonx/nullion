@@ -16,12 +16,28 @@
    "when": "2026-12-07"
   }
  ],
+ "ASComplete": [
+  {
+   "source": "https://wiki.openstreetmap.org/wiki/Editors",
+   "text": "ASComplete",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "ATAK": [
   {
    "source": "https://en.wikipedia.org/wiki/Android_Team_Awareness_Kit",
    "text": "Geospatial app",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "AccessMap": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "AccessMap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "AfriGIS Maps": [
@@ -38,6 +54,22 @@
    "text": "Altair Guide",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Analytic OSM Tracker": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "Analytic OSM Tracker",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "AnyFinder": [
+  {
+   "source": "https://wiki.openstreetmap.org/wiki/Comparison_of_editors",
+   "text": "AnyFinder",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "ArcGIS Editor for OpenStreetMap": [
@@ -72,12 +104,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Arnis": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "Arnis",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Aspen Movie Map": [
   {
    "source": "https://en.wikipedia.org/wiki/Aspen_Movie_Map",
    "text": "Virtual tour software",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Atlas GIS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Atlas*GIS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "AutoNavi": [
@@ -96,12 +144,28 @@
    "when": "2026-12-06"
   }
  ],
+ "BBBike": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "bbbike",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "BGS Groundhog Desktop": [
   {
    "source": "https://en.wikipedia.org/wiki/BGS_Groundhog_Desktop",
    "text": "Free geomodelling software",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Baato Before-After Maps": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "Baato Before-After Maps",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Baato Maps": [
@@ -128,6 +192,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Bellingcat OpenStreetMap search": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "Bellingcat OpenStreetMap search",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bentley Map": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_geographic_information_systems_software",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Bing Geocode Dataflow API": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_geographic_information_systems_software",
@@ -142,6 +228,22 @@
    "text": "Boeing's Spatial Query Server",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Bunting Labs OSM Extract API": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "Bunting Labs' OSM Extract API",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CAST": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "CAST",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Cadcorp SIS": [
@@ -165,6 +267,14 @@
    "when": "2026-12-06"
   }
  ],
+ "CalTopo": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Cal Topo",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Canada Geographic Information System": [
   {
    "source": "https://en.wikipedia.org/wiki/Canada_Geographic_Information_System",
@@ -181,12 +291,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Cartes.app": [
+  {
+   "source": "https://wiki.openstreetmap.org/wiki/Editors",
+   "text": "Cartes.app",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Chandigarh Landstack": [
   {
    "source": "https://en.wikipedia.org/wiki/Chandigarh_Landstack",
    "text": "GIS-based digital land records platform",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Changeset Text Search": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "Changeset Text Search",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CityStrides": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "CityStrides",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "CoPilot": [
@@ -197,12 +331,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Conform": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_geographic_information_systems_software",
+   "text": "Conform",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Conservation Geoportal": [
   {
    "source": "https://en.wikipedia.org/wiki/Conservation_Geoportal",
    "text": "Online geoportal of geographic information systems",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Copernicus Data Space Ecosystem (CDSE)": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "CDSE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cycle.Travel": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "Cycle.Travel",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "DAVE-G": [
@@ -218,6 +376,22 @@
    "under": "Wikipedia Category:GIS software (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "DCluster": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "DCluster",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DClusterm": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "DClusterm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Daum Maps": [
@@ -257,12 +431,28 @@
    "when": "2026-12-06"
   }
  ],
+ "DeLorme Topo USA": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Topo North America, Topo USA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "DeepMap": [
   {
    "source": "https://en.wikipedia.org/wiki/DeepMap",
    "text": "American self-driving vehicle mapping software company",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Defikarte.ch": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "Defikarte.ch",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Digimap": [
@@ -286,6 +476,22 @@
    "text": "Dragon/ips",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "DuckDB Spatial": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called duckdb-spatial",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DuckSpatial": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "duckspatial",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "EJScreen": [
@@ -317,6 +523,14 @@
    "under": "Wikipedia Category:GIS software (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Encarta Virtual Globe": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Encarta World Atlas, Microsoft Encarta Virtual Globe",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Eniro": [
@@ -358,6 +572,74 @@
    "when": "2026-12-07"
   }
  ],
+ "Every Door": [
+  {
+   "source": "github:osmlab/awesome-openstreetmap README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://wiki.openstreetmap.org/wiki/Comparison_of_editors",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://wiki.openstreetmap.org/wiki/Editors",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called EveryDoor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "Every Door",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://wiki.openstreetmap.org/wiki/Editors",
+   "text": "Every Door",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://wiki.openstreetmap.org/wiki/Comparison_of_editors",
+   "text": "Every Door",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ExceedanceTools": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "ExceedanceTools",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "F4map": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "F4map Demo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FATMAP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "FIRMS": [
   {
    "source": "https://en.wikipedia.org/wiki/Fire_Information_for_Resource_Management_System",
@@ -374,12 +656,82 @@
    "when": "2026-12-06"
   }
  ],
+ "FRK": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "FRK",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FacilMap": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "FacilMap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FairwayMapper": [
+  {
+   "source": "https://wiki.openstreetmap.org/wiki/Editors",
+   "text": "FairwayMapper",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Felt": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Ferret": [
   {
    "source": "https://en.wikipedia.org/wiki/Ferret_Data_Visualization_and_Analysis",
    "text": "Earth science visualisation software",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Field Papers": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "Field Papers",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FireYak-Hydrants": [
+  {
+   "source": "https://wiki.openstreetmap.org/wiki/Editors",
+   "text": "FireYak-Hydrants",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ForeFlight": [
+  {
+   "source": "wiki:ForeFlight",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ForeFlight Mobile",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "GEOmap": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "GEOmap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "GIS Arta": [
@@ -390,12 +742,28 @@
    "when": "2026-12-07"
   }
  ],
+ "GNOME Maps": [
+  {
+   "source": "https://wiki.openstreetmap.org/wiki/Editors",
+   "text": "GNOME Maps",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "GPlates": [
   {
    "source": "https://en.wikipedia.org/wiki/GPlates",
    "text": "Open-source application software for interactive plate-tectonic reconstructions",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "GWmodel": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "GWmodel",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Gaia GPS": [
@@ -522,12 +890,34 @@
    "when": "2026-12-06"
   }
  ],
+ "Global Forest Watch": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "Global Forest Watch",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "GlobeXplorer": [
   {
    "source": "https://en.wikipedia.org/wiki/GlobeXplorer",
    "text": "GlobeXplorer",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Go Map!!": [
+  {
+   "source": "https://wiki.openstreetmap.org/wiki/Editors",
+   "text": "Go Map!!",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://wiki.openstreetmap.org/wiki/Comparison_of_editors",
+   "text": "Go Map!!",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Google Earth": [
@@ -569,6 +959,20 @@
    "when": "2026-12-06"
   }
  ],
+ "HAFAS": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Journey_planner",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "HERE Maps JavaScript API": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_geographic_information_systems_software",
@@ -583,6 +987,20 @@
    "text": "Hong Kong live web mapping service",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Healthsites.io": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "Healthsites.io",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://wiki.openstreetmap.org/wiki/Editors",
+   "text": "Healthsites.io",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Here WeGo": [
@@ -619,6 +1037,14 @@
    "text": "\"INSPIRE Geoportal\"",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Imposm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called imposm3",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Intergraph MGE": [
@@ -685,12 +1111,90 @@
    "when": "2026-12-06"
   }
  ],
+ "MapAtlas": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "MapAtlas",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MapComplete": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "Map Complete",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "MapFan": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_online_map_services",
    "text": "\"MapFan\"",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "MapLibre GL": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "MapLibre GL JS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "MapLibre GL JS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MapPoster Online": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "MapPoster Online",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MapRoulette": [
+  {
+   "source": "github:osmlab/awesome-openstreetmap README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://wiki.openstreetmap.org/wiki/Editors",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Map Roulette",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "MapRoulette",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://wiki.openstreetmap.org/wiki/Editors",
+   "text": "MapRoulette",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Mapache": [
+  {
+   "source": "https://wiki.openstreetmap.org/wiki/Editors",
+   "text": "Mapache",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Mapcreator": [
@@ -709,12 +1213,34 @@
    "when": "2026-12-06"
   }
  ],
+ "Mapnik": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "python-mapnik",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "node-mapnik",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Mappls": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_online_map_services",
    "text": "\"Mappls\"",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Maprizon Mobile": [
+  {
+   "source": "https://wiki.openstreetmap.org/wiki/Editors",
+   "text": "Maprizon Mobile",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Mapsforge": [
@@ -731,6 +1257,50 @@
    "text": "Online marine traffic tracking service",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Merkaartor": [
+  {
+   "source": "github:osmlab/awesome-openstreetmap README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://wiki.openstreetmap.org/wiki/Comparison_of_editors",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://wiki.openstreetmap.org/wiki/Editors",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "Merkaartor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://wiki.openstreetmap.org/wiki/Editors",
+   "text": "Merkaartor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://wiki.openstreetmap.org/wiki/Comparison_of_editors",
+   "text": "Merkaartor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "MetaCarta": [
@@ -757,12 +1327,36 @@
    "when": "2026-12-07"
   }
  ],
+ "MyOSMatic": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "MyOSMatic",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "NAVITIME": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called NAVITIME, Navitime",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "NDrive": [
   {
    "source": "https://en.wikipedia.org/wiki/NDrive",
    "text": "Portuguese company",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "NLMaps": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "NLMaps",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "NOSTRA Map": [
@@ -805,6 +1399,30 @@
    "when": "2026-12-07"
   }
  ],
+ "Navionics": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Navionics Boating",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Navitel": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Navitel Navigator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Navitia": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Navizon": [
   {
    "source": "batch-01.txt line 913",
@@ -830,12 +1448,54 @@
    "when": "2026-12-06"
   }
  ],
+ "Nominatim QA": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "Nominatim QA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "NotesReview": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "NotesReview",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Nukemap": [
   {
    "source": "https://en.wikipedia.org/wiki/Nukemap",
    "text": "Declassified nuclear weapons effects data map software",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "ODYSSEY": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Geographic_information_system",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Harvard_Laboratory_for_Computer_Graphics_and_Spatial_Analysis",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_geographic_information_systems_software",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Harvard ODYSSEY, Odyssey GIS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "OS Maps": [
@@ -846,6 +1506,132 @@
    "when": "2026-12-06"
   }
  ],
+ "OSM Go!": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "OSM Go!",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "OSM History Viewer": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "OSM History Viewer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "OSM In Realtime": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "OSM In Realtime",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "OSM Inspector": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "OSM Inspector",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "OSM Landuse": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "OSM Landuse",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "OSM Monitor": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "OSM Monitor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "OSM Statistics": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "OSM Statistics",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "OSM ↔ Wikidata": [
+  {
+   "source": "https://wiki.openstreetmap.org/wiki/Editors",
+   "text": "OSM ↔ Wikidata",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "OSM2Go": [
+  {
+   "source": "https://wiki.openstreetmap.org/wiki/Editors",
+   "text": "OSM2Go",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "OSM2World": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "OSM2World",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "OSMCha": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "osmcha",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "OSMCha API": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "OSMCha API",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "OSMNames": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "OSMNames",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "OSMTracker": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "OSMTracker",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "OSMyBiz": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "OSMyBiz",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://wiki.openstreetmap.org/wiki/Editors",
+   "text": "OSMyBiz",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Ocean Data View": [
   {
    "source": "https://en.wikipedia.org/wiki/Ocean_Data_View",
@@ -854,12 +1640,36 @@
    "when": "2026-12-07"
   }
  ],
+ "Odyssey GIS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Harvard Odyssey, ODYSSEY",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "OnOSM": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "OnOSM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "One Navi": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_online_map_services",
    "text": "One Navi by KT corporation",
    "via": "authority-finds.py (map-software.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "OneBusAway": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "OneGeology": [
@@ -878,6 +1688,14 @@
    "when": "2026-12-06"
   }
  ],
+ "OpenBeerMap": [
+  {
+   "source": "https://wiki.openstreetmap.org/wiki/Editors",
+   "text": "OpenBeerMap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "OpenCPN": [
   {
    "source": "https://en.wikipedia.org/wiki/OpenCPN",
@@ -894,6 +1712,52 @@
    "when": "2026-12-07"
   }
  ],
+ "OpenDogMap": [
+  {
+   "source": "https://wiki.openstreetmap.org/wiki/Editors",
+   "text": "OpenDogMap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "OpenLevelUp!": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "OpenLevelUp!",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "OpenStop": [
+  {
+   "source": "https://wiki.openstreetmap.org/wiki/Editors",
+   "text": "OpenStop",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "OpenStreetMap Tags Editor": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "OpenStreetMap Tags Editor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://wiki.openstreetmap.org/wiki/Editors",
+   "text": "OpenStreetMap Tags Editor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "OpenSwitchMaps": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "OpenSwitchMaps",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "OpenTripPlanner": [
   {
    "source": "model memory",
@@ -902,12 +1766,96 @@
    "when": "2026-12-06"
   }
  ],
+ "OruxMaps": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Orux Maps",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Osm Change Tiles": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "Osm Change Tiles",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Osm Change Viz": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "Osm Change Viz",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "OsmAPP": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "OsmAPP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://wiki.openstreetmap.org/wiki/Editors",
+   "text": "OsmAPP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "OsmInEdit": [
+  {
+   "source": "https://wiki.openstreetmap.org/wiki/Editors",
+   "text": "OsmInEdit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Osmose": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "Osmose",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Outdooractive": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Comparison_of_satellite_navigation_software",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Overpass API": [
   {
    "source": "https://wiki.openstreetmap.org/wiki/GIS",
    "text": "Overpass",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "PAMAP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PAMAP GIS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PBSmapping": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "PBSmapping",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "PC Globe": [
@@ -944,12 +1892,78 @@
    "when": "2026-12-06"
   }
  ],
+ "Pic4Review": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "Pic4Review",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://wiki.openstreetmap.org/wiki/Editors",
+   "text": "Pic4Review",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pix4Dmapper": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Comparison_of_photogrammetry_software",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Pix4D",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Platial": [
   {
    "source": "https://en.wikipedia.org/wiki/Platial",
    "text": "Former website providing map services",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Postpass": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "Postpass",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Potlatch": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "Potlatch 3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://wiki.openstreetmap.org/wiki/Comparison_of_editors",
+   "text": "Potlatch 3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PraxisMapper": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "PraxisMapper",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Protomaps": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "QField": [
@@ -968,12 +1982,104 @@
    "when": "2026-12-06"
   }
  ],
+ "QuackOSM": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "QuackOSM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "RPyGeo": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "RPyGeo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "RQGIS": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "RQGIS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "RSAGA": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "RSAGA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "RStoolbox": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "RStoolbox",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Ramani Huria": [
   {
    "source": "https://en.wikipedia.org/wiki/Ramani_Huria",
    "text": "Tanzanian mapping project",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Rand McNally TripMaker": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called TripMaker",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "RapiD": [
+  {
+   "source": "github:osmlab/awesome-openstreetmap README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://wiki.openstreetmap.org/wiki/Comparison_of_editors",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://wiki.openstreetmap.org/wiki/Editors",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called RapiD, Rapid editor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "Rapid",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://wiki.openstreetmap.org/wiki/Editors",
+   "text": "Rapid",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://wiki.openstreetmap.org/wiki/Comparison_of_editors",
+   "text": "Rapid",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "RegioGraph": [
@@ -988,6 +2094,14 @@
    "text": "RegioGraph",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "RgoogleMaps": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "RgoogleMaps",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Roadtrippers": [
@@ -1005,6 +2119,14 @@
    "under": "Wikipedia Category:GIS software (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Rsagacmd": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "Rsagacmd",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "SIMDIS": [
@@ -1039,12 +2161,72 @@
    "when": "2026-12-07"
   }
  ],
+ "SPANS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SPANS GIS, Spatial Analysis System",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SSN2": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "SSN2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "SYMAP": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SYMVU": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Harvard_Laboratory_for_Computer_Graphics_and_Spatial_Analysis",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_geographic_information_systems_software",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SafeStreets": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "SafeStreets",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SensorUp": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_geographic_information_systems_software",
+   "text": "SensorUp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sentinel Hub": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "https://dataspace.copernicus.eu/analyse/apis/sentinel-hub",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Seznam Mapy.com": [
@@ -1069,6 +2251,30 @@
    "text": "Sogou",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Sophox": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "Sophox",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SpatialPosition": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "SpatialPosition",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SpatialTools": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "SpatialTools",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Spyglass": [
@@ -1103,12 +2309,40 @@
    "when": "2026-12-07"
   }
  ],
+ "StreetComplete EE": [
+  {
+   "source": "https://wiki.openstreetmap.org/wiki/Comparison_of_editors",
+   "text": "StreetComplete EE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "SCEE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://wiki.openstreetmap.org/wiki/Editors",
+   "text": "SCEE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Streetdirectory.com": [
   {
    "source": "https://en.wikipedia.org/wiki/Streetdirectory.com",
    "text": "Online web mapping service",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Streets GL": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "Streets GL",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Survey123": [
@@ -1135,12 +2369,54 @@
    "when": "2026-12-07"
   }
  ],
+ "Taginfo": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "taginfo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Tamil Nadu Landstack": [
   {
    "source": "https://en.wikipedia.org/wiki/Tamil_Nadu_Landstack",
    "text": "GIS-based digital land records platform",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Tasking Manager": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "Tasking Managers",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:osmlab/awesome-openstreetmap README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called OSM Tasking Manager, Tasking Manager",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "HOT Tasking Manager",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TeachOSM Tasking Manager": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "TeachOSM Tasking Manager",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "TeleNav": [
@@ -1232,6 +2508,20 @@
    "when": "2026-12-06"
   }
  ],
+ "TransCAD": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_geographic_information_systems_software",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Trucker Path": [
   {
    "source": "batch-01.txt line 179",
@@ -1258,12 +2548,88 @@
    "when": "2026-12-06"
   }
  ],
+ "VSI": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "VSI",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Vespucci": [
+  {
+   "source": "github:osmlab/awesome-openstreetmap README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://wiki.openstreetmap.org/wiki/Comparison_of_editors",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://wiki.openstreetmap.org/wiki/Editors",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Vespucci OSM editor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "Vespucci",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://wiki.openstreetmap.org/wiki/Editors",
+   "text": "Vespucci",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://wiki.openstreetmap.org/wiki/Comparison_of_editors",
+   "text": "Vespucci",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ViewRanger": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Visit Sights": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "Visit Sights",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "WeoGeo": [
   {
    "source": "https://en.wikipedia.org/wiki/WeoGeo",
    "text": "WeoGeo",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Wherobots": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Whitebox GAT": [
@@ -1306,6 +2672,78 @@
    "when": "2026-12-07"
   }
  ],
+ "YoHours": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "YoHours",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "achavi": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "achavi",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ads": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "ads",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "changeset-map": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "changeset-map",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "constrainedKriging": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "constrainedKriging",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "dggridR": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "dggridR",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "dismo": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "dismo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "elevatr": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "elevatr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "exactextractr": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "exactextractr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "featureserver": [
   {
    "source": "batch-03.txt line 155",
@@ -1313,6 +2751,54 @@
    "under": "src/awesome-geojson/README.md (registry lines)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "gdalUtilities": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "gdalUtilities",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "gdalUtils": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "gdalUtils",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "gdalcubes": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "gdalcubes",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "gdalraster": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "gdalraster",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "gdistance": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "gdistance",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "gdverse": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "gdverse",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "geo.be": [
@@ -1323,12 +2809,558 @@
    "when": "2026-12-07"
   }
  ],
+ "geoR": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "geoR",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "geobr": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "geobr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "geogrid": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "geogrid",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "geometa": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "geometa",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "geonapi": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "geonapi",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "georob": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "georob",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "geosapi": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "geosapi",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "geosphere": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "geosphere",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "geospt": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "geospt",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "geostan": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "geostan",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "geouy": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "geouy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ggmap": [
+  {
+   "source": "github:cran-task-views/Spatial Spatial.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://cran.r-project.org/web/views/Spatial.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "ggmap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ggspatial": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "ggspatial",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "giscoR": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "giscoR",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "gstat": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "gstat",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "gvSIG": [
   {
    "source": "https://wiki.openstreetmap.org/wiki/GIS",
    "text": "gvSIG Desktop",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "gwrr": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "gwrr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "hdyc": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "hdyc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "hspm": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "hspm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "iD": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "iD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://wiki.openstreetmap.org/wiki/Editors",
+   "text": "iD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://wiki.openstreetmap.org/wiki/Comparison_of_editors",
+   "text": "iD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "intamap": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "intamap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ipdw": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "ipdw",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "landscapemetrics": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "landscapemetrics",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "lctools": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "lctools",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "lidR": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "lidR",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "link2GI": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "link2GI",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "luna": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "luna",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "lwgeom": [
+  {
+   "source": "github:cran-task-views/Spatial Spatial.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://cran.r-project.org/web/views/Spatial.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "lwgeom",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mapSpain": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "mapSpain",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mapdeck": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "mapdeck",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mapedit": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "mapedit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mapgl": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "mapgl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mapme.biodiversity": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "mapme.biodiversity",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mapmisc": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "mapmisc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mapproj": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "mapproj",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mapsf": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "mapsf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mapview": [
+  {
+   "source": "github:cran-task-views/Spatial Spatial.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://cran.r-project.org/web/views/Spatial.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "mapview",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "marmap": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "marmap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mbg": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "mbg",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "micromap": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "micromap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "modisfast": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "modisfast",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ncf": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "ncf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ngspatial": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "ngspatial",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "node-osmium": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "node-osmium",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ohsome Dashboard": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "ohsome Dashboard",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "onX Hunt": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called onX, onX Backcountry, onX Maps",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "openEO": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "https://openeo.org/",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "openclimbing.org": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "openclimbing.org",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "openstreetmap-tag-map": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "openstreetmap-tag-map",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "osm-livechanges": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "osm-livechanges",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "osm-pbf-parser-node": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "osm-pbf-parser-node",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "osmapi": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "osmapi",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "osmapiR": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "osmapiR",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "osmdata": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "osmdata",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "osmextract": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "osmextract",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "overpass-wrapper": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "overpass-wrapper",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "overpassforge": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "overpassforge",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "overpy": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "overpy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ows4R": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "ows4R",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "parzer": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "parzer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "prettymapp": [
+  {
+   "source": "https://github.com/osmlab/awesome-openstreetmap/README.md",
+   "text": "prettymapp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "pycsw": [
@@ -1339,12 +3371,228 @@
    "when": "2026-12-07"
   }
  ],
+ "qgisprocess": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "qgisprocess",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "r-bridge": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "r-bridge",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ramps": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "ramps",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rasterVis": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "rasterVis",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "recmap": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "recmap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rgdal": [
+  {
+   "source": "github:cran-task-views/Spatial Spatial.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://cran.r-project.org/web/views/Spatial.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "rgee": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "rgee",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rgeoda": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "rgeoda",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rgeos": [
+  {
+   "source": "github:cran-task-views/Spatial Spatial.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://cran.r-project.org/web/views/Spatial.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "rgrass": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "rgrass",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rgugik": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "rgugik",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rmapshaper": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "rmapshaper",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rnaturalearth": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "rnaturalearth",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rpostgis": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "rpostgis",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rstac": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "rstac",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rtop": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "rtop",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sardu": [
+  {
+   "source": "https://wiki.openstreetmap.org/wiki/Editors",
+   "text": "sardu",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://wiki.openstreetmap.org/wiki/Comparison_of_editors",
+   "text": "sardu",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "search.ch/map": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_online_map_services",
    "text": "search.ch/map by search.ch",
    "via": "authority-finds.py (map-software.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "sf": [
+  {
+   "source": "github:cran-task-views/Spatial Spatial.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://cran.r-project.org/web/views/Spatial.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called r-sf, simple features for R",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "sf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sfhotspot": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "sfhotspot",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sfnetworks": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "sfnetworks",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sgeostat": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "sgeostat",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "sits": [
@@ -1363,6 +3611,22 @@
    "when": "2026-12-06"
   }
  ],
+ "smacpod": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "smacpod",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "smerc": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "smerc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "sp": [
   {
    "source": "batch-03.txt line 15",
@@ -1372,6 +3636,64 @@
    "when": "2026-12-06"
   }
  ],
+ "spacetime": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "spacetime",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "spaths": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "spaths",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "spconform": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "spconform",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "spdep": [
+  {
+   "source": "github:cran-task-views/Spatial Spatial.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://cran.r-project.org/web/views/Spatial.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "spdep",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "spind": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "spind",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "stars": [
   {
    "source": "batch-03.txt line 55",
@@ -1379,6 +3701,78 @@
    "under": "src/awesome-geospatial/README.md (registry lines)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "statebins": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "statebins",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "terrainr": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "terrainr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tidyterra": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "tidyterra",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tigris": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "tigris",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "trip": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "trip",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "vapour": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "vapour",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "vardiag": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "vardiag",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "wk": [
+  {
+   "source": "https://cran.r-project.org/web/views/Spatial.html",
+   "text": "wk",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Öffi": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Oeffi",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

@@ -1,0 +1,529 @@
+{
+ "cid": "arm-core",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Apple custom cores, A-series era through M-series",
+   "why": "The listed sources are Arm reference firmware, CMSIS, u-boot and Linux 32-bit mm files, so Apple's in-house cores appear only as the Firestorm head and not as the full lineage.",
+   "answers": [
+    {
+     "name": "Swift",
+     "aliases": [
+      "Apple Swift"
+     ]
+    },
+    {
+     "name": "Cyclone",
+     "aliases": [
+      "Apple Cyclone"
+     ]
+    },
+    {
+     "name": "Typhoon",
+     "aliases": [
+      "Apple Typhoon"
+     ]
+    },
+    {
+     "name": "Twister",
+     "aliases": [
+      "Apple Twister"
+     ]
+    },
+    {
+     "name": "Hurricane",
+     "aliases": [
+      "Apple Hurricane"
+     ]
+    },
+    {
+     "name": "Monsoon",
+     "aliases": [
+      "Apple Monsoon"
+     ]
+    },
+    {
+     "name": "Vortex",
+     "aliases": [
+      "Apple Vortex"
+     ]
+    },
+    {
+     "name": "Lightning",
+     "aliases": [
+      "Apple Lightning"
+     ]
+    },
+    {
+     "name": "Avalanche",
+     "aliases": [
+      "Apple Avalanche"
+     ]
+    },
+    {
+     "name": "Everest",
+     "aliases": [
+      "Apple Everest"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/xnu",
+     "path": "osfmk/mach/machine.h",
+     "why": "CPUFAMILY_ARM_* constants name each Apple core"
+    },
+    {
+     "kind": "local",
+     "ref": "src/llvm",
+     "path": "llvm/lib/Target/AArch64/AArch64Processors.td",
+     "why": "Apple core tuning models"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Apple_processors",
+     "path": "",
+     "why": "core names per Apple SoC"
+    }
+   ]
+  },
+  {
+   "kind": "Mobile licensee custom cores (Qualcomm, Samsung, Nvidia)",
+   "why": "The Arm-supplied listings and 32-bit Linux mm files skip most vendor-designed microarchitectures, and the Kryo and Carmel heads cover only one name per vendor.",
+   "answers": [
+    {
+     "name": "Scorpion",
+     "aliases": [
+      "Qualcomm Scorpion"
+     ]
+    },
+    {
+     "name": "Krait",
+     "aliases": [
+      "Qualcomm Krait"
+     ]
+    },
+    {
+     "name": "Falkor",
+     "aliases": [
+      "Qualcomm Falkor"
+     ]
+    },
+    {
+     "name": "Saphira",
+     "aliases": [
+      "Qualcomm Saphira"
+     ]
+    },
+    {
+     "name": "Oryon",
+     "aliases": [
+      "Qualcomm Oryon"
+     ]
+    },
+    {
+     "name": "Mongoose",
+     "aliases": [
+      "Exynos M1",
+      "Samsung M1"
+     ]
+    },
+    {
+     "name": "Exynos M3",
+     "aliases": [
+      "Meerkat",
+      "Samsung M3"
+     ]
+    },
+    {
+     "name": "Denver",
+     "aliases": [
+      "Nvidia Denver",
+      "Project Denver"
+     ]
+    },
+    {
+     "name": "Denver 2",
+     "aliases": [
+      "Nvidia Denver 2"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/linux",
+     "path": "arch/arm64/include/asm/cputype.h",
+     "why": "MIDR part numbers for vendor cores"
+    },
+    {
+     "kind": "local",
+     "ref": "src/llvm",
+     "path": "llvm/lib/Target/AArch64/AArch64Processors.td",
+     "why": "processor models incl. exynos, falkor, saphira, oryon"
+    },
+    {
+     "kind": "local",
+     "ref": "src/llvm",
+     "path": "llvm/include/llvm/TargetParser/ARMTargetParser.def",
+     "why": "32-bit models incl. krait, swift"
+    }
+   ]
+  },
+  {
+   "kind": "Cortex-R real-time cores",
+   "why": "TF-A covers only AArch64 A-profile, CMSIS Core/Include covers M-profile, and Linux and u-boot do not run on R-profile, so no source enumerates Cortex-R.",
+   "answers": [
+    {
+     "name": "Cortex-R4",
+     "aliases": [
+      "R4",
+      "ARM Cortex-R4"
+     ]
+    },
+    {
+     "name": "Cortex-R4F",
+     "aliases": [
+      "R4F"
+     ]
+    },
+    {
+     "name": "Cortex-R5",
+     "aliases": [
+      "R5",
+      "Cortex-R5F"
+     ]
+    },
+    {
+     "name": "Cortex-R7",
+     "aliases": [
+      "R7"
+     ]
+    },
+    {
+     "name": "Cortex-R8",
+     "aliases": [
+      "R8"
+     ]
+    },
+    {
+     "name": "Cortex-R52",
+     "aliases": [
+      "R52"
+     ]
+    },
+    {
+     "name": "Cortex-R52+",
+     "aliases": [
+      "R52+",
+      "Cortex-R52 plus"
+     ]
+    },
+    {
+     "name": "Cortex-R82",
+     "aliases": [
+      "R82"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/llvm",
+     "path": "llvm/include/llvm/TargetParser/ARMTargetParser.def",
+     "why": "ARM_CPU_NAME entries for cortex-r*"
+    },
+    {
+     "kind": "github",
+     "ref": "FreeRTOS/FreeRTOS-Kernel",
+     "path": "portable/GCC",
+     "why": "ARM_CR5, ARM_CR82 port dirs"
+    }
+   ]
+  },
+  {
+   "kind": "Server and HPC licensee cores",
+   "why": "Vendor server microarchitectures are absent from Arm's own firmware lists and from the Linux arch/arm (32-bit) mm directory.",
+   "answers": [
+    {
+     "name": "ThunderX",
+     "aliases": [
+      "Cavium ThunderX"
+     ]
+    },
+    {
+     "name": "ThunderX2",
+     "aliases": [
+      "Cavium ThunderX2",
+      "Marvell ThunderX2"
+     ]
+    },
+    {
+     "name": "Vulcan",
+     "aliases": [
+      "Broadcom Vulcan"
+     ]
+    },
+    {
+     "name": "A64FX",
+     "aliases": [
+      "Fujitsu A64FX"
+     ]
+    },
+    {
+     "name": "TaiShan V110",
+     "aliases": [
+      "TSV110",
+      "HiSilicon TaiShan"
+     ]
+    },
+    {
+     "name": "AmpereOne",
+     "aliases": [
+      "Ampere1",
+      "ampere1"
+     ]
+    },
+    {
+     "name": "X-Gene",
+     "aliases": [
+      "AppliedMicro X-Gene",
+      "Storm"
+     ]
+    },
+    {
+     "name": "FTC662",
+     "aliases": [
+      "Phytium FTC662"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/linux",
+     "path": "arch/arm64/include/asm/cputype.h",
+     "why": "Cavium, Broadcom, Fujitsu, HiSilicon, Ampere part numbers"
+    },
+    {
+     "kind": "local",
+     "ref": "src/llvm",
+     "path": "llvm/lib/Target/AArch64/AArch64Processors.td",
+     "why": "thunderx*, a64fx, tsv110, ampere1 models"
+    }
+   ]
+  },
+  {
+   "kind": "Pre-ARM9 and ARM9E/ARM11 variant classic cores",
+   "why": "Linux arch/arm/mm keeps only cores still supported, and u-boot lists a few dirs, so dropped early cores and synthesizable variants are missed.",
+   "answers": [
+    {
+     "name": "ARM60",
+     "aliases": []
+    },
+    {
+     "name": "ARM610",
+     "aliases": []
+    },
+    {
+     "name": "ARM250",
+     "aliases": []
+    },
+    {
+     "name": "ARM710",
+     "aliases": [
+      "ARM710a",
+      "ARM710T"
+     ]
+    },
+    {
+     "name": "ARM810",
+     "aliases": [
+      "ARM8"
+     ]
+    },
+    {
+     "name": "ARM7TDMI-S",
+     "aliases": []
+    },
+    {
+     "name": "ARM7EJ-S",
+     "aliases": []
+    },
+    {
+     "name": "ARM966E-S",
+     "aliases": []
+    },
+    {
+     "name": "ARM968E-S",
+     "aliases": []
+    },
+    {
+     "name": "ARM1156T2F-S",
+     "aliases": [
+      "ARM1156T2-S",
+      "ARM1156"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/llvm",
+     "path": "llvm/include/llvm/TargetParser/ARMTargetParser.def",
+     "why": "arm7tdmi-s, arm810, arm966e-s, arm1156t2f-s entries"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/devices/cpu/arm7/arm7.h",
+     "why": "emulated ARM7/ARM710/ARM9 variants"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/devices/cpu/arm/arm.h",
+     "why": "ARM2/ARM250-era cores"
+    }
+   ]
+  },
+  {
+   "kind": "Recent Arm cores (2024-2026, incl. C1 rename)",
+   "why": "Snapshot harvests and the frozen CMSIS_5 repo predate the newest Cortex/Neoverse cores and the 2025 Lumex C1 naming.",
+   "answers": [
+    {
+     "name": "C1-Ultra",
+     "aliases": [
+      "Arm C1-Ultra"
+     ]
+    },
+    {
+     "name": "C1-Premium",
+     "aliases": [
+      "Arm C1-Premium"
+     ]
+    },
+    {
+     "name": "C1-Pro",
+     "aliases": [
+      "Arm C1-Pro"
+     ]
+    },
+    {
+     "name": "C1-Nano",
+     "aliases": [
+      "Arm C1-Nano"
+     ]
+    },
+    {
+     "name": "Cortex-X925",
+     "aliases": [
+      "X925"
+     ]
+    },
+    {
+     "name": "Cortex-A725",
+     "aliases": [
+      "A725"
+     ]
+    },
+    {
+     "name": "Neoverse V3",
+     "aliases": [
+      "V3"
+     ]
+    },
+    {
+     "name": "Neoverse N3",
+     "aliases": [
+      "N3"
+     ]
+    },
+    {
+     "name": "Cortex-M52",
+     "aliases": [
+      "M52"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ARM-software/CMSIS_6",
+     "path": "CMSIS/Core/Include",
+     "why": "core_cm52.h and newer M cores"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/arm64/include/asm/cputype.h",
+     "why": "ARM_CPU_PART_* for newest cores"
+    },
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "llvm/lib/Target/AArch64/AArch64Processors.td",
+     "why": "latest Arm core models"
+    }
+   ]
+  },
+  {
+   "kind": "Automotive AE (safety) core variants",
+   "why": "Split-lock AE variants rarely get separate firmware or kernel entries, so the AArch64 and Linux listings fold them into the base core.",
+   "answers": [
+    {
+     "name": "Cortex-A65AE",
+     "aliases": [
+      "A65AE"
+     ]
+    },
+    {
+     "name": "Cortex-A76AE",
+     "aliases": [
+      "A76AE"
+     ]
+    },
+    {
+     "name": "Cortex-A78AE",
+     "aliases": [
+      "A78AE"
+     ]
+    },
+    {
+     "name": "Cortex-A720AE",
+     "aliases": [
+      "A720AE"
+     ]
+    },
+    {
+     "name": "Cortex-A520AE",
+     "aliases": [
+      "A520AE"
+     ]
+    },
+    {
+     "name": "Neoverse V3AE",
+     "aliases": [
+      "V3AE"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/llvm",
+     "path": "llvm/lib/Target/AArch64/AArch64Processors.td",
+     "why": "cortex-a65ae, a76ae, a78ae models"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+     "path": "",
+     "why": "table of Arm cores incl. AE variants"
+    }
+   ]
+  }
+ ]
+}

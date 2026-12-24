@@ -258,5 +258,149 @@
  "Cartesian tree sort": {
   "score": 0.24,
   "confidence": 0.88
+ },
+ "Quadsort": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "rotatesort": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "signature sort": {
+  "score": 0.34,
+  "confidence": 0.85
+ },
+ "Ska sort": {
+  "score": 0.86,
+  "confidence": 0.56
+ },
+ "spinsort": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "sqrtsort": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "Super Scalar String Sample Sort": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "VergeSort": {
+  "score": 0.17,
+  "confidence": 0.96
+ },
+ "vqsort": {
+  "score": 1.63,
+  "confidence": 0.38
+ },
+ "α-merge sort": {
+  "score": 0.32,
+  "confidence": 0.8
+ },
+ "α-stack sort": {
+  "score": 0.22,
+  "confidence": 0.92
+ },
+ "AlphaSort": {
+  "score": 0.45,
+  "confidence": 0.77
+ },
+ "address calculation sort": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "AKS sorting network": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "Driftsort": {
+  "score": 0.22,
+  "confidence": 0.91
+ },
+ "AA-sort": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "LearnedSort": {
+  "score": 0.24,
+  "confidence": 0.91
+ },
+ "ShiversSort": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Glidesort": {
+  "score": 0.69,
+  "confidence": 0.68
+ },
+ "Radix exchange sort": {
+  "score": 0.68,
+  "confidence": 0.75
+ },
+ "Zig-zag sort": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "J sort": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "Columnsort": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "Grailsort": {
+  "score": 0.26,
+  "confidence": 0.84
+ },
+ "Ipnsort": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "IPS4o": {
+  "score": 0.09,
+  "confidence": 0.97
+ },
+ "Shearsort": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "blitsort": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "block_indirect_sort": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "bucket oblivious sort": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "drop-merge sort": {
+  "score": 0.53,
+  "confidence": 0.77
+ },
+ "flat_stable_sort": {
+  "score": 0.81,
+  "confidence": 0.6
+ },
+ "Holy grailsort": {
+  "score": 0.52,
+  "confidence": 0.72
+ },
+ "melsort": {
+  "score": 1.4,
+  "confidence": 0.31
+ },
+ "Parallel sorting by regular sampling": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "Peeksort": {
+  "score": 0.21,
+  "confidence": 0.92
  }
 }

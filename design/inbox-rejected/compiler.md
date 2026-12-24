@@ -58,3 +58,35 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - Ceylon compiler (suggested: race) — Descriptive phrase; the program is ceylonc / ceylon compile
 - Hermes compiler (suggested: race) — Descriptive phrase; Hermes is a JS engine, its compiler is hermesc
+
+## 2026-12-23
+
+- SPIRV-Cross (suggested: heisenbug) — Converts SPIR-V binaries back to shader source, which is decompiler-like.
+- DCLua (suggested: heisenbug) — DCLua is a Lua VM written in Go, an interpreter rather than a compiler.
+- Duktape (suggested: race) — Embeddable JavaScript interpreter engine.
+- LabVIEW (suggested: race) — A graphical development environment, not a named compiler.
+- OPA-Wasm (suggested: race) — A Wasm build feature and SDK of OPA, not a named compiler.
+- PIB (suggested: heisenbug) — PIB is the PHP interpreter compiled to Wasm, an interpreter.
+- Rise JVM (suggested: heisenbug) — A JVM runtime implementation, not a compiler.
+- RustWasmLoader (suggested: heisenbug) — A webpack loader for Rust and Wasm, not a compiler.
+- Ruvy (suggested: heisenbug) — Bundles a preinitialised Ruby interpreter with source code; it does not translate.
+- TPython (suggested: heisenbug) — A tinypy-derived Python interpreter.
+- Vireo (suggested: heisenbug) — Vireo is NI's runtime for LabVIEW VIs, not a compiler.
+- Wacl (suggested: heisenbug) — Tcl interpreter in wasm.
+- Wargo (suggested: heisenbug) — A cargo wrapper build tool for WASI, not a compiler.
+- WasmLua (suggested: race) — Lua VM running in wasm; interpreter.
+- Woz (suggested: heisenbug) — Woz generates progressive web apps from Rust; it is not a compiler.
+- Wruby (suggested: race) — Ruby runtime on wasm; interpreter.
+- adagl (suggested: heisenbug) — adagl is an Ada WebGL/OpenGL binding library, not a compiler.
+- basic-cli (suggested: heisenbug) — Roc platform example, not a compiler.
+- basic_rs (suggested: heisenbug) — BASIC interpreter in Rust.
+- basicwasm (suggested: heisenbug) — basicwasm is a BASIC interpreter running in wasm, not a compiler.
+- Berry (suggested: heisenbug) — Scripting language interpreter.
+- berry_web (suggested: heisenbug) — Web build of Berry interpreter.
+- erdian718/lua (suggested: heisenbug) — Lua interpreter in Go.
+- gobasic (suggested: heisenbug) — BASIC interpreter in Go.
+- goja (suggested: race) — JavaScript interpreter in Go.
+- haskell-wasm (suggested: heisenbug) — haskell-wasm is a wasm parser, validator and interpreter library, not a compiler.
+- julia-wasm (suggested: heisenbug) — Experimental port of the Julia runtime to wasm, not a named compiler.
+- loxcraft (suggested: heisenbug) — Lox interpreter.
+- wasm-cross (suggested: heisenbug) — Nix setup for cross-compiling GHC to wasm; a toolchain wrapper, not a compiler.

@@ -1,0 +1,529 @@
+{
+ "cid": "compiler-optimization",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "machine-level backend optimizations",
+   "why": "The harvest covered only LLVM's IR-level Transforms directories, not lib/CodeGen, where post-instruction-selection machine passes live.",
+   "answers": [
+    {
+     "name": "branch folding",
+     "aliases": [
+      "cross jumping",
+      "crossjumping",
+      "tail merging"
+     ]
+    },
+    {
+     "name": "tail duplication",
+     "aliases": [
+      "tail duplicating"
+     ]
+    },
+    {
+     "name": "shrink wrapping",
+     "aliases": [
+      "shrink-wrapping"
+     ]
+    },
+    {
+     "name": "rematerialization",
+     "aliases": [
+      "rematerialisation",
+      "remat"
+     ]
+    },
+    {
+     "name": "register coalescing",
+     "aliases": [
+      "copy coalescing",
+      "coalescing"
+     ]
+    },
+    {
+     "name": "stack slot coloring",
+     "aliases": [
+      "stack coloring",
+      "stack slot sharing"
+     ]
+    },
+    {
+     "name": "machine code outlining",
+     "aliases": [
+      "machine outliner",
+      "function outlining",
+      "outlining"
+     ]
+    },
+    {
+     "name": "delay slot filling",
+     "aliases": [
+      "delay slot scheduling"
+     ]
+    },
+    {
+     "name": "machine sinking",
+     "aliases": [
+      "code sinking"
+     ]
+    },
+    {
+     "name": "early if-conversion",
+     "aliases": [
+      "if conversion"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/llvm",
+     "path": "llvm/lib/CodeGen",
+     "why": "LLVM machine passes: BranchFolding, TailDuplication, ShrinkWrap, MachineOutliner, StackSlotColoring"
+    },
+    {
+     "kind": "github",
+     "ref": "gcc-mirror/gcc",
+     "path": "gcc/passes.def",
+     "why": "GCC RTL passes incl. crossjumping, delay slots"
+    }
+   ]
+  },
+  {
+   "kind": "JIT and managed-runtime optimizations",
+   "why": "LLVM is an ahead-of-time compiler, so speculative and runtime-feedback transformations used by JVM and JavaScript JITs never appear in its pass files.",
+   "answers": [
+    {
+     "name": "inline caching",
+     "aliases": [
+      "inline cache"
+     ]
+    },
+    {
+     "name": "polymorphic inline caching",
+     "aliases": [
+      "polymorphic inline cache",
+      "PIC"
+     ]
+    },
+    {
+     "name": "on-stack replacement",
+     "aliases": [
+      "OSR"
+     ]
+    },
+    {
+     "name": "lock coarsening",
+     "aliases": [
+      "lock merging"
+     ]
+    },
+    {
+     "name": "lock elision",
+     "aliases": [
+      "lock elimination"
+     ]
+    },
+    {
+     "name": "implicit null check",
+     "aliases": [
+      "null check elimination"
+     ]
+    },
+    {
+     "name": "range check elimination",
+     "aliases": [
+      "array bounds check elimination"
+     ]
+    },
+    {
+     "name": "allocation sinking",
+     "aliases": [
+      "allocation elimination"
+     ]
+    },
+    {
+     "name": "type specialization",
+     "aliases": [
+      "type feedback specialization"
+     ]
+    },
+    {
+     "name": "load elimination",
+     "aliases": [
+      "redundant load elimination"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/openjdk",
+     "path": "src/hotspot/share/opto",
+     "why": "HotSpot C2: escape.cpp, loopTransform.cpp, locknode.cpp, range check elimination"
+    },
+    {
+     "kind": "github",
+     "ref": "v8/v8",
+     "path": "src/compiler",
+     "why": "TurboFan reducers: load-elimination, escape-analysis, inlining"
+    }
+   ]
+  },
+  {
+   "kind": "GCC-named transformations",
+   "why": "No GCC source or documentation was harvested, so GCC's own names for its passes are missing.",
+   "answers": [
+    {
+     "name": "value range propagation",
+     "aliases": [
+      "VRP"
+     ]
+    },
+    {
+     "name": "scalar replacement of aggregates",
+     "aliases": [
+      "SRA",
+      "SROA"
+     ]
+    },
+    {
+     "name": "predictive commoning",
+     "aliases": []
+    },
+    {
+     "name": "loop distribution",
+     "aliases": [
+      "loop fission"
+     ]
+    },
+    {
+     "name": "store merging",
+     "aliases": []
+    },
+    {
+     "name": "switch conversion",
+     "aliases": [
+      "switch to lookup table"
+     ]
+    },
+    {
+     "name": "swing modulo scheduling",
+     "aliases": [
+      "SMS",
+      "modulo scheduling"
+     ]
+    },
+    {
+     "name": "identical code folding",
+     "aliases": [
+      "ICF",
+      "IPA-ICF"
+     ]
+    },
+    {
+     "name": "if-combining",
+     "aliases": [
+      "ifcombine"
+     ]
+    },
+    {
+     "name": "phi optimization",
+     "aliases": [
+      "phiopt"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "gcc-mirror/gcc",
+     "path": "gcc/passes.def",
+     "why": "full GCC pass list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://gcc.gnu.org/onlinedocs/gccint/Tree-SSA-passes.html",
+     "path": "",
+     "why": "GCC internals descriptions of tree passes"
+    }
+   ]
+  },
+  {
+   "kind": "functional-language optimizations",
+   "why": "LLVM's IR has no closures, laziness or algebraic data, so transformations from GHC, MLton and OCaml are absent.",
+   "answers": [
+    {
+     "name": "deforestation",
+     "aliases": []
+    },
+    {
+     "name": "shortcut fusion",
+     "aliases": [
+      "foldr/build fusion",
+      "stream fusion"
+     ]
+    },
+    {
+     "name": "lambda lifting",
+     "aliases": []
+    },
+    {
+     "name": "let floating",
+     "aliases": [
+      "float in",
+      "float out",
+      "full laziness"
+     ]
+    },
+    {
+     "name": "worker/wrapper transformation",
+     "aliases": [
+      "worker-wrapper"
+     ]
+    },
+    {
+     "name": "case-of-case",
+     "aliases": [
+      "case of case transformation"
+     ]
+    },
+    {
+     "name": "call-pattern specialization",
+     "aliases": [
+      "SpecConstr",
+      "constructor specialization"
+     ]
+    },
+    {
+     "name": "contification",
+     "aliases": []
+    },
+    {
+     "name": "defunctionalization",
+     "aliases": []
+    },
+    {
+     "name": "eta expansion",
+     "aliases": [
+      "eta-expansion"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ghc/ghc",
+     "path": "compiler/GHC/Core/Opt",
+     "why": "GHC simplifier, FloatOut, WorkWrap, SpecConstr"
+    },
+    {
+     "kind": "github",
+     "ref": "MLton/mlton",
+     "path": "mlton/ssa",
+     "why": "MLton SSA passes incl. contify"
+    }
+   ]
+  },
+  {
+   "kind": "polyhedral and HPC loop transformations",
+   "why": "LLVM's mainline Transforms tree lacks the classic dependence-driven loop restructurings, which live in Polly, Graphite and HPC texts.",
+   "answers": [
+    {
+     "name": "loop tiling",
+     "aliases": [
+      "loop blocking",
+      "cache blocking"
+     ]
+    },
+    {
+     "name": "loop skewing",
+     "aliases": []
+    },
+    {
+     "name": "strip mining",
+     "aliases": [
+      "loop strip mining",
+      "sectioning"
+     ]
+    },
+    {
+     "name": "loop reversal",
+     "aliases": []
+    },
+    {
+     "name": "loop coalescing",
+     "aliases": [
+      "loop collapsing"
+     ]
+    },
+    {
+     "name": "wavefront parallelization",
+     "aliases": [
+      "wavefronting"
+     ]
+    },
+    {
+     "name": "index set splitting",
+     "aliases": [
+      "loop splitting"
+     ]
+    },
+    {
+     "name": "loop normalization",
+     "aliases": []
+    },
+    {
+     "name": "unroll-and-jam",
+     "aliases": [
+      "unroll and jam"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "polly/lib/Transform",
+     "why": "Polly polyhedral transformations"
+    },
+    {
+     "kind": "github",
+     "ref": "gcc-mirror/gcc",
+     "path": "gcc/graphite.cc",
+     "why": "GCC Graphite loop transforms"
+    }
+   ]
+  },
+  {
+   "kind": "link-time and post-link layout optimizations",
+   "why": "The harvested directories hold per-module IR passes, not linker or binary-optimizer transformations such as BOLT's.",
+   "answers": [
+    {
+     "name": "function reordering",
+     "aliases": [
+      "function layout",
+      "hot function ordering"
+     ]
+    },
+    {
+     "name": "basic block reordering",
+     "aliases": [
+      "block reordering",
+      "code layout"
+     ]
+    },
+    {
+     "name": "Pettis-Hansen code positioning",
+     "aliases": [
+      "Pettis and Hansen",
+      "profile-guided code positioning"
+     ]
+    },
+    {
+     "name": "dead stripping",
+     "aliases": [
+      "section garbage collection",
+      "gc-sections"
+     ]
+    },
+    {
+     "name": "linker relaxation",
+     "aliases": [
+      "relaxation"
+     ]
+    },
+    {
+     "name": "frame optimization",
+     "aliases": [
+      "frame pointer elimination",
+      "frame pointer omission"
+     ]
+    },
+    {
+     "name": "indirect call promotion",
+     "aliases": [
+      "ICP"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "bolt/lib/Passes",
+     "why": "BOLT passes: ReorderFunctions, ReorderBlocks, FrameOptimizer, IndirectCallPromotion"
+    }
+   ]
+  },
+  {
+   "kind": "language-specific optimizations (C++, Go, Rust)",
+   "why": "Some optimizations are defined by a language standard or a non-LLVM frontend (Go's SSA backend, Rust's MIR), so LLVM pass names miss them.",
+   "answers": [
+    {
+     "name": "copy elision",
+     "aliases": []
+    },
+    {
+     "name": "return value optimization",
+     "aliases": [
+      "RVO"
+     ]
+    },
+    {
+     "name": "named return value optimization",
+     "aliases": [
+      "NRVO"
+     ]
+    },
+    {
+     "name": "empty base optimization",
+     "aliases": [
+      "EBO",
+      "EBCO"
+     ]
+    },
+    {
+     "name": "bounds check elimination",
+     "aliases": [
+      "BCE",
+      "prove pass"
+     ]
+    },
+    {
+     "name": "niche optimization",
+     "aliases": [
+      "null pointer optimization",
+      "niche filling"
+     ]
+    },
+    {
+     "name": "destination propagation",
+     "aliases": []
+    },
+    {
+     "name": "escape analysis stack allocation",
+     "aliases": [
+      "stack allocation",
+      "escape analysis"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/golang",
+     "path": "src/cmd/compile/internal/ssa/compile.go",
+     "why": "Go SSA pass list incl. prove/BCE"
+    },
+    {
+     "kind": "local",
+     "ref": "src/rust",
+     "path": "compiler/rustc_mir_transform/src",
+     "why": "Rust MIR opts: dest_prop, NRVO"
+    }
+   ]
+  }
+ ]
+}

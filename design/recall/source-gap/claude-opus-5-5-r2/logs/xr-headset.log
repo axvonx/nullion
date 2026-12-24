@@ -1,0 +1,24 @@
+--- opus call, 56s, exit 0, prompt 11009 chars, stdout 6632 chars
+hy": "names third-party viewers"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Virtual_reality_headset", "path": "", "why": "mobile VR section"}]},
+{"kind": "lab prototypes shown only in press", "why": "Research rigs are documented in blog posts and SIGGRAPH papers, not in product categories or drivers.", "answers": [
+{"name": "Half Dome", "aliases": ["Oculus Half Dome"]},
+{"name": "Holocake 2", "aliases": ["Holocake"]},
+{"name": "Butterscotch", "aliases": ["Butterscotch Varifocal"]},
+{"name": "Starburst", "aliases": ["Meta Starburst"]},
+{"name": "Mirror Lake", "aliases": ["Meta Mirror Lake"]},
+{"name": "Orion", "aliases": ["Meta Orion"]}],
+"sources": [
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Reality_Labs", "path": "", "why": "lists Meta research prototypes"}]},
+{"kind": "enthusiast and boutique PC VR", "why": "Small makers launched recently and lack category pages or OpenHMD drivers.", "answers": [
+{"name": "Bigscreen Beyond", "aliases": ["Beyond"]},
+{"name": "Shiftall MeganeX", "aliases": ["MeganeX"]},
+{"name": "Somnium VR1", "aliases": ["Somnium"]},
+{"name": "StarVR", "aliases": ["StarVR One"]},
+{"name": "XTAL", "aliases": ["VRgineers XTAL"]},
+{"name": "Razer OSVR", "aliases": ["OSVR HDK"]}],
+"sources": [
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Comparison_of_virtual_reality_headsets", "path": "", "why": "table of tethered headsets"},
+{"kind": "github", "ref": "OpenHMD/OpenHMD", "path": "src", "why": "drv_htc_vive etc; check OSVR"}]}
+]}
+stderr: usage: 7434 in, 6135 out

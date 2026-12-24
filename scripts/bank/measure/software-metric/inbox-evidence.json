@@ -19,6 +19,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Access to Foreign Data (ATFD)": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2, claude-opus-5-6-r1; also called ATFD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Afferent coupling": [
   {
    "source": "model memory",
@@ -37,6 +45,62 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "All-uses coverage": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2; also called all-uses, data-flow coverage",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Attribute inheritance factor (AIF)": [
+  {
+   "source": "url:https://www.aivosto.com/project/help/pm-oo-mood.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2; also called AIF",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Boolean expression complexity": [
+  {
+   "source": "github:checkstyle/checkstyle src/site/xdoc/checks/metrics",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2; also called BooleanExpressionComplexity",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bus factor": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Bus_factor",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Bus factor",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2; also called lorry factor, truck factor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "COCOMO": [
@@ -59,12 +123,50 @@
    "when": "2026-12-21"
   }
  ],
- "COCOMO II": [
+ "CPU usage": [
   {
    "source": "model memory",
-   "under": "claude-haiku-5-5",
-   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
-   "when": "2026-12-21"
+   "under": "a simulated player's guess, called a bank gap: Same as CPU utilization: an in-scope runtime performance measure missing from the bank.",
+   "via": "gap-finds.py vet",
+   "when": "2026-12-22"
+  }
+ ],
+ "CPU utilization": [
+  {
+   "source": "model memory",
+   "under": "a simulated player's guess, called a bank gap: A standard named performance measure in scope under performance; bank lacks it.",
+   "via": "gap-finds.py vet",
+   "when": "2026-12-22"
+  }
+ ],
+ "CRAP score": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2; also called C.R.A.P., CRAP, change risk anti-patterns",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Change entropy": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2; also called entropy of changes",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Class fan-out complexity": [
+  {
+   "source": "github:checkstyle/checkstyle src/site/xdoc/checks/metrics",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2; also called ClassFanOutComplexity",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Clone coverage": [
@@ -79,6 +181,34 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Code age": [
+  {
+   "source": "github:adamtornhill/code-maat README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Code ownership": [
+  {
+   "source": "wiki:Code ownership",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2; also called entity ownership",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Cohesion": [
@@ -127,6 +257,34 @@
    "when": "2026-12-06"
   }
  ],
+ "Cost Performance Index": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Earned_value_management",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CPI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cost Variance": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Earned_value_management",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CV",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Cost per line of code": [
   {
    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
@@ -149,6 +307,44 @@
    "when": "2026-12-07"
   }
  ],
+ "Cumulative Layout Shift (CLS)": [
+  {
+   "source": "github:GoogleChrome/lighthouse core/audits/metrics",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:GoogleChrome/web-vitals README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://web.dev/articles/user-centric-performance-metrics",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://web.dev/articles/vitals",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2, claude-opus-5-6-r1; also called CLS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/GoogleChrome/web-vitals/README.md",
+   "text": "Cumulative Layout Shift (CLS)",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Cycle time": [
   {
    "source": "https://en.wikipedia.org/wiki/Software_metric",
@@ -165,6 +361,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Data Access Metric": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called DAM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Defect detection percentage": [
   {
    "source": "model memory",
@@ -173,12 +377,28 @@
    "when": "2026-12-21"
   }
  ],
+ "Defect injection rate": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Defect leakage": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Defect rejection ratio": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called defect rejection rate",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Defect removal rate": [
@@ -233,12 +453,94 @@
    "when": "2026-12-21"
   }
  ],
+ "Error budget burn rate": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2, claude-opus-5-6-r1; also called burn rate",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Executable Lines of Code (ELOC)": [
   {
    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
    "text": "EL = total number of executable lines",
    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Failed deployment recovery time": [
+  {
+   "source": "url:https://dora.dev/guides/dora-metrics-four-keys/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called time to restore service",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "First Contentful Paint (FCP)": [
+  {
+   "source": "github:GoogleChrome/lighthouse core/audits/metrics",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:GoogleChrome/web-vitals README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://web.dev/articles/user-centric-performance-metrics",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://web.dev/articles/vitals",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2, claude-opus-5-6-r1; also called FCP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/GoogleChrome/web-vitals/README.md",
+   "text": "First Contentful Paint (FCP)",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "First Input Delay (FID)": [
+  {
+   "source": "url:https://web.dev/articles/vitals",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2, claude-opus-5-6-r1; also called FID",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "First Meaningful Paint (FMP)": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2, claude-opus-5-6-r1; also called FMP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Flow efficiency": [
@@ -255,6 +557,30 @@
    "when": "2026-12-21"
   }
  ],
+ "Flow load": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2; also called WIP, work in progress",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Flow time": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Flow velocity": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Four golden signals": [
   {
    "source": "model memory",
@@ -269,6 +595,14 @@
    "text": "HIS Source Code Metrics",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Halstead complexity measures": [
+  {
+   "source": "model memory",
+   "under": "a simulated player's guess, called a bank gap: Bank has 'Halstead complexity measures' and Halstead volume/difficulty/effort; this is a near-identical name the matcher failed to catch.",
+   "via": "gap-finds.py vet",
+   "when": "2026-12-22"
   }
  ],
  "Halstead delivered bugs": [
@@ -293,6 +627,20 @@
    "when": "2026-12-21"
   }
  ],
+ "IFPUG function points": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/COSMIC_functional_size_measurement",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2; also called IFPUG FP, UFP, unadjusted function points",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Ideal days": [
   {
    "source": "model memory",
@@ -313,6 +661,44 @@
    "text": "Instruction path length",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Interaction to Next Paint (INP)": [
+  {
+   "source": "github:GoogleChrome/lighthouse core/audits/metrics",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:GoogleChrome/web-vitals README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://web.dev/articles/user-centric-performance-metrics",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://web.dev/articles/vitals",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2, claude-opus-5-6-r1; also called INP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/GoogleChrome/web-vitals/README.md",
+   "text": "Interaction to Next Paint (INP)",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "KLOC": [
@@ -383,6 +769,20 @@
    "when": "2026-12-21"
   }
  ],
+ "Loop coverage": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Code_coverage",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Loose Class Cohesion (LCC)": [
   {
    "source": "model memory",
@@ -415,12 +815,48 @@
    "when": "2026-12-21"
   }
  ],
+ "Mean time to acknowledge (MTTA)": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called mean time to acknowledge",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Method Inheritance Factor (MIF)": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Multiple condition coverage": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Code_coverage",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2; also called MCC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "NESMA function points": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/COSMIC_functional_size_measurement",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2; also called NESMA, NESMA FPA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "NPath complexity": [
@@ -457,12 +893,42 @@
    "when": "2026-12-21"
   }
  ],
+ "Non-commenting source statements (NCSS)": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2; also called JavaNCSS, NCSS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Object point": [
   {
    "source": "https://en.wikipedia.org/wiki/Object_point",
    "text": "Object point",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "PF": [
+  {
+   "source": "https://www.aivosto.com/project/help/pm-oo-mood.html",
+   "text": "PF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Parameter value coverage": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Code_coverage",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PVC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Person-months": [
@@ -473,6 +939,22 @@
    "when": "2026-12-21"
   }
  ],
+ "Phase containment effectiveness": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PCE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Probability of failure on demand": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PFD, POFOD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Putnam model": [
   {
    "source": "model memory",
@@ -481,12 +963,70 @@
    "when": "2026-12-21"
   }
  ],
+ "Queries per second": [
+  {
+   "source": "wiki:Queries per second",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called QPS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Region coverage": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Relative code churn": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2; also called relative churn",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Reliability rating": [
+  {
+   "source": "github:SonarSource/sonar-plugin-api plugin-api/src/main/java/org/sonar/api/measures/CoreMetrics.java",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Remediation cost": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Remediation effort": [
+  {
+   "source": "github:SonarSource/sonar-plugin-api plugin-api/src/main/java/org/sonar/api/measures/CoreMetrics.java",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Requirements coverage": [
@@ -529,14 +1069,86 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
-  }
- ],
- "SQALE index": [
+  },
   {
    "source": "model memory",
    "under": "claude-opus-5-5",
    "via": "probe-tail.py (claude-opus-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "github:SonarSource/sonar-plugin-api plugin-api/src/main/java/org/sonar/api/measures/CoreMetrics.java",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called SQALE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SQALE rating": [
+  {
+   "source": "github:SonarSource/sonar-plugin-api plugin-api/src/main/java/org/sonar/api/measures/CoreMetrics.java",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called maintainability rating",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Schedule Performance Index": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Earned_value_management",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SPI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Schedule variance": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Earned_value_management",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://www.guru99.com/software-testing-metrics-complete-tutorial.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SV",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Security rating": [
+  {
+   "source": "github:SonarSource/sonar-plugin-api plugin-api/src/main/java/org/sonar/api/measures/CoreMetrics.java",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Service level indicator": [
@@ -568,12 +1180,42 @@
    "when": "2026-12-06"
   }
  ],
+ "Speed Index": [
+  {
+   "source": "github:GoogleChrome/lighthouse core/audits/metrics",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2, claude-opus-5-6-r1; also called SI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sum of coupling": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2; also called SOC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Technical debt": [
   {
    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
    "text": "Technical debt",
    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Temporal coupling": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2; also called change coupling, logical coupling",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Tight Class Cohesion (TCC)": [
@@ -590,6 +1232,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Time to Interactive": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2, claude-opus-5-6-r1; also called TTI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Time to first byte (TTFB)": [
   {
    "source": "model memory",
@@ -598,12 +1248,82 @@
    "when": "2026-12-21"
   }
  ],
+ "Total Blocking Time": [
+  {
+   "source": "github:GoogleChrome/lighthouse core/audits/metrics",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://web.dev/articles/user-centric-performance-metrics",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://web.dev/articles/vitals",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2, claude-opus-5-6-r1; also called TBT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Unadjusted function points": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called UFP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "WEAVE score": [
   {
    "source": "https://en.wikipedia.org/wiki/Software_metric",
    "text": "WEAVE score",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Weight of Class": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2; also called WOC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Work in progress": [
+  {
+   "source": "url:https://kanbanguides.org/english/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called WIP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Work item age": [
+  {
+   "source": "url:https://kanbanguides.org/english/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "availability": [

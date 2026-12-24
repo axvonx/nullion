@@ -321,3 +321,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/systemd-directive.md: 1.
 - Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 04:41 UTC (Sonnet; its 4 unsure to Opus, which answered 4; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (10): BlockIODeviceWeight, BlockIOReadBandwidth, BlockIOWriteBandwidth, IODeviceLatencyTargetSec, IOReadBandwidthMax, IOReadIOPSMax, IOWriteBandwidthMax, IOWriteIOPSMax, StartupBlockIOWeight, StartupCPUShares.
+- Folded into an existing answer as an alias (3): InaccessibleDirectories -> InaccessiblePaths, ReadOnlyDirectories -> ReadOnlyPaths, ReadWriteDirectories -> ReadWritePaths.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/systemd-directive.md: 1.
+- Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

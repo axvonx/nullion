@@ -1,0 +1,357 @@
+{
+ "cid": "code-formatter",
+ "model": "claude-opus-5-5",
+ "run": "fresh",
+ "gaps": [
+  {
+   "kind": "Pre-2010 and discontinued formatters",
+   "why": "conform.nvim lists only tools a modern Neovim user can still install, so era-bound formatters like Unix cb or Java's Jalopy never appear in it.",
+   "answers": [
+    {
+     "name": "cb",
+     "aliases": [
+      "C beautifier"
+     ]
+    },
+    {
+     "name": "bcpp",
+     "aliases": [
+      "C++ Beautifier"
+     ]
+    },
+    {
+     "name": "GreatCode",
+     "aliases": [
+      "gc"
+     ]
+    },
+    {
+     "name": "Jalopy",
+     "aliases": []
+    },
+    {
+     "name": "Jindent",
+     "aliases": []
+    },
+    {
+     "name": "Jacobe",
+     "aliases": []
+    },
+    {
+     "name": "JxBeauty",
+     "aliases": []
+    },
+    {
+     "name": "Polystyle",
+     "aliases": []
+    },
+    {
+     "name": "HTML Tidy",
+     "aliases": [
+      "tidy"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Prettyprint",
+     "path": "",
+     "why": "names historical pretty-printers and beautifiers"
+    },
+    {
+     "kind": "github",
+     "ref": "rishirdua/awesome-code-formatters",
+     "path": "README.md",
+     "why": "per-language formatter list including old Java and C tools"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "FOLDOC entries for cb, indent and pretty-printers"
+    }
+   ]
+  },
+  {
+   "kind": "Pascal, Delphi, Ada and VB formatters",
+   "why": "These come from Windows-IDE and legacy-language ecosystems that Neovim plugins and Unix source trees rarely touch.",
+   "answers": [
+    {
+     "name": "Jedi Code Format",
+     "aliases": [
+      "JCF",
+      "JcfGui"
+     ]
+    },
+    {
+     "name": "DelForExp",
+     "aliases": [
+      "Delphi Formatter Expert"
+     ]
+    },
+    {
+     "name": "ptop",
+     "aliases": [
+      "Free Pascal ptop"
+     ]
+    },
+    {
+     "name": "pasfmt",
+     "aliases": []
+    },
+    {
+     "name": "gnatpp",
+     "aliases": [
+      "GNAT pretty printer"
+     ]
+    },
+    {
+     "name": "Smart Indenter",
+     "aliases": [
+      "VBA Smart Indenter"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "rishirdua/awesome-code-formatters",
+     "path": "README.md",
+     "why": "per-language sections"
+    },
+    {
+     "kind": "url",
+     "ref": "https://wiki.freepascal.org/ptop",
+     "path": "",
+     "why": "Free Pascal formatter page and related tools"
+    }
+   ]
+  },
+  {
+   "kind": "Hardware description language formatters",
+   "why": "Verilog and VHDL tooling belongs to the EDA world, which neither conform.nvim nor the software source trees cover.",
+   "answers": [
+    {
+     "name": "verible-verilog-format",
+     "aliases": [
+      "verible"
+     ]
+    },
+    {
+     "name": "VHDL Style Guide",
+     "aliases": [
+      "vsg"
+     ]
+    },
+    {
+     "name": "istyle-verilog-formatter",
+     "aliases": [
+      "istyle"
+     ]
+    },
+    {
+     "name": "verilog-format",
+     "aliases": []
+    },
+    {
+     "name": "VHDLFormatter",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "drom/awesome-hdl",
+     "path": "README.md",
+     "why": "enumerates HDL tools including formatters"
+    },
+    {
+     "kind": "github",
+     "ref": "chipsalliance/verible",
+     "path": "README.md",
+     "why": "Verible formatter docs"
+    }
+   ]
+  },
+  {
+   "kind": "Commercial and GUI SQL formatters",
+   "why": "These are proprietary or web/SSMS-plugin products, so open-source CLI listings and the postgres tree omit them.",
+   "answers": [
+    {
+     "name": "Poor Man's T-SQL Formatter",
+     "aliases": [
+      "poorsql",
+      "PoorMansTSqlFormatter"
+     ]
+    },
+    {
+     "name": "SQLinForm",
+     "aliases": []
+    },
+    {
+     "name": "SQL Prompt",
+     "aliases": [
+      "Redgate SQL Prompt"
+     ]
+    },
+    {
+     "name": "ApexSQL Refactor",
+     "aliases": []
+    },
+    {
+     "name": "Instant SQL Formatter",
+     "aliases": []
+    },
+    {
+     "name": "sqlformat",
+     "aliases": [
+      "sqlparse"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "TaoK/PoorMansTSqlFormatter",
+     "path": "README.md",
+     "why": "SQL formatter project and comparisons"
+    },
+    {
+     "kind": "github",
+     "ref": "rishirdua/awesome-code-formatters",
+     "path": "README.md",
+     "why": "SQL section"
+    }
+   ]
+  },
+  {
+   "kind": "Formatters released 2024-2026",
+   "why": "The pinned conform.nvim snapshot lags new releases, and the other sources do not list formatters at all.",
+   "answers": [
+    {
+     "name": "Air",
+     "aliases": [
+      "air"
+     ]
+    },
+    {
+     "name": "oxfmt",
+     "aliases": []
+    },
+    {
+     "name": "Mago",
+     "aliases": [
+      "mago"
+     ]
+    },
+    {
+     "name": "Topiary",
+     "aliases": []
+    },
+    {
+     "name": "Tombi",
+     "aliases": [
+      "tombi"
+     ]
+    },
+    {
+     "name": "gersemi",
+     "aliases": []
+    },
+    {
+     "name": "kdlfmt",
+     "aliases": []
+    },
+    {
+     "name": "Runic",
+     "aliases": [
+      "Runic.jl"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/formatter",
+     "path": "",
+     "why": "GitHub topic lists recent formatter repos"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/code-formatter",
+     "path": "",
+     "why": "second topic tag for formatters"
+    }
+   ]
+  },
+  {
+   "kind": "Scientific and statistics language formatters",
+   "why": "MATLAB, R and Fortran users rarely use Neovim, and these tools ship as packages inside their own ecosystems.",
+   "answers": [
+    {
+     "name": "MBeautifier",
+     "aliases": []
+    },
+    {
+     "name": "styler",
+     "aliases": []
+    },
+    {
+     "name": "formatR",
+     "aliases": []
+    },
+    {
+     "name": "JuliaFormatter",
+     "aliases": [
+      "JuliaFormatter.jl"
+     ]
+    },
+    {
+     "name": "findent",
+     "aliases": []
+    },
+    {
+     "name": "fprettify",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "rishirdua/awesome-code-formatters",
+     "path": "README.md",
+     "why": "per-language list incl. R, MATLAB, Fortran"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/formatter",
+     "path": "",
+     "why": "topic tag finds package-level formatters"
+    }
+   ]
+  },
+  {
+   "kind": "Assembly language formatters",
+   "why": "Assembly sources in the corpora are formatted by hand, and conform.nvim carries few asm tools.",
+   "answers": [
+    {
+     "name": "asmfmt",
+     "aliases": []
+    },
+    {
+     "name": "nasmfmt",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/assembly-formatter",
+     "path": "",
+     "why": "topic tag for asm formatters"
+    }
+   ]
+  }
+ ]
+}

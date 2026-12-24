@@ -1,0 +1,563 @@
+{
+ "cid": "multiplication-algorithm",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Modular multiplication variants from cryptographic engineering",
+   "why": "A Wikipedia category lists topics with their own article, while these variants are named in papers and covered at most as sections of the Montgomery or Barrett articles.",
+   "answers": [
+    {
+     "name": "Coarsely Integrated Operand Scanning",
+     "aliases": [
+      "CIOS",
+      "CIOS Montgomery multiplication"
+     ]
+    },
+    {
+     "name": "Separated Operand Scanning",
+     "aliases": [
+      "SOS",
+      "SOS Montgomery multiplication"
+     ]
+    },
+    {
+     "name": "Finely Integrated Operand Scanning",
+     "aliases": [
+      "FIOS",
+      "FIOS Montgomery multiplication"
+     ]
+    },
+    {
+     "name": "Finely Integrated Product Scanning",
+     "aliases": [
+      "FIPS Montgomery multiplication",
+      "FIPS method"
+     ]
+    },
+    {
+     "name": "Coarsely Integrated Hybrid Scanning",
+     "aliases": [
+      "CIHS",
+      "CIHS Montgomery multiplication"
+     ]
+    },
+    {
+     "name": "Blakley's algorithm",
+     "aliases": [
+      "Blakley multiplication",
+      "Blakley's method",
+      "interleaved modular multiplication"
+     ]
+    },
+    {
+     "name": "Plantard multiplication",
+     "aliases": [
+      "Plantard reduction",
+      "Plantard's algorithm"
+     ]
+    },
+    {
+     "name": "Shoup multiplication",
+     "aliases": [
+      "Shoup's trick",
+      "Shoup modular multiplication"
+     ]
+    },
+    {
+     "name": "Bipartite modular multiplication",
+     "aliases": [
+      "bipartite multiplication"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Montgomery_modular_multiplication",
+     "path": "",
+     "why": "describes Montgomery variants and references"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Modular arithmetic",
+     "path": "",
+     "why": "modular reduction and multiplication articles"
+    }
+   ]
+  },
+  {
+   "kind": "Hardware multiplier architectures and reduction trees",
+   "why": "Circuit designs are filed under arithmetic circuits or only named in VLSI literature, not under the mathematical Multiplication category.",
+   "answers": [
+    {
+     "name": "Braun multiplier",
+     "aliases": [
+      "Braun array multiplier"
+     ]
+    },
+    {
+     "name": "Modified Booth algorithm",
+     "aliases": [
+      "radix-4 Booth",
+      "modified Booth encoding",
+      "Booth-MacSorley"
+     ]
+    },
+    {
+     "name": "Pezaris multiplier",
+     "aliases": [
+      "Pezaris array multiplier"
+     ]
+    },
+    {
+     "name": "Overturned-stairs tree",
+     "aliases": [
+      "overturned stairs multiplier",
+      "OS tree"
+     ]
+    },
+    {
+     "name": "Balanced delay tree",
+     "aliases": [
+      "balanced delay tree multiplier"
+     ]
+    },
+    {
+     "name": "4:2 compressor tree",
+     "aliases": [
+      "4-2 compressor tree",
+      "(4;2) compressor tree"
+     ]
+    },
+    {
+     "name": "Carry-save array multiplier",
+     "aliases": [
+      "carry-save multiplier"
+     ]
+    },
+    {
+     "name": "Bit-serial multiplier",
+     "aliases": [
+      "serial multiplier",
+      "bit-serial multiplication"
+     ]
+    },
+    {
+     "name": "Shift-and-add multiplication",
+     "aliases": [
+      "shift-and-add multiplier",
+      "shift and add",
+      "sequential multiplier"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.aoki.ecei.tohoku.ac.jp/arith/mg/algorithm.html",
+     "path": "",
+     "why": "lists multiplier generator algorithms and trees"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Binary_multiplier",
+     "path": "",
+     "why": "surveys hardware multiplier designs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Binary arithmetic",
+     "path": "",
+     "why": "binary arithmetic methods and circuits"
+    }
+   ]
+  },
+  {
+   "kind": "Bignum library Toom variants and partial products",
+   "why": "These names sit at the level of library manuals and papers, below the single Toom-Cook article an encyclopedia category lists.",
+   "answers": [
+    {
+     "name": "Toom-4",
+     "aliases": [
+      "Toom-4 way",
+      "Toom-Cook 4-way",
+      "Toom-44"
+     ]
+    },
+    {
+     "name": "Toom-6.5",
+     "aliases": [
+      "Toom-6'n'half",
+      "Toom-6h"
+     ]
+    },
+    {
+     "name": "Toom-8.5",
+     "aliases": [
+      "Toom-8'n'half",
+      "Toom-8h"
+     ]
+    },
+    {
+     "name": "Toom-2.5",
+     "aliases": [
+      "Toom-32",
+      "Toom-3/2"
+     ]
+    },
+    {
+     "name": "Unbalanced Toom-Cook",
+     "aliases": [
+      "unbalanced multiplication",
+      "Toom-42"
+     ]
+    },
+    {
+     "name": "Mulders' short product",
+     "aliases": [
+      "Mulders' algorithm",
+      "short product",
+      "Mulders multiplication"
+     ]
+    },
+    {
+     "name": "Middle product",
+     "aliases": [
+      "middle product algorithm"
+     ]
+    },
+    {
+     "name": "Comba multiplication",
+     "aliases": [
+      "Comba's method",
+      "product scanning",
+      "column-wise multiplication"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://gmplib.org/manual/Multiplication-Algorithms",
+     "path": "",
+     "why": "GMP index of its multiplication algorithms"
+    },
+    {
+     "kind": "url",
+     "ref": "https://gmplib.org/manual/Higher-degree-Toom_0027n_0027half",
+     "path": "",
+     "why": "GMP page on Toom-6.5 and Toom-8.5"
+    },
+    {
+     "kind": "url",
+     "ref": "https://gmplib.org/manual/Unbalanced-Multiplication",
+     "path": "",
+     "why": "GMP page on unbalanced Toom variants"
+    }
+   ]
+  },
+  {
+   "kind": "Finite-field and binary-field multipliers",
+   "why": "GF(2^m) multipliers belong to coding theory and cryptography, so they are not categorised with ordinary number multiplication.",
+   "answers": [
+    {
+     "name": "Mastrovito multiplier",
+     "aliases": [
+      "Mastrovito multiplication"
+     ]
+    },
+    {
+     "name": "Massey-Omura multiplier",
+     "aliases": [
+      "Massey–Omura multiplier",
+      "normal basis multiplier"
+     ]
+    },
+    {
+     "name": "Berlekamp multiplier",
+     "aliases": [
+      "dual basis multiplier",
+      "Berlekamp bit-serial multiplier"
+     ]
+    },
+    {
+     "name": "López-Dahab multiplication",
+     "aliases": [
+      "Lopez-Dahab comb method",
+      "López–Dahab multiplier"
+     ]
+    },
+    {
+     "name": "Comb method",
+     "aliases": [
+      "left-to-right comb method",
+      "right-to-left comb method",
+      "comb multiplication"
+     ]
+    },
+    {
+     "name": "Log-antilog table multiplication",
+     "aliases": [
+      "log table multiplication",
+      "logarithm table method",
+      "exp-log tables"
+     ]
+    },
+    {
+     "name": "Carry-less multiplication",
+     "aliases": [
+      "carryless multiplication",
+      "XOR multiplication",
+      "polynomial multiplication over GF(2)"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Finite_field_arithmetic",
+     "path": "",
+     "why": "covers field multiplication methods and tables"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Finite fields",
+     "path": "",
+     "why": "finite-field arithmetic articles"
+    }
+   ]
+  },
+  {
+   "kind": "Transform and polynomial multiplication methods",
+   "why": "They are categorised as FFT or computer algebra topics, or exist only in papers, so a Multiplication category skips them.",
+   "answers": [
+    {
+     "name": "Number-theoretic transform multiplication",
+     "aliases": [
+      "NTT multiplication",
+      "NTT"
+     ]
+    },
+    {
+     "name": "FFT multiplication",
+     "aliases": [
+      "fast Fourier transform multiplication",
+      "FFT-based multiplication"
+     ]
+    },
+    {
+     "name": "De-Kurur-Saha-Saptharishi algorithm",
+     "aliases": [
+      "DKSS",
+      "DKSS multiplication"
+     ]
+    },
+    {
+     "name": "Cantor-Kaltofen algorithm",
+     "aliases": [
+      "Cantor–Kaltofen multiplication"
+     ]
+    },
+    {
+     "name": "Truncated Fourier transform multiplication",
+     "aliases": [
+      "TFT multiplication",
+      "truncated FFT multiplication"
+     ]
+    },
+    {
+     "name": "Additive FFT multiplication",
+     "aliases": [
+      "additive FFT",
+      "Gao-Mateer",
+      "Cantor additive FFT"
+     ]
+    },
+    {
+     "name": "Schönhage's triadic algorithm",
+     "aliases": [
+      "Schönhage ternary multiplication",
+      "triadic Schönhage-Strassen"
+     ]
+    },
+    {
+     "name": "Three-prime NTT multiplication",
+     "aliases": [
+      "three primes FFT",
+      "three-prime FFT",
+      "multi-modular NTT"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Multiplication_algorithm",
+     "path": "",
+     "why": "surveys transform-based and asymptotic methods"
+    },
+    {
+     "kind": "url",
+     "ref": "https://flintlib.org/doc/fmpz_poly.html",
+     "path": "",
+     "why": "documents several polynomial multiplication methods"
+    },
+    {
+     "kind": "local",
+     "ref": "src/awesome-cp",
+     "path": "",
+     "why": "competitive programming links on FFT and NTT"
+    }
+   ]
+  },
+  {
+   "kind": "Historical, mental and table-based hand methods",
+   "why": "These are filed under mental calculation, history of mathematics or calculating tools rather than multiplication, or are only sections of longer articles.",
+   "answers": [
+    {
+     "name": "Quarter-square multiplication",
+     "aliases": [
+      "quarter squares",
+      "quarter square method"
+     ]
+    },
+    {
+     "name": "Prosthaphaeresis",
+     "aliases": [
+      "prosthaphaeretic multiplication"
+     ]
+    },
+    {
+     "name": "Trachtenberg system",
+     "aliases": [
+      "Trachtenberg method",
+      "Trachtenberg multiplication"
+     ]
+    },
+    {
+     "name": "Genaille-Lucas rulers",
+     "aliases": [
+      "Genaille–Lucas rods",
+      "Genaille's rods"
+     ]
+    },
+    {
+     "name": "Urdhva Tiryagbhyam",
+     "aliases": [
+      "Vedic multiplication",
+      "vertically and crosswise",
+      "Urdhva Tiryakbhyam"
+     ]
+    },
+    {
+     "name": "Nikhilam method",
+     "aliases": [
+      "Nikhilam Sutra",
+      "Nikhilam multiplication"
+     ]
+    },
+    {
+     "name": "Finger multiplication",
+     "aliases": [
+      "finger math multiplication",
+      "multiplying on fingers"
+     ]
+    },
+    {
+     "name": "Japanese stick multiplication",
+     "aliases": [
+      "line multiplication",
+      "Japanese multiplication",
+      "stick multiplication"
+     ]
+    },
+    {
+     "name": "Logarithm multiplication",
+     "aliases": [
+      "multiplication by logarithms",
+      "log tables"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Mental calculation",
+     "path": "",
+     "why": "mental arithmetic systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Multiplication_algorithm",
+     "path": "",
+     "why": "has sections on hand and quarter-square methods"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Vedic_Mathematics",
+     "path": "",
+     "why": "names the sutras used for multiplication"
+    }
+   ]
+  },
+  {
+   "kind": "Constant (multiplierless) multiplication methods",
+   "why": "Multiplying by a known constant is a compiler and DSP design problem, named in papers and tools rather than in general articles on multiplication.",
+   "answers": [
+    {
+     "name": "Canonical signed digit multiplication",
+     "aliases": [
+      "CSD multiplication",
+      "canonical signed digit recoding",
+      "CSD"
+     ]
+    },
+    {
+     "name": "Bernstein's algorithm",
+     "aliases": [
+      "Bernstein constant multiplication",
+      "Bernstein's multiplication by constants"
+     ]
+    },
+    {
+     "name": "Hcub",
+     "aliases": [
+      "Hcub algorithm",
+      "Voronenko-Püschel algorithm"
+     ]
+    },
+    {
+     "name": "RAG-n",
+     "aliases": [
+      "n-dimensional reduced adder graph",
+      "reduced adder graph"
+     ]
+    },
+    {
+     "name": "Bull-Horrocks algorithm",
+     "aliases": [
+      "BHA",
+      "Bull–Horrocks",
+      "BHM"
+     ]
+    },
+    {
+     "name": "Multiple constant multiplication",
+     "aliases": [
+      "MCM",
+      "multiplierless constant multiplication"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://spiral.net/hardware/multless.html",
+     "path": "",
+     "why": "multiplierless constant multiplication generator and its algorithms"
+    }
+   ]
+  }
+ ]
+}

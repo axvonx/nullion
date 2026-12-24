@@ -412,3 +412,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/ide.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 03:44 UTC (Sonnet; its 7 unsure to Opus, which answered 7; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (33): AIDE, Clarion, Codenvy, CrossWorks, Glitch, JetBrains Fleet, Kiro, Koding, Lapce, MCUXpresso IDE, Momentics, Mu, PSoC Creator, PearAI, Quartus Prime, Simplicity Studio, Smalltalk/V, Studio 5000, TIA Portal, Tizen Studio, Trae, Turbo Basic, TwinCAT, Visual FoxPro, VisualAge Smalltalk, Vivado, Void, WeChat DevTools, WebSphere Studio Application Developer, WinDev, Wind River Workbench, Windsurf, e² studio.
+- Folded into an existing answer as an alias (1): Visual C++ 6.0 -> Microsoft Visual C++.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/ide.md: 1.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

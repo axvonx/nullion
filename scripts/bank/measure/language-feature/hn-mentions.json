@@ -1,7 +1,1347 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "#include": [
+   "#include",
+   329
+  ],
+  "#pragma": [
+   "#pragma",
+   77
+  ],
+  "#pragma once": [
+   "#pragma once",
+   27
+  ],
+  "Abstract data types": [
+   "abstract data types",
+   26
+  ],
+  "Abstract type": [
+   "abstract types",
+   21
+  ],
+  "Access modifiers": [
+   "access modifiers",
+   23
+  ],
+  "Actor model": [
+   "actor model",
+   238
+  ],
+  "Ad hoc polymorphism": [
+   "ad-hoc polymorphism",
+   50
+  ],
+  "Address spaces": [
+   "addrspace",
+   1
+  ],
+  "Address-of operator": [
+   "address-of operator",
+   8
+  ],
+  "Advice": [
+   "before advice",
+   1
+  ],
+  "Aggregate initialization": [
+   "aggregate initialization",
+   2
+  ],
+  "Algebraic data types": [
+   "algebraic data types",
+   133
+  ],
+  "Aliasing": [
+   "strict aliasing",
+   106
+  ],
+  "Alignment": [
+   "alignas",
+   15
+  ],
+  "Anaphoric macro": [
+   "anaphoric macros",
+   5
+  ],
+  "Anonymous struct literals": [
+   "anonymous struct literal",
+   2
+  ],
+  "Argument-dependent name lookup": [
+   "argument-dependent lookup",
+   3
+  ],
+  "Arithmetic IF": [
+   "arithmetic if",
+   32
+  ],
+  "Arithmetic shift": [
+   "arithmetic shift",
+   9
+  ],
+  "Array slicing": [
+   "array slicing",
+   11
+  ],
+  "Arrow function": [
+   "arrow functions",
+   43
+  ],
+  "As-if rule": [
+   "as-if rule",
+   20
+  ],
+  "Aspect-oriented programming": [
+   "aspect-oriented programming",
+   28
+  ],
+  "Assignment": [
+   "assignment statement",
+   11
+  ],
+  "Assignment operator": [
+   "assignment operator",
+   52
+  ],
+  "Assignment operators": [
+   "assignment operator",
+   52
+  ],
+  "Augmented assignment": [
+   "compound assignment",
+   9
+  ],
+  "Autoload": [
+   "autoload",
+   54
+  ],
+  "Automatic variable": [
+   "automatic variable",
+   5
+  ],
+  "Autovivification": [
+   "autovivification",
+   7
+  ],
+  "Bit shift left": [
+   "bit shift left",
+   1
+  ],
+  "Bitwise operators": [
+   "bitwise operators",
+   39
+  ],
+  "Block": [
+   "code block",
+   333
+  ],
+  "Block structure": [
+   "block structure",
+   24
+  ],
+  "Blocks": [
+   "code blocks",
+   630
+  ],
+  "Boolean literals": [
+   "boolean literals",
+   3
+  ],
+  "Borrow checker": [
+   "borrow checker",
+   1101
+  ],
+  "Bounded quantification": [
+   "bounded polymorphism",
+   3
+  ],
+  "C preprocessor": [
+   "c preprocessor",
+   97
+  ],
+  "C++/CX": [
+   "c++/cx",
+   5
+  ],
+  "CAR and CDR": [
+   "car/cdr",
+   29
+  ],
+  "COMEFROM": [
+   "comefrom",
+   28
+  ],
+  "COMMON block": [
+   "common block",
+   9
+  ],
+  "Call by name": [
+   "call-by-name",
+   20
+  ],
+  "Call by object reference": [
+   "call-by-sharing",
+   1
+  ],
+  "Call-with-current-continuation": [
+   "call/cc",
+   69
+  ],
+  "Callable object": [
+   "callable objects",
+   7
+  ],
+  "Class declaration": [
+   "class declaration",
+   21
+  ],
+  "Class template": [
+   "class template",
+   9
+  ],
+  "Class variable": [
+   "class variable",
+   14
+  ],
+  "Coarray Fortran": [
+   "coarrays",
+   3
+  ],
+  "Coercion": [
+   "type coercion",
+   71
+  ],
+  "Comma operator": [
+   "comma operator",
+   19
+  ],
+  "Command substitution": [
+   "command substitution",
+   13
+  ],
+  "Comments": [
+   "code comments",
+   455
+  ],
+  "Common Lisp Object System": [
+   "common lisp object system",
+   14
+  ],
+  "Compile-time expressions": [
+   "compile-time expressions",
+   4
+  ],
+  "Compile-time function execution": [
+   "compile-time function execution",
+   4
+  ],
+  "Compile-time parameters": [
+   "compile-time parameters",
+   3
+  ],
+  "Complex number": [
+   "std::complex",
+   2
+  ],
+  "Composite data type": [
+   "composite data type",
+   1
+  ],
+  "Computation expressions": [
+   "computation expressions",
+   27
+  ],
+  "Computed GOTO": [
+   "computed goto",
+   47
+  ],
+  "Concatenative programming": [
+   "concatenative language",
+   20
+  ],
+  "Condition system": [
+   "common lisp condition system",
+   10
+  ],
+  "Conditional": [
+   "conditional statements",
+   31
+  ],
+  "Conditional compilation": [
+   "conditional compilation",
+   52
+  ],
+  "Cons": [
+   "cons cell",
+   23
+  ],
+  "Constant expressions": [
+   "constexpr",
+   245
+  ],
+  "Constraint Handling Rules": [
+   "constraint handling rules",
+   1
+  ],
+  "Constraint logic programming": [
+   "constraint logic programming",
+   14
+  ],
+  "Continuation-passing style": [
+   "continuation-passing style",
+   49
+  ],
+  "Continuations": [
+   "continuations",
+   333
+  ],
+  "Continue statement": [
+   "continue statement",
+   9
+  ],
+  "Contracts": [
+   "design by contract",
+   54
+  ],
+  "Control flow": [
+   "control flow",
+   1094
+  ],
+  "Control structures": [
+   "control structures",
+   112
+  ],
+  "Copy assignment": [
+   "copy assignment operator",
+   1
+  ],
+  "Copy constructor": [
+   "copy constructor",
+   54
+  ],
+  "Copy elision": [
+   "copy elision",
+   19
+  ],
+  "Currying": [
+   "currying",
+   184
+  ],
+  "Data members": [
+   "member variables",
+   30
+  ],
+  "Data type": [
+   "data types",
+   897
+  ],
+  "Dataflow programming": [
+   "dataflow programming",
+   18
+  ],
+  "Declarative programming": [
+   "declarative language",
+   118
+  ],
+  "Default argument": [
+   "default arguments",
+   33
+  ],
+  "Default constructor": [
+   "default constructor",
+   32
+  ],
+  "Default field values": [
+   "default field values",
+   2
+  ],
+  "Default initialization": [
+   "default-initialization",
+   20
+  ],
+  "Definite clause grammar": [
+   "definite clause grammars",
+   7
+  ],
+  "Delimited continuation": [
+   "delimited continuations",
+   46
+  ],
+  "Dependent type": [
+   "dependent types",
+   276
+  ],
+  "Derived class": [
+   "derived class",
+   22
+  ],
+  "DerivingVia": [
+   "derivingvia",
+   1
+  ],
+  "Designated initializer": [
+   "designated initializers",
+   36
+  ],
+  "Diamond operator": [
+   "diamond operator",
+   2
+  ],
+  "Digraphs and trigraphs": [
+   "trigraphs",
+   19
+  ],
+  "Direct-initialization": [
+   "direct-initialization",
+   2
+  ],
+  "Doc comment": [
+   "doc comments",
+   57
+  ],
+  "Docstring": [
+   "docstrings",
+   200
+  ],
+  "Doctest": [
+   "doctests",
+   29
+  ],
+  "Double dispatch": [
+   "double dispatch",
+   8
+  ],
+  "Duck typing": [
+   "duck-typing",
+   230
+  ],
+  "ECMAScript for XML": [
+   "ecmascript for xml",
+   1
+  ],
+  "EQUIVALENCE statement": [
+   "equivalence statement",
+   3
+  ],
+  "Effect system": [
+   "effect system",
+   105
+  ],
+  "Elvis operator": [
+   "elvis operator",
+   11
+  ],
+  "Empty base optimization": [
+   "empty base optimization",
+   3
+  ],
+  "Encapsulation": [
+   "information hiding",
+   62
+  ],
+  "Enum literals": [
+   "enum literals",
+   1
+  ],
+  "Error return traces": [
+   "error return trace",
+   3
+  ],
+  "Error union": [
+   "error unions",
+   19
+  ],
+  "Escape sequence": [
+   "escape sequences",
+   188
+  ],
+  "Escape sequences in C": [
+   "escape sequences",
+   188
+  ],
+  "Evaluation order": [
+   "evaluation order",
+   56
+  ],
+  "Evaluation strategy": [
+   "evaluation strategy",
+   19
+  ],
+  "Event-driven programming": [
+   "event-driven programming",
+   14
+  ],
+  "Exception chaining": [
+   "chained exceptions",
+   3
+  ],
+  "Exception handler": [
+   "exception handler",
+   69
+  ],
+  "Explicit conversion": [
+   "explicit conversion",
+   11
+  ],
+  "FLWOR": [
+   "flwor",
+   1
+  ],
+  "Feature test macros": [
+   "feature test macros",
+   2
+  ],
+  "First-class citizen": [
+   "first-class citizen",
+   461
+  ],
+  "First-class function": [
+   "first-class functions",
+   93
+  ],
+  "Fixed-point combinator": [
+   "fixed-point combinator",
+   5
+  ],
+  "Flexible array member": [
+   "flexible array member",
+   6
+  ],
+  "Float literal": [
+   "float literals",
+   5
+  ],
+  "Floating-point": [
+   "floating-point",
+   1664
+  ],
+  "Flow-sensitive typing": [
+   "flow typing",
+   20
+  ],
+  "Fold expressions": [
+   "fold expressions",
+   9
+  ],
+  "Foreign function interface": [
+   "foreign function interface",
+   41
+  ],
+  "Forward declaration": [
+   "forward declarations",
+   41
+  ],
+  "Friend class": [
+   "friend class",
+   5
+  ],
+  "Friend function": [
+   "friend function",
+   5
+  ],
+  "Function composition": [
+   "function composition",
+   98
+  ],
+  "Function declaration": [
+   "function declaration",
+   59
+  ],
+  "Function pointer": [
+   "function pointers",
+   235
+  ],
+  "Function template": [
+   "function template",
+   14
+  ],
+  "Functional dependencies": [
+   "fundeps",
+   1
+  ],
+  "Functional programming": [
+   "functional programming",
+   1360
+  ],
+  "Fundamental types": [
+   "built-in types",
+   59
+  ],
+  "Futures and promises": [
+   "futures and promises",
+   2
+  ],
+  "Generic function": [
+   "generic function",
+   90
+  ],
+  "Generics in Java": [
+   "java generics",
+   29
+  ],
+  "Getters and setters": [
+   "getters and setters",
+   95
+  ],
+  "Global error set": [
+   "global error set",
+   3
+  ],
+  "Global variable": [
+   "global variables",
+   311
+  ],
+  "Gradual typing": [
+   "gradual typing",
+   143
+  ],
+  "Greater-than operator": [
+   "greater-than operator",
+   1
+  ],
+  "Here document": [
+   "heredoc",
+   32
+  ],
+  "Higher-order function": [
+   "higher-order functions",
+   139
+  ],
+  "Higher-order message": [
+   "higher-order messaging",
+   1
+  ],
+  "Hindley–Milner type system": [
+   "hindley-milner",
+   87
+  ],
+  "Hoisting": [
+   "variable hoisting",
+   4
+  ],
+  "Immediately invoked function expression": [
+   "iife",
+   34
+  ],
+  "Immutable variable": [
+   "immutable variables",
+   23
+  ],
+  "Imperative programming": [
+   "imperative programming",
+   172
+  ],
+  "Implicit parameters": [
+   "implicit parameters",
+   11
+  ],
+  "Include directive": [
+   "include directive",
+   11
+  ],
+  "Increment and decrement operators": [
+   "increment and decrement",
+   15
+  ],
+  "Inline assembly": [
+   "inline assembly",
+   219
+  ],
+  "Inline function": [
+   "inline functions",
+   64
+  ],
+  "Inner class": [
+   "inner classes",
+   11
+  ],
+  "Integer": [
+   "integer type",
+   107
+  ],
+  "Integer Literals": [
+   "integer literals",
+   14
+  ],
+  "Iteration statements": [
+   "iteration statement",
+   2
+  ],
+  "Java Platform Module System": [
+   "jpms",
+   20
+  ],
+  "Java annotation": [
+   "java annotations",
+   15
+  ],
+  "Jump statements": [
+   "jump statements",
+   2
+  ],
+  "Keyword": [
+   "reserved keyword",
+   22
+  ],
+  "LINQ": [
+   "linq",
+   322
+  ],
+  "Late binding": [
+   "late binding",
+   63
+  ],
+  "Leading axis theory": [
+   "leading axis theory",
+   1
+  ],
+  "Let expression": [
+   "let expressions",
+   9
+  ],
+  "Local variable": [
+   "local variables",
+   307
+  ],
+  "Logical AND operator": [
+   "logical and operator",
+   2
+  ],
+  "Logical OR operator": [
+   "logical or operator",
+   1
+  ],
+  "Magic quotes": [
+   "magic quotes",
+   7
+  ],
+  "Manifest typing": [
+   "manifest typing",
+   2
+  ],
+  "Map": [
+   "associative array",
+   30
+  ],
+  "Member access": [
+   "member access",
+   27
+  ],
+  "Member function": [
+   "member functions",
+   57
+  ],
+  "Member template": [
+   "member template",
+   1
+  ],
+  "Metaclass": [
+   "metaclasses",
+   38
+  ],
+  "Metatable": [
+   "metatables",
+   26
+  ],
+  "Method overriding": [
+   "method overriding",
+   5
+  ],
+  "Mixin": [
+   "mixins",
+   125
+  ],
+  "Monkey patch": [
+   "monkey patching",
+   189
+  ],
+  "Move assignment operator": [
+   "move assignment",
+   21
+  ],
+  "Move constructor": [
+   "move constructor",
+   44
+  ],
+  "Multiline string literals": [
+   "multiline string literals",
+   4
+  ],
+  "Multiple values": [
+   "multiple return values",
+   61
+  ],
+  "NTTP": [
+   "non-type template parameters",
+   3
+  ],
+  "Name binding": [
+   "name binding",
+   4
+  ],
+  "Name lookup": [
+   "unqualified name lookup",
+   1
+  ],
+  "Namespace declaration": [
+   "namespace declaration",
+   3
+  ],
+  "Nested classes": [
+   "nested classes",
+   10
+  ],
+  "Nested function": [
+   "nested functions",
+   92
+  ],
+  "Nominal typing": [
+   "nominal typing",
+   50
+  ],
+  "Non-exhaustive enum": [
+   "non-exhaustive enum",
+   4
+  ],
+  "Null coalescing operator": [
+   "null coalescing operator",
+   10
+  ],
+  "Nullable type": [
+   "nullable types",
+   60
+  ],
+  "Object-capability model": [
+   "object-capability",
+   32
+  ],
+  "Object-oriented programming": [
+   "object-oriented programming",
+   342
+  ],
+  "Occurs check": [
+   "occurs-check",
+   1
+  ],
+  "Off-side rule": [
+   "offside rule",
+   8
+  ],
+  "One Definition Rule (ODR)": [
+   "one definition rule",
+   7
+  ],
+  "Opaque type": [
+   "opaque types",
+   28
+  ],
+  "Operator precedence": [
+   "operator precedence",
+   128
+  ],
+  "Option type": [
+   "optional type",
+   77
+  ],
+  "Optional chaining": [
+   "optional chaining",
+   16
+  ],
+  "Overload resolution": [
+   "overload resolution",
+   26
+  ],
+  "P/Invoke": [
+   "p/invoke",
+   38
+  ],
+  "PEEK and POKE": [
+   "peek and poke",
+   35
+  ],
+  "PICTURE clause": [
+   "picture clause",
+   1
+  ],
+  "Parameter packs": [
+   "parameter packs",
+   9
+  ],
+  "Parameter passing": [
+   "argument passing",
+   31
+  ],
+  "Partial application": [
+   "partial application",
+   59
+  ],
+  "Partial template specialization": [
+   "partial template specialization",
+   1
+  ],
+  "Pass by reference": [
+   "pass-by-reference",
+   57
+  ],
+  "Pass by value": [
+   "pass-by-value",
+   70
+  ],
+  "Pattern synonyms": [
+   "pattern synonyms",
+   3
+  ],
+  "Placement new": [
+   "placement new",
+   39
+  ],
+  "Pointcut": [
+   "pointcut",
+   3
+  ],
+  "Pointer arithmetic": [
+   "pointer arithmetic",
+   200
+  ],
+  "Pointer dereference": [
+   "pointer dereference",
+   82
+  ],
+  "Polymorphic recursion": [
+   "polymorphic recursion",
+   2
+  ],
+  "Postcondition": [
+   "postconditions",
+   61
+  ],
+  "Power operator": [
+   "power operator",
+   6
+  ],
+  "Precondition": [
+   "preconditions",
+   325
+  ],
+  "Predeclared identifier": [
+   "predeclared identifiers",
+   1
+  ],
+  "Predication": [
+   "predicated execution",
+   3
+  ],
+  "Preprocessor": [
+   "c preprocessor",
+   97
+  ],
+  "Primitive types": [
+   "primitive types",
+   124
+  ],
+  "Procedural programming": [
+   "procedural programming",
+   57
+  ],
+  "Property wrappers": [
+   "property wrappers",
+   3
+  ],
+  "Qualified imports": [
+   "qualified imports",
+   4
+  ],
+  "Quasi-quotation": [
+   "quasiquote",
+   15
+  ],
+  "Range-based for loop": [
+   "range-based for",
+   25
+  ],
+  "RankNTypes": [
+   "higher-rank types",
+   2
+  ],
+  "Ravenscar profile": [
+   "ravenscar profile",
+   4
+  ],
+  "Reader macros": [
+   "reader macros",
+   33
+  ],
+  "Refinement type": [
+   "refinement types",
+   82
+  ],
+  "Regular expression": [
+   "regex",
+   2667
+  ],
+  "Reified type parameters": [
+   "reified generics",
+   33
+  ],
+  "Relational operator": [
+   "comparison operator",
+   21
+  ],
+  "Remainder division": [
+   "modulo operator",
+   23
+  ],
+  "Repeat loop": [
+   "repeat loop",
+   22
+  ],
+  "Reserved word": [
+   "reserved words",
+   36
+  ],
+  "Resource acquisition is initialization": [
+   "raii",
+   511
+  ],
+  "Result builders": [
+   "result builders",
+   8
+  ],
+  "Row polymorphism": [
+   "row polymorphism",
+   23
+  ],
+  "Run-time type information": [
+   "rtti",
+   72
+  ],
+  "SFINAE": [
+   "sfinae",
+   47
+  ],
+  "SQL/PSM": [
+   "sql/psm",
+   4
+  ],
+  "SUBSCRIPTRANGE": [
+   "subscriptrange",
+   1
+  ],
+  "Safe navigation operator": [
+   "optional chaining",
+   16
+  ],
+  "Saturating addition": [
+   "saturating addition",
+   5
+  ],
+  "Saturating subtraction": [
+   "saturating subtraction",
+   2
+  ],
+  "Scope guard statement": [
+   "scope guard statement",
+   1
+  ],
+  "Scope resolution operator": [
+   "scope resolution operator",
+   3
+  ],
+  "Session type": [
+   "session types",
+   18
+  ],
+  "Short-circuit evaluation": [
+   "short-circuiting",
+   162
+  ],
+  "Signals and slots": [
+   "signals and slots",
+   12
+  ],
+  "Slice syntax": [
+   "slice syntax",
+   9
+  ],
+  "Special member functions": [
+   "special member functions",
+   3
+  ],
+  "Spread operator": [
+   "spread operator",
+   13
+  ],
+  "Static members": [
+   "static members",
+   11
+  ],
+  "Static non-local initialization": [
+   "static initialization order fiasco",
+   5
+  ],
+  "Static variable": [
+   "static variables",
+   42
+  ],
+  "Stream input/output": [
+   "iostream",
+   53
+  ],
+  "String literal": [
+   "string literals",
+   194
+  ],
+  "Strong typing": [
+   "strongly typed",
+   564
+  ],
+  "Structural typing": [
+   "structural typing",
+   111
+  ],
+  "Structured Exception Handling (SEH)": [
+   "structured exception handling",
+   12
+  ],
+  "Structured bindings": [
+   "structured bindings",
+   9
+  ],
+  "Subroutine": [
+   "subroutine",
+   201
+  ],
+  "Symbol macros": [
+   "symbol macros",
+   1
+  ],
+  "Tacit programming": [
+   "point-free style",
+   20
+  ],
+  "Tagged pointer": [
+   "pointer tagging",
+   37
+  ],
+  "Tagged union": [
+   "tagged union",
+   99
+  ],
+  "Template Haskell": [
+   "template haskell",
+   9
+  ],
+  "Template metaprogramming (TMP)": [
+   "template metaprogramming",
+   97
+  ],
+  "Template specialization": [
+   "template specialization",
+   15
+  ],
+  "Ternary conditional operator": [
+   "ternary conditional operator",
+   5
+  ],
+  "Thread-local storage": [
+   "thread-local storage",
+   46
+  ],
+  "Thunk": [
+   "thunk",
+   205
+  ],
+  "Trailing closures": [
+   "trailing closure",
+   3
+  ],
+  "Trailing return type": [
+   "trailing return type",
+   6
+  ],
+  "Translation unit": [
+   "translation unit",
+   88
+  ],
+  "Try": [
+   "try block",
+   46
+  ],
+  "Tuple destructuring": [
+   "tuple destructuring",
+   6
+  ],
+  "Type alias": [
+   "type alias",
+   29
+  ],
+  "Type applications": [
+   "type applications",
+   29
+  ],
+  "Type class": [
+   "type classes",
+   132
+  ],
+  "Type compatibility": [
+   "type compatibility",
+   14
+  ],
+  "Type constructor": [
+   "type constructor",
+   25
+  ],
+  "Type conversion": [
+   "type conversion",
+   62
+  ],
+  "Type families": [
+   "type families",
+   16
+  ],
+  "Type introspection": [
+   "type introspection",
+   10
+  ],
+  "Type providers": [
+   "type providers",
+   26
+  ],
+  "Type punning": [
+   "type punning",
+   55
+  ],
+  "Type qualifier": [
+   "type qualifier",
+   5
+  ],
+  "Type safety": [
+   "type safety",
+   834
+  ],
+  "Type systems": [
+   "type systems",
+   834
+  ],
+  "Type variable": [
+   "type variable",
+   26
+  ],
+  "Type variance": [
+   "covariance and contravariance",
+   9
+  ],
+  "Typed holes": [
+   "typed holes",
+   12
+  ],
+  "Typeglobs": [
+   "typeglobs",
+   1
+  ],
+  "Undefined behavior": [
+   "undefined behavior",
+   819
+  ],
+  "Uniform function call syntax": [
+   "ufcs",
+   31
+  ],
+  "Union types": [
+   "union types",
+   198
+  ],
+  "Uniqueness type": [
+   "uniqueness types",
+   8
+  ],
+  "Unit type": [
+   "unit type",
+   45
+  ],
+  "User-defined function": [
+   "user-defined function",
+   15
+  ],
+  "Usual arithmetic conversions": [
+   "usual arithmetic conversions",
+   7
+  ],
+  "Value categories": [
+   "value categories",
+   7
+  ],
+  "Value semantics": [
+   "value semantics",
+   85
+  ],
+  "Value-initialization": [
+   "value-initialization",
+   4
+  ],
+  "Variable shadowing": [
+   "variable shadowing",
+   23
+  ],
+  "Variable-length array": [
+   "variable-length array",
+   11
+  ],
+  "Variadic function": [
+   "varargs",
+   35
+  ],
+  "Variadic macro": [
+   "variadic macros",
+   4
+  ],
+  "Variadic template": [
+   "variadic templates",
+   11
+  ],
+  "Vectors": [
+   "std::vector",
+   210
+  ],
+  "Virtual function": [
+   "virtual functions",
+   86
+  ],
+  "Virtual inheritance": [
+   "virtual inheritance",
+   9
+  ],
+  "Virtual thread": [
+   "virtual threads",
+   222
+  ],
+  "Void safety": [
+   "void safety",
+   1
+  ],
+  "Void type": [
+   "void type",
+   19
+  ],
+  "Weak typing": [
+   "weakly typed",
+   90
+  ],
+  "Wrapping Addition": [
+   "wrapping addition",
+   9
+  ],
+  "Zero-bit types": [
+   "zero-sized type",
+   3
+  ],
+  "Zero-initialization": [
+   "zero-initialization",
+   27
+  ],
   "abstract class": [
    "abstract classes",
    51
@@ -9,6 +1349,14 @@
   "algebraic effects": [
    "algebraic effects",
    109
+  ],
+  "alignas": [
+   "alignas",
+   15
+  ],
+  "asm volatile": [
+   "asm volatile",
+   15
   ],
   "async await": [
    "async/await",
@@ -18,13 +1366,37 @@
    "attribute macros",
    2
   ],
+  "break": [
+   "break statement",
+   12
+  ],
+  "catch": [
+   "catch block",
+   48
+  ],
   "closure": [
    "lexical closure",
    1
   ],
+  "consteval": [
+   "consteval",
+   65
+  ],
+  "constexpr": [
+   "constexpr",
+   245
+  ],
+  "constinit": [
+   "constinit",
+   11
+  ],
   "coroutine": [
    "coroutines",
    531
+  ],
+  "decltype": [
+   "decltype",
+   21
   ],
   "decorators": [
    "function decorators",
@@ -33,6 +1405,14 @@
   "default arguments": [
    "default parameters",
    44
+  ],
+  "defer": [
+   "defer statement",
+   13
+  ],
+  "delete": [
+   "delete operator",
+   1
   ],
   "delimited continuations": [
    "delimited continuations",
@@ -54,6 +1434,14 @@
    "dict comprehensions",
    8
   ],
+  "do-while loop": [
+   "do-while",
+   587
+  ],
+  "doesNotUnderstand:": [
+   "doesnotunderstand:",
+   7
+  ],
   "dynamic dispatch": [
    "dynamic dispatch",
    234
@@ -62,17 +1450,41 @@
    "dynamically typed",
    490
   ],
+  "dynamic-wind": [
+   "dynamic-wind",
+   7
+  ],
   "enum": [
    "enumerated type",
    5
+  ],
+  "errdefer": [
+   "errdefer",
+   27
+  ],
+  "eval": [
+   "eval function",
+   35
   ],
   "exception handling": [
    "try catch",
    324
   ],
+  "fexpr": [
+   "fexprs",
+   19
+  ],
   "first-class functions": [
    "higher-order functions",
    139
+  ],
+  "fold": [
+   "foldl",
+   35
+  ],
+  "for loop": [
+   "for loop",
+   881
   ],
   "function overloading": [
    "function overloading",
@@ -86,6 +1498,10 @@
    "garbage collection",
    1091
   ],
+  "generalized algebraic data type": [
+   "gadts",
+   65
+  ],
   "generator": [
    "generator function",
    19
@@ -98,9 +1514,41 @@
    "generic types",
    90
   ],
+  "goroutine": [
+   "goroutines",
+   379
+  ],
   "goto": [
    "goto statement",
    21
+  ],
+  "green thread": [
+   "green threads",
+   278
+  ],
+  "higher-kinded type": [
+   "higher-kinded types",
+   50
+  ],
+  "homoiconicity": [
+   "homoiconicity",
+   109
+  ],
+  "hot code loading": [
+   "hot code reloading",
+   42
+  ],
+  "if": [
+   "if statements",
+   408
+  ],
+  "if expression": [
+   "if expression",
+   26
+  ],
+  "image-based persistence": [
+   "image-based persistence",
+   1
   ],
   "implicit coercion": [
    "type coercion",
@@ -110,6 +1558,10 @@
    "subclassing",
    62
   ],
+  "inline specifier": [
+   "inline keyword",
+   11
+  ],
   "lambda": [
    "anonymous function",
    50
@@ -118,9 +1570,37 @@
    "lazy evaluation",
    145
   ],
+  "linear type": [
+   "linear types",
+   124
+  ],
   "list comprehension": [
    "list comprehensions",
    110
+  ],
+  "long double": [
+   "long double",
+   25
+  ],
+  "lvalue": [
+   "lvalue",
+   43
+  ],
+  "main function": [
+   "main function",
+   235
+  ],
+  "message passing": [
+   "message passing",
+   495
+  ],
+  "metaobject protocol": [
+   "metaobject protocol",
+   16
+  ],
+  "method combination": [
+   "method combination",
+   2
   ],
   "modules": [
    "module system",
@@ -137,6 +1617,26 @@
   "multithreading": [
    "multithreading",
    518
+  ],
+  "negation as failure": [
+   "negation as failure",
+   2
+  ],
+  "new": [
+   "new operator",
+   36
+  ],
+  "noalias": [
+   "noalias",
+   41
+  ],
+  "noinline": [
+   "noinline",
+   12
+  ],
+  "nullptr": [
+   "nullptr",
+   94
   ],
   "operator overloading": [
    "operator overloading",
@@ -158,13 +1658,33 @@
    "c macros",
    69
   ],
+  "rank polymorphism": [
+   "rank polymorphism",
+   19
+  ],
   "reflection": [
    "runtime reflection",
    66
   ],
+  "return": [
+   "return statement",
+   72
+  ],
+  "rvalue": [
+   "rvalue",
+   51
+  ],
   "set comprehension": [
    "set comprehensions",
    4
+  ],
+  "sizeof": [
+   "sizeof",
+   260
+  ],
+  "software transactional memory": [
+   "software transactional memory",
+   40
   ],
   "static polymorphism": [
    "static polymorphism",
@@ -173,6 +1693,10 @@
   "static typing": [
    "statically typed",
    771
+  ],
+  "strictfp": [
+   "strictfp",
+   4
   ],
   "string interpolation": [
    "f-strings",
@@ -190,13 +1714,25 @@
    "ternary operator",
    66
   ],
+  "this": [
+   "this pointer",
+   55
+  ],
   "type inference": [
    "type inference",
    534
   ],
+  "typedef": [
+   "typedef",
+   174
+  ],
   "variadic functions": [
    "varargs",
    35
+  ],
+  "while": [
+   "while loop",
+   250
   ]
  },
  "since": "2024-12-01"

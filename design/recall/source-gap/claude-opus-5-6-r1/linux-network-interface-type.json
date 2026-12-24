@@ -1,0 +1,563 @@
+{
+ "cid": "linux-network-interface-type",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "legacy LAN and hardware link types (ARPHRD)",
+   "why": "These types are defined as ARPHRD constants in a header and printed by iproute2's lib directory, not as files in ip/ or top-level drivers/net, and many drivers have been removed.",
+   "answers": [
+    {
+     "name": "Token Ring",
+     "aliases": [
+      "tr",
+      "IEEE 802.5",
+      "802.5"
+     ]
+    },
+    {
+     "name": "FDDI",
+     "aliases": [
+      "Fiber Distributed Data Interface"
+     ]
+    },
+    {
+     "name": "HIPPI",
+     "aliases": [
+      "High Performance Parallel Interface"
+     ]
+    },
+    {
+     "name": "ARCnet",
+     "aliases": [
+      "arc"
+     ]
+    },
+    {
+     "name": "LocalTalk",
+     "aliases": [
+      "ltalk",
+      "ltalk interface"
+     ]
+    },
+    {
+     "name": "Fibre Channel",
+     "aliases": [
+      "IP over Fibre Channel",
+      "IPFC",
+      "fcal"
+     ]
+    },
+    {
+     "name": "IEEE 1394",
+     "aliases": [
+      "FireWire",
+      "ieee1394",
+      "IP over FireWire"
+     ]
+    },
+    {
+     "name": "Econet",
+     "aliases": [
+      "ec",
+      "Acorn Econet"
+     ]
+    },
+    {
+     "name": "IrDA",
+     "aliases": [
+      "irda",
+      "infrared"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "include/uapi/linux/if_arp.h",
+     "why": "ARPHRD_* list of every link-layer type"
+    },
+    {
+     "kind": "github",
+     "ref": "iproute2/iproute2",
+     "path": "lib/ll_types.c",
+     "why": "names ip link prints as link/<type>"
+    }
+   ]
+  },
+  {
+   "kind": "variant link kinds sharing another type's source file",
+   "why": "File listings yield one name per file, but one file often registers several link kinds.",
+   "answers": [
+    {
+     "name": "macvtap",
+     "aliases": [
+      "MAC VTAP"
+     ]
+    },
+    {
+     "name": "ipvtap",
+     "aliases": [
+      "IP VTAP"
+     ]
+    },
+    {
+     "name": "erspan",
+     "aliases": [
+      "Encapsulated Remote SPAN"
+     ]
+    },
+    {
+     "name": "ip6erspan",
+     "aliases": [
+      "ERSPAN over IPv6"
+     ]
+    },
+    {
+     "name": "ip6gre",
+     "aliases": [
+      "GRE over IPv6"
+     ]
+    },
+    {
+     "name": "ip6gretap",
+     "aliases": [
+      "GRETAP over IPv6"
+     ]
+    },
+    {
+     "name": "ip6tnl",
+     "aliases": [
+      "ip6ip6",
+      "IPv6 tunnel"
+     ]
+    },
+    {
+     "name": "vti6",
+     "aliases": [
+      "IPv6 virtual tunnel interface"
+     ]
+    },
+    {
+     "name": "PRP",
+     "aliases": [
+      "Parallel Redundancy Protocol"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "iproute2/iproute2",
+     "path": "man/man8/ip-link.8.in",
+     "why": "TYPE list for ip link add"
+    },
+    {
+     "kind": "github",
+     "ref": "systemd/systemd",
+     "path": "man/systemd.netdev.xml",
+     "why": "table of supported netdev kinds"
+    }
+   ]
+  },
+  {
+   "kind": "802.11 wireless interface modes",
+   "why": "They are nl80211 enum values set with iw, not rtnetlink link kinds or driver files.",
+   "answers": [
+    {
+     "name": "monitor",
+     "aliases": [
+      "monitor mode",
+      "wireless monitor"
+     ]
+    },
+    {
+     "name": "managed",
+     "aliases": [
+      "station",
+      "STA"
+     ]
+    },
+    {
+     "name": "AP",
+     "aliases": [
+      "access point",
+      "__ap",
+      "master mode"
+     ]
+    },
+    {
+     "name": "AP/VLAN",
+     "aliases": [
+      "AP_VLAN",
+      "AP VLAN"
+     ]
+    },
+    {
+     "name": "IBSS",
+     "aliases": [
+      "ad hoc",
+      "ad-hoc"
+     ]
+    },
+    {
+     "name": "mesh point",
+     "aliases": [
+      "mesh",
+      "802.11s",
+      "mp"
+     ]
+    },
+    {
+     "name": "WDS",
+     "aliases": [
+      "Wireless Distribution System"
+     ]
+    },
+    {
+     "name": "P2P-device",
+     "aliases": [
+      "Wi-Fi Direct",
+      "P2P"
+     ]
+    },
+    {
+     "name": "OCB",
+     "aliases": [
+      "Outside the Context of a BSS"
+     ]
+    },
+    {
+     "name": "NAN",
+     "aliases": [
+      "Neighbor Awareness Networking",
+      "Wi-Fi Aware"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "include/uapi/linux/nl80211.h",
+     "why": "enum nl80211_iftype"
+    },
+    {
+     "kind": "url",
+     "ref": "https://wireless.docs.kernel.org/en/latest/en/users/documentation/modes.html",
+     "path": "",
+     "why": "documents the interface modes"
+    }
+   ]
+  },
+  {
+   "kind": "WAN, serial and ATM link types",
+   "why": "They sit in drivers/net/wan and net/atm, below the listed directory level, and date from the leased-line era.",
+   "answers": [
+    {
+     "name": "HDLC",
+     "aliases": [
+      "raw HDLC",
+      "hdlc0"
+     ]
+    },
+    {
+     "name": "Cisco HDLC",
+     "aliases": [
+      "cHDLC",
+      "cisco"
+     ]
+    },
+    {
+     "name": "Frame Relay",
+     "aliases": [
+      "frad",
+      "FR"
+     ]
+    },
+    {
+     "name": "DLCI",
+     "aliases": [
+      "Frame Relay DLCI",
+      "Frame Relay PVC"
+     ]
+    },
+    {
+     "name": "X.25",
+     "aliases": [
+      "x25"
+     ]
+    },
+    {
+     "name": "LAPB",
+     "aliases": [
+      "lapbether",
+      "LAPB over Ethernet"
+     ]
+    },
+    {
+     "name": "Classical IP over ATM",
+     "aliases": [
+      "CLIP",
+      "ATMARP"
+     ]
+    },
+    {
+     "name": "LANE",
+     "aliases": [
+      "ATM LAN Emulation",
+      "LEC"
+     ]
+    },
+    {
+     "name": "CSLIP",
+     "aliases": [
+      "Compressed SLIP"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/net/wan/Kconfig",
+     "why": "HDLC, Frame Relay, X.25 and LAPB options"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "net/atm/Kconfig",
+     "why": "CLIP and LANE options"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "include/uapi/linux/if_arp.h",
+     "why": "ARPHRD WAN types"
+    }
+   ]
+  },
+  {
+   "kind": "low-power, mobile and embedded link types",
+   "why": "They are registered inside protocol or driver subdirectories, so a top-level listing shows at most the parent folder.",
+   "answers": [
+    {
+     "name": "6LoWPAN",
+     "aliases": [
+      "lowpan",
+      "IPv6 over low-power WPAN"
+     ]
+    },
+    {
+     "name": "IEEE 802.15.4",
+     "aliases": [
+      "wpan",
+      "802.15.4"
+     ]
+    },
+    {
+     "name": "BNEP",
+     "aliases": [
+      "Bluetooth PAN",
+      "Bluetooth Network Encapsulation Protocol"
+     ]
+    },
+    {
+     "name": "Phonet",
+     "aliases": [
+      "phonet pipe"
+     ]
+    },
+    {
+     "name": "CAIF",
+     "aliases": [
+      "caif"
+     ]
+    },
+    {
+     "name": "MCTP",
+     "aliases": [
+      "Management Component Transport Protocol"
+     ]
+    },
+    {
+     "name": "RMNET",
+     "aliases": [
+      "rmnet",
+      "Qualcomm rmnet"
+     ]
+    },
+    {
+     "name": "vxcan",
+     "aliases": [
+      "virtual CAN tunnel"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "include/uapi/linux/if_arp.h",
+     "why": "ARPHRD entries for most of these"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "include/linux/netdevice.h",
+     "why": "net_device protocol pointers and private flags"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "net/6lowpan",
+     "why": "6LoWPAN device code"
+    }
+   ]
+  },
+  {
+   "kind": "amateur packet radio link types",
+   "why": "The drivers live in drivers/net/hamradio and the protocols in their own net/ folders, outside general networking lists.",
+   "answers": [
+    {
+     "name": "AX.25",
+     "aliases": [
+      "ax25"
+     ]
+    },
+    {
+     "name": "NET/ROM",
+     "aliases": [
+      "netrom",
+      "nr0"
+     ]
+    },
+    {
+     "name": "ROSE",
+     "aliases": [
+      "rose0",
+      "X.25 PLP over AX.25"
+     ]
+    },
+    {
+     "name": "KISS",
+     "aliases": [
+      "mkiss",
+      "AX.25 KISS"
+     ]
+    },
+    {
+     "name": "6PACK",
+     "aliases": [
+      "sixpack",
+      "6pack"
+     ]
+    },
+    {
+     "name": "BPQ Ethernet",
+     "aliases": [
+      "bpqether",
+      "BPQ",
+      "AX.25 over Ethernet"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/net/hamradio/Kconfig",
+     "why": "ham radio device options"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "net/ax25/Kconfig",
+     "why": "AX.25, NET/ROM and ROSE options"
+    }
+   ]
+  },
+  {
+   "kind": "out-of-tree and removed virtual devices",
+   "why": "Every repository source is a current upstream tree, so modules never merged or since deleted do not appear.",
+   "answers": [
+    {
+     "name": "venet",
+     "aliases": [
+      "OpenVZ venet",
+      "virtual network device"
+     ]
+    },
+    {
+     "name": "IMQ",
+     "aliases": [
+      "intermediate queueing device",
+      "imq0"
+     ]
+    },
+    {
+     "name": "ovpn-dco",
+     "aliases": [
+      "OpenVPN data channel offload",
+      "ovpn-dco-v2"
+     ]
+    },
+    {
+     "name": "AmneziaWG",
+     "aliases": [
+      "amneziawg",
+      "awg"
+     ]
+    },
+    {
+     "name": "KLIPS",
+     "aliases": [
+      "ipsec0",
+      "KLIPS ipsec interface"
+     ]
+    },
+    {
+     "name": "KNI",
+     "aliases": [
+      "DPDK KNI",
+      "Kernel NIC Interface"
+     ]
+    },
+    {
+     "name": "ethertap",
+     "aliases": [
+      "Ethertap"
+     ]
+    },
+    {
+     "name": "CIPE",
+     "aliases": [
+      "cipcb",
+      "Crypto IP Encapsulation"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://wiki.openvz.org/Differences_between_venet_and_veth",
+     "path": "",
+     "why": "OpenVZ device types"
+    },
+    {
+     "kind": "github",
+     "ref": "OpenVPN/ovpn-dco",
+     "path": "",
+     "why": "ovpn-dco module"
+    },
+    {
+     "kind": "github",
+     "ref": "amnezia-vpn/amneziawg-linux-kernel-module",
+     "path": "",
+     "why": "amneziawg link type"
+    }
+   ]
+  }
+ ]
+}

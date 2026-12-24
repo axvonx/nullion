@@ -1,0 +1,43 @@
+{
+ "since": "dfcdb507",
+ "new": 81,
+ "flags": [
+  {
+   "name": "12VHPWR connector",
+   "v": "same",
+   "why": "Same connector with 'connector' appended",
+   "of": "12VHPWR"
+  },
+  {
+   "name": "8-pin EPS12V connector",
+   "v": "same",
+   "why": "EPS12V is the 8-pin connector",
+   "of": "EPS12V"
+  },
+  {
+   "name": "ATX12V 4-pin",
+   "v": "same",
+   "why": "ATX12V is the 4-pin connector",
+   "of": "ATX12V"
+  },
+  {
+   "name": "ATX main power connector",
+   "v": "same",
+   "why": "ATX main power connector is the 24-pin ATX connector",
+   "of": "ATX 24-pin"
+  },
+  {
+   "name": "Serial ATA power connector",
+   "v": "same",
+   "why": "Abbreviation expanded; same connector",
+   "of": "SATA power connector"
+  },
+  {
+   "name": "Sony Ericsson Fast Port",
+   "v": "same",
+   "why": "FastPort is Sony Ericsson's Fast Port",
+   "of": "FastPort"
+  }
+ ],
+ "applied": true
+}

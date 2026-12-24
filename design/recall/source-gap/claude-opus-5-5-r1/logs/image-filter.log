@@ -1,0 +1,24 @@
+--- opus call, 50s, exit 0, prompt 10072 chars, stdout 8586 chars
+onentTransfer", "aliases": []},
+{"name": "feDisplacementMap", "aliases": []},
+{"name": "feDiffuseLighting", "aliases": []},
+{"name": "feSpecularLighting", "aliases": []},
+{"name": "feTurbulence", "aliases": []},
+{"name": "feDropShadow", "aliases": []}],
+"sources": [
+{"kind": "url", "ref": "https://developer.mozilla.org/en-US/docs/Web/SVG/Element#filter_primitive_elements", "path": "", "why": "lists every fe* primitive"},
+{"kind": "github", "ref": "w3c/fxtf-drafts", "path": "filter-effects/index.bs", "why": "Filter Effects spec source"}]},
+{"kind": "Compass and classic gradient edge operators", "why": "OpenCV and Kornia ship only Sobel, Scharr, Laplacian and Canny, which leaves out the textbook compass masks.", "answers": [
+{"name": "Kirsch operator", "aliases": ["Kirsch", "Kirsch compass"]},
+{"name": "Robinson compass mask", "aliases": ["Robinson operator"]},
+{"name": "Frei-Chen", "aliases": ["Frei-Chen edge detector"]},
+{"name": "Roberts cross", "aliases": ["Roberts operator"]},
+{"name": "Prewitt operator", "aliases": ["Prewitt"]},
+{"name": "Marr-Hildreth", "aliases": ["Marr-Hildreth edge detector"]},
+{"name": "Deriche edge detector", "aliases": ["Deriche"]},
+{"name": "Nevatia-Babu", "aliases": ["Nevatia-Babu operator"]}],
+"sources": [
+{"kind": "wiki", "ref": "Category:Feature detection (computer vision)", "path": "", "why": "edge-detector articles"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Edge_detection", "path": "", "why": "names the classic operators"}]}
+]}
+stderr: usage: 7168 in, 6023 out

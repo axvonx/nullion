@@ -1,0 +1,548 @@
+{
+ "cid": "timekeeping-bug",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Year-numbered rollover problems of specific epochs and date formats",
+   "why": "The timekeeping categories cover clocks and calendars, and source trees rarely name other systems' epoch limits, so the numbered 'Year N problem' family is mostly unlisted.",
+   "answers": [
+    {
+     "name": "Year 10,000 problem",
+     "aliases": [
+      "Y10K",
+      "Y10K bug",
+      "deca-millennium bug"
+     ]
+    },
+    {
+     "name": "Year 2106 problem",
+     "aliases": [
+      "Y2106",
+      "unsigned 32-bit Unix time overflow"
+     ]
+    },
+    {
+     "name": "Year 2040 problem",
+     "aliases": [
+      "Y2040",
+      "HFS date overflow",
+      "classic Mac OS 2040 bug"
+     ]
+    },
+    {
+     "name": "Year 2042 problem",
+     "aliases": [
+      "Y2042",
+      "IBM TOD clock rollover",
+      "z/OS 2042 problem"
+     ]
+    },
+    {
+     "name": "Year 2079 problem",
+     "aliases": [
+      "Y2079",
+      "smalldatetime overflow"
+     ]
+    },
+    {
+     "name": "Year 2108 problem",
+     "aliases": [
+      "Y2108",
+      "FAT timestamp overflow",
+      "DOS date overflow"
+     ]
+    },
+    {
+     "name": "Year 2100 problem",
+     "aliases": [
+      "Y2100",
+      "Y2.1K",
+      "2100 leap year bug"
+     ]
+    },
+    {
+     "name": "Year 2262 problem",
+     "aliases": [
+      "Y2262",
+      "64-bit nanosecond timestamp overflow"
+     ]
+    },
+    {
+     "name": "Year 2028 problem",
+     "aliases": [
+      "Y2028",
+      "Y2K28"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Time_formatting_and_storage_bugs",
+     "path": "",
+     "why": "year-by-year list of date rollovers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Software bugs",
+     "path": "",
+     "why": "holds the year-problem articles"
+    }
+   ]
+  },
+  {
+   "kind": "Uptime-limit bugs in aircraft, drives and long-running systems",
+   "why": "The sources are mostly OS source and docs, while these bugs are named in airworthiness directives, vendor advisories and press reports.",
+   "answers": [
+    {
+     "name": "Boeing 787 248-day bug",
+     "aliases": [
+      "787 generator control unit overflow",
+      "Dreamliner 248-day bug"
+     ]
+    },
+    {
+     "name": "Boeing 787 51-day bug",
+     "aliases": [
+      "787 51-day reboot",
+      "Dreamliner 51-day bug"
+     ]
+    },
+    {
+     "name": "Airbus A350 149-hour bug",
+     "aliases": [
+      "A350 149-hour reboot"
+     ]
+    },
+    {
+     "name": "HPE SSD 32,768-hour bug",
+     "aliases": [
+      "HPE SSD firmware bug",
+      "32768 hour SSD bug"
+     ]
+    },
+    {
+     "name": "Crucial m4 5184-hour bug",
+     "aliases": [
+      "Crucial m4 BSOD bug",
+      "5184 hour bug"
+     ]
+    },
+    {
+     "name": "Linux 208-day bug",
+     "aliases": [
+      "sched_clock overflow",
+      "208.5-day uptime bug"
+     ]
+    },
+    {
+     "name": "497-day uptime bug",
+     "aliases": [
+      "497-day rollover",
+      "jiffies wraparound",
+      "Linux 497-day uptime wrap"
+     ]
+    },
+    {
+     "name": "2004 Los Angeles air traffic control outage",
+     "aliases": [
+      "LAX VCSU shutdown",
+      "Southern California ATC radio failure"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Integer_overflow",
+     "path": "",
+     "why": "lists some counter overflow incidents"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/post-mortems-README.md",
+     "path": "",
+     "why": "incident list with time and hardware failures"
+    }
+   ]
+  },
+  {
+   "kind": "Leap-day failures in cloud, retail, industry and spreadsheets",
+   "why": "Kernel and runtime trees do not record service outages or commercial application bugs, and the timekeeping categories do not enumerate leap-year incidents.",
+   "answers": [
+    {
+     "name": "Azure leap day outage",
+     "aliases": [
+      "Azure leap year bug",
+      "2012 Azure outage",
+      "Windows Azure leap day bug"
+     ]
+    },
+    {
+     "name": "Excel 1900 leap year bug",
+     "aliases": [
+      "Lotus 1-2-3 leap year bug",
+      "Excel February 29 1900 bug"
+     ]
+    },
+    {
+     "name": "Tiwai Point smelter leap year bug",
+     "aliases": [
+      "1996 aluminium smelter leap year bug",
+      "Comalco smelter bug"
+     ]
+    },
+    {
+     "name": "TomTom leap year bug",
+     "aliases": [
+      "TomTom 2012 GPS bug"
+     ]
+    },
+    {
+     "name": "New Zealand fuel pump leap day bug",
+     "aliases": [
+      "2024 NZ petrol pump outage",
+      "Invenco leap year glitch"
+     ]
+    },
+    {
+     "name": "Leap year problem",
+     "aliases": [
+      "leap year bug",
+      "leap day bug"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Leap_year_problem",
+     "path": "",
+     "why": "lists leap-year bug occurrences"
+    },
+    {
+     "kind": "url",
+     "ref": "https://codeofmatt.com/list-of-2024-leap-day-bugs/",
+     "path": "",
+     "why": "enumerates 2024 leap day bugs"
+    }
+   ]
+  },
+  {
+   "kind": "Console and video game date bugs",
+   "why": "The game code in the corpora is old PC engines, not the console firmware or commercial titles where these bugs were reported.",
+   "answers": [
+    {
+     "name": "PlayStation 3 leap year bug",
+     "aliases": [
+      "PS3 8001050F error",
+      "ApocalyPS3",
+      "PS3 2010 bug"
+     ]
+    },
+    {
+     "name": "Pokémon Ruby and Sapphire berry glitch",
+     "aliases": [
+      "berry glitch",
+      "berry program glitch"
+     ]
+    },
+    {
+     "name": "WWE 2K20 New Year bug",
+     "aliases": [
+      "WWE 2K20 Y2K20 bug",
+      "WWE 2K20 2020 crash"
+     ]
+    },
+    {
+     "name": "EA Sports WRC leap day bug",
+     "aliases": [
+      "WRC leap year crash"
+     ]
+    },
+    {
+     "name": "Theatrhythm Final Bar Line leap day bug",
+     "aliases": [
+      "Theatrhythm leap year bug"
+     ]
+    },
+    {
+     "name": "Gran Turismo 7 leap day bug",
+     "aliases": [
+      "GT7 leap year bug"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://bulbapedia.bulbagarden.net/wiki/Berry_glitch",
+     "path": "",
+     "why": "documents the berry glitch"
+    },
+    {
+     "kind": "url",
+     "ref": "https://codeofmatt.com/list-of-2024-leap-day-bugs/",
+     "path": "",
+     "why": "includes games hit in 2024"
+    }
+   ]
+  },
+  {
+   "kind": "Pre-2000 and turn-of-the-millennium date overflows",
+   "why": "The sources are living codebases and general categories, so date failures on retired minicomputers, workstations and early Unix software are absent.",
+   "answers": [
+    {
+     "name": "DATE75",
+     "aliases": [
+      "Year 1975 problem",
+      "TOPS-10 date overflow",
+      "DECsystem-10 12-bit date bug"
+     ]
+    },
+    {
+     "name": "Domain/OS 1997 date bug",
+     "aliases": [
+      "Apollo Domain clock overflow",
+      "Year 1997 problem"
+     ]
+    },
+    {
+     "name": "9/9/99 problem",
+     "aliases": [
+      "9999 bug",
+      "September 9 1999 bug",
+      "nines problem"
+     ]
+    },
+    {
+     "name": "Unix billennium bug",
+     "aliases": [
+      "S1G",
+      "billionth second bug",
+      "September 2001 time_t rollover"
+     ]
+    },
+    {
+     "name": "1989 32,768-day hospital bug",
+     "aliases": [
+      "September 19 1989 bug",
+      "Shared Medical Systems date overflow"
+     ]
+    },
+    {
+     "name": "Year 2000 leap year bug",
+     "aliases": [
+      "February 29 2000 bug",
+      "Y2K leap day bug"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Time_formatting_and_storage_bugs",
+     "path": "",
+     "why": "covers the 1975, 1997, 1999 and 2001 cases"
+    },
+    {
+     "kind": "url",
+     "ref": "https://catless.ncl.ac.uk/Risks/",
+     "path": "",
+     "why": "RISKS Digest archive of period reports"
+    }
+   ]
+  },
+  {
+   "kind": "Pivot-year, encoding and regional-calendar date bugs",
+   "why": "The sources lean on English-language systems code, so payment-card, log-parser and Japanese or Taiwanese calendar problems are not listed.",
+   "answers": [
+    {
+     "name": "Year 2010 problem",
+     "aliases": [
+      "Y2K10",
+      "Y2010",
+      "2010 German bank card bug",
+      "BCD year bug"
+     ]
+    },
+    {
+     "name": "SpamAssassin 2010 bug",
+     "aliases": [
+      "FH_DATE_PAST_20XX",
+      "SpamAssassin Y2K10 bug"
+     ]
+    },
+    {
+     "name": "Year 2020 problem",
+     "aliases": [
+      "Y2K20",
+      "Y2020 bug",
+      "2020 parking meter bug"
+     ]
+    },
+    {
+     "name": "Splunk 2020 timestamp bug",
+     "aliases": [
+      "Splunk Y2K20 bug",
+      "Splunk datetime.xml bug"
+     ]
+    },
+    {
+     "name": "Taiwan Year 100 problem",
+     "aliases": [
+      "Y1C",
+      "Minguo 100 problem",
+      "ROC year 100 bug"
+     ]
+    },
+    {
+     "name": "Showa 100 problem",
+     "aliases": [
+      "Year 2025 problem",
+      "Shōwa 100 bug"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Time_formatting_and_storage_bugs",
+     "path": "",
+     "why": "covers the 2010, 2011, 2020 and 2025 cases"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Year_2000_problem",
+     "path": "",
+     "why": "background on windowing and related bugs"
+    }
+   ]
+  },
+  {
+   "kind": "Satellite navigation and spacecraft time bugs",
+   "why": "Receiver firmware, gpsd and flight software are not among the harvested trees, and the timekeeping categories stop at the general GPS rollover.",
+   "answers": [
+    {
+     "name": "gpsd 2021 rollover bug",
+     "aliases": [
+      "gpsd October 2021 bug",
+      "gpsd 1024-week bug"
+     ]
+    },
+    {
+     "name": "Motorola Oncore leap second bug",
+     "aliases": [
+      "2003 Motorola GPS bug",
+      "Oncore 256-week bug"
+     ]
+    },
+    {
+     "name": "2016 GPS 13-microsecond anomaly",
+     "aliases": [
+      "SVN 23 timing error",
+      "January 2016 GPS timing glitch"
+     ]
+    },
+    {
+     "name": "Deep Impact time overflow",
+     "aliases": [
+      "Deep Impact spacecraft clock bug",
+      "2013 Deep Impact loss"
+     ]
+    },
+    {
+     "name": "Honda Y2K22 clock bug",
+     "aliases": [
+      "Honda 2002 clock bug",
+      "Acura clock bug"
+     ]
+    },
+    {
+     "name": "NYCWiN GPS rollover outage",
+     "aliases": [
+      "New York City Wireless Network outage"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/GPS_week_number_rollover",
+     "path": "",
+     "why": "lists rollover effects and incidents"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Time_formatting_and_storage_bugs",
+     "path": "",
+     "why": "includes GPS and spacecraft cases"
+    }
+   ]
+  },
+  {
+   "kind": "Smartphone and consumer OS date bugs",
+   "why": "The xnu tree covers only the kernel, and no source lists iOS or Android app-level bugs known from press coverage.",
+   "answers": [
+    {
+     "name": "iPhone 1970 bug",
+     "aliases": [
+      "January 1 1970 bug",
+      "iOS 1970 bug",
+      "1970 brick bug"
+     ]
+    },
+    {
+     "name": "iOS New Year's alarm bug",
+     "aliases": [
+      "iPhone 2011 alarm bug",
+      "iPhone New Year alarm glitch"
+     ]
+    },
+    {
+     "name": "iOS 11 December 2 crash bug",
+     "aliases": [
+      "iOS 11.1.2 date bug",
+      "December 2 2017 iPhone bug"
+     ]
+    },
+    {
+     "name": "Android 4.2 missing December bug",
+     "aliases": [
+      "Android December bug",
+      "Jelly Bean December bug"
+     ]
+    },
+    {
+     "name": "iOS 6 Do Not Disturb New Year bug",
+     "aliases": [
+      "Do Not Disturb 2013 bug",
+      "iPhone Do Not Disturb bug"
+     ]
+    },
+    {
+     "name": "Windows Mobile 2016 SMS bug",
+     "aliases": [
+      "Y2K10 SMS bug",
+      "Windows Mobile 2010 text message bug"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/IOS_11",
+     "path": "",
+     "why": "covers the December 2 crash"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Time_formatting_and_storage_bugs",
+     "path": "",
+     "why": "covers phone date failures by year"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,610 @@
+{
+ "cid": "cms",
+ "model": "claude-opus-5-6",
+ "run": "fresh",
+ "gaps": [
+  {
+   "kind": "Recent headless, API-first and Git-based CMSs",
+   "why": "Most are young SaaS or GitHub projects without a Wikipedia article, so Wikipedia categories never list them.",
+   "answers": [
+    {
+     "name": "Hygraph",
+     "aliases": [
+      "GraphCMS"
+     ]
+    },
+    {
+     "name": "DatoCMS",
+     "aliases": [
+      "Dato"
+     ]
+    },
+    {
+     "name": "Decap CMS",
+     "aliases": [
+      "Netlify CMS",
+      "Decap"
+     ]
+    },
+    {
+     "name": "TinaCMS",
+     "aliases": [
+      "Tina",
+      "Tina CMS"
+     ]
+    },
+    {
+     "name": "Keystatic",
+     "aliases": []
+    },
+    {
+     "name": "ButterCMS",
+     "aliases": [
+      "Butter CMS"
+     ]
+    },
+    {
+     "name": "Kontent.ai",
+     "aliases": [
+      "Kentico Kontent",
+      "Kentico Cloud"
+     ]
+    },
+    {
+     "name": "Cosmic",
+     "aliases": [
+      "Cosmic JS",
+      "CosmicJS"
+     ]
+    },
+    {
+     "name": "Sveltia CMS",
+     "aliases": [
+      "Sveltia"
+     ]
+    },
+    {
+     "name": "CloudCannon",
+     "aliases": [
+      "Cloud Cannon"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "jamstack/jamstack.org",
+     "path": "src/site/headless-cms",
+     "why": "one file per headless CMS"
+    },
+    {
+     "kind": "github",
+     "ref": "postlight/awesome-cms",
+     "path": "README.md",
+     "why": "CMS list grouped by language, with headless entries"
+    }
+   ]
+  },
+  {
+   "kind": "Regional CMSs and builders from China, Japan, Korea and Russia",
+   "why": "English Wikipedia categories mostly omit products whose users and documentation are not in English.",
+   "answers": [
+    {
+     "name": "1C-Bitrix",
+     "aliases": [
+      "Bitrix",
+      "Bitrix Site Manager"
+     ]
+    },
+    {
+     "name": "DedeCMS",
+     "aliases": [
+      "Dede CMS",
+      "织梦"
+     ]
+    },
+    {
+     "name": "EmpireCMS",
+     "aliases": [
+      "Empire CMS",
+      "帝国CMS"
+     ]
+    },
+    {
+     "name": "XpressEngine",
+     "aliases": [
+      "Xpress Engine",
+      "XE"
+     ]
+    },
+    {
+     "name": "Gnuboard",
+     "aliases": [
+      "그누보드",
+      "Gnuboard5"
+     ]
+    },
+    {
+     "name": "baserCMS",
+     "aliases": [
+      "baser CMS"
+     ]
+    },
+    {
+     "name": "a-blog cms",
+     "aliases": [
+      "ablogcms"
+     ]
+    },
+    {
+     "name": "DataLife Engine",
+     "aliases": [
+      "DLE"
+     ]
+    },
+    {
+     "name": "UMI.CMS",
+     "aliases": [
+      "UMI CMS"
+     ]
+    },
+    {
+     "name": "InstantCMS",
+     "aliases": [
+      "Instant CMS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://w3techs.com/technologies/overview/content_management",
+     "path": "",
+     "why": "worldwide CMS usage table, including regional products"
+    },
+    {
+     "kind": "github",
+     "ref": "enthec/webappanalyzer",
+     "path": "src/technologies",
+     "why": "site-detection fingerprints with a CMS category tag"
+    }
+   ]
+  },
+  {
+   "kind": "Newer no-code and AI hosted site builders",
+   "why": "These are recent commercial startups, while the wiki categories favour older, notable or free software.",
+   "answers": [
+    {
+     "name": "Tilda",
+     "aliases": [
+      "Tilda Publishing"
+     ]
+    },
+    {
+     "name": "Durable",
+     "aliases": [
+      "Durable AI"
+     ]
+    },
+    {
+     "name": "Dorik",
+     "aliases": []
+    },
+    {
+     "name": "Typedream",
+     "aliases": []
+    },
+    {
+     "name": "Umso",
+     "aliases": [
+      "Landen"
+     ]
+    },
+    {
+     "name": "Unicorn Platform",
+     "aliases": []
+    },
+    {
+     "name": "Softr",
+     "aliases": []
+    },
+    {
+     "name": "Super",
+     "aliases": [
+      "Super.so"
+     ]
+    },
+    {
+     "name": "Strikingly",
+     "aliases": []
+    },
+    {
+     "name": "Readymag",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.g2.com/categories/website-builder",
+     "path": "",
+     "why": "commercial website builder directory"
+    },
+    {
+     "kind": "github",
+     "ref": "enthec/webappanalyzer",
+     "path": "src/technologies",
+     "why": "tags hosted builders as page builders or CMSs"
+    }
+   ]
+  },
+  {
+   "kind": "Hosted commercial store builders",
+   "why": "The only e-commerce source is the free-software category, which excludes proprietary SaaS shops.",
+   "answers": [
+    {
+     "name": "Volusion",
+     "aliases": []
+    },
+    {
+     "name": "Ecwid",
+     "aliases": [
+      "Ecwid by Lightspeed"
+     ]
+    },
+    {
+     "name": "Shift4Shop",
+     "aliases": [
+      "3dcart",
+      "3D Cart"
+     ]
+    },
+    {
+     "name": "Big Cartel",
+     "aliases": [
+      "BigCartel"
+     ]
+    },
+    {
+     "name": "Shoplazza",
+     "aliases": []
+    },
+    {
+     "name": "SHOPLINE",
+     "aliases": [
+      "Shop Line"
+     ]
+    },
+    {
+     "name": "Nuvemshop",
+     "aliases": [
+      "Tiendanube"
+     ]
+    },
+    {
+     "name": "Cafe24",
+     "aliases": [
+      "Cafe 24"
+     ]
+    },
+    {
+     "name": "Sellfy",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.g2.com/categories/e-commerce-platforms",
+     "path": "",
+     "why": "commercial e-commerce platform directory"
+    },
+    {
+     "kind": "github",
+     "ref": "enthec/webappanalyzer",
+     "path": "src/technologies",
+     "why": "has an e-commerce category tag"
+    }
+   ]
+  },
+  {
+   "kind": "Small open-source CMSs: flat-file or tied to one framework",
+   "why": "They live on GitHub and in package registries and are rarely notable enough for a Wikipedia article.",
+   "answers": [
+    {
+     "name": "Bludit",
+     "aliases": []
+    },
+    {
+     "name": "Automad",
+     "aliases": []
+    },
+    {
+     "name": "Typemill",
+     "aliases": []
+    },
+    {
+     "name": "HTMLy",
+     "aliases": []
+    },
+    {
+     "name": "WonderCMS",
+     "aliases": [
+      "Wonder CMS"
+     ]
+    },
+    {
+     "name": "Datenstrom Yellow",
+     "aliases": [
+      "Yellow CMS"
+     ]
+    },
+    {
+     "name": "Piranha CMS",
+     "aliases": [
+      "Piranha"
+     ]
+    },
+    {
+     "name": "Camaleon CMS",
+     "aliases": [
+      "Camaleon"
+     ]
+    },
+    {
+     "name": "Alchemy CMS",
+     "aliases": [
+      "AlchemyCMS"
+     ]
+    },
+    {
+     "name": "Twill",
+     "aliases": [
+      "Twill CMS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "postlight/awesome-cms",
+     "path": "README.md",
+     "why": "open-source CMSs grouped by language"
+    },
+    {
+     "kind": "github",
+     "ref": "awesome-selfhosted/awesome-selfhosted",
+     "path": "README.md",
+     "why": "has CMS and blogging platform sections"
+    }
+   ]
+  },
+  {
+   "kind": "Desktop website builder applications",
+   "why": "They are filed as HTML editors or Mac and Windows software, not as CMSs or website management.",
+   "answers": [
+    {
+     "name": "iWeb",
+     "aliases": [
+      "Apple iWeb"
+     ]
+    },
+    {
+     "name": "RapidWeaver",
+     "aliases": [
+      "Rapid Weaver"
+     ]
+    },
+    {
+     "name": "Sandvox",
+     "aliases": [
+      "Karelia Sandvox"
+     ]
+    },
+    {
+     "name": "Mobirise",
+     "aliases": []
+    },
+    {
+     "name": "WebSite X5",
+     "aliases": [
+      "Incomedia WebSite X5"
+     ]
+    },
+    {
+     "name": "NetObjects Fusion",
+     "aliases": [
+      "NetObjects"
+     ]
+    },
+    {
+     "name": "Microsoft FrontPage",
+     "aliases": [
+      "FrontPage"
+     ]
+    },
+    {
+     "name": "Blocs",
+     "aliases": [
+      "Blocs for Mac"
+     ]
+    },
+    {
+     "name": "Serif WebPlus",
+     "aliases": [
+      "WebPlus"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:HTML editors",
+     "path": "",
+     "why": "holds visual desktop site tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://alternativeto.net/software/rapidweaver/",
+     "path": "",
+     "why": "lists comparable desktop builders"
+    }
+   ]
+  },
+  {
+   "kind": "Proprietary enterprise web content management suites, including renamed ones",
+   "why": "Many were acquired or renamed, so Wikipedia covers them under the vendor's article or not at all.",
+   "answers": [
+    {
+     "name": "TeamSite",
+     "aliases": [
+      "Interwoven TeamSite",
+      "OpenText TeamSite"
+     ]
+    },
+    {
+     "name": "Vignette StoryServer",
+     "aliases": [
+      "StoryServer"
+     ]
+    },
+    {
+     "name": "RedDot",
+     "aliases": [
+      "RedDot CMS",
+      "OpenText Web Site Management"
+     ]
+    },
+    {
+     "name": "FatWire Content Server",
+     "aliases": [
+      "FatWire",
+      "Oracle WebCenter Sites"
+     ]
+    },
+    {
+     "name": "Tridion",
+     "aliases": [
+      "SDL Tridion",
+      "Tridion Sites"
+     ]
+    },
+    {
+     "name": "CoreMedia",
+     "aliases": [
+      "CoreMedia CMS",
+      "CoreMedia Content Cloud"
+     ]
+    },
+    {
+     "name": "FirstSpirit",
+     "aliases": [
+      "e-Spirit FirstSpirit"
+     ]
+    },
+    {
+     "name": "Crownpeak",
+     "aliases": [
+      "CrownPeak CMS"
+     ]
+    },
+    {
+     "name": "Percussion CMS",
+     "aliases": [
+      "Percussion Rhythmyx",
+      "Rhythmyx"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.g2.com/categories/web-content-management",
+     "path": "",
+     "why": "commercial web content management directory"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_content_management_systems",
+     "path": "",
+     "why": "has a proprietary section with names lacking their own category entry"
+    }
+   ]
+  },
+  {
+   "kind": "Hosted blogging services, both defunct and new indie ones",
+   "why": "The blog source covers blog software, while hosted services are filed under blog hosting or have no article.",
+   "answers": [
+    {
+     "name": "Posterous",
+     "aliases": [
+      "Posterous Spaces"
+     ]
+    },
+    {
+     "name": "Xanga",
+     "aliases": []
+    },
+    {
+     "name": "TypePad",
+     "aliases": [
+      "Type Pad"
+     ]
+    },
+    {
+     "name": "Svbtle",
+     "aliases": []
+    },
+    {
+     "name": "Bear Blog",
+     "aliases": [
+      "Bear",
+      "bearblog.dev"
+     ]
+    },
+    {
+     "name": "Write.as",
+     "aliases": [
+      "Writeas"
+     ]
+    },
+    {
+     "name": "Micro.blog",
+     "aliases": [
+      "Microblog"
+     ]
+    },
+    {
+     "name": "Hashnode",
+     "aliases": []
+    },
+    {
+     "name": "Mataroa",
+     "aliases": [
+      "mataroa.blog"
+     ]
+    },
+    {
+     "name": "Pika",
+     "aliases": [
+      "pika.page"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Blog hosting services",
+     "path": "",
+     "why": "hosted blog platforms, past and present"
+    },
+    {
+     "kind": "url",
+     "ref": "https://wiki.archiveteam.org/index.php/Deathwatch",
+     "path": "",
+     "why": "lists shut-down hosted services"
+    }
+   ]
+  }
+ ]
+}

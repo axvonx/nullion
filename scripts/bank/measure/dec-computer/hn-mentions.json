@@ -1,30 +1,82 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "AlphaServer": [
    "alphaserver",
    15
   ],
+  "AlphaServer 1000": [
+   "alphaserver 1000",
+   1
+  ],
+  "AlphaServer 2100A": [
+   "alphaserver 2100a",
+   1
+  ],
+  "AlphaServer 4100": [
+   "alphaserver 4100",
+   1
+  ],
   "AlphaServer 8400": [
    "alphaserver 8400",
+   2
+  ],
+  "AlphaServer ES40": [
+   "alphaserver es40",
    2
   ],
   "AlphaStation": [
    "alphastation",
    10
   ],
+  "AlphaStation 200": [
+   "alphastation 200",
+   1
+  ],
+  "AlphaStation 200 4/233": [
+   "alphastation 200 4/233",
+   1
+  ],
   "AlphaStation 600": [
    "alphastation 600",
    2
+  ],
+  "DEC Multia": [
+   "multia",
+   6
+  ],
+  "DEC Personal Workstation 600au": [
+   "personal workstation 600au",
+   1
+  ],
+  "DEC Professional": [
+   "dec professional",
+   5
   ],
   "DECSYSTEM-20": [
    "dec-20",
    52
   ],
+  "DECSYSTEM-2060": [
+   "decsystem-2060",
+   2
+  ],
   "DECmate": [
    "decmate",
    4
+  ],
+  "DECmate II": [
+   "decmate ii",
+   2
+  ],
+  "DECpc": [
+   "decpc",
+   2
+  ],
+  "DECpc AXP 150": [
+   "decpc axp 150",
+   1
   ],
   "DECstation": [
    "decstation",
@@ -34,21 +86,49 @@
    "decstation 2100",
    1
   ],
+  "DECstation 5000 Model 240": [
+   "decstation 5000/240",
+   1
+  ],
+  "DS10": [
+   "alphaserver ds10",
+   1
+  ],
+  "Digital Celebris": [
+   "digital celebris",
+   1
+  ],
+  "Digital Network Appliance Reference Design": [
+   "dnard",
+   1
+  ],
+  "LINC-8": [
+   "linc-8",
+   3
+  ],
   "LSI-11": [
    "lsi-11",
    14
+  ],
+  "LSI-11/23": [
+   "lsi-11/23",
+   1
   ],
   "MicroVAX": [
    "microvax",
    16
   ],
+  "MicroVAX 2000": [
+   "microvax 2000",
+   1
+  ],
+  "MicroVAX 3400": [
+   "microvax 3400",
+   1
+  ],
   "MicroVAX II": [
    "uvax ii",
    1
-  ],
-  "Multia": [
-   "multia",
-   6
   ],
   "PDP-1": [
    "pdp-1",
@@ -65,6 +145,18 @@
   "PDP-11/03": [
    "pdp-11/03",
    2
+  ],
+  "PDP-11/04": [
+   "pdp-11/04",
+   1
+  ],
+  "PDP-11/05": [
+   "pdp-11/05",
+   2
+  ],
+  "PDP-11/10": [
+   "pdp-11/10",
+   3
   ],
   "PDP-11/20": [
    "pdp-11/20",
@@ -102,9 +194,17 @@
    "pdp-12",
    5
   ],
+  "PDP-14": [
+   "pdp-14",
+   1
+  ],
   "PDP-15": [
    "pdp-15",
    4
+  ],
+  "PDP-16": [
+   "pdp-16",
+   1
   ],
   "PDP-4": [
    "pdp-4",
@@ -134,12 +234,20 @@
    "pdp-8/e",
    4
   ],
+  "PDP-8/F": [
+   "pdp-8/f",
+   1
+  ],
   "PDP-8/I": [
    "pdp-8/i",
    4
   ],
   "PDP-8/L": [
    "pdp-8/l",
+   1
+  ],
+  "PDP-8/M": [
+   "pdp-8/m",
    1
   ],
   "PDP-8/S": [
@@ -149,6 +257,14 @@
   "PDP-9": [
    "pdp-9",
    5
+  ],
+  "PRO-325": [
+   "pro-325",
+   1
+  ],
+  "PRO-380": [
+   "dec professional 380",
+   2
   ],
   "Professional 300": [
    "pro-300",
@@ -164,6 +280,38 @@
   ],
   "VAX": [
    "vax11",
+   1
+  ],
+  "VAX 10000": [
+   "vax 10000",
+   1
+  ],
+  "VAX 10000 Model 600": [
+   "vax 10000",
+   1
+  ],
+  "VAX 6000": [
+   "vax 6000",
+   1
+  ],
+  "VAX 7000": [
+   "vax 7000",
+   1
+  ],
+  "VAX 7000 and VAX 10000": [
+   "vax 7000",
+   1
+  ],
+  "VAX 7000/10000": [
+   "vax 7000",
+   1
+  ],
+  "VAX 8000": [
+   "vax 8000",
+   3
+  ],
+  "VAX 8000 series": [
+   "vax 8000 series",
    1
   ],
   "VAX 8600": [
@@ -190,17 +338,69 @@
    "vax-11/750",
    3
   ],
+  "VAX-11/782": [
+   "vax-11/782",
+   1
+  ],
   "VAX-11/785": [
    "vax-11/785",
+   1
+  ],
+  "VAXmate": [
+   "vaxmate",
+   1
+  ],
+  "VAXserver": [
+   "vaxserver",
+   1
+  ],
+  "VAXserver 3000": [
+   "vaxserver 3000",
    1
   ],
   "VAXstation": [
    "vaxstation",
    19
   ],
+  "VAXstation 3100": [
+   "vaxstation 3100",
+   3
+  ],
+  "VAXstation 3100 Model 76": [
+   "vaxstation 3100 m76",
+   1
+  ],
+  "VAXstation 3200": [
+   "vaxstation 3200",
+   1
+  ],
+  "VAXstation 3200/3500": [
+   "vaxstation 3200",
+   1
+  ],
   "VAXstation 4000": [
    "vaxstation 4000",
    3
+  ],
+  "VAXstation 4000 Model 30": [
+   "vaxstation 4000/30",
+   1
+  ],
+  "VAXstation 4000 Model 60": [
+   "vaxstation 4000/60",
+   3
+  ],
+  "VAXstation 4000 Model 90A": [
+   "vaxstation 4000/90a",
+   1
+  ],
+  "VAXstation II": [
+   "vaxstation ii",
+   1
+  ],
+  "VAXstation II/GPX": [
+   "vaxstation ii/gpx",
+   1
   ]
  },
  "since": "2024-12-01"

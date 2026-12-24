@@ -29,3 +29,54 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-18
 
 - Zaurus OS | Zaurus (suggested: leak) — Zaurus is Sharp's PDA hardware line; its OSes were Embedix, Qtopia, OpenZaurus
+
+## 2026-12-23
+
+- OPIE (suggested: race) — GUI environment on Linux for Zaurus, not an OS
+- Pen Windows (suggested: leak) — Pen extension to desktop Windows 3.1, not its own OS
+- UIQ (suggested: race) — UI platform layered on Symbian, not an OS
+- ARX (suggested: heisenbug) — Acorn desktop OS, not mobile.
+- AspireOS (suggested: race) — Not a mobile OS.
+- ChromeOS (suggested: leak) — Desktop/laptop OS.
+- DSOS (suggested: heisenbug) — Not a mobile OS.
+- Darbat (suggested: heisenbug) — Research kernel port, not a phone OS.
+- DioneOS (suggested: heisenbug) — Embedded RTOS.
+- Exec ExecSG (suggested: heisenbug) — Kernel component fragment.
+- ExecSG (suggested: heisenbug) — Kernel component.
+- Fedora Mobility (suggested: heisenbug) — Fedora special interest group, not a distinct named OS
+- FunkOS (suggested: heisenbug) — Embedded RTOS.
+- HongMeng Kernel (suggested: race) — Kernel component, out of scope.
+- Hydra (suggested: heisenbug) — Ambiguous non-mobile-OS name.
+- HyperOS (suggested: npe) — MIUI successor, Android custom skin; skins are out
+- JX (suggested: heisenbug) — Research Java OS, not mobile.
+- JavaOS (suggested: race) — Embedded Java OS, not phone OS.
+- MagicOS (suggested: leak) — Honor Android skin, like EMUI.
+- MeikOS (suggested: heisenbug) — Not a mobile OS.
+- Micro T-Kernel (suggested: race) — Embedded RTOS kernel.
+- MicroEmpix (suggested: heisenbug) — Not a mobile OS.
+- MontaVista (suggested: race) — Embedded Linux vendor.
+- NLTSS (suggested: heisenbug) — Livermore mainframe OS, not mobile
+- NuKernel (suggested: race) — Symbian kernel component, out as kernel
+- Nucleus RTOS (suggested: race) — Generic embedded RTOS, not a phone OS
+- Enea OSE | OSE (suggested: race) — Embedded RTOS, not a phone OS
+- Oniro OS (suggested: race) — OpenHarmony distribution for embedded and IoT, not phones
+- Ångström | OpenEmbedded Ångström (suggested: race) — Embedded Linux distribution, out as a Linux distro
+- Osaris (suggested: heisenbug) — A PDA device, not an operating system
+- PX5 RTOS (suggested: heisenbug) — Generic embedded RTOS
+- PackageForge (suggested: race) — Symbian packaging tool, not an OS
+- Phantom OS (suggested: race) — Experimental general OS, not mobile
+- PowerUP (suggested: heisenbug) — Amiga PowerPC accelerator, not an OS
+- QNX (suggested: leak) — General-purpose embedded RTOS; BlackBerry 10 is the mobile OS
+- Quark (suggested: heisenbug) — Not a mobile OS
+- REAL/32 (suggested: heisenbug) — DOS-family desktop OS
+- SH-Mobile (suggested: race) — Renesas chip family, not an OS
+- Symaptic (suggested: heisenbug) — Not a mobile OS; Symbian-related vendor name
+- T-Kernel (suggested: race) — Embedded RTOS kernel
+- TRON (suggested: leak) — Embedded OS architecture family, not a phone OS
+- ThreadX (suggested: race) — Embedded RTOS
+- Tinix (suggested: race) — Not a mobile OS
+- UIQ Technology (suggested: race) — Company; UIQ is a UI layer, not an OS
+- Verve (suggested: heisenbug) — Not a mobile OS
+- Wombat (suggested: heisenbug) — L4 microkernel system, not a phone OS
+- Nucleus (suggested: race) — Generic RTOS name
+- pSOS (suggested: race) — Embedded RTOS

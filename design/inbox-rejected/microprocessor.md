@@ -1192,3 +1192,81 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-22
 
 - DEC F-11 (suggested: race) — F-11 was a multi-chip PDP-11 chipset, not a single-chip CPU.
+
+## 2026-12-23
+
+- Am2900 (suggested: race) — Bit-slice family, not a single-chip CPU.
+- Athlon MP 1000 (suggested: heisenbug) — SKU of Athlon MP brand.
+- Athlon MP 1200 (suggested: heisenbug) — SKU of Athlon MP brand.
+- Athlon MP 1500+ (suggested: race) — SKU of Athlon MP brand.
+- Athlon MP 1600+ (suggested: race) — SKU of Athlon MP brand.
+- Athlon MP 1800+ (suggested: race) — SKU of Athlon MP brand.
+- Athlon MP 1900+ (suggested: race) — SKU of Athlon MP brand.
+- Athlon MP 2000+ (suggested: race) — SKU of Athlon MP brand.
+- Athlon MP 2100+ (suggested: race) — SKU of Athlon MP brand.
+- Athlon MP 2200+ (suggested: race) — Athlon MP SKU rating; part number, out of scope
+- Athlon MP 2400+ (suggested: race) — Athlon MP SKU rating; part number, out of scope
+- Athlon MP 2600+ (suggested: race) — Athlon MP SKU rating; part number, out of scope
+- Athlon MP 2800+ (suggested: race) — Athlon MP SKU rating; part number, out of scope
+- Athlon SFF 1000 (suggested: heisenbug) — Athlon SFF SKU; part number, out of scope
+- Athlon SFF 1100 (suggested: heisenbug) — Athlon SFF SKU; part number, out of scope
+- Athlon SFF 1200 (suggested: heisenbug) — Athlon SFF SKU; part number, out of scope
+- Athlon SFF 1500+ (suggested: heisenbug) — Athlon SFF SKU; part number, out of scope
+- Athlon SFF 1600+ (suggested: heisenbug) — Athlon SFF SKU; part number, out of scope
+- Athlon XP 1500+ (suggested: race) — Athlon XP SKU rating; part number, out of scope
+- Athlon XP 1600+ (suggested: race) — Athlon XP SKU rating; part number, out of scope
+- Athlon XP 1700+ (suggested: race) — Athlon XP SKU rating; part number, out of scope
+- Athlon XP 1800+ (suggested: race) — Athlon XP SKU rating; part number, out of scope
+- Athlon XP 1900+ (suggested: race) — Athlon XP SKU rating; part number, out of scope
+- Athlon XP 2000+ (suggested: race) — Athlon XP SKU rating; part number, out of scope
+- Athlon XP 2100+ (suggested: race) — Athlon XP SKU rating; part number, out of scope
+- Athlon XP 2200+ (suggested: race) — Athlon XP SKU rating; part number, out of scope
+- Athlon XP 2400+ (suggested: race) — Athlon XP SKU rating; part number, out of scope
+- Athlon XP 2500+ (suggested: race) — Athlon XP SKU rating; part number, out of scope
+- Athlon XP 2600+ (suggested: race) — Athlon XP SKU rating; part number, out of scope
+- Athlon XP 2700+ (suggested: race) — Athlon XP SKU rating; part number, out of scope
+- Athlon XP 2800+ (suggested: race) — Athlon XP SKU rating; part number, out of scope
+- Athlon XP 2900+ | Athlon XP 2900+ [ 2 ] [ 5 ] (suggested: race) — Athlon XP SKU rating with footnote markers; out of scope
+- Athlon XP 3000+ (suggested: race) — Athlon XP SKU rating; part number, out of scope
+- Athlon XP 3100+ (suggested: race) — Athlon XP SKU rating; part number, out of scope
+- Athlon XP 3200+ (suggested: race) — Athlon XP SKU rating; part number, out of scope
+- Athlon XP SFF 1500+ (suggested: heisenbug) — Athlon XP SFF SKU; part number, out of scope
+- Athlon XP SFF 1600+ (suggested: heisenbug) — Athlon XP SFF SKU; part number, out of scope
+- Athlon XP SFF 1700+ (suggested: heisenbug) — Athlon XP SFF SKU; part number, out of scope
+- Athlon XP SFF 1800+ (suggested: heisenbug) — Athlon XP SFF SKU; part number, out of scope
+- Athlon XP-M 1000 (suggested: heisenbug) — Athlon XP-M SKU; part number, out of scope
+- Athlon XP-M 1200+ (suggested: heisenbug) — Athlon XP-M SKU; part number, out of scope
+- Athlon XP-M 1500+ (suggested: heisenbug) — Athlon XP-M SKU; part number, out of scope
+- Athlon XP-M 1600+ (suggested: heisenbug) — Athlon XP-M SKU; part number, out of scope
+- Athlon XP-M 1700+ (suggested: heisenbug) — Athlon XP-M SKU; part number, out of scope
+- Athlon XP-M 1800+ (suggested: heisenbug) — Athlon XP-M SKU; part number, out of scope
+- Athlon XP-M 1900+ (suggested: heisenbug) — Athlon XP-M SKU; part number, out of scope
+- Athlon XP-M 2000+ (suggested: heisenbug) — Athlon XP-M SKU; part number, out of scope
+- Athlon XP-M 2100+ (suggested: heisenbug) — Athlon XP-M SKU; part number, out of scope
+- Athlon XP-M 2200+ (suggested: heisenbug) — Athlon XP-M SKU; part number, out of scope
+- Athlon XP-M 2400+ (suggested: heisenbug) — SKU/model rating of Athlon brand; part number, out of scope
+- Athlon XP-M 2500+ (suggested: heisenbug) — SKU/model rating of Athlon brand; part number, out of scope
+- Athlon XP-M 2600+ (suggested: heisenbug) — SKU/model rating of Athlon brand; part number, out of scope
+- Athlon XP-M 2800+ (suggested: heisenbug) — SKU/model rating of Athlon brand; part number, out of scope
+- Athlon XP-M 3000+ (suggested: heisenbug) — SKU/model rating of Athlon brand; part number, out of scope
+- Athlon XP-M 3100+ (suggested: race) — SKU/model rating of Athlon brand; part number, out of scope
+- Athlon XP-M 950 (suggested: race) — SKU of Athlon brand; part number, out of scope
+- Low-power Athlon XP 2200+ (suggested: race) — SKU of Athlon brand; part number, out of scope
+- Low-power Athlon XP 2400+ (suggested: race) — SKU of Athlon brand; part number, out of scope
+- Low-power Athlon XP 2500+ (suggested: race) — SKU of Athlon brand; part number, out of scope
+- Low-power Athlon XP 2600+ (suggested: race) — SKU of Athlon brand; part number, out of scope
+- Low-power Athlon XP 2800+ (suggested: race) — SKU of Athlon brand; part number, out of scope
+- Low-power Athlon XP 3000+ (suggested: race) — SKU of Athlon brand; part number, out of scope
+- Mobile Athlon 4 1000 (suggested: race) — SKU of Athlon brand; part number, out of scope
+- Mobile Athlon 4 1100 (suggested: race) — SKU of Athlon brand; part number, out of scope
+- Mobile Athlon 4 1200 (suggested: race) — SKU of Athlon brand; part number, out of scope
+- Mobile Athlon 4 850 (suggested: race) — SKU of Athlon brand; part number, out of scope
+- Mobile Athlon 4 900 (suggested: race) — SKU of Athlon brand; part number, out of scope
+- Mobile Athlon 4 950 (suggested: race) — SKU of Athlon brand; part number, out of scope
+- Mobile Athlon XP 1400+ (suggested: race) — SKU/model rating of Athlon brand; part number, out of scope
+- Mobile Athlon XP 1500+ (suggested: race) — SKU/model rating of Athlon brand; part number, out of scope
+- Mobile Athlon XP 1600+ (suggested: race) — SKU/model rating of Athlon brand; part number, out of scope
+- Mobile Athlon XP 1700+ (suggested: race) — SKU/model rating of Athlon brand; part number, out of scope
+- Mobile Athlon XP 1800+ (suggested: leak) — SKU/model rating of Athlon brand; part number, out of scope
+- Mobile Athlon XP 1900+ (suggested: race) — SKU/model rating of Athlon brand; part number, out of scope
+- Ryzen Threadripper | Threadripper (suggested: npe) — Ryzen sub-brand spanning many generations, like Pentium; a product line

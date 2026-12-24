@@ -1,0 +1,24 @@
+--- opus call, 54s, exit 0, prompt 9002 chars, stdout 8019 chars
+: "Long-lived Western codebases do not refer to trackers launched lately or used mainly in China, Japan or Russia.", "answers": [
+{"name": "Plane", "aliases": ["plane.so", "makeplane"]},
+{"name": "Huly", "aliases": ["Huly Platform"]},
+{"name": "ZenTao", "aliases": ["Zen Tao", "Chandao"]},
+{"name": "TAPD", "aliases": ["Tencent TAPD"]},
+{"name": "PingCode", "aliases": ["Ping Code"]},
+{"name": "Backlog", "aliases": ["Nulab Backlog"]},
+{"name": "Yandex Tracker", "aliases": ["Yandex.Tracker"]}],
+"sources": [
+{"kind": "url", "ref": "https://github.com/topics/issue-tracker", "path": "", "why": "topic page surfaces recent trackers"},
+{"kind": "url", "ref": "https://github.com/topics/bug-tracker", "path": "", "why": "topic page includes regional projects"}]},
+{"kind": "visual website-feedback bug trackers", "why": "These are browser-widget products for web agencies and testers, a medium that systems codebases never mention.", "answers": [
+{"name": "BugHerd", "aliases": ["Bug Herd"]},
+{"name": "Marker.io", "aliases": ["Marker"]},
+{"name": "Usersnap", "aliases": ["User Snap"]},
+{"name": "Userback", "aliases": ["User Back"]},
+{"name": "Jam", "aliases": ["jam.dev"]},
+{"name": "Gleap", "aliases": ["gleap.io"]}],
+"sources": [
+{"kind": "url", "ref": "https://marker.io/blog/bug-tracking-tools", "path": "", "why": "vendor roundup of bug tracking tools"},
+{"kind": "url", "ref": "https://www.g2.com/categories/bug-tracking", "path": "", "why": "commercial product directory for the category"}]}
+]}
+stderr: usage: 6771 in, 4898 out

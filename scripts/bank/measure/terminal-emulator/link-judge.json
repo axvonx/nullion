@@ -28,5 +28,15 @@
   "title": "ITerm2",
   "verdict": "own",
   "about": "iTerm2 macOS terminal emulator"
+ },
+ "Termux": {
+  "title": "Termux",
+  "verdict": "own",
+  "about": "Termux Android terminal emulator app itself"
+ },
+ "Telemate": {
+  "title": "Terminal_emulator",
+  "verdict": "parent",
+  "about": "General article on terminal emulators, Telemate is one"
  }
 }

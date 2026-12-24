@@ -1,0 +1,576 @@
+{
+ "cid": "lossless-compression-algorithm",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "lossless audio codecs",
+   "why": "Lossless audio codecs are filed under audio-codec categories rather than the generic algorithm categories, and lzbench only benchmarks general-purpose byte compressors.",
+   "answers": [
+    {
+     "name": "WavPack",
+     "aliases": [
+      "WV"
+     ]
+    },
+    {
+     "name": "TTA",
+     "aliases": [
+      "True Audio"
+     ]
+    },
+    {
+     "name": "OptimFROG",
+     "aliases": [
+      "OFR"
+     ]
+    },
+    {
+     "name": "Shorten",
+     "aliases": [
+      "SHN"
+     ]
+    },
+    {
+     "name": "MPEG-4 ALS",
+     "aliases": [
+      "ALS",
+      "Audio Lossless Coding"
+     ]
+    },
+    {
+     "name": "TAK",
+     "aliases": [
+      "Tom's lossless Audio Kompressor"
+     ]
+    },
+    {
+     "name": "Meridian Lossless Packing",
+     "aliases": [
+      "MLP"
+     ]
+    },
+    {
+     "name": "Dolby TrueHD",
+     "aliases": [
+      "TrueHD"
+     ]
+    },
+    {
+     "name": "DTS-HD Master Audio",
+     "aliases": [
+      "DTS-HD MA"
+     ]
+    },
+    {
+     "name": "LA",
+     "aliases": [
+      "Lossless Audio"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Lossless audio codecs",
+     "path": "",
+     "why": "enumerates lossless audio codecs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_codecs",
+     "path": "",
+     "why": "lossless audio section lists the codecs"
+    }
+   ]
+  },
+  {
+   "kind": "OS and game-vendor proprietary compressors",
+   "why": "Closed or vendor-internal formats from Microsoft, RAD and Apple rarely get Wikipedia articles or a place in lzbench.",
+   "answers": [
+    {
+     "name": "LZX",
+     "aliases": []
+    },
+    {
+     "name": "LZNT1",
+     "aliases": []
+    },
+    {
+     "name": "Xpress",
+     "aliases": [
+      "XPRESS",
+      "LZ77+Huffman"
+     ]
+    },
+    {
+     "name": "LZMS",
+     "aliases": []
+    },
+    {
+     "name": "Quantum",
+     "aliases": []
+    },
+    {
+     "name": "Kraken",
+     "aliases": [
+      "Oodle Kraken"
+     ]
+    },
+    {
+     "name": "Mermaid",
+     "aliases": [
+      "Oodle Mermaid"
+     ]
+    },
+    {
+     "name": "Selkie",
+     "aliases": [
+      "Oodle Selkie"
+     ]
+    },
+    {
+     "name": "Leviathan",
+     "aliases": [
+      "Oodle Leviathan"
+     ]
+    },
+    {
+     "name": "LZVN",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ebiggers/wimlib",
+     "path": "src",
+     "why": "LZX, XPRESS and LZMS compressor sources"
+    },
+    {
+     "kind": "github",
+     "ref": "powzix/ooz",
+     "path": "",
+     "why": "open decoders for Oodle Kraken, Mermaid, Selkie and Leviathan"
+    },
+    {
+     "kind": "github",
+     "ref": "lzfse/lzfse",
+     "path": "src",
+     "why": "Apple LZVN encoder and decoder"
+    }
+   ]
+  },
+  {
+   "kind": "modem, network-link and tape-drive standards",
+   "why": "These algorithms live in RFCs, ITU and ECMA standards and hardware, not in software compression categories or benchmarks.",
+   "answers": [
+    {
+     "name": "LZS",
+     "aliases": [
+      "Stac",
+      "Lempel-Ziv-Stac"
+     ]
+    },
+    {
+     "name": "MPPC",
+     "aliases": [
+      "Microsoft Point-to-Point Compression"
+     ]
+    },
+    {
+     "name": "Predictor",
+     "aliases": [
+      "PPP Predictor"
+     ]
+    },
+    {
+     "name": "V.42bis",
+     "aliases": []
+    },
+    {
+     "name": "V.44",
+     "aliases": []
+    },
+    {
+     "name": "ALDC",
+     "aliases": [
+      "Adaptive Lossless Data Compression"
+     ]
+    },
+    {
+     "name": "SLDC",
+     "aliases": [
+      "Streaming Lossless Data Compression"
+     ]
+    },
+    {
+     "name": "DCLZ",
+     "aliases": []
+    },
+    {
+     "name": "842",
+     "aliases": [
+      "IBM 842"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/rfc-index.xml",
+     "path": "",
+     "why": "RFC titles name PPP Predictor, Stac LZS and MPPC"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src",
+     "path": "lib/842",
+     "why": "842 compressor implementation"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.ecma-international.org/publications-and-standards/standards/",
+     "path": "",
+     "why": "ECMA-151 DCLZ, ECMA-222 ALDC and ECMA-321 SLDC"
+    }
+   ]
+  },
+  {
+   "kind": "retro archiver methods and 8-bit crunchers",
+   "why": "DOS, CP/M, Amiga and 8-bit-era methods and demoscene packers predate the sources and have little documentation outside archive-format and demoscene lore.",
+   "answers": [
+    {
+     "name": "Implode",
+     "aliases": [
+      "Imploding",
+      "PKWARE DCL"
+     ]
+    },
+    {
+     "name": "Shrink",
+     "aliases": [
+      "Shrinking"
+     ]
+    },
+    {
+     "name": "Reduce",
+     "aliases": [
+      "Reducing"
+     ]
+    },
+    {
+     "name": "Squeeze",
+     "aliases": [
+      "SQ"
+     ]
+    },
+    {
+     "name": "LH5",
+     "aliases": [
+      "LZH",
+      "-lh5-"
+     ]
+    },
+    {
+     "name": "Exomizer",
+     "aliases": []
+    },
+    {
+     "name": "ZX0",
+     "aliases": []
+    },
+    {
+     "name": "ZX7",
+     "aliases": []
+    },
+    {
+     "name": "aPLib",
+     "aliases": [
+      "aPack"
+     ]
+    },
+    {
+     "name": "Pucrunch",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/git/libmagic",
+     "path": "magic/Magdir/archive",
+     "why": "magic entries for LHarc, squeezed, crunched and packer formats"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_archive_formats",
+     "path": "",
+     "why": "lists archivers and their methods"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/einar-saukas/ZX0",
+     "path": "",
+     "why": "ZX0 and its predecessor ZX7"
+    }
+   ]
+  },
+  {
+   "kind": "integer codes for inverted indexes",
+   "why": "Posting-list codecs from information-retrieval papers sit in research libraries, not in general compression categories or byte-stream benchmarks.",
+   "answers": [
+    {
+     "name": "Simple-9",
+     "aliases": [
+      "Simple9",
+      "S9"
+     ]
+    },
+    {
+     "name": "Simple-16",
+     "aliases": [
+      "Simple16",
+      "S16"
+     ]
+    },
+    {
+     "name": "Simple-8b",
+     "aliases": [
+      "Simple8b"
+     ]
+    },
+    {
+     "name": "PForDelta",
+     "aliases": [
+      "PFOR",
+      "PFD"
+     ]
+    },
+    {
+     "name": "NewPFD",
+     "aliases": [
+      "NewPFOR"
+     ]
+    },
+    {
+     "name": "OptPFD",
+     "aliases": [
+      "OptPFOR"
+     ]
+    },
+    {
+     "name": "Elias-Fano",
+     "aliases": [
+      "Elias-Fano coding"
+     ]
+    },
+    {
+     "name": "Binary interpolative coding",
+     "aliases": [
+      "Interpolative coding",
+      "BIC"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "lemire/FastPFor",
+     "path": "headers",
+     "why": "one header per integer codec"
+    },
+    {
+     "kind": "github",
+     "ref": "powturbo/TurboPFor-Integer-Compression",
+     "path": "",
+     "why": "README benchmarks many integer codecs"
+    }
+   ]
+  },
+  {
+   "kind": "floating-point and time-series compressors",
+   "why": "These recent database and HPC algorithms come from VLDB and SIGMOD papers and engine source, not from Wikipedia categories or lzbench.",
+   "answers": [
+    {
+     "name": "Gorilla",
+     "aliases": [
+      "Gorilla compression"
+     ]
+    },
+    {
+     "name": "Chimp",
+     "aliases": [
+      "Chimp128"
+     ]
+    },
+    {
+     "name": "ALP",
+     "aliases": [
+      "Adaptive Lossless floating-Point"
+     ]
+    },
+    {
+     "name": "Patas",
+     "aliases": []
+    },
+    {
+     "name": "FPC",
+     "aliases": []
+    },
+    {
+     "name": "fpzip",
+     "aliases": []
+    },
+    {
+     "name": "Elf",
+     "aliases": []
+    },
+    {
+     "name": "SPDP",
+     "aliases": []
+    },
+    {
+     "name": "ndzip",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "duckdb/duckdb",
+     "path": "src/storage/compression",
+     "why": "ALP, Chimp and Patas implementations"
+    },
+    {
+     "kind": "url",
+     "ref": "https://userweb.cs.txstate.edu/~burtscher/research/",
+     "path": "",
+     "why": "Burtscher lab pages for FPC and SPDP"
+    }
+   ]
+  },
+  {
+   "kind": "lossless video codecs",
+   "why": "Lossless intermediate video codecs are filed under video codecs and editing software, not under compression algorithm categories.",
+   "answers": [
+    {
+     "name": "HuffYUV",
+     "aliases": [
+      "HuffYUV"
+     ]
+    },
+    {
+     "name": "Lagarith",
+     "aliases": []
+    },
+    {
+     "name": "MagicYUV",
+     "aliases": []
+    },
+    {
+     "name": "Ut Video",
+     "aliases": [
+      "UtVideo"
+     ]
+    },
+    {
+     "name": "MSU Lossless Video Codec",
+     "aliases": [
+      "MSU Lossless"
+     ]
+    },
+    {
+     "name": "CorePNG",
+     "aliases": []
+    },
+    {
+     "name": "YULS",
+     "aliases": []
+    },
+    {
+     "name": "SheerVideo",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_codecs",
+     "path": "",
+     "why": "lossless video codecs section"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Lossless video codecs",
+     "path": "",
+     "why": "enumerates lossless video codecs"
+    }
+   ]
+  },
+  {
+   "kind": "lossless image algorithms",
+   "why": "Research and hobbyist image coders appear in image-compression papers and benchmarks, not in the general lossless categories or lzbench.",
+   "answers": [
+    {
+     "name": "CALIC",
+     "aliases": []
+    },
+    {
+     "name": "FELICS",
+     "aliases": []
+    },
+    {
+     "name": "LOCO-I",
+     "aliases": []
+    },
+    {
+     "name": "QOI",
+     "aliases": [
+      "Quite OK Image"
+     ]
+    },
+    {
+     "name": "FLIF",
+     "aliases": [
+      "Free Lossless Image Format"
+     ]
+    },
+    {
+     "name": "JBIG",
+     "aliases": [
+      "JBIG1"
+     ]
+    },
+    {
+     "name": "GraLIC",
+     "aliases": []
+    },
+    {
+     "name": "BCIF",
+     "aliases": []
+    },
+    {
+     "name": "MRP",
+     "aliases": [
+      "Minimum Rate Predictors"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "http://qlic.altervista.org/LPCB.html",
+     "path": "",
+     "why": "Lossless Photo Compression Benchmark lists image coders"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/DROID_SignatureFile_V125.xml",
+     "path": "",
+     "why": "format signatures include QOI, FLIF and JBIG"
+    }
+   ]
+  }
+ ]
+}

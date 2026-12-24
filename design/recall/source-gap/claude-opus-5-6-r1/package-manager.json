@@ -1,0 +1,604 @@
+{
+ "cid": "package-manager",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Package managers of smaller language ecosystems",
+   "why": "The sources are OS packaging directories and the source trees of a few big languages, so managers that ship with or for niche languages sit in other package sections and never appear.",
+   "answers": [
+    {
+     "name": "LuaRocks",
+     "aliases": [
+      "lua rocks"
+     ]
+    },
+    {
+     "name": "Quicklisp",
+     "aliases": [
+      "quick lisp",
+      "ql"
+     ]
+    },
+    {
+     "name": "Nimble",
+     "aliases": [
+      "nim package manager"
+     ]
+    },
+    {
+     "name": "Shards",
+     "aliases": [
+      "crystal shards"
+     ]
+    },
+    {
+     "name": "DUB",
+     "aliases": [
+      "d package manager"
+     ]
+    },
+    {
+     "name": "Alire",
+     "aliases": [
+      "alr",
+      "ada library repository"
+     ]
+    },
+    {
+     "name": "zef",
+     "aliases": [
+      "raku zef"
+     ]
+    },
+    {
+     "name": "Cabal",
+     "aliases": [
+      "cabal-install",
+      "haskell cabal"
+     ]
+    },
+    {
+     "name": "Pub",
+     "aliases": [
+      "dart pub"
+     ]
+    },
+    {
+     "name": "Pkg.jl",
+     "aliases": [
+      "julia pkg",
+      "pkg"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_software_package_management_systems",
+     "path": "",
+     "why": "has an application-level, per-language section"
+    },
+    {
+     "kind": "github",
+     "ref": "renovatebot/renovate",
+     "path": "lib/modules/manager",
+     "why": "one directory per supported dependency manager"
+    },
+    {
+     "kind": "url",
+     "ref": "https://libraries.io/platforms",
+     "path": "",
+     "why": "lists language package ecosystems"
+    }
+   ]
+  },
+  {
+   "kind": "Independent and defunct Linux distro managers",
+   "why": "Repology categories cover only ALT and openSUSE, and nixpkgs carries few tools tied to a single small or dead distro.",
+   "answers": [
+    {
+     "name": "Conary",
+     "aliases": [
+      "rpath conary"
+     ]
+    },
+    {
+     "name": "PiSi",
+     "aliases": [
+      "pisi linux",
+      "pardus pisi"
+     ]
+    },
+    {
+     "name": "eopkg",
+     "aliases": [
+      "solus eopkg"
+     ]
+    },
+    {
+     "name": "Entropy",
+     "aliases": [
+      "equo",
+      "sabayon entropy"
+     ]
+    },
+    {
+     "name": "Paludis",
+     "aliases": [
+      "cave"
+     ]
+    },
+    {
+     "name": "swupd",
+     "aliases": [
+      "clear linux swupd"
+     ]
+    },
+    {
+     "name": "TazPkg",
+     "aliases": [
+      "slitaz tazpkg"
+     ]
+    },
+    {
+     "name": "opkg",
+     "aliases": [
+      "openwrt opkg"
+     ]
+    },
+    {
+     "name": "KISS",
+     "aliases": [
+      "kiss package manager",
+      "kiss linux"
+     ]
+    },
+    {
+     "name": "prt-get",
+     "aliases": [
+      "crux prt-get"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "dylanaraps/neofetch",
+     "path": "neofetch",
+     "why": "package-count function probes many obscure distro managers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Linux package management-related software",
+     "path": "",
+     "why": "enumerates Linux package tools, including historical ones"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_software_package_management_systems",
+     "path": "",
+     "why": "Linux section grouped by package format"
+    }
+   ]
+  },
+  {
+   "kind": "Proprietary Unix and mainframe installers",
+   "why": "The sources are open-source repositories and desktop-oriented categories, so vendor installers bundled with commercial systems are not packaged or listed there.",
+   "answers": [
+    {
+     "name": "Software Distributor",
+     "aliases": [
+      "sd-ux",
+      "swinstall",
+      "hp-ux software distributor"
+     ]
+    },
+    {
+     "name": "SMP/E",
+     "aliases": [
+      "smpe",
+      "system modification program/extended"
+     ]
+    },
+    {
+     "name": "setld",
+     "aliases": [
+      "tru64 setld",
+      "ultrix setld"
+     ]
+    },
+    {
+     "name": "IRIX Inst",
+     "aliases": [
+      "inst",
+      "irix software manager",
+      "swmgr"
+     ]
+    },
+    {
+     "name": "SVR4 packaging",
+     "aliases": [
+      "pkgadd",
+      "system v packages",
+      "svr4 pkg"
+     ]
+    },
+    {
+     "name": "PCSI",
+     "aliases": [
+      "polycenter software installation utility",
+      "openvms pcsi"
+     ]
+    },
+    {
+     "name": "VMSINSTAL",
+     "aliases": [
+      "vmsinstal.com"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_software_package_management_systems",
+     "path": "",
+     "why": "has a section for Unix and other systems"
+    },
+    {
+     "kind": "local",
+     "ref": "src/illumos-gate/usr/src/cmd/svr4pkg",
+     "path": "",
+     "why": "source of the SVR4 package tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://bhami.com/rosetta.html",
+     "path": "",
+     "why": "Rosetta Stone for Unix lists software install tools per vendor"
+    }
+   ]
+  },
+  {
+   "kind": "Recent cross-platform and developer-tool managers",
+   "why": "Wikipedia categories need an established article and the pinned distro snapshots lag, so tools from the 2020s are thinly covered.",
+   "answers": [
+    {
+     "name": "uv",
+     "aliases": [
+      "astral uv"
+     ]
+    },
+    {
+     "name": "Pixi",
+     "aliases": [
+      "prefix pixi"
+     ]
+    },
+    {
+     "name": "PDM",
+     "aliases": [
+      "python development master"
+     ]
+    },
+    {
+     "name": "Bun",
+     "aliases": [
+      "bun install"
+     ]
+    },
+    {
+     "name": "pkgx",
+     "aliases": [
+      "tea"
+     ]
+    },
+    {
+     "name": "aqua",
+     "aliases": [
+      "aquaproj"
+     ]
+    },
+    {
+     "name": "Devbox",
+     "aliases": [
+      "jetify devbox"
+     ]
+    },
+    {
+     "name": "Flox",
+     "aliases": []
+    },
+    {
+     "name": "vlt",
+     "aliases": [
+      "volt"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "topgrade-rs/topgrade",
+     "path": "src/steps",
+     "why": "upgrade steps name many current managers"
+    },
+    {
+     "kind": "github",
+     "ref": "renovatebot/renovate",
+     "path": "lib/modules/manager",
+     "why": "adds new managers as they gain users"
+    },
+    {
+     "kind": "github",
+     "ref": "kdeldycke/meta-package-manager",
+     "path": "meta_package_manager/managers",
+     "why": "one module per wrapped manager"
+    }
+   ]
+  },
+  {
+   "kind": "Arch AUR helpers and pacman wrappers",
+   "why": "They are community tools distributed mainly through the AUR, which none of the listed sources index.",
+   "answers": [
+    {
+     "name": "yay",
+     "aliases": [
+      "yet another yogurt"
+     ]
+    },
+    {
+     "name": "paru",
+     "aliases": []
+    },
+    {
+     "name": "yaourt",
+     "aliases": [
+      "yet another user repository tool"
+     ]
+    },
+    {
+     "name": "pacaur",
+     "aliases": []
+    },
+    {
+     "name": "trizen",
+     "aliases": []
+    },
+    {
+     "name": "pikaur",
+     "aliases": []
+    },
+    {
+     "name": "aura",
+     "aliases": [
+      "aura package manager"
+     ]
+    },
+    {
+     "name": "Pamac",
+     "aliases": [
+      "manjaro pamac"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://wiki.archlinux.org/title/AUR_helpers",
+     "path": "",
+     "why": "comparison tables of AUR helpers"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/git/tldr/pages/linux",
+     "path": "",
+     "why": "has pages for popular Arch helpers"
+    }
+   ]
+  },
+  {
+   "kind": "Apple developer and jailbreak managers",
+   "why": "The macOS programming tools category is partial, and iOS jailbreak and Cocoa dependency tools fall outside Linux distro packaging lists.",
+   "answers": [
+    {
+     "name": "CocoaPods",
+     "aliases": [
+      "cocoa pods"
+     ]
+    },
+    {
+     "name": "Carthage",
+     "aliases": []
+    },
+    {
+     "name": "Swift Package Manager",
+     "aliases": [
+      "swiftpm",
+      "spm"
+     ]
+    },
+    {
+     "name": "Fink",
+     "aliases": [
+      "fink project"
+     ]
+    },
+    {
+     "name": "Cydia",
+     "aliases": []
+    },
+    {
+     "name": "Sileo",
+     "aliases": []
+    },
+    {
+     "name": "Zebra",
+     "aliases": [
+      "zebra package manager"
+     ]
+    },
+    {
+     "name": "Tigerbrew",
+     "aliases": [
+      "tiger brew"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_software_package_management_systems",
+     "path": "",
+     "why": "has macOS and iOS sections"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Free package management systems",
+     "path": "",
+     "why": "covers free Apple-platform managers"
+    }
+   ]
+  },
+  {
+   "kind": "Infrastructure, embedded and game-development managers",
+   "why": "They manage packages inside a host platform such as Kubernetes, Chef, Arduino or Unity, so sources about operating system packaging file them elsewhere.",
+   "answers": [
+    {
+     "name": "Helm",
+     "aliases": [
+      "kubernetes helm"
+     ]
+    },
+    {
+     "name": "Krew",
+     "aliases": [
+      "kubectl krew"
+     ]
+    },
+    {
+     "name": "Berkshelf",
+     "aliases": [
+      "chef berkshelf"
+     ]
+    },
+    {
+     "name": "librarian-puppet",
+     "aliases": [
+      "puppet librarian"
+     ]
+    },
+    {
+     "name": "Ansible Galaxy",
+     "aliases": [
+      "ansible-galaxy"
+     ]
+    },
+    {
+     "name": "PlatformIO",
+     "aliases": [
+      "platformio core",
+      "pio"
+     ]
+    },
+    {
+     "name": "Unity Package Manager",
+     "aliases": [
+      "upm"
+     ]
+    },
+    {
+     "name": "Wally",
+     "aliases": [
+      "roblox wally"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "renovatebot/renovate",
+     "path": "lib/modules/manager",
+     "why": "includes infrastructure and embedded managers"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/git/tldr/pages/common",
+     "path": "",
+     "why": "has command pages for several of these tools"
+    }
+   ]
+  },
+  {
+   "kind": "Hobbyist, retro and lesser-known Windows managers",
+   "why": "Haiku, FreeDOS and RISC OS tools run only on their own systems, and minor Windows managers often lack an article in the Windows software category.",
+   "answers": [
+    {
+     "name": "FDNPKG",
+     "aliases": [
+      "freedos package manager"
+     ]
+    },
+    {
+     "name": "pkgman",
+     "aliases": [
+      "haiku pkgman",
+      "haiku package manager"
+     ]
+    },
+    {
+     "name": "RiscPkg",
+     "aliases": [
+      "risc os riscpkg"
+     ]
+    },
+    {
+     "name": "Npackd",
+     "aliases": [
+      "unpacked"
+     ]
+    },
+    {
+     "name": "AppGet",
+     "aliases": [
+      "app get"
+     ]
+    },
+    {
+     "name": "NuGet",
+     "aliases": [
+      "nu get"
+     ]
+    },
+    {
+     "name": "OneGet",
+     "aliases": [
+      "packagemanagement",
+      "powershell packagemanagement"
+     ]
+    },
+    {
+     "name": "Zero Install",
+     "aliases": [
+      "0install",
+      "zeroinstall"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_software_package_management_systems",
+     "path": "",
+     "why": "has Windows and cross-platform sections"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Free package management systems",
+     "path": "",
+     "why": "includes free Windows and cross-platform managers"
+    }
+   ]
+  }
+ ]
+}

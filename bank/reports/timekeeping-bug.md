@@ -233,6 +233,30 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/timekeeping-bug.md: 1.
 - Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-22 21:47 UTC (Sonnet; its 1 unsure to Opus, which answered 1; precision check 1/1)
+
+- Accepted into their suggested tiers as (auto), no source names them (1): leap year bug.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/timekeeping-bug.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 01:05 UTC (Sonnet; its 14 unsure to Opus, which answered 12; precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (10 more, 4 more flagged); flagged (stayed in the Inbox): Crucial M4 5184-hour bug (Real firmware bug at 5184 power-on hours, but it is a hardware/SSD firmware uptime counter fault; borderline and not clearly a software date/time bug; excluded as clock-hardware-adjacent.); Windows 95 49.7-day bug (Same as Windows NT 49.7-day rollover family (GetTickCount 32-bit ms counter); alias/variant of the example entry.); 2024 leap day bug (Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.); TomTom leap year bug (TomTom did have a GPS week rollover issue in 2011 (and a 2012 leap-year reported issue), but I cannot confirm a distinct named leap-year bug; unsure, so false.); Android 4.2 missing December bug (Not sure it exists as a time bug under this name; it is unclear whether a December-skipping bug in Android 4.2 was real. Judged from memory, so false.); EA Sports WRC leap day bug (Cannot confirm a named leap-day bug in EA Sports WRC; not sure it exists, so false.); Domain/OS 1997 date bug (I can't confirm a Domain/OS 1997 date bug exists; it may be confused with another incident. Unsure, so false.); Unix billennium (The billennium is a milestone (1,000,000,000 seconds of Unix time, 2001), not a bug. Some systems misbehaved but it is not a named bug.); Boeing 787 51-day bug (The real 787 bug is a 248-day counter overflow in the generator control units (2015 FAA directive). A separate 51-day bug (2020 FAA AD about GCU power) is not a standard name. Not sure it exists under this name.); Motorola Oncore leap second bug (The Oncore GPS receiver week/leap-second issues are not clearly documented under this name. Unsure it exists as named, so false.))
+
+- Accepted into their suggested tiers as (auto), no source names them (20): 1989 32,768-day hospital bug, 2004 Los Angeles air traffic control outage, 2016 GPS 13-microsecond anomaly, Deep Impact time overflow, HPE SSD 32,768-hour bug, HPE SSD 40,000-hour bug, Honda Y2K22 clock bug, Linux 208-day bug, New Zealand fuel pump leap day bug, Showa 100 problem, SpamAssassin 2010 bug, Splunk 2020 timestamp bug, Tiwai Point smelter leap year bug, WWE 2K20 New Year bug, gpsd 2021 rollover bug, iOS 11 December 2 crash bug, iOS 6 Do Not Disturb New Year bug, iOS New Year's alarm bug, Year 2042 problem, Year 2108 problem.
+- Folded into an existing answer as an alias (4): 2016 leap second -> 2012 leap second, Linux 2012 leap second livelock -> 2012 leap second, Qantas 2012 leap second outage -> 2012 leap second, Reddit 2012 leap second outage -> 2012 leap second.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/timekeeping-bug.md: 11.
+- Left for you in the Inbox: 13 (13 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-24 18:07 UTC (Sonnet; its 10 unsure to Opus, which answered 8; precision check 9/10; flagged (stayed in the Inbox): Domain/OS 1997 date bug (Not sure it exists as a named bug; Apollo Domain/OS 'year 1997' clock overflow is not something I can confirm. Memory-only evidence.))
+
+- Accepted into their suggested tiers as (auto), no source names them (26): Android 4.2 missing December bug, Boeing 787 51-day bug, Crucial M4 5184-hour bug, EA Sports WRC leap day bug, Motorola Oncore leap second bug, Theatrhythm Final Bar Line leap day bug, TomTom leap year bug, Unix billennium, 2004 Los Angeles air traffic control shutdown, 2016 GPS 13-microsecond error, GPS week rollover (2038), AMD EPYC Rome 1044-day bug, DATE75, Deep Impact spacecraft time overflow, Honda clock bug, Japanese era change problem, Linux 497-day jiffies wraparound, OpenVMS 10,000-day bug, Patriot missile failure, Year 2020 problem, Year 2040 problem, Year 2079 problem, Year 292,277,026,596 problem, gpsd October 2021 rollover bug, iOS 6 Do Not Disturb bug, iPhone New Year alarm bug.
+- Folded into an existing answer as an alias (2): Garmin GPS week rollover -> GPS week number rollover, iPhone 5 GPS rollover bug -> GPS week number rollover.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (1): Windows 95 49.7-day bug -> Windows NT 49.7-day rollover.
+- Rejected to design/inbox-rejected/timekeeping-bug.md: 3.
+- Left for you in the Inbox: 11 (10 unsure, 1 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Precision sample
 
 11/12 sampled answers are members (92%); 9/12 also have an acceptable tier. Not members: NTP era rollover (Duplicate of the NTP era rollover 2036 entry. It names the same family with the year dropped, so it is a variant of an existing answer.).

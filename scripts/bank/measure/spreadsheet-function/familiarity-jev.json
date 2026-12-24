@@ -2010,5 +2010,65 @@
  "OPT_PROB_INMONEY": {
   "score": 0.34,
   "confidence": 0.81
+ },
+ "GOOGLETRANSLATE": {
+  "score": 1.05,
+  "confidence": 0.5
+ },
+ "SPLIT": {
+  "score": 2.03,
+  "confidence": 0.38
+ },
+ "QUERY": {
+  "score": 2.03,
+  "confidence": 0.44
+ },
+ "ARRAYFORMULA": {
+  "score": 1.67,
+  "confidence": 0.62
+ },
+ "IMPORTDATA": {
+  "score": 1.86,
+  "confidence": 0.66
+ },
+ "IMPORTHTML": {
+  "score": 1.35,
+  "confidence": 0.72
+ },
+ "IMPORTXML": {
+  "score": 1.48,
+  "confidence": 0.67
+ },
+ "REGEXMATCH": {
+  "score": 2.43,
+  "confidence": 0.48
+ },
+ "SPARKLINE": {
+  "score": 1.47,
+  "confidence": 0.7
+ },
+ "COPILOT": {
+  "score": 0.89,
+  "confidence": 0.56
+ },
+ "IMPORTFEED": {
+  "score": 1.12,
+  "confidence": 0.76
+ },
+ "ISEMAIL": {
+  "score": 1.71,
+  "confidence": 0.54
+ },
+ "SORTN": {
+  "score": 0.99,
+  "confidence": 0.69
+ },
+ "CONVERT_ADD": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "CONVERT_OOO": {
+  "score": 0.58,
+  "confidence": 0.7
  }
 }

@@ -1,10 +1,18 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "Aether.Physics2D": [
+   "aether.physics2d",
+   1
+  ],
   "Ammo.js": [
    "ammo.js",
    2
+  ],
+  "Avian": [
+   "avian physics",
+   4
   ],
   "BEPUphysics": [
    "bepu physics",
@@ -70,6 +78,14 @@
    "mujoco",
    82
   ],
+  "MuJoCo Warp": [
+   "mujoco-warp",
+   5
+  ],
+  "NVIDIA Warp": [
+   "nvidia warp",
+   8
+  ],
   "Newton Game Dynamics": [
    "newton dynamics",
    3
@@ -89,6 +105,10 @@
   "Unity Physics": [
    "unity physics",
    3
+  ],
+  "bevy_xpbd": [
+   "bevy xpbd",
+   1
   ]
  },
  "since": "2024-12-01"

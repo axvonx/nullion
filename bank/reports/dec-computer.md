@@ -212,3 +212,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/dec-computer.md: 1.
 - Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 02:03 UTC (Sonnet; its 7 unsure to Opus, which answered 7; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (38): AlphaStation 200, DECLAB-11, DECSYSTEM-2040, DECSYSTEM-2050, DECdatasystem, DECpc 325SLC, DECpc LPv, DECpc LPx, DECsystem 5100, DECsystem 5400, DECsystem-1040, DECsystem-1050, DECsystem-1070, DECsystem-1080, DECsystem-1090, DECsystem-1091, Digital Celebris, Digital HiNote Ultra, Digital HiNote Ultra 2000, Digital HiNote Ultra II, Digital HiNote VP, Digital Network Appliance Reference Design, Digital Personal Workstation 433au, Digital Personal Workstation 500au, DEC Personal Workstation 600au, DEC Prioris, Digital Starion, DEC Venturis, DEC EduSystem, LAB-8, LAB-8/E, Lectrice, MultiTitan, PDP-8/F, PDP-8/M, Personal DECstation 5000/25, rtVAX 1000, VT78.
+- Folded into an existing answer as an alias (1): DECSYSTEM-20 KL10 -> DECSYSTEM-20.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/dec-computer.md: 5.
+- Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

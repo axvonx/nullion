@@ -14,3 +14,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - fs.inode-nr & fs.inode-state | inode-nr & inode-state (suggested: leak) — Two keys joined with ampersand; not a single typeable key.
 - kernel.overflowuid & kernel.overflowgid | overflowgid & overflowuid (suggested: leak) — Two keys joined with ampersand; not a single typeable key.
 - softlockup_sys_info & hardlockup_sys_info (suggested: heisenbug) — Two keys joined with ampersand, no subtree prefix; not a single key.
+
+## 2026-12-23, taken out of play by accepted-audit.py
+
+- net.netfilter.nf_conntrack_helper — Removed in Linux 6.0 with automatic helper assignment; no current kernel defines it

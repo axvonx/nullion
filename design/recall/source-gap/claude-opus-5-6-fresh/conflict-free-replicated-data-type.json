@@ -1,0 +1,524 @@
+{
+ "cid": "conflict-free-replicated-data-type",
+ "model": "claude-opus-5-6",
+ "run": "fresh",
+ "gaps": [
+  {
+   "kind": "Newer and variant sequence/text CRDTs",
+   "why": "The sources are generic Wikipedia data-type categories and the Redis tree, so the collaborative-editing literature, especially split and post-2018 designs, is never listed.",
+   "answers": [
+    {
+     "name": "Fugue",
+     "aliases": [
+      "Fugue CRDT",
+      "Tree-Fugue"
+     ]
+    },
+    {
+     "name": "FugueMax",
+     "aliases": [
+      "Fugue Max"
+     ]
+    },
+    {
+     "name": "LogootSplit",
+     "aliases": [
+      "Logoot Split"
+     ]
+    },
+    {
+     "name": "Logoot-Undo",
+     "aliases": [
+      "Logoot Undo"
+     ]
+    },
+    {
+     "name": "RGASplit",
+     "aliases": [
+      "RGA Split",
+      "block-wise RGA"
+     ]
+    },
+    {
+     "name": "RGATreeSplit",
+     "aliases": [
+      "RGA Tree Split"
+     ]
+    },
+    {
+     "name": "WOOTO",
+     "aliases": [
+      "WOOT Optimized"
+     ]
+    },
+    {
+     "name": "WOOTH",
+     "aliases": [
+      "WOOT Hash"
+     ]
+    },
+    {
+     "name": "Chronofold",
+     "aliases": [
+      "Chronofold CRDT"
+     ]
+    },
+    {
+     "name": "Eg-walker",
+     "aliases": [
+      "Event Graph Walker",
+      "egwalker"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://crdt.tech/papers.html",
+     "path": "",
+     "why": "bibliography of CRDT papers, including text designs"
+    },
+    {
+     "kind": "github",
+     "ref": "josephg/reference-crdts",
+     "path": "crdts.ts",
+     "why": "side-by-side list CRDT implementations"
+    },
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/2305.00583",
+     "path": "",
+     "why": "Fugue paper, compares earlier text CRDTs"
+    }
+   ]
+  },
+  {
+   "kind": "Set variants by conflict policy or metadata scheme",
+   "why": "General set categories and Redis list ordinary sets, not the add-wins, remove-wins and tombstone-free variants named in papers and CRDT codebases.",
+   "answers": [
+    {
+     "name": "ORSWOT",
+     "aliases": [
+      "OR-Set without tombstones",
+      "Observed-Remove Set Without Tombstones"
+     ]
+    },
+    {
+     "name": "Add-wins set",
+     "aliases": [
+      "AW-Set",
+      "AWSet"
+     ]
+    },
+    {
+     "name": "Remove-wins set",
+     "aliases": [
+      "RW-Set",
+      "RWSet"
+     ]
+    },
+    {
+     "name": "AWORSet",
+     "aliases": [
+      "Add-Wins Observed-Remove Set"
+     ]
+    },
+    {
+     "name": "RWORSet",
+     "aliases": [
+      "Remove-Wins Observed-Remove Set"
+     ]
+    },
+    {
+     "name": "PN-Set",
+     "aliases": [
+      "PNSet",
+      "Positive-Negative Set"
+     ]
+    },
+    {
+     "name": "U-Set",
+     "aliases": [
+      "USet",
+      "Unique Set"
+     ]
+    },
+    {
+     "name": "Causal-length set",
+     "aliases": [
+      "CLSet",
+      "CL-Set"
+     ]
+    },
+    {
+     "name": "Optimized OR-Set",
+     "aliases": [
+      "OptORSet",
+      "Opt-OR-Set"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://inria.hal.science/inria-00555588/document",
+     "path": "",
+     "why": "Shapiro et al. survey, specifies many set types"
+    },
+    {
+     "kind": "github",
+     "ref": "CBaquero/delta-enabled-crdts",
+     "path": "delta-crdts.cc",
+     "why": "defines aworset, rworset and other sets"
+    },
+    {
+     "kind": "github",
+     "ref": "basho/riak_dt",
+     "path": "src",
+     "why": "one module per type, including ORSWOT"
+    }
+   ]
+  },
+  {
+   "kind": "Map CRDTs",
+   "why": "The search heads are counter, register, set and sequence, with no map head, and general data-type categories list only non-replicated maps.",
+   "answers": [
+    {
+     "name": "OR-Map",
+     "aliases": [
+      "ORMap",
+      "Observed-Remove Map"
+     ]
+    },
+    {
+     "name": "LWW-Map",
+     "aliases": [
+      "LWWMap",
+      "Last-Writer-Wins Map"
+     ]
+    },
+    {
+     "name": "PN-Counter Map",
+     "aliases": [
+      "PNCounterMap"
+     ]
+    },
+    {
+     "name": "OR-MultiMap",
+     "aliases": [
+      "ORMultiMap",
+      "Observed-Remove Multimap"
+     ]
+    },
+    {
+     "name": "G-Map",
+     "aliases": [
+      "GMap",
+      "Grow-only Map"
+     ]
+    },
+    {
+     "name": "AWLWWMap",
+     "aliases": [
+      "Add-Wins Last-Writer-Wins Map"
+     ]
+    },
+    {
+     "name": "Remove-wins map",
+     "aliases": [
+      "RW-Map",
+      "RWMap"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "akka/akka",
+     "path": "akka-distributed-data/src/main/scala/akka/cluster/ddata",
+     "why": "one file per replicated type, several maps"
+    },
+    {
+     "kind": "github",
+     "ref": "derekkraan/delta_crdt_ex",
+     "path": "lib",
+     "why": "defines AWLWWMap"
+    },
+    {
+     "kind": "github",
+     "ref": "AntidoteDB/antidote_crdt",
+     "path": "src",
+     "why": "one module per type, including maps"
+    }
+   ]
+  },
+  {
+   "kind": "Flags and boolean CRDTs",
+   "why": "Flags are a separate family in CRDT libraries, but no search head names them and Wikipedia's data-type categories stop at the plain Boolean.",
+   "answers": [
+    {
+     "name": "Enable-wins flag",
+     "aliases": [
+      "EW-Flag",
+      "EWFlag"
+     ]
+    },
+    {
+     "name": "Disable-wins flag",
+     "aliases": [
+      "DW-Flag",
+      "DWFlag"
+     ]
+    },
+    {
+     "name": "OD-Flag",
+     "aliases": [
+      "Observed-Disable Flag",
+      "riak_dt_od_flag"
+     ]
+    },
+    {
+     "name": "Riak DT flag",
+     "aliases": [
+      "Riak flag"
+     ]
+    },
+    {
+     "name": "Grow-only boolean",
+     "aliases": [
+      "Boolean lattice CRDT",
+      "Boolean OR CRDT"
+     ]
+    },
+    {
+     "name": "One-way flag",
+     "aliases": [
+      "Enable-once flag",
+      "G-Flag"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "AntidoteDB/antidote_crdt",
+     "path": "src",
+     "why": "enable-wins and disable-wins flag modules"
+    },
+    {
+     "kind": "github",
+     "ref": "lasp-lang/types",
+     "path": "src",
+     "why": "state-based and op-based flags and booleans"
+    },
+    {
+     "kind": "github",
+     "ref": "basho/riak_dt",
+     "path": "src",
+     "why": "Riak flag modules"
+    }
+   ]
+  },
+  {
+   "kind": "Tree, graph and partial-order CRDTs",
+   "why": "None of the search heads covers graphs or trees, and the general categories list only their sequential, non-replicated forms.",
+   "answers": [
+    {
+     "name": "2P2P-Graph",
+     "aliases": [
+      "2P2P Graph",
+      "Two-Phase Two-Phase Graph"
+     ]
+    },
+    {
+     "name": "Add-only monotonic DAG",
+     "aliases": [
+      "Monotonic DAG",
+      "Add-only DAG"
+     ]
+    },
+    {
+     "name": "Add-Remove Partial Order",
+     "aliases": [
+      "Add-Remove Partial Order CRDT"
+     ]
+    },
+    {
+     "name": "Maram",
+     "aliases": [
+      "Maram tree"
+     ]
+    },
+    {
+     "name": "Merkle-CRDT",
+     "aliases": [
+      "Merkle CRDT",
+      "Merkle-DAG CRDT"
+     ]
+    },
+    {
+     "name": "Matrix Event Graph",
+     "aliases": [
+      "MEG"
+     ]
+    },
+    {
+     "name": "Blocklace",
+     "aliases": [
+      "Blocklace CRDT"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://inria.hal.science/inria-00555588/document",
+     "path": "",
+     "why": "graph and partial-order specifications"
+    },
+    {
+     "kind": "url",
+     "ref": "https://crdt.tech/papers.html",
+     "path": "",
+     "why": "bibliography covering tree and graph papers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/2004.00107",
+     "path": "",
+     "why": "Merkle-CRDTs paper"
+    }
+   ]
+  },
+  {
+   "kind": "Counter variants beyond G and PN",
+   "why": "Resettable, causal and embedded counters are named only in research code and database modules, which the current sources do not include.",
+   "answers": [
+    {
+     "name": "Lexicographic counter",
+     "aliases": [
+      "LexCounter",
+      "Lex-Counter"
+     ]
+    },
+    {
+     "name": "Causal counter",
+     "aliases": [
+      "CCounter"
+     ]
+    },
+    {
+     "name": "EMCounter",
+     "aliases": [
+      "EMCntr",
+      "riak_dt_emcntr"
+     ]
+    },
+    {
+     "name": "Fat counter",
+     "aliases": [
+      "antidote_crdt_counter_fat",
+      "Resettable counter"
+     ]
+    },
+    {
+     "name": "Op-based counter",
+     "aliases": [
+      "Operation-based counter"
+     ]
+    },
+    {
+     "name": "Handoff counter",
+     "aliases": [
+      "Handoff Counters"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "CBaquero/delta-enabled-crdts",
+     "path": "delta-crdts.cc",
+     "why": "lexcounter, ccounter and bcounter"
+    },
+    {
+     "kind": "github",
+     "ref": "AntidoteDB/antidote_crdt",
+     "path": "src",
+     "why": "fat, bounded and PN counters"
+    },
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/1307.3207",
+     "path": "",
+     "why": "handoff counters paper"
+    }
+   ]
+  },
+  {
+   "kind": "Lattice-valued and sketch CRDTs",
+   "why": "Max, min and sketch types appear in general sources as plain values or probabilistic structures, without being labelled as mergeable CRDTs.",
+   "answers": [
+    {
+     "name": "Max-Register",
+     "aliases": [
+      "Max register",
+      "MaxReg",
+      "G-Max"
+     ]
+    },
+    {
+     "name": "Min-Register",
+     "aliases": [
+      "Min register",
+      "MinReg"
+     ]
+    },
+    {
+     "name": "HyperLogLog CRDT",
+     "aliases": [
+      "HyperLogLog",
+      "HLL",
+      "Riak HyperLogLog"
+     ]
+    },
+    {
+     "name": "Bloom filter CRDT",
+     "aliases": [
+      "Grow-only Bloom filter",
+      "Replicated Bloom filter"
+     ]
+    },
+    {
+     "name": "Lexicographic pair",
+     "aliases": [
+      "LexPair",
+      "Lexicographic product CRDT"
+     ]
+    },
+    {
+     "name": "IVar",
+     "aliases": [
+      "I-Var",
+      "Immutable variable",
+      "Single-assignment register"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "lasp-lang/types",
+     "path": "src",
+     "why": "max int, ivar, pair and lexicographic types"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.riak.com/riak/kv/latest/developing/data-types/index.html",
+     "path": "",
+     "why": "Riak data types, including HyperLogLog"
+    }
+   ]
+  }
+ ]
+}

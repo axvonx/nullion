@@ -1,0 +1,786 @@
+{
+ "cid": "computer-port",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Server, storage and datacentre high-speed connectors",
+   "why": "Wikipedia files these under Ethernet, SAS or transceiver topics rather than connector categories, and kernel text uses SFF numbers without the words port or connector nearby.",
+   "answers": [
+    {
+     "name": "SFP",
+     "aliases": [
+      "SFP+",
+      "SFP28",
+      "Small Form-factor Pluggable",
+      "mini-GBIC"
+     ]
+    },
+    {
+     "name": "QSFP",
+     "aliases": [
+      "QSFP+",
+      "QSFP28",
+      "QSFP-DD",
+      "Quad SFP"
+     ]
+    },
+    {
+     "name": "OSFP",
+     "aliases": [
+      "Octal Small Form-factor Pluggable"
+     ]
+    },
+    {
+     "name": "GBIC",
+     "aliases": [
+      "Gigabit Interface Converter"
+     ]
+    },
+    {
+     "name": "SFF-8087",
+     "aliases": [
+      "internal mini-SAS",
+      "mini-SAS"
+     ]
+    },
+    {
+     "name": "SFF-8088",
+     "aliases": [
+      "external mini-SAS"
+     ]
+    },
+    {
+     "name": "SFF-8643",
+     "aliases": [
+      "mini-SAS HD",
+      "internal mini-SAS HD"
+     ]
+    },
+    {
+     "name": "OCuLink",
+     "aliases": [
+      "SFF-8611",
+      "Optical Copper Link"
+     ]
+    },
+    {
+     "name": "SlimSAS",
+     "aliases": [
+      "SFF-8654",
+      "Slim SAS"
+     ]
+    },
+    {
+     "name": "MCIO",
+     "aliases": [
+      "SFF-TA-1016",
+      "Mini Cool Edge IO"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Small_Form-factor_Pluggable",
+     "path": "",
+     "why": "SFP family variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Serial_Attached_SCSI",
+     "path": "",
+     "why": "table of SAS connectors by SFF number"
+    },
+    {
+     "kind": "local",
+     "ref": "src/linux/include/linux/sfp.h",
+     "path": "",
+     "why": "SFF-8024 module and connector identifiers"
+    }
+   ]
+  },
+  {
+   "kind": "Game console and handheld ports",
+   "why": "The kernels rarely name console sockets and the Wikipedia connector categories cover general standards, not single-vendor console ports.",
+   "answers": [
+    {
+     "name": "Nintendo 64 controller port",
+     "aliases": [
+      "N64 controller port",
+      "N64 controller connector"
+     ]
+    },
+    {
+     "name": "GameCube controller port",
+     "aliases": [
+      "GameCube controller connector",
+      "GCN controller port"
+     ]
+    },
+    {
+     "name": "NES controller port",
+     "aliases": [
+      "NES controller connector",
+      "NES 7-pin"
+     ]
+    },
+    {
+     "name": "SNES controller port",
+     "aliases": [
+      "Super Nintendo controller port",
+      "SNES 7-pin"
+     ]
+    },
+    {
+     "name": "PlayStation controller port",
+     "aliases": [
+      "PS1 controller port",
+      "PS2 controller port",
+      "PSX controller port"
+     ]
+    },
+    {
+     "name": "Dreamcast controller port",
+     "aliases": [
+      "Maple Bus port",
+      "Maple port"
+     ]
+    },
+    {
+     "name": "Nintendo AV Multi Out",
+     "aliases": [
+      "Multi Out",
+      "Nintendo Multi-Out",
+      "SNES multi-out"
+     ]
+    },
+    {
+     "name": "PlayStation AV Multi Out",
+     "aliases": [
+      "Sony AV Multi",
+      "PS2 AV Multi Out"
+     ]
+    },
+    {
+     "name": "Game Link port",
+     "aliases": [
+      "Game Boy link port",
+      "Game Link Cable connector",
+      "Game Boy serial port"
+     ]
+    },
+    {
+     "name": "Wii Nunchuk connector",
+     "aliases": [
+      "Wii Remote expansion port",
+      "Nunchuk port"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/mame/src/devices/bus",
+     "path": "",
+     "why": "one directory per emulated console port"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Game_Link_Cable",
+     "path": "",
+     "why": "Game Boy link connector generations"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Game_controller",
+     "path": "",
+     "why": "overview of console controllers and their connections"
+    }
+   ]
+  },
+  {
+   "kind": "8-bit and 16-bit home computer ports",
+   "why": "These machines predate or fall outside the scanned Unix kernels, and their ports are described inside machine articles rather than connector categories.",
+   "answers": [
+    {
+     "name": "Commodore user port",
+     "aliases": [
+      "C64 user port",
+      "user port"
+     ]
+    },
+    {
+     "name": "Commodore serial port",
+     "aliases": [
+      "Commodore IEC port",
+      "IEC serial port",
+      "CBM serial bus port"
+     ]
+    },
+    {
+     "name": "Datasette port",
+     "aliases": [
+      "C64 cassette port",
+      "Commodore cassette port"
+     ]
+    },
+    {
+     "name": "Atari SIO",
+     "aliases": [
+      "SIO port",
+      "Atari Serial Input/Output port"
+     ]
+    },
+    {
+     "name": "Atari ST ACSI port",
+     "aliases": [
+      "ACSI",
+      "Atari DMA port",
+      "DB-19 ACSI"
+     ]
+    },
+    {
+     "name": "Amiga video port",
+     "aliases": [
+      "DB-23 video",
+      "Amiga RGB port",
+      "Amiga 23-pin video"
+     ]
+    },
+    {
+     "name": "Apple II game I/O connector",
+     "aliases": [
+      "Apple II game port",
+      "Apple II paddle port"
+     ]
+    },
+    {
+     "name": "BBC Micro Tube",
+     "aliases": [
+      "Tube interface",
+      "Acorn Tube"
+     ]
+    },
+    {
+     "name": "1 MHz bus port",
+     "aliases": [
+      "BBC Micro 1 MHz bus",
+      "1MHz bus"
+     ]
+    },
+    {
+     "name": "Econet port",
+     "aliases": [
+      "Acorn Econet",
+      "Econet socket"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/mame/src/devices/bus",
+     "path": "",
+     "why": "directories for C64, BBC, Atari and Apple II ports"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Commodore_64",
+     "path": "",
+     "why": "lists the machine's I/O ports"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/BBC_Micro",
+     "path": "",
+     "why": "lists Tube, 1 MHz bus, user port and Econet"
+    }
+   ]
+  },
+  {
+   "kind": "Phone, PDA, tablet and laptop dock or charging connectors",
+   "why": "Vendor-specific mobile connectors are documented in device articles and accessory pages, not in kernel comments or general connector categories.",
+   "answers": [
+    {
+     "name": "Apple 30-pin dock connector",
+     "aliases": [
+      "30-pin",
+      "30-pin connector",
+      "iPod dock connector",
+      "iPhone dock connector"
+     ]
+    },
+    {
+     "name": "MagSafe",
+     "aliases": [
+      "MagSafe 2",
+      "MagSafe 3",
+      "Apple MagSafe"
+     ]
+    },
+    {
+     "name": "Surface Connect",
+     "aliases": [
+      "SurfaceConnect",
+      "Surface Connect port",
+      "Surface charging port"
+     ]
+    },
+    {
+     "name": "Pop-Port",
+     "aliases": [
+      "Nokia Pop-Port",
+      "Pop Port"
+     ]
+    },
+    {
+     "name": "FastPort",
+     "aliases": [
+      "Sony Ericsson FastPort",
+      "Fast Port"
+     ]
+    },
+    {
+     "name": "HTC ExtUSB",
+     "aliases": [
+      "ExtUSB",
+      "HTC 11-pin mini-USB"
+     ]
+    },
+    {
+     "name": "PDMI",
+     "aliases": [
+      "Portable Digital Media Interface"
+     ]
+    },
+    {
+     "name": "Palm Universal Connector",
+     "aliases": [
+      "Palm Universal Connector System"
+     ]
+    },
+    {
+     "name": "Smart Connector",
+     "aliases": [
+      "Apple Smart Connector",
+      "iPad Smart Connector"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Dock_connector",
+     "path": "",
+     "why": "covers several vendors' dock connectors"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Pop-Port",
+     "path": "",
+     "why": "Nokia connector article"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/MagSafe",
+     "path": "",
+     "why": "Apple magnetic power connector generations"
+    }
+   ]
+  },
+  {
+   "kind": "Fibre-optic connectors",
+   "why": "Fibre connectors sit under optical-fibre topics rather than the electrical, RF or computer connector categories, and drivers usually give only bare two-letter codes.",
+   "answers": [
+    {
+     "name": "LC",
+     "aliases": [
+      "LC connector",
+      "Lucent Connector"
+     ]
+    },
+    {
+     "name": "SC",
+     "aliases": [
+      "SC connector",
+      "Subscriber Connector"
+     ]
+    },
+    {
+     "name": "ST",
+     "aliases": [
+      "ST connector",
+      "Straight Tip"
+     ]
+    },
+    {
+     "name": "FC",
+     "aliases": [
+      "FC connector",
+      "Ferrule Connector"
+     ]
+    },
+    {
+     "name": "MPO",
+     "aliases": [
+      "MTP",
+      "MPO/MTP",
+      "Multi-fiber Push On"
+     ]
+    },
+    {
+     "name": "MT-RJ",
+     "aliases": [
+      "MTRJ"
+     ]
+    },
+    {
+     "name": "MU",
+     "aliases": [
+      "MU connector",
+      "Miniature Unit"
+     ]
+    },
+    {
+     "name": "E2000",
+     "aliases": [
+      "E-2000",
+      "LSH"
+     ]
+    },
+    {
+     "name": "FDDI MIC",
+     "aliases": [
+      "FDDI connector",
+      "Media Interface Connector"
+     ]
+    },
+    {
+     "name": "ESCON connector",
+     "aliases": [
+      "ESCON"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Optical_fiber_connector",
+     "path": "",
+     "why": "table of fibre connector types"
+    },
+    {
+     "kind": "local",
+     "ref": "src/linux/include/linux/sfp.h",
+     "path": "",
+     "why": "connector codes for LC, SC, MT-RJ, MU and MPO"
+    }
+   ]
+  },
+  {
+   "kind": "PC power supply, graphics card and motherboard header connectors",
+   "why": "They are defined in ATX and PCI-SIG documents and hardware guides, carry no driver, and appear on Wikipedia only as sections of power supply articles.",
+   "answers": [
+    {
+     "name": "ATX 24-pin",
+     "aliases": [
+      "24-pin ATX",
+      "ATX main power connector",
+      "20+4 pin"
+     ]
+    },
+    {
+     "name": "EPS12V",
+     "aliases": [
+      "8-pin CPU power",
+      "EPS connector",
+      "EPS 8-pin"
+     ]
+    },
+    {
+     "name": "ATX12V 4-pin",
+     "aliases": [
+      "P4 connector",
+      "4-pin CPU power"
+     ]
+    },
+    {
+     "name": "PCIe 8-pin power",
+     "aliases": [
+      "8-pin PCIe",
+      "PCIe power connector",
+      "6+2 pin"
+     ]
+    },
+    {
+     "name": "12VHPWR",
+     "aliases": [
+      "16-pin GPU power",
+      "12+4 pin"
+     ]
+    },
+    {
+     "name": "12V-2x6",
+     "aliases": [
+      "12V2x6"
+     ]
+    },
+    {
+     "name": "SATA power connector",
+     "aliases": [
+      "15-pin SATA power",
+      "SATA power"
+     ]
+    },
+    {
+     "name": "Berg connector",
+     "aliases": [
+      "floppy power connector",
+      "mini-Molex"
+     ]
+    },
+    {
+     "name": "P8/P9",
+     "aliases": [
+      "AT power connector",
+      "P8 and P9"
+     ]
+    },
+    {
+     "name": "4-pin PWM fan connector",
+     "aliases": [
+      "PWM fan header",
+      "CPU fan header",
+      "4-pin fan"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Power_supply_unit_(computer)",
+     "path": "",
+     "why": "section listing PSU connectors"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/ATX",
+     "path": "",
+     "why": "ATX main and auxiliary power connectors"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/12VHPWR",
+     "path": "",
+     "why": "16-pin GPU power and its revision"
+    }
+   ]
+  },
+  {
+   "kind": "Terminal, WAN and telecom equipment connectors",
+   "why": "Router, minicomputer and carrier connectors are named in vendor cabling guides and registered-jack lists, while the scanned kernels mostly name the signalling standard.",
+   "answers": [
+    {
+     "name": "MMJ",
+     "aliases": [
+      "Modified Modular Jack",
+      "DEC MMJ",
+      "DEC-423 connector"
+     ]
+    },
+    {
+     "name": "Cisco Smart Serial",
+     "aliases": [
+      "Smart Serial",
+      "26-pin Smart Serial"
+     ]
+    },
+    {
+     "name": "DB-60",
+     "aliases": [
+      "Cisco DB-60",
+      "LFH-60",
+      "Cisco 60-pin serial"
+     ]
+    },
+    {
+     "name": "M34",
+     "aliases": [
+      "V.35 connector",
+      "M/34",
+      "Winchester 34-pin"
+     ]
+    },
+    {
+     "name": "RJ-21",
+     "aliases": [
+      "RJ21X",
+      "50-pin telco",
+      "Telco connector"
+     ]
+    },
+    {
+     "name": "RJ-48",
+     "aliases": [
+      "RJ48C",
+      "RJ-48C",
+      "T1 jack"
+     ]
+    },
+    {
+     "name": "IBM data connector",
+     "aliases": [
+      "IBM hermaphroditic connector",
+      "Token Ring connector",
+      "IDC/UDC"
+     ]
+    },
+    {
+     "name": "BS 6312",
+     "aliases": [
+      "BT plug",
+      "BT socket",
+      "British telephone plug",
+      "431A"
+     ]
+    },
+    {
+     "name": "TAE connector",
+     "aliases": [
+      "TAE",
+      "TAE plug",
+      "Telekommunikations-Anschluss-Einheit"
+     ]
+    },
+    {
+     "name": "GG45",
+     "aliases": [
+      "GG-45",
+      "GigaGate 45"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Telephone connectors",
+     "path": "",
+     "why": "national and registered telephone connectors"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Registered_jack",
+     "path": "",
+     "why": "table of RJ designations"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Modified_Modular_Jack",
+     "path": "",
+     "why": "DEC terminal connector"
+    }
+   ]
+  },
+  {
+   "kind": "Maker board, debug and embedded connectors",
+   "why": "These recent or board-level connectors are defined by hobbyist vendors and chip makers, so encyclopedia categories and general kernel comments seldom list them.",
+   "answers": [
+    {
+     "name": "Qwiic",
+     "aliases": [
+      "SparkFun Qwiic",
+      "Qwiic connector"
+     ]
+    },
+    {
+     "name": "STEMMA QT",
+     "aliases": [
+      "Adafruit STEMMA QT",
+      "STEMMA"
+     ]
+    },
+    {
+     "name": "Grove",
+     "aliases": [
+      "Grove connector",
+      "Seeed Grove"
+     ]
+    },
+    {
+     "name": "Pmod",
+     "aliases": [
+      "Pmod connector",
+      "Digilent Pmod",
+      "Peripheral Module interface"
+     ]
+    },
+    {
+     "name": "UEXT",
+     "aliases": [
+      "Olimex UEXT",
+      "Universal EXTension"
+     ]
+    },
+    {
+     "name": "Tag-Connect",
+     "aliases": [
+      "TagConnect",
+      "TC2030"
+     ]
+    },
+    {
+     "name": "ARM 20-pin JTAG",
+     "aliases": [
+      "20-pin JTAG",
+      "JTAG header",
+      "JTAG connector"
+     ]
+    },
+    {
+     "name": "Cortex Debug connector",
+     "aliases": [
+      "10-pin Cortex Debug",
+      "SWD header",
+      "SWD connector"
+     ]
+    },
+    {
+     "name": "FMC",
+     "aliases": [
+      "FPGA Mezzanine Card connector",
+      "VITA 57"
+     ]
+    },
+    {
+     "name": "JST SH",
+     "aliases": [
+      "JST-SH",
+      "JST connector",
+      "JST"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/JST_connector",
+     "path": "",
+     "why": "JST series, including those used by Qwiic, STEMMA QT"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Pmod_Interface",
+     "path": "",
+     "why": "Pmod connector standard"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/JTAG",
+     "path": "",
+     "why": "section on JTAG debug connectors"
+    }
+   ]
+  }
+ ]
+}

@@ -1,4 +1,26 @@
 {
+ "ACP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Process_calculus",
+   "text": "ACP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "API Calculus": [
+  {
+   "source": "wiki:Category:Models of computation",
+   "text": "API Calculus",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Process calculi",
+   "text": "API Calculus",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Agent-oriented programming": [
   {
    "source": "https://en.wikipedia.org/wiki/Programming_paradigm",
@@ -19,6 +41,120 @@
    "when": "2026-12-06"
   }
  ],
+ "Algebra of communicating processes": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Process_calculus",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Models of computation",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Process calculi",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Algebra of communicating processes",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ACP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Process_calculus",
+   "text": "Algebra of Communicating Processes",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Models of computation",
+   "text": "Algebra of communicating processes",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Process calculi",
+   "text": "Algebra of communicating processes",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ambient calculus": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Process_calculus",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Models of computation",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Process calculi",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Ambient calculus",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called mobile ambients",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Models of computation",
+   "text": "Ambient calculus",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Process calculi",
+   "text": "Ambient calculus",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Process_calculus",
+   "text": "Ambient calculus",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Process_calculus",
+   "text": "ambient calculus",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Applicative computing systems": [
+  {
+   "source": "wiki:Category:Models of computation",
+   "text": "Applicative computing systems",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Applicative programming": [
   {
    "source": "https://en.wikipedia.org/wiki/Programming_paradigm",
@@ -37,6 +173,14 @@
    "text": "Applicative",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Associative processing": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Parallel_programming_model",
+   "text": "Associative processing",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Attribute-oriented": [
@@ -101,6 +245,88 @@
    "when": "2026-12-06"
   }
  ],
+ "Bayesian programming": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Parallel_programming_model",
+   "text": "Bayesian",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bidirectional programming": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called bidirectional transformations, lenses",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Block-based programming": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called block programming",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bulk synchronous parallel": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Parallel_programming_model",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Models of computation",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Parallel computing",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Bulk synchronous parallel",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called BSP, bulk synchronous parallelism",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Models of computation",
+   "text": "Bulk synchronous parallel",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Parallel_programming_model",
+   "text": "Bulk synchronous parallel",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Calculus of broadcasting systems": [
+  {
+   "source": "wiki:Category:Models of computation",
+   "text": "Calculus of broadcasting systems",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Process calculi",
+   "text": "Calculus of broadcasting systems",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Class-based": [
   {
    "source": "https://en.wikipedia.org/wiki/Programming_paradigm",
@@ -137,6 +363,46 @@
    "when": "2026-12-21"
   }
  ],
+ "Coordination programming": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Parallel_programming_model",
+   "text": "Coordination",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Data parallelism": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Parallel_programming_model",
+   "text": "Data parallelism",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Data-oriented design": [
+  {
+   "source": "wiki:Category:Models of computation",
+   "text": "Data oriented design",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Data-oriented programming": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DOP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Distributed computing": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Parallel_programming_model",
+   "text": "Distributed computing",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Distributed programming": [
   {
    "source": "https://en.wikipedia.org/wiki/Programming_paradigm",
@@ -167,12 +433,34 @@
    "when": "2026-12-07"
   }
  ],
+ "Fork-join model": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called fork-join model, fork/join",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Global-view Task parallelism": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Parallel_programming_model",
+   "text": "Global-view Task parallelism",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Grammar-oriented programming": [
   {
    "source": "https://en.wikipedia.org/wiki/Grammar-oriented_programming",
    "text": "Language-oriented programming paradigm",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Parallel_programming_model",
+   "text": "Grammar-oriented",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Higher-order programming": [
@@ -200,6 +488,62 @@
    "under": "Wikipedia Category:Programming paradigms (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Intentional programming": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called intentional",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Interaction nets": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Model_of_computation",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Models of computation",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Interaction nets",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called interaction combinators, interaction net",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Models of computation",
+   "text": "Interaction nets",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Interactive": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Parallel_programming_model",
+   "text": "Interactive",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Interactive programming": [
+  {
+   "source": "wiki:Category:Models of computation",
+   "text": "Interactive programming",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Invariant-based": [
@@ -236,6 +580,76 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Linda, tuple space, tuple-space programming",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MapReduce": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Parallel_programming_model",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Parallel computing",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:MapReduce",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called map reduce, map-reduce",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Parallel_programming_model",
+   "text": "MapReduce",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Markov algorithm": [
+  {
+   "source": "wiki:Category:Models of computation",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Rewriting systems",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Markov algorithm",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Markov algorithms, normal algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Models of computation",
+   "text": "Markov algorithm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Message passing": [
@@ -252,6 +666,14 @@
    "text": "Language-oriented programming paradigm",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Nets within nets": [
+  {
+   "source": "wiki:Category:Models of computation",
+   "text": "Nets within nets",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Object-based programming": [
@@ -280,6 +702,32 @@
    "text": "FOSD origami",
    "via": "authority-finds.py (programming-paradigm.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "wiki:Category:Models of computation",
+   "text": "FOSD origami",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PEPA": [
+  {
+   "source": "wiki:Category:Models of computation",
+   "text": "PEPA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Process calculi",
+   "text": "PEPA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Process_calculus",
+   "text": "PEPA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Parallel computing": [
@@ -332,12 +780,46 @@
    "when": "2026-12-06"
   }
  ],
+ "Pattern calculus": [
+  {
+   "source": "wiki:Category:Models of computation",
+   "text": "Pattern calculus",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Petri net": [
   {
    "source": "https://en.wikipedia.org/wiki/Programming_paradigm",
    "text": "Petri net",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "wiki:Category:Models of computation",
+   "text": "Petri net",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Petri nets": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Process_calculus",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Petri net, place/transition net",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Process_calculus",
+   "text": "Petri nets",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Point-free style": [
@@ -414,12 +896,28 @@
    "when": "2026-12-07"
   }
  ],
- "Quantum computing": [
+ "Quantum circuit model": [
   {
-   "source": "https://en.wikipedia.org/wiki/Programming_paradigm",
-   "text": "Quantum computing",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "source": "wiki:Category:Models of computation",
+   "text": "Quantum circuit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Relational model": [
+  {
+   "source": "wiki:Category:Models of computation",
+   "text": "Relational model",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Relativistic programming": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Parallel_programming_model",
+   "text": "Relativistic programming",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Rule-based programming": [
@@ -434,6 +932,56 @@
    "text": "Rule-based programming",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SKI combinator calculus": [
+  {
+   "source": "wiki:Category:Models of computation",
+   "text": "SKI combinator calculus",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SPMD": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Parallel_programming_model",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called single program multiple data",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Parallel_programming_model",
+   "text": "SPMD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Scientific community metaphor": [
+  {
+   "source": "wiki:Category:Models of computation",
+   "text": "Scientific community metaphor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Logic programming",
+   "text": "Scientific community metaphor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Scripting": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Parallel_programming_model",
+   "text": "Scripting",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Self-adjusting computation": [
@@ -471,6 +1019,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Shared memory": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Parallel_programming_model",
+   "text": "Memory shared",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Signal programming": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Programming_paradigms",
@@ -479,12 +1035,74 @@
    "when": "2026-12-06"
   }
  ],
+ "Spreadsheet programming": [
+  {
+   "source": "local:refs/pldb.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called cell-oriented programming",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Structured concurrency": [
   {
    "source": "https://en.wikipedia.org/wiki/Structured_concurrency",
    "text": "Programming paradigm for improving clarity and development time of a computer program",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Task parallelism": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Parallel_programming_model",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Parallel computing",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Task parallelism",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called task-based programming, task-parallel programming",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Parallel_programming_model",
+   "text": "Task parallelism",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Transaction logic": [
+  {
+   "source": "wiki:Category:Logic programming",
+   "text": "Transaction logic",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Tuple spaces": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Linda, Linda tuple spaces, tuple space",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Unstructured programming": [
@@ -500,6 +1118,12 @@
    "under": "Wikipedia Category:Programming paradigms (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Parallel_programming_model",
+   "text": "Non-structured",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Visual programming": [
@@ -516,6 +1140,26 @@
    "when": "2026-12-06"
   }
  ],
+ "concurrent programming": [
+  {
+   "source": "model memory",
+   "under": "a simulated player's guess, called a bank gap: The bank has 'concurrent programming', and 'concurrent' alone is a standard short form of a paradigm the scope includes (concurrent and message-passing), so the matcher should accept it.",
+   "via": "gap-finds.py vet",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Process_calculus",
+   "text": "Concurrency",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Parallel_programming_model",
+   "text": "Concurrency",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "constraint imperative programming": [
   {
    "source": "model memory",
@@ -524,12 +1168,120 @@
    "when": "2026-12-21"
   }
  ],
+ "fusion calculus": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Process_calculus",
+   "text": "fusion calculus",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "inductive programming": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Parallel_programming_model",
+   "text": "Inductive",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "logic programming": [
+  {
+   "source": "wiki:Category:Logic programming",
+   "text": "Tabled logic programming",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "membrane computing": [
+  {
+   "source": "wiki:Category:Models of computation",
+   "text": "P system",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "nondeterministic programming": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Parallel_programming_model",
+   "text": "Nondeterministic",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "quantum programming": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Programming_paradigm",
+   "text": "Quantum computing",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "wiki:Category:Models of computation",
+   "text": "Quantum computing",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "reflective programming": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Parallel_programming_model",
+   "text": "Reflective",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "set theoretic programming": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Parallel_programming_model",
+   "text": "Set-theoretic",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "stream processing": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Parallel_programming_model",
+   "text": "Streams",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "structured programming": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Parallel_programming_model",
+   "text": "Block-structured",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "term rewriting": [
+  {
+   "source": "url:https://esolangs.org/wiki/Esolang:Categorization",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called semi-Thue system, string rewriting system",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "von Neumann languages": [
   {
    "source": "https://en.wikipedia.org/wiki/Programming_paradigm",
    "text": "Von Neumann programming languages",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "μ-recursive functions": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Process_calculus",
+   "text": "μ -recursive functions",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ]
 }

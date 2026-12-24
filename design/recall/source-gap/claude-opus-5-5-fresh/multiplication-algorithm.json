@@ -1,0 +1,427 @@
+{
+ "cid": "multiplication-algorithm",
+ "model": "claude-opus-5-5",
+ "run": "fresh",
+ "gaps": [
+  {
+   "kind": "Library-level Toom and bignum variants",
+   "why": "Wikipedia's category has one article per famous algorithm, while the unbalanced, higher-way and scanning variants are named only in bignum library manuals and source code.",
+   "answers": [
+    {
+     "name": "Toom-4",
+     "aliases": [
+      "Toom-Cook 4-way",
+      "toom44"
+     ]
+    },
+    {
+     "name": "Unbalanced Toom-Cook",
+     "aliases": [
+      "Toom-2.5",
+      "toom32",
+      "toom42"
+     ]
+    },
+    {
+     "name": "Toom-6.5",
+     "aliases": [
+      "toom6h",
+      "Toom-6-half"
+     ]
+    },
+    {
+     "name": "Toom-8.5",
+     "aliases": [
+      "toom8h"
+     ]
+    },
+    {
+     "name": "Comba multiplication",
+     "aliases": [
+      "product scanning",
+      "column-wise multiplication",
+      "Comba method"
+     ]
+    },
+    {
+     "name": "Operand scanning",
+     "aliases": [
+      "row-wise multiplication"
+     ]
+    },
+    {
+     "name": "Hybrid scanning multiplication",
+     "aliases": [
+      "hybrid scanning"
+     ]
+    },
+    {
+     "name": "Odd-even Karatsuba",
+     "aliases": [
+      "odd-even Karatsuba multiplication"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://gmplib.org/manual/Multiplication-Algorithms",
+     "path": "",
+     "why": "GMP manual lists basecase, Toom-3/4, higher-degree Toom'n'half, FFT"
+    },
+    {
+     "kind": "github",
+     "ref": "libtom/libtommath",
+     "path": "",
+     "why": "files such as s_mp_mul_comba.c and s_mp_toom_mul.c name the methods"
+    },
+    {
+     "kind": "local",
+     "ref": "src/golang",
+     "path": "src/math/big",
+     "why": "Go bignum source names karatsuba and basic multiplication"
+    }
+   ]
+  },
+  {
+   "kind": "Crypto modular-reduction multiplication",
+   "why": "Crypto implementation tricks for modular products are named in papers and post-quantum code, not in Wikipedia's multiplication category.",
+   "answers": [
+    {
+     "name": "Shoup's multiplication",
+     "aliases": [
+      "Shoup's trick",
+      "Shoup modular multiplication"
+     ]
+    },
+    {
+     "name": "Plantard multiplication",
+     "aliases": [
+      "Plantard reduction"
+     ]
+    },
+    {
+     "name": "Signed Montgomery multiplication",
+     "aliases": [
+      "Seiler's signed Montgomery"
+     ]
+    },
+    {
+     "name": "Solinas reduction",
+     "aliases": [
+      "generalized Mersenne reduction"
+     ]
+    },
+    {
+     "name": "Pseudo-Mersenne reduction",
+     "aliases": [
+      "pseudo-Mersenne prime multiplication"
+     ]
+    },
+    {
+     "name": "Interleaved modular multiplication",
+     "aliases": [
+      "Blakley's method",
+      "Blakley multiplication"
+     ]
+    },
+    {
+     "name": "NTT-based polynomial multiplication",
+     "aliases": [
+      "number-theoretic transform multiplication",
+      "NTT multiplication"
+     ]
+    },
+    {
+     "name": "Brickell's method",
+     "aliases": [
+      "Brickell modular multiplication"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "pq-crystals/kyber",
+     "path": "ref/reduce.c",
+     "why": "montgomery_reduce and barrett_reduce in ML-KEM code"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "crypto/ecc.c",
+     "why": "fast NIST-prime (Solinas) reduction routines"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Modular arithmetic",
+     "path": "",
+     "why": "modular product methods sit here, not under Multiplication"
+    }
+   ]
+  },
+  {
+   "kind": "Signed-digit and hardware multiplier structures",
+   "why": "Microarchitecture designs are documented in VLSI arithmetic texts and the Binary multiplier article rather than as standalone category members.",
+   "answers": [
+    {
+     "name": "Modified Booth encoding",
+     "aliases": [
+      "radix-4 Booth",
+      "Booth-2",
+      "MacSorley recoding"
+     ]
+    },
+    {
+     "name": "Radix-8 Booth",
+     "aliases": [
+      "Booth-3"
+     ]
+    },
+    {
+     "name": "Braun multiplier",
+     "aliases": [
+      "Braun array multiplier"
+     ]
+    },
+    {
+     "name": "Reduced-area multiplier",
+     "aliases": [
+      "Bickerstaff reduced area"
+     ]
+    },
+    {
+     "name": "4:2 compressor tree",
+     "aliases": [
+      "4-2 compressor",
+      "compressor tree multiplier"
+     ]
+    },
+    {
+     "name": "Serial-parallel multiplier",
+     "aliases": [
+      "bit-serial multiplier"
+     ]
+    },
+    {
+     "name": "Carry-save array multiplier",
+     "aliases": [
+      "CSA multiplier"
+     ]
+    },
+    {
+     "name": "Canonical signed digit multiplication",
+     "aliases": [
+      "CSD multiplication",
+      "CSD recoding"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Binary_multiplier",
+     "path": "",
+     "why": "surveys hardware multiplier structures"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer arithmetic",
+     "path": "",
+     "why": "hardware arithmetic articles"
+    }
+   ]
+  },
+  {
+   "kind": "Constant (multiplierless) multiplication",
+   "why": "Shift-and-add constant multiplication belongs to compiler and DSP literature, which an arithmetic category never reaches.",
+   "answers": [
+    {
+     "name": "Shift-and-add multiplication",
+     "aliases": [
+      "shift and add"
+     ]
+    },
+    {
+     "name": "Bernstein's algorithm",
+     "aliases": [
+      "Bernstein constant multiplication"
+     ]
+    },
+    {
+     "name": "RAG-n",
+     "aliases": [
+      "n-dimensional reduced adder graph"
+     ]
+    },
+    {
+     "name": "Hcub",
+     "aliases": [
+      "H-cub"
+     ]
+    },
+    {
+     "name": "Multiple constant multiplication",
+     "aliases": [
+      "MCM"
+     ]
+    },
+    {
+     "name": "Distributed arithmetic",
+     "aliases": [
+      "DA multiplication"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.spiral.net/hardware/multless.html",
+     "path": "",
+     "why": "Spiral multiplierless constant multiplication generator documents RAG-n and Hcub"
+    },
+    {
+     "kind": "local",
+     "ref": "src/llvm",
+     "path": "llvm/lib/Target",
+     "why": "backends decompose multiply-by-constant into shift and add"
+    }
+   ]
+  },
+  {
+   "kind": "Mental, mechanical and pre-modern methods",
+   "why": "Folk and analogue methods are filed under mental calculation, trigonometry or mechanical calculators, not under Multiplication.",
+   "answers": [
+    {
+     "name": "Trachtenberg system",
+     "aliases": [
+      "Trachtenberg speed system"
+     ]
+    },
+    {
+     "name": "Urdhva Tiryagbhyam",
+     "aliases": [
+      "Vedic multiplication",
+      "vertically and crosswise"
+     ]
+    },
+    {
+     "name": "Nikhilam method",
+     "aliases": [
+      "Nikhilam Navatashcaramam Dashatah"
+     ]
+    },
+    {
+     "name": "Quarter-square multiplication",
+     "aliases": [
+      "quarter squares"
+     ]
+    },
+    {
+     "name": "Prosthaphaeresis",
+     "aliases": [
+      "prosthaphaeresis multiplication"
+     ]
+    },
+    {
+     "name": "Genaille–Lucas rulers",
+     "aliases": [
+      "Genaille-Lucas rulers"
+     ]
+    },
+    {
+     "name": "Line multiplication",
+     "aliases": [
+      "Japanese multiplication",
+      "Chinese stick multiplication"
+     ]
+    },
+    {
+     "name": "Finger multiplication",
+     "aliases": [
+      "Chisanbop multiplication"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Mental calculation",
+     "path": "",
+     "why": "Trachtenberg and Vedic methods"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Mechanical calculators",
+     "path": "",
+     "why": "Genaille–Lucas rulers and similar devices"
+    }
+   ]
+  },
+  {
+   "kind": "Recent asymptotic and FFT-weighted methods",
+   "why": "Post-Fürer results and weighted-transform tricks live in arXiv papers and GIMPS docs and seldom get their own category pages.",
+   "answers": [
+    {
+     "name": "DKSS algorithm",
+     "aliases": [
+      "De–Kurur–Saha–Saptharishi",
+      "De-Kurur-Saha-Saptharishi"
+     ]
+    },
+    {
+     "name": "Covanov–Thomé algorithm",
+     "aliases": [
+      "Covanov-Thome"
+     ]
+    },
+    {
+     "name": "Harvey–van der Hoeven–Lecerf algorithm",
+     "aliases": [
+      "HvdHL"
+     ]
+    },
+    {
+     "name": "Irrational base discrete weighted transform",
+     "aliases": [
+      "IBDWT",
+      "Crandall–Fagin transform"
+     ]
+    },
+    {
+     "name": "Fermat number transform multiplication",
+     "aliases": [
+      "FNT multiplication"
+     ]
+    },
+    {
+     "name": "Three-primes FFT multiplication",
+     "aliases": [
+      "three-prime NTT",
+      "Pollard FFT multiplication"
+     ]
+    },
+    {
+     "name": "Cantor multiplication",
+     "aliases": [
+      "Cantor's additive FFT multiplication"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Multiplication_algorithm",
+     "path": "",
+     "why": "history section cites DKSS, Covanov–Thomé and Harvey et al."
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.mersenne.org/various/math.php",
+     "path": "",
+     "why": "GIMPS describes the IBDWT method"
+    }
+   ]
+  }
+ ]
+}

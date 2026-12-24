@@ -1,0 +1,664 @@
+{
+ "cid": "x86-cpu-feature-flag",
+ "model": "claude-opus-5-6",
+ "run": "fresh",
+ "gaps": [
+  {
+   "kind": "Hardware-immunity bits (IA32_ARCH_CAPABILITIES)",
+   "why": "These bits are enumerated through an MSR rather than a CPUID leaf, so CPUID-based feature tables and /proc/cpuinfo flag lists omit most of them.",
+   "answers": [
+    {
+     "name": "RDCL_NO",
+     "aliases": [
+      "rdcl-no",
+      "ARCH_CAP_RDCL_NO"
+     ]
+    },
+    {
+     "name": "MDS_NO",
+     "aliases": [
+      "mds-no",
+      "ARCH_CAP_MDS_NO"
+     ]
+    },
+    {
+     "name": "TAA_NO",
+     "aliases": [
+      "taa-no",
+      "ARCH_CAP_TAA_NO"
+     ]
+    },
+    {
+     "name": "SSB_NO",
+     "aliases": [
+      "ssb-no",
+      "ARCH_CAP_SSB_NO"
+     ]
+    },
+    {
+     "name": "PSCHANGE_MC_NO",
+     "aliases": [
+      "pschange-mc-no",
+      "IF_PSCHANGE_MC_NO"
+     ]
+    },
+    {
+     "name": "GDS_NO",
+     "aliases": [
+      "gds-no",
+      "ARCH_CAP_GDS_NO"
+     ]
+    },
+    {
+     "name": "RFDS_NO",
+     "aliases": [
+      "rfds-no",
+      "ARCH_CAP_RFDS_NO"
+     ]
+    },
+    {
+     "name": "FBSDP_NO",
+     "aliases": [
+      "fbsdp-no",
+      "ARCH_CAP_FBSDP_NO"
+     ]
+    },
+    {
+     "name": "RSBA",
+     "aliases": [
+      "RSB alternate",
+      "ARCH_CAP_RSBA"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/x86/include/asm/msr-index.h",
+     "why": "ARCH_CAP_* definitions"
+    },
+    {
+     "kind": "github",
+     "ref": "qemu/qemu",
+     "path": "target/i386/cpu.c",
+     "why": "arch-capabilities feature names"
+    }
+   ]
+  },
+  {
+   "kind": "Intel VMX sub-capabilities",
+   "why": "Linux keeps these in a separate vmxfeatures.h and prints them on the 'vmx flags' line, outside the main cpufeatures list.",
+   "answers": [
+    {
+     "name": "VPID",
+     "aliases": [
+      "virtual processor identifiers"
+     ]
+    },
+    {
+     "name": "unrestricted_guest",
+     "aliases": [
+      "unrestricted guest"
+     ]
+    },
+    {
+     "name": "ept_ad",
+     "aliases": [
+      "EPT A/D bits",
+      "EPT accessed and dirty bits"
+     ]
+    },
+    {
+     "name": "flexpriority",
+     "aliases": [
+      "FlexPriority",
+      "Intel FlexPriority"
+     ]
+    },
+    {
+     "name": "tpr_shadow",
+     "aliases": [
+      "TPR shadow"
+     ]
+    },
+    {
+     "name": "posted_intr",
+     "aliases": [
+      "posted interrupts"
+     ]
+    },
+    {
+     "name": "shadow_vmcs",
+     "aliases": [
+      "VMCS shadowing",
+      "shadow VMCS"
+     ]
+    },
+    {
+     "name": "PML",
+     "aliases": [
+      "page modification logging"
+     ]
+    },
+    {
+     "name": "preemption_timer",
+     "aliases": [
+      "VMX preemption timer"
+     ]
+    },
+    {
+     "name": "ept_mode_based_exec",
+     "aliases": [
+      "MBEC",
+      "mode-based execute control"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/x86/include/asm/vmxfeatures.h",
+     "why": "full VMX flag list"
+    },
+    {
+     "kind": "github",
+     "ref": "qemu/qemu",
+     "path": "target/i386/cpu.c",
+     "why": "vmx-* feature names"
+    }
+   ]
+  },
+  {
+   "kind": "AMD SVM and memory-encryption sub-features",
+   "why": "They sit in AMD-only extended CPUID leaves that compiler target lists skip and the Intel-leaning Wikipedia categories do not itemise.",
+   "answers": [
+    {
+     "name": "AVIC",
+     "aliases": [
+      "Advanced Virtual Interrupt Controller"
+     ]
+    },
+    {
+     "name": "x2AVIC",
+     "aliases": [
+      "x2avic"
+     ]
+    },
+    {
+     "name": "vGIF",
+     "aliases": [
+      "virtual GIF",
+      "v_gif"
+     ]
+    },
+    {
+     "name": "nrip_save",
+     "aliases": [
+      "NRIPS",
+      "nrip-save"
+     ]
+    },
+    {
+     "name": "flushbyasid",
+     "aliases": [
+      "flush by ASID"
+     ]
+    },
+    {
+     "name": "decodeassists",
+     "aliases": [
+      "decode assists"
+     ]
+    },
+    {
+     "name": "pausefilter",
+     "aliases": [
+      "pause filter",
+      "pause-filter"
+     ]
+    },
+    {
+     "name": "lbrv",
+     "aliases": [
+      "LBR virtualization"
+     ]
+    },
+    {
+     "name": "SEV-ES",
+     "aliases": [
+      "sev_es",
+      "SEV Encrypted State"
+     ]
+    },
+    {
+     "name": "SEV-SNP",
+     "aliases": [
+      "sev_snp",
+      "Secure Nested Paging"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/x86/include/asm/cpufeatures.h",
+     "why": "AMD SVM and SEV words"
+    },
+    {
+     "kind": "github",
+     "ref": "qemu/qemu",
+     "path": "target/i386/cpu.c",
+     "why": "SVM and SEV leaf names"
+    }
+   ]
+  },
+  {
+   "kind": "VIA/Centaur, Cyrix and Transmeta flags",
+   "why": "The sources centre on Intel and AMD, while these minor-vendor flags live in the Centaur and Transmeta CPUID ranges or are kernel-defined.",
+   "answers": [
+    {
+     "name": "ace",
+     "aliases": [
+      "VIA ACE",
+      "Advanced Cryptography Engine"
+     ]
+    },
+    {
+     "name": "ace2",
+     "aliases": [
+      "ACE2",
+      "Advanced Cryptography Engine v2"
+     ]
+    },
+    {
+     "name": "phe",
+     "aliases": [
+      "PadLock Hash Engine"
+     ]
+    },
+    {
+     "name": "pmm",
+     "aliases": [
+      "PadLock Montgomery Multiplier"
+     ]
+    },
+    {
+     "name": "rng_en",
+     "aliases": [
+      "RNG enabled"
+     ]
+    },
+    {
+     "name": "cxmmx",
+     "aliases": [
+      "Cyrix MMX extensions",
+      "EMMI"
+     ]
+    },
+    {
+     "name": "cyrix_arr",
+     "aliases": [
+      "Cyrix ARRs"
+     ]
+    },
+    {
+     "name": "centaur_mcr",
+     "aliases": [
+      "Centaur MCRs"
+     ]
+    },
+    {
+     "name": "longrun",
+     "aliases": [
+      "LongRun",
+      "Transmeta LongRun"
+     ]
+    },
+    {
+     "name": "lrti",
+     "aliases": [
+      "LongRun table interface"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/x86/include/asm/cpufeatures.h",
+     "why": "Transmeta, Cyrix and Centaur words"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/CPUID",
+     "path": "",
+     "why": "Centaur and Transmeta leaves"
+    }
+   ]
+  },
+  {
+   "kind": "Power, thermal and frequency-management flags",
+   "why": "They add no instructions, so compiler feature lists and instruction or extension categories have no reason to list them.",
+   "answers": [
+    {
+     "name": "HWP",
+     "aliases": [
+      "Hardware P-states",
+      "Speed Shift",
+      "Intel Speed Shift"
+     ]
+    },
+    {
+     "name": "hwp_epp",
+     "aliases": [
+      "HWP energy performance preference"
+     ]
+    },
+    {
+     "name": "ida",
+     "aliases": [
+      "Intel Dynamic Acceleration"
+     ]
+    },
+    {
+     "name": "arat",
+     "aliases": [
+      "Always Running APIC Timer"
+     ]
+    },
+    {
+     "name": "epb",
+     "aliases": [
+      "Energy Performance Bias"
+     ]
+    },
+    {
+     "name": "dtherm",
+     "aliases": [
+      "digital thermal sensor",
+      "DTS"
+     ]
+    },
+    {
+     "name": "pln",
+     "aliases": [
+      "Power Limit Notification"
+     ]
+    },
+    {
+     "name": "HFI",
+     "aliases": [
+      "Hardware Feedback Interface"
+     ]
+    },
+    {
+     "name": "cpb",
+     "aliases": [
+      "Core Performance Boost"
+     ]
+    },
+    {
+     "name": "aperfmperf",
+     "aliases": [
+      "APERF/MPERF"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/x86/include/asm/cpufeatures.h",
+     "why": "thermal and power leaf words"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/CPUID",
+     "path": "",
+     "why": "leaf 6 bit tables"
+    }
+   ]
+  },
+  {
+   "kind": "Recently announced extensions",
+   "why": "They were published in recent Intel documents, so older tree snapshots and slow-moving Wikipedia categories may lack them.",
+   "answers": [
+    {
+     "name": "APX",
+     "aliases": [
+      "APX_F",
+      "Advanced Performance Extensions"
+     ]
+    },
+    {
+     "name": "AVX10.1",
+     "aliases": [
+      "avx10_1",
+      "AVX10"
+     ]
+    },
+    {
+     "name": "AVX10.2",
+     "aliases": [
+      "avx10_2"
+     ]
+    },
+    {
+     "name": "AMX-FP8",
+     "aliases": [
+      "amx_fp8"
+     ]
+    },
+    {
+     "name": "AMX-AVX512",
+     "aliases": [
+      "amx_avx512"
+     ]
+    },
+    {
+     "name": "AMX-MOVRS",
+     "aliases": [
+      "amx_movrs"
+     ]
+    },
+    {
+     "name": "MOVRS",
+     "aliases": [
+      "movrs"
+     ]
+    },
+    {
+     "name": "USER_MSR",
+     "aliases": [
+      "user-msr",
+      "usermsr"
+     ]
+    },
+    {
+     "name": "FRED",
+     "aliases": [
+      "Flexible Return and Event Delivery"
+     ]
+    },
+    {
+     "name": "MSRLIST",
+     "aliases": [
+      "msr-list"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "llvm/lib/Target/X86/X86.td",
+     "why": "new ISA feature definitions"
+    },
+    {
+     "kind": "github",
+     "ref": "InstLatx64/InstLatX64_Demo",
+     "path": "",
+     "why": "tracks new CPUID bits"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/CPUID",
+     "path": "",
+     "why": "leaf 7 subleaf tables"
+    }
+   ]
+  },
+  {
+   "kind": "Vendor marketing and family names",
+   "why": "Code trees use short flag tokens, so the umbrella names people actually type appear only in prose or comments.",
+   "answers": [
+    {
+     "name": "Intel VT-x",
+     "aliases": [
+      "VT-x",
+      "Vanderpool"
+     ]
+    },
+    {
+     "name": "AMD-V",
+     "aliases": [
+      "AMD Virtualization",
+      "Pacifica"
+     ]
+    },
+    {
+     "name": "NX bit",
+     "aliases": [
+      "NX",
+      "XD bit",
+      "Execute Disable",
+      "No-execute"
+     ]
+    },
+    {
+     "name": "Hyper-Threading",
+     "aliases": [
+      "HTT",
+      "ht",
+      "Hyper-Threading Technology"
+     ]
+    },
+    {
+     "name": "Enhanced SpeedStep",
+     "aliases": [
+      "EIST",
+      "est",
+      "SpeedStep"
+     ]
+    },
+    {
+     "name": "Trusted Execution Technology",
+     "aliases": [
+      "Intel TXT",
+      "TXT",
+      "smx"
+     ]
+    },
+    {
+     "name": "Control-flow Enforcement Technology",
+     "aliases": [
+      "CET",
+      "Intel CET"
+     ]
+    },
+    {
+     "name": "Resource Director Technology",
+     "aliases": [
+      "RDT",
+      "Intel RDT"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:X86 architecture",
+     "path": "",
+     "why": "articles on named technologies"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/CPUID",
+     "path": "",
+     "why": "flags with full names"
+    }
+   ]
+  },
+  {
+   "kind": "Linux-defined synthetic flags",
+   "why": "The kernel invents these names for /proc/cpuinfo, so vendor manuals, LLVM and FreeBSD do not have them and a CPUID-focused harvest drops them.",
+   "answers": [
+    {
+     "name": "rep_good",
+     "aliases": [
+      "REP_GOOD"
+     ]
+    },
+    {
+     "name": "nonstop_tsc",
+     "aliases": [
+      "NONSTOP_TSC"
+     ]
+    },
+    {
+     "name": "tsc_known_freq",
+     "aliases": [
+      "TSC_KNOWN_FREQ"
+     ]
+    },
+    {
+     "name": "tsc_reliable",
+     "aliases": [
+      "TSC_RELIABLE"
+     ]
+    },
+    {
+     "name": "arch_perfmon",
+     "aliases": [
+      "architectural perfmon"
+     ]
+    },
+    {
+     "name": "xtopology",
+     "aliases": [
+      "XTOPOLOGY"
+     ]
+    },
+    {
+     "name": "extd_apicid",
+     "aliases": [
+      "extended APIC ID"
+     ]
+    },
+    {
+     "name": "amd_dcm",
+     "aliases": [
+      "AMD multi-node processor"
+     ]
+    },
+    {
+     "name": "nopl",
+     "aliases": [
+      "NOPL"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/x86/include/asm/cpufeatures.h",
+     "why": "Linux-defined words"
+    }
+   ]
+  }
+ ]
+}

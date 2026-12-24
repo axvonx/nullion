@@ -3121,6 +3121,13 @@
    "redirect": true,
    "to": "Bourne shell"
   },
+  "Basic Audit Reporting Tool": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Berkeley shell": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -3483,6 +3490,13 @@
    "redirect": true,
    "to": "Grep"
   },
+  "FileVault": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "FileVault"
+  },
   "Fileutils": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -3617,6 +3631,13 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "Gatekeeper": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Gatekeeper"
   },
   "Gddrescue": {
    "disambiguation": false,
@@ -4491,6 +4512,13 @@
    "redirect": true,
    "to": "Ed (text editor)"
   },
+  "Time Machine": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Time Machine"
+  },
   "Top unix": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -5050,6 +5078,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Sar (Unix)"
+  },
+  "systemd-resolve": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Systemd"
   },
   "table of processes": {
    "disambiguation": false,

@@ -1,0 +1,13 @@
+{
+ "since": "dfcdb507",
+ "new": 963,
+ "flags": [
+  {
+   "name": "git-path",
+   "v": "same",
+   "why": "git-path is gitoxide's old name for gix-path, the same crate",
+   "of": "gix-path"
+  }
+ ],
+ "applied": true
+}

@@ -2960,5 +2960,1013 @@
    "subpage_prot",
    null
   ]
+ ],
+ "osf_msleep": [
+  [
+   "osf_msleep",
+   null
+  ]
+ ],
+ "ftime": [
+  [
+   "ftime",
+   "syscall"
+  ]
+ ],
+ "osf_mvalid": [
+  [
+   "osf_mvalid",
+   null
+  ]
+ ],
+ "osf_setitimer": [
+  [
+   "osf_setitimer",
+   null
+  ]
+ ],
+ "osf_kloadcall": [
+  [
+   "osf_kloadcall",
+   null
+  ]
+ ],
+ "osf_gettimeofday": [
+  [
+   "osf_gettimeofday",
+   null
+  ]
+ ],
+ "listns": [
+  [
+   "listns",
+   "namespace"
+  ]
+ ],
+ "old_getrlimit": [
+  [
+   "old_getrlimit",
+   null
+  ]
+ ],
+ "ulimit": [
+  [
+   "ulimit",
+   "syscall"
+  ]
+ ],
+ "osf_getitimer": [
+  [
+   "osf_getitimer",
+   null
+  ]
+ ],
+ "osf_alt_setsid": [
+  [
+   "osf_alt_setsid",
+   null
+  ]
+ ],
+ "osf_kmodcall": [
+  [
+   "osf_kmodcall",
+   null
+  ]
+ ],
+ "osf_pathconf": [
+  [
+   "osf_pathconf",
+   null
+  ]
+ ],
+ "osf_mincore": [
+  [
+   "osf_mincore",
+   null
+  ]
+ ],
+ "osf_usleep_thread": [
+  [
+   "osf_usleep_thread",
+   null
+  ]
+ ],
+ "osf_afs_syscall": [
+  [
+   "osf_afs_syscall",
+   null
+  ]
+ ],
+ "dipc": [
+  [
+   "dipc",
+   "syscall"
+  ]
+ ],
+ "oldumount": [
+  [
+   "oldumount",
+   null
+  ]
+ ],
+ "osf_settimeofday": [
+  [
+   "osf_settimeofday",
+   null
+  ]
+ ],
+ "osf_alt_plock": [
+  [
+   "osf_alt_plock",
+   null
+  ]
+ ],
+ "mseal": [
+  [
+   "mseal",
+   null
+  ]
+ ],
+ "osf_getfh": [
+  [
+   "osf_getfh",
+   null
+  ]
+ ],
+ "set_mempolicy_home_node": [
+  [
+   "set_mempolicy_home_node",
+   null
+  ]
+ ],
+ "memory_ordering": [
+  [
+   "memory_ordering",
+   null
+  ]
+ ],
+ "dma_memcpy": [
+  [
+   "dma_memcpy",
+   "blackfin"
+  ]
+ ],
+ "futex_wake": [
+  [
+   "futex_wake",
+   null
+  ]
+ ],
+ "osf_asynch_daemon": [
+  [
+   "osf_asynch_daemon",
+   null
+  ]
+ ],
+ "wait3": [
+  [
+   "wait3",
+   null
+  ]
+ ],
+ "fchmodat2": [
+  [
+   "fchmodat2",
+   null
+  ]
+ ],
+ "profil": [
+  [
+   "profil",
+   "syscall"
+  ]
+ ],
+ "futex_requeue": [
+  [
+   "futex_requeue",
+   null
+  ]
+ ],
+ "osf_fuser": [
+  [
+   "osf_fuser",
+   null
+  ]
+ ],
+ "osf_fchflags": [
+  [
+   "osf_fchflags",
+   null
+  ]
+ ],
+ "osf_mount": [
+  [
+   "osf_mount",
+   null
+  ]
+ ],
+ "lsm_set_self_attr": [
+  [
+   "lsm_set_self_attr",
+   null
+  ]
+ ],
+ "sram_alloc": [
+  [
+   "sram_alloc",
+   "blackfin"
+  ]
+ ],
+ "osf_nsendmsg": [
+  [
+   "osf_nsendmsg",
+   null
+  ]
+ ],
+ "osf_getdtablesize": [
+  [
+   "osf_getdtablesize",
+   null
+  ]
+ ],
+ "sched_rr_get_interval_time64": [
+  [
+   "sched_rr_get_interval_time64",
+   null
+  ]
+ ],
+ "ARM_get_tls": [
+  [
+   "arm_get_tls",
+   null
+  ]
+ ],
+ "getxattrat": [
+  [
+   "getxattrat",
+   null
+  ]
+ ],
+ "osf_profil": [
+  [
+   "osf_profil",
+   null
+  ]
+ ],
+ "osf_getsysinfo": [
+  [
+   "osf_getsysinfo",
+   null
+  ]
+ ],
+ "osf_nrecvmsg": [
+  [
+   "osf_nrecvmsg",
+   null
+  ]
+ ],
+ "uprobe": [
+  [
+   "uprobe",
+   "syscall"
+  ]
+ ],
+ "atomic_barrier": [],
+ "cachectl": [
+  [
+   "cachectl",
+   null
+  ]
+ ],
+ "osf_fdatasync": [
+  [
+   "osf_fdatasync",
+   null
+  ]
+ ],
+ "setxattrat": [
+  [
+   "setxattrat",
+   null
+  ]
+ ],
+ "osf_getrusage": [
+  [
+   "osf_getrusage",
+   null
+  ]
+ ],
+ "bfin_spinlock": [
+  [
+   "bfin_spinlock",
+   null
+  ]
+ ],
+ "riscv_hwprobe": [
+  [
+   "riscv_hwprobe",
+   null
+  ]
+ ],
+ "osf_ntp_adjtime": [
+  [
+   "osf_ntp_adjtime",
+   null
+  ]
+ ],
+ "osf_getaddressconf": [
+  [
+   "osf_getaddressconf",
+   null
+  ]
+ ],
+ "osf_alt_sigpending": [
+  [
+   "osf_alt_sigpending",
+   null
+  ]
+ ],
+ "osf_stat": [
+  [
+   "osf_stat",
+   null
+  ]
+ ],
+ "osf_utimes": [
+  [
+   "osf_utimes",
+   null
+  ]
+ ],
+ "syscall": [
+  [
+   "syscall",
+   "kernel"
+  ]
+ ],
+ "osf_ngetpeername": [
+  [
+   "osf_ngetpeername",
+   null
+  ]
+ ],
+ "fchroot": [
+  [
+   "fchroot",
+   null
+  ]
+ ],
+ "osf_fpathconf": [
+  [
+   "osf_fpathconf",
+   null
+  ]
+ ],
+ "process_mrelease": [
+  [
+   "process_mrelease",
+   null
+  ]
+ ],
+ "osf_swapon": [
+  [
+   "osf_swapon",
+   null
+  ]
+ ],
+ "osf_plock": [
+  [
+   "osf_plock",
+   null
+  ]
+ ],
+ "osf_setsysinfo": [
+  [
+   "osf_setsysinfo",
+   null
+  ]
+ ],
+ "osf_audgen": [
+  [
+   "osf_audgen",
+   null
+  ]
+ ],
+ "osf_msfs_syscall": [
+  [
+   "osf_msfs_syscall",
+   null
+  ]
+ ],
+ "osf_wait4": [
+  [
+   "osf_wait4",
+   null
+  ]
+ ],
+ "old_mmap": [
+  [
+   "old_mmap",
+   null
+  ],
+  [
+   "sys_old_mmap",
+   null
+  ]
+ ],
+ "osf_lstat": [
+  [
+   "osf_lstat",
+   null
+  ]
+ ],
+ "osf_priocntlset": [
+  [
+   "osf_priocntlset",
+   null
+  ]
+ ],
+ "kern_features": [
+  [
+   "kern_features",
+   null
+  ]
+ ],
+ "osf_getdirentries": [
+  [
+   "osf_getdirentries",
+   null
+  ]
+ ],
+ "exec_with_loader": [
+  [
+   "exec_with_loader",
+   null
+  ]
+ ],
+ "ARM_cacheflush": [
+  [
+   "arm_cacheflush",
+   null
+  ],
+  [
+   "cacheflush",
+   "arm"
+  ]
+ ],
+ "osf_memcntl": [
+  [
+   "osf_memcntl",
+   null
+  ]
+ ],
+ "osf_mwakeup": [
+  [
+   "osf_mwakeup",
+   null
+  ]
+ ],
+ "osf_sigprocmask": [
+  [
+   "osf_sigprocmask",
+   null
+  ]
+ ],
+ "metag_get_tls": [
+  [
+   "metag_get_tls",
+   null
+  ]
+ ],
+ "ARM_usr26": [
+  [
+   "arm_usr26",
+   null
+  ]
+ ],
+ "ARM_usr32": [
+  [
+   "arm_usr32",
+   null
+  ]
+ ],
+ "osf_ntp_gettime": [
+  [
+   "osf_ntp_gettime",
+   null
+  ]
+ ],
+ "rseq_slice_yield": [
+  [
+   "rseq_slice_yield",
+   null
+  ]
+ ],
+ "metag_set_tls": [
+  [
+   "metag_set_tls",
+   null
+  ]
+ ],
+ "osf_getlogin": [
+  [
+   "osf_getlogin",
+   null
+  ]
+ ],
+ "ARM_set_tls": [
+  [
+   "arm_set_tls",
+   null
+  ]
+ ],
+ "osf_select": [
+  [
+   "osf_select",
+   null
+  ]
+ ],
+ "osf_fstatfs64": [
+  [
+   "osf_fstatfs64",
+   null
+  ]
+ ],
+ "osf_getmnt": [
+  [
+   "osf_getmnt",
+   null
+  ]
+ ],
+ "osf_fstat": [
+  [
+   "osf_fstat",
+   null
+  ]
+ ],
+ "metag_set_fpu_flags": [
+  [
+   "metag_set_fpu_flags",
+   null
+  ]
+ ],
+ "osf_naccept": [
+  [
+   "osf_naccept",
+   null
+  ]
+ ],
+ "listxattrat": [
+  [
+   "listxattrat",
+   null
+  ]
+ ],
+ "map_shadow_stack": [],
+ "osf_exportfs": [
+  [
+   "osf_exportfs",
+   null
+  ]
+ ],
+ "lsm_list_modules": [
+  [
+   "lsm_list_modules",
+   null
+  ]
+ ],
+ "metag_setglobalbit": [
+  [
+   "metag_setglobalbit",
+   null
+  ]
+ ],
+ "osf_nrecvfrom": [
+  [
+   "osf_nrecvfrom",
+   null
+  ]
+ ],
+ "osf_statfs": [
+  [
+   "osf_statfs",
+   null
+  ]
+ ],
+ "lock": [
+  [
+   "lock",
+   "syscall"
+  ]
+ ],
+ "removexattrat": [
+  [
+   "removexattrat",
+   null
+  ]
+ ],
+ "multiplexer": [
+  [
+   "multiplexer",
+   "syscall"
+  ]
+ ],
+ "osf_gethostid": [
+  [
+   "osf_gethostid",
+   null
+  ]
+ ],
+ "osf_chflags": [
+  [
+   "osf_chflags",
+   null
+  ]
+ ],
+ "osf_fstatfs": [
+  [
+   "osf_fstatfs",
+   null
+  ]
+ ],
+ "ARM_breakpoint": [
+  [
+   "arm_breakpoint",
+   "syscall"
+  ]
+ ],
+ "set_tls": [
+  [
+   "set_tls",
+   "thread"
+  ]
+ ],
+ "lsm_get_self_attr": [
+  [
+   "lsm_get_self_attr",
+   null
+  ]
+ ],
+ "osf_adjtime": [
+  [
+   "osf_adjtime",
+   null
+  ]
+ ],
+ "osf_mremap": [
+  [
+   "osf_mremap",
+   null
+  ]
+ ],
+ "osf_utsname": [
+  [
+   "osf_utsname",
+   null
+  ]
+ ],
+ "osf_syscall": [
+  [
+   "osf_syscall",
+   null
+  ]
+ ],
+ "old_adjtimex": [
+  [
+   "old_adjtimex",
+   null
+  ]
+ ],
+ "osf_nfssvc": [
+  [
+   "osf_nfssvc",
+   null
+  ]
+ ],
+ "osf_getfsstat": [
+  [
+   "osf_getfsstat",
+   null
+  ]
+ ],
+ "sram_free": [
+  [
+   "sram_free",
+   "blackfin"
+  ]
+ ],
+ "futex_wait": [
+  [
+   "futex_wait",
+   null
+  ]
+ ],
+ "osf_execve": [
+  [
+   "osf_execve",
+   null
+  ]
+ ],
+ "osf_ngetsockname": [
+  [
+   "osf_ngetsockname",
+   null
+  ]
+ ],
+ "osf_audcntl": [
+  [
+   "osf_audcntl",
+   null
+  ]
+ ],
+ "osf_old_sigaction": [
+  [
+   "osf_old_sigaction",
+   null
+  ]
+ ],
+ "osf_old_wait": [
+  [
+   "osf_old_wait",
+   null
+  ]
+ ],
+ "osf_reboot": [
+  [
+   "osf_reboot",
+   null
+  ]
+ ],
+ "osf_statfs64": [
+  [
+   "osf_statfs64",
+   null
+  ]
+ ],
+ "osf_old_vadvise": [
+  [
+   "osf_old_vadvise",
+   null
+  ]
+ ],
+ "osf_sstk": [
+  [
+   "osf_sstk",
+   null
+  ]
+ ],
+ "osf_table": [
+  [
+   "osf_table",
+   null
+  ]
+ ],
+ "osf_subsys_info": [
+  [
+   "osf_subsys_info",
+   null
+  ]
+ ],
+ "osf_set_speculative": [
+  [
+   "osf_set_speculative",
+   null
+  ]
+ ],
+ "swapcontext": [
+  [
+   "swapcontext",
+   null
+  ]
+ ],
+ "osf_old_sigblock": [
+  [
+   "osf_old_sigblock",
+   null
+  ]
+ ],
+ "osf_sigsendset": [
+  [
+   "osf_sigsendset",
+   null
+  ]
+ ],
+ "osf_utc_gettime": [
+  [
+   "osf_utc_gettime",
+   null
+  ]
+ ],
+ "spill": [
+  [
+   "spill",
+   "syscall"
+  ],
+  [
+   "spill",
+   "xtensa"
+  ]
+ ],
+ "osf_sbrk": [
+  [
+   "osf_sbrk",
+   null
+  ]
+ ],
+ "osf_uswitch": [
+  [
+   "osf_uswitch",
+   null
+  ]
+ ],
+ "osf_old_stat": [
+  [
+   "osf_old_stat",
+   null
+  ]
+ ],
+ "execv": [
+  [
+   "execv",
+   "argv"
+  ],
+  [
+   "execv",
+   "exec"
+  ]
+ ],
+ "xtensa": [
+  [
+   "xtensa",
+   "syscall"
+  ]
+ ],
+ "osf_old_lstat": [
+  [
+   "osf_old_lstat",
+   null
+  ]
+ ],
+ "osf_security": [
+  [
+   "osf_security",
+   null
+  ]
+ ],
+ "osf_old_vtrace": [
+  [
+   "osf_old_vtrace",
+   null
+  ]
+ ],
+ "osf_waitid": [
+  [
+   "osf_waitid",
+   null
+  ]
+ ],
+ "osf_sigstack": [
+  [
+   "osf_sigstack",
+   null
+  ]
+ ],
+ "osf_old_creat": [
+  [
+   "osf_old_creat",
+   null
+  ]
+ ],
+ "osf_old_open": [
+  [
+   "osf_old_open",
+   null
+  ]
+ ],
+ "osf_old_sigvec": [
+  [
+   "osf_old_sigvec",
+   null
+  ]
+ ],
+ "osf_setlogin": [
+  [
+   "osf_setlogin",
+   null
+  ]
+ ],
+ "osf_proplist_syscall": [
+  [
+   "osf_proplist_syscall",
+   null
+  ]
+ ],
+ "osf_signal": [
+  [
+   "osf_signal",
+   null
+  ]
+ ],
+ "osf_utc_adjtime": [
+  [
+   "osf_utc_adjtime",
+   null
+  ]
+ ],
+ "timerfd": [
+  [
+   "timerfd",
+   null
+  ]
+ ],
+ "osf_uadmin": [
+  [
+   "osf_uadmin",
+   null
+  ]
+ ],
+ "osf_oldquota": [
+  [
+   "osf_oldquota",
+   null
+  ]
+ ],
+ "osf_old_getpgrp": [
+  [
+   "osf_old_getpgrp",
+   null
+  ]
+ ],
+ "osf_sysinfo": [
+  [
+   "osf_sysinfo",
+   null
+  ]
+ ],
+ "osf_swapctl": [
+  [
+   "osf_swapctl",
+   null
+  ]
+ ],
+ "osf_old_fstat": [
+  [
+   "osf_old_fstat",
+   null
+  ]
+ ],
+ "osf_old_sigsetmask": [
+  [
+   "osf_old_sigsetmask",
+   null
+  ]
+ ],
+ "osf_pid_block": [
+  [
+   "osf_pid_block",
+   null
+  ]
+ ],
+ "osf_set_program_attributes": [
+  [
+   "osf_set_program_attributes",
+   null
+  ]
+ ],
+ "osf_revoke": [
+  [
+   "osf_revoke",
+   null
+  ]
+ ],
+ "osf_pid_unblock": [
+  [
+   "osf_pid_unblock",
+   null
+  ]
+ ],
+ "osf_sigwaitprim": [
+  [
+   "osf_sigwaitprim",
+   null
+  ]
+ ],
+ "osf_sethostid": [
+  [
+   "osf_sethostid",
+   null
+  ]
+ ],
+ "osf_old_killpg": [
+  [
+   "osf_old_killpg",
+   null
+  ]
+ ],
+ "osf_old_sigreturn": [
+  [
+   "osf_old_sigreturn",
+   null
+  ]
  ]
 }

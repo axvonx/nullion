@@ -234,6 +234,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/computer-port.md: 0.
 - Left for you in the Inbox: 10 (10 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-23 00:51 UTC (Sonnet; its 9 unsure to Opus, which answered 9; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (81): SCSI, Triax, GBIC, 1 MHz bus, 12V-2x6, 4-pin PWM fan connector, ARM 20-pin JTAG, ATX12V 4-pin, Anderson Powerpole, Apple II game I/O connector, Atari SIO, Atari ST ACSI port, BBC Micro Tube, BS 6312, Cisco Smart Serial, Cortex Debug connector, DB-23, DB-60, Datasette port, Dreamcast controller port, E2000, EPS12V, ESCON connector, Econet port, FDDI MIC, FFC connector, FastPort, Game Link port, GameCube controller port, Grove connector, HP-HIL, HTC ExtUSB, IBM data connector, IDC connector, IEC C5, JST PH, JST XH, LFH-60, M34, MCIO, MPO, MT-RJ, MU connector, NES controller port, Nintendo 64 controller port, Nintendo AV Multi Out, OCuLink, OSFP, PCIe 8-pin power connector, PDMI, PlayStation AV Multi Out, PlayStation controller port, QSFP, Qwiic, RJ-21, SATA power connector, SCA-80, SFF-8088, SFF-8643, SFF-8644, SFP, SNES controller port, STEMMA QT, SlimSAS, Smart Connector, Sony Ericsson Fast Port, Sun DIN-8, Wii Nunchuk connector, 12VHPWR connector, AT power connector, ATX auxiliary power connector, ATX main power connector, ATX12V, ATX12V / EPS12V power connector, Berg floppy connector, FireWire 800, Floppy drive connector, IEC 62700, Molex Mini-Fit Jr, 8-pin EPS12V connector, Serial ATA power connector.
+- Folded into an existing answer as an alias (1): Peripheral power connector -> Molex connector.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/computer-port.md: 15.
+- Left for you in the Inbox: 13 (13 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Precision sample
 
 20/20 sampled answers are members (100%); 20/20 also have an acceptable tier. Not members: none.

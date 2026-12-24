@@ -286,5 +286,1445 @@
  "EIMEX": {
   "score": 0.98,
   "confidence": 0.7
+ },
+ "Explicit extrapolation methods": {
+  "score": 0.91,
+  "confidence": 0.72
+ },
+ "Exponential integrator": {
+  "score": 0.72,
+  "confidence": 0.74
+ },
+ "Linear multistep method": {
+  "score": 1.5,
+  "confidence": 0.64
+ },
+ "Operator splitting": {
+  "score": 0.68,
+  "confidence": 0.72
+ },
+ "Bulirsch–Stoer method": {
+  "score": 1.17,
+  "confidence": 0.74
+ },
+ "Numerov method": {
+  "score": 1.06,
+  "confidence": 0.78
+ },
+ "DVERK": {
+  "score": 0.88,
+  "confidence": 0.7
+ },
+ "Hamming's method": {
+  "score": 0.96,
+  "confidence": 0.8
+ },
+ "PETSc TS": {
+  "score": 0.68,
+  "confidence": 0.67
+ },
+ "diffrax": {
+  "score": 1.02,
+  "confidence": 0.75
+ },
+ "torchdiffeq": {
+  "score": 0.9,
+  "confidence": 0.77
+ },
+ "TRBDF2_3_3_2": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "RKC": {
+  "score": 0.38,
+  "confidence": 0.81
+ },
+ "EPIRK4s3A": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "EPIRK4s3B": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "Feagin12": {
+  "score": 0.34,
+  "confidence": 0.85
+ },
+ "Lobatto IIIB": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "Lobatto IIIC": {
+  "score": 0.27,
+  "confidence": 0.87
+ },
+ "Lobatto IIID": {
+  "score": 0.27,
+  "confidence": 0.86
+ },
+ "Radau IA": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "Ralston's second-order method": {
+  "score": 0.77,
+  "confidence": 0.76
+ },
+ "Heun's third-order method": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "Kraaijevanger-Spijker": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "Gauss–Legendre method": {
+  "score": 0.85,
+  "confidence": 0.74
+ },
+ "ode113": {
+  "score": 1.68,
+  "confidence": 0.62
+ },
+ "ode78": {
+  "score": 2.07,
+  "confidence": 0.58
+ },
+ "BS3": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Newmark-beta": {
+  "score": 1.17,
+  "confidence": 0.67
+ },
+ "Nordsieck": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "SDIRK": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "SSPRK": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "TaylorIntegration.jl": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "Low-storage Runge-Kutta": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "Stabilized Runge-Kutta": {
+  "score": 0.57,
+  "confidence": 0.71
+ },
+ "ProbNumDiffEq.jl": {
+  "score": 0.65,
+  "confidence": 0.74
+ },
+ "Exponential Rosenbrock methods": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "Beeman's algorithm": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "ETDRK2": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "ETDRK3": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "Exponential Euler": {
+  "score": 0.75,
+  "confidence": 0.73
+ },
+ "Exponential Runge-Kutta Methods": {
+  "score": 0.7,
+  "confidence": 0.72
+ },
+ "Fully Implicit Runge-Kutta methods": {
+  "score": 0.61,
+  "confidence": 0.72
+ },
+ "General linear methods": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "Low-Storage Methods": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "ODE.jl": {
+  "score": 1.15,
+  "confidence": 0.74
+ },
+ "Parallel DIRK": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "Parallel Explicit RK": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "RK79": {
+  "score": 0.96,
+  "confidence": 0.64
+ },
+ "Rosenbrock-W methods": {
+  "score": 0.74,
+  "confidence": 0.73
+ },
+ "Symplectic integrator": {
+  "score": 1.37,
+  "confidence": 0.72
+ },
+ "Cash4": {
+  "score": 1.21,
+  "confidence": 0.62
+ },
+ "Strang splitting": {
+  "score": 0.94,
+  "confidence": 0.74
+ },
+ "Blanes-Moan": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "DEABM": {
+  "score": 1.28,
+  "confidence": 0.61
+ },
+ "DEBDF": {
+  "score": 1.17,
+  "confidence": 0.64
+ },
+ "Mathcad odesolve": {
+  "score": 0.95,
+  "confidence": 0.78
+ },
+ "Merson's method": {
+  "score": 0.76,
+  "confidence": 0.77
+ },
+ "NDF": {
+  "score": 0.81,
+  "confidence": 0.6
+ },
+ "ODEX": {
+  "score": 1.1,
+  "confidence": 0.68
+ },
+ "Orthogonal collocation": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "RKSUITE": {
+  "score": 1.09,
+  "confidence": 0.72
+ },
+ "Ralston's method": {
+  "score": 0.93,
+  "confidence": 0.74
+ },
+ "TR-BDF2": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Wisdom-Holman": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "deSolve": {
+  "score": 1.8,
+  "confidence": 0.56
+ },
+ "Assimulo": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "Berkeley Madonna": {
+  "score": 1.4,
+  "confidence": 0.65
+ },
+ "Boris pusher": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "DPM-Solver": {
+  "score": 0.94,
+  "confidence": 0.72
+ },
+ "DPM-Solver++": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "FBDF": {
+  "score": 1.12,
+  "confidence": 0.45
+ },
+ "IAS15": {
+  "score": 0.58,
+  "confidence": 0.71
+ },
+ "Kutta's 3/8 rule": {
+  "score": 1.37,
+  "confidence": 0.68
+ },
+ "Kvaerno5": {
+  "score": 1.3,
+  "confidence": 0.62
+ },
+ "LSODI": {
+  "score": 1.09,
+  "confidence": 0.72
+ },
+ "MERCURIUS": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "PyDSTool": {
+  "score": 0.71,
+  "confidence": 0.76
+ },
+ "QNDF": {
+  "score": 0.75,
+  "confidence": 0.74
+ },
+ "ROCK4": {
+  "score": 0.85,
+  "confidence": 0.57
+ },
+ "Rodas5": {
+  "score": 0.88,
+  "confidence": 0.68
+ },
+ "Rodas5P": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "Rosenbrock23": {
+  "score": 1.11,
+  "confidence": 0.72
+ },
+ "Ruth's method": {
+  "score": 0.87,
+  "confidence": 0.72
+ },
+ "Vern9": {
+  "score": 1.2,
+  "confidence": 0.66
+ },
+ "XPPAUT": {
+  "score": 0.8,
+  "confidence": 0.75
+ },
+ "DiffEqGPU": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "GeometricIntegrators.jl": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "DDEBDF": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "AB5": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "ETD2": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "NorsettEuler": {
+  "score": 0.21,
+  "confidence": 0.91
+ },
+ "AitkenNeville": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "ImplicitEulerExtrapolation": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "RadauIIA3": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "DP8": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "BS5": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "CarpenterKennedy2N54": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "RK46NL": {
+  "score": 0.25,
+  "confidence": 0.89
+ },
+ "AN5": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "ROS2": {
+  "score": 0.12,
+  "confidence": 0.95
+ },
+ "RK79d": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "RK79e": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "RK8(11)": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "SAYFY_ABURUB_6_3_4": {
+  "score": 1.01,
+  "confidence": 0.5
+ },
+ "SDIRK2": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Zonneveld 5(3)4": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "TanYam7": {
+  "score": 0.86,
+  "confidence": 0.6
+ },
+ "Verner 8(5)6": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "Yoshida integrator": {
+  "score": 0.63,
+  "confidence": 0.69
+ },
+ "rk78dp": {
+  "score": 0.95,
+  "confidence": 0.52
+ },
+ "PRK": {
+  "score": 0.96,
+  "confidence": 0.66
+ },
+ "GISRK3": {
+  "score": 0.99,
+  "confidence": 0.49
+ },
+ "Hairer4": {
+  "score": 0.95,
+  "confidence": 0.55
+ },
+ "Veldd4": {
+  "score": 1.3,
+  "confidence": 0.58
+ },
+ "Velds4": {
+  "score": 0.86,
+  "confidence": 0.58
+ },
+ "Lie group integrator": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Local linearization method": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "Nonstandard finite difference scheme": {
+  "score": 0.58,
+  "confidence": 0.7
+ },
+ "Parareal": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "Reversible reference system propagation algorithm (RESPA)": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Variational integrator": {
+  "score": 0.65,
+  "confidence": 0.73
+ },
+ "ACDC": {
+  "score": 1.16,
+  "confidence": 0.4
+ },
+ "DDRIV": {
+  "score": 1.32,
+  "confidence": 0.62
+ },
+ "DDVERK": {
+  "score": 0.69,
+  "confidence": 0.65
+ },
+ "DKLAG6": {
+  "score": 0.76,
+  "confidence": 0.65
+ },
+ "PDIRK": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Tsit5": {
+  "score": 1.01,
+  "confidence": 0.72
+ },
+ "Verner": {
+  "score": 0.8,
+  "confidence": 0.7
+ },
+ "ROS34PW1a": {
+  "score": 0.17,
+  "confidence": 0.94
+ },
+ "ROS34PW1b": {
+  "score": 0.17,
+  "confidence": 0.94
+ },
+ "Ros4LStab": {
+  "score": 0.62,
+  "confidence": 0.71
+ },
+ "RosShamp4": {
+  "score": 0.92,
+  "confidence": 0.56
+ },
+ "TsitPap8": {
+  "score": 0.89,
+  "confidence": 0.66
+ },
+ "LSODAR": {
+  "score": 1.09,
+  "confidence": 0.72
+ },
+ "LSODES": {
+  "score": 0.97,
+  "confidence": 0.72
+ },
+ "Stabilized implicit Runge-Kutta": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "AutoDP5": {
+  "score": 0.91,
+  "confidence": 0.54
+ },
+ "EPIRK5P1": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "EPIRK5P2": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "Exprb32": {
+  "score": 0.43,
+  "confidence": 0.82
+ },
+ "Exprb43": {
+  "score": 1.1,
+  "confidence": 0.44
+ },
+ "GRK4T": {
+  "score": 1.79,
+  "confidence": 0.34
+ },
+ "Heun-Euler": {
+  "score": 0.83,
+  "confidence": 0.68
+ },
+ "KVAERNO_4_2_3": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "KVAERNO_5_3_4": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "KVAERNO_7_4_5": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "PDIRK44": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "QBDF": {
+  "score": 0.96,
+  "confidence": 0.52
+ },
+ "RK67a": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "RK67b": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "FATODE": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "KenCarp4": {
+  "score": 1.05,
+  "confidence": 0.66
+ },
+ "LIMEX": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "MEBDFI": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "PASVA3": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "PSIDE": {
+  "score": 1.19,
+  "confidence": 0.62
+ },
+ "STRIDE": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "ode89": {
+  "score": 1.71,
+  "confidence": 0.53
+ },
+ "JiTCODE": {
+  "score": 0.83,
+  "confidence": 0.76
+ },
+ "MUSN": {
+  "score": 0.77,
+  "confidence": 0.62
+ },
+ "ODESolve": {
+  "score": 1.64,
+  "confidence": 0.46
+ },
+ "TIDES": {
+  "score": 0.85,
+  "confidence": 0.6
+ },
+ "VNODE-LP": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "VODPK": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "WHFast": {
+  "score": 0.86,
+  "confidence": 0.7
+ },
+ "heyoka": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "odespy": {
+  "score": 0.86,
+  "confidence": 0.75
+ },
+ "scikits.odes": {
+  "score": 0.66,
+  "confidence": 0.67
+ },
+ "torchode": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "BridgeDiffEq": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "DASKR": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "GeometricIntegratorsDiffEq": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "ode4ms": {
+  "score": 1.75,
+  "confidence": 0.47
+ },
+ "ode4s": {
+  "score": 2.29,
+  "confidence": 0.54
+ },
+ "DDEABM": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "Runge–Kutta methods": {
+  "score": 3.49,
+  "confidence": 0.5
+ },
+ "Adams method": {
+  "score": 1.32,
+  "confidence": 0.74
+ },
+ "Backward Euler method": {
+  "score": 2.44,
+  "confidence": 0.6
+ },
+ "Crank–Nicolson": {
+  "score": 2.21,
+  "confidence": 0.66
+ },
+ "Implicit midpoint": {
+  "score": 0.97,
+  "confidence": 0.75
+ },
+ "Rosenbrock": {
+  "score": 1.25,
+  "confidence": 0.74
+ },
+ "SUNDIALS": {
+  "score": 1.04,
+  "confidence": 0.73
+ },
+ "Explicit multistep methods": {
+  "score": 1.23,
+  "confidence": 0.68
+ },
+ "Semi-implicit Euler method": {
+  "score": 1.88,
+  "confidence": 0.53
+ },
+ "Verlet integration": {
+  "score": 2.51,
+  "confidence": 0.63
+ },
+ "predictor–corrector method": {
+  "score": 1.95,
+  "confidence": 0.65
+ },
+ "Crank–Nicolson method": {
+  "score": 1.82,
+  "confidence": 0.56
+ },
+ "AutoTsit5": {
+  "score": 1.48,
+  "confidence": 0.57
+ },
+ "AutoVern6": {
+  "score": 1.03,
+  "confidence": 0.48
+ },
+ "AutoVern7": {
+  "score": 1.35,
+  "confidence": 0.6
+ },
+ "AutoVern8": {
+  "score": 0.97,
+  "confidence": 0.52
+ },
+ "AutoVern9": {
+  "score": 0.92,
+  "confidence": 0.54
+ },
+ "ode4": {
+  "score": 2.25,
+  "confidence": 0.31
+ },
+ "Symplectic Runge-Kutta": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "Taylor series method": {
+  "score": 1.56,
+  "confidence": 0.66
+ },
+ "trapezoidal method": {
+  "score": 2.12,
+  "confidence": 0.64
+ },
+ "Runge-Kutta-Nyström": {
+  "score": 0.68,
+  "confidence": 0.67
+ },
+ "Bogacki–Shampine method": {
+  "score": 1.51,
+  "confidence": 0.66
+ },
+ "Cash–Karp method": {
+  "score": 1.75,
+  "confidence": 0.58
+ },
+ "ETDRK4": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "ABM32": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "ABM43": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "ABM54": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "VCAB3": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "VCAB4": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "VCAB5": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "VCABM": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "VCABM3": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "VCABM4": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "VCABM5": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "ABDF2": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "MEBDF2": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "NordsieckBDF": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "QBDF1": {
+  "score": 0.21,
+  "confidence": 0.92
+ },
+ "QBDF2": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "QNDF1": {
+  "score": 0.26,
+  "confidence": 0.87
+ },
+ "QNDF2": {
+  "score": 0.2,
+  "confidence": 0.91
+ },
+ "EPIRK5s3": {
+  "score": 0.15,
+  "confidence": 0.93
+ },
+ "HochOst4": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "ExtrapolationMidpointDeuflhard": {
+  "score": 0.19,
+  "confidence": 0.91
+ },
+ "ImplicitDeuflhardExtrapolation": {
+  "score": 0.23,
+  "confidence": 0.88
+ },
+ "PFRK87(w=0)": {
+  "score": 0.15,
+  "confidence": 0.93
+ },
+ "Alshina2": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "Alshina3": {
+  "score": 0.23,
+  "confidence": 0.89
+ },
+ "Alshina6": {
+  "score": 0.21,
+  "confidence": 0.91
+ },
+ "CKLLSRK95_4M": {
+  "score": 0.12,
+  "confidence": 0.94
+ },
+ "CKLLSRK95_4S": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "DGLDDRK73_C": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "DGLDDRK84_C": {
+  "score": 0.12,
+  "confidence": 0.95
+ },
+ "DGLDDRK84_F": {
+  "score": 0.17,
+  "confidence": 0.93
+ },
+ "NDBLSRK124": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "NDBLSRK134": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "NDBLSRK144": {
+  "score": 0.11,
+  "confidence": 0.95
+ },
+ "ORK256": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "ParsaniKetchesonDeconinck3S105": {
+  "score": 0.08,
+  "confidence": 0.97
+ },
+ "ParsaniKetchesonDeconinck3S173": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "ParsaniKetchesonDeconinck3S184": {
+  "score": 0.12,
+  "confidence": 0.94
+ },
+ "ParsaniKetchesonDeconinck3S205": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "ParsaniKetchesonDeconinck3S32": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "ParsaniKetchesonDeconinck3S53": {
+  "score": 0.09,
+  "confidence": 0.96
+ },
+ "ParsaniKetchesonDeconinck3S82": {
+  "score": 0.09,
+  "confidence": 0.96
+ },
+ "ParsaniKetchesonDeconinck3S94": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "RDPK3Sp35": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "RDPK3Sp49": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "RDPK3Sp510": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "RDPK3SpFSAL35": {
+  "score": 0.13,
+  "confidence": 0.95
+ },
+ "RDPK3SpFSAL49": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "RDPK3SpFSAL510": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "SHLDDRK64": {
+  "score": 0.07,
+  "confidence": 0.98
+ },
+ "TSLDDRK74": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "JVODE_Adams": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "KuttaPRK2p5": {
+  "score": 0.25,
+  "confidence": 0.89
+ },
+ "GRK4A": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "ROS2PR": {
+  "score": 0.12,
+  "confidence": 0.94
+ },
+ "ROS2S": {
+  "score": 0.09,
+  "confidence": 0.96
+ },
+ "ROS34PRw": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "ROS34PW2": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "ROS34PW3": {
+  "score": 0.16,
+  "confidence": 0.92
+ },
+ "ROS3P": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "ROS3PR": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "ROS3PRL": {
+  "score": 0.15,
+  "confidence": 0.93
+ },
+ "ROS3PRL2": {
+  "score": 0.16,
+  "confidence": 0.92
+ },
+ "Rodas23W": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "Rodas3P": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "Rodas42": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "Rodas4P2": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "RosenbrockW6S4OS": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "Scholz4_7": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "ESDIRK436L2SA2": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "ESDIRK437L2SA": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "ESDIRK547L2SA2": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "ESDIRK54I8L2SA": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "Hairer42": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "KenCarp3": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "KenCarp47": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "KenCarp58": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "SSPSDIRK2": {
+  "score": 0.16,
+  "confidence": 0.92
+ },
+ "SSPRK104": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "SSPRK43": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "SSPRK432": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "SSPRK53": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "SSPRK53_2N1": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "SSPRK54": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "SSPRK63": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "SSPRK73": {
+  "score": 0.16,
+  "confidence": 0.92
+ },
+ "SSPRK83": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "SSPRK932": {
+  "score": 0.2,
+  "confidence": 0.91
+ },
+ "SSPRKMSVS32": {
+  "score": 0.08,
+  "confidence": 0.97
+ },
+ "SSPRKMSVS43": {
+  "score": 0.09,
+  "confidence": 0.96
+ },
+ "ESERK5": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "ROCK2": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "SERK2": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "Vern6": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ "Vern7": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "Vern8": {
+  "score": 0.64,
+  "confidence": 0.69
+ },
+ "QuDiffEq": {
+  "score": 0.81,
+  "confidence": 0.61
+ },
+ "QuDiffEq.QuLDE(k)": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "QuDiffEq.QuNLDE(k,ϵ)": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "QuantumNLDiffEq": {
+  "score": 0.14,
+  "confidence": 0.96
+ },
+ "GPUEuler": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "ROS3": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "Rodas3": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "Rodas4": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "Rodas4P": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "Rosenbrock32": {
+  "score": 0.63,
+  "confidence": 0.69
+ },
+ "KenCarp5": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "Kvaerno3": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "Kvaerno4": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "SSPRK22": {
+  "score": 0.26,
+  "confidence": 0.86
+ },
+ "SSPRK33": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "ProbNumDiffEq.EK0": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "ProbNumDiffEq.EK1": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "Stabilized explicit methods": {
+  "score": 0.66,
+  "confidence": 0.69
+ },
+ "EXPRB53s3": {
+  "score": 0.57,
+  "confidence": 0.7
+ },
+ "Feagin10": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Feagin14": {
+  "score": 0.34,
+  "confidence": 0.86
+ },
+ "Crouzeix": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "Lobatto IIIE": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "Lobatto IIIF": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "Qin–Zhang": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "Ralston's third-order method": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "Lawson-Euler": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "ode23t": {
+  "score": 1.3,
+  "confidence": 0.72
+ },
+ "ode23tb": {
+  "score": 1.21,
+  "confidence": 0.73
+ },
+ "Exp4": {
+  "score": 0.71,
+  "confidence": 0.62
+ },
+ "GPURK4": {
+  "score": 0.3,
+  "confidence": 0.85
+ },
+ "GPUSimpleATsit5": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "GPUVern7": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "GPUVern9": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "LoopEuler": {
+  "score": 0.86,
+  "confidence": 0.58
+ },
+ "LoopRK4": {
+  "score": 0.94,
+  "confidence": 0.66
+ },
+ "SimpleATsit5": {
+  "score": 0.79,
+  "confidence": 0.6
+ },
+ "SimpleEuler": {
+  "score": 1.47,
+  "confidence": 0.6
+ },
+ "SimpleRK4": {
+  "score": 1.13,
+  "confidence": 0.64
+ },
+ "SimpleTsit5": {
+  "score": 0.95,
+  "confidence": 0.7
+ },
+ "Anas5(w)": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "FRK65(w=0)": {
+  "score": 0.21,
+  "confidence": 0.91
+ },
+ "MSRK5": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "MSRK6": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "Owren-Zen 3": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "Owren-Zen 4": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "Owren-Zen 5": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "RKO65": {
+  "score": 0.35,
+  "confidence": 0.83
+ },
+ "SIR54": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "Stepanov 5": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "CFRLDDRK64": {
+  "score": 0.08,
+  "confidence": 0.97
+ },
+ "CKLLSRK43_2": {
+  "score": 0.12,
+  "confidence": 0.94
+ },
+ "CKLLSRK54_3C": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "CKLLSRK54_3C_3R": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "CKLLSRK54_3M_3R": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "CKLLSRK54_3M_4R": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "CKLLSRK54_3N_3R": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "CKLLSRK54_3N_4R": {
+  "score": 0.16,
+  "confidence": 0.94
+ },
+ "CKLLSRK65_4M_4R": {
+  "score": 0.12,
+  "confidence": 0.94
+ },
+ "CKLLSRK75_4M_5R": {
+  "score": 0.11,
+  "confidence": 0.95
+ },
+ "CKLLSRK85_4C_3R": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "CKLLSRK85_4FM_4R": {
+  "score": 0.11,
+  "confidence": 0.95
+ },
+ "CKLLSRK85_4M_3R": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "CKLLSRK85_4P_3R": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "CKLLSRK95_4C": {
+  "score": 0.12,
+  "confidence": 0.94
  }
 }

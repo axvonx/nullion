@@ -3,5 +3,15 @@
   "title": "codel",
   "verdict": "own",
   "about": "CoDel active queue management algorithm for bufferbloat"
+ },
+ "Continuous batching": {
+  "title": "continuous batching",
+  "verdict": "own",
+  "about": "LLM inference technique batching requests at iteration level"
+ },
+ "Help-first scheduling": {
+  "title": "help-first",
+  "verdict": "namesake",
+  "about": "Rust/async work-stealing or general 'help-first' hyphenated phrases, not the scheduling policy"
  }
 }

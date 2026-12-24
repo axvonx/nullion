@@ -184,6 +184,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/chatbot.md: 0.
 - Left for you in the Inbox: 8 (8 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-22 19:02 UTC (Sonnet; its 11 unsure to Opus, which answered 11; precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.))
+
+- Accepted into their suggested tiers as (auto), no source names them (45): Aider, Anima, Anna, Aria, Aura, AutoTutor, Chip Vivant, Cline, CLOVA X, Cora, Djingo, Duck.ai, DuerOS, Einstein Copilot, Ellie, Emma, Fargo, Gemini Code Assist, GitHub Copilot, GitLab Duo Chat, JUPITER, Jenn, Joule, Julie, Khoj, Kindroid, Leon, Rufus, SHRDLU, SUSI.AI, Slackbot, Sourcegraph Cody, SparkDesk, Suzette, TRAINS, Tess, Xiao AI, Youper, iFlytek Spark, Brother Jerome, Converse, Do-Much-More, Ella, HeX, PC Therapist.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/chatbot.md: 7.
+- Left for you in the Inbox: 11 (11 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## chatbot
 _Name a chatbot or AI assistant_
 

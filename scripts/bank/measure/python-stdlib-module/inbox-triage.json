@@ -1,4 +1,1250 @@
 {
+ "Bastion": [
+  {
+   "first_why": "Python 2 module, removed in Python 3",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented restricted-execution stdlib module in 2.7 module index."
+  }
+ ],
+ "CGIHTTPServer": [
+  {
+   "first_why": "Python 2 module, now http.server in Python 3",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented stdlib module in 2.7, merged into http.server."
+  }
+ ],
+ "Dialog": [
+  {
+   "first_why": "Old Tkinter Dialog module, removed in Python 3",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Tkinter Dialog module; unclear whether any docs gave it an entry."
+  }
+ ],
+ "EasyDialogs": [
+  {
+   "first_why": "Python 2 Mac-only module, removed in Python 3",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.)",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented Mac stdlib module in Python 2.7 docs"
+  }
+ ],
+ "FrameWork": [
+  {
+   "first_why": "Python 2 Mac-only module, removed in Python 3",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented Mac stdlib module in Python 2.7 docs"
+  }
+ ],
+ "MacOS": [
+  {
+   "first_why": "Python 2 Mac-only module, removed in Python 3",
+   "found_n": 5,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Python 2.7 documented Mac module MacOS; Wikipedia hit is a namesake"
+  }
+ ],
+ "MimeWriter": [
+  {
+   "first_why": "Documented in 2.7, removed in 3.0; not shipped now",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented stdlib module in 2.7 module index."
+  }
+ ],
+ "PixMapWrapper": [
+  {
+   "first_why": "Documented Mac module in 2.7, removed in 3.0",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented Mac stdlib module in 2.7 module index."
+  }
+ ],
+ "StringIO": [
+  {
+   "first_why": "Python 2 module, removed in Python 3 (now io.StringIO)",
+   "found_n": 5,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Python 2 stdlib module, distinct from the io.StringIO class"
+  }
+ ],
+ "SystemEvents": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Undocumented Mac module, removed in 3.0; name carries annotation"
+  }
+ ],
+ "Terminal": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Undocumented Mac module, removed in 3.0; name carries annotation"
+  }
+ ],
+ "Tix": [
+  {
+   "first_why": "tkinter.tix was documented, removed in 3.13; historical",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented Tix module in 2.7, later tkinter.tix."
+  }
+ ],
+ "aepack": [
+  {
+   "first_why": "Documented Mac module in 2.7, removed in 3.0",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented Mac stdlib module in 2.7 module index."
+  }
+ ],
+ "aetools": [
+  {
+   "first_why": "Documented Mac module in 2.7, removed in 3.0",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented Mac stdlib module in 2.7 module index."
+  }
+ ],
+ "aetypes": [
+  {
+   "first_why": "Documented Mac module in 2.7, removed in 3.0",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented Mac stdlib module in 2.7 module index."
+  }
+ ],
+ "anydbm": [
+  {
+   "first_why": "Python 2 module, renamed dbm in Python 3",
+   "found_n": 6,
+   "judge": "opus",
+   "of": "dbm",
+   "outcome": "aliased to dbm",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "alias",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Python 2 name of the module renamed dbm in Python 3"
+  }
+ ],
+ "applesingle": [
+  {
+   "first_why": "Documented Mac module in 2.7, removed in 3.0",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented Mac stdlib module in 2.7 module index."
+  }
+ ],
+ "appletrawmain": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Undocumented Mac module, removed; name carries annotation"
+  }
+ ],
+ "appletrunner": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Undocumented Mac module, removed; name carries annotation"
+  }
+ ],
+ "argvemulator": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Undocumented Mac module, removed; name carries annotation"
+  }
+ ],
+ "audiodev": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Undocumented module, removed in 3.0; name carries annotation"
+  }
+ ],
+ "autoGIL": [
+  {
+   "first_why": "Python 2 Mac-only module, removed in Python 3",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented Mac stdlib module in Python 2.7 docs"
+  }
+ ],
+ "bgenlocations": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Undocumented Mac module, removed; name carries annotation"
+  }
+ ],
+ "binhex": [
+  {
+   "first_why": "Documented through 3.10, removed in 3.11",
+   "found_n": 5,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Stdlib module documented through Python 3.10"
+  }
+ ],
+ "cStringIO": [
+  {
+   "first_why": "Python 2 module, removed in Python 3",
+   "found_n": 5,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented Python 2 C stdlib module"
+  }
+ ],
+ "capture_call_graph": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "A function in asyncio (3.14), not a module"
+  }
+ ],
+ "cl": [
+  {
+   "first_why": "Documented obsolete SGI module, removed in 3.0; name carries annotation",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "SGI cl module shipped and documented in Python 2; annotation is source noise."
+  }
+ ],
+ "commands": [
+  {
+   "first_why": "Python 2 module, removed in Python 3",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented Python 2 stdlib module"
+  }
+ ],
+ "compiler": [
+  {
+   "first_why": "Documented in 2.7, removed in 3.0; historical",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.)",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented stdlib package in 2.7 module index."
+  }
+ ],
+ "compiler.ast": [
+  {
+   "first_why": "Documented in 2.7, removed in 3.0; historical",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented submodule in 2.7 module index."
+  }
+ ],
+ "compiler.visitor": [
+  {
+   "first_why": "Documented in 2.7, removed in 3.0; historical",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented submodule in 2.7 module index."
+  }
+ ],
+ "compression.bz2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "compression.bz2 is documented in the 3.14 compression package"
+  }
+ ],
+ "compression.gzip": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "compression.gzip is documented in the 3.14 compression package"
+  }
+ ],
+ "compression.lzma": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "compression.lzma is documented in the 3.14 compression package"
+  }
+ ],
+ "compression.zlib": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "compression.zlib is documented in the 3.14 compression package"
+  }
+ ],
+ "distutils.archive_util": [
+  {
+   "first_why": "distutils submodule, removed in 3.12; historical",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented distutils submodule through 3.11 module index."
+  }
+ ],
+ "distutils.bcppcompiler": [
+  {
+   "first_why": "distutils submodule, removed in 3.12; historical",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented distutils submodule through 3.11 module index."
+  }
+ ],
+ "distutils.ccompiler": [
+  {
+   "first_why": "distutils documented through 3.11, removed in 3.12",
+   "found_n": 6,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented distutils submodule"
+  }
+ ],
+ "distutils.cmd": [
+  {
+   "first_why": "distutils submodule, removed in 3.12; historical",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented distutils submodule through 3.11 module index."
+  }
+ ],
+ "distutils.command": [
+  {
+   "first_why": "distutils subpackage, removed in 3.12; historical",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented distutils subpackage, shipped with CPython until 3.12"
+  }
+ ],
+ "distutils.command.bdist": [
+  {
+   "first_why": "distutils submodule, removed in 3.12; historical",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented distutils command submodule in the stdlib module index"
+  }
+ ],
+ "distutils.command.bdist_dumb": [
+  {
+   "first_why": "distutils submodule, removed in 3.12; historical",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented distutils command submodule in the stdlib module index"
+  }
+ ],
+ "distutils.command.bdist_msi": [
+  {
+   "first_why": "distutils submodule, removed in 3.12; historical",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented distutils command submodule, shipped through 3.8"
+  }
+ ],
+ "distutils.command.bdist_packager": [
+  {
+   "first_why": "distutils submodule, removed in 3.12; historical",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Listed in the module index of documented CPython releases"
+  }
+ ],
+ "distutils.command.bdist_rpm": [
+  {
+   "first_why": "distutils submodule, removed in 3.12; historical",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented distutils command submodule in the stdlib module index"
+  }
+ ],
+ "distutils.command.bdist_wininst": [
+  {
+   "first_why": "distutils submodule, removed in 3.10; historical",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented distutils command submodule, shipped through 3.9"
+  }
+ ],
+ "distutils.command.build": [
+  {
+   "first_why": "distutils submodule, removed in 3.12; historical",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented distutils command submodule in the stdlib module index"
+  }
+ ],
+ "distutils.command.build_clib": [
+  {
+   "first_why": "distutils submodule, removed in 3.12; historical",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented distutils command submodule in the stdlib module index"
+  }
+ ],
+ "distutils.command.build_ext": [
+  {
+   "first_why": "distutils documented through 3.11, removed in 3.12",
+   "found_n": 6,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented distutils submodule"
+  }
+ ],
+ "distutils.command.build_py": [
+  {
+   "first_why": "distutils submodule, removed in 3.12; historical",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented distutils command submodule in the stdlib module index"
+  }
+ ],
+ "distutils.command.build_scripts": [
+  {
+   "first_why": "distutils submodule, removed in 3.12; historical",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented distutils command submodule in the stdlib module index"
+  }
+ ],
+ "distutils.command.check": [
+  {
+   "first_why": "distutils submodule, removed in 3.12; historical",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented distutils command submodule in the stdlib module index"
+  }
+ ],
+ "distutils.command.clean": [
+  {
+   "first_why": "distutils submodule, removed in 3.12; historical",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented distutils command submodule in the stdlib module index"
+  }
+ ],
+ "distutils.command.config": [
+  {
+   "first_why": "distutils submodule, removed in 3.12; historical",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented distutils command submodule in the stdlib module index"
+  }
+ ],
+ "distutils.command.install": [
+  {
+   "first_why": "distutils submodule, removed in 3.12; historical",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented distutils command submodule in the stdlib module index"
+  }
+ ],
+ "distutils.command.install_data": [
+  {
+   "first_why": "distutils submodule, removed in 3.12; historical",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented distutils command submodule in the stdlib module index"
+  }
+ ],
+ "distutils.command.install_headers": [
+  {
+   "first_why": "distutils submodule, removed in 3.12; historical",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented distutils command submodule in the stdlib module index"
+  }
+ ],
+ "distutils.command.install_lib": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented distutils submodule in 3.8 and 3.11 docs."
+  }
+ ],
+ "distutils.command.install_scripts": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented distutils submodule in 3.8 and 3.11 docs."
+  }
+ ],
+ "distutils.command.register": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented distutils submodule in 3.8 and 3.11 docs."
+  }
+ ],
+ "distutils.command.sdist": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented distutils submodule in 3.8 and 3.11 docs."
+  }
+ ],
+ "distutils.core": [
+  {
+   "first_why": "distutils documented through 3.11, removed in 3.12",
+   "found_n": 6,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented distutils submodule"
+  }
+ ],
+ "distutils.cygwinccompiler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented distutils submodule in 3.8 and 3.11 docs."
+  }
+ ],
+ "distutils.debug": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented distutils submodule in 3.8 and 3.11 docs."
+  }
+ ],
+ "distutils.dep_util": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented distutils submodule in 3.8 and 3.11 docs."
+  }
+ ],
+ "distutils.dir_util": [
+  {
+   "first_why": "distutils documented through 3.11, removed in 3.12",
+   "found_n": 6,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented distutils submodule"
+  }
+ ],
+ "distutils.dist": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented distutils submodule in 3.8 and 3.11 docs."
+  }
+ ],
+ "distutils.emxccompiler": [
+  {
+   "first_why": "Only in 2.7 docs; removed modules' scope unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented Python 2 distutils submodule for the EMX compiler"
+  }
+ ],
+ "distutils.errors": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented distutils submodule in 3.8 and 3.11 docs."
+  }
+ ],
+ "distutils.extension": [
+  {
+   "first_why": "distutils documented through 3.11, removed in 3.12",
+   "found_n": 6,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented distutils submodule"
+  }
+ ],
+ "distutils.fancy_getopt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented distutils submodule in 3.8 and 3.11 docs."
+  }
+ ],
+ "distutils.file_util": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented distutils submodule in 3.8 and 3.11 docs."
+  }
+ ],
+ "distutils.filelist": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented distutils submodule in 3.8 and 3.11 docs."
+  }
+ ],
+ "distutils.log": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented distutils submodule in 3.8 and 3.11 docs."
+  }
+ ],
+ "distutils.msvccompiler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented distutils submodule in 3.8 and 3.11 docs."
+  }
+ ],
+ "distutils.spawn": [
+  {
+   "first_why": "distutils documented through 3.11, removed in 3.12",
+   "found_n": 6,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented distutils submodule"
+  }
+ ],
+ "distutils.sysconfig": [
+  {
+   "first_why": "distutils documented through 3.11, removed in 3.12",
+   "found_n": 6,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented distutils submodule"
+  }
+ ],
+ "distutils.text_file": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented distutils submodule in 3.8 and 3.11 docs."
+  }
+ ],
+ "distutils.unixccompiler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented distutils submodule in 3.8 and 3.11 docs."
+  }
+ ],
+ "distutils.util": [
+  {
+   "first_why": "distutils documented through 3.11, removed in 3.12",
+   "found_n": 6,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented distutils submodule"
+  }
+ ],
+ "distutils.version": [
+  {
+   "first_why": "distutils documented through 3.11, removed in 3.12",
+   "found_n": 6,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented distutils submodule"
+  }
+ ],
+ "dl": [
+  {
+   "first_why": "Python 2.7-only module; scope on removed modules unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Python 2 stdlib module for calling functions in shared objects"
+  }
+ ],
+ "findertools": [
+  {
+   "first_why": "Python 2 Mac-only module, removed in Python 3",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented Mac stdlib module in Python 2.7 docs"
+  }
+ ],
+ "fl": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Fragment of a PEP table row describing several modules, not a module name"
+  }
+ ],
+ "flp": [
+  {
+   "first_why": "Python 2.7-only SGI module; scope on removed modules unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Python 2 SGI-only stdlib module for FORMS panel designs"
+  }
+ ],
+ "fm": [
+  {
+   "first_why": "Python 2.7-only SGI module; scope on removed modules unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Python 2 SGI-only Font Manager stdlib module"
+  }
+ ],
+ "formatter": [
+  {
+   "first_why": "Deprecated, removed in Python 3.10",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Stdlib module documented until its removal in 3.10"
+  }
+ ],
+ "fpectl": [
+  {
+   "first_why": "Python 2.7-only module; scope on removed modules unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Python 2 stdlib floating-point exception control module"
+  }
+ ],
+ "fpformat": [
+  {
+   "first_why": "Python 2.7-only module; scope on removed modules unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Python 2 stdlib floating-point formatting module"
+  }
+ ],
+ "future_builtins": [
+  {
+   "first_why": "Python 2.7-only module; scope on removed modules unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Python 2.6+ stdlib module providing Python 3 builtins"
+  }
+ ],
+ "gl": [
+  {
+   "first_why": "Python 2 IRIX module, removed in 3.0; historical-scope policy needed",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented SGI IRIX stdlib module in 2.7 module index."
+  }
+ ],
+ "hotshot": [
+  {
+   "first_why": "Python 2.7-only module; scope on removed modules unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.)",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Python 2 stdlib high-performance logging profiler module"
+  }
+ ],
+ "hotshot.stats": [
+  {
+   "first_why": "Python 2.7-only submodule; scope on removed modules unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented submodule of hotshot in the Python 2.7 library docs."
+  }
+ ],
+ "htmllib": [
+  {
+   "first_why": "Python 2.7-only module; scope on removed modules unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Shipped, documented Python 2 stdlib module; removed in Python 3."
+  }
+ ],
+ "imgfile": [
+  {
+   "first_why": "Python 2 IRIX-only module, removed in Python 3",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.)",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented IRIX stdlib module in Python 2.7 docs"
+  }
+ ],
+ "lib2to3": [
+  {
+   "first_why": "Documented until 3.12, removed in 3.13",
+   "found_n": 5,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Stdlib package documented until its removal in 3.13"
+  }
+ ],
+ "macostools": [
+  {
+   "first_why": "Python 2 Mac-only module, removed in Python 3",
+   "found_n": 5,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented Mac stdlib module in Python 2.7 docs"
+  }
+ ],
+ "macpath": [
+  {
+   "first_why": "Python 2 module, removed in Python 3.8",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Stdlib module documented until its removal in 3.8"
+  }
+ ],
+ "md5": [
+  {
+   "first_why": "Python 2 module, replaced by hashlib in Python 3",
+   "found_n": 5,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented Python 2 stdlib module; Wikipedia hit is the hash"
+  }
+ ],
+ "mhlib": [
+  {
+   "first_why": "Python 2.7-only module; scope on removed modules unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Shipped, documented Python 2 stdlib module for MH mailboxes."
+  }
+ ],
+ "mimify": [
+  {
+   "first_why": "Python 2.7-only module; scope on removed modules unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Shipped, documented Python 2 stdlib module; removed in Python 3."
+  }
+ ],
+ "multifile": [
+  {
+   "first_why": "Python 2.7-only module; scope on removed modules unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Shipped, documented Python 2 stdlib module; removed in Python 3."
+  }
+ ],
+ "parser": [
+  {
+   "first_why": "Documented through 3.9, removed in 3.10",
+   "found_n": 6,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented CPython stdlib module through 3.9 (3.8 module index)."
+  }
+ ],
+ "popen2": [
+  {
+   "first_why": "Python 2 module, removed in Python 3",
+   "found_n": 5,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented stdlib module in 2.7 docs, removed in Python 3."
+  }
+ ],
+ "posixfile": [
+  {
+   "first_why": "Python 2.7-only module; scope on removed modules unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Shipped, documented Python 2 stdlib module; removed in Python 3."
+  }
+ ],
+ "sets": [
+  {
+   "first_why": "Python 2 module, removed in Python 3",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented stdlib module in 2.7 docs, removed in Python 3."
+  }
+ ],
+ "sgmllib": [
+  {
+   "first_why": "Python 2 module, removed in Python 3",
+   "found_n": 5,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented stdlib module in 2.7 docs, removed in Python 3."
+  }
+ ],
+ "sha": [
+  {
+   "first_why": "Python 2.7-only module; scope on removed modules unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Deprecated Python 2 stdlib module, documented in the 2.7 docs."
+  }
+ ],
+ "sre": [
+  {
+   "first_why": "Old PEP 3108 removal entry, not in docs; name noisy.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Internal regex engine module, never listed in the library docs."
+  }
+ ],
+ "sunaudiodev": [
+  {
+   "first_why": "Python 2 Sun-only module, removed in Python 3",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented Sun-specific stdlib module in 2.7 module index."
+  }
+ ],
+ "symbol": [
+  {
+   "first_why": "Documented through 3.9, removed in 3.10",
+   "found_n": 7,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented stdlib module through 3.9 (3.8 module index)."
+  }
+ ],
  "test.regrtest": [
   {
    "first_why": "Docs list test and test.support; test.regrtest is the runner behind python -m test, with no entry of its own.",
@@ -9,6 +1255,76 @@
    "verdict": "reject",
    "when": "2026-12-18 02:50 UTC",
    "why": "Internal submodule of test without its own docs entry; scope requires one."
+  }
+ ],
+ "timing": [
+  {
+   "first_why": "Obsolete module from PEP 3108; undocumented; scope unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Old shipped CPython module, documented among obsolete modules."
+  }
+ ],
+ "tkSimpleDialog": [
+  {
+   "first_why": "Python 2 name of tkinter.simpledialog; PEP 3108 only.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "tkinter.simpledialog",
+   "outcome": "aliased to tkinter.simpledialog",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "alias",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Python 2 name, renamed tkinter.simpledialog in Python 3."
+  }
+ ],
+ "tkinter.tix": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented tkinter.tix in 3.8 and 3.11 docs."
+  }
+ ],
+ "urllib2": [
+  {
+   "first_why": "Python 2 module, split into urllib.* in Python 3",
+   "found_n": 6,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.)",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Documented stdlib module in 2.7, split into urllib.request."
+  }
+ ],
+ "user": [
+  {
+   "first_why": "Python 2.7-only module; scope on removed modules unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Shipped, documented Python 2 stdlib module; removed in Python 3."
+  }
+ ],
+ "xml.sax.expatreader": [
+  {
+   "first_why": "Real module, but only whatsnew-listed, not its own docs entry.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): urllib2 (Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib.); EasyDialogs (Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib.); hotshot (Python 2 profiler listed only in the 2.7 index. It was removed in Python 3.); compiler (Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3.); imgfile (SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib.); cl (The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:51 UTC",
+   "why": "Real shipped module, the default xml.sax parser, named in the docs."
   }
  ]
 }

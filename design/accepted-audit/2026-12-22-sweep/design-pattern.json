@@ -1,0 +1,19 @@
+{
+ "since": "dfcdb507",
+ "new": 81,
+ "flags": [
+  {
+   "name": "Double-Checked Locking Optimization",
+   "v": "same",
+   "why": "POSA2 name for the same double-checked locking pattern",
+   "of": "double-checked locking"
+  },
+  {
+   "name": "Publisher-Subscriber",
+   "v": "same",
+   "why": "POSA name for the publish-subscribe pattern",
+   "of": "publish-subscribe"
+  }
+ ],
+ "applied": true
+}

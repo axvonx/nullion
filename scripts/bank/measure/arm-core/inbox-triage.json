@@ -151,6 +151,18 @@
    "why": "Real ARM9EJ-S core."
   }
  ],
+ "AmpereOne": [
+  {
+   "first_why": "AmpereOne is the chip family; the core is called Ampere-1. Owner should decide.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/8",
+   "verdict": "reject",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "AmpereOne is the SoC family; the core is Ampere-1 (ampere1), a separate answer"
+  }
+ ],
  "Apple Avalanche": [
   {
    "outcome": "accepted",
@@ -297,6 +309,45 @@
    "verdict": "accept",
    "when": "2026-12-22 05:08 UTC",
    "why": "Armv8.1-M core listed on Wikipedia's Cortex-M article; post-cutoff announcement"
+  },
+  {
+   "first_why": "Cortex-M42 announcement is unverifiable.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/8",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Armv8.1-M core listed on Wikipedia's Cortex-M article; post-cutoff announcement"
+  }
+ ],
+ "Cortex-R4F": [
+  {
+   "of": "Cortex-R4",
+   "outcome": "aliased to Cortex-R4",
+   "run": "precision check 8/8",
+   "verdict": "alias",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "R4F is the Cortex-R4 with a floating-point unit."
+  }
+ ],
+ "Cortex-R5F": [
+  {
+   "of": "Cortex-R5",
+   "outcome": "aliased to Cortex-R5",
+   "run": "precision check 8/8",
+   "verdict": "alias",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "R5F is the Cortex-R5 with a floating-point unit."
+  }
+ ],
+ "Cortex-R82AE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/8",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Arm's Cortex-R82AE automotive safety core, a distinct named core."
   }
  ],
  "Cortex-X1C": [
@@ -309,6 +360,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:08 UTC",
    "why": "Distinct Arm core with its own TRM, used in Snapdragon 8cx Gen 3."
+  }
+ ],
+ "FTC662": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/8",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Phytium's custom ARMv8 core, used in the FT-2000+/64."
   }
  ],
  "Kryo 200": [
@@ -406,6 +466,51 @@
    "why": "Real Arm Neoverse E2 core."
   }
  ],
+ "PJ4B": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/8",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Marvell's Sheeva PJ4B ARMv7 core, named in Linux kernel sources."
+  }
+ ],
+ "SC100": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/8",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "ARM SecurCore SC100, an ARM7-based secure core."
+  }
+ ],
+ "SC110": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/8",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "ARM SecurCore SC110, an ARM7-based secure core."
+  }
+ ],
+ "SC200": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/8",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "ARM SecurCore SC200, an ARM9-based secure core."
+  }
+ ],
+ "SC210": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/8",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "ARM SecurCore SC210, an ARM9-based secure core."
+  }
+ ],
  "Samsung M1": [
   {
    "outcome": "accepted",
@@ -449,6 +554,15 @@
    "verdict": "accept",
    "when": "2026-12-22 04:44 UTC",
    "why": "Samsung Exynos M5 is a real custom ARMv8.2 licensee core."
+  }
+ ],
+ "Saphira": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/8",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Qualcomm's custom core in the Snapdragon 835 and Centriq lines."
   }
  ],
  "X-Gene 2": [

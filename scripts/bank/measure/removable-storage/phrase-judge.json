@@ -3,5 +3,10 @@
   "title": "bdxl",
   "verdict": "own",
   "about": "BDXL, high-capacity Blu-ray disc format"
+ },
+ "WORM": {
+  "title": "write once read many",
+  "verdict": "own",
+  "about": "WORM storage semantics: write once, read many data immutability"
  }
 }

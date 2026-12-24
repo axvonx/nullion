@@ -120,3 +120,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/block-cipher.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 02:00 UTC (Sonnet; its 10 unsure to Opus, which answered 8; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (41): ANT, Ballet, BelT, BipBip, Chaghri, CRAFT, CRAX, Clyde-128, DST40, Deoxys-BC, FESH, Fantomas, GMiMC, Hierocrypt-L1, Jarvis, Joltik-BC, KLEIN, Kiasu-BC, LBlock, Lilliput-TBC, LowMC, MANTIS, MiMC, PICARO, PIPO, Piccolo, Pyjamask, Robin, SCARF, SIMECK, SPACE, SPEEDY, SPNbox, Saturnin, TANGRAM, TWINE, Vision, WEM, Yoroi, Zorro, mCrypton.
+- Folded into an existing answer as an alias (2): PRINCEv2 -> PRINCE, TweGIFT -> GIFT.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/block-cipher.md: 0.
+- Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

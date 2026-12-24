@@ -2980,6 +2980,13 @@
    "redirect": true,
    "to": "IEEE 802.1Q"
   },
+  "802.1Qbg": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "802.1QinQ": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -3203,12 +3210,26 @@
    "redirect": false,
    "to": "CBS"
   },
+  "CQF": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "CQF"
+  },
   "Classic Bluetooth": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Bluetooth"
+  },
+  "Congestion Isolation": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Converged Enhanced Ethernet": {
    "disambiguation": false,
@@ -3234,6 +3255,13 @@
   "Credit-Based Shaper": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Cyclic Queuing and Forwarding": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -3802,6 +3830,13 @@
    "rcats": [],
    "redirect": true,
    "to": "2.5GBASE-T and 5GBASE-T"
+  },
+  "MRP": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "MRP"
   },
   "MaxAge Timer": {
    "disambiguation": false,

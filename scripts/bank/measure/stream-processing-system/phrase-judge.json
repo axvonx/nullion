@@ -8,5 +8,25 @@
   "title": "risingwave",
   "verdict": "own",
   "about": "streaming SQL database RisingWave"
+ },
+ "Apache Pekko": {
+  "title": "pekko",
+  "verdict": "own",
+  "about": "Apache Pekko, the Akka fork (actor toolkit)"
+ },
+ "Scramjet Cloud Platform": {
+  "title": "scramjet",
+  "verdict": "namesake",
+  "about": "Scramjet, the supersonic combustion jet engine"
+ },
+ "DBSP": {
+  "title": "dbsp",
+  "verdict": "own",
+  "about": "DBSP, incremental computation theory behind Feldera"
+ },
+ "Feldera": {
+  "title": "feldera",
+  "verdict": "own",
+  "about": "Feldera, incremental streaming SQL engine built on DBSP"
  }
 }

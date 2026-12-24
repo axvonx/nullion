@@ -1,16 +1,16 @@
 # Scoring: systemd-directive (Name a systemd unit directive)
 
-504 answers (Bit Flip and Works on my machine left out); 6 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families); Hacker News people {'strong': 99, 'some': 18}.
+515 answers (Bit Flip and Works on my machine left out); 6 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families); Hacker News people {'strong': 99, 'some': 18}.
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 2 (0%) | 2 | 0 |
-| npe | 58 (12%) | 58 | 0 |
-| leak | 1 (0%) | 1 | 0 |
-| race | 1 (0%) | 1 | 0 |
-| heisenbug | 442 (88%) | 442 | 0 |
+| npe | 58 (11%) | 58 | 0 |
+| leak | 1 (0%) | 3 | 0 |
+| race | 1 (0%) | 7 | 0 |
+| heisenbug | 453 (88%) | 445 | 0 |
 
-Same tier as today: 504/504 (100%).
+Same tier as today: 507/515 (98%).
 
 ## Off-by-one (2)
 
@@ -28,7 +28,7 @@ Timestamping 0.7 [0c 68q 0f 0s 0p]
 
 Symlinks 1.5 [0c 0q 20f 0s 0p]
 
-## Heisenbug (442)
+## Heisenbug (453)
 
 BindTo 2.0 [0c 0q 0f 0s 0p], OnActiveSec 2.0 [0c 0q 0f 0s 1p], ReloadSignal 1.9 [0c 0q 0f 0s 0p], LimitCPU 1.9 [0c 0q 14f 0s 0p], ConditionPathIsDirectory 1.9 [0c 0q 0f 0s 0p], LogsDirectory 1.9 [0c 0q 0f 0s 0p], ReadWritePaths 1.9 [0c 0q 0f 0s 3p], RestartMode 1.9 [0c 0q 0f 0s 0p], PassEnvironment 1.9 [0c 0q 0f 0s 0p], LogLevelMax 1.9 [0c 0q 0f 0s 0p], Slice 1.9 [0c 0q 0f 0s 0p], SupplementaryGroups 1.9 [0c 0q 0f 0s 0p], Persistent 1.9 [0c 0q 0f 0s 0p], PrivateMounts 1.9 [0c 0q 0f 0s 0p], StartLimitBurst 1.9 [0c 0q 0f 0s 0p], PrivateDevices 1.9 [0c 0q 0f 0s 4p], ConditionMemory 1.9 [0c 0q 0f 0s 0p], ConditionUser 1.9 [0c 0q 0f 0s 0p], JobTimeoutSec 1.9 [0c 0q 0f 0s 0p], MemoryHigh 1.8 [0c 0q 0f 0s 4p], SendSIGHUP 1.8 [0c 0q 0f 0s 0p], ReadOnlyPaths 1.8 [0c 0q 0f 0s 2p], RuntimeMaxSec 1.8 [0c 0q 0f 0s 0p], TimeoutIdleSec 1.8 [0c 0q 0f 0s 1p], LimitMEMLOCK 1.8 [0c 0q 0f 0s 0p], SyslogFacility 1.8 [0c 0q 0f 0s 0p], LimitRSS 1.8 [0c 0q 0f 0s 0p], Priority 1.8 [0c 0q 0f 0s 0p], Delegate 1.8 [0c 0q 6f 0s 0p], ConfigurationDirectory 1.8 [0c 0q 0f 0s 1p], DirectoryMode 1.8 [0c 0q 0f 0s 0p], TemporaryFileSystem 1.7 [0c 0q 0f 0s 3p], LimitSTACK 1.7 [0c 0q 0f 0s 0p], SyslogIdentifier 1.7 [0c 0q 0f 0s 1p], StartLimitAction 1.7 [0c 0q 0f 0s 0p], PrivateIPC 1.7 [0c 0q 0f 0s 1p], CacheDirectory 1.7 [0c 4q 0f 0s 0p], MemoryAccounting 1.7 [0c 0q 0f 0s 0p], ConditionVersion 1.7 [0c 0q 0f 0s 0p], CPUQuota 1.7 [0c 0q 0f 0s 3p], MakeDirectory 1.7 [0c 0q 0f 0s 0p], MemoryMin 1.7 [0c 0q 0f 0s 1p], ConditionEnvironment 1.7 [0c 0q 0f 0s 0p], CapabilityBoundingSet 1.7 [0c 0q 0f 0s 6p], SyslogLevel 1.7 [0c 0q 0f 0s 0p], CoredumpFilter 1.7 [0c 0q 0f 0s 0p], ExecStopPost 1.7 [0c 0q 0f 0s 2p], StartLimitIntervalSec 1.7 [0c 0q 0f 0s 0p], SuccessExitStatus 1.7 [0c 0q 0f 0s 0p], ConditionKernelVersion 1.6 [0c 0q 0f 0s 0p], OnUnitInactiveSec 1.6 [0c 0q 0f 0s 0p], PrivateUsers 1.6 [0c 0q 0f 0s 1p], LimitDATA 1.6 [0c 0q 0f 0s 0p], ProtectProc 1.6 [0c 0q 0f 0s 1p], DefaultDependencies 1.6 [0c 0q 0f 0s 1p], RandomizedDelaySec 1.6 [0c 0q 0f 0s 12p], SocketUser 1.6 [0c 0q 0f 0s 0p], BlockIOAccounting 1.6 [0c 0q 0f 0s 0p], LimitNICE 1.6 [0c 0q 0f 0s 0p], StandardInputText 1.6 [0c 0q 0f 0s 0p] ...
 

@@ -1,7 +1,11 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "AFL++": [
+   "afl++",
+   15
+  ],
   "Acunetix": [
    "acunetix",
    2
@@ -22,13 +26,49 @@
    "angry ip scanner",
    1
   ],
+  "Apktool": [
+   "apktool",
+   7
+  ],
+  "AutoRecon": [
+   "autorecon",
+   1
+  ],
+  "BBOT": [
+   "bbot",
+   4
+  ],
+  "Bash Bunny": [
+   "bash bunny",
+   1
+  ],
+  "Bashfuscator": [
+   "bashfuscator",
+   1
+  ],
   "Bettercap": [
    "bettercap",
    3
   ],
+  "Binwalk": [
+   "binwalk",
+   18
+  ],
   "Burp Suite": [
    "burp suite",
    58
+  ],
+  "CS Suite": [
+   "cs-suite",
+   1
+  ],
+  "CVE-Search": [
+   "cve-search",
+   2
+  ],
+  "Caido": [
+   "caido",
+   9
   ],
   "Cain & Abel": [
    "cain and abel",
@@ -36,6 +76,26 @@
   ],
   "Canvas": [
    "immunity canvas",
+   1
+  ],
+  "Charles Proxy": [
+   "charles proxy",
+   28
+  ],
+  "ChipWhisperer": [
+   "chipwhisperer",
+   1
+  ],
+  "CloudFail": [
+   "cloudfail",
+   1
+  ],
+  "CloudMapper": [
+   "cloudmapper",
+   1
+  ],
+  "Cloudsplaining": [
+   "cloudsplaining",
    1
   ],
   "Cobalt Strike": [
@@ -50,25 +110,209 @@
    "netexec",
    1
   ],
+  "CrossLinked": [
+   "crosslinked",
+   3
+  ],
+  "Cryptcat": [
+   "cryptcat",
+   1
+  ],
+  "Cycript": [
+   "cycript",
+   1
+  ],
+  "Cymothoa": [
+   "cymothoa",
+   2
+  ],
+  "DAVTest": [
+   "davtest",
+   1
+  ],
+  "DNSDumpster": [
+   "dnsdumpster",
+   1
+  ],
+  "Dalfox": [
+   "dalfox",
+   1
+  ],
+  "Detectify": [
+   "detectify",
+   1
+  ],
+  "DuffleBag": [
+   "dufflebag",
+   1
+  ],
+  "DumpsterDiver": [
+   "dumpsterdiver",
+   1
+  ],
+  "EDB Debugger": [
+   "edb-debugger",
+   1
+  ],
   "Ettercap": [
    "ettercap",
    4
+  ],
+  "Evil Maid": [
+   "evil maid",
+   141
+  ],
+  "Evilginx2": [
+   "evilginx",
+   11
+  ],
+  "Evilgrade": [
+   "evilgrade",
+   1
+  ],
+  "ExifLooter": [
+   "exiflooter",
+   2
+  ],
+  "Firesheep": [
+   "firesheep",
+   21
+  ],
+  "Fridump": [
+   "fridump",
+   1
+  ],
+  "Fuddly": [
+   "fuddly",
+   1
+  ],
+  "FuzzBunch": [
+   "fuzzbunch",
+   2
+  ],
+  "GSocket": [
+   "gsocket",
+   3
+  ],
+  "Ghidra": [
+   "ghidra",
+   458
+  ],
+  "GitHack": [
+   "githack",
+   8
+  ],
+  "GitRecon": [
+   "gitrecon",
+   1
+  ],
+  "GitXRay": [
+   "gitxray",
+   1
+  ],
+  "Gitleaks": [
+   "gitleaks",
+   36
   ],
   "Gophish": [
    "gophish",
    2
   ],
+  "GrayhatWarfare": [
+   "grayhatwarfare",
+   1
+  ],
+  "Grype": [
+   "grype",
+   20
+  ],
+  "H26Forge": [
+   "h26forge",
+   1
+  ],
+  "HCL AppScan": [
+   "appscan",
+   1
+  ],
   "Hashcat": [
    "hashcat",
    53
+  ],
+  "HexStrike AI": [
+   "hexstrike",
+   4
+  ],
+  "Hunter.io": [
+   "hunter.io",
+   6
+  ],
+  "IDA Pro": [
+   "ida pro",
+   64
+  ],
+  "ISR-Evilgrade": [
+   "evilgrade",
+   1
+  ],
+  "IVRE": [
+   "ivre",
+   2
   ],
   "Impacket": [
    "impacket",
    5
   ],
+  "JD-CLI": [
+   "jd-cli",
+   1
+  ],
+  "JD-GUI": [
+   "jd-gui",
+   10
+  ],
   "John the Ripper": [
    "john the ripper",
    9
+  ],
+  "Kali NetHunter": [
+   "nethunter",
+   6
+  ],
+  "Kon-Boot": [
+   "konboot",
+   1
+  ],
+  "L0phtCrack": [
+   "l0phtcrack",
+   5
+  ],
+  "LAN Turtle": [
+   "lan turtle",
+   1
+  ],
+  "LOIC": [
+   "low orbit ion cannon",
+   3
+  ],
+  "LinEnum": [
+   "linenum",
+   1
+  ],
+  "Lynis": [
+   "lynis",
+   6
+  ],
+  "MFOC": [
+   "mfoc",
+   1
+  ],
+  "Magic Unicorn": [
+   "magic unicorn",
+   2
+  ],
+  "Maigret": [
+   "maigret",
+   7
   ],
   "Maltego": [
    "maltego",
@@ -82,9 +326,25 @@
    "mimikatz",
    7
   ],
+  "MobSF": [
+   "mobsf",
+   2
+  ],
+  "Modlishka": [
+   "modlishka",
+   1
+  ],
+  "Name-That-Hash": [
+   "name-that-hash",
+   1
+  ],
   "Nessus": [
    "nessus",
    23
+  ],
+  "NetStumbler": [
+   "netstumbler",
+   6
   ],
   "Netcat": [
    "netcat",
@@ -94,17 +354,33 @@
    "invicti",
    6
   ],
+  "Netwox": [
+   "netwox",
+   1
+  ],
   "Nexpose": [
    "nexpose",
+   1
+  ],
+  "Nimbostratus": [
+   "nimbostratus",
    1
   ],
   "Nmap": [
    "nmap",
    218
   ],
+  "OWASP Dependency-Check": [
+   "dependency-check",
+   7
+  ],
   "OWASP ZAP": [
    "owasp zap",
    11
+  ],
+  "OllyDbg": [
+   "ollydbg",
+   13
   ],
   "OpenVAS": [
    "openvas",
@@ -114,57 +390,629 @@
    "ophcrack",
    2
   ],
+  "PCILeech": [
+   "pcileech",
+   4
+  ],
+  "PRADS": [
+   "prads",
+   1
+  ],
+  "PTF": [
+   "penetration testing framework",
+   6
+  ],
+  "PadBuster": [
+   "padbuster",
+   1
+  ],
+  "PassDetective": [
+   "passdetective",
+   1
+  ],
+  "PentAGI": [
+   "pentagi",
+   4
+  ],
+  "Pentera": [
+   "pentera",
+   2
+  ],
+  "PentestGPT": [
+   "pentestgpt",
+   3
+  ],
+  "PhantomCollect": [
+   "phantomcollect",
+   1
+  ],
+  "PingCastle": [
+   "pingcastle",
+   2
+  ],
+  "ProcDump": [
+   "procdump",
+   3
+  ],
+  "Proxmark3": [
+   "proxmark",
+   9
+  ],
+  "Pwnagotchi": [
+   "pwnagotchi",
+   6
+  ],
+  "Pyrasite": [
+   "pyrasite",
+   5
+  ],
+  "Retire.js": [
+   "retirejs",
+   1
+  ],
+  "RouterSploit": [
+   "routersploit",
+   1
+  ],
   "Rubeus": [
    "rubeus",
+   1
+  ],
+  "RustScan": [
+   "rustscan",
+   1
+  ],
+  "SIMtrace 2": [
+   "simtrace2",
+   1
+  ],
+  "SSLyze": [
+   "sslyze",
+   3
+  ],
+  "Scapy": [
+   "scapy",
+   19
+  ],
+  "Scout2": [
+   "scout2",
+   1
+  ],
+  "ScoutSuite": [
+   "scoutsuite",
+   1
+  ],
+  "SharpView": [
+   "sharpview",
+   1
+  ],
+  "ShellNoob": [
+   "shellnoob",
+   1
+  ],
+  "Shodan": [
+   "shodan",
+   166
+  ],
+  "ShuffleDNS": [
+   "shuffledns",
+   1
+  ],
+  "SlackPirate": [
+   "slackpirate",
+   1
+  ],
+  "Slowloris": [
+   "slowloris",
+   26
+  ],
+  "Snaffler": [
+   "snaffler",
+   1
+  ],
+  "SoapUI": [
+   "soapui",
+   8
+  ],
+  "Sobelow": [
+   "sobelow",
+   1
+  ],
+  "SoftWare Hash IDentifier": [
+   "software hash identifier",
+   1
+  ],
+  "SpiderFoot": [
+   "spiderfoot",
+   5
+  ],
+  "Stegseek": [
+   "stegseek",
+   1
+  ],
+  "StripTLS": [
+   "striptls",
    1
   ],
   "Subfinder": [
    "subfinder",
    6
   ],
+  "Sublist3r": [
+   "sublist3r",
+   1
+  ],
   "Syzkaller": [
    "syzkaller",
    13
+  ],
+  "TLS-Attacker": [
+   "tls-attacker",
+   1
+  ],
+  "TShark": [
+   "tshark",
+   25
+  ],
+  "ToneLoc": [
+   "toneloc",
+   2
+  ],
+  "TruffleHog": [
+   "trufflehog",
+   41
+  ],
+  "USB Rubber Ducky": [
+   "rubber ducky",
+   83
+  ],
+  "Ubertooth": [
+   "ubertooth",
+   2
+  ],
+  "Universal Radio Hacker": [
+   "universal radio hacker",
+   2
+  ],
+  "WPScan": [
+   "wpscan",
+   5
+  ],
+  "Wappalyzer": [
+   "wappalyzer",
+   15
+  ],
+  "WebInspect": [
+   "webinspect",
+   1
+  ],
+  "WhatsMyName": [
+   "whatsmyname",
+   1
+  ],
+  "WiFi Pineapple": [
+   "wifi pineapple",
+   1
+  ],
+  "WiGLE.net": [
+   "wigle.net",
+   16
   ],
   "Wireshark": [
    "wireshark",
    372
   ],
+  "WitnessMe": [
+   "witnessme",
+   2
+  ],
+  "XSStrike": [
+   "xsstrike",
+   2
+  ],
+  "XSpear": [
+   "xspear",
+   1
+  ],
+  "ZGrab": [
+   "zgrab",
+   2
+  ],
+  "ZGrab 2": [
+   "zgrab2",
+   1
+  ],
   "ZMap": [
    "zmap",
    5
+  ],
+  "ZoomEye": [
+   "zoomeye",
+   1
+  ],
+  "afl-fuzz": [
+   "afl-fuzz",
+   6
+  ],
+  "aimap": [
+   "aimap",
+   1
+  ],
+  "airtun-ng": [
+   "airtun-ng",
+   1
+  ],
+  "arp-scan": [
+   "arp-scan",
+   1
+  ],
+  "arpspoof": [
+   "arpspoof",
+   2
+  ],
+  "asleap": [
+   "asleap",
+   1
+  ],
+  "aws-inventory": [
+   "aws-inventory",
+   3
+  ],
+  "bad-pdf": [
+   "bad-pdf",
+   4
+  ],
+  "bluescan": [
+   "bluescan",
+   2
+  ],
+  "btproxy-mitm": [
+   "btproxy",
+   2
+  ],
+  "bunny": [
+   "bash bunny",
+   1
+  ],
+  "checksec.sh": [
+   "checksec.sh",
+   1
+  ],
+  "create_ap": [
+   "create_ap",
+   1
+  ],
+  "dex2jar": [
+   "dex2jar",
+   3
+  ],
+  "dirsearch": [
+   "dirsearch",
+   12
+  ],
+  "dislocker": [
+   "dislocker",
+   6
+  ],
+  "dnscat2": [
+   "dnscat2",
+   1
+  ],
+  "dnstwist": [
+   "dnstwist",
+   1
+  ],
+  "dnsvalidator": [
+   "dnsvalidator",
+   1
+  ],
+  "dnswatch": [
+   "dnswatch",
+   1
+  ],
+  "dnsx": [
+   "dnsx",
+   2
+  ],
+  "domain-analyzer": [
+   "domain-analyzer",
+   1
+  ],
+  "edb": [
+   "edb-debugger",
+   1
   ],
   "ffuf": [
    "ffuf",
    4
   ],
+  "find-dns": [
+   "find-dns",
+   5
+  ],
+  "fping": [
+   "fping",
+   4
+  ],
+  "ftp-scanner": [
+   "ftp-scanner",
+   1
+  ],
+  "geoedge": [
+   "geoedge",
+   1
+  ],
+  "getsploit": [
+   "getsploit",
+   1
+  ],
+  "git-dump": [
+   "git-dump",
+   2
+  ],
+  "github-subdomains": [
+   "github-subdomains",
+   1
+  ],
   "gobuster": [
    "gobuster",
    5
+  ],
+  "goog-mail": [
+   "goog-mail",
+   1
+  ],
+  "google-explorer": [
+   "google-explorer",
+   1
+  ],
+  "goshs": [
+   "goshs",
+   2
+  ],
+  "gowitness": [
+   "gowitness",
+   1
+  ],
+  "hakrawler": [
+   "hakrawler",
+   1
+  ],
+  "hash-identifier": [
+   "hash-identifier",
+   3
+  ],
+  "honggfuzz": [
+   "honggfuzz",
+   3
+  ],
+  "hping3": [
+   "hping",
+   3
+  ],
+  "jSQL Injection": [
+   "jsql",
+   1
+  ],
+  "jadx": [
+   "jadx",
+   27
+  ],
+  "kautilya": [
+   "kautilya",
+   4
+  ],
+  "kerberoast": [
+   "kerberoast",
+   2
+  ],
+  "kerbrute": [
+   "kerbrute",
+   1
+  ],
+  "libFuzzer": [
+   "libfuzzer",
+   13
+  ],
+  "littlebrother": [
+   "littlebrother",
+   1
+  ],
+  "macchanger": [
+   "macchanger",
+   5
+  ],
+  "maclookup": [
+   "maclookup",
+   1
+  ],
+  "malicious-pdf": [
+   "malicious-pdf",
+   11
+  ],
+  "mapcidr": [
+   "mapcidr",
+   1
   ],
   "masscan": [
    "masscan",
    13
   ],
+  "massdns": [
+   "massdns",
+   1
+  ],
   "mitmproxy": [
    "mitmproxy",
    169
+  ],
+  "mubeng": [
+   "mubeng",
+   1
+  ],
+  "multimac": [
+   "multimac",
+   2
+  ],
+  "netwag": [
+   "netwag",
+   1
+  ],
+  "parampampam": [
+   "parampampam",
+   1
+  ],
+  "pdf-parser": [
+   "pdf-parser",
+   31
+  ],
+  "peach-fuzz": [
+   "peach fuzz",
+   2
+  ],
+  "pentestly": [
+   "pentestly",
+   1
+  ],
+  "promptfoo": [
+   "promptfoo",
+   62
+  ],
+  "proxychains": [
+   "proxychains",
+   6
+  ],
+  "proxychains-ng": [
+   "proxychains",
+   6
+  ],
+  "pwnat": [
+   "pwnat",
+   2
+  ],
+  "pwndbg": [
+   "pwndbg",
+   3
+  ],
+  "pwntools": [
+   "pwntools",
+   3
+  ],
+  "rickshell": [
+   "rickshell",
+   1
+  ],
+  "rshijack": [
+   "rshijack",
+   1
+  ],
+  "sandsifter": [
+   "sandsifter",
+   5
+  ],
+  "scanless": [
+   "scanless",
+   1
+  ],
+  "see-surf": [
+   "see-surf",
+   2
+  ],
+  "shuji": [
+   "shuji",
+   11
+  ],
+  "smtp-vrfy": [
+   "smtp-vrfy",
+   1
+  ],
+  "sniffglue": [
+   "sniffglue",
+   1
   ],
   "sqlmap": [
    "sqlmap",
    22
   ],
+  "sqlninja": [
+   "sqlninja",
+   1
+  ],
+  "ssh-mitm": [
+   "ssh-mitm",
+   3
+  ],
+  "sslscan": [
+   "sslscan",
+   1
+  ],
+  "sslsniff": [
+   "sslsniff",
+   2
+  ],
+  "sslstrip": [
+   "sslstrip",
+   2
+  ],
+  "swaks": [
+   "swaks",
+   4
+  ],
+  "synflood": [
+   "synflood",
+   1
+  ],
   "tcpdump": [
    "tcpdump",
    122
+  ],
+  "tcpflow": [
+   "tcpflow",
+   3
+  ],
+  "tcpreplay": [
+   "tcpreplay",
+   1
+  ],
+  "tcptraceroute": [
+   "tcptraceroute",
+   3
+  ],
+  "testssl.sh": [
+   "testssl.sh",
+   6
   ],
   "theHarvester": [
    "theharvester",
    1
   ],
+  "urlextractor": [
+   "urlextractor",
+   1
+  ],
+  "user-scanner": [
+   "user-scanner",
+   2
+  ],
+  "waybackpack": [
+   "waybackpack",
+   2
+  ],
+  "waymore": [
+   "waymore",
+   6
+  ],
   "wfuzz": [
    "wfuzz",
    1
+  ],
+  "x-rsa": [
+   "x-rsa",
+   1
+  ],
+  "ysoserial": [
+   "ysoserial",
+   2
   ]
  },
  "since": "2024-12-01"

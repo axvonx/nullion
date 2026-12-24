@@ -33,3 +33,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - gevent (suggested: leak) — Coroutine library, not named as a server
 - gevent.pywsgi (suggested: race) — Module path, an API name rather than a server name
 - Netius (suggested: heisenbug) — Python network library, not named as a server
+
+## 2026-12-23
+
+- BFE (suggested: heisenbug) — Baidu's layer 7 load balancer; scope rules out pure load balancers.
+- Jetzig (suggested: heisenbug) — Zig web framework, not a named server.

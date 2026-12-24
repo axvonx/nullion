@@ -161,6 +161,7 @@ id: linux-errno · domain: os-systems · status: approved
 - ENOTRECOVERABLE (auto)
 - EOVERFLOW (auto)
 - ERECALLCONFLICT (auto)
+- EIOCBRETRY (auto)
 
 ## Bit Flip
 - EJUKEBOX

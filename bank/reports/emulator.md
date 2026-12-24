@@ -281,3 +281,19 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/emulator.md: 0.
 - Left for you in the Inbox: 5 (5 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 19:06 UTC (Sonnet; its 2 unsure to Opus, which answered 2; precision check 2/3; flagged (stayed in the Inbox): Ceibo emulator (Wikipedia article exists, but Ceibo is a company making in-circuit emulators (microcontroller development tools), and the article covers that product line. It is not a hardware/console emulator in the game sense, so it is a namesake and out of scope.))
+
+- Accepted into their suggested tiers as (auto), no source names them (2): Hypseus Singe, Renode.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/emulator.md: 0.
+- Left for you in the Inbox: 4 (4 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 00:56 UTC (Sonnet; its 198 unsure to Opus, which answered 160; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (77): 1964, AetherSX2, Azahar, DPS8M, Final Burn Alpha, GBA4iOS, PCE, Tsugaru, XM7, Zinc, A8E, BeebInC, BeebIt, BeebItJ, Beebdroid, C64S, CPCBox, CPCDroid, Catakig, Consolatoric, CrocoDS, DCMOTO, DS85, DSoric, Desktop Cyber, Dioscuri, EM400, EP32, EX68, EstyJs, Euphoric, FC64, Firebird Emu, FreeAXP, Gemulator, NLMSX, NO$CPC, NO$MSX, NO$ZX81, OpenEmulator, PC64Dos, PC64Win, PCjs, PERQemu, PacifiST, PersonalAlpha, PocketDOS, Pom1, Power20, Q-emuLator, QLay2, Qaop/Java, Rainbow, Red Squirrel, RuMSX, SPC/AT, SainT, Sara, Shoebill, Snow, SoftMac XP, Spectacol, TME, TMSX, TRS32, Tand-Em, Teo, ThomDS, Ti994w, UnrealSpeccy, VARCem, VB81, VMachine, VVM, SZ81, touchHLE, xAce.
+- Folded into an existing answer as an alias (8): Charon-AXP/SMA -> Charon, Charon-SSP/E450 -> Charon, FrodoDS -> Frodo, js-dos -> DOSBox, MyUAE -> UAE, UAE4All -> UAE, VICE PSP -> VICE, jDosbox -> DOSBox.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/emulator.md: 91.
+- Left for you in the Inbox: 47 (45 unsure, 0 proposed aliases, 2 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

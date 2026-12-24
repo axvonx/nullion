@@ -6968,6 +6968,13 @@
    "redirect": true,
    "to": ".cc"
   },
+  ".co.ck": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": ".ck"
+  },
   ".co.mp": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -7380,6 +7387,13 @@
    "redirect": true,
    "to": ".срб"
   },
+  ".اليمن": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": ".ye"
+  },
   "Abo.pa": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -7537,6 +7551,20 @@
    "redirect": false,
    "to": "Banco Bradesco"
   },
+  "Banco Nacional de México": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Grupo Financiero Banamex"
+  },
+  "Bank of America": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Bank of America"
+  },
   "Banque Nationale de Paris": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -7651,6 +7679,20 @@
    "rcats": [],
    "redirect": false,
    "to": "China Mobile"
+  },
+  "China Unicom": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "China Unicom"
+  },
+  "China United Network Communications": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "China Unicom"
   },
   "Christmas Island TLD": {
    "disambiguation": false,
@@ -8054,6 +8096,13 @@
    "redirect": true,
    "to": ".com"
   },
+  "Flanders": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Flanders"
+  },
   "Ford Motor Company": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -8117,6 +8166,16 @@
    "redirect": false,
    "to": "Google Chrome"
   },
+  "Grand Old Party": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from alternative names",
+    "Redirects from colloquial names"
+   ],
+   "redirect": true,
+   "to": "Republican Party (United States)"
+  },
   "Heard and McDonald Islands": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -8131,6 +8190,34 @@
    "redirect": true,
    "to": "HTC"
   },
+  "High Tech Computer Corporation": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from former names",
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "HTC"
+  },
+  "Home Box Office": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from long names",
+    "Redirects from moves",
+    "Redirects mentioned in hatnotes"
+   ],
+   "redirect": true,
+   "to": "HBO"
+  },
+  "Home and Garden Television": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "HGTV"
+  },
   "Hong Kong": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -8144,6 +8231,13 @@
    "rcats": [],
    "redirect": true,
    "to": "HSBC Hong Kong"
+  },
+  "Housing Development Finance Corporation": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Housing Development Finance Corporation"
   },
   "Husam": {
    "disambiguation": false,
@@ -8191,6 +8285,13 @@
    ],
    "redirect": true,
    "to": ".pa"
+  },
+  "Institute of Electrical and Electronics Engineers": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Institute of Electrical and Electronics Engineers"
   },
   "International Business Machines": {
    "disambiguation": false,
@@ -8244,12 +8345,54 @@
    "redirect": false,
    "to": "JPMorgan Chase"
   },
+  "Japan Broadcasting Corporation": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from English-language terms",
+    "Redirects to Japanese-language terms",
+    "Redirects to initialisms"
+   ],
+   "redirect": true,
+   "to": "NHK"
+  },
+  "Japan Credit Bureau": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from former names",
+    "Redirects from long names",
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "JCB (credit card company)"
+  },
   "Johannesburg": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": "Johannesburg"
+  },
+  "Johnson and Johnson": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from alternative spellings"
+   ],
+   "redirect": true,
+   "to": "Johnson & Johnson"
+  },
+  "Jones Lang LaSalle": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from former names",
+    "Redirects from moves",
+    "Redirects to initialisms"
+   ],
+   "redirect": true,
+   "to": "JLL (company)"
   },
   "Klynveld Peat Marwick Goerdeler": {
    "disambiguation": false,
@@ -8272,12 +8415,33 @@
    "redirect": false,
    "to": "Libya"
   },
+  "Limitada": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Lincoln Motor Company": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": "Lincoln Motor Company"
+  },
+  "Major League Baseball": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Major League Baseball"
+  },
+  "Major League Soccer": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Major League Soccer"
   },
   "Mass Transit Railway": {
    "disambiguation": false,
@@ -8288,6 +8452,20 @@
    ],
    "redirect": true,
    "to": "MTR"
+  },
+  "Massachusetts Institute of Technology": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Massachusetts Institute of Technology"
+  },
+  "Matsushita": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Matsushita"
   },
   "Mazr": {
    "disambiguation": false,
@@ -8333,6 +8511,13 @@
    "redirect": false,
    "to": "Microsoft Azure"
   },
+  "Microsoft Office": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Microsoft Office"
+  },
   "Misr": {
    "disambiguation": true,
    "fetched": "2026-12-21",
@@ -8371,6 +8556,13 @@
    "redirect": true,
    "to": "Moscow"
   },
+  "Mutuelle Assurance des Instituteurs de France": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "NIC Chile": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -8384,6 +8576,13 @@
    "rcats": [],
    "redirect": true,
    "to": ".mobi"
+  },
+  "National Basketball Association": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "National Basketball Association"
   },
   "National Football League": {
    "disambiguation": false,
@@ -8451,6 +8650,36 @@
    ],
    "redirect": true,
    "to": "Niconico"
+  },
+  "Nippon Electric Company": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from former names",
+    "Redirects to initialisms"
+   ],
+   "redirect": true,
+   "to": "NEC"
+  },
+  "Nippon Hoso Kyokai": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from long names",
+    "Redirects from titles without diacritics",
+    "Redirects to initialisms"
+   ],
+   "redirect": true,
+   "to": "NHK"
+  },
+  "Nippon Telegraph and Telephone": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "NTT Inc."
   },
   "Niue": {
    "disambiguation": false,
@@ -8584,6 +8813,15 @@
    "redirect": false,
    "to": "Saudi Aramco"
   },
+  "Saudi Telecom Company": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Stc Group"
+  },
   "Serbian National Register of Internet Domain Names": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -8696,6 +8934,15 @@
    "redirect": false,
    "to": "Svalbard and Jan Mayen"
   },
+  "Svenska Cellulosa Aktiebolaget": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "SCA (company)"
+  },
   "Sweden": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -8724,12 +8971,26 @@
    "redirect": false,
    "to": "Temasek"
   },
+  "Tiffany & Co.": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Tiffany & Co."
+  },
   "Timor-Leste": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": "Timor-Leste"
+  },
+  "TotalEnergies": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "TotalEnergies"
   },
   "Touristik Union International": {
    "disambiguation": false,
@@ -8840,6 +9101,18 @@
    "rcats": [],
    "redirect": false,
    "to": "Belgium"
+  },
+  "burma": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from alternative names",
+    "Redirects from former names",
+    "Redirects from moves",
+    "Redirects mentioned in hatnotes"
+   ],
+   "redirect": true,
+   "to": "Myanmar"
   },
   "co.mz": {
    "disambiguation": false,
@@ -9042,6 +9315,13 @@
    "redirect": true,
    "to": ".coop"
   },
+  "dot cs": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "dot cz": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -9163,6 +9443,13 @@
   "dot nc": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "dot ne": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -9594,6 +9881,19 @@
    "redirect": false,
    "to": "Kyrgyzstan"
   },
+  "köln": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from German-language terms",
+    "Redirects from moves",
+    "Redirects mentioned in hatnotes",
+    "Redirects to English-language terms",
+    "Redirects with history"
+   ],
+   "redirect": true,
+   "to": "Cologne"
+  },
   "laughing out loud": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -9609,6 +9909,13 @@
    "rcats": [],
    "redirect": false,
    "to": "Limited liability company"
+  },
+  "macedonia": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Macedonia"
   },
   "major league baseball": {
    "disambiguation": false,
@@ -9741,6 +10048,16 @@
    "redirect": false,
    "to": null
   },
+  "répondez s'il vous plaît": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from French-language terms",
+    "Redirects to English-language terms"
+   ],
+   "redirect": true,
+   "to": "RSVP"
+  },
   "sao tome and principe": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -9764,6 +10081,13 @@
    "rcats": [],
    "redirect": false,
    "to": "Tuvalu"
+  },
+  "upper volta": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "xn--54b7fta0cc": {
    "disambiguation": false,

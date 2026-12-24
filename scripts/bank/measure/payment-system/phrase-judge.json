@@ -58,5 +58,35 @@
   "title": "twint",
   "verdict": "own",
   "about": "Swiss mobile payment app TWINT"
+ },
+ "Suica": {
+  "title": "suica",
+  "verdict": "own",
+  "about": "Japanese JR East IC card for transit and payments"
+ },
+ "SEPA Instant": {
+  "title": "sepa instant",
+  "verdict": "own",
+  "about": "European instant bank transfer scheme SEPA Instant payments"
+ },
+ "Digital euro": {
+  "title": "digital euro",
+  "verdict": "own",
+  "about": "ECB's planned central bank digital currency"
+ },
+ "Agentic Commerce Protocol": {
+  "title": "agentic commerce protocol",
+  "verdict": "own",
+  "about": "OpenAI/Stripe protocol for AI agent checkout"
+ },
+ "L402": {
+  "title": "l402",
+  "verdict": "own",
+  "about": "Lightning-based HTTP 402 payment protocol for APIs"
+ },
+ "x402": {
+  "title": "x402",
+  "verdict": "own",
+  "about": "Coinbase's HTTP 402 stablecoin payment protocol"
  }
 }

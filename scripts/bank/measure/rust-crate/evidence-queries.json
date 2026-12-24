@@ -7037,5 +7037,7720 @@
    "dlv list",
    "rust"
   ]
+ ],
+ "actix-utils": [
+  [
+   "actix-utils",
+   null
+  ]
+ ],
+ "metal": [
+  [
+   "metal-rs",
+   null
+  ],
+  [
+   "metal",
+   "rust"
+  ]
+ ],
+ "js-sandbox": [
+  [
+   "js-sandbox",
+   null
+  ]
+ ],
+ "boa_engine": [
+  [
+   "boa",
+   "javascript"
+  ]
+ ],
+ "Iced": [
+  [
+   "iced",
+   "rust"
+  ],
+  [
+   "iced",
+   "gui"
+  ]
+ ],
+ "async-graphql": [
+  [
+   "async-graphql",
+   null
+  ]
+ ],
+ "stack": [
+  [
+   "stack",
+   "crate"
+  ]
+ ],
+ "flatbuffers": [
+  [
+   "flatbuffers",
+   "rust"
+  ]
+ ],
+ "actix-service": [
+  [
+   "actix-service",
+   null
+  ]
+ ],
+ "actix-codec": [
+  [
+   "actix-codec",
+   null
+  ]
+ ],
+ "json": [
+  [
+   "json",
+   "crate"
+  ]
+ ],
+ "markdown": [
+  [
+   "markdown",
+   "crate"
+  ]
+ ],
+ "tokio-fs": [
+  [
+   "tokio-fs",
+   null
+  ]
+ ],
+ "logprinter": [
+  [
+   "logprinter",
+   null
+  ]
+ ],
+ "tokio-tcp": [
+  [
+   "tokio-tcp",
+   null
+  ]
+ ],
+ "solana-program": [
+  [
+   "solana-program",
+   null
+  ]
+ ],
+ "libusb": [
+  [
+   "libusb",
+   "rust"
+  ]
+ ],
+ "cranelift-codegen": [
+  [
+   "cranelift-codegen",
+   null
+  ]
+ ],
+ "git-delta": [
+  [
+   "git-delta",
+   null
+  ],
+  [
+   "delta",
+   "syntax"
+  ]
+ ],
+ "jwt": [
+  [
+   "jwt",
+   "crate"
+  ],
+  [
+   "jwt",
+   "rust"
+  ]
+ ],
+ "atty": [
+  [
+   "atty",
+   null
+  ]
+ ],
+ "lzw": [
+  [
+   "lzw",
+   "crate"
+  ],
+  [
+   "lzw",
+   "rust"
+  ]
+ ],
+ "registry": [
+  [
+   "registry",
+   "crate"
+  ],
+  [
+   "registry",
+   "rust"
+  ]
+ ],
+ "age": [
+  [
+   "age",
+   "crate"
+  ],
+  [
+   "age",
+   "encryption"
+  ]
+ ],
+ "anymap": [
+  [
+   "anymap",
+   null
+  ]
+ ],
+ "mongodb": [
+  [
+   "mongodb",
+   "rust"
+  ],
+  [
+   "mongodb",
+   "crate"
+  ]
+ ],
+ "containers": [
+  [
+   "containers",
+   "crate"
+  ]
+ ],
+ "Polars": [
+  [
+   "polars",
+   null
+  ]
+ ],
+ "generator": [
+  [
+   "generator",
+   "rust"
+  ]
+ ],
+ "libafl": [
+  [
+   "libafl",
+   null
+  ]
+ ],
+ "cortex-m": [
+  [
+   "cortex-m",
+   null
+  ]
+ ],
+ "Borsh": [
+  [
+   "borsh",
+   null
+  ],
+  [
+   "binary object representation serializer for hashing",
+   null
+  ]
+ ],
+ "hyper-staticfile": [
+  [
+   "hyper-staticfile",
+   null
+  ]
+ ],
+ "grcov": [
+  [
+   "grcov",
+   null
+  ]
+ ],
+ "tokio-signal": [
+  [
+   "tokio-signal",
+   null
+  ]
+ ],
+ "get-size": [
+  [
+   "get-size",
+   null
+  ]
+ ],
+ "clipboard": [
+  [
+   "clipboard",
+   "rust"
+  ],
+  [
+   "clipboard",
+   "crate"
+  ]
+ ],
+ "bat": [
+  [
+   "bat",
+   "rust"
+  ],
+  [
+   "bat",
+   "cat"
+  ]
+ ],
+ "nickel": [
+  [
+   "nickel.rs",
+   null
+  ],
+  [
+   "nickel",
+   "rust"
+  ]
+ ],
+ "kube-client": [
+  [
+   "kube-client",
+   null
+  ]
+ ],
+ "encoding": [
+  [
+   "encoding",
+   "crate"
+  ],
+  [
+   "encoding",
+   "rust"
+  ]
+ ],
+ "rgb": [
+  [
+   "rgb",
+   "crate"
+  ]
+ ],
+ "Slint": [
+  [
+   "slint",
+   "rust"
+  ],
+  [
+   "slint",
+   "gui"
+  ],
+  [
+   "sixtyfps",
+   null
+  ]
+ ],
+ "libp2p-core": [
+  [
+   "libp2p-core",
+   null
+  ]
+ ],
+ "matrix-sdk": [
+  [
+   "matrix-sdk",
+   null
+  ],
+  [
+   "matrix rust sdk",
+   null
+  ]
+ ],
+ "decompress": [
+  [
+   "decompress",
+   "crate"
+  ]
+ ],
+ "piston": [
+  [
+   "piston",
+   "rust"
+  ],
+  [
+   "piston",
+   "game"
+  ]
+ ],
+ "loco": [
+  [
+   "loco",
+   "rust"
+  ]
+ ],
+ "gcc": [
+  [
+   "gcc-rs",
+   null
+  ],
+  [
+   "gcc",
+   "crate"
+  ]
+ ],
+ "ascii": [
+  [
+   "ascii",
+   "crate"
+  ]
+ ],
+ "arrayref": [
+  [
+   "arrayref",
+   null
+  ]
+ ],
+ "ncurses": [
+  [
+   "ncurses",
+   "rust"
+  ],
+  [
+   "ncurses-rs",
+   null
+  ]
+ ],
+ "backoff": [
+  [
+   "backoff",
+   "crate"
+  ],
+  [
+   "backoff",
+   "rust"
+  ]
+ ],
+ "conduit": [
+  [
+   "conduit",
+   "rust"
+  ]
+ ],
+ "deno": [
+  [
+   "deno",
+   "crate"
+  ],
+  [
+   "deno",
+   "rust"
+  ]
+ ],
+ "failure": [
+  [
+   "failure",
+   "crate"
+  ],
+  [
+   "failure",
+   "rust"
+  ]
+ ],
+ "alloy": [
+  [
+   "alloy-rs",
+   null
+  ],
+  [
+   "alloy",
+   "rust"
+  ]
+ ],
+ "telemetry": [
+  [
+   "telemetry",
+   "crate"
+  ]
+ ],
+ "Seed": [
+  [
+   "seed",
+   "wasm"
+  ],
+  [
+   "seed",
+   "rust"
+  ]
+ ],
+ "cmov": [
+  [
+   "cmov",
+   "rust"
+  ],
+  [
+   "cmov",
+   "constant-time"
+  ]
+ ],
+ "evm": [
+  [
+   "evm",
+   "rust"
+  ]
+ ],
+ "Tauri": [
+  [
+   "tauri",
+   null
+  ]
+ ],
+ "logtrace": [
+  [
+   "logtrace",
+   null
+  ]
+ ],
+ "ferris-says": [
+  [
+   "ferris-says",
+   null
+  ]
+ ],
+ "ash": [
+  [
+   "ash",
+   "vulkan"
+  ],
+  [
+   "ash",
+   "rust"
+  ]
+ ],
+ "difference": [
+  [
+   "difference",
+   "crate"
+  ]
+ ],
+ "reorder": [
+  [
+   "reorder",
+   "crate"
+  ]
+ ],
+ "ansi_term": [
+  [
+   "ansi_term",
+   null
+  ],
+  [
+   "ansi term",
+   "crate"
+  ]
+ ],
+ "libsqlite3-sys": [
+  [
+   "libsqlite3-sys",
+   null
+  ]
+ ],
+ "tokio-io": [
+  [
+   "tokio-io",
+   null
+  ]
+ ],
+ "amethyst": [
+  [
+   "amethyst",
+   "rust"
+  ],
+  [
+   "amethyst",
+   "engine"
+  ]
+ ],
+ "dotenv": [
+  [
+   "dotenv",
+   "rust"
+  ],
+  [
+   "dotenv",
+   "crate"
+  ]
+ ],
+ "egui": [
+  [
+   "egui",
+   null
+  ]
+ ],
+ "Leptos": [
+  [
+   "leptos",
+   null
+  ]
+ ],
+ "error-stack": [
+  [
+   "error-stack",
+   null
+  ]
+ ],
+ "linked_list_allocator": [],
+ "lz4-compress": [
+  [
+   "lz4-compress",
+   null
+  ]
+ ],
+ "lz4-sys": [
+  [
+   "lz4-sys",
+   null
+  ]
+ ],
+ "google-cloud-storage": [
+  [
+   "google-cloud-storage",
+   null
+  ]
+ ],
+ "solana-sdk": [
+  [
+   "solana-sdk",
+   null
+  ]
+ ],
+ "arrow2": [
+  [
+   "arrow2",
+   null
+  ]
+ ],
+ "daemonize": [
+  [
+   "daemonize",
+   "rust"
+  ],
+  [
+   "daemonize",
+   "crate"
+  ]
+ ],
+ "ic-cdk": [
+  [
+   "ic-cdk",
+   null
+  ]
+ ],
+ "libp2p": [
+  [
+   "libp2p",
+   null
+  ],
+  [
+   "rust-libp2p",
+   null
+  ]
+ ],
+ "tokio-udp": [
+  [
+   "tokio-udp",
+   null
+  ]
+ ],
+ "lettre": [
+  [
+   "lettre",
+   null
+  ]
+ ],
+ "jsonrpc": [
+  [
+   "jsonrpc",
+   "rust"
+  ]
+ ],
+ "stderr": [
+  [
+   "stderr",
+   "crate"
+  ]
+ ],
+ "Tide": [
+  [
+   "tide",
+   "rust"
+  ],
+  [
+   "tide",
+   "async"
+  ]
+ ],
+ "Tera": [
+  [
+   "tera",
+   "rust"
+  ],
+  [
+   "tera",
+   "template"
+  ]
+ ],
+ "ethers": [
+  [
+   "ethers-rs",
+   null
+  ],
+  [
+   "ethers",
+   "rust"
+  ]
+ ],
+ "imageproc": [
+  [
+   "imageproc",
+   null
+  ]
+ ],
+ "lmdb": [
+  [
+   "lmdb",
+   "rust"
+  ]
+ ],
+ "rust-crypto": [
+  [
+   "rust-crypto",
+   null
+  ],
+  [
+   "rust crypto",
+   "crate"
+  ]
+ ],
+ "windows": [
+  [
+   "windows-rs",
+   null
+  ],
+  [
+   "windows",
+   "crate"
+  ]
+ ],
+ "bare-metal": [
+  [
+   "bare-metal",
+   null
+  ]
+ ],
+ "dioxus": [
+  [
+   "dioxus",
+   null
+  ]
+ ],
+ "Thruster": [
+  [
+   "thruster",
+   "rust"
+  ]
+ ],
+ "futures-task": [
+  [
+   "futures-task",
+   null
+  ]
+ ],
+ "ic-stable-structures": [
+  [
+   "ic-stable-structures",
+   null
+  ]
+ ],
+ "lopdf": [
+  [
+   "lopdf",
+   null
+  ]
+ ],
+ "liquid": [
+  [
+   "liquid",
+   "rust"
+  ],
+  [
+   "liquid",
+   "crate"
+  ]
+ ],
+ "gettext-rs": [
+  [
+   "gettext-rs",
+   null
+  ]
+ ],
+ "domain": [
+  [
+   "domain",
+   "crate"
+  ]
+ ],
+ "basic-toml": [
+  [
+   "basic-toml",
+   null
+  ]
+ ],
+ "cookie": [
+  [
+   "cookie",
+   "crate"
+  ],
+  [
+   "cookie",
+   "rust"
+  ]
+ ],
+ "tokio-timer": [
+  [
+   "tokio-timer",
+   null
+  ]
+ ],
+ "cpython": [
+  [
+   "cpython",
+   "rust"
+  ]
+ ],
+ "aws-sdk-s3": [
+  [
+   "aws-sdk-s3",
+   null
+  ]
+ ],
+ "Yew": [
+  [
+   "yew",
+   "rust"
+  ],
+  [
+   "yew",
+   "wasm"
+  ]
+ ],
+ "idna": [
+  [
+   "idna",
+   "rust"
+  ],
+  [
+   "idna",
+   "crate"
+  ]
+ ],
+ "gtk": [
+  [
+   "gtk-rs",
+   null
+  ],
+  [
+   "gtk4-rs",
+   null
+  ],
+  [
+   "gtk",
+   "rust"
+  ]
+ ],
+ "diesel-async": [
+  [
+   "diesel-async",
+   null
+  ]
+ ],
+ "arrow": [
+  [
+   "arrow-rs",
+   null
+  ],
+  [
+   "arrow",
+   "crate"
+  ]
+ ],
+ "keccak": [
+  [
+   "keccak",
+   "rust"
+  ]
+ ],
+ "bitcoin": [
+  [
+   "rust-bitcoin",
+   null
+  ],
+  [
+   "bitcoin",
+   "crate"
+  ]
+ ],
+ "aws-config": [
+  [
+   "aws-config",
+   null
+  ]
+ ],
+ "logflux": [
+  [
+   "logflux",
+   null
+  ]
+ ],
+ "rust-embed": [
+  [
+   "rust-embed",
+   null
+  ],
+  [
+   "rust embed",
+   "crate"
+  ]
+ ],
+ "arrayfire": [
+  [
+   "arrayfire",
+   null
+  ]
+ ],
+ "pulldown-cmark": [
+  [
+   "pulldown-cmark",
+   null
+  ],
+  [
+   "pulldown_cmark",
+   null
+  ],
+  [
+   "pulldown cmark",
+   null
+  ]
+ ],
+ "probe-rs": [
+  [
+   "probe-rs",
+   null
+  ],
+  [
+   "probe_rs",
+   null
+  ]
+ ],
+ "unic-common": [
+  [
+   "unic-common",
+   null
+  ],
+  [
+   "unic_common",
+   null
+  ]
+ ],
+ "openssl-src": [
+  [
+   "openssl-src",
+   null
+  ],
+  [
+   "openssl_src",
+   null
+  ]
+ ],
+ "aes-soft": [
+  [
+   "aes-soft",
+   null
+  ]
+ ],
+ "Poem": [
+  [
+   "poem",
+   "rust"
+  ],
+  [
+   "poem",
+   "web"
+  ]
+ ],
+ "prost-types": [
+  [
+   "prost-types",
+   null
+  ],
+  [
+   "prost_types",
+   null
+  ]
+ ],
+ "matrix-sdk-base": [
+  [
+   "matrix-sdk-base",
+   null
+  ],
+  [
+   "matrix_sdk_base",
+   null
+  ]
+ ],
+ "Quinn": [
+  [
+   "quinn",
+   "quic"
+  ],
+  [
+   "quinn",
+   "rust"
+  ]
+ ],
+ "Druid": [
+  [
+   "druid",
+   "rust"
+  ],
+  [
+   "druid",
+   "gui"
+  ]
+ ],
+ "quick-error": [
+  [
+   "quick-error",
+   null
+  ]
+ ],
+ "axum-core": [
+  [
+   "axum-core",
+   null
+  ],
+  [
+   "axum_core",
+   null
+  ]
+ ],
+ "embedded-hal": [
+  [
+   "embedded-hal",
+   null
+  ],
+  [
+   "embedded_hal",
+   null
+  ],
+  [
+   "embedded hal",
+   null
+  ]
+ ],
+ "sodiumoxide": [
+  [
+   "sodiumoxide",
+   null
+  ]
+ ],
+ "eframe": [
+  [
+   "eframe",
+   null
+  ]
+ ],
+ "Viz": [
+  [
+   "viz",
+   "rust"
+  ],
+  [
+   "viz",
+   "web"
+  ]
+ ],
+ "gitignore": [
+  [
+   "gitignore",
+   "rust"
+  ],
+  [
+   "gitignore",
+   "crate"
+  ]
+ ],
+ "gloo": [
+  [
+   "gloo",
+   "wasm"
+  ],
+  [
+   "gloo",
+   "rust"
+  ]
+ ],
+ "lambda_runtime": [
+  [
+   "lambda_runtime",
+   null
+  ],
+  [
+   "lambda-runtime",
+   null
+  ]
+ ],
+ "memoffset": [
+  [
+   "memoffset",
+   null
+  ]
+ ],
+ "rusoto_core": [
+  [
+   "rusoto_core",
+   null
+  ],
+  [
+   "rusoto",
+   null
+  ]
+ ],
+ "stdweb": [
+  [
+   "stdweb",
+   null
+  ]
+ ],
+ "mmap": [
+  [
+   "mmap",
+   "rust"
+  ],
+  [
+   "mmap",
+   "crate"
+  ]
+ ],
+ "rtic": [
+  [
+   "rtic",
+   "embedded"
+  ],
+  [
+   "real-time interrupt-driven concurrency",
+   null
+  ],
+  [
+   "rtfm",
+   "rust"
+  ]
+ ],
+ "actix-ws": [
+  [
+   "actix-ws",
+   null
+  ],
+  [
+   "actix_ws",
+   null
+  ]
+ ],
+ "ink!": [
+  [
+   "ink",
+   "substrate"
+  ],
+  [
+   "ink",
+   "contract"
+  ]
+ ],
+ "specs": [
+  [
+   "specs",
+   "ecs"
+  ],
+  [
+   "specs",
+   "rust"
+  ]
+ ],
+ "async-nats": [
+  [
+   "async-nats",
+   null
+  ],
+  [
+   "async_nats",
+   null
+  ]
+ ],
+ "snow": [
+  [
+   "snow",
+   "noise"
+  ],
+  [
+   "snow",
+   "rust"
+  ]
+ ],
+ "salsa": [
+  [
+   "salsa",
+   "rust"
+  ],
+  [
+   "salsa",
+   "incremental"
+  ]
+ ],
+ "portaudio": [
+  [
+   "portaudio",
+   "rust"
+  ],
+  [
+   "rust-portaudio",
+   null
+  ]
+ ],
+ "bevy_render": [
+  [
+   "bevy render",
+   null
+  ]
+ ],
+ "rdkafka": [
+  [
+   "rdkafka",
+   null
+  ],
+  [
+   "rust-rdkafka",
+   null
+  ]
+ ],
+ "awc": [
+  [
+   "awc",
+   "actix"
+  ]
+ ],
+ "im": [
+  [
+   "im-rs",
+   null
+  ],
+  [
+   "im crate",
+   null
+  ],
+  [
+   "im::vector",
+   null
+  ],
+  [
+   "im::hashmap",
+   null
+  ]
+ ],
+ "PyO3": [
+  [
+   "pyo3",
+   null
+  ]
+ ],
+ "sudo-rs": [
+  [
+   "sudo-rs",
+   null
+  ],
+  [
+   "sudo rs",
+   null
+  ]
+ ],
+ "alloy-dyn-abi": [
+  [
+   "alloy-dyn-abi",
+   null
+  ],
+  [
+   "alloy_dyn_abi",
+   null
+  ]
+ ],
+ "Ohkami": [
+  [
+   "ohkami",
+   null
+  ]
+ ],
+ "ureq": [
+  [
+   "ureq",
+   null
+  ]
+ ],
+ "miniquad": [
+  [
+   "miniquad",
+   null
+  ]
+ ],
+ "Kobold": [
+  [
+   "kobold",
+   "rust"
+  ],
+  [
+   "kobold",
+   "wasm"
+  ]
+ ],
+ "kube": [
+  [
+   "kube-rs",
+   null
+  ],
+  [
+   "kube",
+   "kubernetes"
+  ]
+ ],
+ "resolve": [
+  [
+   "resolve",
+   "crate"
+  ],
+  [
+   "resolve",
+   "rust"
+  ]
+ ],
+ "array-queue": [
+  [
+   "array-queue",
+   null
+  ]
+ ],
+ "atk": [
+  [
+   "atk",
+   "gtk"
+  ],
+  [
+   "atk",
+   "rust"
+  ]
+ ],
+ "SeaORM": [
+  [
+   "sea-orm",
+   null
+  ],
+  [
+   "seaorm",
+   null
+  ],
+  [
+   "sea orm",
+   null
+  ]
+ ],
+ "serial": [
+  [
+   "serial",
+   "rust"
+  ],
+  [
+   "serial",
+   "crate"
+  ]
+ ],
+ "magic-crypt": [
+  [
+   "magic-crypt",
+   null
+  ]
+ ],
+ "salvo": [
+  [
+   "salvo",
+   "rust"
+  ],
+  [
+   "salvo",
+   "web"
+  ]
+ ],
+ "branca": [
+  [
+   "branca",
+   "token"
+  ],
+  [
+   "branca",
+   "rust"
+  ]
+ ],
+ "burn": [
+  [
+   "burn",
+   "rust"
+  ],
+  [
+   "burn",
+   "tensor"
+  ]
+ ],
+ "blurhash": [
+  [
+   "blurhash",
+   null
+  ]
+ ],
+ "array-macro": [
+  [
+   "array-macro",
+   null
+  ]
+ ],
+ "Iron": [
+  [
+   "iron",
+   "rust"
+  ],
+  [
+   "iron",
+   "web"
+  ]
+ ],
+ "anstream": [
+  [
+   "anstream",
+   null
+  ]
+ ],
+ "unic-ucd": [
+  [
+   "unic-ucd",
+   null
+  ],
+  [
+   "unic_ucd",
+   null
+  ]
+ ],
+ "aliyun-oss-client": [
+  [
+   "aliyun-oss-client",
+   null
+  ],
+  [
+   "aliyun_oss_client",
+   null
+  ]
+ ],
+ "Sycamore": [
+  [
+   "sycamore",
+   "rust"
+  ],
+  [
+   "sycamore",
+   "wasm"
+  ]
+ ],
+ "arrow-data": [
+  [
+   "arrow-data",
+   null
+  ]
+ ],
+ "tempdir": [
+  [
+   "tempdir",
+   "rust"
+  ],
+  [
+   "tempdir",
+   "crate"
+  ]
+ ],
+ "magnetic": [
+  [
+   "magnetic",
+   "rust"
+  ],
+  [
+   "magnetic",
+   "crate"
+  ]
+ ],
+ "nats": [
+  [
+   "nats",
+   "rust"
+  ],
+  [
+   "nats",
+   "crate"
+  ]
+ ],
+ "adler": [
+  [
+   "adler",
+   "checksum"
+  ],
+  [
+   "adler",
+   "rust"
+  ]
+ ],
+ "metrics-util": [
+  [
+   "metrics-util",
+   null
+  ],
+  [
+   "metrics_util",
+   null
+  ]
+ ],
+ "cortex-m-rt": [
+  [
+   "cortex-m-rt",
+   null
+  ],
+  [
+   "cortex_m_rt",
+   null
+  ]
+ ],
+ "markup": [
+  [
+   "markup",
+   "rust"
+  ],
+  [
+   "markup",
+   "crate"
+  ]
+ ],
+ "datafusion": [
+  [
+   "datafusion",
+   null
+  ]
+ ],
+ "ntex": [
+  [
+   "ntex",
+   null
+  ]
+ ],
+ "defmt": [
+  [
+   "defmt",
+   null
+  ]
+ ],
+ "oneshot": [
+  [
+   "oneshot",
+   "rust"
+  ],
+  [
+   "oneshot",
+   "crate"
+  ]
+ ],
+ "alloc-cortex-m": [
+  [
+   "alloc-cortex-m",
+   null
+  ],
+  [
+   "alloc_cortex_m",
+   null
+  ]
+ ],
+ "bcrypt": [
+  [
+   "bcrypt",
+   "rust"
+  ],
+  [
+   "bcrypt",
+   "crate"
+  ]
+ ],
+ "safetensors": [
+  [
+   "safetensors",
+   null
+  ]
+ ],
+ "accessor": [
+  [
+   "accessor",
+   "rust"
+  ],
+  [
+   "accessor",
+   "crate"
+  ]
+ ],
+ "near-sdk": [
+  [
+   "near-sdk",
+   null
+  ],
+  [
+   "near_sdk",
+   null
+  ],
+  [
+   "near-sdk-rs",
+   null
+  ]
+ ],
+ "stm32f4xx-hal": [
+  [
+   "stm32f4xx-hal",
+   null
+  ],
+  [
+   "stm32f4xx_hal",
+   null
+  ]
+ ],
+ "bevy_ecs": [
+  [
+   "bevy_ecs",
+   null
+  ],
+  [
+   "bevy ecs",
+   null
+  ]
+ ],
+ "rapier3d": [
+  [
+   "rapier3d",
+   null
+  ],
+  [
+   "rapier",
+   "physics"
+  ]
+ ],
+ "esp-hal": [
+  [
+   "esp-hal",
+   null
+  ],
+  [
+   "esp_hal",
+   null
+  ]
+ ],
+ "candle-core": [
+  [
+   "candle-core",
+   null
+  ]
+ ],
+ "mustache": [
+  [
+   "mustache",
+   "rust"
+  ],
+  [
+   "mustache",
+   "crate"
+  ]
+ ],
+ "serenity": [
+  [
+   "serenity",
+   "discord"
+  ],
+  [
+   "serenity",
+   "rust"
+  ]
+ ],
+ "cosmwasm-std": [
+  [
+   "cosmwasm-std",
+   null
+  ],
+  [
+   "cosmwasm_std",
+   null
+  ]
+ ],
+ "obstack": [
+  [
+   "obstack",
+   "rust"
+  ]
+ ],
+ "pnet": [
+  [
+   "pnet",
+   null
+  ],
+  [
+   "libpnet",
+   null
+  ]
+ ],
+ "bigint": [
+  [
+   "bigint",
+   "rust"
+  ],
+  [
+   "bigint",
+   "crate"
+  ]
+ ],
+ "abi_stable": [
+  [
+   "abi_stable",
+   null
+  ],
+  [
+   "abi-stable",
+   null
+  ]
+ ],
+ "trailer": [
+  [
+   "trailer",
+   "rust"
+  ],
+  [
+   "trailer",
+   "crate"
+  ]
+ ],
+ "smartcore": [
+  [
+   "smartcore",
+   null
+  ]
+ ],
+ "boxlite": [
+  [
+   "boxlite",
+   null
+  ]
+ ],
+ "Legion": [
+  [
+   "legion",
+   "ecs"
+  ],
+  [
+   "legion",
+   "rust"
+  ]
+ ],
+ "aesni": [
+  [
+   "aesni",
+   "crate"
+  ],
+  [
+   "aesni",
+   "rust"
+  ]
+ ],
+ "fxhash": [
+  [
+   "fxhash",
+   null
+  ]
+ ],
+ "alloy-json-abi": [
+  [
+   "alloy-json-abi",
+   null
+  ],
+  [
+   "alloy_json_abi",
+   null
+  ]
+ ],
+ "embassy-executor": [
+  [
+   "embassy-executor",
+   null
+  ]
+ ],
+ "truetype": [
+  [
+   "truetype",
+   "rust"
+  ],
+  [
+   "truetype",
+   "crate"
+  ]
+ ],
+ "anchor-lang": [
+  [
+   "anchor-lang",
+   null
+  ],
+  [
+   "anchor_lang",
+   null
+  ]
+ ],
+ "atom": [
+  [
+   "atom",
+   "rust"
+  ],
+  [
+   "atom",
+   "atomic"
+  ]
+ ],
+ "sp-core": [
+  [
+   "sp-core",
+   null
+  ],
+  [
+   "sp_core",
+   null
+  ]
+ ],
+ "tokenizers": [
+  [
+   "tokenizers",
+   "huggingface"
+  ],
+  [
+   "tokenizers",
+   "rust"
+  ]
+ ],
+ "nostr": [
+  [
+   "rust-nostr",
+   null
+  ],
+  [
+   "nostr",
+   "rust"
+  ],
+  [
+   "nostr",
+   "crate"
+  ]
+ ],
+ "aws-sigv4": [
+  [
+   "aws-sigv4",
+   null
+  ],
+  [
+   "aws_sigv4",
+   null
+  ]
+ ],
+ "bam": [
+  [
+   "bam",
+   "rust"
+  ],
+  [
+   "bam",
+   "crate"
+  ]
+ ],
+ "Gotham": [
+  [
+   "gotham",
+   "rust"
+  ],
+  [
+   "gotham",
+   "web"
+  ]
+ ],
+ "aws-sdk-lambda": [
+  [
+   "aws-sdk-lambda",
+   null
+  ],
+  [
+   "aws_sdk_lambda",
+   null
+  ]
+ ],
+ "macroquad": [
+  [
+   "macroquad",
+   null
+  ]
+ ],
+ "ouroboros": [
+  [
+   "ouroboros",
+   "rust"
+  ],
+  [
+   "ouroboros",
+   "crate"
+  ]
+ ],
+ "typemap": [
+  [
+   "typemap",
+   "rust"
+  ],
+  [
+   "typemap",
+   "crate"
+  ]
+ ],
+ "mach": [
+  [
+   "mach",
+   "rust"
+  ],
+  [
+   "mach",
+   "crate"
+  ]
+ ],
+ "Fyrox": [
+  [
+   "fyrox",
+   null
+  ]
+ ],
+ "rmp-serde": [
+  [
+   "rmp-serde",
+   null
+  ],
+  [
+   "rmp_serde",
+   null
+  ]
+ ],
+ "windows-service": [
+  [
+   "windows-service",
+   null
+  ],
+  [
+   "windows_service",
+   null
+  ]
+ ],
+ "aws-sdk-dynamodb": [
+  [
+   "aws-sdk-dynamodb",
+   null
+  ],
+  [
+   "aws_sdk_dynamodb",
+   null
+  ]
+ ],
+ "Vizia": [
+  [
+   "vizia",
+   null
+  ]
+ ],
+ "routing": [
+  [
+   "routing",
+   "crate"
+  ],
+  [
+   "routing",
+   "rust"
+  ]
+ ],
+ "aes-ctr": [
+  [
+   "aes-ctr",
+   null
+  ],
+  [
+   "aes_ctr",
+   null
+  ]
+ ],
+ "websocket": [
+  [
+   "websocket",
+   "rust"
+  ],
+  [
+   "websocket",
+   "crate"
+  ]
+ ],
+ "MoonZoon": [
+  [
+   "moonzoon",
+   null
+  ]
+ ],
+ "net2": [
+  [
+   "net2",
+   null
+  ]
+ ],
+ "ml-dsa": [
+  [
+   "ml-dsa",
+   "rust"
+  ],
+  [
+   "ml-dsa",
+   "rustcrypto"
+  ]
+ ],
+ "crypto2": [
+  [
+   "crypto2",
+   "rust"
+  ]
+ ],
+ "multihash": [
+  [
+   "multihash",
+   null
+  ]
+ ],
+ "pancurses": [
+  [
+   "pancurses",
+   null
+  ]
+ ],
+ "lockfree": [
+  [
+   "lockfree",
+   "rust"
+  ]
+ ],
+ "odbc": [
+  [
+   "odbc",
+   "rust"
+  ],
+  [
+   "odbc-api",
+   null
+  ]
+ ],
+ "glsl-layout": [
+  [
+   "glsl-layout",
+   null
+  ]
+ ],
+ "libflate": [
+  [
+   "libflate",
+   null
+  ]
+ ],
+ "os_str_bytes": [
+  [
+   "os_str_bytes",
+   null
+  ]
+ ],
+ "fltk": [
+  [
+   "fltk",
+   null
+  ],
+  [
+   "fltk-rs",
+   null
+  ],
+  [
+   "fast light toolkit",
+   "rust"
+  ]
+ ],
+ "internment": [
+  [
+   "internment",
+   "rust"
+  ]
+ ],
+ "gdk": [
+  [
+   "gdk",
+   "rust"
+  ],
+  [
+   "gdk",
+   "gtk-rs"
+  ]
+ ],
+ "custom_derive": [],
+ "percy": [
+  [
+   "percy",
+   "rust"
+  ],
+  [
+   "percy",
+   "wasm"
+  ]
+ ],
+ "instant": [
+  [
+   "instant",
+   "wasm"
+  ],
+  [
+   "instant",
+   "rust"
+  ]
+ ],
+ "csv-sniffer": [
+  [
+   "csv-sniffer",
+   null
+  ],
+  [
+   "csv_sniffer",
+   null
+  ]
+ ],
+ "model": [
+  [
+   "model",
+   "crate"
+  ]
+ ],
+ "cosmwasm": [
+  [
+   "cosmwasm",
+   null
+  ]
+ ],
+ "endian_trait": [
+  [
+   "endian_trait",
+   null
+  ]
+ ],
+ "matrix-sdk-sqlite": [
+  [
+   "matrix-sdk-sqlite",
+   null
+  ]
+ ],
+ "owning_ref": [
+  [
+   "owning_ref",
+   null
+  ]
+ ],
+ "crust": [
+  [
+   "crust",
+   "rust"
+  ],
+  [
+   "crust",
+   "maidsafe"
+  ]
+ ],
+ "gitoxide-core": [
+  [
+   "gitoxide-core",
+   null
+  ]
+ ],
+ "nphysics2d": [
+  [
+   "nphysics2d",
+   null
+  ]
+ ],
+ "matrix-sdk-crypto": [
+  [
+   "matrix-sdk-crypto",
+   null
+  ]
+ ],
+ "Dynoxide": [
+  [
+   "dynoxide",
+   null
+  ],
+  [
+   "dynoxide-rs",
+   null
+  ]
+ ],
+ "generational-arena": [
+  [
+   "generational-arena",
+   null
+  ]
+ ],
+ "fuser": [
+  [
+   "fuser",
+   "fuse"
+  ],
+  [
+   "fuser",
+   "rust"
+  ]
+ ],
+ "compress-tools": [
+  [
+   "compress-tools",
+   null
+  ]
+ ],
+ "mail-internals": [
+  [
+   "mail-internals",
+   null
+  ]
+ ],
+ "faster-hex": [
+  [
+   "faster-hex",
+   null
+  ]
+ ],
+ "mogwai": [
+  [
+   "mogwai",
+   "rust"
+  ],
+  [
+   "mogwai",
+   "wasm"
+  ]
+ ],
+ "hwloc": [
+  [
+   "hwloc",
+   "rust"
+  ],
+  [
+   "hardware locality",
+   "rust"
+  ]
+ ],
+ "ncollide2d": [
+  [
+   "ncollide2d",
+   null
+  ]
+ ],
+ "minitrace": [
+  [
+   "minitrace",
+   null
+  ]
+ ],
+ "marc": [
+  [
+   "marc",
+   "rust"
+  ],
+  [
+   "marc",
+   "records"
+  ]
+ ],
+ "inventory": [
+  [
+   "inventory",
+   "rust"
+  ],
+  [
+   "inventory",
+   "ctor"
+  ]
+ ],
+ "grep-cli": [
+  [
+   "grep-cli",
+   null
+  ]
+ ],
+ "id-map": [
+  [
+   "id-map",
+   "rust"
+  ]
+ ],
+ "etherparse": [
+  [
+   "etherparse",
+   null
+  ]
+ ],
+ "columnar": [
+  [
+   "columnar",
+   "rust"
+  ]
+ ],
+ "gfx-auxil": [
+  [
+   "gfx-auxil",
+   null
+  ]
+ ],
+ "google-apis-common": [
+  [
+   "google-apis-common",
+   null
+  ]
+ ],
+ "git-hash": [
+  [
+   "git-hash",
+   "gix"
+  ],
+  [
+   "git-hash",
+   "gitoxide"
+  ]
+ ],
+ "parity-wasm": [
+  [
+   "parity-wasm",
+   null
+  ]
+ ],
+ "parquet": [
+  [
+   "parquet",
+   "rust"
+  ],
+  [
+   "parquet",
+   "arrow"
+  ]
+ ],
+ "parse_duration": [],
+ "libsecp256k1": [
+  [
+   "libsecp256k1",
+   null
+  ]
+ ],
+ "libpulse-binding": [
+  [
+   "libpulse-binding",
+   null
+  ]
+ ],
+ "lazy-init": [
+  [
+   "lazy-init",
+   null
+  ]
+ ],
+ "iana-time-zone": [
+  [
+   "iana-time-zone",
+   null
+  ]
+ ],
+ "ncollide3d": [
+  [
+   "ncollide3d",
+   null
+  ]
+ ],
+ "crypto-hash": [
+  [
+   "crypto-hash",
+   null
+  ]
+ ],
+ "multipart": [
+  [
+   "multipart",
+   "rust"
+  ]
+ ],
+ "ouch": [
+  [
+   "ouch",
+   "compression"
+  ],
+  [
+   "ouch",
+   "rust"
+  ]
+ ],
+ "dbn": [
+  [
+   "dbn",
+   "databento"
+  ]
+ ],
+ "nano-id": [
+  [
+   "nano-id",
+   "rust"
+  ],
+  [
+   "nanoid",
+   "rust"
+  ]
+ ],
+ "circular-buffer": [
+  [
+   "circular-buffer",
+   "rust"
+  ]
+ ],
+ "cassandra-cpp": [
+  [
+   "cassandra-cpp",
+   null
+  ]
+ ],
+ "byte_struct": [
+  [
+   "byte_struct",
+   null
+  ],
+  [
+   "byte-struct",
+   "rust"
+  ]
+ ],
+ "cdr": [
+  [
+   "cdr",
+   "serde"
+  ],
+  [
+   "cdr",
+   "rust"
+  ]
+ ],
+ "fast-float": [
+  [
+   "fast-float",
+   "rust"
+  ]
+ ],
+ "gix-ref": [
+  [
+   "gix-ref",
+   null
+  ]
+ ],
+ "datadog-opentelemetry": [
+  [
+   "datadog-opentelemetry",
+   null
+  ]
+ ],
+ "nphysics3d": [
+  [
+   "nphysics3d",
+   null
+  ]
+ ],
+ "mozjpeg": [
+  [
+   "mozjpeg",
+   null
+  ]
+ ],
+ "cyfs-base": [
+  [
+   "cyfs-base",
+   null
+  ],
+  [
+   "cyfs",
+   "rust"
+  ]
+ ],
+ "office": [
+  [
+   "office",
+   "rust"
+  ]
+ ],
+ "cpuid-bool": [
+  [
+   "cpuid-bool",
+   null
+  ]
+ ],
+ "http-types": [
+  [
+   "http-types",
+   null
+  ]
+ ],
+ "number_prefix": [],
+ "chunky": [
+  [
+   "chunky",
+   "rust"
+  ]
+ ],
+ "matrix-sdk-ui": [
+  [
+   "matrix-sdk-ui",
+   null
+  ]
+ ],
+ "pathfold": [
+  [
+   "pathfold",
+   null
+  ]
+ ],
+ "hpack": [
+  [
+   "hpack",
+   "rust"
+  ],
+  [
+   "hpack",
+   "http2"
+  ]
+ ],
+ "opentelemetry-jaeger": [
+  [
+   "opentelemetry-jaeger",
+   null
+  ]
+ ],
+ "hickory-proto": [
+  [
+   "hickory-proto",
+   null
+  ],
+  [
+   "trust-dns-proto",
+   null
+  ]
+ ],
+ "buffered-reader": [
+  [
+   "buffered-reader",
+   null
+  ]
+ ],
+ "core2": [
+  [
+   "core2",
+   "rust"
+  ]
+ ],
+ "personnummer": [
+  [
+   "personnummer",
+   null
+  ]
+ ],
+ "elf_rs": [
+  [
+   "elf_rs",
+   null
+  ]
+ ],
+ "iced-x86": [
+  [
+   "iced-x86",
+   null
+  ],
+  [
+   "iced_x86",
+   null
+  ]
+ ],
+ "fake_clock": [],
+ "martin-mbtiles": [
+  [
+   "martin-mbtiles",
+   null
+  ],
+  [
+   "mbtiles",
+   "martin"
+  ]
+ ],
+ "get-size-derive": [
+  [
+   "get-size-derive",
+   null
+  ]
+ ],
+ "oqs": [
+  [
+   "oqs",
+   "rust"
+  ],
+  [
+   "open quantum safe",
+   "rust"
+  ]
+ ],
+ "librsvg": [
+  [
+   "librsvg",
+   null
+  ]
+ ],
+ "partial_sort": [],
+ "coreos-installer": [
+  [
+   "coreos-installer",
+   null
+  ]
+ ],
+ "dlopen_derive": [
+  [
+   "dlopen_derive",
+   null
+  ]
+ ],
+ "juniper_warp": [],
+ "cryptoki": [
+  [
+   "cryptoki",
+   null
+  ],
+  [
+   "cryptoki",
+   "pkcs11"
+  ]
+ ],
+ "bzip2": [
+  [
+   "bzip2",
+   "rust"
+  ]
+ ],
+ "candid": [
+  [
+   "candid",
+   "canister"
+  ],
+  [
+   "candid",
+   "rust"
+  ]
+ ],
+ "mp3-metadata": [
+  [
+   "mp3-metadata",
+   null
+  ]
+ ],
+ "cocoon": [
+  [
+   "cocoon",
+   "rust"
+  ],
+  [
+   "cocoon",
+   "encryption"
+  ]
+ ],
+ "chan": [
+  [
+   "chan",
+   "rust"
+  ],
+  [
+   "chan",
+   "crossbeam"
+  ]
+ ],
+ "orion": [
+  [
+   "orion",
+   "rust"
+  ],
+  [
+   "orion",
+   "crypto"
+  ]
+ ],
+ "pgp": [
+  [
+   "pgp",
+   "rust"
+  ],
+  [
+   "rpgp",
+   null
+  ]
+ ],
+ "pingora-core": [
+  [
+   "pingora-core",
+   null
+  ]
+ ],
+ "crate-seal": [
+  [
+   "crate-seal",
+   null
+  ]
+ ],
+ "natrix": [
+  [
+   "natrix",
+   "rust"
+  ]
+ ],
+ "neon": [
+  [
+   "neon",
+   "rust"
+  ],
+  [
+   "neon",
+   "node"
+  ]
+ ],
+ "cassandra": [
+  [
+   "cassandra",
+   "rust"
+  ]
+ ],
+ "im-rc": [
+  [
+   "im-rc",
+   null
+  ]
+ ],
+ "pin-utils": [
+  [
+   "pin-utils",
+   null
+  ]
+ ],
+ "gtk-layer-shell": [
+  [
+   "gtk-layer-shell",
+   null
+  ]
+ ],
+ "hashconsing": [
+  [
+   "hashconsing",
+   null
+  ]
+ ],
+ "dotenv_codegen": [
+  [
+   "dotenv_codegen",
+   null
+  ]
+ ],
+ "ctutils": [
+  [
+   "ctutils",
+   null
+  ]
+ ],
+ "linea": [
+  [
+   "linea",
+   "rust"
+  ]
+ ],
+ "phonenumber": [
+  [
+   "phonenumber",
+   "rust"
+  ]
+ ],
+ "dominator": [
+  [
+   "dominator",
+   "wasm"
+  ],
+  [
+   "dominator",
+   "rust"
+  ]
+ ],
+ "negentropy": [
+  [
+   "negentropy",
+   "nostr"
+  ],
+  [
+   "negentropy",
+   "rust"
+  ]
+ ],
+ "enum-map": [
+  [
+   "enum-map",
+   null
+  ],
+  [
+   "enum_map",
+   "rust"
+  ]
+ ],
+ "ftp": [
+  [
+   "ftp",
+   "rust"
+  ],
+  [
+   "rust-ftp",
+   null
+  ]
+ ],
+ "ntru": [
+  [
+   "ntru",
+   "rust"
+  ]
+ ],
+ "crayon": [
+  [
+   "crayon",
+   "rust"
+  ]
+ ],
+ "pest_grammars": [
+  [
+   "pest_grammars",
+   null
+  ]
+ ],
+ "evm-core": [
+  [
+   "evm-core",
+   null
+  ]
+ ],
+ "totp-rs": [
+  [
+   "totp-rs",
+   null
+  ],
+  [
+   "totp_rs",
+   null
+  ]
+ ],
+ "a6": [
+  [
+   "a6 crate",
+   null
+  ]
+ ],
+ "unic-segment": [
+  [
+   "unic-segment",
+   null
+  ],
+  [
+   "unic_segment",
+   null
+  ]
+ ],
+ "c1": [
+  [
+   "c1 crate",
+   null
+  ]
+ ],
+ "a_": [],
+ "bx": [
+  [
+   "bx crate",
+   null
+  ],
+  [
+   "crate bx",
+   null
+  ]
+ ],
+ "security-framework": [
+  [
+   "security-framework",
+   null
+  ]
+ ],
+ "ac": [
+  [
+   "ac crate",
+   null
+  ],
+  [
+   "crate ac",
+   null
+  ]
+ ],
+ "postscript": [
+  [
+   "postscript",
+   "rust"
+  ],
+  [
+   "postscript",
+   "crate"
+  ]
+ ],
+ "serde-json-wasm": [
+  [
+   "serde-json-wasm",
+   null
+  ],
+  [
+   "serde_json_wasm",
+   null
+  ]
+ ],
+ "ad": [
+  [
+   "ad crate",
+   null
+  ],
+  [
+   "crate ad",
+   null
+  ]
+ ],
+ "rust_sodium": [
+  [
+   "rust-sodium",
+   null
+  ]
+ ],
+ "rage": [
+  [
+   "rage",
+   "age"
+  ],
+  [
+   "rage",
+   "encryption"
+  ]
+ ],
+ "sass-rs": [
+  [
+   "sass-rs",
+   null
+  ]
+ ],
+ "servo-fontconfig": [
+  [
+   "servo-fontconfig",
+   null
+  ]
+ ],
+ "unic-normal": [
+  [
+   "unic-normal",
+   null
+  ],
+  [
+   "unic_normal",
+   null
+  ]
+ ],
+ "c2": [
+  [
+   "c2 crate",
+   null
+  ]
+ ],
+ "bz": [
+  [
+   "bz crate",
+   null
+  ],
+  [
+   "crate bz",
+   null
+  ]
+ ],
+ "ref-swap": [
+  [
+   "ref-swap",
+   null
+  ]
+ ],
+ "time-sync": [
+  [
+   "time-sync",
+   null
+  ]
+ ],
+ "a0": [
+  [
+   "a0 crate",
+   null
+  ]
+ ],
+ "ae": [
+  [
+   "ae crate",
+   null
+  ],
+  [
+   "crate ae",
+   null
+  ]
+ ],
+ "sailfish": [
+  [
+   "sailfish",
+   "template"
+  ],
+  [
+   "sailfish",
+   "rust"
+  ]
+ ],
+ "unic-emoji": [
+  [
+   "unic-emoji",
+   null
+  ],
+  [
+   "unic_emoji",
+   null
+  ]
+ ],
+ "plutonium": [
+  [
+   "plutonium",
+   "rust"
+  ]
+ ],
+ "surf": [
+  [
+   "surf",
+   "rust"
+  ],
+  [
+   "surf",
+   "http"
+  ]
+ ],
+ "bv": [
+  [
+   "bv crate",
+   null
+  ],
+  [
+   "crate bv",
+   null
+  ]
+ ],
+ "rustdecimal": [
+  [
+   "rust-decimal",
+   null
+  ],
+  [
+   "rustdecimal",
+   null
+  ]
+ ],
+ "unic-bidi": [
+  [
+   "unic-bidi",
+   null
+  ],
+  [
+   "unic_bidi",
+   null
+  ]
+ ],
+ "postgres-protocol": [
+  [
+   "postgres-protocol",
+   null
+  ],
+  [
+   "postgres_protocol",
+   null
+  ]
+ ],
+ "ab": [
+  [
+   "ab crate",
+   null
+  ],
+  [
+   "crate ab",
+   null
+  ]
+ ],
+ "tracing-check": [
+  [
+   "tracing-check",
+   null
+  ]
+ ],
+ "a9": [
+  [
+   "a9 crate",
+   null
+  ]
+ ],
+ "bw": [
+  [
+   "bw crate",
+   null
+  ],
+  [
+   "crate bw",
+   null
+  ]
+ ],
+ "rusoto_credential": [
+  [
+   "rusoto_credential",
+   null
+  ],
+  [
+   "rusoto-credential",
+   null
+  ]
+ ],
+ "tract-nnef": [
+  [
+   "tract-nnef",
+   null
+  ],
+  [
+   "tract",
+   "nnef"
+  ]
+ ],
+ "s2n-quic": [
+  [
+   "s2n-quic",
+   null
+  ],
+  [
+   "s2n",
+   "quic"
+  ]
+ ],
+ "rustls-ffi": [
+  [
+   "rustls-ffi",
+   null
+  ],
+  [
+   "rustls",
+   "ffi"
+  ]
+ ],
+ "tokio-codec": [
+  [
+   "tokio-codec",
+   null
+  ],
+  [
+   "tokio_codec",
+   null
+  ]
+ ],
+ "rio": [],
+ "tokio-process": [
+  [
+   "tokio-process",
+   null
+  ],
+  [
+   "tokio_process",
+   null
+  ]
+ ],
+ "rulinalg": [
+  [
+   "rulinalg",
+   null
+  ]
+ ],
+ "a7": [
+  [
+   "a7 crate",
+   null
+  ]
+ ],
+ "pingora-proxy": [
+  [
+   "pingora-proxy",
+   null
+  ],
+  [
+   "pingora",
+   "cloudflare"
+  ]
+ ],
+ "trust-dns-server": [
+  [
+   "trust-dns-server",
+   null
+  ],
+  [
+   "trust_dns_server",
+   null
+  ]
+ ],
+ "ar": [
+  [
+   "ar crate",
+   null
+  ],
+  [
+   "crate ar",
+   null
+  ]
+ ],
+ "trillium": [
+  [
+   "trillium",
+   "rust"
+  ],
+  [
+   "trillium",
+   "async"
+  ]
+ ],
+ "rusb": [
+  [
+   "rusb",
+   null
+  ]
+ ],
+ "simple_asn1": [
+  [
+   "simple_asn1",
+   null
+  ],
+  [
+   "simple-asn1",
+   null
+  ]
+ ],
+ "tokio-sync": [
+  [
+   "tokio-sync",
+   null
+  ],
+  [
+   "tokio_sync",
+   null
+  ]
+ ],
+ "aa": [
+  [
+   "aa crate",
+   null
+  ],
+  [
+   "crate aa",
+   null
+  ]
+ ],
+ "unic-char-property": [
+  [
+   "unic-char-property",
+   null
+  ],
+  [
+   "unic_char_property",
+   null
+  ]
+ ],
+ "pqcrypto": [
+  [
+   "pqcrypto",
+   null
+  ]
+ ],
+ "concat": [
+  [
+   "concat",
+   "rust"
+  ],
+  [
+   "concat",
+   "crate"
+  ]
+ ],
+ "typed-html": [
+  [
+   "typed-html",
+   null
+  ],
+  [
+   "typed_html",
+   null
+  ]
+ ],
+ "shamir": [
+  [
+   "shamir",
+   "rust"
+  ],
+  [
+   "shamir",
+   "crate"
+  ]
+ ],
+ "wtx": [
+  [
+   "wtx",
+   "rust"
+  ],
+  [
+   "wtx",
+   "crate"
+  ]
+ ],
+ "tokio-reactor": [
+  [
+   "tokio-reactor",
+   null
+  ],
+  [
+   "tokio_reactor",
+   null
+  ]
+ ],
+ "rmcp": [
+  [
+   "rmcp",
+   null
+  ]
+ ],
+ "tokio-tls": [
+  [
+   "tokio-tls",
+   null
+  ],
+  [
+   "tokio_tls",
+   null
+  ]
+ ],
+ "tree-sitter-pkl": [
+  [
+   "tree-sitter-pkl",
+   null
+  ]
+ ],
+ "prettytable-rs": [
+  [
+   "prettytable-rs",
+   null
+  ],
+  [
+   "prettytable",
+   "rust"
+  ]
+ ],
+ "tokio-threadpool": [
+  [
+   "tokio-threadpool",
+   null
+  ],
+  [
+   "tokio_threadpool",
+   null
+  ]
+ ],
+ "tokio-executor": [
+  [
+   "tokio-executor",
+   null
+  ],
+  [
+   "tokio_executor",
+   null
+  ]
+ ],
+ "steamworks": [
+  [
+   "steamworks",
+   "rust"
+  ],
+  [
+   "steamworks",
+   "crate"
+  ]
+ ],
+ "ws-rs": [
+  [
+   "ws-rs",
+   null
+  ],
+  [
+   "ws_rs",
+   null
+  ]
+ ],
+ "pprof": [
+  [
+   "pprof-rs",
+   null
+  ],
+  [
+   "pprof",
+   "rust"
+  ]
+ ],
+ "a8": [
+  [
+   "a8 crate",
+   null
+  ]
+ ],
+ "serde_bencode": [
+  [
+   "serde_bencode",
+   null
+  ],
+  [
+   "serde-bencode",
+   null
+  ]
+ ],
+ "skiplist": [
+  [
+   "skiplist",
+   "rust"
+  ],
+  [
+   "skiplist",
+   "crate"
+  ]
+ ],
+ "unic-idna": [
+  [
+   "unic-idna",
+   null
+  ],
+  [
+   "unic_idna",
+   null
+  ]
+ ],
+ "zino": [
+  [
+   "zino",
+   "rust"
+  ],
+  [
+   "zino",
+   "crate"
+  ]
+ ],
+ "rojo": [
+  [
+   "rojo",
+   "roblox"
+  ]
+ ],
+ "c0": [
+  [
+   "c0 crate",
+   null
+  ]
+ ],
+ "pty": [
+  [
+   "pty",
+   "rust"
+  ],
+  [
+   "pty",
+   "crate"
+  ]
+ ],
+ "tls-listener": [
+  [
+   "tls-listener",
+   null
+  ],
+  [
+   "tls_listener",
+   null
+  ]
+ ],
+ "rustybuzz": [
+  [
+   "rustybuzz",
+   null
+  ]
+ ],
+ "Tiberius": [
+  [
+   "tiberius",
+   "sql"
+  ]
+ ],
+ "transpose": [
+  [
+   "transpose",
+   "rust"
+  ],
+  [
+   "transpose",
+   "crate"
+  ]
+ ],
+ "sauron": [
+  [
+   "sauron",
+   "rust"
+  ],
+  [
+   "sauron",
+   "html"
+  ]
+ ],
+ "tower-web": [
+  [
+   "tower-web",
+   null
+  ]
+ ],
+ "temporary": [
+  [
+   "temporary",
+   "rust"
+  ],
+  [
+   "temporary",
+   "crate"
+  ]
+ ],
+ "willow": [
+  [
+   "willow",
+   "rust"
+  ],
+  [
+   "willow",
+   "crate"
+  ]
+ ],
+ "rusttype": [
+  [
+   "rusttype",
+   null
+  ]
+ ],
+ "serde_yml": [
+  [
+   "serde_yml",
+   null
+  ],
+  [
+   "serde-yml",
+   null
+  ]
+ ],
+ "trust-dns-proto": [
+  [
+   "trust-dns-proto",
+   null
+  ],
+  [
+   "trust_dns_proto",
+   null
+  ]
+ ],
+ "portaudio-rs": [
+  [
+   "portaudio-rs",
+   null
+  ],
+  [
+   "portaudio",
+   "rust"
+  ]
+ ],
+ "c3": [
+  [
+   "c3 crate",
+   null
+  ]
+ ],
+ "rkyv": [
+  [
+   "rkyv",
+   null
+  ]
+ ],
+ "stackvector": [
+  [
+   "stackvector",
+   null
+  ]
+ ],
+ "SurrealDB": [
+  [
+   "surrealdb",
+   null
+  ]
+ ],
+ "unic-char-range": [
+  [
+   "unic-char-range",
+   null
+  ],
+  [
+   "unic_char_range",
+   null
+  ]
+ ],
+ "secure-gate": [
+  [
+   "secure-gate",
+   null
+  ]
+ ],
+ "stb_image": [
+  [
+   "stb_image",
+   "rust"
+  ],
+  [
+   "stb_image",
+   null
+  ]
+ ],
+ "db-dump": [
+  [
+   "db-dump",
+   null
+  ],
+  [
+   "db-dump",
+   "crates"
+  ]
+ ],
+ "quinn-proto": [
+  [
+   "quinn-proto",
+   null
+  ],
+  [
+   "quinn_proto",
+   null
+  ]
+ ],
+ "tokio-tar": [
+  [
+   "tokio-tar",
+   null
+  ],
+  [
+   "tokio_tar",
+   null
+  ]
+ ],
+ "unic-char": [
+  [
+   "unic-char",
+   null
+  ],
+  [
+   "unic_char",
+   null
+  ]
+ ],
+ "rdiff": [
+  [
+   "rdiff",
+   "rust"
+  ]
+ ],
+ "rustsec": [
+  [
+   "rustsec",
+   null
+  ]
+ ],
+ "tiny-server": [
+  [
+   "tiny-server",
+   null
+  ]
+ ],
+ "twoway": [
+  [
+   "twoway",
+   "rust"
+  ],
+  [
+   "twoway",
+   "substring"
+  ]
+ ],
+ "a3": [
+  [
+   "a3 crate",
+   null
+  ]
+ ],
+ "pleaser": [
+  [
+   "pleaser",
+   "sudo"
+  ]
+ ],
+ "polymarkets-rs-clob-client": [
+  [
+   "polymarkets-rs-clob-client",
+   null
+  ],
+  [
+   "rs-clob-client",
+   null
+  ],
+  [
+   "polymarket",
+   "clob"
+  ]
+ ],
+ "tui": [
+  [
+   "tui-rs",
+   null
+  ],
+  [
+   "tui",
+   "rust"
+  ]
+ ],
+ "thrift": [
+  [
+   "thrift",
+   "rust"
+  ],
+  [
+   "apache thrift",
+   "rust"
+  ]
+ ],
+ "static_cell": [
+  [
+   "static-cell",
+   null
+  ]
+ ],
+ "a4": [
+  [
+   "a4 crate",
+   null
+  ]
+ ],
+ "safemem": [
+  [
+   "safemem",
+   null
+  ]
+ ],
+ "af": [
+  [
+   "af crate",
+   null
+  ],
+  [
+   "crate af",
+   null
+  ]
+ ],
+ "scratchpad": [
+  [
+   "scratchpad",
+   "rust"
+  ]
+ ],
+ "tokio-compat": [
+  [
+   "tokio-compat",
+   null
+  ],
+  [
+   "tokio_compat",
+   null
+  ]
+ ],
+ "smithy": [
+  [
+   "smithy",
+   "rust"
+  ],
+  [
+   "smithy",
+   "crate"
+  ]
+ ],
+ "scanner": [
+  [
+   "scanner",
+   "rust"
+  ],
+  [
+   "scanner",
+   "crate"
+  ]
+ ],
+ "pkcs11": [
+  [
+   "pkcs11",
+   "rust"
+  ],
+  [
+   "pkcs11",
+   "crate"
+  ]
+ ],
+ "protobuf": [
+  [
+   "rust-protobuf",
+   null
+  ],
+  [
+   "protobuf",
+   "crate"
+  ]
+ ],
+ "by": [
+  [
+   "by crate",
+   null
+  ],
+  [
+   "crate by",
+   null
+  ]
+ ],
+ "c4": [
+  [
+   "c4 crate",
+   null
+  ]
+ ],
+ "shaman": [
+  [
+   "shaman",
+   "rust"
+  ]
+ ],
+ "anymap2": [
+  [
+   "anymap2",
+   null
+  ]
+ ],
+ "bitchomp": [
+  [
+   "bitchomp",
+   null
+  ]
+ ],
+ "astral-tokio-tar": [
+  [
+   "astral-tokio-tar",
+   null
+  ]
+ ],
+ "cache": [
+  [
+   "cache",
+   "crate"
+  ]
+ ],
+ "ort": [
+  [
+   "ort",
+   "onnx"
+  ]
+ ],
+ "abox": [
+  [
+   "abox",
+   "rust"
+  ]
+ ],
+ "better-macro": [
+  [
+   "better-macro",
+   null
+  ]
+ ],
+ "aj": [],
+ "autorand": [
+  [
+   "autorand",
+   null
+  ]
+ ],
+ "ai": [],
+ "aws-lc-fips-sys": [
+  [
+   "aws-lc-fips-sys",
+   null
+  ]
+ ],
+ "build_dep": [
+  [
+   "build_dep",
+   null
+  ]
+ ],
+ "nrf52840-hal": [
+  [
+   "nrf52840-hal",
+   null
+  ],
+  [
+   "nrf52840_hal",
+   null
+  ]
+ ],
+ "array-init-cursor": [
+  [
+   "array-init-cursor",
+   null
+  ]
+ ],
+ "audiopus_sys": [
+  [
+   "audiopus_sys",
+   null
+  ]
+ ],
+ "block-cipher-trait": [
+  [
+   "block-cipher-trait",
+   null
+  ]
+ ],
+ "bsr58": [
+  [
+   "bsr58",
+   null
+  ]
+ ],
+ "tch": [
+  [
+   "tch-rs",
+   null
+  ],
+  [
+   "tch",
+   "libtorch"
+  ]
+ ],
+ "azure_core": [
+  [
+   "azure-core",
+   "rust"
+  ]
+ ],
+ "an": [],
+ "bcder": [
+  [
+   "bcder",
+   null
+  ]
+ ],
+ "wmi": [
+  [
+   "wmi",
+   "rust"
+  ]
+ ],
+ "cap-primitives": [
+  [
+   "cap-primitives",
+   null
+  ]
+ ],
+ "rp2040-hal": [
+  [
+   "rp2040-hal",
+   null
+  ],
+  [
+   "rp2040_hal",
+   null
+  ]
+ ],
+ "async-coap": [
+  [
+   "async-coap",
+   null
+  ]
+ ],
+ "azure_security_keyvault_certificates": [
+  [
+   "azure_security_keyvault_certificates",
+   null
+  ]
+ ],
+ "bitmaps": [
+  [
+   "bitmaps",
+   "rust"
+  ]
+ ],
+ "ant-releases": [
+  [
+   "ant-releases",
+   null
+  ]
+ ],
+ "conrod": [
+  [
+   "conrod",
+   "rust"
+  ]
+ ],
+ "azure_security_keyvault_keys": [
+  [
+   "azure_security_keyvault_keys",
+   null
+  ]
+ ],
+ "ark-crypto-primitives": [
+  [
+   "ark-crypto-primitives",
+   null
+  ]
+ ],
+ "Glommio": [
+  [
+   "glommio",
+   null
+  ]
+ ],
+ "atk-sys": [
+  [
+   "atk-sys",
+   null
+  ]
+ ],
+ "appendix": [
+  [
+   "appendix",
+   "crate"
+  ]
+ ],
+ "boxfnonce": [
+  [
+   "boxfnonce",
+   null
+  ]
+ ],
+ "aligned_box": [
+  [
+   "aligned_box",
+   null
+  ],
+  [
+   "aligned-box",
+   "rust"
+  ]
+ ],
+ "bsv-rs": [
+  [
+   "bsv-rs",
+   null
+  ]
+ ],
+ "cdshealpix": [
+  [
+   "cdshealpix",
+   null
+  ]
+ ],
+ "panic-halt": [
+  [
+   "panic-halt",
+   null
+  ]
+ ],
+ "alloy-primitives": [
+  [
+   "alloy-primitives",
+   null
+  ],
+  [
+   "alloy_primitives",
+   null
+  ]
+ ],
+ "brotli-sys": [
+  [
+   "brotli-sys",
+   null
+  ]
+ ],
+ "bip322": [
+  [
+   "bip322",
+   "rust"
+  ]
+ ],
+ "binary_vec_io": [
+  [
+   "binary_vec_io",
+   null
+  ]
+ ],
+ "arenavec": [
+  [
+   "arenavec",
+   null
+  ]
+ ],
+ "UIBeam": [
+  [
+   "uibeam",
+   null
+  ]
+ ],
+ "buf_redux": [
+  [
+   "buf_redux",
+   null
+  ]
+ ],
+ "bun_collections": [
+  [
+   "bun_collections",
+   null
+  ]
+ ],
+ "cbox": [
+  [
+   "cbox",
+   null
+  ]
+ ],
+ "auto_vec": [
+  [
+   "auto_vec",
+   null
+  ]
+ ],
+ "alg_ds": [
+  [
+   "alg_ds",
+   null
+  ]
+ ],
+ "objc2": [
+  [
+   "objc2",
+   null
+  ]
+ ],
+ "cocoa": [
+  [
+   "cocoa",
+   "rust"
+  ]
+ ],
+ "rig-core": [
+  [
+   "rig-core",
+   null
+  ],
+  [
+   "rig",
+   "llm"
+  ]
+ ],
+ "ak": [],
+ "cell-project": [
+  [
+   "cell-project",
+   null
+  ]
+ ],
+ "bra": [
+  [
+   "bra",
+   "rust"
+  ]
+ ],
+ "ah": [],
+ "atomic-option": [
+  [
+   "atomic-option",
+   null
+  ]
+ ],
+ "bunch": [
+  [
+   "bunch",
+   "crate"
+  ]
+ ],
+ "acc_reader": [
+  [
+   "acc_reader",
+   null
+  ]
+ ],
+ "aws-smithy-json": [
+  [
+   "aws-smithy-json",
+   null
+  ]
+ ],
+ "basek": [
+  [
+   "basek",
+   "crate"
+  ]
+ ],
+ "ark-r1cs-std": [
+  [
+   "ark-r1cs-std",
+   null
+  ]
+ ],
+ "badge": [
+  [
+   "badge",
+   "crate"
+  ]
+ ],
+ "aovec": [
+  [
+   "aovec",
+   null
+  ]
+ ],
+ "am": [],
+ "ggez": [
+  [
+   "ggez",
+   null
+  ]
+ ],
+ "linfa": [
+  [
+   "linfa",
+   null
+  ]
+ ],
+ "asn1_der": [
+  [
+   "asn1_der",
+   null
+  ],
+  [
+   "asn1-der",
+   "rust"
+  ]
+ ],
+ "block-cipher": [
+  [
+   "block-cipher",
+   "crate"
+  ]
+ ],
+ "anon-vec": [
+  [
+   "anon-vec",
+   null
+  ]
+ ],
+ "abomonation": [
+  [
+   "abomonation",
+   null
+  ]
+ ],
+ "arr": [
+  [
+   "arr",
+   "crate"
+  ]
+ ],
+ "aws_lambda_events": [
+  [
+   "aws_lambda_events",
+   null
+  ],
+  [
+   "aws-lambda-events",
+   null
+  ]
+ ],
+ "adtensor": [
+  [
+   "adtensor",
+   null
+  ]
+ ],
+ "Xilem Web": [
+  [
+   "xilem_web",
+   null
+  ],
+  [
+   "xilem web",
+   null
+  ]
+ ],
+ "frame-support": [
+  [
+   "frame-support",
+   null
+  ]
+ ],
+ "rustc-serialize": [
+  [
+   "rustc-serialize",
+   null
+  ],
+  [
+   "rustc_serialize",
+   null
+  ]
+ ],
+ "Silkenweb": [
+  [
+   "silkenweb",
+   null
+  ]
+ ],
+ "av-data": [
+  [
+   "av-data",
+   null
+  ]
+ ],
+ "append-only-vec": [
+  [
+   "append-only-vec",
+   null
+  ]
+ ],
+ "buttplug": [
+  [
+   "buttplug",
+   null
+  ]
+ ],
+ "parity-scale-codec": [
+  [
+   "parity-scale-codec",
+   null
+  ],
+  [
+   "parity-codec",
+   null
+  ]
+ ],
+ "array-tools": [
+  [
+   "array-tools",
+   null
+  ]
+ ],
+ "beef": [
+  [
+   "beef",
+   "cow"
+  ]
+ ],
+ "below": [
+  [
+   "below",
+   "rust"
+  ]
+ ],
+ "lapin": [
+  [
+   "lapin",
+   "amqp"
+  ]
+ ],
+ "basic_dsp_matrix": [
+  [
+   "basic_dsp_matrix",
+   null
+  ]
+ ],
+ "caja": [
+  [
+   "caja",
+   "rust"
+  ]
+ ],
+ "alpm-rs": [
+  [
+   "alpm-rs",
+   null
+  ]
+ ],
+ "ag": [],
+ "al": [],
+ "halo2_proofs": [
+  [
+   "halo2_proofs",
+   null
+  ],
+  [
+   "halo2-proofs",
+   null
+  ]
+ ],
+ "loco-rs": [
+  [
+   "loco-rs",
+   null
+  ],
+  [
+   "loco_rs",
+   null
+  ]
+ ],
+ "ap": [],
+ "tokio-core": [
+  [
+   "tokio-core",
+   null
+  ],
+  [
+   "tokio_core",
+   null
+  ]
+ ],
+ "pico-args": [
+  [
+   "pico-args",
+   null
+  ],
+  [
+   "pico_args",
+   null
+  ]
+ ],
+ "hecs": [
+  [
+   "hecs",
+   "ecs"
+  ]
+ ],
+ "binjs_io": [
+  [
+   "binjs_io",
+   null
+  ]
+ ],
+ "algorithmica": [
+  [
+   "algorithmica",
+   "rust"
+  ]
+ ],
+ "cortex-m-rtic": [
+  [
+   "cortex-m-rtic",
+   null
+  ],
+  [
+   "rtic",
+   "embedded"
+  ],
+  [
+   "rtfm",
+   "rust"
+  ]
+ ],
+ "revm": [
+  [
+   "revm",
+   null
+  ]
+ ],
+ "astral-tl": [
+  [
+   "astral-tl",
+   null
+  ]
+ ],
+ "async-stripe": [
+  [
+   "async-stripe",
+   null
+  ],
+  [
+   "async_stripe",
+   null
+  ]
+ ],
+ "cap-async-std": [
+  [
+   "cap-async-std",
+   null
+  ]
+ ],
+ "azure_storage_blobs": [
+  [
+   "azure_storage_blobs",
+   null
+  ],
+  [
+   "azure-storage-blobs",
+   null
+  ]
+ ],
+ "teloxide": [
+  [
+   "teloxide",
+   null
+  ]
+ ],
+ "aq": [],
+ "ao": [],
+ "windows-core": [
+  [
+   "windows-core",
+   null
+  ],
+  [
+   "windows_core",
+   null
+  ]
+ ],
+ "apimock-server": [
+  [
+   "apimock-server",
+   null
+  ]
+ ],
+ "async-h1": [
+  [
+   "async-h1",
+   null
+  ],
+  [
+   "async_h1",
+   null
+  ]
+ ],
+ "bcc": [
+  [
+   "bcc",
+   "crate"
+  ]
+ ],
+ "azure_security_keyvault_secrets": [
+  [
+   "azure_security_keyvault_secrets",
+   null
+  ]
+ ],
+ "bite": [
+  [
+   "bite",
+   "crate"
+  ]
+ ],
+ "apimock": [
+  [
+   "apimock",
+   null
+  ]
+ ],
+ "arone": [
+  [
+   "arone",
+   null
+  ]
+ ],
+ "Monoio": [
+  [
+   "monoio",
+   null
+  ]
+ ],
+ "buffoon": [
+  [
+   "buffoon",
+   "crate"
+  ]
+ ],
+ "bronzedb-protocol": [
+  [
+   "bronzedb-protocol",
+   null
+  ]
+ ],
+ "i_tree": [
+  [
+   "i tree",
+   "rust"
+  ]
+ ],
+ "dumle": [
+  [
+   "dumle",
+   "rust"
+  ]
+ ],
+ "if-cfg": [
+  [
+   "if-cfg",
+   null
+  ],
+  [
+   "if cfg",
+   "rust"
+  ]
+ ],
+ "dync": [
+  [
+   "dync",
+   "rust"
+  ]
+ ],
+ "chrono-english": [
+  [
+   "chrono-english",
+   null
+  ],
+  [
+   "chrono english",
+   "rust"
+  ]
+ ],
+ "chrono-tz-build": [
+  [
+   "chrono-tz-build",
+   null
+  ],
+  [
+   "chrono tz build",
+   "rust"
+  ]
+ ],
+ "conquer-once": [
+  [
+   "conquer-once",
+   null
+  ],
+  [
+   "conquer once",
+   "rust"
+  ]
+ ],
+ "evm-units": [
+  [
+   "evm-units",
+   null
+  ],
+  [
+   "evm units",
+   "rust"
+  ]
+ ],
+ "dces": [
+  [
+   "dces",
+   "rust"
+  ],
+  [
+   "dces",
+   "ecs"
+  ]
+ ],
+ "conqueue": [
+  [
+   "conqueue",
+   null
+  ],
+  [
+   "conqueue",
+   "rust"
+  ]
+ ],
+ "cggmp24": [
+  [
+   "cggmp24",
+   null
+  ]
+ ],
+ "conrod_core": [
+  [
+   "conrod_core",
+   null
+  ],
+  [
+   "conrod core",
+   "rust"
+  ]
+ ],
+ "cot": [
+  [
+   "cot",
+   "rust"
+  ],
+  [
+   "cot",
+   "framework"
+  ]
+ ],
+ "inconceivable": [
+  [
+   "inconceivable",
+   "rust"
+  ]
+ ],
+ "juniper_hyper": [
+  [
+   "juniper hyper",
+   null
+  ]
+ ],
+ "codeq": [
+  [
+   "codeq",
+   "rust"
+  ]
+ ],
+ "insert_many": [
+  [
+   "insert many",
+   "rust"
+  ]
+ ],
+ "hann-rs-service": [
+  [
+   "hann-rs-service",
+   null
+  ]
+ ],
+ "fehler": [
+  [
+   "fehler",
+   "rust"
+  ]
+ ],
+ "eazip": [
+  [
+   "eazip",
+   null
+  ]
+ ],
+ "derive-com-impl": [
+  [
+   "derive-com-impl",
+   null
+  ],
+  [
+   "derive com impl",
+   "rust"
+  ]
+ ],
+ "claim": [
+  [
+   "claim",
+   "crate"
+  ],
+  [
+   "claim",
+   "rust"
+  ]
+ ],
+ "cggmp21-keygen": [
+  [
+   "cggmp21-keygen",
+   null
+  ],
+  [
+   "cggmp21 keygen",
+   null
+  ]
+ ],
+ "jsonrpc-quic": [
+  [
+   "jsonrpc-quic",
+   null
+  ]
+ ],
+ "gix-attributes": [
+  [
+   "gix-attributes",
+   null
+  ],
+  [
+   "gix attributes",
+   null
+  ]
+ ],
+ "eventio": [
+  [
+   "eventio",
+   "rust"
+  ]
+ ],
+ "cve-rs": [
+  [
+   "cve-rs",
+   null
+  ],
+  [
+   "cve rs",
+   "rust"
+  ]
+ ],
+ "fulgur": [
+  [
+   "fulgur",
+   "rust"
+  ],
+  [
+   "fulgur",
+   "pdf"
+  ]
+ ],
+ "disrustor": [
+  [
+   "disrustor",
+   null
+  ]
+ ],
+ "gix-path": [
+  [
+   "gix-path",
+   null
+  ],
+  [
+   "git-path",
+   "rust"
+  ],
+  [
+   "gix path",
+   "rust"
+  ]
+ ],
+ "connectrpc": [
+  [
+   "connectrpc",
+   null
+  ],
+  [
+   "connect-rust",
+   "rpc"
+  ]
+ ],
+ "interledger-packet": [
+  [
+   "interledger-packet",
+   null
+  ],
+  [
+   "interledger packet",
+   null
+  ]
+ ],
+ "finch-rust": [
+  [
+   "finch-rust",
+   null
+  ],
+  [
+   "finch rust",
+   null
+  ]
+ ],
+ "imbl-sized-chunks": [
+  [
+   "imbl-sized-chunks",
+   null
+  ],
+  [
+   "sized-chunks",
+   "rust"
+  ]
+ ],
+ "env-test-guard": [
+  [
+   "env-test-guard",
+   null
+  ],
+  [
+   "env test guard",
+   "rust"
+  ]
+ ],
+ "gdkx11-sys": [
+  [
+   "gdkx11-sys",
+   null
+  ]
+ ],
+ "ease": [
+  [
+   "ease",
+   "crate"
+  ],
+  [
+   "ease",
+   "rust"
+  ]
+ ],
+ "cosmwasm-vm": [
+  [
+   "cosmwasm-vm",
+   null
+  ],
+  [
+   "cosmwasm vm",
+   null
+  ]
+ ],
+ "gtk-sys": [
+  [
+   "gtk-sys",
+   null
+  ],
+  [
+   "gtk sys",
+   "rust"
+  ]
+ ],
+ "gix-date": [
+  [
+   "gix-date",
+   null
+  ],
+  [
+   "gix date",
+   "rust"
+  ]
+ ],
+ "iceoryx2-bb-container": [
+  [
+   "iceoryx2-bb-container",
+   null
+  ],
+  [
+   "iceoryx2 bb container",
+   null
+  ]
+ ],
+ "ckb": [
+  [
+   "ckb",
+   "crate"
+  ],
+  [
+   "ckb",
+   "rust"
+  ]
+ ],
+ "fast-float2": [
+  [
+   "fast-float2",
+   null
+  ],
+  [
+   "fast float2",
+   "rust"
+  ]
+ ],
+ "gdkwayland": [
+  [
+   "gdkwayland",
+   "rust"
+  ]
+ ],
+ "dcrypt-symmetric": [
+  [
+   "dcrypt-symmetric",
+   null
+  ]
+ ],
+ "concread": [
+  [
+   "concread",
+   null
+  ]
+ ],
+ "gtk3-macros": [
+  [
+   "gtk3-macros",
+   null
+  ],
+  [
+   "gtk3 macros",
+   "rust"
+  ]
+ ],
+ "const-cstr": [
+  [
+   "const-cstr",
+   null
+  ],
+  [
+   "const cstr",
+   "rust"
+  ]
+ ],
+ "hesk": [
+  [
+   "hesk",
+   "rust"
+  ]
+ ],
+ "heifer-hevc-dec": [
+  [
+   "heifer-hevc-dec",
+   null
+  ]
+ ],
+ "intaglio": [
+  [
+   "intaglio",
+   "rust"
+  ],
+  [
+   "intaglio",
+   "symbol"
+  ]
+ ],
+ "hpke-rs": [
+  [
+   "hpke-rs",
+   null
+  ]
+ ],
+ "direct_ring_buffer": [
+  [
+   "direct ring buffer",
+   "rust"
+  ]
+ ],
+ "dahl-salso": [
+  [
+   "dahl-salso",
+   null
+  ],
+  [
+   "salso",
+   "rust"
+  ]
+ ],
+ "conduit-hyper": [
+  [
+   "conduit-hyper",
+   null
+  ],
+  [
+   "conduit hyper",
+   "rust"
+  ]
+ ],
+ "convec": [
+  [
+   "convec",
+   "rust"
+  ]
+ ],
+ "hpke-rs-rust-crypto": [
+  [
+   "hpke-rs-rust-crypto",
+   null
+  ]
+ ],
+ "cgc": [
+  [
+   "cgc",
+   "rust"
+  ]
+ ],
+ "gfwx": [
+  [
+   "gfwx",
+   "rust"
+  ],
+  [
+   "gfwx",
+   "wavelet"
+  ]
+ ],
+ "chrono_anchor": [
+  [
+   "chrono_anchor",
+   null
+  ],
+  [
+   "chrono anchor",
+   "rust"
+  ]
+ ],
+ "compu-brotli-sys": [
+  [
+   "compu-brotli-sys",
+   null
+  ],
+  [
+   "compu brotli sys",
+   null
+  ]
+ ],
+ "civet": [
+  [
+   "civet",
+   "rust"
+  ]
+ ],
+ "i_triangle": [
+  [
+   "i triangle",
+   "rust"
+  ]
+ ],
+ "evtx": [
+  [
+   "evtx",
+   "rust"
+  ],
+  [
+   "evtx",
+   "parser"
+  ]
+ ],
+ "dryoc": [
+  [
+   "dryoc",
+   null
+  ]
+ ],
+ "gix-fs": [
+  [
+   "gix-fs",
+   null
+  ],
+  [
+   "gix fs",
+   "rust"
+  ]
+ ],
+ "greentic-setup": [
+  [
+   "greentic-setup",
+   null
+  ],
+  [
+   "greentic setup",
+   "rust"
+  ]
+ ],
+ "double-checked-cell": [
+  [
+   "double-checked-cell",
+   null
+  ],
+  [
+   "double checked cell",
+   "rust"
+  ]
+ ],
+ "electrumd": [
+  [
+   "electrumd",
+   null
+  ]
+ ],
+ "frender": [
+  [
+   "frender",
+   "rust"
+  ]
+ ],
+ "graphul": [
+  [
+   "graphul",
+   null
+  ]
+ ],
+ "draco": [
+  [
+   "draco",
+   "rust"
+  ],
+  [
+   "draco",
+   "crate"
+  ]
+ ],
+ "dcrypt-algorithms": [
+  [
+   "dcrypt-algorithms",
+   null
+  ]
+ ],
+ "emap": [
+  [
+   "emap",
+   "rust"
+  ]
+ ],
+ "jxl-grid": [
+  [
+   "jxl-grid",
+   null
+  ],
+  [
+   "jxl grid",
+   "rust"
+  ]
+ ],
+ "greentic-setup-dev": [
+  [
+   "greentic-setup-dev",
+   null
+  ]
+ ],
+ "hugepage-rs": [
+  [
+   "hugepage-rs",
+   null
+  ]
+ ],
+ "dcrypt-api": [
+  [
+   "dcrypt-api",
+   null
+  ]
+ ],
+ "fil-ocl": [
+  [
+   "fil-ocl",
+   null
+  ],
+  [
+   "fil ocl",
+   "rust"
+  ]
+ ],
+ "fips204": [
+  [
+   "fips204",
+   null
+  ]
+ ],
+ "fyrox-core": [
+  [
+   "fyrox-core",
+   null
+  ],
+  [
+   "fyrox core",
+   null
+  ]
+ ],
+ "heifer-isobmff": [
+  [
+   "heifer-isobmff",
+   null
+  ]
+ ],
+ "filesystem": [
+  [
+   "filesystem",
+   "crate"
+  ],
+  [
+   "filesystem",
+   "rust"
+  ]
+ ],
+ "cw0": [
+  [
+   "cw0",
+   "cosmwasm"
+  ],
+  [
+   "cw0",
+   "rust"
+  ]
+ ],
+ "gotatun": [
+  [
+   "gotatun",
+   null
+  ]
+ ],
+ "gix-worktree-state": [
+  [
+   "gix-worktree-state",
+   null
+  ],
+  [
+   "gix worktree state",
+   null
+  ]
+ ],
+ "claxon": [
+  [
+   "claxon",
+   null
+  ]
+ ],
+ "hickory-recursor": [
+  [
+   "hickory-recursor",
+   null
+  ],
+  [
+   "trust-dns-recursor",
+   null
+  ],
+  [
+   "hickory recursor",
+   "dns"
+  ]
+ ],
+ "hipstr": [
+  [
+   "hipstr",
+   null
+  ]
+ ],
+ "chttp": [
+  [
+   "chttp",
+   null
+  ]
+ ],
+ "fast_id_map": [
+  [
+   "fast id map",
+   "rust"
+  ]
+ ],
+ "dodrio": [
+  [
+   "dodrio",
+   "rust"
+  ],
+  [
+   "dodrio",
+   "bump"
+  ]
+ ],
+ "fast-able": [
+  [
+   "fast-able",
+   null
+  ],
+  [
+   "fast able",
+   "rust"
+  ]
+ ],
+ "fake-static": [
+  [
+   "fake-static",
+   null
+  ],
+  [
+   "fake static",
+   "rust"
+  ]
+ ],
+ "horrorshow": [
+  [
+   "horrorshow",
+   null
+  ]
+ ],
+ "clear_on_drop": [
+  [
+   "clear on drop",
+   "crate"
+  ]
+ ],
+ "gix-worktree": [
+  [
+   "gix-worktree",
+   null
+  ],
+  [
+   "gix worktree",
+   null
+  ]
+ ],
+ "dcrypt-sign": [
+  [
+   "dcrypt-sign",
+   null
+  ]
+ ],
+ "hivex": [
+  [
+   "hivex",
+   "rust"
+  ],
+  [
+   "hivex",
+   "registry"
+  ]
+ ],
+ "flumedb": [
+  [
+   "flumedb",
+   null
+  ]
+ ],
+ "exploration": [
+  [
+   "exploration",
+   "crate"
+  ],
+  [
+   "exploration",
+   "rust"
+  ]
+ ],
+ "gdk-sys": [
+  [
+   "gdk-sys",
+   null
+  ],
+  [
+   "gdk sys",
+   "rust"
+  ]
+ ],
+ "clob-sdk": [
+  [
+   "clob-sdk",
+   null
+  ],
+  [
+   "clob sdk",
+   "rust"
+  ]
+ ],
+ "gtk-layer-shell-sys": [
+  [
+   "gtk-layer-shell-sys",
+   null
+  ],
+  [
+   "gtk layer shell sys",
+   null
+  ]
+ ],
+ "interfaces2": [
+  [
+   "interfaces2",
+   null
+  ],
+  [
+   "interfaces2",
+   "rust"
+  ]
+ ],
+ "cggmp21": [
+  [
+   "cggmp21",
+   null
+  ]
+ ],
+ "fruity": [
+  [
+   "fruity",
+   "rust"
+  ],
+  [
+   "fruity",
+   "apple"
+  ]
+ ],
+ "hydrogen": [
+  [
+   "hydrogen",
+   "crate"
+  ],
+  [
+   "hydrogen",
+   "rust"
+  ]
+ ],
+ "gix-transport": [
+  [
+   "gix-transport",
+   null
+  ],
+  [
+   "gix transport",
+   null
+  ]
+ ],
+ "cosmian_kyber": [
+  [
+   "cosmian_kyber",
+   null
+  ],
+  [
+   "cosmian kyber",
+   null
+  ]
+ ],
+ "gix-features": [
+  [
+   "gix-features",
+   null
+  ],
+  [
+   "gix features",
+   null
+  ]
+ ],
+ "gabby-types-sec": [
+  [
+   "gabby-types-sec",
+   null
+  ]
+ ],
+ "ftd2xx-embedded-hal": [
+  [
+   "ftd2xx-embedded-hal",
+   null
+  ],
+  [
+   "ftd2xx embedded hal",
+   null
+  ]
+ ],
+ "ic-cipher": [
+  [
+   "ic-cipher",
+   null
+  ],
+  [
+   "ic cipher",
+   "rust"
+  ]
+ ],
+ "gix-index": [
+  [
+   "gix-index",
+   null
+  ],
+  [
+   "gix index",
+   null
+  ]
+ ],
+ "gdkwayland-sys": [
+  [
+   "gdkwayland-sys",
+   null
+  ]
+ ],
+ "dyn-future": [
+  [
+   "dyn-future",
+   null
+  ],
+  [
+   "dyn future",
+   "rust"
+  ]
+ ],
+ "compact_arena": [
+  [
+   "compact arena",
+   "rust"
+  ]
+ ],
+ "ffi_utils": [
+  [
+   "ffi_utils",
+   null
+  ],
+  [
+   "ffi utils",
+   "rust"
+  ]
+ ],
+ "gdkx11": [
+  [
+   "gdkx11",
+   "rust"
+  ]
+ ],
+ "libwebp-sys": [
+  [
+   "libwebp-sys",
+   null
+  ]
+ ],
+ "ms3d": [
+  [
+   "ms3d",
+   "rust"
+  ]
+ ],
+ "metacall": [
+  [
+   "metacall",
+   null
+  ]
+ ],
+ "libp2p-tokio-socks5": [
+  [
+   "libp2p-tokio-socks5",
+   null
+  ]
+ ],
+ "maligned": [
+  [
+   "maligned",
+   "rust"
+  ]
+ ],
+ "p521": [
+  [
+   "p521",
+   "rust"
+  ]
+ ],
+ "nb-connect": [
+  [
+   "nb-connect",
+   null
+  ]
+ ],
+ "kamadak-exif": [
+  [
+   "kamadak-exif",
+   null
+  ]
+ ],
+ "mews": [
+  [
+   "mews",
+   "rust"
+  ]
+ ],
+ "pqcrypto-dilithium": [
+  [
+   "pqcrypto-dilithium",
+   null
+  ]
+ ],
+ "multiqueue": [
+  [
+   "multiqueue",
+   "rust"
+  ]
+ ],
+ "numkeys": [
+  [
+   "numkeys",
+   null
+  ]
+ ],
+ "oxml": [
+  [
+   "oxml",
+   "rust"
+  ]
+ ],
+ "libdav1d-sys": [
+  [
+   "libdav1d-sys",
+   null
+  ]
+ ],
+ "pingora-cache": [
+  [
+   "pingora-cache",
+   null
+  ]
+ ],
+ "libcrux-hmac-drbg": [
+  [
+   "libcrux-hmac-drbg",
+   null
+  ]
+ ],
+ "mutringbuf": [
+  [
+   "mutringbuf",
+   null
+  ]
+ ],
+ "openpgp-card-sequoia": [
+  [
+   "openpgp-card-sequoia",
+   null
+  ]
+ ],
+ "mykey": [
+  [
+   "mykey",
+   "rust"
+  ]
+ ],
+ "libyml": [
+  [
+   "libyml",
+   null
+  ]
+ ],
+ "pqcrypto-traits": [
+  [
+   "pqcrypto-traits",
+   null
+  ]
+ ],
+ "libp2p-gossipsub": [
+  [
+   "libp2p-gossipsub",
+   null
+  ]
+ ],
+ "libcrux-ecdsa": [
+  [
+   "libcrux-ecdsa",
+   null
+  ]
+ ],
+ "libcrux-psq": [
+  [
+   "libcrux-psq",
+   null
+  ]
+ ],
+ "pqcrypto-classicmceliece": [
+  [
+   "pqcrypto-classicmceliece",
+   null
+  ]
+ ],
+ "nano_arena": [
+  [
+   "nano_arena",
+   null
+  ]
+ ],
+ "mozwire": [
+  [
+   "mozwire",
+   null
+  ]
+ ],
+ "orx-split-vec": [
+  [
+   "orx-split-vec",
+   null
+  ]
+ ],
+ "libp2p-rendezvous": [
+  [
+   "libp2p-rendezvous",
+   null
+  ]
+ ],
+ "nostr-keyring": [
+  [
+   "nostr-keyring",
+   null
+  ]
+ ],
+ "os_socketaddr": [
+  [
+   "os_socketaddr",
+   null
+  ]
+ ],
+ "molecule": [
+  [
+   "molecule",
+   "rust"
+  ]
+ ],
+ "openpgp-cert-d": [
+  [
+   "openpgp-cert-d",
+   null
+  ]
+ ],
+ "libcrux-poly1305": [
+  [
+   "libcrux-poly1305",
+   null
+  ]
+ ],
+ "numkeys-cli": [
+  [
+   "numkeys-cli",
+   null
+  ]
+ ],
+ "noise_search": [],
+ "miscreant": [
+  [
+   "miscreant",
+   "rust"
+  ]
+ ],
+ "mnl": [
+  [
+   "mnl",
+   "rust"
+  ]
+ ],
+ "libcrux-sha3": [
+  [
+   "libcrux-sha3",
+   null
+  ]
+ ],
+ "libsecp256k1-rs": [
+  [
+   "libsecp256k1-rs",
+   null
+  ]
+ ],
+ "mopa": [
+  [
+   "mopa",
+   "rust"
+  ]
+ ],
+ "kinglet": [
+  [
+   "kinglet",
+   "rust"
+  ]
+ ],
+ "olm-sys": [
+  [
+   "olm-sys",
+   null
+  ]
+ ],
+ "openslide": [
+  [
+   "openslide",
+   "rust"
+  ]
+ ],
+ "pqcrypto-mlkem": [
+  [
+   "pqcrypto-mlkem",
+   null
+  ]
+ ],
+ "pqcrypto-internals": [
+  [
+   "pqcrypto-internals",
+   null
+  ]
+ ],
+ "mod3d-base": [
+  [
+   "mod3d-base",
+   null
+  ]
+ ],
+ "lexer": [
+  [
+   "lexer",
+   "rust"
+  ]
+ ],
+ "parity-util-mem": [
+  [
+   "parity-util-mem",
+   null
+  ]
+ ],
+ "lmdb-rs": [
+  [
+   "lmdb-rs",
+   null
+  ]
+ ],
+ "pam-bindings": [
+  [
+   "pam-bindings",
+   null
+  ]
+ ],
+ "pqc_kyber": [
+  [
+   "pqc_kyber",
+   null
+  ]
+ ],
+ "kuchiki": [
+  [
+   "kuchiki",
+   null
+  ]
+ ],
+ "numkeys-core": [
+  [
+   "numkeys-core",
+   null
+  ]
+ ],
+ "mika": [
+  [
+   "mika",
+   "rust"
+  ]
+ ],
+ "kuva": [
+  [
+   "kuva",
+   "rust"
+  ]
+ ],
+ "libsbc": [
+  [
+   "libsbc",
+   null
+  ]
+ ],
+ "pqcrypto-kyber": [
+  [
+   "pqcrypto-kyber",
+   null
+  ]
+ ],
+ "pqcrypto-mldsa": [
+  [
+   "pqcrypto-mldsa",
+   null
+  ]
+ ],
+ "openvpn-plugin-rs": [
+  [
+   "openvpn-plugin-rs",
+   null
+  ],
+  [
+   "openvpn-plugin",
+   "rust"
+  ]
+ ],
+ "libp2p-deflate": [
+  [
+   "libp2p-deflate",
+   null
+  ]
+ ],
+ "lwd-uri-util": [
+  [
+   "lwd-uri-util",
+   null
+  ]
+ ],
+ "orx-pinned-vec": [
+  [
+   "orx-pinned-vec",
+   null
+  ]
+ ],
+ "miow": [
+  [
+   "miow",
+   null
+  ]
+ ],
+ "numkeys-node": [
+  [
+   "numkeys-node",
+   null
+  ]
+ ],
+ "noyalib": [
+  [
+   "noyalib",
+   null
+  ]
+ ],
+ "lzf": [
+  [
+   "lzf",
+   "rust"
+  ]
+ ],
+ "kekbit": [
+  [
+   "kekbit",
+   null
+  ]
+ ],
+ "libcrux-aesgcm": [
+  [
+   "libcrux-aesgcm",
+   null
+  ]
+ ],
+ "libcrux-ed25519": [
+  [
+   "libcrux-ed25519",
+   null
+  ]
+ ],
+ "out-reference": [
+  [
+   "out-reference",
+   null
+  ]
+ ],
+ "latex-rust": [
+  [
+   "latex-rust",
+   null
+  ]
+ ],
+ "monero-rpc-rs": [
+  [
+   "monero-rpc-rs",
+   null
+  ]
+ ],
+ "pnet_packet": [
+  [
+   "pnet_packet",
+   null
+  ]
+ ],
+ "loopdev": [
+  [
+   "loopdev",
+   "rust"
+  ]
+ ],
+ "manzana": [
+  [
+   "manzana",
+   "rust"
+  ]
+ ],
+ "libcrux-ecdh": [
+  [
+   "libcrux-ecdh",
+   null
+  ]
+ ],
+ "ozone": [
+  [
+   "ozone",
+   "rust"
+  ]
+ ],
+ "littest": [
+  [
+   "littest",
+   null
+  ]
+ ],
+ "pqcrypto-hqc": [
+  [
+   "pqcrypto-hqc",
+   null
+  ]
+ ],
+ "odoh-rs": [
+  [
+   "odoh-rs",
+   null
+  ]
+ ],
+ "outer_cgi": [
+  [
+   "outer_cgi",
+   null
+  ]
+ ],
+ "pared": [
+  [
+   "pared",
+   "rust"
+  ]
+ ],
+ "numkeys-crypto": [
+  [
+   "numkeys-crypto",
+   null
+  ]
+ ],
+ "max7301": [
+  [
+   "max7301",
+   null
+  ]
+ ],
+ "openh264-sys2": [
+  [
+   "openh264-sys2",
+   null
+  ]
+ ],
+ "lucet-runtime": [
+  [
+   "lucet-runtime",
+   null
+  ]
+ ],
+ "may_queue": [],
+ "lfest-main": [
+  [
+   "lfest-main",
+   null
+  ]
+ ],
+ "nostr-relay-builder": [
+  [
+   "nostr-relay-builder",
+   null
+  ]
+ ],
+ "numkeys-client": [
+  [
+   "numkeys-client",
+   null
+  ]
+ ],
+ "libcrux-intrinsics": [
+  [
+   "libcrux-intrinsics",
+   null
+  ]
+ ],
+ "ordnung": [
+  [
+   "ordnung",
+   "rust"
+  ]
+ ],
+ "mz-avro": [
+  [
+   "mz-avro",
+   null
+  ]
+ ],
+ "pqcrypto-sphincsplus": [
+  [
+   "pqcrypto-sphincsplus",
+   null
+  ]
+ ],
+ "nostr-relay-pool": [
+  [
+   "nostr-relay-pool",
+   null
+  ]
+ ],
+ "libp2p-quic": [
+  [
+   "libp2p-quic",
+   null
+  ]
+ ],
+ "libcrux-ml-dsa": [
+  [
+   "libcrux-ml-dsa",
+   null
+  ]
+ ],
+ "mysten-metrics": [
+  [
+   "mysten-metrics",
+   null
+  ]
+ ],
+ "oneringbuf": [
+  [
+   "oneringbuf",
+   null
+  ]
+ ],
+ "mapr": [
+  [
+   "mapr",
+   "rust"
+  ]
+ ],
+ "monero-api": [
+  [
+   "monero-api",
+   null
+  ]
+ ],
+ "nix-nar": [
+  [
+   "nix-nar",
+   null
+  ]
+ ],
+ "ocipkg": [
+  [
+   "ocipkg",
+   null
+  ]
+ ],
+ "libcrux-secrets": [
+  [
+   "libcrux-secrets",
+   null
+  ]
+ ],
+ "libwebp-sys2": [
+  [
+   "libwebp-sys2",
+   null
+  ]
+ ],
+ "parc": [
+  [
+   "parc",
+   "rust"
+  ]
+ ],
+ "paillier-zk": [
+  [
+   "paillier-zk",
+   null
+  ]
+ ],
+ "nftnl": [
+  [
+   "nftnl",
+   null
+  ]
+ ],
+ "pqcrypto-falcon": [
+  [
+   "pqcrypto-falcon",
+   null
+  ]
+ ],
+ "messagepack-rs": [
+  [
+   "messagepack-rs",
+   null
+  ]
+ ],
+ "libcrux-kem": [
+  [
+   "libcrux-kem",
+   null
+  ]
+ ],
+ "multiqueue2": [
+  [
+   "multiqueue2",
+   null
+  ]
+ ],
+ "numkeys-types": [
+  [
+   "numkeys-types",
+   null
+  ]
+ ],
+ "lucet-runtime-internals": [
+  [
+   "lucet-runtime-internals",
+   null
+  ]
+ ],
+ "lever": [
+  [
+   "lever",
+   "rust"
+  ]
+ ],
+ "owned-alloc": [
+  [
+   "owned-alloc",
+   null
+  ]
+ ],
+ "onering": [
+  [
+   "onering",
+   "rust"
+  ]
+ ],
+ "multi_mut": [
+  [
+   "multi_mut",
+   null
+  ]
+ ],
+ "libcrux-chacha20poly1305": [
+  [
+   "libcrux-chacha20poly1305",
+   null
+  ]
+ ],
+ "sha-rst": [
+  [
+   "sha-rst",
+   null
+  ]
+ ],
+ "safe_vault": [],
+ "surrealdb-core": [
+  [
+   "surrealdb-core",
+   null
+  ]
+ ],
+ "stack-graphs": [
+  [
+   "stack-graphs",
+   null
+  ],
+  [
+   "stack_graphs",
+   null
+  ]
+ ],
+ "rshtml": [
+  [
+   "rshtml",
+   null
+  ]
+ ],
+ "sheets-diff": [
+  [
+   "sheets-diff",
+   null
+  ]
+ ],
+ "pretty-changelog-logger": [
+  [
+   "pretty-changelog-logger",
+   null
+  ]
+ ],
+ "safe_app": [
+  [
+   "safe_app",
+   null
+  ]
+ ],
+ "tauri-winrt-notifications": [
+  [
+   "tauri-winrt-notifications",
+   null
+  ]
+ ],
+ "proc-macro-error2": [
+  [
+   "proc-macro-error2",
+   null
+  ],
+  [
+   "proc_macro_error2",
+   null
+  ]
+ ],
+ "strason": [
+  [
+   "strason",
+   null
+  ]
+ ],
+ "tako": [
+  [
+   "tako",
+   "rust"
+  ]
+ ],
+ "slice-ring-buffer": [
+  [
+   "slice-ring-buffer",
+   null
+  ]
+ ],
+ "rustless": [
+  [
+   "rustless",
+   "rust"
+  ]
+ ],
+ "quickersort": [
+  [
+   "quickersort",
+   null
+  ]
+ ],
+ "tdx-guest": [
+  [
+   "tdx-guest",
+   null
+  ],
+  [
+   "tdx_guest",
+   null
+  ]
+ ],
+ "suppaftp": [
+  [
+   "suppaftp",
+   null
+  ]
+ ],
+ "ructe": [
+  [
+   "ructe",
+   null
+  ]
+ ],
+ "qcell": [
+  [
+   "qcell",
+   null
+  ]
+ ],
+ "rental": [
+  [
+   "rental",
+   "rust"
+  ]
+ ],
+ "quinn-udp": [
+  [
+   "quinn-udp",
+   null
+  ],
+  [
+   "quinn_udp",
+   null
+  ]
+ ],
+ "rpc-check": [
+  [
+   "rpc-check",
+   null
+  ]
+ ],
+ "spl-token-swap": [
+  [
+   "spl-token-swap",
+   null
+  ]
+ ],
+ "reffers": [
+  [
+   "reffers",
+   null
+  ]
+ ],
+ "stpl": [
+  [
+   "stpl",
+   "template"
+  ]
+ ],
+ "simd-json-derive": [
+  [
+   "simd-json-derive",
+   null
+  ],
+  [
+   "simd_json_derive",
+   null
+  ]
+ ],
+ "safe_authenticator": [],
+ "statsrelay-protobuf": [
+  [
+   "statsrelay-protobuf",
+   null
+  ]
+ ],
+ "scottqueue": [
+  [
+   "scottqueue",
+   null
+  ]
+ ],
+ "sharks": [
+  [
+   "sharks",
+   "shamir"
+  ]
+ ],
+ "tandem_http_server": [
+  [
+   "tandem_http_server",
+   null
+  ]
+ ],
+ "puccinier": [
+  [
+   "puccinier",
+   null
+  ]
+ ],
+ "rquickjs-sys": [
+  [
+   "rquickjs-sys",
+   null
+  ],
+  [
+   "rquickjs_sys",
+   null
+  ]
+ ],
+ "rand_os": [
+  [
+   "rand-os",
+   "rust"
+  ]
+ ],
+ "proc-macro-en": [
+  [
+   "proc-macro-en",
+   null
+  ]
+ ],
+ "stainless_ffmpeg": [
+  [
+   "stainless_ffmpeg",
+   null
+  ],
+  [
+   "stainless-ffmpeg",
+   null
+  ]
+ ],
+ "rsa-export": [
+  [
+   "rsa-export",
+   null
+  ]
+ ],
+ "rssn": [
+  [
+   "rssn",
+   "rust"
+  ]
+ ],
+ "sqz": [
+  [
+   "sqz",
+   "rust"
+  ]
+ ],
+ "safe-nd": [
+  [
+   "safe-nd",
+   null
+  ],
+  [
+   "safe_nd",
+   null
+  ]
+ ],
+ "safe_bindgen": [
+  [
+   "safe_bindgen",
+   null
+  ]
+ ],
+ "sad-rsa": [
+  [
+   "sad-rsa",
+   null
+  ]
+ ],
+ "rutie": [
+  [
+   "rutie",
+   null
+  ]
+ ],
+ "spirv_headers": [
+  [
+   "spirv_headers",
+   null
+  ],
+  [
+   "spirv-headers",
+   null
+  ]
+ ],
+ "rcu_cell": [
+  [
+   "rcu_cell",
+   null
+  ],
+  [
+   "rcu-cell",
+   null
+  ]
+ ],
+ "remove_dir_all": [
+  [
+   "remove_dir_all",
+   null
+  ],
+  [
+   "remove-dir-all",
+   null
+  ]
+ ],
+ "rustyscript": [
+  [
+   "rustyscript",
+   null
+  ]
+ ],
+ "secmem-proc": [
+  [
+   "secmem-proc",
+   null
+  ]
+ ],
+ "spair": [
+  [
+   "spair",
+   null
+  ]
+ ],
+ "rustpython-vm": [
+  [
+   "rustpython-vm",
+   null
+  ],
+  [
+   "rustpython_vm",
+   null
+  ]
+ ],
+ "safe-api": [
+  [
+   "safe-api",
+   "rust"
+  ],
+  [
+   "safe_api",
+   "rust"
+  ]
+ ],
+ "stack_collections": [
+  [
+   "stack_collections",
+   null
+  ]
+ ],
+ "safe-agent-rs": [
+  [
+   "safe-agent-rs",
+   null
+  ]
+ ],
+ "replit_ruspty": [
+  [
+   "replit_ruspty",
+   null
+  ],
+  [
+   "ruspty",
+   null
+  ]
+ ],
+ "quic-p2p": [
+  [
+   "quic-p2p",
+   null
+  ],
+  [
+   "quic_p2p",
+   null
+  ]
+ ],
+ "simple-slab": [
+  [
+   "simple-slab",
+   null
+  ]
+ ],
+ "sui-execution-cut": [
+  [
+   "sui-execution-cut",
+   null
+  ]
+ ],
+ "renderdoc": [
+  [
+   "renderdoc",
+   "rust"
+  ]
+ ],
+ "ruint": [
+  [
+   "ruint",
+   null
+  ]
+ ],
+ "shinchina": [
+  [
+   "shinchina",
+   null
+  ]
+ ],
+ "serd": [
+  [
+   "serd",
+   "rust"
+  ]
+ ],
+ "ruspiro-singleton": [
+  [
+   "ruspiro-singleton",
+   null
+  ]
+ ],
+ "sappers": [
+  [
+   "sappers",
+   null
+  ]
+ ],
+ "surrealkv": [
+  [
+   "surrealkv",
+   null
+  ]
+ ],
+ "stb_truetype": [
+  [
+   "stb_truetype",
+   null
+  ]
+ ],
+ "tanton_engine": [
+  [
+   "tanton_engine",
+   null
+  ]
+ ],
+ "ruma-identifiers-validation": [
+  [
+   "ruma-identifiers-validation",
+   null
+  ]
+ ],
+ "sevenz-rust": [
+  [
+   "sevenz-rust",
+   null
+  ]
+ ],
+ "rustdx": [
+  [
+   "rustdx",
+   null
+  ]
+ ],
+ "signal-simple": [
+  [
+   "signal-simple",
+   null
+  ]
+ ],
+ "rio-vt": [
+  [
+   "rio-vt",
+   null
+  ]
+ ],
+ "srtemplate": [
+  [
+   "srtemplate",
+   null
+  ]
+ ],
+ "rustsec-example-crate": [
+  [
+   "rustsec-example-crate",
+   null
+  ]
+ ],
+ "syncpool": [
+  [
+   "syncpool",
+   null
+  ]
+ ],
+ "sequoia-git": [
+  [
+   "sequoia-git",
+   null
+  ]
+ ],
+ "sec-gemini": [
+  [
+   "sec-gemini",
+   null
+  ]
+ ],
+ "slice-deque": [
+  [
+   "slice-deque",
+   null
+  ]
+ ],
+ "r2d2_odbc": [
+  [
+   "r2d2_odbc",
+   null
+  ],
+  [
+   "r2d2-odbc",
+   null
+  ]
+ ],
+ "rosenpass": [
+  [
+   "rosenpass",
+   null
+  ]
+ ],
+ "svix": [
+  [
+   "svix",
+   null
+  ]
+ ],
+ "registry-win": [
+  [
+   "registry-win",
+   null
+  ]
+ ],
+ "tdx_workload_attestation": [
+  [
+   "tdx_workload_attestation",
+   null
+  ]
+ ],
+ "sha-rust": [
+  [
+   "sha-rust",
+   null
+  ]
+ ],
+ "stream-cipher": [
+  [
+   "stream-cipher",
+   null
+  ]
+ ],
+ "rtrb": [
+  [
+   "rtrb",
+   null
+  ]
+ ],
+ "stack_dst": [
+  [
+   "stack_dst",
+   null
+  ]
+ ],
+ "sqlcipher-src": [
+  [
+   "sqlcipher-src",
+   null
+  ]
+ ],
+ "solana_rbpf": [
+  [
+   "solana_rbpf",
+   null
+  ],
+  [
+   "solana-rbpf",
+   null
+  ]
+ ],
+ "qwutils": [
+  [
+   "qwutils",
+   null
+  ]
+ ],
+ "rmpv": [
+  [
+   "rmpv",
+   null
+  ]
+ ],
+ "sp-sized-chunks": [
+  [
+   "sp-sized-chunks",
+   null
+  ]
+ ],
+ "shinchina-test": [
+  [
+   "shinchina-test",
+   null
+  ]
+ ],
+ "russh-cryptovec": [
+  [
+   "russh-cryptovec",
+   null
+  ]
+ ],
+ "stable_vec": [
+  [
+   "stable_vec",
+   null
+  ],
+  [
+   "stable-vec",
+   null
+  ]
+ ],
+ "slock": [
+  [
+   "slock",
+   "rust"
+  ]
+ ],
+ "sn-releases": [
+  [
+   "sn-releases",
+   null
+  ]
+ ],
+ "redox_uefi_std": [
+  [
+   "redox_uefi_std",
+   null
+  ]
+ ],
+ "scaly": [
+  [
+   "scaly",
+   "rust"
+  ]
+ ],
+ "tandem": [
+  [
+   "tandem",
+   "garble"
+  ]
+ ],
+ "shio": [
+  [
+   "shio",
+   "rust"
+  ]
+ ],
+ "rusty_paseto": [
+  [
+   "rusty_paseto",
+   null
+  ],
+  [
+   "rusty-paseto",
+   null
+  ]
+ ],
+ "static_type_map": [],
+ "tandem_garble_interop": [
+  [
+   "tandem_garble_interop",
+   null
+  ]
+ ],
+ "squark": [
+  [
+   "squark",
+   "rust"
+  ]
+ ],
+ "ssdeep": [
+  [
+   "ssdeep",
+   "rust"
+  ]
+ ],
+ "rtvm-interpreter": [
+  [
+   "rtvm-interpreter",
+   null
+  ]
+ ],
+ "raw-cpuid": [
+  [
+   "raw-cpuid",
+   null
+  ],
+  [
+   "raw_cpuid",
+   null
+  ]
+ ],
+ "sevenz-rust2": [
+  [
+   "sevenz-rust2",
+   null
+  ]
+ ],
+ "rustful": [
+  [
+   "rustful",
+   "rust"
+  ]
+ ],
+ "ruukh": [
+  [
+   "ruukh",
+   null
+  ]
+ ],
+ "tandem_http_client": [
+  [
+   "tandem_http_client",
+   null
+  ]
+ ],
+ "smallstr": [
+  [
+   "smallstr",
+   null
+  ]
+ ],
+ "static-alloc": [
+  [
+   "static-alloc",
+   null
+  ],
+  [
+   "static_alloc",
+   null
+  ]
+ ],
+ "sequoia-net": [
+  [
+   "sequoia-net",
+   null
+  ]
+ ],
+ "rulex": [
+  [
+   "rulex",
+   "regex"
+  ]
+ ],
+ "solicit": [
+  [
+   "solicit",
+   "http2"
+  ]
+ ],
+ "safe_core": [],
+ "rust-i18n-support": [
+  [
+   "rust-i18n-support",
+   null
+  ]
+ ],
+ "slack-morphism": [
+  [
+   "slack-morphism",
+   null
+  ]
+ ],
+ "streebog": [
+  [
+   "streebog",
+   null
+  ]
+ ],
+ "tsify-next": [
+  [
+   "tsify-next",
+   null
+  ],
+  [
+   "tsify",
+   "wasm"
+  ]
+ ],
+ "uncbv": [
+  [
+   "uncbv",
+   null
+  ]
+ ],
+ "unic-ucd-ident": [
+  [
+   "unic-ucd-ident",
+   null
+  ]
+ ],
+ "tokio-current-thread": [
+  [
+   "tokio-current-thread",
+   null
+  ]
+ ],
+ "unic-ucd-name_aliases": [
+  [
+   "unic-ucd-name_aliases",
+   null
+  ]
+ ],
+ "tracing_checks": [
+  [
+   "tracing_checks",
+   null
+  ],
+  [
+   "tracing-checks",
+   "rust"
+  ]
+ ],
+ "tree-sitter-perl-next": [
+  [
+   "tree-sitter-perl-next",
+   null
+  ]
+ ],
+ "try-mutex": [
+  [
+   "try-mutex",
+   null
+  ],
+  [
+   "try_mutex",
+   null
+  ]
+ ],
+ "ticketed_lock": [
+  [
+   "ticketed_lock",
+   null
+  ],
+  [
+   "ticketed lock",
+   "rust"
+  ]
+ ],
+ "unic-idna-mapping": [
+  [
+   "unic-idna-mapping",
+   null
+  ]
+ ],
+ "unic-ucd-segment": [
+  [
+   "unic-ucd-segment",
+   null
+  ]
+ ],
+ "unic-ucd-bidi": [
+  [
+   "unic-ucd-bidi",
+   null
+  ]
+ ],
+ "time_calibrators": [
+  [
+   "time_calibrators",
+   null
+  ]
+ ],
+ "unic-ucd-name": [
+  [
+   "unic-ucd-name",
+   null
+  ]
+ ],
+ "unic-ucd-age": [
+  [
+   "unic-ucd-age",
+   null
+  ]
+ ],
+ "unic-ucd-version": [
+  [
+   "unic-ucd-version",
+   null
+  ]
+ ],
+ "tinymember": [
+  [
+   "tinymember",
+   null
+  ]
+ ],
+ "threadalone": [
+  [
+   "threadalone",
+   null
+  ]
+ ],
+ "triton-vm": [
+  [
+   "triton-vm",
+   null
+  ],
+  [
+   "triton vm",
+   null
+  ]
+ ],
+ "unic-utils": [
+  [
+   "unic-utils",
+   null
+  ]
+ ],
+ "toxid": [
+  [
+   "toxid",
+   null
+  ]
+ ],
+ "unic-char-basics": [
+  [
+   "unic-char-basics",
+   null
+  ]
+ ],
+ "time_calibrator": [],
+ "toodee": [
+  [
+   "toodee",
+   null
+  ]
+ ],
+ "tor-circmgr": [
+  [
+   "tor-circmgr",
+   null
+  ]
+ ],
+ "tokio-rate-limit": [
+  [
+   "tokio-rate-limit",
+   null
+  ]
+ ],
+ "trillium-http": [
+  [
+   "trillium-http",
+   null
+  ]
+ ],
+ "unic-cli": [
+  [
+   "unic-cli",
+   null
+  ]
+ ],
+ "unic-ucd-case": [
+  [
+   "unic-ucd-case",
+   null
+  ]
+ ],
+ "unic-ucd-common": [
+  [
+   "unic-ucd-common",
+   null
+  ]
+ ],
+ "unic-ucd-core": [
+  [
+   "unic-ucd-core",
+   null
+  ]
+ ],
+ "unic-ucd-normal": [
+  [
+   "unic-ucd-normal",
+   null
+  ]
+ ],
+ "unic-ucd-category": [
+  [
+   "unic-ucd-category",
+   null
+  ]
+ ],
+ "tiny_future": [
+  [
+   "tiny-future",
+   "rust"
+  ]
+ ],
+ "tough": [
+  [
+   "tough",
+   "tuf"
+  ],
+  [
+   "tough",
+   "rust"
+  ],
+  [
+   "tough",
+   "crate"
+  ]
+ ],
+ "totally-safe-transmute": [
+  [
+   "totally-safe-transmute",
+   null
+  ],
+  [
+   "totally safe transmute",
+   null
+  ]
+ ],
+ "xitca-web": [
+  [
+   "xitca-web",
+   null
+  ],
+  [
+   "xitca web",
+   null
+  ]
+ ],
+ "tracing-ethers": [
+  [
+   "tracing-ethers",
+   null
+  ]
+ ],
+ "unic-emoji-char": [
+  [
+   "unic-emoji-char",
+   null
+  ]
+ ],
+ "traitobject": [
+  [
+   "traitobject",
+   null
+  ]
+ ],
+ "trillium-client": [
+  [
+   "trillium-client",
+   null
+  ]
+ ],
+ "unic-ucd-hangul": [
+  [
+   "unic-ucd-hangul",
+   null
+  ]
+ ],
+ "tree_magic": [
+  [
+   "tree-magic",
+   "rust"
+  ],
+  [
+   "tree magic",
+   "mime"
+  ]
+ ],
+ "tokio-uds": [
+  [
+   "tokio-uds",
+   null
+  ]
+ ],
+ "thex": [
+  [
+   "thex",
+   "rust"
+  ]
+ ],
+ "tk-http": [
+  [
+   "tk-http",
+   null
+  ]
+ ],
+ "toolshed": [
+  [
+   "toolshed",
+   "crate"
+  ],
+  [
+   "toolshed",
+   "rust"
+  ]
+ ],
+ "tokio-proto": [
+  [
+   "tokio-proto",
+   null
+  ]
+ ],
+ "tessera-tool": [
+  [
+   "tessera-tool",
+   null
+  ]
+ ],
+ "tectonic_xdv": [
+  [
+   "tectonic_xdv",
+   null
+  ]
+ ],
+ "unic-idna-punycode": [
+  [
+   "unic-idna-punycode",
+   null
+  ]
+ ],
+ "tremor-script": [
+  [
+   "tremor-script",
+   null
+  ],
+  [
+   "tremor script",
+   null
+  ]
+ ],
+ "unic-ucd-block": [
+  [
+   "unic-ucd-block",
+   null
+  ]
+ ],
+ "oxc_parser": [
+  [
+   "oxc_parser",
+   null
+  ],
+  [
+   "oxc-parser",
+   null
+  ]
+ ],
+ "async-openai": [
+  [
+   "async-openai",
+   null
+  ],
+  [
+   "async_openai",
+   null
+  ]
+ ],
+ "yew-router": [
+  [
+   "yew-router",
+   null
+  ]
+ ],
+ "swc_ecma_ast": [
+  [
+   "swc_ecma_ast",
+   null
+  ],
+  [
+   "swc-ecma-ast",
+   null
+  ]
+ ],
+ "ordered-hash-map": [
+  [
+   "ordered-hash-map",
+   null
+  ]
+ ],
+ "rust-bert": [
+  [
+   "rust-bert",
+   null
+  ],
+  [
+   "rust_bert",
+   null
+  ]
+ ],
+ "riscv-rt": [
+  [
+   "riscv-rt",
+   null
+  ],
+  [
+   "riscv_rt",
+   null
+  ]
+ ],
+ "napi-derive": [
+  [
+   "napi-derive",
+   null
+  ],
+  [
+   "napi_derive",
+   null
+  ]
+ ],
+ "stylist": [
+  [
+   "stylist",
+   "yew"
+  ],
+  [
+   "stylist",
+   "rust"
+  ]
+ ],
+ "xilem": [
+  [
+   "xilem",
+   null
+  ]
+ ],
+ "bevy_rapier3d": [
+  [
+   "bevy_rapier3d",
+   null
+  ],
+  [
+   "bevy rapier3d",
+   null
+  ]
+ ],
+ "swc_ecma_parser": [
+  [
+   "swc_ecma_parser",
+   null
+  ],
+  [
+   "swc-ecma-parser",
+   null
+  ]
+ ],
+ "AcceptXMR": [
+  [
+   "acceptxmr",
+   null
+  ],
+  [
+   "acceptxmr-rs",
+   null
+  ]
+ ],
+ "OrbTK": [
+  [
+   "orbtk",
+   null
+  ]
+ ],
+ "dfdx": [
+  [
+   "dfdx",
+   null
+  ]
+ ],
+ "oxc_allocator": [
+  [
+   "oxc_allocator",
+   null
+  ],
+  [
+   "oxc-allocator",
+   null
+  ]
+ ],
+ "embedded-graphics": [
+  [
+   "embedded-graphics",
+   null
+  ],
+  [
+   "embedded_graphics",
+   null
+  ]
+ ],
+ "subxt": [
+  [
+   "subxt",
+   null
+  ]
+ ],
+ "worker": [
+  [
+   "worker",
+   "cloudflare"
+  ],
+  [
+   "worker",
+   "wasm"
+  ]
+ ],
+ "floem": [
+  [
+   "floem",
+   "rust"
+  ],
+  [
+   "floem",
+   "lapce"
+  ]
+ ],
+ "kira": [
+  [
+   "kira",
+   "rust"
+  ],
+  [
+   "kira",
+   "audio"
+  ],
+  [
+   "kira",
+   "bevy"
+  ]
+ ],
+ "relm4": [
+  [
+   "relm4",
+   null
+  ]
+ ],
+ "deno_core": [
+  [
+   "deno_core",
+   null
+  ]
+ ],
+ "leptos_router": [
+  [
+   "leptos_router",
+   null
+  ],
+  [
+   "leptos-router",
+   null
+  ]
+ ],
+ "swc_common": [
+  [
+   "swc_common",
+   null
+  ],
+  [
+   "swc-common",
+   null
+  ]
+ ],
+ "perseus": [
+  [
+   "perseus",
+   "rust"
+  ],
+  [
+   "perseus",
+   "sycamore"
+  ]
+ ],
+ "tract-onnx": [
+  [
+   "tract-onnx",
+   null
+  ],
+  [
+   "tract_onnx",
+   null
+  ]
+ ],
+ "lightningcss": [
+  [
+   "lightningcss",
+   null
+  ],
+  [
+   "lightning css",
+   "parser"
+  ]
  ]
 }

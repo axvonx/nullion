@@ -63,6 +63,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Bayesian phase estimation": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called BPE, Bayesian quantum phase estimation",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Boson Sampling": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Quantum_algorithms",
@@ -90,6 +98,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Brassard-Høyer-Tapp collision algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called BHT collision finding",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "DQC1": [
   {
    "source": "https://en.wikipedia.org/wiki/Quantum_algorithm",
@@ -98,12 +114,42 @@
    "when": "2026-12-06"
   }
  ],
+ "Decoded quantum interferometry": [
+  {
+   "source": "url:https://quantumalgorithmzoo.org/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called DQI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Element distinctness": [
   {
    "source": "https://en.wikipedia.org/wiki/Quantum_algorithm",
    "text": "Element distinctness problem",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Farhi–Goldstone–Gutmann NAND tree algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called NAND tree algorithm, quantum NAND tree evaluation",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Faster amplitude estimation": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called FAE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Forrelation algorithm": [
@@ -146,6 +192,22 @@
    "when": "2026-12-07"
   }
  ],
+ "Grover's fixed-point search": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called pi/3 algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Grover-meets-Simon": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Grover meets Simon algorithm, Leander–May algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Grover–Rudolph state preparation": [
   {
    "source": "model memory",
@@ -177,12 +239,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Hallgren's algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Hallgren's algorithm for Pell's equation, Pell's equation algorithm, quantum Pell's equation algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Hamiltonian simulation": [
   {
    "source": "https://en.wikipedia.org/wiki/Quantum_algorithm",
    "text": "Hamiltonian simulation",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Hastings short path algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called short path algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Hidden linear function problem": [
@@ -252,6 +330,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Interaction picture simulation": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Low-Wiebe interaction picture",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Jones polynomial approximation": [
   {
    "source": "https://en.wikipedia.org/wiki/Quantum_algorithm",
@@ -266,6 +352,28 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Kerenidis–Prakash algorithm, quantum recommendation algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Krylov quantum diagonalization": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called QKSD, quantum Krylov",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Lin-Tong ground state preparation": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called near-optimal ground state preparation",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Linear Combination of Unitaries (LCU)": [
@@ -276,12 +384,56 @@
    "when": "2026-12-07"
   }
  ],
+ "Linear combination of Hamiltonian simulation": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called LCHS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "MNRS quantum walk framework": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MNRS, Magniez–Nayak–Roland–Santha algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "NAND tree evaluation algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Farhi-Goldstone-Gutmann algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Offline Simon's algorithm": [
+  {
+   "source": "url:https://quantumalgorithmzoo.org/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called offline Simon",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Projected variational quantum dynamics": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called pVQD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "QGAN": [
@@ -316,12 +468,34 @@
    "when": "2026-12-07"
   }
  ],
+ "Quantum Hamiltonian descent": [
+  {
+   "source": "url:https://quantumalgorithmzoo.org/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called QHD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Quantum Imaginary-Time Evolution": [
   {
    "source": "https://arxiv.org/html/2407.05178v1",
    "text": "QITE Q. Imaginary-Time Evolution",
    "via": "authority-finds.py (quantum-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Quantum Lanczos": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called QLanczos",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Quantum Semi-Definite Programming": [
@@ -340,12 +514,60 @@
    "when": "2026-12-07"
   }
  ],
+ "Quantum alternating operator ansatz": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called QAOAnsatz",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Quantum annealing": [
   {
    "source": "https://en.wikipedia.org/wiki/Quantum_annealing",
    "text": "Quantum physics-based metaheuristic for optimization problems",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Quantum complex exponential least squares": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called QCELS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Quantum eigenvalue transformation": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called QET, quantum eigenvalue transform",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Quantum equation of motion": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called qEOM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Quantum filter diagonalization": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called QFD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Quantum kernel estimation": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called QKE, quantum kernel estimator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Quantum natural gradient": [
@@ -356,12 +578,42 @@
    "when": "2026-12-21"
   }
  ],
+ "Quantum number field sieve": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Bernstein–Biasse–Mosca algorithm, low-resource quantum factoring algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Quantum simulated annealing": [
+  {
+   "source": "url:https://quantumalgorithmzoo.org/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called QSA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Quantum simulation by qubitization": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Quantum subspace expansion": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called QSE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Quantum walk": [
@@ -385,6 +637,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Quantum-enhanced Markov chain Monte Carlo": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called QeMCMC, quantum-enhanced MCMC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Quantum-selected configuration interaction": [
+  {
+   "source": "github:Qiskit/qiskit-addon-sqd README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called QSCI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Qubitization / Quantum Signal Processing": [
   {
    "source": "https://quantumoutpost.pages.dev/zoo",
@@ -393,12 +667,68 @@
    "when": "2026-12-06"
   }
  ],
+ "Ragavan-Vaikuntanathan algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called space-efficient Regev",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Recursive Fourier sampling": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Recursive QAOA": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called RQAOA, recursive quantum approximate optimization algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sample-based Krylov quantum diagonalization": [
+  {
+   "source": "github:Qiskit/qiskit-addon-sqd README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://quantum.cloud.ibm.com/learning/en/courses/quantum-diagonalization-algorithms",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SKQD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sample-based quantum diagonalization": [
+  {
+   "source": "github:Qiskit/qiskit-addon-sqd README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://quantum.cloud.ibm.com/learning/en/courses/quantum-diagonalization-algorithms",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SQD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Semiclassical quantum Fourier transform": [
@@ -454,6 +784,80 @@
    "text": "Trotterized Hamiltonian Simulation",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Van Dam's shifted Legendre symbol algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called van Dam-Hallgren-Ip",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Variable-time amplitude amplification": [
+  {
+   "source": "url:https://quantumalgorithmzoo.org/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Ambainis VTAA, VTAA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Variational fast forwarding": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called VFF",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Variational quantum classifier": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Quantum_machine_learning",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called VQC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Warm-start QAOA": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called WS-QAOA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Yamakawa-Zhandry algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called verifiable quantum advantage without structure",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "q-means": [
+  {
+   "source": "url:https://quantumalgorithmzoo.org/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called quantum k-means",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "quantum phase estimation": [

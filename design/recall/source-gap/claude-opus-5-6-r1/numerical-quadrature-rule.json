@@ -1,0 +1,501 @@
+{
+ "cid": "numerical-quadrature-rule",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "triangle and tetrahedron finite-element cubature",
+   "why": "Boost.Math implements only one-dimensional rules, and the general code trees have no finite-element tables.",
+   "answers": [
+    {
+     "name": "Dunavant triangle rules",
+     "aliases": [
+      "Dunavant",
+      "Dunavant quadrature"
+     ]
+    },
+    {
+     "name": "Strang–Fix rules",
+     "aliases": [
+      "Strang-Fix",
+      "Strang-Fix-Cowper"
+     ]
+    },
+    {
+     "name": "Keast rules",
+     "aliases": [
+      "Keast",
+      "Keast tetrahedron rules"
+     ]
+    },
+    {
+     "name": "Grundmann–Möller rules",
+     "aliases": [
+      "Grundmann-Moeller",
+      "Grundmann-Möller cubature"
+     ]
+    },
+    {
+     "name": "Witherden–Vincent rules",
+     "aliases": [
+      "Witherden-Vincent"
+     ]
+    },
+    {
+     "name": "Xiao–Gimbutas rules",
+     "aliases": [
+      "Xiao-Gimbutas"
+     ]
+    },
+    {
+     "name": "Wandzura–Xiao rules",
+     "aliases": [
+      "Wandzura",
+      "Wandzura-Xiao",
+      "Wandzura rules"
+     ]
+    },
+    {
+     "name": "Lyness–Jespersen rules",
+     "aliases": [
+      "Lyness-Jespersen"
+     ]
+    },
+    {
+     "name": "Cowper rules",
+     "aliases": [
+      "Cowper",
+      "Cowper triangle rules"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "sigma-py/quadpy",
+     "path": "README.md",
+     "why": "lists named schemes by domain"
+    },
+    {
+     "kind": "github",
+     "ref": "dealii/dealii",
+     "path": "include/deal.II/base/quadrature_lib.h",
+     "why": "finite-element rule classes with citations"
+    },
+    {
+     "kind": "github",
+     "ref": "FEniCS/basix",
+     "path": "cpp/basix/quadrature.h",
+     "why": "enumerates simplex scheme types"
+    }
+   ]
+  },
+  {
+   "kind": "quasi-Monte Carlo point sets and lattice rules",
+   "why": "Boost's quadrature headers cover deterministic one-dimensional integration, while low-discrepancy sequences live in random-number and statistics libraries.",
+   "answers": [
+    {
+     "name": "Sobol' sequence",
+     "aliases": [
+      "Sobol",
+      "Sobol sequence",
+      "LP-tau sequence"
+     ]
+    },
+    {
+     "name": "Halton sequence",
+     "aliases": [
+      "Halton"
+     ]
+    },
+    {
+     "name": "Hammersley point set",
+     "aliases": [
+      "Hammersley",
+      "Hammersley set",
+      "Hammersley sequence"
+     ]
+    },
+    {
+     "name": "Faure sequence",
+     "aliases": [
+      "Faure"
+     ]
+    },
+    {
+     "name": "Niederreiter sequence",
+     "aliases": [
+      "Niederreiter"
+     ]
+    },
+    {
+     "name": "Niederreiter–Xing sequence",
+     "aliases": [
+      "Niederreiter-Xing"
+     ]
+    },
+    {
+     "name": "Korobov lattice rule",
+     "aliases": [
+      "Korobov",
+      "Korobov rule"
+     ]
+    },
+    {
+     "name": "rank-1 lattice rule",
+     "aliases": [
+      "lattice rule",
+      "rank-one lattice rule"
+     ]
+    },
+    {
+     "name": "polynomial lattice rule",
+     "aliases": [
+      "polynomial lattice"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Low-discrepancy_sequence",
+     "path": "",
+     "why": "describes the main sequences"
+    },
+    {
+     "kind": "github",
+     "ref": "scipy/scipy",
+     "path": "scipy/stats/_qmc.py",
+     "why": "QMC engines and references"
+    },
+    {
+     "kind": "github",
+     "ref": "QMCSoftware/QMCSoftware",
+     "path": "README.md",
+     "why": "QMC library covering lattices and digital nets"
+    }
+   ]
+  },
+  {
+   "kind": "sphere, disk, cube and Gaussian-space cubature",
+   "why": "The sources stop at one-dimensional intervals, while these rules come from cubature tables and computational chemistry codes.",
+   "answers": [
+    {
+     "name": "Lebedev quadrature",
+     "aliases": [
+      "Lebedev",
+      "Lebedev grid",
+      "Lebedev-Laikov"
+     ]
+    },
+    {
+     "name": "McLaren's rule",
+     "aliases": [
+      "McLaren",
+      "McLaren sphere rule"
+     ]
+    },
+    {
+     "name": "Radon's rule",
+     "aliases": [
+      "Radon",
+      "Radon's formula",
+      "Radon seven-point formula"
+     ]
+    },
+    {
+     "name": "Hammer–Stroud rules",
+     "aliases": [
+      "Hammer-Stroud"
+     ]
+    },
+    {
+     "name": "Stroud's cube rules",
+     "aliases": [
+      "Stroud",
+      "Stroud cubature"
+     ]
+    },
+    {
+     "name": "Genz–Malik rule",
+     "aliases": [
+      "Genz-Malik",
+      "Genz-Malik cubature"
+     ]
+    },
+    {
+     "name": "Bažant–Oh rules",
+     "aliases": [
+      "Bazant-Oh"
+     ]
+    },
+    {
+     "name": "Smolyak sparse grid",
+     "aliases": [
+      "Smolyak",
+      "Smolyak quadrature",
+      "sparse grid quadrature"
+     ]
+    },
+    {
+     "name": "Padua points cubature",
+     "aliases": [
+      "Padua points"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "sigma-py/quadpy",
+     "path": "README.md",
+     "why": "sphere, disk, cube and n-space schemes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://people.math.sc.edu/Burkardt/m_src/stroud/stroud.html",
+     "path": "",
+     "why": "Stroud rules by region"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Lebedev_quadrature",
+     "path": "",
+     "why": "sphere quadrature reference"
+    }
+   ]
+  },
+  {
+   "kind": "oscillatory, singular and boundary-integral rules",
+   "why": "These are specialist rules from integral-equation and wave-scattering papers, of which Boost implements only a few such as Ooura's Fourier method.",
+   "answers": [
+    {
+     "name": "Filon quadrature",
+     "aliases": [
+      "Filon",
+      "Filon's method",
+      "Filon-type quadrature"
+     ]
+    },
+    {
+     "name": "Levin's method",
+     "aliases": [
+      "Levin",
+      "Levin collocation",
+      "Levin quadrature"
+     ]
+    },
+    {
+     "name": "Filon–Clenshaw–Curtis quadrature",
+     "aliases": [
+      "Filon-Clenshaw-Curtis"
+     ]
+    },
+    {
+     "name": "Longman's method",
+     "aliases": [
+      "Longman"
+     ]
+    },
+    {
+     "name": "Duffy transformation quadrature",
+     "aliases": [
+      "Duffy",
+      "Duffy transformation",
+      "Duffy rule"
+     ]
+    },
+    {
+     "name": "Telles quadrature",
+     "aliases": [
+      "Telles",
+      "Telles transformation"
+     ]
+    },
+    {
+     "name": "Alpert quadrature",
+     "aliases": [
+      "Alpert",
+      "hybrid Gauss-trapezoidal rule"
+     ]
+    },
+    {
+     "name": "Kapur–Rokhlin quadrature",
+     "aliases": [
+      "Kapur-Rokhlin"
+     ]
+    },
+    {
+     "name": "quadrature by expansion",
+     "aliases": [
+      "QBX"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Filon_quadrature",
+     "path": "",
+     "why": "oscillatory quadrature reference"
+    },
+    {
+     "kind": "github",
+     "ref": "dealii/dealii",
+     "path": "include/deal.II/base/quadrature_lib.h",
+     "why": "has Duffy and Telles rules"
+    },
+    {
+     "kind": "url",
+     "ref": "https://dlmf.nist.gov/3.5",
+     "path": "",
+     "why": "handbook section on quadrature, including oscillatory integrals"
+    }
+   ]
+  },
+  {
+   "kind": "classical hand-computation rules",
+   "why": "These equally spaced or equal-weight textbook formulas predate modern libraries, which favour Gaussian and double-exponential methods.",
+   "answers": [
+    {
+     "name": "Weddle's rule",
+     "aliases": [
+      "Weddle"
+     ]
+    },
+    {
+     "name": "Hardy's rule",
+     "aliases": [
+      "Hardy"
+     ]
+    },
+    {
+     "name": "Durand's rule",
+     "aliases": [
+      "Durand"
+     ]
+    },
+    {
+     "name": "Milne's rule",
+     "aliases": [
+      "Milne"
+     ]
+    },
+    {
+     "name": "Boole's rule",
+     "aliases": [
+      "Boole",
+      "Bode's rule"
+     ]
+    },
+    {
+     "name": "Simpson's 3/8 rule",
+     "aliases": [
+      "Simpson's second rule",
+      "three-eighths rule"
+     ]
+    },
+    {
+     "name": "Gregory's formula",
+     "aliases": [
+      "Gregory",
+      "Gregory quadrature",
+      "Gregory's rule"
+     ]
+    },
+    {
+     "name": "Chebyshev quadrature",
+     "aliases": [
+      "Chebyshev equal-weight quadrature"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://mathworld.wolfram.com/Newton-CotesFormulas.html",
+     "path": "",
+     "why": "lists named Newton–Cotes formulas"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Newton%E2%80%93Cotes_formulas",
+     "path": "",
+     "why": "tables of closed and open rules"
+    },
+    {
+     "kind": "url",
+     "ref": "https://people.math.sc.edu/Burkardt/m_src/quadrule/quadrule.html",
+     "path": "",
+     "why": "broad catalogue of one-dimensional rules"
+    }
+   ]
+  },
+  {
+   "kind": "probabilistic and kernel-based quadrature",
+   "why": "These come from machine learning and statistics papers, outside classical numerical libraries and system source trees.",
+   "answers": [
+    {
+     "name": "Bayesian quadrature",
+     "aliases": [
+      "Bayesian cubature",
+      "Bayes-Hermite quadrature"
+     ]
+    },
+    {
+     "name": "WSABI",
+     "aliases": [
+      "warped sequential active Bayesian integration"
+     ]
+    },
+    {
+     "name": "kernel quadrature",
+     "aliases": [
+      "kernel cubature"
+     ]
+    },
+    {
+     "name": "kernel herding",
+     "aliases": [
+      "herding"
+     ]
+    },
+    {
+     "name": "adaptive Gauss–Hermite quadrature",
+     "aliases": [
+      "AGHQ",
+      "adaptive Gauss-Hermite"
+     ]
+    },
+    {
+     "name": "unscented transform",
+     "aliases": [
+      "sigma-point rule",
+      "unscented transformation"
+     ]
+    },
+    {
+     "name": "spherical-radial cubature rule",
+     "aliases": [
+      "spherical-radial rule",
+      "cubature Kalman filter rule"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Bayesian_quadrature",
+     "path": "",
+     "why": "overview of Bayesian quadrature and variants"
+    },
+    {
+     "kind": "github",
+     "ref": "EmuKit/emukit",
+     "path": "emukit/quadrature/methods",
+     "why": "Bayesian quadrature methods including WSABI"
+    }
+   ]
+  }
+ ]
+}

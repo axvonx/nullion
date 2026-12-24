@@ -1,0 +1,571 @@
+{
+ "cid": "emulator",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Windows- and Mac-only home-computer emulators (Commodore, Amiga, Spectrum, BBC, Atari, Apple II)",
+   "why": "The repology sources package Unix or AmigaOS software and the wiki categories cover x86, DOS, Unix and consoles, so 8/16-bit emulators released only for Windows or Mac are missed.",
+   "answers": [
+    {
+     "name": "WinUAE",
+     "aliases": [
+      "Win UAE"
+     ]
+    },
+    {
+     "name": "CCS64",
+     "aliases": [
+      "CCS 64"
+     ]
+    },
+    {
+     "name": "AppleWin",
+     "aliases": [
+      "Apple Win"
+     ]
+    },
+    {
+     "name": "BeebEm",
+     "aliases": [
+      "Beeb Em"
+     ]
+    },
+    {
+     "name": "Spectaculator",
+     "aliases": []
+    },
+    {
+     "name": "Virtual ][",
+     "aliases": [
+      "Virtual II",
+      "Virtual 2"
+     ]
+    },
+    {
+     "name": "Altirra",
+     "aliases": []
+    },
+    {
+     "name": "vAmiga",
+     "aliases": [
+      "VirtualAmiga"
+     ]
+    },
+    {
+     "name": "WinSTon",
+     "aliases": [
+      "Winston"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+     "path": "",
+     "why": "lists emulators by emulated computer, any host"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Amiga emulators",
+     "path": "",
+     "why": "Amiga emulators on any host"
+    },
+    {
+     "kind": "github",
+     "ref": "Homebrew/homebrew-cask",
+     "path": "Casks",
+     "why": "packaged Mac apps, including emulators"
+    }
+   ]
+  },
+  {
+   "kind": "Emulators for phones and tablets",
+   "why": "No source covers Android or iOS software, so emulators distributed through app stores or as APKs are absent.",
+   "answers": [
+    {
+     "name": "DraStic",
+     "aliases": [
+      "DraStic DS Emulator",
+      "Drastic DS"
+     ]
+    },
+    {
+     "name": "Delta",
+     "aliases": [
+      "Delta Emulator"
+     ]
+    },
+    {
+     "name": "GBA4iOS",
+     "aliases": [
+      "GBA 4 iOS"
+     ]
+    },
+    {
+     "name": "AetherSX2",
+     "aliases": [
+      "Aether SX2"
+     ]
+    },
+    {
+     "name": "Skyline",
+     "aliases": [
+      "Skyline Emulator"
+     ]
+    },
+    {
+     "name": "iDOS",
+     "aliases": [
+      "iDOS 2",
+      "iDOS 3"
+     ]
+    },
+    {
+     "name": "UTM",
+     "aliases": [
+      "UTM SE"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Android emulation software",
+     "path": "",
+     "why": "emulators running on Android"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_video_game_console_emulators",
+     "path": "",
+     "why": "console emulators with host platforms"
+    }
+   ]
+  },
+  {
+   "kind": "Recent console emulators and successor forks",
+   "why": "The distribution snapshots and hand-kept wiki categories lag behind projects that appeared or were forked in the 2020s.",
+   "answers": [
+    {
+     "name": "shadPS4",
+     "aliases": [
+      "shad PS4"
+     ]
+    },
+    {
+     "name": "Azahar",
+     "aliases": [
+      "Azahar Emulator"
+     ]
+    },
+    {
+     "name": "Lime3DS",
+     "aliases": [
+      "Lime 3DS"
+     ]
+    },
+    {
+     "name": "xemu",
+     "aliases": [
+      "xemu Xbox emulator"
+     ]
+    },
+    {
+     "name": "Vita3K",
+     "aliases": [
+      "Vita 3K"
+     ]
+    },
+    {
+     "name": "DuckStation",
+     "aliases": [
+      "Duck Station"
+     ]
+    },
+    {
+     "name": "Xenia",
+     "aliases": [
+      "Xenia Canary"
+     ]
+    },
+    {
+     "name": "SkyEmu",
+     "aliases": [
+      "Sky Emu"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Homebrew/homebrew-cask",
+     "path": "Casks",
+     "why": "quickly updated package list"
+    },
+    {
+     "kind": "github",
+     "ref": "NixOS/nixpkgs",
+     "path": "pkgs/by-name",
+     "why": "large, current package tree"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_video_game_console_emulators",
+     "path": "",
+     "why": "grouped by console, including recent ones"
+    }
+   ]
+  },
+  {
+   "kind": "Japanese home-computer emulators (PC-98, PC-88, X68000, FM Towns, MSX)",
+   "why": "The sources are Western distributions and English categories, while these projects are mostly Japanese and packaged mainly in FreeBSD ports or Debian.",
+   "answers": [
+    {
+     "name": "Neko Project II",
+     "aliases": [
+      "np2",
+      "Neko Project 2",
+      "Neko Project"
+     ]
+    },
+    {
+     "name": "Neko Project 21/W",
+     "aliases": [
+      "np21w",
+      "Neko Project 21"
+     ]
+    },
+    {
+     "name": "QUASI88",
+     "aliases": [
+      "Quasi 88"
+     ]
+    },
+    {
+     "name": "XM6",
+     "aliases": [
+      "XM6 TypeG"
+     ]
+    },
+    {
+     "name": "XM7",
+     "aliases": []
+    },
+    {
+     "name": "Tsugaru",
+     "aliases": [
+      "FM Towns Emulator Tsugaru"
+     ]
+    },
+    {
+     "name": "blueMSX",
+     "aliases": [
+      "blue MSX"
+     ]
+    },
+    {
+     "name": "Anex86",
+     "aliases": [
+      "Anex 86"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "freebsd/freebsd-ports",
+     "path": "emulators",
+     "why": "ports directory with Japanese machine emulators"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+     "path": "",
+     "why": "has sections for Japanese computers"
+    }
+   ]
+  },
+  {
+   "kind": "Mainframe, minicomputer and vintage workstation emulators",
+   "why": "The sources lean towards games and PCs, with no category for historical big iron, commercial legacy-hardware emulators or museum projects.",
+   "answers": [
+    {
+     "name": "SIMH",
+     "aliases": [
+      "Open SIMH",
+      "OpenSIMH"
+     ]
+    },
+    {
+     "name": "KLH10",
+     "aliases": [
+      "KLH-10"
+     ]
+    },
+    {
+     "name": "DPS8M",
+     "aliases": [
+      "DPS-8/M simulator",
+      "DPS8/M"
+     ]
+    },
+    {
+     "name": "Charon",
+     "aliases": [
+      "CHARON-VAX",
+      "Stromasys Charon",
+      "CHARON-AXP"
+     ]
+    },
+    {
+     "name": "FLEX-ES",
+     "aliases": [
+      "FLEXES"
+     ]
+    },
+    {
+     "name": "ContrAlto",
+     "aliases": [
+      "Contr Alto"
+     ]
+    },
+    {
+     "name": "Previous",
+     "aliases": [
+      "Previous NeXT emulator"
+     ]
+    },
+    {
+     "name": "GXemul",
+     "aliases": [
+      "GX emul"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+     "path": "",
+     "why": "has mainframe, minicomputer and workstation sections"
+    },
+    {
+     "kind": "github",
+     "ref": "freebsd/freebsd-ports",
+     "path": "emulators",
+     "why": "packages historical system emulators"
+    }
+   ]
+  },
+  {
+   "kind": "Graphing and pocket calculator emulators",
+   "why": "Distributions often file these under maths or science, and no harvested wiki category covers calculators.",
+   "answers": [
+    {
+     "name": "Emu48",
+     "aliases": [
+      "Emu 48"
+     ]
+    },
+    {
+     "name": "x48",
+     "aliases": [
+      "x48ng"
+     ]
+    },
+    {
+     "name": "TilEm",
+     "aliases": [
+      "TilEm2",
+      "TilEm 2"
+     ]
+    },
+    {
+     "name": "TiEmu",
+     "aliases": [
+      "Ti Emu"
+     ]
+    },
+    {
+     "name": "Wabbitemu",
+     "aliases": [
+      "Wabbit Emu"
+     ]
+    },
+    {
+     "name": "CEmu",
+     "aliases": [
+      "CEmu TI-84 Plus CE"
+     ]
+    },
+    {
+     "name": "Nonpareil",
+     "aliases": []
+    },
+    {
+     "name": "x49gp",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.ticalc.org/pub/win/emulators/",
+     "path": "",
+     "why": "archive directory of TI calculator emulators"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.hpcalc.org/hp48/pc/emulators/",
+     "path": "",
+     "why": "archive directory of HP calculator emulators"
+    },
+    {
+     "kind": "github",
+     "ref": "freebsd/freebsd-ports",
+     "path": "emulators",
+     "why": "includes packaged calculator emulators"
+    }
+   ]
+  },
+  {
+   "kind": "Discontinued freeware console emulators of the 1990s and 2000s",
+   "why": "Closed Windows or DOS binaries never entered source-based distributions, and the wiki categories include only those with their own articles.",
+   "answers": [
+    {
+     "name": "NESticle",
+     "aliases": [
+      "Nesticle"
+     ]
+    },
+    {
+     "name": "Genecyst",
+     "aliases": []
+    },
+    {
+     "name": "UltraHLE",
+     "aliases": [
+      "Ultra HLE"
+     ]
+    },
+    {
+     "name": "Project64",
+     "aliases": [
+      "Project 64",
+      "PJ64"
+     ]
+    },
+    {
+     "name": "1964",
+     "aliases": [
+      "1964 emulator"
+     ]
+    },
+    {
+     "name": "No$GBA",
+     "aliases": [
+      "NO$GBA",
+      "No Cash GBA",
+      "nocash GBA"
+     ]
+    },
+    {
+     "name": "Kega Fusion",
+     "aliases": [
+      "Fusion",
+      "Kega"
+     ]
+    },
+    {
+     "name": "Chankast",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_video_game_console_emulators",
+     "path": "",
+     "why": "includes discontinued and closed emulators"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.zophar.net/consoles.html",
+     "path": "",
+     "why": "long-running archive sorted by console"
+    }
+   ]
+  },
+  {
+   "kind": "Classic Macintosh emulators",
+   "why": "Vintage Mac emulators run mostly on Mac, Windows or Amiga hosts and sit in a Macintosh wiki category that was not harvested.",
+   "answers": [
+    {
+     "name": "SheepShaver",
+     "aliases": [
+      "Sheep Shaver"
+     ]
+    },
+    {
+     "name": "Mini vMac",
+     "aliases": [
+      "minivmac",
+      "Mini v Mac"
+     ]
+    },
+    {
+     "name": "vMac",
+     "aliases": [
+      "v Mac"
+     ]
+    },
+    {
+     "name": "PearPC",
+     "aliases": [
+      "Pear PC"
+     ]
+    },
+    {
+     "name": "ShapeShifter",
+     "aliases": [
+      "Shape Shifter"
+     ]
+    },
+    {
+     "name": "SoftMac",
+     "aliases": [
+      "Soft Mac"
+     ]
+    },
+    {
+     "name": "DingusPPC",
+     "aliases": [
+      "Dingus PPC"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Macintosh platform emulators",
+     "path": "",
+     "why": "emulators of Macintosh hardware"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.emaculation.com/doku.php",
+     "path": "",
+     "why": "wiki dedicated to classic Mac emulation"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+     "path": "",
+     "why": "has an Apple Macintosh section"
+    }
+   ]
+  }
+ ]
+}

@@ -31,6 +31,14 @@
    "when": "2026-12-07"
   }
  ],
+ "3DEXPERIENCE": [
+  {
+   "source": "https://en.wikipedia.org/wiki/History_of_computer-aided_design",
+   "text": "3DEXPERIENCE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "3DLDF": [
   {
    "source": "https://en.wikipedia.org/wiki/3DLDF",
@@ -78,12 +86,42 @@
    "when": "2026-12-06"
   }
  ],
+ "APM Engine": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Geometric_modeling_kernel",
+   "text": "APM Engine",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "APM Studio": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Geometric_modeling_kernel",
+   "text": "APM Studio",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "ASi-Profile": [
   {
    "source": "https://en.wikipedia.org/wiki/ASi-Profile",
    "text": "3D CAD software by ITB Paul Schneider",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "ATMOS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/History_of_computer-aided_design",
+   "text": "ATMOS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Geometric_modeling_kernel",
+   "text": "ATMOS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "AVEVA E3D": [
@@ -99,6 +137,28 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Advance Steel": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Autodesk Advance Steel",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Alias FreeStyle": [
+  {
+   "source": "https://en.wikipedia.org/wiki/History_of_computer-aided_design",
+   "text": "FreeStyle",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Geometric_modeling_kernel",
+   "text": "FreeStyle",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Allegro": [
@@ -126,11 +186,41 @@
    "when": "2026-12-06"
   }
  ],
+ "Applicon BRAVO": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called BRAVO, BRAVO!, Bravo3",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Arcol": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Ashlar-Vellum": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Astree/Foucault2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/History_of_computer-aided_design",
+   "text": "Astree/Foucault2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Geometric_modeling_kernel",
+   "text": "Astree/Foucault2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "AutoCAD Electrical": [
@@ -146,6 +236,14 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "AutoCAD Mechanical": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "AutoCAD Plant 3D": [
@@ -179,6 +277,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Autodesk Forma": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Forma, Spacemaker",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Autokon": [
   {
    "source": "https://en.wikipedia.org/wiki/Autokon",
@@ -192,6 +298,14 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Bentley OpenPlant": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called OpenPlant",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "BlenderBIM": [
@@ -254,6 +368,30 @@
    "when": "2026-12-06"
   }
  ],
+ "CADMATIC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CADWorx": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CADWorx Plant",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CADian": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "CAESES": [
   {
    "source": "unknown",
@@ -274,6 +412,14 @@
    "when": "2026-12-06"
   }
  ],
+ "CAXA": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called CAXA CAD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "CGAL": [
   {
    "source": "model memory",
@@ -288,6 +434,18 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Geometric_modeling_kernel",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called CGM Modeler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "CLO3D": [
@@ -295,6 +453,18 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/History_of_computer-aided_design",
+   "text": "Clo3D",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Geometric_modeling_kernel",
+   "text": "Clo3D",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "COMOS": [
@@ -320,6 +490,20 @@
    "when": "2026-12-06"
   }
  ],
+ "CR-2000": [
+  {
+   "source": "https://en.wikipedia.org/wiki/History_of_computer-aided_design",
+   "text": "CR-2000",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Geometric_modeling_kernel",
+   "text": "CR-2000",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "CadQuery": [
   {
    "source": "model memory",
@@ -341,6 +525,42 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Calma": [
+  {
+   "source": "https://en.wikipedia.org/wiki/History_of_computer-aided_design",
+   "text": "Calma",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cascade Studio": [
+  {
+   "source": "github:Irev-Dev/curated-code-cad README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CascadeStudio",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Chili3D": [
+  {
+   "source": "url:https://github.com/topics/cad",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Chili 3D",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "CircuitLogix": [
@@ -389,6 +609,20 @@
    "when": "2026-12-06"
   }
  ],
+ "Convergence Geometric Modeler": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Geometric_modeling_kernel",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CGM, CGM Core Modeler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "CoolSPICE": [
   {
    "source": "https://en.wikipedia.org/wiki/CoolSPICE",
@@ -420,6 +654,26 @@
    "when": "2026-12-06"
   }
  ],
+ "Curv": [
+  {
+   "source": "github:Irev-Dev/curated-code-cad README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://github.com/topics/openscad",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Delcam": [
   {
    "source": "batch-00.txt line 154",
@@ -427,6 +681,20 @@
    "under": "Wikipedia Category:Computer-aided design software (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Delta Design": [
+  {
+   "source": "https://en.wikipedia.org/wiki/History_of_computer-aided_design",
+   "text": "Delta Design",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Geometric_modeling_kernel",
+   "text": "Delta Design",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "DraftSight": [
@@ -445,12 +713,58 @@
    "when": "2026-12-07"
   }
  ],
+ "Dune 3D": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called dune3d",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "EEsof": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_EDA_software",
    "text": "EEsof",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "EPLAN Electric P8": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called EPLAN",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ESPRIT": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Geometric_modeling_kernel",
+   "text": "ESPRIT Extra CAD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "European Solid Modeller (ESM)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Geometric_modeling_kernel",
+   "text": "European Solid Modeller ESM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FINE MEP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/History_of_computer-aided_design",
+   "text": "FINE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Geometric_modeling_kernel",
+   "text": "FINE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "FREE!ship": [
@@ -474,6 +788,26 @@
    "text": "Flux.ai",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/History_of_computer-aided_design",
+   "text": "flux",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Fornjot": [
+  {
+   "source": "github:Irev-Dev/curated-code-cad README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "FreeRouting": [
@@ -484,11 +818,27 @@
    "when": "2026-12-06"
   }
  ],
+ "Fujitsu ICAD": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Fusion 360": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Generic CADD": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Generic CAD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Geomagic": [
@@ -497,6 +847,28 @@
    "text": "3D engineering and graphics software",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Geopter": [
+  {
+   "source": "https://en.wikipedia.org/wiki/History_of_computer-aided_design",
+   "text": "Geopter",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Geometric_modeling_kernel",
+   "text": "Geopter",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gerber AccuMark": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AccuMark",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "GibbsCAM": [
@@ -513,6 +885,26 @@
    "text": "Finite-element mesh generator",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Granite": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Geometric_modeling_kernel",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PTC Granite",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Geometric_modeling_kernel",
+   "text": "GRANITE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Graphisoft MEP Modeler": [
@@ -560,6 +952,20 @@
    "when": "2026-12-06"
   }
  ],
+ "Jw_cad": [
+  {
+   "source": "url:https://ja.wikipedia.org/wiki/CAD",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called JWCAD, JWW, jwcad",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "K3 kernel": [
   {
    "source": "unknown",
@@ -572,6 +978,40 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "KCM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Geometric_modeling_kernel",
+   "text": "KCM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "KLayout": [
+  {
+   "source": "github:TM90/awesome-hwd-tools README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:aolofsson/awesome-opensource-hardware README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://packages.debian.org/stable/electronics/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called K Layout",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "KOMPAS-3D": [
@@ -587,6 +1027,12 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Geometric_modeling_kernel",
+   "text": "KOMPAS-Builder",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "KTechLab": [
@@ -702,6 +1148,20 @@
    "when": "2026-12-06"
   }
  ],
+ "ManifoldCAD": [
+  {
+   "source": "github:Irev-Dev/curated-code-cad README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Materialise Mimics": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Computer-aided_design_software",
@@ -729,6 +1189,22 @@
    "under": "Wikipedia Category:3D graphics software (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "MatrixGold": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Gemvision Matrix",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Maxsurf": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Mecabricks": [
@@ -794,6 +1270,14 @@
    "when": "2026-12-06"
   }
  ],
+ "NAPA": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "NI Ultiboard and Multisim": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_EDA_software",
@@ -809,12 +1293,62 @@
    "when": "2026-12-06"
   }
  ],
+ "OSLO": [
+  {
+   "source": "https://en.wikipedia.org/wiki/History_of_computer-aided_design",
+   "text": "OSLO",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Geometric_modeling_kernel",
+   "text": "OSLO",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ondsel ES": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Ondsel",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "OpenBuildings Designer": [
+  {
+   "source": "url:https://www.bentley.com/software/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AECOsim Building Designer, OpenBuildings",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "OpenJSCAD": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "OpenPlant Modeler": [
+  {
+   "source": "url:https://www.bentley.com/software/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called OpenPlant",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "OpenROAD": [
@@ -840,6 +1374,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Optitex": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Oregano": [
   {
    "source": "batch-00.txt line 617",
@@ -863,12 +1405,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Overdrive": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Geometric_modeling_kernel",
+   "text": "Overdrive",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "PADL-2": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "PASSAT": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Geometric_modeling_kernel",
+   "text": "PASSAT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "PCB-Investigator": [
@@ -906,6 +1464,28 @@
    "under": "Wikipedia Category:3D graphics software (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "PDGS": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/History_of_computer-aided_design",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Ford PDGS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PRONTO": [
+  {
+   "source": "https://en.wikipedia.org/wiki/History_of_computer-aided_design",
+   "text": "PRONTO",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "PSpice": [
@@ -974,11 +1554,39 @@
    "when": "2026-12-06"
   }
  ],
+ "RSDC APM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Geometric_modeling_kernel",
+   "text": "RSDC APM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Renga": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Replicad": [
+  {
+   "source": "github:Irev-Dev/curated-code-cad README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://github.com/topics/code-cad",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Revit Structure": [
@@ -987,6 +1595,14 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SDS/2": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "SMLib": [
@@ -1016,6 +1632,14 @@
    "text": "Structural engineering software",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "STRIM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Strim100",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Salome": [
@@ -1056,6 +1680,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Seamly2D": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Seamly",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SelfCAD": [
   {
    "source": "model memory",
@@ -1064,12 +1696,28 @@
    "when": "2026-12-06"
   }
  ],
+ "ShipConstructor": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Ship Constructor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Silvaco": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_EDA_software",
    "text": "Silvaco",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Sketchpad III": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Sketchpad 3",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "SmartCAM": [
@@ -1088,6 +1736,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Snaptrude": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SolidCAM": [
   {
    "source": "model memory",
@@ -1096,12 +1752,62 @@
    "when": "2026-12-06"
   }
  ],
+ "SolidFace": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Geometric_modeling_kernel",
+   "text": "SolidFace",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SolidPython": [
+  {
+   "source": "github:Irev-Dev/curated-code-cad README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://github.com/topics/openscad",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SolidPython2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SteamCAD": [
+  {
+   "source": "https://en.wikipedia.org/wiki/History_of_computer-aided_design",
+   "text": "SteamCAD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Geometric_modeling_kernel",
+   "text": "SteamCAD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "T-Square": [
   {
    "source": "https://en.wikipedia.org/wiki/T-Square_%28software%29",
    "text": "Early technical drawing program",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "TECHTRAN": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Geometric_modeling_kernel",
+   "text": "TECHTRAN",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "TINA": [
@@ -1119,6 +1825,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Tanner L-Edit": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called L-Edit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Tecnomatix": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Computer-aided_design_software",
@@ -1132,6 +1846,14 @@
    "under": "Wikipedia Category:Computer-aided design software (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Teigha Platform": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Geometric_modeling_kernel",
+   "text": "Teigha Platform",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "TransMagic": [
@@ -1180,6 +1902,14 @@
    "text": "Verilog-to-Routing",
    "via": "authority-finds.py (cad-software.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "VersaCAD": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Versa CAD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Vivado": [
@@ -1261,11 +1991,37 @@
    "when": "2026-12-06"
   }
  ],
+ "Xschem": [
+  {
+   "source": "github:aolofsson/awesome-opensource-hardware README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://packages.debian.org/stable/electronics/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "ZEISS Reverse Engineering": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Geometric_modeling_kernel",
+   "text": "Zeiss Reverse Engineering",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "ZW3D": [
@@ -1275,12 +2031,12 @@
    "when": "2026-12-06"
   }
  ],
- "Zemax": [
+ "Zoo Design Studio": [
   {
-   "source": "https://en.wikipedia.org/wiki/Zemax",
-   "text": "Optical design software",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called KCL, KittyCAD, Zoo, Zoo Modeling App",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "atopile": [
@@ -1299,11 +2055,33 @@
    "when": "2026-12-06"
   }
  ],
+ "exocad": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called exocad DentalCAD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "gCAD3D": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "gdsfactory": [
+  {
+   "source": "github:aolofsson/awesome-opensource-hardware README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called gds factory",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "libfive": [
@@ -1312,6 +2090,14 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "nTop": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called nTopology",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "nanoCAD": [
@@ -1326,6 +2112,20 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "pythonOCC": [
+  {
+   "source": "github:Irev-Dev/curated-code-cad README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called pythonocc-core",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "truck": [

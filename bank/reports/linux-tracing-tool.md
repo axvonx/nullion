@@ -96,3 +96,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/linux-tracing-tool.md: 2.
 - Left for you in the Inbox: 13 (12 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 04:39 UTC (Sonnet; its 27 unsure to Opus, which answered 24; precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.))
+
+- Accepted into their suggested tiers as (auto), no source names them (33): Pernosco, perf trace, EZTrace, FunctionTrace, GPUVis, Intel Trace Analyzer and Collector, Java Flight Recorder, Jumpshot, LTTV, LTTng Scope, NVIDIA Nsight Systems, OTF2, Omnitrace, OpenCSD, ROCTracer, TAU, Traceshark, Tracy, VampirTrace, ViTE, dotnet-trace, go tool trace, ipftrace2, latency-collector, libipt, lurk, simple-pt, sotruss, tracexec, HUATUO, Kindling, Retis, wachy.
+- Folded into an existing answer as an alias (2): perf script -> perf, ETM -> CoreSight.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/linux-tracing-tool.md: 27.
+- Left for you in the Inbox: 17 (16 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

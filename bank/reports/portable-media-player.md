@@ -261,3 +261,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/portable-media-player.md: 2.
 - Left for you in the Inbox: 5 (5 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 01:01 UTC (Sonnet; its 31 unsure to Opus, which answered 28; precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.))
+
+- Accepted into their suggested tiers as (auto), no source names them (37): Disney Mix Stick, HiFi Walker, HiFiMAN, I-Jam, Innioasis, Insignia Pilot, Insignia Sport, Intel Pocket Concert, JVC Alneo, Juice Box, Kenwood Media Keg, Luxury & Precision, Meizu MiniPlayer, Mighty Vibe, MintyMP3, MusicGremlin, Network Walkman, Nike PSA Play, Panasonic D-snap, Questyle, RaveMP, Ruizu, Slacker Portable, Snowsky, Sports Walkman, Surfans, Tangara, Tempotec, TrekStor i.Beat, Walkman One, Wampy, We Are Rewind, YAMPP, emCORE, ibiza Rhapsody, mobiBLU, xDuoo.
+- Folded into an existing answer as an alias (10): Video Walkman -> Walkman, Archos FM Recorder -> Archos Jukebox, Archos Recorder -> Archos Jukebox, Creative ZEN Mozaic -> Creative Zen, Creative ZEN X-Fi 2 -> Creative Zen, Creative ZEN X-Fi 3 -> Creative Zen, Creative ZEN Vision:M -> Creative Zen, Creative ZEN X-Fi Style -> Creative Zen, Creative ZEN V -> Creative Zen, Dell DJ Port -> Dell Digital Jukebox.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/portable-media-player.md: 18.
+- Left for you in the Inbox: 5 (5 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

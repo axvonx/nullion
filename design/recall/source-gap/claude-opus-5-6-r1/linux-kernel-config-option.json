@@ -1,0 +1,732 @@
+{
+ "cid": "linux-kernel-config-option",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "driver families and device subsystems",
+   "why": "The listings cover only fs, net, security and mm, so nothing under drivers/ or sound/ is enumerated.",
+   "answers": [
+    {
+     "name": "ALSA",
+     "aliases": [
+      "Advanced Linux Sound Architecture",
+      "SND"
+     ]
+    },
+    {
+     "name": "DRM",
+     "aliases": [
+      "Direct Rendering Manager"
+     ]
+    },
+    {
+     "name": "NVMe",
+     "aliases": [
+      "NVM Express",
+      "NVM Express block device"
+     ]
+    },
+    {
+     "name": "Watchdog timer",
+     "aliases": [
+      "watchdog",
+      "watchdog timer support"
+     ]
+    },
+    {
+     "name": "I2C",
+     "aliases": [
+      "I2C support",
+      "IIC"
+     ]
+    },
+    {
+     "name": "VFIO",
+     "aliases": [
+      "Virtual Function I/O",
+      "VFIO userspace driver framework"
+     ]
+    },
+    {
+     "name": "InfiniBand",
+     "aliases": [
+      "InfiniBand support",
+      "RDMA"
+     ]
+    },
+    {
+     "name": "Industrial I/O",
+     "aliases": [
+      "IIO",
+      "Industrial I/O support"
+     ]
+    },
+    {
+     "name": "Framebuffer console",
+     "aliases": [
+      "fbcon",
+      "framebuffer console support"
+     ]
+    },
+    {
+     "name": "GPIO",
+     "aliases": [
+      "GPIO support",
+      "gpiolib"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers",
+     "why": "one directory per driver family"
+    },
+    {
+     "kind": "local",
+     "ref": "src/linux/drivers/Kconfig",
+     "path": "",
+     "why": "sources every driver family menu"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "sound/Kconfig",
+     "why": "sound and ALSA prompts"
+    }
+   ]
+  },
+  {
+   "kind": "CPU, architecture and vulnerability mitigation features",
+   "why": "These prompts live in arch/*/Kconfig, which none of the listed directories include.",
+   "answers": [
+    {
+     "name": "Page table isolation",
+     "aliases": [
+      "PTI",
+      "KPTI",
+      "kernel page-table isolation"
+     ]
+    },
+    {
+     "name": "Retpoline",
+     "aliases": [
+      "retpolines",
+      "MITIGATION_RETPOLINE"
+     ]
+    },
+    {
+     "name": "SMP",
+     "aliases": [
+      "symmetric multiprocessing",
+      "symmetric multi-processing support"
+     ]
+    },
+    {
+     "name": "NUMA",
+     "aliases": [
+      "NUMA support",
+      "non-uniform memory access"
+     ]
+    },
+    {
+     "name": "Intel SGX",
+     "aliases": [
+      "SGX",
+      "Software Guard Extensions"
+     ]
+    },
+    {
+     "name": "AMD Secure Memory Encryption",
+     "aliases": [
+      "SME",
+      "AMD SME",
+      "AMD_MEM_ENCRYPT"
+     ]
+    },
+    {
+     "name": "Shadow stack",
+     "aliases": [
+      "user shadow stack",
+      "X86 userspace shadow stack"
+     ]
+    },
+    {
+     "name": "Memory Tagging Extension",
+     "aliases": [
+      "MTE",
+      "ARM64 MTE"
+     ]
+    },
+    {
+     "name": "x32 ABI",
+     "aliases": [
+      "x32",
+      "x32 ABI for 64-bit mode"
+     ]
+    },
+    {
+     "name": "EFI stub",
+     "aliases": [
+      "EFI stub support",
+      "EFISTUB"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/x86/Kconfig",
+     "why": "x86 features and mitigations"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/arm64/Kconfig",
+     "why": "arm64 architectural features"
+    },
+    {
+     "kind": "local",
+     "ref": "src/linux/arch/Kconfig",
+     "path": "",
+     "why": "cross-architecture features"
+    }
+   ]
+  },
+  {
+   "kind": "block layer, device mapper, RAID and I/O schedulers",
+   "why": "Storage options sit in block/ and drivers/md, between the listed fs and mm directories.",
+   "answers": [
+    {
+     "name": "Device mapper",
+     "aliases": [
+      "DM",
+      "device mapper support"
+     ]
+    },
+    {
+     "name": "dm-crypt",
+     "aliases": [
+      "crypt target",
+      "crypt target support"
+     ]
+    },
+    {
+     "name": "dm-verity",
+     "aliases": [
+      "verity target",
+      "verity target support"
+     ]
+    },
+    {
+     "name": "bcache",
+     "aliases": [
+      "block device as cache"
+     ]
+    },
+    {
+     "name": "BFQ",
+     "aliases": [
+      "BFQ I/O scheduler",
+      "Budget Fair Queueing"
+     ]
+    },
+    {
+     "name": "Kyber",
+     "aliases": [
+      "Kyber I/O scheduler"
+     ]
+    },
+    {
+     "name": "mq-deadline",
+     "aliases": [
+      "MQ deadline I/O scheduler",
+      "deadline"
+     ]
+    },
+    {
+     "name": "Software RAID",
+     "aliases": [
+      "md",
+      "RAID support",
+      "md RAID"
+     ]
+    },
+    {
+     "name": "Loop device",
+     "aliases": [
+      "loopback device",
+      "loopback device support"
+     ]
+    },
+    {
+     "name": "Network block device",
+     "aliases": [
+      "NBD",
+      "network block device support"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/md/Kconfig",
+     "why": "RAID, bcache and dm targets"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "block/Kconfig.iosched",
+     "why": "I/O schedulers"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/block/Kconfig",
+     "why": "loop, NBD and other block devices"
+    }
+   ]
+  },
+  {
+   "kind": "core kernel features from init/ and kernel/",
+   "why": "The kernel's own core options are prompts inside init/Kconfig and kernel/Kconfig.*, not directory names in the listed paths.",
+   "answers": [
+    {
+     "name": "io_uring",
+     "aliases": [
+      "IO uring support"
+     ]
+    },
+    {
+     "name": "Auditing",
+     "aliases": [
+      "audit",
+      "auditing support"
+     ]
+    },
+    {
+     "name": "Pressure stall information",
+     "aliases": [
+      "PSI",
+      "pressure stall information tracking"
+     ]
+    },
+    {
+     "name": "Checkpoint/restore",
+     "aliases": [
+      "checkpoint restore",
+      "checkpoint/restore support"
+     ]
+    },
+    {
+     "name": "BSD process accounting",
+     "aliases": [
+      "process accounting",
+      "BSD accounting"
+     ]
+    },
+    {
+     "name": "sched_ext",
+     "aliases": [
+      "extensible scheduling class",
+      "SCX"
+     ]
+    },
+    {
+     "name": "Core scheduling",
+     "aliases": [
+      "core scheduling for SMT",
+      "SCHED_CORE"
+     ]
+    },
+    {
+     "name": "System V IPC",
+     "aliases": [
+      "SysV IPC",
+      "SYSVIPC"
+     ]
+    },
+    {
+     "name": "POSIX message queues",
+     "aliases": [
+      "POSIX mqueue",
+      "mqueue"
+     ]
+    },
+    {
+     "name": "Tickless idle",
+     "aliases": [
+      "NO_HZ",
+      "dynticks",
+      "tickless"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "init/Kconfig",
+     "why": "general setup features"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "kernel/Kconfig.preempt",
+     "why": "preemption, core scheduling, sched_ext"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "kernel/time/Kconfig",
+     "why": "tick and timer options"
+    }
+   ]
+  },
+  {
+   "kind": "debugging, self-test and hardening options",
+   "why": "They are prompts in lib/Kconfig.* and security/Kconfig.hardening, so directory listings and the tracer and sanitizer heads miss most of them.",
+   "answers": [
+    {
+     "name": "Magic SysRq",
+     "aliases": [
+      "SysRq",
+      "magic SysRq key"
+     ]
+    },
+    {
+     "name": "KUnit",
+     "aliases": [
+      "kernel unit testing"
+     ]
+    },
+    {
+     "name": "KCSAN",
+     "aliases": [
+      "Kernel Concurrency Sanitizer"
+     ]
+    },
+    {
+     "name": "Fault injection",
+     "aliases": [
+      "fault-injection framework"
+     ]
+    },
+    {
+     "name": "Dynamic debug",
+     "aliases": [
+      "dyndbg",
+      "dynamic printk"
+     ]
+    },
+    {
+     "name": "debugfs",
+     "aliases": [
+      "debug filesystem"
+     ]
+    },
+    {
+     "name": "Kmemleak",
+     "aliases": [
+      "kernel memory leak detector"
+     ]
+    },
+    {
+     "name": "Soft lockup detector",
+     "aliases": [
+      "softlockup detector",
+      "detect soft lockups"
+     ]
+    },
+    {
+     "name": "Fortify source",
+     "aliases": [
+      "FORTIFY_SOURCE",
+      "hardened string functions"
+     ]
+    },
+    {
+     "name": "Hardened usercopy",
+     "aliases": [
+      "usercopy hardening"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "lib/Kconfig.debug",
+     "why": "main kernel hacking menu"
+    },
+    {
+     "kind": "local",
+     "ref": "src/linux/Documentation/dev-tools",
+     "path": "",
+     "why": "one document per debugging tool"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "security/Kconfig",
+     "why": "usercopy and fortify hardening"
+    }
+   ]
+  },
+  {
+   "kind": "TCP congestion control, packet schedulers and tunnels",
+   "why": "Listing net/ gives protocol directories, while these are prompts one level down in net/sched, net/ipv4 and drivers/net.",
+   "answers": [
+    {
+     "name": "BBR",
+     "aliases": [
+      "BBR TCP",
+      "TCP BBR"
+     ]
+    },
+    {
+     "name": "CUBIC",
+     "aliases": [
+      "CUBIC TCP",
+      "TCP CUBIC"
+     ]
+    },
+    {
+     "name": "TCP Vegas",
+     "aliases": [
+      "Vegas"
+     ]
+    },
+    {
+     "name": "FQ-CoDel",
+     "aliases": [
+      "fq_codel",
+      "Fair Queue Controlled Delay"
+     ]
+    },
+    {
+     "name": "CAKE",
+     "aliases": [
+      "sch_cake",
+      "Common Applications Kept Enhanced"
+     ]
+    },
+    {
+     "name": "HTB",
+     "aliases": [
+      "Hierarchical Token Bucket"
+     ]
+    },
+    {
+     "name": "netem",
+     "aliases": [
+      "network emulator"
+     ]
+    },
+    {
+     "name": "SYN cookies",
+     "aliases": [
+      "TCP syncookies",
+      "syncookies"
+     ]
+    },
+    {
+     "name": "VXLAN",
+     "aliases": [
+      "Virtual eXtensible Local Area Network"
+     ]
+    },
+    {
+     "name": "TUN/TAP",
+     "aliases": [
+      "TUN",
+      "TAP",
+      "universal TUN/TAP device driver"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "net/sched/Kconfig",
+     "why": "all queueing disciplines"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "net/ipv4/Kconfig",
+     "why": "congestion control and SYN cookies"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/net/Kconfig",
+     "why": "virtual network devices and tunnels"
+    }
+   ]
+  },
+  {
+   "kind": "virtualization and hypervisor guest support",
+   "why": "KVM, Xen, Hyper-V and virtio options live in arch/*/kvm and drivers/, outside every listed directory.",
+   "answers": [
+    {
+     "name": "KVM",
+     "aliases": [
+      "Kernel-based Virtual Machine"
+     ]
+    },
+    {
+     "name": "Xen guest support",
+     "aliases": [
+      "Xen"
+     ]
+    },
+    {
+     "name": "Hyper-V guest support",
+     "aliases": [
+      "Hyper-V",
+      "Microsoft Hyper-V client drivers"
+     ]
+    },
+    {
+     "name": "virtio-balloon",
+     "aliases": [
+      "virtio balloon driver",
+      "memory balloon"
+     ]
+    },
+    {
+     "name": "virtio-blk",
+     "aliases": [
+      "virtio block driver"
+     ]
+    },
+    {
+     "name": "virtio-net",
+     "aliases": [
+      "virtio network driver"
+     ]
+    },
+    {
+     "name": "vhost-net",
+     "aliases": [
+      "vhost",
+      "host kernel accelerator for virtio net"
+     ]
+    },
+    {
+     "name": "Intel TDX",
+     "aliases": [
+      "TDX",
+      "Trust Domain Extensions"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/x86/kvm/Kconfig",
+     "why": "KVM options"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/virtio/Kconfig",
+     "why": "virtio drivers"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/vhost/Kconfig",
+     "why": "vhost accelerators"
+    }
+   ]
+  },
+  {
+   "kind": "long-removed features",
+   "why": "The listings read only the current tree, so options deleted from mainline no longer appear even though the scope accepts them.",
+   "answers": [
+    {
+     "name": "devfs",
+     "aliases": [
+      "/dev file system",
+      "device file system"
+     ]
+    },
+    {
+     "name": "ReiserFS",
+     "aliases": [
+      "Reiser3",
+      "reiserfs support"
+     ]
+    },
+    {
+     "name": "DECnet",
+     "aliases": [
+      "DECnet support"
+     ]
+    },
+    {
+     "name": "IPX",
+     "aliases": [
+      "IPX protocol",
+      "Internetwork Packet Exchange"
+     ]
+    },
+    {
+     "name": "Econet",
+     "aliases": [
+      "Acorn Econet",
+      "Acorn Econet/AUN protocols"
+     ]
+    },
+    {
+     "name": "IrDA",
+     "aliases": [
+      "infrared",
+      "IrDA subsystem support"
+     ]
+    },
+    {
+     "name": "SLOB",
+     "aliases": [
+      "SLOB allocator",
+      "Simple List Of Blocks"
+     ]
+    },
+    {
+     "name": "SLAB",
+     "aliases": [
+      "SLAB allocator"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://raw.githubusercontent.com/torvalds/linux/v2.6.12/net/Kconfig",
+     "path": "",
+     "why": "old network protocols"
+    },
+    {
+     "kind": "url",
+     "ref": "https://raw.githubusercontent.com/torvalds/linux/v2.6.12/fs/Kconfig",
+     "path": "",
+     "why": "old filesystems including devfs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://raw.githubusercontent.com/torvalds/linux/v4.19/init/Kconfig",
+     "path": "",
+     "why": "SLAB and SLOB allocator choices"
+    }
+   ]
+  }
+ ]
+}

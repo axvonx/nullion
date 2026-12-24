@@ -1,0 +1,25 @@
+--- opus call, 29s, exit 0, prompt 9345 chars, stdout 8636 chars
+s": ["Facebook Gorilla", "Beringei"]},
+{"name": "M3", "aliases": ["Uber M3"]},
+{"name": "Scuba", "aliases": ["Facebook Scuba"]},
+{"name": "Canopy", "aliases": ["Facebook Canopy"]}
+], "sources": [
+{"kind": "url", "ref": "https://sre.google/sre-book/practical-alerting/", "path": "", "why": "covers Borgmon and its descendants"},
+{"kind": "url", "ref": "https://www.vldb.org/pvldb/vol13/p3181-adams.pdf", "path": "", "why": "Monarch paper, whose related work names peer systems"}
+]},
+{"kind": "historical Unix, cluster and grid monitors", "why": "They were abandoned or superseded before the current distro snapshots, so package sections dropped them or never had them.", "answers": [
+{"name": "NetSaint", "aliases": ["Net Saint"]},
+{"name": "Hobbit", "aliases": ["Hobbit Monitor", "Xymon"]},
+{"name": "Big Sister", "aliases": ["BigSister"]},
+{"name": "mon", "aliases": ["mon service monitoring daemon"]},
+{"name": "Supermon", "aliases": []},
+{"name": "MonALISA", "aliases": ["Mona Lisa"]},
+{"name": "Cricket", "aliases": []},
+{"name": "Spong", "aliases": []},
+{"name": "Sun Management Center", "aliases": ["SunMC", "Sun Enterprise SyMON", "SyMON"]}
+], "sources": [
+{"kind": "url", "ref": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html", "path": "", "why": "long-running SLAC list of network monitoring tools, including old ones"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Comparison_of_network_monitoring_systems", "path": "", "why": "includes older open-source monitors"}
+]}
+]}
+stderr: usage: 6620 in, 4021 out

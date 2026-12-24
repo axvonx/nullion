@@ -1,0 +1,26 @@
+--- opus call, 29s, exit 0, prompt 9444 chars, stdout 8327 chars
+": ["PAST storage"]},
+{"name": "FreePastry", "aliases": ["Free Pastry"]},
+{"name": "OceanStore", "aliases": ["Ocean Store"]},
+{"name": "TomP2P", "aliases": ["Tom P2P"]},
+{"name": "OverSim", "aliases": ["Over Sim"]},
+{"name": "JXTA", "aliases": ["Juxtapose"]}
+], "sources": [
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Distributed_hash_table", "path": "", "why": "Lists implementations and applications"},
+{"kind": "wiki", "ref": "Category:Distributed data storage", "path": "", "why": "Holds DHT systems and storage layers"}
+]},
+{"kind": "One-hop, hierarchical and security-hardened DHTs", "why": "These variants are named only in research papers and standards, which none of the sources index.", "answers": [
+{"name": "S/Kademlia", "aliases": ["SKademlia", "Secure Kademlia"]},
+{"name": "OneHop", "aliases": ["One-hop DHT", "One Hop Lookups"]},
+{"name": "D1HT", "aliases": ["D1HT DHT"]},
+{"name": "Canon", "aliases": ["Crescendo", "Canonical Chord"]},
+{"name": "Whanau", "aliases": ["Whānau", "Whanau DHT"]},
+{"name": "RELOAD", "aliases": ["CHORD-RELOAD", "REsource LOcation And Discovery", "RFC 6940"]},
+{"name": "Beehive", "aliases": ["Beehive DHT"]},
+{"name": "Coral DSHT", "aliases": ["distributed sloppy hash table", "DSHT"]}
+], "sources": [
+{"kind": "local", "ref": "refs/rfc-index.xml", "path": "", "why": "Lists RELOAD and other P2P RFCs"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Distributed_hash_table", "path": "", "why": "Covers security and DHT variants"}
+]}
+]}
+stderr: usage: 6915 in, 4060 out

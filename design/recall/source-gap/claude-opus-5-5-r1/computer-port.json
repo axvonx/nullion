@@ -1,0 +1,581 @@
+{
+ "cid": "computer-port",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Home-computer and game-console proprietary ports",
+   "why": "The wiki connector categories hold mostly general standards, and the BSD/Linux/XNU trees rarely name 8-bit micro or console controller sockets, which live in emulator code instead.",
+   "answers": [
+    {
+     "name": "Commodore IEC serial bus",
+     "aliases": [
+      "CBM serial",
+      "IEC bus",
+      "Commodore serial port"
+     ]
+    },
+    {
+     "name": "Atari SIO",
+     "aliases": [
+      "SIO port",
+      "Atari serial I/O"
+     ]
+    },
+    {
+     "name": "Atari joystick port",
+     "aliases": [
+      "Atari DE-9",
+      "Atari 2600 joystick port"
+     ]
+    },
+    {
+     "name": "Datasette port",
+     "aliases": [
+      "Commodore cassette port"
+     ]
+    },
+    {
+     "name": "DB-23",
+     "aliases": [
+      "Amiga video port",
+      "Amiga 23-pin"
+     ]
+    },
+    {
+     "name": "Apple DB-19",
+     "aliases": [
+      "DB-19",
+      "Apple floppy port"
+     ]
+    },
+    {
+     "name": "NES controller port",
+     "aliases": [
+      "NES controller connector"
+     ]
+    },
+    {
+     "name": "SNES controller port",
+     "aliases": [
+      "Super Nintendo controller port"
+     ]
+    },
+    {
+     "name": "GameCube controller port",
+     "aliases": [
+      "GameCube controller connector"
+     ]
+    },
+    {
+     "name": "PlayStation controller port",
+     "aliases": [
+      "PSX controller port"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/devices/bus",
+     "why": "one directory per emulated port: cbmiec, vcs_ctrl, nes_ctrl, snes_ctrl, a2gameio, etc."
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Commodore_bus",
+     "path": "",
+     "why": "lists Commodore IEC, Datasette, and user ports"
+    }
+   ]
+  },
+  {
+   "kind": "Hobbyist and embedded board connectors",
+   "why": "Kernel trees name board signals rather than connector housings, and the Wikipedia categories hold few maker-ecosystem connector systems.",
+   "answers": [
+    {
+     "name": "JST PH",
+     "aliases": [
+      "JST-PH"
+     ]
+    },
+    {
+     "name": "JST XH",
+     "aliases": [
+      "JST-XH"
+     ]
+    },
+    {
+     "name": "JST SH",
+     "aliases": [
+      "JST-SH"
+     ]
+    },
+    {
+     "name": "Dupont connector",
+     "aliases": [
+      "Dupont",
+      "jumper wire connector"
+     ]
+    },
+    {
+     "name": "Qwiic",
+     "aliases": [
+      "SparkFun Qwiic"
+     ]
+    },
+    {
+     "name": "STEMMA QT",
+     "aliases": [
+      "Adafruit STEMMA QT",
+      "STEMMA"
+     ]
+    },
+    {
+     "name": "Grove connector",
+     "aliases": [
+      "Seeed Grove",
+      "Grove"
+     ]
+    },
+    {
+     "name": "Pmod",
+     "aliases": [
+      "Pmod connector",
+      "Digilent Pmod"
+     ]
+    },
+    {
+     "name": "IDC connector",
+     "aliases": [
+      "IDC header",
+      "insulation-displacement connector"
+     ]
+    },
+    {
+     "name": "FFC connector",
+     "aliases": [
+      "FPC connector",
+      "flat flex connector"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/JST_connector",
+     "path": "",
+     "why": "enumerates JST series (PH, XH, SH, etc.)"
+    },
+    {
+     "kind": "url",
+     "ref": "https://learn.sparkfun.com/tutorials/connector-basics/all",
+     "path": "",
+     "why": "catalogues hobbyist connector families"
+    }
+   ]
+  },
+  {
+   "kind": "Server and storage SFF connectors",
+   "why": "These are named by SNIA SFF spec numbers, which neither the encyclopedia categories nor driver source enumerate as connectors.",
+   "answers": [
+    {
+     "name": "SFF-8087",
+     "aliases": [
+      "Mini-SAS",
+      "internal Mini-SAS"
+     ]
+    },
+    {
+     "name": "SFF-8088",
+     "aliases": [
+      "external Mini-SAS"
+     ]
+    },
+    {
+     "name": "SFF-8643",
+     "aliases": [
+      "Mini-SAS HD"
+     ]
+    },
+    {
+     "name": "SFF-8644",
+     "aliases": [
+      "external Mini-SAS HD"
+     ]
+    },
+    {
+     "name": "U.2",
+     "aliases": [
+      "SFF-8639"
+     ]
+    },
+    {
+     "name": "SCA-80",
+     "aliases": [
+      "SCA",
+      "Single Connector Attachment"
+     ]
+    },
+    {
+     "name": "VHDCI",
+     "aliases": [
+      "Very High Density Cable Interconnect"
+     ]
+    },
+    {
+     "name": "SFP",
+     "aliases": [
+      "Small Form-factor Pluggable",
+      "mini-GBIC"
+     ]
+    },
+    {
+     "name": "QSFP",
+     "aliases": [
+      "QSFP+",
+      "QSFP28"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.snia.org/technology-communities/sff/specifications",
+     "path": "",
+     "why": "full SFF specification list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Small_Form-factor_Pluggable",
+     "path": "",
+     "why": "SFP/QSFP variants"
+    }
+   ]
+  },
+  {
+   "kind": "Optical fiber connectors",
+   "why": "None of the five wiki categories covers optical fiber connectors, and driver source names media types rather than plugs.",
+   "answers": [
+    {
+     "name": "LC",
+     "aliases": [
+      "LC connector",
+      "Lucent connector"
+     ]
+    },
+    {
+     "name": "SC",
+     "aliases": [
+      "SC connector",
+      "subscriber connector"
+     ]
+    },
+    {
+     "name": "ST",
+     "aliases": [
+      "ST connector",
+      "straight tip"
+     ]
+    },
+    {
+     "name": "FC",
+     "aliases": [
+      "FC connector",
+      "FC/PC"
+     ]
+    },
+    {
+     "name": "MPO",
+     "aliases": [
+      "MTP",
+      "MPO connector"
+     ]
+    },
+    {
+     "name": "MT-RJ",
+     "aliases": [
+      "MTRJ"
+     ]
+    },
+    {
+     "name": "E2000",
+     "aliases": [
+      "LSH",
+      "E-2000"
+     ]
+    },
+    {
+     "name": "MU connector",
+     "aliases": [
+      "MU"
+     ]
+    },
+    {
+     "name": "FDDI MIC",
+     "aliases": [
+      "MIC connector",
+      "FDDI connector"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Optical_fiber_connector",
+     "path": "",
+     "why": "table of fiber connector types"
+    }
+   ]
+  },
+  {
+   "kind": "PC internal power and mains plug variants",
+   "why": "The categories give the generic power families, but PSU cable connectors and individual IEC/NEMA couplers are documented only in standards articles.",
+   "answers": [
+    {
+     "name": "ATX 24-pin",
+     "aliases": [
+      "ATX power connector",
+      "20+4 pin"
+     ]
+    },
+    {
+     "name": "EPS12V",
+     "aliases": [
+      "EPS 8-pin",
+      "CPU 8-pin"
+     ]
+    },
+    {
+     "name": "PCIe 8-pin power",
+     "aliases": [
+      "PCI Express 8-pin",
+      "6+2 pin"
+     ]
+    },
+    {
+     "name": "12VHPWR",
+     "aliases": [
+      "12V-2x6",
+      "16-pin GPU power"
+     ]
+    },
+    {
+     "name": "Berg connector",
+     "aliases": [
+      "floppy power connector",
+      "mini-Molex"
+     ]
+    },
+    {
+     "name": "IEC C7",
+     "aliases": [
+      "figure-8",
+      "C7/C8"
+     ]
+    },
+    {
+     "name": "IEC C5",
+     "aliases": [
+      "cloverleaf",
+      "Mickey Mouse connector"
+     ]
+    },
+    {
+     "name": "NEMA 5-15",
+     "aliases": [
+      "NEMA 5-15P"
+     ]
+    },
+    {
+     "name": "Anderson Powerpole",
+     "aliases": [
+      "Powerpole"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/ATX",
+     "path": "",
+     "why": "power supply connector section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/IEC_60320",
+     "path": "",
+     "why": "table of C1–C24 couplers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/NEMA_connector",
+     "path": "",
+     "why": "NEMA plug list"
+    }
+   ]
+  },
+  {
+   "kind": "Mobile and laptop proprietary docks",
+   "why": "Vendor phone and laptop connectors are short-lived and proprietary, and the categories and kernel drivers barely name them.",
+   "answers": [
+    {
+     "name": "Apple 30-pin dock connector",
+     "aliases": [
+      "30-pin dock",
+      "dock connector"
+     ]
+    },
+    {
+     "name": "Micro-USB",
+     "aliases": [
+      "micro USB",
+      "Micro-B"
+     ]
+    },
+    {
+     "name": "Mini-USB",
+     "aliases": [
+      "mini USB",
+      "Mini-B"
+     ]
+    },
+    {
+     "name": "Nokia Pop-Port",
+     "aliases": [
+      "Pop-Port"
+     ]
+    },
+    {
+     "name": "Sony Ericsson Fast Port",
+     "aliases": [
+      "Fast Port"
+     ]
+    },
+    {
+     "name": "MagSafe",
+     "aliases": [
+      "MagSafe 2",
+      "MagSafe 3"
+     ]
+    },
+    {
+     "name": "Surface Connect",
+     "aliases": [
+      "Surface connector"
+     ]
+    },
+    {
+     "name": "Smart Connector",
+     "aliases": [
+      "iPad Smart Connector"
+     ]
+    },
+    {
+     "name": "pogo pin",
+     "aliases": [
+      "pogo connector"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Dock_connector",
+     "path": "",
+     "why": "lists vendor dock connectors"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/USB_hardware",
+     "path": "",
+     "why": "Mini/Micro connector variants"
+    }
+   ]
+  },
+  {
+   "kind": "Workstation and legacy display connectors",
+   "why": "Vendor-specific and short-lived video connectors from Sun, Apple and older systems rarely appear in the category pages or the driver source.",
+   "answers": [
+    {
+     "name": "13W3",
+     "aliases": [
+      "DB13W3",
+      "Sun 13W3"
+     ]
+    },
+    {
+     "name": "DMS-59",
+     "aliases": [
+      "DMS59"
+     ]
+    },
+    {
+     "name": "Apple Display Connector",
+     "aliases": [
+      "ADC"
+     ]
+    },
+    {
+     "name": "Mini-DVI",
+     "aliases": [
+      "mini DVI"
+     ]
+    },
+    {
+     "name": "Micro-DVI",
+     "aliases": [
+      "micro DVI"
+     ]
+    },
+    {
+     "name": "Mini-VGA",
+     "aliases": [
+      "mini VGA"
+     ]
+    },
+    {
+     "name": "LFH-60",
+     "aliases": [
+      "LFH60",
+      "Molex LFH"
+     ]
+    },
+    {
+     "name": "S-Video",
+     "aliases": [
+      "mini-DIN 4",
+      "Y/C"
+     ]
+    },
+    {
+     "name": "HP-HIL",
+     "aliases": [
+      "HIL",
+      "Human Interface Loop"
+     ]
+    },
+    {
+     "name": "Sun DIN-8",
+     "aliases": [
+      "Sun keyboard connector"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/DB13W3",
+     "path": "",
+     "why": "13W3 variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_video_connectors",
+     "path": "",
+     "why": "enumerates video connectors"
+    }
+   ]
+  }
+ ]
+}

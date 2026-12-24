@@ -1,4 +1,40 @@
 {
+ "atomic_barrier": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "m68k syscall table entry; real architecture-specific call"
+  }
+ ],
+ "cachectl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "MIPS syscall table entry in all three ABIs"
+  }
+ ],
+ "dipc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Alpha table stub entry, listed in the kernel syscall table"
+  }
+ ],
+ "exec_with_loader": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Alpha table entry, listed in the kernel syscall table"
+  }
+ ],
  "fchmodat2": [
   {
    "outcome": "accepted",
@@ -51,6 +87,15 @@
    "verdict": "accept",
    "when": "2026-12-22 03:43 UTC",
    "why": "Real xattr syscall added in Linux 6.13."
+  }
+ ],
+ "kern_features": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:11 UTC",
+   "why": "sparc64 syscall table entry kern_features."
   }
  ],
  "listns": [
@@ -107,6 +152,15 @@
    "why": "Real x86 syscall added in Linux 6.6."
   }
  ],
+ "memory_ordering": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "SPARC table entry, listed in the kernel syscall table"
+  }
+ ],
  "mseal": [
   {
    "outcome": "accepted",
@@ -114,6 +168,996 @@
    "verdict": "accept",
    "when": "2026-12-22 03:43 UTC",
    "why": "Real memory sealing syscall added in Linux 6.10."
+  }
+ ],
+ "multiplexer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "PowerPC table entry, a stubbed call that remains listed"
+  }
+ ],
+ "old_adjtimex": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:11 UTC",
+   "why": "Alpha syscall table entry old_adjtimex."
+  }
+ ],
+ "osf_adjtime": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Alpha table entry, listed in the kernel syscall table"
+  }
+ ],
+ "osf_afs_syscall": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Alpha table stub entry, listed in the kernel syscall table"
+  }
+ ],
+ "osf_alt_plock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Alpha table stub entry, listed in the kernel syscall table"
+  }
+ ],
+ "osf_alt_setsid": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Alpha table stub entry, listed in the kernel syscall table"
+  }
+ ],
+ "osf_alt_sigpending": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Alpha table stub entry, listed in the kernel syscall table"
+  }
+ ],
+ "osf_asynch_daemon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Alpha table stub entry, listed in the kernel syscall table"
+  }
+ ],
+ "osf_audcntl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Alpha table stub entry, listed in the kernel syscall table"
+  }
+ ],
+ "osf_audgen": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Alpha table stub entry, listed in the kernel syscall table"
+  }
+ ],
+ "osf_chflags": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Alpha table stub entry, listed in the kernel syscall table"
+  }
+ ],
+ "osf_execve": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Alpha table entry, listed in the kernel syscall table"
+  }
+ ],
+ "osf_exportfs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Alpha table stub entry, listed in the kernel syscall table"
+  }
+ ],
+ "osf_fchflags": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Alpha table stub entry, listed in the kernel syscall table"
+  }
+ ],
+ "osf_fdatasync": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Alpha table entry, listed in the kernel syscall table"
+  }
+ ],
+ "osf_fpathconf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Alpha table stub entry, listed in the kernel syscall table"
+  }
+ ],
+ "osf_fstat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Alpha table entry, listed in the kernel syscall table"
+  }
+ ],
+ "osf_fstatfs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Alpha table entry, listed in the kernel syscall table"
+  }
+ ],
+ "osf_fstatfs64": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Alpha table entry, listed in the kernel syscall table"
+  }
+ ],
+ "osf_fuser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Alpha table stub entry, listed in the kernel syscall table"
+  }
+ ],
+ "osf_getaddressconf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Alpha table stub entry, listed in the kernel syscall table"
+  }
+ ],
+ "osf_getdirentries": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:11 UTC",
+   "why": "Alpha syscall table entry osf_getdirentries."
+  }
+ ],
+ "osf_getfh": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Alpha table stub entry, listed in the kernel syscall table"
+  }
+ ],
+ "osf_getfsstat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Alpha table entry, listed in the kernel syscall table"
+  }
+ ],
+ "osf_gethostid": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Alpha table entry, listed in the kernel syscall table"
+  }
+ ],
+ "osf_getitimer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Alpha table entry, listed in the kernel syscall table"
+  }
+ ],
+ "osf_getlogin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Alpha table stub entry, listed in the kernel syscall table"
+  }
+ ],
+ "osf_getmnt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Alpha table stub entry, listed in the kernel syscall table"
+  }
+ ],
+ "osf_getrusage": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Alpha table entry, listed in the kernel syscall table"
+  }
+ ],
+ "osf_getsysinfo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:11 UTC",
+   "why": "Alpha syscall table entry osf_getsysinfo."
+  }
+ ],
+ "osf_gettimeofday": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Alpha table entry, listed in the kernel syscall table"
+  }
+ ],
+ "osf_kloadcall": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Alpha table stub entry, listed in the kernel syscall table"
+  }
+ ],
+ "osf_kmodcall": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Alpha table stub entry, listed in the kernel syscall table"
+  }
+ ],
+ "osf_lstat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Alpha table entry, listed in the kernel syscall table"
+  }
+ ],
+ "osf_memcntl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Alpha table stub entry, listed in the kernel syscall table"
+  }
+ ],
+ "osf_mincore": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Alpha table stub entry, listed in the kernel syscall table"
+  }
+ ],
+ "osf_mount": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:11 UTC",
+   "why": "Alpha syscall table entry osf_mount."
+  }
+ ],
+ "osf_mremap": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Alpha table stub entry, listed in the kernel syscall table"
+  }
+ ],
+ "osf_msfs_syscall": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Alpha table stub entry, listed in the kernel syscall table"
+  }
+ ],
+ "osf_msleep": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed in Alpha syscall table; stubs count."
+  }
+ ],
+ "osf_mvalid": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed in Alpha syscall table; stubs count."
+  }
+ ],
+ "osf_mwakeup": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed in Alpha syscall table; stubs count."
+  }
+ ],
+ "osf_naccept": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed in Alpha syscall table; stubs count."
+  }
+ ],
+ "osf_nfssvc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed in Alpha syscall table; stubs count."
+  }
+ ],
+ "osf_ngetpeername": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed in Alpha syscall table; stubs count."
+  }
+ ],
+ "osf_ngetsockname": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed in Alpha syscall table; stubs count."
+  }
+ ],
+ "osf_nrecvfrom": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed in Alpha syscall table; stubs count."
+  }
+ ],
+ "osf_nrecvmsg": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed in Alpha syscall table; stubs count."
+  }
+ ],
+ "osf_nsendmsg": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed in Alpha syscall table; stubs count."
+  }
+ ],
+ "osf_ntp_adjtime": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed in Alpha syscall table; stubs count."
+  }
+ ],
+ "osf_ntp_gettime": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed in Alpha syscall table; stubs count."
+  }
+ ],
+ "osf_old_creat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed in Alpha syscall table; stubs count."
+  }
+ ],
+ "osf_old_fstat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed in Alpha syscall table; stubs count."
+  }
+ ],
+ "osf_old_getpgrp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed in Alpha syscall table; stubs count."
+  }
+ ],
+ "osf_old_killpg": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed in Alpha syscall table; stubs count."
+  }
+ ],
+ "osf_old_lstat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed in Alpha syscall table; stubs count."
+  }
+ ],
+ "osf_old_open": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed in Alpha syscall table; stubs count."
+  }
+ ],
+ "osf_old_sigaction": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed in Alpha syscall table; stubs count."
+  }
+ ],
+ "osf_old_sigblock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed in Alpha syscall table; stubs count."
+  }
+ ],
+ "osf_old_sigreturn": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed in Alpha syscall table; stubs count."
+  }
+ ],
+ "osf_old_sigsetmask": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed in Alpha syscall table; stubs count."
+  }
+ ],
+ "osf_old_sigvec": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed in Alpha syscall table; stubs count."
+  }
+ ],
+ "osf_old_stat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed in Alpha syscall table; stubs count."
+  }
+ ],
+ "osf_old_vadvise": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed in Alpha syscall table; stubs count."
+  }
+ ],
+ "osf_old_vtrace": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed in Alpha syscall table; stubs count."
+  }
+ ],
+ "osf_old_wait": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed in Alpha syscall table; stubs count."
+  }
+ ],
+ "osf_oldquota": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed in Alpha syscall table; stubs count."
+  }
+ ],
+ "osf_pathconf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed in Alpha syscall table; stubs count."
+  }
+ ],
+ "osf_pid_block": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed in Alpha syscall table; stubs count."
+  }
+ ],
+ "osf_pid_unblock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed in Alpha syscall table; stubs count."
+  }
+ ],
+ "osf_plock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed in Alpha syscall table; stubs count."
+  }
+ ],
+ "osf_priocntlset": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed in Alpha syscall table; stubs count."
+  }
+ ],
+ "osf_profil": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed in Alpha syscall table; stubs count."
+  }
+ ],
+ "osf_proplist_syscall": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed in Alpha syscall table; stubs count."
+  }
+ ],
+ "osf_reboot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed in Alpha syscall table; stubs count."
+  }
+ ],
+ "osf_revoke": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed in Alpha syscall table; stubs count."
+  }
+ ],
+ "osf_sbrk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed in Alpha syscall table; stubs count."
+  }
+ ],
+ "osf_security": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed in Alpha syscall table; stubs count."
+  }
+ ],
+ "osf_select": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:11 UTC",
+   "why": "Alpha syscall table entry osf_select."
+  }
+ ],
+ "osf_set_program_attributes": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed in Alpha syscall table; implemented Alpha-only call."
+  }
+ ],
+ "osf_set_speculative": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed by name in the Alpha kernel syscall table, which scope counts."
+  }
+ ],
+ "osf_sethostid": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed by name in the Alpha kernel syscall table, which scope counts."
+  }
+ ],
+ "osf_setitimer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed by name in the Alpha kernel syscall table, which scope counts."
+  }
+ ],
+ "osf_setlogin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed by name in the Alpha kernel syscall table, which scope counts."
+  }
+ ],
+ "osf_setsysinfo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:11 UTC",
+   "why": "Alpha syscall table entry osf_setsysinfo."
+  }
+ ],
+ "osf_settimeofday": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed by name in the Alpha kernel syscall table, which scope counts."
+  }
+ ],
+ "osf_signal": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed by name in the Alpha kernel syscall table, which scope counts."
+  }
+ ],
+ "osf_sigprocmask": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:11 UTC",
+   "why": "Alpha syscall table entry osf_sigprocmask."
+  }
+ ],
+ "osf_sigsendset": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed by name in the Alpha kernel syscall table, which scope counts."
+  }
+ ],
+ "osf_sigstack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed by name in the Alpha kernel syscall table, which scope counts."
+  }
+ ],
+ "osf_sigwaitprim": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed by name in the Alpha kernel syscall table, which scope counts."
+  }
+ ],
+ "osf_sstk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed by name in the Alpha kernel syscall table, which scope counts."
+  }
+ ],
+ "osf_stat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed by name in the Alpha kernel syscall table, which scope counts."
+  }
+ ],
+ "osf_statfs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:11 UTC",
+   "why": "Alpha syscall table entry osf_statfs."
+  }
+ ],
+ "osf_statfs64": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed by name in the Alpha kernel syscall table, which scope counts."
+  }
+ ],
+ "osf_subsys_info": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed by name in the Alpha kernel syscall table, which scope counts."
+  }
+ ],
+ "osf_swapctl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed by name in the Alpha kernel syscall table, which scope counts."
+  }
+ ],
+ "osf_swapon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed by name in the Alpha kernel syscall table, which scope counts."
+  }
+ ],
+ "osf_syscall": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed by name in the Alpha kernel syscall table, which scope counts."
+  }
+ ],
+ "osf_sysinfo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed by name in the Alpha kernel syscall table, which scope counts."
+  }
+ ],
+ "osf_table": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed by name in the Alpha kernel syscall table, which scope counts."
+  }
+ ],
+ "osf_uadmin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed by name in the Alpha kernel syscall table, which scope counts."
+  }
+ ],
+ "osf_usleep_thread": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:11 UTC",
+   "why": "Alpha syscall table entry osf_usleep_thread."
+  }
+ ],
+ "osf_uswitch": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed by name in the Alpha kernel syscall table, which scope counts."
+  }
+ ],
+ "osf_utc_adjtime": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed by name in the Alpha kernel syscall table, which scope counts."
+  }
+ ],
+ "osf_utc_gettime": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed by name in the Alpha kernel syscall table, which scope counts."
+  }
+ ],
+ "osf_utimes": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed by name in the Alpha kernel syscall table, which scope counts."
+  }
+ ],
+ "osf_utsname": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:11 UTC",
+   "why": "Alpha syscall table entry osf_utsname."
+  }
+ ],
+ "osf_wait4": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed by name in the Alpha kernel syscall table, which scope counts."
+  }
+ ],
+ "osf_waitid": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:04 UTC",
+   "why": "Listed by name in the Alpha kernel syscall table, which scope counts."
   }
  ],
  "process_mrelease": [
@@ -144,6 +1188,15 @@
    "verdict": "accept",
    "when": "2026-12-22 03:43 UTC",
    "why": "Real xattr syscall added in Linux 6.13."
+  }
+ ],
+ "riscv_hwprobe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 19:11 UTC",
+   "why": "RISC-V syscall riscv_hwprobe, documented in man-pages section 2."
   }
  ],
  "rseq_slice_yield": [

@@ -360,3 +360,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/parser-generator.md: 1.
 - Left for you in the Inbox: 3 (2 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 03:47 UTC (Sonnet; its 13 unsure to Opus, which answered 10; precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.))
+
+- Accepted into their suggested tiers as (auto), no source names them (50): PQCC, AnaGram, Cocktail, Copper, Elegant, Frown, GENTLE, LRSTAR, META 5, MKS Yacc, Ox, PCYACC, PRECC, parol, ProGrammar, Rustemo, SID, Styx, Visual Parse++, XPL Analyzer, brag, lalr-scm, langcc, ml-antlr, tsPEG, APaGeD, Astir, Aurochs, AustenX, BNFlite, Drat!, Epsilon Grammar Studio, Frisby, Kelbt, Laja, META III, MyParser, Pappy, Parsnip, PlyPlus, Syntax Improving Device, TextTransformer, UrchinCC, Whale Calf, YooParse, bnf2xml, lars::Parser, Nez, parsepp, tacc.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/parser-generator.md: 14.
+- Left for you in the Inbox: 7 (6 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

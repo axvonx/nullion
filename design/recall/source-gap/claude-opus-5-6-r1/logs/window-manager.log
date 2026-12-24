@@ -1,0 +1,24 @@
+--- opus call, 21s, exit 0, prompt 9635 chars, stdout 6013 chars
+l Window Manager"]},
+{"name": "awm", "aliases": ["Ardent Window Manager"]},
+{"name": "rtl", "aliases": ["Siemens RTL", "rtl tiled window manager"]},
+{"name": "gwm", "aliases": ["Generic Window Manager"]},
+{"name": "swm", "aliases": ["Solbourne Window Manager"]},
+{"name": "vtwm", "aliases": ["Virtual Tab Window Manager"]}],
+"sources": [
+{"kind": "url", "ref": "http://www.xwinman.org/", "path": "", "why": "historical X window manager guide"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Comparison_of_X_window_managers", "path": "", "why": "table including older managers"}]},
+{"kind": "Desktop-bundled managers known by component name", "why": "They are packaged as parts of a desktop and redirect to its article, so window-manager categories list the desktop or nothing.", "answers": [
+{"name": "Muffin", "aliases": ["Cinnamon window manager"]},
+{"name": "Marco", "aliases": ["MATE window manager"]},
+{"name": "Gala", "aliases": ["Pantheon window manager"]},
+{"name": "cosmic-comp", "aliases": ["COSMIC compositor"]},
+{"name": "deepin-kwin", "aliases": ["dde-kwin"]},
+{"name": "deepin-wm", "aliases": []},
+{"name": "phoc", "aliases": ["Phosh compositor"]},
+{"name": "ukwm", "aliases": ["UKUI window manager"]}],
+"sources": [
+{"kind": "url", "ref": "https://wiki.archlinux.org/title/Desktop_environment", "path": "", "why": "names each desktop's window manager"},
+{"kind": "url", "ref": "https://wiki.archlinux.org/title/Window_manager", "path": "", "why": "lists bundled managers"}]}
+]}
+stderr: usage: 7038 in, 2758 out

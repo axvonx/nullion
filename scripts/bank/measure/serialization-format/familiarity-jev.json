@@ -706,5 +706,801 @@
  "XML Telemetric and Command Exchange (XTCE)": {
   "score": 0.29,
   "confidence": 0.86
+ },
+ "RIS": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "Rule Interchange Format": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "SAF-T": {
+  "score": 0.34,
+  "confidence": 0.82
+ },
+ "Smart Game Format": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "Substation Configuration Language": {
+  "score": 0.23,
+  "confidence": 0.89
+ },
+ "TermBase eXchange": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "Training Center XML": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "Translation Memory eXchange": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "BJSON": {
+  "score": 0.98,
+  "confidence": 0.48
+ },
+ "Apache Fory": {
+  "score": 0.9,
+  "confidence": 0.72
+ },
+ "Bebop": {
+  "score": 1.2,
+  "confidence": 0.43
+ },
+ "Bincode": {
+  "score": 1.59,
+  "confidence": 0.66
+ },
+ "Borsh": {
+  "score": 0.98,
+  "confidence": 0.76
+ },
+ "CSON": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "Ethereum ABI encoding": {
+  "score": 0.85,
+  "confidence": 0.8
+ },
+ "FAST": {
+  "score": 1.25,
+  "confidence": 0.68
+ },
+ "FIX tag-value encoding": {
+  "score": 0.89,
+  "confidence": 0.74
+ },
+ "FlatGeobuf": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "GVariant": {
+  "score": 1.24,
+  "confidence": 0.72
+ },
+ "Geobuf": {
+  "score": 0.66,
+  "confidence": 0.75
+ },
+ "SCALE": {
+  "score": 0.85,
+  "confidence": 0.54
+ },
+ "SDLang": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "SNBT": {
+  "score": 0.68,
+  "confidence": 0.74
+ },
+ "SWIFT MT": {
+  "score": 0.79,
+  "confidence": 0.6
+ },
+ "Simple Serialize": {
+  "score": 1.21,
+  "confidence": 0.6
+ },
+ "Darwin Core Archive": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "Digital Forensics XML": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "DSML": {
+  "score": 0.66,
+  "confidence": 0.69
+ },
+ "Ecological Metadata Language": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "Election Markup Language": {
+  "score": 0.58,
+  "confidence": 0.74
+ },
+ "Encoded Archival Description": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "European Data Format": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "XMP": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "FASTA": {
+  "score": 0.73,
+  "confidence": 0.77
+ },
+ "FASTQ": {
+  "score": 0.88,
+  "confidence": 0.8
+ },
+ "FpML": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "GGUF": {
+  "score": 0.82,
+  "confidence": 0.74
+ },
+ "GPS Exchange Format": {
+  "score": 0.88,
+  "confidence": 0.82
+ },
+ "GTFS": {
+  "score": 0.64,
+  "confidence": 0.76
+ },
+ "GTFS Realtime": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "Intel HEX": {
+  "score": 0.88,
+  "confidence": 0.74
+ },
+ "Interchange File Format (IFF)": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Matrix Market exchange format": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "Newick": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "ONIX": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "OPML": {
+  "score": 0.86,
+  "confidence": 0.82
+ },
+ "OFX": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "ONNX": {
+  "score": 0.8,
+  "confidence": 0.77
+ },
+ "PMML": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "Protein Data Bank": {
+  "score": 0.38,
+  "confidence": 0.81
+ },
+ "Binary XML": {
+  "score": 1.26,
+  "confidence": 0.72
+ },
+ "N3": {
+  "score": 0.6,
+  "confidence": 0.68
+ },
+ "PEM": {
+  "score": 1.8,
+  "confidence": 0.52
+ },
+ "MFER": {
+  "score": 0.06,
+  "confidence": 0.98
+ },
+ "KML": {
+  "score": 0.9,
+  "confidence": 0.82
+ },
+ "OpenStreetMap XML": {
+  "score": 0.83,
+  "confidence": 0.78
+ },
+ "application/x-www-form-urlencoded": {
+  "score": 2.54,
+  "confidence": 0.49
+ },
+ "XLSB": {
+  "score": 0.87,
+  "confidence": 0.76
+ },
+ "XLSX": {
+  "score": 1.8,
+  "confidence": 0.55
+ },
+ "DOCX": {
+  "score": 1.51,
+  "confidence": 0.6
+ },
+ "GraphML": {
+  "score": 0.86,
+  "confidence": 0.8
+ },
+ "HAR": {
+  "score": 1.24,
+  "confidence": 0.7
+ },
+ "Hierarchical Data Format": {
+  "score": 1.55,
+  "confidence": 0.65
+ },
+ "Keyhole Markup Language (KML)": {
+  "score": 1.07,
+  "confidence": 0.82
+ },
+ "Two-Line Element Set": {
+  "score": 0.26,
+  "confidence": 0.87
+ },
+ "Well-known text (WKT)": {
+  "score": 1.03,
+  "confidence": 0.78
+ },
+ "BCS": {
+  "score": 0.93,
+  "confidence": 0.54
+ },
+ "Binary property list": {
+  "score": 1.91,
+  "confidence": 0.7
+ },
+ "Erlang External Term Format": {
+  "score": 0.66,
+  "confidence": 0.76
+ },
+ "Feather": {
+  "score": 1.62,
+  "confidence": 0.61
+ },
+ "ISO 8583": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "NBT": {
+  "score": 1.09,
+  "confidence": 0.82
+ },
+ "Postcard": {
+  "score": 0.7,
+  "confidence": 0.64
+ },
+ "Recursive Length Prefix": {
+  "score": 0.7,
+  "confidence": 0.65
+ },
+ "Safetensors": {
+  "score": 0.8,
+  "confidence": 0.74
+ },
+ "TopoJSON": {
+  "score": 1.01,
+  "confidence": 0.81
+ },
+ "MTOM": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "TNEF": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "Binary HTTP": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "multipart/form-data": {
+  "score": 2.55,
+  "confidence": 0.51
+ },
+ "JSON Patch": {
+  "score": 0.79,
+  "confidence": 0.76
+ },
+ "Lottie": {
+  "score": 0.88,
+  "confidence": 0.77
+ },
+ "AutomationML AML (XML)": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "JWK Set": {
+  "score": 0.64,
+  "confidence": 0.73
+ },
+ "TTML": {
+  "score": 0.35,
+  "confidence": 0.83
+ },
+ "OMA LwM2M TLV": {
+  "score": 0.2,
+  "confidence": 0.91
+ },
+ "Godot binary resource": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "AIXM": {
+  "score": 0.13,
+  "confidence": 0.95
+ },
+ "ANSI X12 834": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "ASC CDL": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "ASTERIX": {
+  "score": 0.8,
+  "confidence": 0.6
+ },
+ "Activity Streams": {
+  "score": 0.65,
+  "confidence": 0.75
+ },
+ "ALTO": {
+  "score": 0.22,
+  "confidence": 0.91
+ },
+ "DXF": {
+  "score": 0.84,
+  "confidence": 0.8
+ },
+ "BAM": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "BeerXML": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "Common Alerting Protocol (CAP)": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "Common Data Format (CDF)": {
+  "score": 0.82,
+  "confidence": 0.76
+ },
+ "Compound File Binary Format": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "CIF": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "DATEX II": {
+  "score": 0.26,
+  "confidence": 0.87
+ },
+ "Dual Independent Map Encoding": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "EDIF": {
+  "score": 0.13,
+  "confidence": 0.95
+ },
+ "EULUMDAT": {
+  "score": 1.57,
+  "confidence": 0.24
+ },
+ "Encoded Archival Context": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "Enhanced TV Binary Interchange Format": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "Extensible Configuration Checklist Description Format": {
+  "score": 0.27,
+  "confidence": 0.87
+ },
+ "Extensible Data Format": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "FIBEX": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "Flow Cytometry Standard": {
+  "score": 0.16,
+  "confidence": 0.93
+ },
+ "FundsXML": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "GDSII": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "GENDEX": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "GESMES/TS": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "GXL": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "Gene Transfer Format": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "General Data Format for Biomedical Signals": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "General Feature Format": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "Generic Sensor Format": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "Graph Modelling Language": {
+  "score": 0.75,
+  "confidence": 0.76
+ },
+ "Green Building XML": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ "hOCR": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "Harwell-Boeing File Format": {
+  "score": 0.12,
+  "confidence": 0.95
+ },
+ "IEEE 1849": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "IGC": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "TOON": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "TRADACOMS": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "Valve KeyValues": {
+  "score": 1.26,
+  "confidence": 0.76
+ },
+ "Well-known binary": {
+  "score": 0.92,
+  "confidence": 0.76
+ },
+ "JUMBF": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "SMPTE 336M": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "RelPipe": {
+  "score": 0.09,
+  "confidence": 0.97
+ },
+ "JF2": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "XOP": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "Metalink 4": {
+  "score": 0.2,
+  "confidence": 0.91
+ },
+ "XML Data Container": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "ANSI C12.19": {
+  "score": 0.34,
+  "confidence": 0.85
+ },
+ "ARINC 424": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "Advanced Authoring Format": {
+  "score": 0.21,
+  "confidence": 0.91
+ },
+ "AecXML": {
+  "score": 1.67,
+  "confidence": 0.17
+ },
+ "AnIML": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "BED": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ "BCF": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "BAG": {
+  "score": 0.14,
+  "confidence": 0.95
+ },
+ "BAML": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "CityGML": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "COMTRADE": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "DGML": {
+  "score": 0.35,
+  "confidence": 0.83
+ },
+ "DSTV": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "Databank format": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "SIE": {
+  "score": 1.38,
+  "confidence": 0.34
+ },
+ "Sample and Data Relationship Format": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "Spatial Archive and Interchange Format": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "Standard Interchange Format": {
+  "score": 1.22,
+  "confidence": 0.41
+ },
+ "Standard Test Data Format": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "Standard Flowgram Format": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "Stockholm format": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "Synthetic Biology Open Language": {
+  "score": 0.08,
+  "confidence": 0.97
+ },
+ "Trivial Graph Format": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "Trusted Data Format": {
+  "score": 0.48,
+  "confidence": 0.74
+ },
+ "XDMF": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "XDXF": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "XGMML": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "XML-binary Optimized Packaging (XOP)": {
+  "score": 0.42,
+  "confidence": 0.79
+ },
+ "XMLTV": {
+  "score": 0.74,
+  "confidence": 0.72
+ },
+ "XOXO": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "Linkset (JSON)": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "SensML (JSON)": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "Colfer": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "MS-NRBF": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "NestedText": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "Transit": {
+  "score": 0.84,
+  "confidence": 0.6
+ },
+ "tnetstrings": {
+  "score": 0.84,
+  "confidence": 0.71
+ },
+ "Kiwi": {
+  "score": 1.02,
+  "confidence": 0.5
+ },
+ "IPTC Information Interchange Model": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "ISO 2709": {
+  "score": 0.26,
+  "confidence": 0.9
+ },
+ "IXML": {
+  "score": 1.82,
+  "confidence": 0.28
+ },
+ "Incident Object Description Exchange Format": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "LandXML": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "Log ASCII Standard (LAS)": {
+  "score": 0.25,
+  "confidence": 0.89
+ },
+ "MapInfo Interchange Format (MIF)": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "Metalink": {
+  "score": 0.46,
+  "confidence": 0.77
+ },
+ "Mork": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "NMR-STAR": {
+  "score": 0.09,
+  "confidence": 0.96
+ },
+ "National Transfer Format": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "NeTEx": {
+  "score": 0.21,
+  "confidence": 0.89
+ },
+ "NeXML": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "NNEF": {
+  "score": 0.12,
+  "confidence": 0.95
+ },
+ "NEXUS": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "ODB++": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "PQDIF": {
+  "score": 0.07,
+  "confidence": 0.98
+ },
+ "PAGE XML": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ "PDN": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "QTI": {
+  "score": 0.22,
+  "confidence": 0.91
+ },
+ "QWK": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "RCFile": {
+  "score": 0.95,
+  "confidence": 0.73
+ },
+ "RNDF": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "SAM": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "SEG-Y": {
+  "score": 0.13,
+  "confidence": 0.94
  }
 }

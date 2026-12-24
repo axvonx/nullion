@@ -277,6 +277,14 @@
    "when": "2026-12-06"
   }
  ],
+ "AADInternals": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called AAD Internals",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "ACLight": [
   {
    "source": "https://github.com/fabacab/awesome-pentest",
@@ -505,6 +513,20 @@
    "text": "Anevicon",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
+  }
+ ],
+ "AntSword": [
+  {
+   "source": "github:guchangan1/All-Defense-Tool README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called China AntSword",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "ApacheTomcatScanner": [
@@ -793,6 +815,20 @@
    "text": "Beelogger",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
+  }
+ ],
+ "Behinder": [
+  {
+   "source": "github:guchangan1/All-Defense-Tool README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Bingxie, 冰蝎",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Belati": [
@@ -1203,6 +1239,14 @@
    "when": "2026-12-06"
   }
  ],
+ "CS Suite": [
+  {
+   "source": "https://github.com/4ndersonLin/awesome-cloud-security/README.md",
+   "text": "cs suite",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "CSRF Tester": [
   {
    "source": "https://blackarch.org/tools.html",
@@ -1317,6 +1361,26 @@
    "text": "CertGraph",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
+  }
+ ],
+ "Certify": [
+  {
+   "source": "github:Flangvik/SharpCollection README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://github.com/GhostPack",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Certify.exe",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Certipy": [
@@ -1461,6 +1525,40 @@
    "when": "2026-12-07"
   }
  ],
+ "Cloud-Katana": [
+  {
+   "source": "https://github.com/4ndersonLin/awesome-cloud-security/README.md",
+   "text": "Cloud-Katana",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CloudBrute": [
+  {
+   "source": "github:4ndersonLin/awesome-cloud-security README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://www.kali.org/tools/all-tools/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/4ndersonLin/awesome-cloud-security/README.md",
+   "text": "CloudBrute",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "CloudFail": [
   {
    "source": "https://github.com/fabacab/awesome-pentest",
@@ -1469,12 +1567,28 @@
    "when": "2026-12-06"
   }
  ],
+ "CloudFox": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "CloudHunter": [
   {
    "source": "https://github.com/fabacab/awesome-pentest",
    "text": "CloudHunter",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
+  }
+ ],
+ "CloudMapper": [
+  {
+   "source": "https://github.com/4ndersonLin/awesome-cloud-security/README.md",
+   "text": "Cloudmapper",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "CloudSploit": [
@@ -1539,6 +1653,14 @@
    "text": "corsy",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
+  }
+ ],
+ "Counterfit": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Microsoft Counterfit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Covenant": [
@@ -1703,6 +1825,20 @@
    "text": "rizin-cutter librizin-cutter-dev",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Cycript": [
+  {
+   "source": "github:vaib25vicky/awesome-mobile-security README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Cymothoa": [
@@ -1943,6 +2079,14 @@
    "text": "detectem",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
+  }
+ ],
+ "Detectify": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Device Pharmer": [
@@ -2417,6 +2561,14 @@
    "when": "2026-12-06"
   }
  ],
+ "FestIN": [
+  {
+   "source": "https://github.com/4ndersonLin/awesome-cloud-security/README.md",
+   "text": "FestIN",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Fiddler": [
   {
    "source": "https://github.com/fabacab/awesome-pentest",
@@ -2643,6 +2795,20 @@
    "text": "fuzzowski",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
+  }
+ ],
+ "GATTacker": [
+  {
+   "source": "github:V33RU/awesome-connected-things-sec README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "GCPBucketBrute": [
@@ -2901,6 +3067,34 @@
    "when": "2026-12-06"
   }
  ],
+ "Goby": [
+  {
+   "source": "github:guchangan1/All-Defense-Tool README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Goby scanner",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Godzilla": [
+  {
+   "source": "github:guchangan1/All-Defense-Tool README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Godzilla webshell, 哥斯拉",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "GoldenEye": [
   {
    "source": "https://blackarch.org/tools.html",
@@ -2971,6 +3165,22 @@
    "text": "graphqlmap",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
+  }
+ ],
+ "GraphRunner": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "GrayhatWarfare": [
+  {
+   "source": "https://github.com/4ndersonLin/awesome-cloud-security/README.md",
+   "text": "Bucket search by grayhatwarfare",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Grype": [
@@ -3397,6 +3607,14 @@
    "when": "2026-12-06"
   }
  ],
+ "InsightAppSec": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Rapid7 InsightAppSec",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "InstaShell": [
   {
    "source": "https://blackarch.org/tools.html",
@@ -3457,6 +3675,14 @@
    "text": "Intrigue",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
+  }
+ ],
+ "Intruder": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Intruder.io",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Inundator": [
@@ -4167,6 +4393,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Leonidas": [
+  {
+   "source": "https://github.com/4ndersonLin/awesome-cloud-security/README.md",
+   "text": "Leonidas",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "LethalHTA": [
   {
    "source": "https://blackarch.org/tools.html",
@@ -4597,6 +4831,20 @@
    "when": "2026-12-06"
   }
  ],
+ "MicroBurst": [
+  {
+   "source": "github:4ndersonLin/awesome-cloud-security README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Microsoft Baseline Security Analyzer": [
   {
    "source": "https://en.wikipedia.org/wiki/Microsoft_Baseline_Security_Analyzer",
@@ -4863,6 +5111,14 @@
    "text": "nexfil",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
+  }
+ ],
+ "Nighthawk": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Nighthawk C2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Nimbostratus": [
@@ -5477,6 +5733,14 @@
    "when": "2026-12-06"
   }
  ],
+ "PentAGI": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "PentMenu": [
   {
    "source": "https://blackarch.org/tools.html",
@@ -5837,6 +6101,12 @@
    "text": "pyrit",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Python Risk Identification Tool",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Pydictor": [
@@ -5893,6 +6163,14 @@
    "text": "qrljacker",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
+  }
+ ],
+ "Qualys VMDR": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Qualys, QualysGuard",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "QueenSono": [
@@ -6257,6 +6535,14 @@
    "when": "2026-12-06"
   }
  ],
+ "S3 Inspector": [
+  {
+   "source": "https://github.com/4ndersonLin/awesome-cloud-security/README.md",
+   "text": "S3 Inspector",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "S3Fuzzer": [
   {
    "source": "https://blackarch.org/tools.html",
@@ -6527,6 +6813,26 @@
    "when": "2026-12-06"
   }
  ],
+ "SafetyKatz": [
+  {
+   "source": "github:Flangvik/SharpCollection README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://github.com/GhostPack",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Sandmap": [
   {
    "source": "https://blackarch.org/tools.html",
@@ -6687,6 +6993,26 @@
    "when": "2026-12-06"
   }
  ],
+ "SharpDPAPI": [
+  {
+   "source": "github:Flangvik/SharpCollection README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://github.com/GhostPack",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SharpFuzz": [
   {
    "source": "https://blackarch.org/tools.html",
@@ -6709,6 +7035,40 @@
    "text": "sharpshooter $",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
+  }
+ ],
+ "SharpUp": [
+  {
+   "source": "github:Flangvik/SharpCollection README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://github.com/GhostPack",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SharpView": [
+  {
+   "source": "github:Flangvik/SharpCollection README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "ShellNoob": [
@@ -6881,6 +7241,14 @@
    "when": "2026-12-06"
   }
  ],
+ "SkyArk": [
+  {
+   "source": "https://github.com/4ndersonLin/awesome-cloud-security/README.md",
+   "text": "SkyArk",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "SkyJack": [
   {
    "source": "https://blackarch.org/tools.html",
@@ -6951,6 +7319,14 @@
    "text": "smartphone-pentest-framework",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Smogcloud": [
+  {
+   "source": "https://github.com/4ndersonLin/awesome-cloud-security/README.md",
+   "text": "Smogcloud",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Sn1per": [
@@ -7215,6 +7591,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Stormspotter": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Stowaway": [
   {
    "source": "https://blackarch.org/tools.html",
@@ -7237,6 +7621,20 @@
    "text": "striptls",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
+  }
+ ],
+ "Strix": [
+  {
+   "source": "url:https://github.com/topics/ai-pentesting",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "SubOver": [
@@ -7683,6 +8081,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Universal Radio Hacker": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called URH",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Untwister": [
   {
    "source": "https://blackarch.org/tools.html",
@@ -7919,6 +8325,14 @@
    "when": "2026-12-07"
   }
  ],
+ "WebInspect": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Fortify WebInspect, HP WebInspect, OpenText WebInspect",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "WebReaver": [
   {
    "source": "https://github.com/fabacab/awesome-pentest",
@@ -8071,6 +8485,20 @@
    "text": "whatsmyname",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
+  }
+ ],
+ "Whisker": [
+  {
+   "source": "github:Flangvik/SharpCollection README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Whispers": [
@@ -8367,6 +8795,20 @@
    "text": "yawast",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
+  }
+ ],
+ "Yakit": [
+  {
+   "source": "github:guchangan1/All-Defense-Tool README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Yak",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Yar": [
@@ -9069,6 +9511,30 @@
    "text": "aws-inventory",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
+  }
+ ],
+ "aws_pwn": [
+  {
+   "source": "https://github.com/4ndersonLin/awesome-cloud-security/README.md",
+   "text": "aws_pwn",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "awspx": [
+  {
+   "source": "https://github.com/4ndersonLin/awesome-cloud-security/README.md",
+   "text": "awspx",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "azucar": [
+  {
+   "source": "https://github.com/4ndersonLin/awesome-cloud-security/README.md",
+   "text": "azucar",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "b374k": [
@@ -13747,6 +14213,18 @@
    "text": "$ jadx",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "github:ashishb/android-security-awesome README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called JADX, jadx-gui",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "jadx-gui": [
@@ -14897,6 +15375,14 @@
    "text": "mkbrutus",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
+  }
+ ],
+ "mkit": [
+  {
+   "source": "https://github.com/4ndersonLin/awesome-cloud-security/README.md",
+   "text": "mkit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "modifycerttemplate": [
@@ -16579,6 +17065,14 @@
    "text": "pygpoabuse",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
+  }
+ ],
+ "pyWhisker": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "pybozocrack": [

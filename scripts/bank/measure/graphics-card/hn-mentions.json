@@ -1,7 +1,35 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "3D Rage 128": [
+   "rage 128",
+   8
+  ],
+  "3dfx Voodoo 4 4500": [
+   "voodoo 4 4500",
+   1
+  ],
+  "3dfx Voodoo 5 5000": [
+   "voodoo 5 5000",
+   1
+  ],
+  "3dfx Voodoo 5 6000": [
+   "voodoo 5 6000",
+   2
+  ],
+  "3dfx Voodoo Rush": [
+   "voodoo rush",
+   3
+  ],
+  "3dfx Voodoo3 2000": [
+   "voodoo3 2000",
+   3
+  ],
+  "3dfx Voodoo3 3000": [
+   "voodoo3 3000",
+   1
+  ],
   "A100": [
    "nvidia a100",
    41
@@ -9,6 +37,50 @@
   "A10G": [
    "a10g",
    11
+  ],
+  "AMD APU graphics": [
+   "apu graphics",
+   1
+  ],
+  "AMD Instinct MI250X": [
+   "mi250x",
+   9
+  ],
+  "AMD Instinct MI300A": [
+   "instinct mi300a",
+   6
+  ],
+  "AMD Instinct MI325X": [
+   "mi325x",
+   15
+  ],
+  "AMD Instinct MI350X": [
+   "mi350x",
+   19
+  ],
+  "AMD Instinct MI355X": [
+   "mi355x",
+   34
+  ],
+  "AMD MxGPU": [
+   "mxgpu",
+   5
+  ],
+  "AMD Radeon RX 5000 series": [
+   "rx 5000 series",
+   1
+  ],
+  "AMD Radeon RX 6000 series": [
+   "rx 6000 series",
+   4
+  ],
+  "AMD Radeon RX 7000 series": [
+   "rx 7000 series",
+   5
+  ],
+  "ASPEED AST2400": [
+   "ast2400",
+   2
   ],
   "ATI Mach": [
    "mach32",
@@ -26,9 +98,65 @@
    "adreno",
    57
   ],
+  "Adreno 120": [
+   "adreno 120",
+   1
+  ],
+  "Adreno 130": [
+   "adreno 130",
+   1
+  ],
+  "Adreno 200": [
+   "adreno 200",
+   1
+  ],
+  "Adreno 430": [
+   "adreno 430",
+   1
+  ],
+  "Adreno 530": [
+   "adreno 530",
+   1
+  ],
+  "Adreno 702": [
+   "adreno 702",
+   1
+  ],
+  "Adreno 740": [
+   "adreno 740",
+   1
+  ],
+  "Adreno 750": [
+   "adreno 750",
+   4
+  ],
+  "Adreno 810": [
+   "adreno 810",
+   1
+  ],
+  "Adreno 825": [
+   "adreno 825",
+   1
+  ],
+  "Adreno 830": [
+   "adreno 830",
+   2
+  ],
+  "Adreno 840": [
+   "adreno 840",
+   1
+  ],
   "All-in-Wonder": [
    "all-in-wonder",
    4
+  ],
+  "All-in-Wonder 9600": [
+   "all-in-wonder 9600",
+   1
+  ],
+  "All-in-Wonder Pro": [
+   "all-in-wonder pro",
+   1
   ],
   "Amiga Advanced Graphics Architecture": [
    "amiga aga",
@@ -38,9 +166,29 @@
    "amiga ocs",
    3
   ],
+  "Apple AGX": [
+   "apple agx",
+   1
+  ],
+  "Apple M-series GPU": [
+   "m-series gpu",
+   4
+  ],
+  "Apple M1 GPU": [
+   "m1 gpu",
+   28
+  ],
   "Arc A770": [
    "arc a770",
    19
+  ],
+  "Arc Pro": [
+   "intel arc pro",
+   42
+  ],
+  "Arm Immortalis": [
+   "immortalis",
+   5
   ],
   "B200": [
    "nvidia b200",
@@ -74,6 +222,14 @@
    "firestream",
    2
   ],
+  "GB200": [
+   "gb200",
+   141
+  ],
+  "GH200": [
+   "grace hopper",
+   136
+  ],
   "GeForce": [
    "geforce",
    575
@@ -93,6 +249,10 @@
   "GeForce 3": [
    "geforce 3",
    23
+  ],
+  "GeForce 320M": [
+   "geforce 320m",
+   1
   ],
   "GeForce 4": [
    "geforce 4",
@@ -118,13 +278,29 @@
    "gtx 750 ti",
    3
   ],
+  "GeForce 7300": [
+   "geforce 7300",
+   1
+  ],
   "GeForce 7600 GS": [
    "7600gs",
+   1
+  ],
+  "GeForce 7600 GT": [
+   "geforce 7600 gt",
+   1
+  ],
+  "GeForce 7900 GS": [
+   "7900 gs",
    1
   ],
   "GeForce 8": [
    "geforce 8800",
    3
+  ],
+  "GeForce 840M": [
+   "geforce 840m",
+   1
   ],
   "GeForce 9": [
    "geforce 9800",
@@ -134,6 +310,18 @@
    "gtx 970",
    23
   ],
+  "GeForce 9400 GT": [
+   "9400 gt",
+   1
+  ],
+  "GeForce 940MX": [
+   "940mx",
+   2
+  ],
+  "GeForce 9800 GTX+": [
+   "9800 gtx+",
+   2
+  ],
   "GeForce FX": [
    "geforce fx",
    7
@@ -142,13 +330,85 @@
    "gt 1030",
    2
   ],
+  "GeForce GT 240M": [
+   "gt 240m",
+   1
+  ],
+  "GeForce GT 610": [
+   "gt 610",
+   2
+  ],
+  "GeForce GT 640M": [
+   "gt 640m",
+   1
+  ],
+  "GeForce GT 710": [
+   "gt 710",
+   3
+  ],
+  "GeForce GT 720": [
+   "gt 720",
+   1
+  ],
+  "GeForce GT 730M": [
+   "gt 730m",
+   1
+  ],
+  "GeForce GT 745M": [
+   "gt 745m",
+   1
+  ],
+  "GeForce GTS 250": [
+   "gts 250",
+   1
+  ],
+  "GeForce GTS 450": [
+   "gts 450",
+   1
+  ],
+  "GeForce GTX 10 series": [
+   "gtx 10 series",
+   4
+  ],
   "GeForce GTX 16": [
    "gtx 1660",
    16
   ],
+  "GeForce GTX 1650 Ti": [
+   "gtx 1650 ti",
+   2
+  ],
   "GeForce GTX 280": [
    "gtx 280",
    2
+  ],
+  "GeForce GTX 460M": [
+   "gtx 460m",
+   1
+  ],
+  "GeForce GTX 650": [
+   "gtx 650",
+   3
+  ],
+  "GeForce GTX 660": [
+   "gtx 660",
+   1
+  ],
+  "GeForce GTX 760": [
+   "gtx 760",
+   2
+  ],
+  "GeForce GTX 760 Ti OEM": [
+   "gtx 760 ti",
+   1
+  ],
+  "GeForce GTX 950": [
+   "gtx 950",
+   2
+  ],
+  "GeForce GTX 970M": [
+   "gtx 970m",
+   1
   ],
   "GeForce GTX TITAN Z": [
    "titan z",
@@ -156,6 +416,10 @@
   ],
   "GeForce Go": [
    "geforce go",
+   1
+  ],
+  "GeForce Go 7900 GS": [
+   "go 7900 gs",
    1
   ],
   "GeForce MX": [
@@ -174,9 +438,21 @@
    "rtx 3090",
    225
   ],
+  "GeForce RTX 3050 Ti": [
+   "rtx 3050 ti",
+   1
+  ],
   "GeForce RTX 40": [
    "rtx 4090",
    249
+  ],
+  "GeForce RTX 4050": [
+   "rtx 4050",
+   9
+  ],
+  "GeForce RTX 4070 Ti Super": [
+   "rtx 4070 ti super",
+   5
   ],
   "GeForce RTX 50": [
    "rtx 5090",
@@ -202,6 +478,10 @@
    "geforce4 ti",
    2
   ],
+  "GeForce4 Ti 4400": [
+   "ti 4400",
+   1
+  ],
   "Glaze3D": [
    "glaze3d",
    1
@@ -210,13 +490,41 @@
    "nvidia h100",
    84
   ],
+  "H200": [
+   "nvidia h200",
+   55
+  ],
   "Hercules Graphics Card": [
    "hercules graphics card",
    5
   ],
+  "Hitachi HD63484 ACRTC": [
+   "hd63484",
+   1
+  ],
+  "Hollywood": [
+   "wii gpu",
+   1
+  ],
   "IBM 8514/A": [
    "8514/a",
    6
+  ],
+  "IMG BXE-2-32": [
+   "bxe-2-32",
+   2
+  ],
+  "IMG BXM-4-64": [
+   "bxm-4-64",
+   1
+  ],
+  "Immortalis-G720": [
+   "immortalis-g720",
+   1
+  ],
+  "Immortalis-G925": [
+   "immortalis-g925",
+   1
   ],
   "InfiniteReality": [
    "infinitereality",
@@ -226,25 +534,81 @@
    "intel 810",
    1
   ],
+  "Intel 82720": [
+   "intel 82720",
+   1
+  ],
   "Intel Arc": [
    "intel arc",
    184
+  ],
+  "Intel Arc B-Series": [
+   "arc b-series",
+   5
+  ],
+  "Intel Arc B580": [
+   "arc b580",
+   38
   ],
   "Intel GMA": [
    "intel gma",
    6
   ],
+  "Intel GMA 900": [
+   "gma 900",
+   1
+  ],
+  "Intel GMA 950": [
+   "intel gma 950",
+   1
+  ],
+  "Intel GMA X3100": [
+   "intel gma x3100",
+   1
+  ],
   "Intel Graphics Technology": [
    "intel hd graphics",
    8
+  ],
+  "Intel HD Graphics 3000": [
+   "intel hd graphics 3000",
+   1
+  ],
+  "Intel HD Graphics 4400": [
+   "hd graphics 4400",
+   1
+  ],
+  "Intel HD Graphics 620": [
+   "intel hd 620",
+   1
+  ],
+  "Intel HD Graphics 630": [
+   "hd graphics 630",
+   1
   ],
   "Intel Iris Graphics": [
    "intel iris",
    17
   ],
+  "Intel Iris Plus Graphics 645": [
+   "intel iris plus graphics 645",
+   1
+  ],
+  "Intel Iris Pro Graphics": [
+   "iris pro",
+   2
+  ],
   "Intel UHD Graphics": [
    "intel uhd",
    13
+  ],
+  "Intel UHD Graphics 620": [
+   "uhd 620",
+   3
+  ],
+  "Intel i810": [
+   "intel 810",
+   1
   ],
   "Intel740": [
    "i740",
@@ -254,6 +618,14 @@
    "iris xe",
    16
   ],
+  "L40S": [
+   "l40s",
+   37
+  ],
+  "MI300X": [
+   "mi300x",
+   94
+  ],
   "MOS Technology VIC-II": [
    "vic-ii",
    22
@@ -261,6 +633,34 @@
   "Mali": [
    "arm mali",
    26
+  ],
+  "Mali-G1 Ultra": [
+   "mali-g1 ultra",
+   1
+  ],
+  "Mali-G52": [
+   "mali-g52",
+   2
+  ],
+  "Mali-G610": [
+   "mali-g610",
+   5
+  ],
+  "Mali-G68": [
+   "mali-g68",
+   2
+  ],
+  "Mali-T720": [
+   "mali-t720",
+   1
+  ],
+  "Mali-T860": [
+   "mali-t860",
+   2
+  ],
+  "Matrox G100": [
+   "matrox g100",
+   1
   ],
   "Matrox G200": [
    "matrox g200",
@@ -282,6 +682,14 @@
    "matrox parhelia",
    2
   ],
+  "Matrox m3D": [
+   "matrox m3d",
+   1
+  ],
+  "Microsoft Basic Display Adapter": [
+   "basic display adapter",
+   1
+  ],
   "Mobility Radeon": [
    "mobility radeon",
    1
@@ -289,6 +697,14 @@
   "Monochrome Display Adapter": [
    "monochrome display adapter",
    1
+  ],
+  "Moore Threads MTT S80": [
+   "mtt s80",
+   1
+  ],
+  "Motorola 6845": [
+   "6845 crtc",
+   2
   ],
   "Multi-Color Graphics Array": [
    "mcga",
@@ -302,13 +718,37 @@
    "nvidia nv1",
    1
   ],
+  "NV2A": [
+   "nv2a",
+   1
+  ],
+  "NVIDIA Ion": [
+   "nvidia ion",
+   1
+  ],
+  "NVIDIA NVS 4200M": [
+   "nvs 4200m",
+   2
+  ],
   "NVIDIA T1000": [
    "nvidia t600",
    1
   ],
+  "NVIDIA TNT2 Ultra": [
+   "tnt2 ultra",
+   4
+  ],
+  "NVIDIA vGPU": [
+   "nvidia vgpu",
+   5
+  ],
   "NeXTdimension": [
    "nextdimension",
    3
+  ],
+  "Number Nine Imagine 128": [
+   "imagine 128",
+   2
   ],
   "Nvidia GRID": [
    "nvidia grid",
@@ -318,13 +758,37 @@
    "pica200",
    1
   ],
+  "Permedia": [
+   "permedia",
+   2
+  ],
   "Plantronics Colorplus": [
    "plantronics colorplus",
    2
   ],
+  "Ponte Vecchio": [
+   "ponte vecchio",
+   8
+  ],
   "PowerVR": [
    "powervr",
    45
+  ],
+  "PowerVR GE8320": [
+   "powervr ge8320",
+   1
+  ],
+  "PowerVR PCX1": [
+   "powervr pcx1",
+   1
+  ],
+  "PowerVR SGX535": [
+   "sgx 535",
+   1
+  ],
+  "ProSavage": [
+   "prosavage",
+   2
   ],
   "Professional Graphics Controller": [
    "ibm pgc",
@@ -342,6 +806,22 @@
    "quadro fx",
    1
   ],
+  "Quadro K2200": [
+   "quadro k2200",
+   1
+  ],
+  "Quadro M1000M": [
+   "quadro m1000m",
+   1
+  ],
+  "Quadro M2000M": [
+   "quadro m2000m",
+   3
+  ],
+  "Quadro M2200 Mobile": [
+   "quadro m2200",
+   1
+  ],
   "Quadro NVS": [
    "quadro nvs",
    2
@@ -350,9 +830,17 @@
    "quadro p4000",
    3
   ],
+  "Quadro P620": [
+   "quadro p620",
+   1
+  ],
   "Quadro RTX": [
    "quadro rtx",
    13
+  ],
+  "Quadro RTX 3000 Mobile": [
+   "quadro rtx 3000",
+   1
   ],
   "Quadro4 XGL": [
    "quadro4",
@@ -374,6 +862,38 @@
    "tnt2",
    30
   ],
+  "RTX 4000 Ada Generation Laptop GPU": [
+   "rtx 4000 ada",
+   6
+  ],
+  "RTX 4500 Ada Generation": [
+   "rtx 4500 ada",
+   1
+  ],
+  "RTX 500 Mobile Ada Generation": [
+   "rtx 500 ada",
+   2
+  ],
+  "RTX 5000 Mobile Ada Generation": [
+   "rtx 5000 ada",
+   5
+  ],
+  "RTX A1000": [
+   "rtx a1000",
+   4
+  ],
+  "RTX A3000 Mobile": [
+   "rtx a3000",
+   3
+  ],
+  "RTX A400": [
+   "rtx a400",
+   2
+  ],
+  "RTX A500 Mobile": [
+   "rtx a500",
+   4
+  ],
   "RTX A6000": [
    "rtx a6000",
    16
@@ -381,6 +901,18 @@
   "RTX Ada Generation": [
    "rtx 6000 ada",
    23
+  ],
+  "RTX PRO 2000 Blackwell": [
+   "rtx pro 2000",
+   1
+  ],
+  "RTX PRO 4000 Blackwell": [
+   "rtx pro 4000",
+   10
+  ],
+  "RTX PRO 4500 Blackwell": [
+   "rtx pro 4500",
+   4
   ],
   "RTX PRO Blackwell": [
    "rtx pro 6000",
@@ -418,6 +950,10 @@
    "radeon 7000",
    4
   ],
+  "Radeon 740M": [
+   "radeon 740m",
+   1
+  ],
   "Radeon 7500": [
    "radeon 7500",
    2
@@ -437,6 +973,10 @@
   "Radeon 9000": [
    "radeon 9700",
    7
+  ],
+  "Radeon 9100": [
+   "radeon 9100",
+   1
   ],
   "Radeon 9200": [
    "radeon 9200",
@@ -462,9 +1002,29 @@
    "hd 6850",
    1
   ],
+  "Radeon HD 6670": [
+   "radeon hd 6670",
+   1
+  ],
+  "Radeon HD 6850": [
+   "hd 6850",
+   1
+  ],
   "Radeon HD 7000": [
    "radeon hd 7000",
    2
+  ],
+  "Radeon HD 7800": [
+   "radeon hd 7800",
+   1
+  ],
+  "Radeon HD 7970": [
+   "hd 7970",
+   1
+  ],
+  "Radeon HD 7970 GHz Edition": [
+   "hd 7970",
+   1
   ],
   "Radeon HD 8000": [
    "radeon hd 8000",
@@ -478,6 +1038,10 @@
    "radeon pro",
    36
   ],
+  "Radeon Pro Duo": [
+   "radeon pro duo",
+   1
+  ],
   "Radeon Pro V series": [
    "radeon pro v340",
    1
@@ -486,23 +1050,131 @@
    "radeon pro w6800",
    1
   ],
+  "Radeon Pro WX 3200": [
+   "radeon pro wx 3200",
+   1
+  ],
   "Radeon R100": [
    "radeon r100",
    2
+  ],
+  "Radeon R5 240": [
+   "radeon r5 240",
+   1
+  ],
+  "Radeon R7 360": [
+   "radeon r7 360",
+   2
+  ],
+  "Radeon R9 270X": [
+   "r9 270x",
+   1
+  ],
+  "Radeon R9 280X": [
+   "r9 280x",
+   1
+  ],
+  "Radeon R9 290": [
+   "r9 290",
+   3
+  ],
+  "Radeon R9 295X2": [
+   "r9 295x2",
+   1
+  ],
+  "Radeon R9 380X": [
+   "radeon r9 380x",
+   1
+  ],
+  "Radeon R9 390": [
+   "r9 390",
+   2
+  ],
+  "Radeon R9 Fury": [
+   "r9 fury",
+   3
+  ],
+  "Radeon R9 Nano": [
+   "r9 nano",
+   1
   ],
   "Radeon RX 5000": [
    "rx 5700",
    10
   ],
+  "Radeon RX 550": [
+   "rx 550",
+   1
+  ],
+  "Radeon RX 5500": [
+   "rx 5500",
+   2
+  ],
+  "Radeon RX 5500 XT": [
+   "rx 5500 xt",
+   1
+  ],
+  "Radeon RX 5600": [
+   "rx 5600",
+   3
+  ],
+  "Radeon RX 5600 XT": [
+   "rx 5600 xt",
+   3
+  ],
+  "Radeon RX 570": [
+   "rx 570",
+   4
+  ],
+  "Radeon RX 5700": [
+   "rx 5700",
+   10
+  ],
+  "Radeon RX 5700 XT": [
+   "rx 5700 xt",
+   8
+  ],
   "Radeon RX 6000": [
    "rx 6700 xt",
    7
+  ],
+  "Radeon RX 6400": [
+   "rx 6400",
+   2
   ],
   "Radeon RX 7000": [
    "rx 7600",
    28
   ],
+  "Radeon RX 7800 XT": [
+   "rx 7800 xt",
+   4
+  ],
+  "Radeon RX 7900 XT": [
+   "rx 7900 xt",
+   11
+  ],
   "Radeon RX 9000": [
+   "rx 9070 xt",
+   29
+  ],
+  "Radeon RX 9060": [
+   "rx 9060",
+   15
+  ],
+  "Radeon RX 9060 XT": [
+   "rx 9060 xt",
+   11
+  ],
+  "Radeon RX 9070": [
+   "rx 9070",
+   49
+  ],
+  "Radeon RX 9070 GRE": [
+   "rx 9070 gre",
+   1
+  ],
+  "Radeon RX 9070 XT": [
    "rx 9070 xt",
    29
   ],
@@ -530,6 +1202,10 @@
    "x1950 pro",
    1
   ],
+  "Radeon X550": [
+   "x550",
+   3
+  ],
   "Rage 128": [
    "rage 128",
    8
@@ -542,17 +1218,49 @@
    "rage mobility",
    1
   ],
+  "Reality Coprocessor": [
+   "reality coprocessor",
+   3
+  ],
   "RealityEngine": [
    "realityengine",
    2
+  ],
+  "Rendition Verite": [
+   "rendition verite",
+   13
+  ],
+  "Rendition Vérité 2200": [
+   "vérité 2200",
+   2
+  ],
+  "Rendition Vérité V1000": [
+   "vérité v1000",
+   1
   ],
   "Riva": [
    "nvidia riva",
    10
   ],
+  "S3 801": [
+   "s3 801",
+   1
+  ],
+  "S3 805": [
+   "s3 805",
+   1
+  ],
+  "S3 86C911": [
+   "s3 86c911",
+   1
+  ],
   "S3 Savage": [
    "s3 savage",
    2
+  ],
+  "S3 Savage 3D": [
+   "savage3d",
+   3
   ],
   "S3 Trio": [
    "s3 trio",
@@ -564,6 +1272,10 @@
   ],
   "SGI IMPACT": [
    "sgi impact",
+   3
+  ],
+  "Samsung Xclipse": [
+   "xclipse",
    3
   ],
   "SiS 630": [
@@ -582,6 +1294,10 @@
    "tms34010",
    3
   ],
+  "TMS34020": [
+   "tms34020",
+   1
+  ],
   "TMS9918": [
    "tms9918",
    12
@@ -598,6 +1314,18 @@
    "nvidia tesla",
    36
   ],
+  "Tesla K80": [
+   "tesla k80",
+   4
+  ],
+  "Tesla P100": [
+   "tesla p100",
+   1
+  ],
+  "Tesla T4": [
+   "t4 gpu",
+   14
+  ],
   "Titan": [
    "gtx titan",
    5
@@ -610,9 +1338,25 @@
    "titan xp",
    3
   ],
+  "Trident TGUI9440": [
+   "tgui9440",
+   1
+  ],
   "Tseng Labs ET4000": [
    "et4000",
    4
+  ],
+  "Tseng Labs ET4000/W32i": [
+   "et4000/w32i",
+   1
+  ],
+  "V100": [
+   "tesla v100",
+   7
+  ],
+  "VIA UniChrome": [
+   "via unichrome",
+   2
   ],
   "VMware SVGA II": [
    "vmwgfx",
@@ -625,6 +1369,10 @@
   "VideoCore": [
    "videocore",
    17
+  ],
+  "VirGL": [
+   "virgl",
+   21
   ],
   "Voodoo": [
    "3dfx voodoo",
@@ -649,6 +1397,10 @@
   "Yamaha V9938": [
    "yamaha v9938",
    1
+  ],
+  "Yamaha V9958": [
+   "yamaha v9958",
+   2
   ],
   "virtio-gpu": [
    "virtio-gpu",

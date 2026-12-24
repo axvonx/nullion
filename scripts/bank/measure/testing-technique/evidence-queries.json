@@ -1142,5 +1142,851 @@
    "coverage-guided",
    "edge"
   ]
+ ],
+ "Deterministic simulation testing": [
+  [
+   "deterministic simulation testing",
+   null
+  ],
+  [
+   "dst",
+   "simulation"
+  ]
+ ],
+ "Multiple condition coverage": [
+  [
+   "multiple condition coverage",
+   null
+  ],
+  [
+   "mcc",
+   "coverage"
+  ]
+ ],
+ "Authorization testing": [
+  [
+   "authorization testing",
+   null
+  ]
+ ],
+ "Bottom-up integration testing": [
+  [
+   "bottom-up integration testing",
+   null
+  ],
+  [
+   "bottom-up testing",
+   "integration"
+  ]
+ ],
+ "Abuse case testing": [
+  [
+   "abuse case testing",
+   null
+  ],
+  [
+   "abuse cases",
+   "security"
+  ]
+ ],
+ "Loop coverage": [
+  [
+   "loop coverage",
+   null
+  ],
+  [
+   "loop testing",
+   null
+  ]
+ ],
+ "Capacity testing": [
+  [
+   "capacity testing",
+   null
+  ]
+ ],
+ "Visual regression testing": [
+  [
+   "visual regression testing",
+   null
+  ],
+  [
+   "screenshot testing",
+   null
+  ]
+ ],
+ "Object-oriented testing": [
+  [
+   "object-oriented testing",
+   null
+  ],
+  [
+   "object oriented testing",
+   null
+  ]
+ ],
+ "Test case prioritization": [
+  [
+   "test case prioritization",
+   null
+  ],
+  [
+   "test prioritization",
+   null
+  ],
+  [
+   "test case prioritisation",
+   null
+  ]
+ ],
+ "Context bounding": [
+  [
+   "context bounding",
+   null
+  ],
+  [
+   "context-bounded testing",
+   null
+  ],
+  [
+   "context bounded",
+   "concurrency"
+  ]
+ ],
+ "March test": [
+  [
+   "march test",
+   null
+  ],
+  [
+   "march algorithm",
+   "memory"
+  ]
+ ],
+ "Stateless model checking": [
+  [
+   "stateless model checking",
+   null
+  ],
+  [
+   "smc",
+   "concurrency"
+  ]
+ ],
+ "All-du-paths coverage": [
+  [
+   "all-du-paths coverage",
+   null
+  ],
+  [
+   "all-du-paths",
+   null
+  ],
+  [
+   "all definition-use paths",
+   null
+  ]
+ ],
+ "Base choice testing": [
+  [
+   "base choice testing",
+   null
+  ],
+  [
+   "base choice coverage",
+   null
+  ],
+  [
+   "base-choice",
+   null
+  ]
+ ],
+ "Continuous testing": [
+  [
+   "continuous testing",
+   null
+  ]
+ ],
+ "Lightweight software test automation": [
+  [
+   "lightweight software test automation",
+   null
+  ]
+ ],
+ "Cause–effect graph": [
+  [
+   "cause-effect graph",
+   null
+  ],
+  [
+   "cause effect graph",
+   null
+  ],
+  [
+   "cause-effect graphing",
+   null
+  ]
+ ],
+ "Component-based usability testing": [
+  [
+   "component-based usability testing",
+   null
+  ],
+  [
+   "cbut",
+   "usability"
+  ]
+ ],
+ "Non-optimizing reference engine construction": [
+  [
+   "non-optimizing reference engine construction",
+   null
+  ],
+  [
+   "norec",
+   "sqlancer"
+  ]
+ ],
+ "Control flow testing": [
+  [
+   "control flow testing",
+   null
+  ],
+  [
+   "control-flow testing",
+   null
+  ]
+ ],
+ "Syntax testing": [
+  [
+   "syntax testing",
+   null
+  ]
+ ],
+ "Interactive application security testing": [
+  [
+   "interactive application security testing",
+   null
+  ],
+  [
+   "iast",
+   null
+  ]
+ ],
+ "Dynamic application security testing": [
+  [
+   "dynamic application security testing",
+   null
+  ],
+  [
+   "dast",
+   null
+  ]
+ ],
+ "Feedback-directed random testing": [
+  [
+   "feedback-directed random testing",
+   null
+  ],
+  [
+   "fdrt",
+   "randoop"
+  ]
+ ],
+ "Testing in production": [
+  [
+   "testing in production",
+   null
+  ],
+  [
+   "tip",
+   "production"
+  ]
+ ],
+ "Session-based test management": [
+  [
+   "session-based test management",
+   null
+  ],
+  [
+   "sbtm",
+   null
+  ]
+ ],
+ "Pseudo-oracle testing": [
+  [
+   "pseudo-oracle testing",
+   null
+  ],
+  [
+   "pseudo-oracle",
+   null
+  ]
+ ],
+ "All-uses coverage": [
+  [
+   "all-uses coverage",
+   null
+  ],
+  [
+   "all-uses",
+   "dataflow"
+  ]
+ ],
+ "Each choice testing": [
+  [
+   "each choice testing",
+   null
+  ],
+  [
+   "each choice coverage",
+   null
+  ],
+  [
+   "each-choice",
+   null
+  ]
+ ],
+ "Agile testing": [
+  [
+   "agile testing",
+   null
+  ]
+ ],
+ "Destructive testing": [
+  [
+   "destructive testing",
+   null
+  ]
+ ],
+ "Category partition testing": [
+  [
+   "category partition testing",
+   null
+  ],
+  [
+   "category-partition method",
+   null
+  ]
+ ],
+ "Prime path coverage": [
+  [
+   "prime path coverage",
+   null
+  ]
+ ],
+ "Static application security testing": [
+  [
+   "static application security testing",
+   null
+  ],
+  [
+   "sast",
+   null
+  ]
+ ],
+ "Stateful fuzzing": [
+  [
+   "stateful fuzzing",
+   null
+  ]
+ ],
+ "Tap compare": [
+  [
+   "tap compare",
+   null
+  ],
+  [
+   "tap-compare",
+   "testing"
+  ]
+ ],
+ "A/A testing": [
+  [
+   "a/a testing",
+   null
+  ]
+ ],
+ "Mutation-based fuzzing": [
+  [
+   "mutation-based fuzzing",
+   null
+  ],
+  [
+   "mutational fuzzing",
+   null
+  ]
+ ],
+ "Synthetic monitoring": [
+  [
+   "synthetic monitoring",
+   null
+  ]
+ ],
+ "Skeletal program enumeration": [
+  [
+   "skeletal program enumeration",
+   null
+  ],
+  [
+   "spe",
+   "compiler"
+  ]
+ ],
+ "Differential query plans": [
+  [
+   "differential query plans",
+   null
+  ]
+ ],
+ "Grammar-based fuzzing": [
+  [
+   "grammar-based fuzzing",
+   null
+  ],
+  [
+   "grammar fuzzing",
+   null
+  ],
+  [
+   "grammar-based fuzzer",
+   null
+  ]
+ ],
+ "Static testing": [
+  [
+   "static testing",
+   null
+  ]
+ ],
+ "All-defs coverage": [
+  [
+   "all-defs coverage",
+   null
+  ],
+  [
+   "all definitions coverage",
+   null
+  ],
+  [
+   "all-defs",
+   "dataflow"
+  ]
+ ],
+ "Equivalence modulo inputs": [
+  [
+   "equivalence modulo inputs",
+   null
+  ],
+  [
+   "emi",
+   "compiler"
+  ]
+ ],
+ "Tour-based testing": [
+  [
+   "tour-based testing",
+   null
+  ],
+  [
+   "tours",
+   "exploratory"
+  ]
+ ],
+ "Higher-order mutation testing": [
+  [
+   "higher-order mutation testing",
+   null
+  ],
+  [
+   "higher order mutants",
+   null
+  ]
+ ],
+ "Query Partitioning": [
+  [
+   "ternary logic partitioning",
+   null
+  ],
+  [
+   "query partitioning",
+   null
+  ],
+  [
+   "tlp",
+   "sqlancer"
+  ]
+ ],
+ "Probabilistic concurrency testing": [
+  [
+   "probabilistic concurrency testing",
+   null
+  ],
+  [
+   "pct",
+   "concurrency"
+  ]
+ ],
+ "Retest-all": [
+  [
+   "retest-all",
+   null
+  ],
+  [
+   "retest all",
+   "regression"
+  ]
+ ],
+ "Configuration testing": [
+  [
+   "configuration testing",
+   null
+  ]
+ ],
+ "Network partition testing": [
+  [
+   "network partition testing",
+   null
+  ],
+  [
+   "network partition",
+   "testing"
+  ]
+ ],
+ "Bug bash": [
+  [
+   "bug bash",
+   null
+  ]
+ ],
+ "Internationalization testing": [
+  [
+   "internationalization testing",
+   null
+  ],
+  [
+   "i18n testing",
+   null
+  ]
+ ],
+ "Test Template Framework": [
+  [
+   "test template framework",
+   null
+  ],
+  [
+   "ttf",
+   "testing"
+  ]
+ ],
+ "Big bang integration testing": [
+  [
+   "big bang integration testing",
+   null
+  ],
+  [
+   "big bang testing",
+   "integration"
+  ]
+ ],
+ "Generation-based fuzzing": [
+  [
+   "generation-based fuzzing",
+   null
+  ],
+  [
+   "generational fuzzing",
+   null
+  ]
+ ],
+ "LCSAJ": [
+  [
+   "lcsaj",
+   null
+  ],
+  [
+   "linear code sequence and jump",
+   null
+  ]
+ ],
+ "Benchmark testing": [
+  [
+   "benchmark testing",
+   null
+  ],
+  [
+   "benchmarking",
+   "software"
+  ]
+ ],
+ "Swarm testing": [
+  [
+   "swarm testing",
+   null
+  ]
+ ],
+ "Lineage-driven fault injection": [
+  [
+   "lineage-driven fault injection",
+   null
+  ],
+  [
+   "ldfi",
+   null
+  ]
+ ],
+ "Runtime predictive analysis": [
+  [
+   "runtime predictive analysis",
+   null
+  ],
+  [
+   "predictive analysis",
+   "concurrency"
+  ]
+ ],
+ "Record and replay testing": [
+  [
+   "record and replay testing",
+   null
+  ],
+  [
+   "record and replay",
+   "testing"
+  ],
+  [
+   "record-and-replay testing",
+   null
+  ]
+ ],
+ "Search-based software testing": [
+  [
+   "search-based software testing",
+   null
+  ],
+  [
+   "search-based testing",
+   null
+  ],
+  [
+   "sbst",
+   null
+  ]
+ ],
+ "Schedule fuzzing": [
+  [
+   "schedule fuzzing",
+   null
+  ]
+ ],
+ "Bounded exhaustive testing": [
+  [
+   "bounded exhaustive testing",
+   null
+  ]
+ ],
+ "API testing": [
+  [
+   "api testing",
+   null
+  ]
+ ],
+ "Hallway testing": [
+  [
+   "hallway testing",
+   null
+  ],
+  [
+   "hallway usability testing",
+   null
+  ]
+ ],
+ "Happy path testing": [
+  [
+   "happy path testing",
+   null
+  ],
+  [
+   "happy path",
+   "test"
+  ],
+  [
+   "happy flow",
+   "test"
+  ]
+ ],
+ "Linearizability checking": [
+  [
+   "linearizability checking",
+   null
+  ],
+  [
+   "linearizability checker",
+   null
+  ]
+ ],
+ "Top-down integration testing": [
+  [
+   "top-down integration testing",
+   null
+  ],
+  [
+   "top-down testing",
+   "integration"
+  ]
+ ],
+ "Incremental testing": [
+  [
+   "incremental testing",
+   null
+  ],
+  [
+   "incremental integration testing",
+   null
+  ]
+ ],
+ "Selective regression testing": [
+  [
+   "selective regression testing",
+   null
+  ]
+ ],
+ "Condition/decision coverage": [
+  [
+   "condition/decision coverage",
+   null
+  ],
+  [
+   "modified condition/decision coverage",
+   null
+  ]
+ ],
+ "Regression test selection": [
+  [
+   "regression test selection",
+   null
+  ],
+  [
+   "rts",
+   "regression"
+  ]
+ ],
+ "Concurrency testing": [
+  [
+   "concurrency testing",
+   null
+  ],
+  [
+   "concurrent testing",
+   null
+  ]
+ ],
+ "Fault-based testing": [
+  [
+   "fault-based testing",
+   null
+  ],
+  [
+   "fault based testing",
+   null
+  ]
+ ],
+ "Directed fuzzing": [
+  [
+   "directed fuzzing",
+   null
+  ],
+  [
+   "directed greybox fuzzing",
+   null
+  ]
+ ],
+ "Decision-to-decision (DD) path testing": [
+  [
+   "decision-to-decision path",
+   null
+  ],
+  [
+   "dd-path testing",
+   null
+  ],
+  [
+   "dd path",
+   "testing"
+  ]
+ ],
+ "Soap opera testing": [
+  [
+   "soap opera testing",
+   null
+  ]
+ ],
+ "Hardware-in-the-loop testing": [
+  [
+   "hardware-in-the-loop testing",
+   null
+  ],
+  [
+   "hardware-in-the-loop",
+   null
+  ],
+  [
+   "hil",
+   "simulation"
+  ]
+ ],
+ "Test suite minimization": [
+  [
+   "test suite minimization",
+   null
+  ],
+  [
+   "test case minimization",
+   null
+  ],
+  [
+   "test suite reduction",
+   null
+  ]
+ ],
+ "Traffic replay testing": [
+  [
+   "traffic replay testing",
+   null
+  ],
+  [
+   "traffic replay",
+   "testing"
+  ]
+ ],
+ "Pivoted Query Synthesis": [
+  [
+   "pivoted query synthesis",
+   null
+  ],
+  [
+   "pqs",
+   "sqlancer"
+  ]
+ ],
+ "Localization testing": [
+  [
+   "localization testing",
+   null
+  ],
+  [
+   "l10n testing",
+   null
+  ]
+ ],
+ "Checklist-based testing": [
+  [
+   "checklist-based testing",
+   null
+  ],
+  [
+   "checklist based testing",
+   null
+  ]
  ]
 }

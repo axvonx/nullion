@@ -1,10 +1,26 @@
 {
+ "Alibaba Cloud TSDB": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Alibaba TSDB, Aliyun TSDB, HiTSDB",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Amazon Managed Service for Prometheus": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "ArcticDB": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Argus": [
@@ -39,12 +55,60 @@
    "when": "2026-12-06"
   }
  ],
+ "ByteSeries": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Catena": [
   {
    "source": "https://github.com/xephonhq/awesome-time-series-database",
    "text": "Catena",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "CnosDB": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Exaquantum": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Yokogawa Exaquantum",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FactoryTalk Historian": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called FactoryTalk Historian SE, Rockwell FactoryTalk Historian, Rockwell Historian",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FlashDB": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Flash DB",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "GaussDB(for Influx)": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Huawei GaussDB for Influx",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Google Cloud Managed Service for Prometheus": [
@@ -55,12 +119,28 @@
    "when": "2026-12-21"
   }
  ],
+ "Heracles": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Heroic": [
   {
    "source": "https://github.com/xephonhq/awesome-time-series-database",
    "text": "Heroic",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Hosted Graphite": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called HostedGraphite",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "InfluxDB": [
@@ -71,12 +151,28 @@
    "when": "2026-12-21"
   }
  ],
+ "InfoPlus.21": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Aspen InfoPlus.21, AspenTech IP.21, IP.21, IP21",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Informix TimeSeries": [
   {
    "source": "https://en.wikipedia.org/wiki/Time_series_database",
    "text": "Informix TimeSeries",
    "via": "authority-finds.py (time-series-database.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "KWDB": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called KaiwuDB",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Khronus": [
@@ -103,6 +199,14 @@
    "when": "2026-12-06"
   }
  ],
+ "LittleTable": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Cisco Meraki LittleTable",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "M3DB": [
   {
    "source": "https://github.com/xephonhq/awesome-time-series-database",
@@ -119,6 +223,14 @@
    "when": "2026-12-07"
   }
  ],
+ "MarketStore": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Alpaca MarketStore",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Metrictank": [
   {
    "source": "https://github.com/xephonhq/awesome-time-series-database",
@@ -127,12 +239,44 @@
    "when": "2026-12-06"
   }
  ],
+ "Netdata dbengine": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called dbengine",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Newts": [
   {
    "source": "https://ondataengineering.github.io/tech-categories/time-series-databases",
    "text": "http://opennms.github.io/newts/",
    "via": "authority-finds.py (time-series-database.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "OneTick": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called OneMarketData OneTick",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Oracle TimeSeries": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Oracle Time Series cartridge, Oracle8 Time Series Cartridge",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Peregreen": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Promscale": [
@@ -159,6 +303,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Shakti": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Shakti DB, shakti k9",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Sidewinder": [
   {
    "source": "https://github.com/xephonhq/awesome-time-series-database",
@@ -173,6 +325,20 @@
    "text": "https://www.tempoiq.com/",
    "via": "authority-finds.py (time-series-database.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Tempo DB",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Tencent CTSDB": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called CTSDB",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Tgres": [
@@ -191,6 +357,14 @@
    "when": "2026-12-06"
   }
  ],
+ "TimeUnion": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "TimescaleDB": [
   {
    "source": "model memory",
@@ -205,6 +379,14 @@
    "text": "Vaultaire",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Vhayu Velocity": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Velocity, Velocity Analytics, Vhayu",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Vulcan": [
@@ -223,6 +405,14 @@
    "when": "2026-12-06"
   }
  ],
+ "eDNA": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called AVEVA eDNA, InStep eDNA, eDNA Historian",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "https://github.com/mixer/uts": [
   {
    "source": "https://github.com/xephonhq/awesome-time-series-database",
@@ -237,6 +427,14 @@
    "text": "https://github.com/richardartoul/tsdb-layer",
    "via": "authority-finds.py (time-series-database.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "tstorage": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "μts": [

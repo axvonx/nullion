@@ -1,0 +1,25 @@
+--- opus call, 59s, exit 0, prompt 8269 chars, stdout 8070 chars
+["Product Representation Compact"]},
+{"name": "Draco", "aliases": ["DRC", "Google Draco"]},
+{"name": "USDZ", "aliases": ["USD zip"]},
+{"name": "OpenCTM", "aliases": ["CTM"]},
+{"name": "3DMLW", "aliases": ["3D Markup Language for Web"]}],
+"sources": [
+{"kind": "wiki", "ref": "Category:3D graphics file formats", "path": "", "why": "covers web and document 3D formats"},
+{"kind": "url", "ref": "https://www.ogc.org/standards/", "path": "", "why": "lists 3D Tiles, I3S, CityGML, CityJSON"}]},
+{"kind": "Renderer scene descriptions and early research formats", "why": "Offline renderer inputs and 1980s-90s workstation formats predate or sit outside Assimp's asset-import focus.", "answers": [
+{"name": "RIB", "aliases": ["RenderMan Interface Bytestream"]},
+{"name": "POV", "aliases": ["POV-Ray scene", "POV-Ray SDL"]},
+{"name": "PBRT", "aliases": ["pbrt scene format"]},
+{"name": "MDL", "aliases": ["Moray MDL"]},
+{"name": "Open Inventor", "aliases": ["IV", "Inventor file format"]},
+{"name": "OpenFlight", "aliases": ["FLT"]},
+{"name": "GTS", "aliases": ["GNU Triangulated Surface"]},
+{"name": "Wavefront MOV", "aliases": ["MOVIE.BYU", "BYU"]},
+{"name": "VRscene", "aliases": ["V-Ray scene"]},
+{"name": "ASS", "aliases": ["Arnold Scene Source"]}],
+"sources": [
+{"kind": "url", "ref": "https://paulbourke.net/dataformats/", "path": "", "why": "large index of historic 3D formats"},
+{"kind": "wiki", "ref": "Category:3D graphics file formats", "path": "", "why": "covers scene description formats"}]}
+]}
+stderr: usage: 6384 in, 4045 out

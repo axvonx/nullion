@@ -1,4 +1,37 @@
 {
+ "AOCO": [
+  {
+   "first_why": "Greenplum table storage format; unclear whether it counts as an engine.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.)",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Greenplum's append-optimized column-oriented table storage, a table access method."
+  }
+ ],
+ "Advantage Database Server": [
+  {
+   "first_why": "Database server with ISAM engine; scope excludes whole servers, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "A whole client-server database product, out of scope."
+  }
+ ],
+ "AgateDB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "TiKV's Rust LSM storage engine, a Badger port."
+  }
+ ],
  "Akumuli": [
   {
    "first_why": "Time-series database; unclear whether engine or server product.",
@@ -9,6 +42,33 @@
    "verdict": "reject",
    "when": "2026-12-22 06:01 UTC",
    "why": "Standalone time-series database server, not a pluggable or embedded engine."
+  }
+ ],
+ "BDAM": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "IBM access method, not a named storage engine product."
+  }
+ ],
+ "BPAM": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "IBM mainframe access method, not a named storage engine."
+  }
+ ],
+ "BSAM": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "IBM mainframe access method, not a named storage engine."
   }
  ],
  "BTrDB": [
@@ -44,6 +104,15 @@
    "why": "RocksDB's named key-value separation engine, like Titan; it has its own name."
   }
  ],
+ "Borland Database Engine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Real historical database engine, listed in Wikipedia Category:Database engines."
+  }
+ ],
  "Bw-Tree": [
   {
    "outcome": "rejected",
@@ -51,6 +120,15 @@
    "verdict": "reject",
    "when": "2026-12-22 06:01 UTC",
    "why": "A data structure, not an engine."
+  }
+ ],
+ "C-ISAM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Informix's C-ISAM, a real ISAM storage library."
   }
  ],
  "C-Store": [
@@ -101,6 +179,67 @@
    "why": "Couchbase's storage engine library."
   }
  ],
+ "DataFlex": [
+  {
+   "first_why": "Programming language/database product with own file engine; borderline whole product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "A programming language and development product, not an engine."
+  }
+ ],
+ "DeltaTree": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "TiFlash's columnar storage engine, named DeltaTree."
+  }
+ ],
+ "Enscribe": [
+  {
+   "first_why": "Tandem's record-oriented file system; file system, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Tandem's record-oriented ISAM database record manager."
+  }
+ ],
+ "FAWN-DS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "FAWN-DS is a log-structured key-value store."
+  }
+ ],
+ "FairCom DB": [
+  {
+   "of": "c-tree",
+   "outcome": "left: alias of 'c-tree', which is no tiered answer",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "alias",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "FairCom DB is the current name of c-tree."
+  }
+ ],
+ "Files-11": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Files-11 is a file system, excluded."
+  }
+ ],
  "FlashStore": [
   {
    "outcome": "accepted",
@@ -108,6 +247,30 @@
    "verdict": "accept",
    "when": "2026-12-22 06:01 UTC",
    "why": "Microsoft's flash-based key-value store."
+  }
+ ],
+ "FoxPro": [
+  {
+   "first_why": "Xbase language/DBMS; its file engine is borderline, whole product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "A whole Xbase DBMS and language product."
+  }
+ ],
+ "HashKV": [
+  {
+   "first_why": "Research prototype from a paper; unclear if a real engine.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.)",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Real key-value store from a USENIX ATC paper, with released code."
   }
  ],
  "Hydra": [
@@ -120,6 +283,37 @@
    "verdict": "accept",
    "when": "2026-12-22 06:01 UTC",
    "why": "Hydra columnar is a named Postgres table access method, a fork of Citus columnar."
+  },
+  {
+   "first_why": "Hydra columnar is a Postgres columnar access method, but the bare name is ambiguous.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.)",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Hydra Columnar is a real Postgres columnar table access method."
+  }
+ ],
+ "Hypercore": [
+  {
+   "first_why": "TimescaleDB's hybrid table access method, but the name is shared with the Hypercore protocol.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.)",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "TimescaleDB's hybrid row-columnar table access method; in scope."
+  }
+ ],
+ "InfiniDB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "InfiniDB is a columnar MySQL storage engine."
   }
  ],
  "InfinityDB": [
@@ -141,6 +335,16 @@
    "verdict": "accept",
    "when": "2026-12-22 06:01 UTC",
    "why": "Named storage engine behind InfluxDB 3.0, the successor of TSM."
+  },
+  {
+   "first_why": "InfluxDB's new Rust database engine; arguably a server.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Named storage engine behind InfluxDB 3.0, the successor of TSM."
   }
  ],
  "Infobright": [
@@ -155,6 +359,55 @@
    "why": "Brighthouse/Infobright was a column-store storage engine pluggable into MySQL."
   }
  ],
+ "KVell": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "KVell is a persistent key-value store engine."
+  }
+ ],
+ "LLAMA": [
+  {
+   "first_why": "LLAMA is a storage layer under the Bw-tree, not a standalone engine.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Latch-free log-structured storage manager under the Bw-tree, a named engine layer."
+  }
+ ],
+ "LevelDB JNI": [
+  {
+   "of": "LevelDB",
+   "outcome": "aliased to LevelDB",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "alias",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "A Java binding for LevelDB, not a separate engine."
+  }
+ ],
+ "LotusDB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "LotusDB is an embedded Go key-value storage engine."
+  }
+ ],
+ "MVStore": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "H2's MVStore is a real storage engine."
+  }
+ ],
  "Magma": [
   {
    "outcome": "accepted",
@@ -162,6 +415,27 @@
    "verdict": "accept",
    "when": "2026-12-22 06:01 UTC",
    "why": "Couchbase's LSM storage engine."
+  }
+ ],
+ "Masstree": [
+  {
+   "first_why": "Masstree is a data structure that also ships as a store.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Masstree also ships as a named in-memory key-value store."
+  }
+ ],
+ "Microsoft Access Database Engine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Jet/ACE database engine is a real storage engine, historically named."
   }
  ],
  "MonetDB": [
@@ -204,6 +478,37 @@
    "verdict": "accept",
    "when": "2026-12-22 06:01 UTC",
    "why": "Couchbase's in-memory index storage engine, described in a VLDB paper."
+  },
+  {
+   "first_why": "Couchbase in-memory index storage engine; obscure, ambiguous name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Couchbase's in-memory index storage engine, described in a VLDB paper."
+  }
+ ],
+ "NitroEDB": [
+  {
+   "first_why": "Couchbase's Nitro is real, but the name 'NitroEDB' is doubtful.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Couchbase's engine is called Nitro; 'NitroEDB' is not a real name."
+  }
+ ],
+ "OAM": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "IBM access method, not a named storage engine."
   }
  ],
  "OrioleDB": [
@@ -213,6 +518,15 @@
    "verdict": "accept",
    "when": "2026-12-22 06:01 UTC",
    "why": "Postgres table access method storage engine."
+  }
+ ],
+ "PebblesDB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "PebblesDB is a LevelDB-derived FLSM key-value store."
   }
  ],
  "PerconaFT": [
@@ -225,6 +539,15 @@
    "why": "PerconaFT is TokuFT renamed by Percona."
   }
  ],
+ "Persistit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Persistit is a Java B+tree storage library."
+  }
+ ],
  "Perst": [
   {
    "outcome": "accepted",
@@ -234,6 +557,27 @@
    "why": "Perst is a real embedded object-oriented database library from McObject, an embedded storage engine."
   }
  ],
+ "Persy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Persy is an embedded Java transactional storage engine."
+  }
+ ],
+ "Plasma": [
+  {
+   "first_why": "Couchbase's Plasma storage engine is real, but the bare name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Couchbase Plasma is a real storage engine for indexes."
+  }
+ ],
  "Prometheus TSDB": [
   {
    "outcome": "accepted",
@@ -241,6 +585,24 @@
    "verdict": "accept",
    "when": "2026-12-22 06:01 UTC",
    "why": "Prometheus's embedded time-series storage engine."
+  }
+ ],
+ "Q4M": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Q4M is a MySQL queue storage engine."
+  }
+ ],
+ "QSAM": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "IBM sequential access method, not a named storage engine."
   }
  ],
  "RRDtool": [
@@ -253,6 +615,58 @@
    "verdict": "accept",
    "when": "2026-12-22 06:01 UTC",
    "why": "librrd is an embedded round-robin time-series store used by many tools."
+  },
+  {
+   "first_why": "Round-robin database tool; borderline engine.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "librrd is an embedded round-robin time-series store used by many tools."
+  }
+ ],
+ "Raima": [
+  {
+   "first_why": "Raima is a company and product family; the engine name is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Raima Database Manager (db_Vista) is an embedded database engine library."
+  }
+ ],
+ "Record Management Services": [
+  {
+   "first_why": "OpenVMS record layer; borderline between file system and engine.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "OpenVMS indexed record manager (ISAM), not a file system itself."
+  }
+ ],
+ "Record Management Services (RMS)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "RMS is a real record-storage engine/file system layer from DEC for VMS."
+  }
+ ],
+ "Redwood": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "FoundationDB's Redwood is a B-tree storage engine."
   }
  ],
  "Riak LevelDB backend": [
@@ -264,6 +678,28 @@
    "why": "Description of a backend, not a named engine."
   }
  ],
+ "RocksDB-Cloud": [
+  {
+   "first_why": "A RocksDB variant for cloud storage; may be a separate project.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "RocksDB",
+   "outcome": "aliased to RocksDB",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "alias",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Rockset's cloud-storage variant of RocksDB."
+  }
+ ],
+ "RoseDB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "RoseDB is a Bitcask-style Go key-value storage engine."
+  }
+ ],
  "SDBM": [
   {
    "outcome": "accepted",
@@ -273,6 +709,34 @@
    "why": "Embedded hash database library (ndbm clone)."
   }
  ],
+ "SILT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "SILT is a flash-based key-value store."
+  }
+ ],
+ "ScaleDB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "ScaleDB is a MySQL storage engine."
+  }
+ ],
+ "Shore-MT": [
+  {
+   "of": "Shore Storage Manager",
+   "outcome": "aliased to Shore Storage Manager",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "alias",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Shore-MT is the multithreaded variant of Shore."
+  }
+ ],
  "Speedb": [
   {
    "outcome": "accepted",
@@ -280,6 +744,72 @@
    "verdict": "accept",
    "when": "2026-12-22 06:01 UTC",
    "why": "RocksDB-compatible embedded storage engine fork."
+  }
+ ],
+ "TDB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Samba's Trivial Database (TDB) is a real embedded key-value store library."
+  }
+ ],
+ "TerarkDB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "TerarkDB is a RocksDB-based storage engine."
+  }
+ ],
+ "Tianmu": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Tianmu is StoneDB's columnar MySQL storage engine."
+  }
+ ],
+ "TinyCDB": [
+  {
+   "first_why": "A cdb implementation; cdb is a constant database format and library.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.)",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Standalone cdb constant-database library by Tokarev, an embedded engine."
+  }
+ ],
+ "ToplingDB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "ToplingDB is a RocksDB-derived storage engine."
+  }
+ ],
+ "VSAM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "VSAM is IBM's historical record storage access method."
+  }
+ ],
+ "VertiPaq": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "VertiPaq is Microsoft's in-memory columnar storage engine."
   }
  ],
  "VictoriaMetrics": [
@@ -306,6 +836,63 @@
    "why": "Graphite's Whisper is the named time-series storage library under carbon."
   }
  ],
+ "WiscKey": [
+  {
+   "first_why": "A research design from a paper; a prototype only.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Named LSM key-value separation engine from a FAST paper."
+  }
+ ],
+ "Wisconsin Storage System": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "WiSS was a real 1980s storage system library."
+  }
+ ],
+ "X-Engine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Alibaba's X-Engine is an LSM storage engine for MySQL."
+  }
+ ],
+ "XDAP": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Mainframe access method, not a storage engine."
+  }
+ ],
+ "Zedstore": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Zedstore is a PostgreSQL columnar table access method."
+  }
+ ],
+ "ZoneTree": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "ZoneTree is a real embedded LSM key-value storage engine for .NET."
+  }
+ ],
  "blackhole_am": [
   {
    "first_why": "Postgres example table access method; real but a toy.",
@@ -316,6 +903,27 @@
    "verdict": "accept",
    "when": "2026-12-22 06:01 UTC",
    "why": "Real named PostgreSQL table access method, a toy but still a member."
+  }
+ ],
+ "c-tree": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "FairCom c-tree is a real embedded ISAM/B-tree storage engine."
+  }
+ ],
+ "cstore_fdw": [
+  {
+   "first_why": "Foreign data wrapper extension for columnar storage; extension, not clearly an engine.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Citus columnar storage engine for Postgres, predecessor of Citus columnar."
   }
  ],
  "eleveldb": [
@@ -331,6 +939,18 @@
    "why": "Basho's Erlang binding and fork of LevelDB for Riak."
   }
  ],
+ "freecdb": [
+  {
+   "first_why": "Free cdb implementation; cdb is a constant database library, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.)",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Free cdb implementation library, an embedded constant key-value store."
+  }
+ ],
  "ft-index": [
   {
    "of": "TokuFT",
@@ -339,6 +959,64 @@
    "verdict": "alias",
    "when": "2026-12-22 06:01 UTC",
    "why": "ft-index is the Tokutek repository name for the fractal tree engine."
+  }
+ ],
+ "goleveldb": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "goleveldb is a real Go LevelDB implementation, a standalone embedded engine."
+  }
+ ],
+ "moss": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Couchbase moss is a real embedded Go LSM key-value store library."
+  }
+ ],
+ "ndbm": [
+  {
+   "outcome": "left: the precision guard flagged it (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.)",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "ndbm is a real embedded key-value database library, a DBM variant."
+  }
+ ],
+ "pblIsam GPL implementation written in C [ 11 ]": [
+  {
+   "of": "pblIsam",
+   "outcome": "left: alias of 'pblIsam', which is no tiered answer",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "alias",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Description string for pblIsam, a GPL ISAM library."
+  }
+ ],
+ "sdbm.bun": [
+  {
+   "first_why": "Binary distribution of sdbm; sdbm is an engine but this is an archive name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "An archive filename for sdbm, not a name players use."
+  }
+ ],
+ "solidDB for MySQL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "solidDB storage engine for MySQL was a real pluggable engine."
   }
  ],
  "whippet-db": [
@@ -360,6 +1038,16 @@
    "run": "precision check 7/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): RRDtool (RRDtool is a data logging and graphing tool with a round-robin file format, not a storage engine library.); Hydra (Hydra columnar is a Postgres columnar extension/database product; ambiguous name, too generic and not clearly a named engine like Citus columnar; unsure.); Nitro (Couchbase's Nitro storage engine exists but the bare name is ambiguous (disambiguation page); not reliably identifiable as an engine.); InfluxDB IOx (IOx is InfluxDB's whole database server/engine rewrite built on Arrow/DataFusion, not a standalone storage engine; the engine under InfluxDB is TSM. Product, not a library.)",
    "verdict": "accept",
    "when": "2026-12-22 06:01 UTC",
+   "why": "Real embedded key-value store library listed on awesome-db; embedded engines count."
+  },
+  {
+   "first_why": "Listed on awesome-db but I can't confirm whale-db/whippet-db is a real storage engine.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (28 more, 4 more flagged); flagged (stayed in the Inbox): Hydra (Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.); freecdb (freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.); ndbm (Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.); AOCO (Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.); Hypercore (TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.); HashKV (HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.); TinyCDB (TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.); cstore_fdw (A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
    "why": "Real embedded key-value store library listed on awesome-db; embedded engines count."
   }
  ]

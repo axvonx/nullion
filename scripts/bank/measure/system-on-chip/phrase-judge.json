@@ -73,5 +73,70 @@
   "title": "opentitan",
   "verdict": "own",
   "about": "open-source silicon root of trust project"
+ },
+ "Google Tensor G5": {
+  "title": "tensor g5",
+  "verdict": "own",
+  "about": "Google's Pixel 11 phone chip, Tensor G5"
+ },
+ "SuperH": {
+  "title": "superh",
+  "verdict": "own",
+  "about": "Hitachi/Renesas SuperH CPU architecture (Dreamcast, Saturn)"
+ },
+ "Ampere Computing AmpereOne": {
+  "title": "ampereone",
+  "verdict": "own",
+  "about": "Ampere's AmpereOne ARM server CPUs"
+ },
+ "Nvidia GB10 Superchip": {
+  "title": "nvidia gb10",
+  "verdict": "own",
+  "about": "Nvidia GB10 chip in DGX Spark"
+ },
+ "Apple A19 Pro": {
+  "title": "a19 pro",
+  "verdict": "own",
+  "about": "Apple's iPhone 17 Pro chip, A19 Pro"
+ },
+ "ESP32-C5": {
+  "title": "esp32-c5",
+  "verdict": "own",
+  "about": "Espressif ESP32-C5 dual-band WiFi 6 RISC-V microcontroller"
+ },
+ "ESP32-P4": {
+  "title": "esp32-p4",
+  "verdict": "own",
+  "about": "Espressif ESP32-P4 RISC-V microcontroller"
+ },
+ "WCH CH32V003": {
+  "title": "ch32v003",
+  "verdict": "own",
+  "about": "WCH CH32V003 ultra-cheap RISC-V microcontroller"
+ },
+ "Zilog eZ80": {
+  "title": "ez80",
+  "verdict": "own",
+  "about": "Zilog eZ80 CPU in TI calculators"
+ },
+ "Intel Panther Lake": {
+  "title": "panther lake",
+  "verdict": "own",
+  "about": "Intel Panther Lake laptop processors"
+ },
+ "Intel Wildcat Lake": {
+  "title": "wildcat lake",
+  "verdict": "own",
+  "about": "Intel Wildcat Lake low-end laptop processors"
+ },
+ "X2E-90-100": {
+  "title": "snapdragon x2 elite",
+  "verdict": "parent",
+  "about": "Qualcomm Snapdragon X2 Elite laptop chip family"
+ },
+ "Ascend 910C": {
+  "title": "ascend 910c",
+  "verdict": "own",
+  "about": "Huawei Ascend 910C AI accelerator"
  }
 }

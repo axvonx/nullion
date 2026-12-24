@@ -21,6 +21,7 @@
  "SIGSTOP": "SIGSTOP Unix signal stop process",
  "SIGTRAP": "SIGTRAP Unix signal trace trap",
  "SIGLIBRT": "SIGLIBRT Unix signal librt Solaris",
+ "SIGSELECT": "SIGSELECT Unix signal",
  "SIGTHR": "SIGTHR Unix signal thread library FreeBSD",
  "SIGWAITING": "SIGWAITING Unix signal Solaris threads",
  "SIGCANCEL": "SIGCANCEL Unix signal Solaris thread cancellation",
@@ -57,5 +58,13 @@
  "SIGXRES": "SIGXRES Unix signal IRIX resource control exceeded",
  "SIGCKPT": "SIGCKPT Unix signal checkpoint",
  "SIGCKPTEXIT": "SIGCKPTEXIT Unix signal checkpoint exit",
+ "SIGDIL": "SIGDIL Unix signal",
+ "SIGKILLTHR": "SIGKILLTHR Unix signal",
+ "SIGPHOTON": "SIGPHOTON Unix signal",
+ "SIGPTINTR": "SIGPTINTR Unix signal",
+ "SIGPTRESCHED": "SIGPTRESCHED Unix signal",
+ "SIGRECONFIG": "SIGRECONFIG Unix signal",
+ "SIGSHUTDN": "SIGSHUTDN Unix signal",
+ "SIGWINDOW": "SIGWINDOW Unix signal",
  "SIGDANGER": "SIGDANGER Unix signal AIX paging space"
 }

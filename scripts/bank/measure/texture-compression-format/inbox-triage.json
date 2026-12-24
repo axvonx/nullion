@@ -1,4 +1,14 @@
 {
+ "3Dc+": [
+  {
+   "of": "3Dc",
+   "outcome": "aliased to 3Dc",
+   "run": "precision check 7/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): RXGB (A Doom 3 channel-swizzle layout of DXT5 (red stored in alpha), not a distinct compression format. It is a variant of DXT5.); VQ (Vector quantization is a generic technique, not a named texture format. The name is too short and generic.); BTC (Block Truncation Coding is a general image compression algorithm and a precursor to S3TC, not a named GPU texture format. The Wikipedia hit is only a disambiguation page.); RGBD (RGBD is a color encoding (RGB plus a divisor/range in alpha) used to store HDR in LDR textures. It is not a GPU block compression format, and it is an encoding scheme rather than a named compression format. Out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "3Dc+ is ATI1N/BC4 extension of 3Dc; variant."
+  }
+ ],
  "AFRC": [
   {
    "outcome": "accepted",
@@ -25,6 +35,13 @@
    "verdict": "accept",
    "when": "2026-12-22 06:04 UTC",
    "why": "Real Arm-named HDR 6x6 intermediate format, though might count as ASTC variant"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): RXGB (A Doom 3 channel-swizzle layout of DXT5 (red stored in alpha), not a distinct compression format. It is a variant of DXT5.); VQ (Vector quantization is a generic technique, not a named texture format. The name is too short and generic.); BTC (Block Truncation Coding is a general image compression algorithm and a precursor to S3TC, not a named GPU texture format. The Wikipedia hit is only a disambiguation page.); RGBD (RGBD is a color encoding (RGB plus a divisor/range in alpha) used to store HDR in LDR textures. It is not a GPU block compression format, and it is an encoding scheme rather than a named compression format. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "ASTC HDR profile variant; block-size variant of ASTC, not separate format."
   }
  ],
  "ASTC LDR": [
@@ -91,6 +108,24 @@
    "why": "Unsigned float variant of BC6H"
   }
  ],
+ "BCPack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): RXGB (A Doom 3 channel-swizzle layout of DXT5 (red stored in alpha), not a distinct compression format. It is a variant of DXT5.); VQ (Vector quantization is a generic technique, not a named texture format. The name is too short and generic.); BTC (Block Truncation Coding is a general image compression algorithm and a precursor to S3TC, not a named GPU texture format. The Wikipedia hit is only a disambiguation page.); RGBD (RGBD is a color encoding (RGB plus a divisor/range in alpha) used to store HDR in LDR textures. It is not a GPU block compression format, and it is an encoding scheme rather than a named compression format. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Xbox Series X hardware BC texture compression named BCPack."
+  }
+ ],
+ "BTC": [
+  {
+   "outcome": "left: the precision guard flagged it (Block Truncation Coding is a general image compression algorithm and a precursor to S3TC, not a named GPU texture format. The Wikipedia hit is only a disambiguation page.)",
+   "run": "precision check 7/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): RXGB (A Doom 3 channel-swizzle layout of DXT5 (red stored in alpha), not a distinct compression format. It is a variant of DXT5.); VQ (Vector quantization is a generic technique, not a named texture format. The name is too short and generic.); BTC (Block Truncation Coding is a general image compression algorithm and a precursor to S3TC, not a named GPU texture format. The Wikipedia hit is only a disambiguation page.); RGBD (RGBD is a color encoding (RGB plus a divisor/range in alpha) used to store HDR in LDR textures. It is not a GPU block compression format, and it is an encoding scheme rather than a named compression format. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Block Truncation Coding is the ancestor of block texture compression."
+  }
+ ],
  "Block Truncation Coding": [
   {
    "outcome": "accepted",
@@ -110,6 +145,27 @@
    "verdict": "reject",
    "when": "2026-12-18 01:35 UTC",
    "why": "NVIDIA memory tiling layout, not a compression format"
+  }
+ ],
+ "CCS": [
+  {
+   "first_why": "Intel CCS is framebuffer/surface compression, not clearly texture format.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): RXGB (A Doom 3 channel-swizzle layout of DXT5 (red stored in alpha), not a distinct compression format. It is a variant of DXT5.); VQ (Vector quantization is a generic technique, not a named texture format. The name is too short and generic.); BTC (Block Truncation Coding is a general image compression algorithm and a precursor to S3TC, not a named GPU texture format. The Wikipedia hit is only a disambiguation page.); RGBD (RGBD is a color encoding (RGB plus a divisor/range in alpha) used to store HDR in LDR textures. It is not a GPU block compression format, and it is an encoding scheme rather than a named compression format. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Intel lossless render-surface bandwidth compression, not a texture compression format"
+  }
+ ],
+ "CTX1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): RXGB (A Doom 3 channel-swizzle layout of DXT5 (red stored in alpha), not a distinct compression format. It is a variant of DXT5.); VQ (Vector quantization is a generic technique, not a named texture format. The name is too short and generic.); BTC (Block Truncation Coding is a general image compression algorithm and a precursor to S3TC, not a named GPU texture format. The Wikipedia hit is only a disambiguation page.); RGBD (RGBD is a color encoding (RGB plus a divisor/range in alpha) used to store HDR in LDR textures. It is not a GPU block compression format, and it is an encoding scheme rather than a named compression format. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Xbox 360 CTX1 two-channel texture format."
   }
  ],
  "Color Cell Compression": [
@@ -161,6 +217,24 @@
    "why": "Unity's Crunch variant on ETC2; Crunch counted by name, not variant."
   }
  ],
+ "DCC": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): RXGB (A Doom 3 channel-swizzle layout of DXT5 (red stored in alpha), not a distinct compression format. It is a variant of DXT5.); VQ (Vector quantization is a generic technique, not a named texture format. The name is too short and generic.); BTC (Block Truncation Coding is a general image compression algorithm and a precursor to S3TC, not a named GPU texture format. The Wikipedia hit is only a disambiguation page.); RGBD (RGBD is a color encoding (RGB plus a divisor/range in alpha) used to store HDR in LDR textures. It is not a GPU block compression format, and it is an encoding scheme rather than a named compression format. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Delta color compression is framebuffer bandwidth compression, not texture format."
+  }
+ ],
+ "DXT3A": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): RXGB (A Doom 3 channel-swizzle layout of DXT5 (red stored in alpha), not a distinct compression format. It is a variant of DXT5.); VQ (Vector quantization is a generic technique, not a named texture format. The name is too short and generic.); BTC (Block Truncation Coding is a general image compression algorithm and a precursor to S3TC, not a named GPU texture format. The Wikipedia hit is only a disambiguation page.); RGBD (RGBD is a color encoding (RGB plus a divisor/range in alpha) used to store HDR in LDR textures. It is not a GPU block compression format, and it is an encoding scheme rather than a named compression format. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Xbox 360 DXT3A alpha-only block format."
+  }
+ ],
  "DXT5A": [
   {
    "of": "BC4",
@@ -169,6 +243,18 @@
    "verdict": "alias",
    "when": "2026-12-22 06:04 UTC",
    "why": "DXT5A is the alternate name for BC4/ATI1"
+  }
+ ],
+ "DXV": [
+  {
+   "first_why": "Resolume DXV video codec uses DXT textures; borderline.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): RXGB (A Doom 3 channel-swizzle layout of DXT5 (red stored in alpha), not a distinct compression format. It is a variant of DXT5.); VQ (Vector quantization is a generic technique, not a named texture format. The name is too short and generic.); BTC (Block Truncation Coding is a general image compression algorithm and a precursor to S3TC, not a named GPU texture format. The Wikipedia hit is only a disambiguation page.); RGBD (RGBD is a color encoding (RGB plus a divisor/range in alpha) used to store HDR in LDR textures. It is not a GPU block compression format, and it is an encoding scheme rather than a named compression format. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Resolume video codec wrapping DXT frames; a video codec, not texture format"
   }
  ],
  "Delta Color Compression": [
@@ -202,6 +288,13 @@
    "verdict": "accept",
    "when": "2026-12-22 06:04 UTC",
    "why": "Real Nintendo 3DS GPU format: ETC1 with 4-bit alpha, named in 3DS tools"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): RXGB (A Doom 3 channel-swizzle layout of DXT5 (red stored in alpha), not a distinct compression format. It is a variant of DXT5.); VQ (Vector quantization is a generic technique, not a named texture format. The name is too short and generic.); BTC (Block Truncation Coding is a general image compression algorithm and a precursor to S3TC, not a named GPU texture format. The Wikipedia hit is only a disambiguation page.); RGBD (RGBD is a color encoding (RGB plus a divisor/range in alpha) used to store HDR in LDR textures. It is not a GPU block compression format, and it is an encoding scheme rather than a named compression format. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Real 3DS texture format, ETC1 with 4-bit alpha."
   }
  ],
  "ETC2 RGB8A1 (punch-through alpha)": [
@@ -217,6 +310,13 @@
    "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): ASTC HDR 6x6 Intermediate (Real Khronos/Basis-related intermediate format, but it is a block-size-specific variant of ASTC; falls under per-block-size variants.); ETC1A4 (3DS PICA200 ETC1 with 4-bit alpha is a real hardware format, but it is a variant of ETC1 and I'm not certain it is named as its own format; reject as variant.)",
    "verdict": "not asked",
    "when": "2026-12-22 06:04 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 7/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): RXGB (A Doom 3 channel-swizzle layout of DXT5 (red stored in alpha), not a distinct compression format. It is a variant of DXT5.); VQ (Vector quantization is a generic technique, not a named texture format. The name is too short and generic.); BTC (Block Truncation Coding is a general image compression algorithm and a precursor to S3TC, not a named GPU texture format. The Wikipedia hit is only a disambiguation page.); RGBD (RGBD is a color encoding (RGB plus a divisor/range in alpha) used to store HDR in LDR textures. It is not a GPU block compression format, and it is an encoding scheme rather than a named compression format. Out of scope.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 21:45 UTC",
    "why": ""
   }
  ],
@@ -239,6 +339,30 @@
    "why": "Generic description, not a specific named codec"
   }
  ],
+ "GST": [
+  {
+   "first_why": "GST is GPU-decodable supercompressed textures from a paper; obscure naming.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): RXGB (A Doom 3 channel-swizzle layout of DXT5 (red stored in alpha), not a distinct compression format. It is a variant of DXT5.); VQ (Vector quantization is a generic technique, not a named texture format. The name is too short and generic.); BTC (Block Truncation Coding is a general image compression algorithm and a precursor to S3TC, not a named GPU texture format. The Wikipedia hit is only a disambiguation page.); RGBD (RGBD is a color encoding (RGB plus a divisor/range in alpha) used to store HDR in LDR textures. It is not a GPU block compression format, and it is an encoding scheme rather than a named compression format. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "GPU-decodable Supercompressed Textures, Krajcevski et al. paper format"
+  }
+ ],
+ "Hap": [
+  {
+   "first_why": "Hap is a video codec using DXT/BC; borderline format.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): RXGB (A Doom 3 channel-swizzle layout of DXT5 (red stored in alpha), not a distinct compression format. It is a variant of DXT5.); VQ (Vector quantization is a generic technique, not a named texture format. The name is too short and generic.); BTC (Block Truncation Coding is a general image compression algorithm and a precursor to S3TC, not a named GPU texture format. The Wikipedia hit is only a disambiguation page.); RGBD (RGBD is a color encoding (RGB plus a divisor/range in alpha) used to store HDR in LDR textures. It is not a GPU block compression format, and it is an encoding scheme rather than a named compression format. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Vidvox video codec storing BC frames; a video codec, not texture format"
+  }
+ ],
  "LogLuv": [
   {
    "outcome": "rejected",
@@ -246,6 +370,39 @@
    "verdict": "reject",
    "when": "2026-12-22 06:04 UTC",
    "why": "Color encoding for HDR, not a block texture compression format"
+  }
+ ],
+ "Narrow Channel Compression": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): RXGB (A Doom 3 channel-swizzle layout of DXT5 (red stored in alpha), not a distinct compression format. It is a variant of DXT5.); VQ (Vector quantization is a generic technique, not a named texture format. The name is too short and generic.); BTC (Block Truncation Coding is a general image compression algorithm and a precursor to S3TC, not a named GPU texture format. The Wikipedia hit is only a disambiguation page.); RGBD (RGBD is a color encoding (RGB plus a divisor/range in alpha) used to store HDR in LDR textures. It is not a GPU block compression format, and it is an encoding scheme rather than a named compression format. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "3dfx NCC is a real texture compression format."
+  }
+ ],
+ "Neural Texture Block Compression": [
+  {
+   "first_why": "Neural texture block compression name uncertain; research naming unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): RXGB (A Doom 3 channel-swizzle layout of DXT5 (red stored in alpha), not a distinct compression format. It is a variant of DXT5.); VQ (Vector quantization is a generic technique, not a named texture format. The name is too short and generic.); BTC (Block Truncation Coding is a general image compression algorithm and a precursor to S3TC, not a named GPU texture format. The Wikipedia hit is only a disambiguation page.); RGBD (RGBD is a color encoding (RGB plus a divisor/range in alpha) used to store HDR in LDR textures. It is not a GPU block compression format, and it is an encoding scheme rather than a named compression format. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "AMD paper (Fujieda, Harada) naming neural BC texture compression"
+  }
+ ],
+ "NotchLC": [
+  {
+   "first_why": "NotchLC is a GPU video codec, not clearly texture format.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): RXGB (A Doom 3 channel-swizzle layout of DXT5 (red stored in alpha), not a distinct compression format. It is a variant of DXT5.); VQ (Vector quantization is a generic technique, not a named texture format. The name is too short and generic.); BTC (Block Truncation Coding is a general image compression algorithm and a precursor to S3TC, not a named GPU texture format. The Wikipedia hit is only a disambiguation page.); RGBD (RGBD is a color encoding (RGB plus a divisor/range in alpha) used to store HDR in LDR textures. It is not a GPU block compression format, and it is an encoding scheme rather than a named compression format. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Notch GPU video codec, not a texture compression format"
   }
  ],
  "Oodle Texture": [
@@ -267,6 +424,15 @@
    "verdict": "accept",
    "when": "2026-12-22 06:04 UTC",
    "why": "PACKMAN is the Ericsson paper format that preceded ETC1"
+  }
+ ],
+ "PVRIC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): RXGB (A Doom 3 channel-swizzle layout of DXT5 (red stored in alpha), not a distinct compression format. It is a variant of DXT5.); VQ (Vector quantization is a generic technique, not a named texture format. The name is too short and generic.); BTC (Block Truncation Coding is a general image compression algorithm and a precursor to S3TC, not a named GPU texture format. The Wikipedia hit is only a disambiguation page.); RGBD (RGBD is a color encoding (RGB plus a divisor/range in alpha) used to store HDR in LDR textures. It is not a GPU block compression format, and it is an encoding scheme rather than a named compression format. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "PowerVR PVRIC is image compression for GPUs, named by Imagination."
   }
  ],
  "PVRTC 2bpp": [
@@ -299,6 +465,37 @@
    "why": "Version of PVRTC"
   }
  ],
+ "PowerVR VQ": [
+  {
+   "of": "VQ",
+   "outcome": "left: alias of 'VQ', which is no tiered answer",
+   "run": "precision check 7/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): RXGB (A Doom 3 channel-swizzle layout of DXT5 (red stored in alpha), not a distinct compression format. It is a variant of DXT5.); VQ (Vector quantization is a generic technique, not a named texture format. The name is too short and generic.); BTC (Block Truncation Coding is a general image compression algorithm and a precursor to S3TC, not a named GPU texture format. The Wikipedia hit is only a disambiguation page.); RGBD (RGBD is a color encoding (RGB plus a divisor/range in alpha) used to store HDR in LDR textures. It is not a GPU block compression format, and it is an encoding scheme rather than a named compression format. Out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Dreamcast PowerVR VQ is vector quantization texture compression."
+  }
+ ],
+ "RGBD": [
+  {
+   "first_why": "RGBD is an HDR encoding scheme; borderline texture format.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (RGBD is a color encoding (RGB plus a divisor/range in alpha) used to store HDR in LDR textures. It is not a GPU block compression format, and it is an encoding scheme rather than a named compression format. Out of scope.)",
+   "run": "precision check 7/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): RXGB (A Doom 3 channel-swizzle layout of DXT5 (red stored in alpha), not a distinct compression format. It is a variant of DXT5.); VQ (Vector quantization is a generic technique, not a named texture format. The name is too short and generic.); BTC (Block Truncation Coding is a general image compression algorithm and a precursor to S3TC, not a named GPU texture format. The Wikipedia hit is only a disambiguation page.); RGBD (RGBD is a color encoding (RGB plus a divisor/range in alpha) used to store HDR in LDR textures. It is not a GPU block compression format, and it is an encoding scheme rather than a named compression format. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Named HDR texture encoding (Babylon.js, engines), analogous to in-scope RGBE"
+  }
+ ],
+ "RXGB": [
+  {
+   "outcome": "left: the precision guard flagged it (A Doom 3 channel-swizzle layout of DXT5 (red stored in alpha), not a distinct compression format. It is a variant of DXT5.)",
+   "run": "precision check 7/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): RXGB (A Doom 3 channel-swizzle layout of DXT5 (red stored in alpha), not a distinct compression format. It is a variant of DXT5.); VQ (Vector quantization is a generic technique, not a named texture format. The name is too short and generic.); BTC (Block Truncation Coding is a general image compression algorithm and a precursor to S3TC, not a named GPU texture format. The Wikipedia hit is only a disambiguation page.); RGBD (RGBD is a color encoding (RGB plus a divisor/range in alpha) used to store HDR in LDR textures. It is not a GPU block compression format, and it is an encoding scheme rather than a named compression format. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "RXGB is a DXT5-based normal map swizzle format named in tools."
+  }
+ ],
  "Real-Time DXT Compression": [
   {
    "outcome": "rejected",
@@ -316,6 +513,36 @@
    "verdict": "alias",
    "when": "2026-12-22 06:04 UTC",
    "why": "Expanded name of ASTC (Adaptive Scalable Texture Compression)"
+  }
+ ],
+ "TREC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): RXGB (A Doom 3 channel-swizzle layout of DXT5 (red stored in alpha), not a distinct compression format. It is a variant of DXT5.); VQ (Vector quantization is a generic technique, not a named texture format. The name is too short and generic.); BTC (Block Truncation Coding is a general image compression algorithm and a precursor to S3TC, not a named GPU texture format. The Wikipedia hit is only a disambiguation page.); RGBD (RGBD is a color encoding (RGB plus a divisor/range in alpha) used to store HDR in LDR textures. It is not a GPU block compression format, and it is an encoding scheme rather than a named compression format. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Talisman TREC is a real Microsoft texture compression."
+  }
+ ],
+ "Tex4x4": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): RXGB (A Doom 3 channel-swizzle layout of DXT5 (red stored in alpha), not a distinct compression format. It is a variant of DXT5.); VQ (Vector quantization is a generic technique, not a named texture format. The name is too short and generic.); BTC (Block Truncation Coding is a general image compression algorithm and a precursor to S3TC, not a named GPU texture format. The Wikipedia hit is only a disambiguation page.); RGBD (RGBD is a color encoding (RGB plus a divisor/range in alpha) used to store HDR in LDR textures. It is not a GPU block compression format, and it is an encoding scheme rather than a named compression format. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Nintendo DS Tex4x4 compressed texture format."
+  }
+ ],
+ "Texture Set Neural Compression": [
+  {
+   "first_why": "Intel TSNC neural compression; recent, unverified naming.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 7/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): RXGB (A Doom 3 channel-swizzle layout of DXT5 (red stored in alpha), not a distinct compression format. It is a variant of DXT5.); VQ (Vector quantization is a generic technique, not a named texture format. The name is too short and generic.); BTC (Block Truncation Coding is a general image compression algorithm and a precursor to S3TC, not a named GPU texture format. The Wikipedia hit is only a disambiguation page.); RGBD (RGBD is a color encoding (RGB plus a divisor/range in alpha) used to store HDR in LDR textures. It is not a GPU block compression format, and it is an encoding scheme rather than a named compression format. Out of scope.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Intel TSNC naming unverified; cannot confirm from knowledge"
   }
  ],
  "UASTC HDR": [
@@ -339,6 +566,18 @@
    "why": "Field or fragment within UASTC spec, not a separate format"
   }
  ],
+ "UBWC": [
+  {
+   "first_why": "UBWC is lossless bandwidth compression, borderline texture format.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): RXGB (A Doom 3 channel-swizzle layout of DXT5 (red stored in alpha), not a distinct compression format. It is a variant of DXT5.); VQ (Vector quantization is a generic technique, not a named texture format. The name is too short and generic.); BTC (Block Truncation Coding is a general image compression algorithm and a precursor to S3TC, not a named GPU texture format. The Wikipedia hit is only a disambiguation page.); RGBD (RGBD is a color encoding (RGB plus a divisor/range in alpha) used to store HDR in LDR textures. It is not a GPU block compression format, and it is an encoding scheme rather than a named compression format. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Qualcomm transparent bandwidth compression, not a texture compression format"
+  }
+ ],
  "Universal Texture Compression": [
   {
    "outcome": "rejected",
@@ -346,6 +585,15 @@
    "verdict": "reject",
    "when": "2026-12-22 06:04 UTC",
    "why": "Generic phrase, not a specific named format"
+  }
+ ],
+ "VQ": [
+  {
+   "outcome": "left: the precision guard flagged it (Vector quantization is a generic technique, not a named texture format. The name is too short and generic.)",
+   "run": "precision check 7/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): RXGB (A Doom 3 channel-swizzle layout of DXT5 (red stored in alpha), not a distinct compression format. It is a variant of DXT5.); VQ (Vector quantization is a generic technique, not a named texture format. The name is too short and generic.); BTC (Block Truncation Coding is a general image compression algorithm and a precursor to S3TC, not a named GPU texture format. The Wikipedia hit is only a disambiguation page.); RGBD (RGBD is a color encoding (RGB plus a divisor/range in alpha) used to store HDR in LDR textures. It is not a GPU block compression format, and it is an encoding scheme rather than a named compression format. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Vector quantization texture compression, named format in papers and Dreamcast."
   }
  ],
  "VQ texture": [
@@ -368,6 +616,25 @@
    "verdict": "accept",
    "when": "2026-12-22 06:04 UTC",
    "why": "PowerVR2/Dreamcast vector-quantized texture format, named in vendor docs"
+  },
+  {
+   "first_why": "Vector quantization texture compression is real (Dreamcast VQ), but generic term, not clearly a named format.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): RXGB (A Doom 3 channel-swizzle layout of DXT5 (red stored in alpha), not a distinct compression format. It is a variant of DXT5.); VQ (Vector quantization is a generic technique, not a named texture format. The name is too short and generic.); BTC (Block Truncation Coding is a general image compression algorithm and a precursor to S3TC, not a named GPU texture format. The Wikipedia hit is only a disambiguation page.); RGBD (RGBD is a color encoding (RGB plus a divisor/range in alpha) used to store HDR in LDR textures. It is not a GPU block compression format, and it is an encoding scheme rather than a named compression format. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "PowerVR2/Dreamcast vector-quantized texture format, named in vendor docs"
+  }
+ ],
+ "VTC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): RXGB (A Doom 3 channel-swizzle layout of DXT5 (red stored in alpha), not a distinct compression format. It is a variant of DXT5.); VQ (Vector quantization is a generic technique, not a named texture format. The name is too short and generic.); BTC (Block Truncation Coding is a general image compression algorithm and a precursor to S3TC, not a named GPU texture format. The Wikipedia hit is only a disambiguation page.); RGBD (RGBD is a color encoding (RGB plus a divisor/range in alpha) used to store HDR in LDR textures. It is not a GPU block compression format, and it is an encoding scheme rather than a named compression format. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "VTC is a named NVIDIA 3D texture compression extension format."
   }
  ],
  "Wii CMPR": [
@@ -386,6 +653,18 @@
    "verdict": "accept",
    "when": "2026-12-22 06:04 UTC",
    "why": "XUASTC is a real Basis Universal format name"
+  }
+ ],
+ "XUASTC LDR": [
+  {
+   "first_why": "Basis Universal XUASTC LDR is newer; likely real but unverified.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): RXGB (A Doom 3 channel-swizzle layout of DXT5 (red stored in alpha), not a distinct compression format. It is a variant of DXT5.); VQ (Vector quantization is a generic technique, not a named texture format. The name is too short and generic.); BTC (Block Truncation Coding is a general image compression algorithm and a precursor to S3TC, not a named GPU texture format. The Wikipedia hit is only a disambiguation page.); RGBD (RGBD is a color encoding (RGB plus a divisor/range in alpha) used to store HDR in LDR textures. It is not a GPU block compression format, and it is an encoding scheme rather than a named compression format. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Basis Universal supercompressed ASTC LDR transcodable format"
   }
  ],
  "Xbox 360 CTX1": [

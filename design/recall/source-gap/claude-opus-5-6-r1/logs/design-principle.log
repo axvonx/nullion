@@ -1,0 +1,21 @@
+--- opus call, 37s, exit 0, prompt 9744 chars, stdout 9621 chars
+ementors"]}
+], "sources": [
+{"kind": "url", "ref": "https://www.rfc-editor.org/rfc/rfc3439.txt", "path": "", "why": "names simplicity, amplification and coupling principles"},
+{"kind": "url", "ref": "https://www.rfc-editor.org/rfc/rfc1958.txt", "path": "", "why": "architectural principles of the Internet"},
+{"kind": "url", "ref": "https://www.w3.org/TR/html-design-principles/", "path": "", "why": "W3C's named HTML design principles"}
+]},
+{"kind": "Privacy and data stewardship principles", "why": "They come from regulation, privacy frameworks and research data policy rather than code or data-management articles.", "answers": [
+{"name": "Privacy by design", "aliases": ["PbD", "Data protection by design"]},
+{"name": "Privacy by default", "aliases": ["Data protection by default"]},
+{"name": "Data minimisation", "aliases": ["Data minimization", "Principle of data minimisation"]},
+{"name": "Purpose limitation", "aliases": ["Purpose limitation principle"]},
+{"name": "Storage limitation", "aliases": ["Storage limitation principle"]},
+{"name": "FAIR principles", "aliases": ["FAIR data", "FAIR data principles"]}
+], "sources": [
+{"kind": "url", "ref": "https://gdpr-info.eu/art-5-gdpr/", "path": "", "why": "enumerates data processing principles"},
+{"kind": "url", "ref": "https://gdpr-info.eu/art-25-gdpr/", "path": "", "why": "data protection by design and by default"},
+{"kind": "url", "ref": "https://www.go-fair.org/fair-principles/", "path": "", "why": "lists the FAIR principles"}
+]}
+]}
+stderr: usage: 6843 in, 5136 out

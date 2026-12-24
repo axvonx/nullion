@@ -181,3 +181,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/video-game-console-1990s.md: 0.
 - Left for you in the Inbox: 3 (3 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 21:50 UTC (Sonnet; its 7 unsure to Opus, which answered 6; precision check 4/4)
+
+- Accepted into their suggested tiers as (auto), no source names them (4): Dendy, Pegasus, CPS Changer, Koei PasoGo.
+- Folded into an existing answer as an alias (3): Sega Multi-Mega -> Sega Genesis, Wondermega -> Sega Genesis, Yamaha Copera -> Sega Pico.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/video-game-console-1990s.md: 3.
+- Left for you in the Inbox: 3 (3 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

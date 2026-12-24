@@ -470,5 +470,233 @@
  "fissile lock": {
   "score": 0.83,
   "confidence": 0.57
+ },
+ "Folio lock": {
+  "score": 0.99,
+  "confidence": 0.52
+ },
+ "lck_rw": {
+  "score": 2.22,
+  "confidence": 0.34
+ },
+ "Lockref": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "Open file description lock": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "Remote Core Locking": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "schema stability lock": {
+  "score": 1.28,
+  "confidence": 0.58
+ },
+ "tournament lock": {
+  "score": 1.27,
+  "confidence": 0.58
+ },
+ "Fenced lock": {
+  "score": 1.61,
+  "confidence": 0.48
+ },
+ "File lease": {
+  "score": 1.73,
+  "confidence": 0.49
+ },
+ "Inode lock": {
+  "score": 2.26,
+  "confidence": 0.54
+ },
+ "Metadata lock": {
+  "score": 1.79,
+  "confidence": 0.47
+ },
+ "mmap_lock": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ "Opportunistic lock": {
+  "score": 1.55,
+  "confidence": 0.51
+ },
+ "os_unfair_lock": {
+  "score": 1.27,
+  "confidence": 0.54
+ },
+ "Page table lock": {
+  "score": 2.04,
+  "confidence": 0.44
+ },
+ "per-VMA lock": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "tasklist_lock": {
+  "score": 0.88,
+  "confidence": 0.57
+ },
+ "Robust Mutex": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "Suzuki–Kasami algorithm": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "AHMCS lock": {
+  "score": 1.23,
+  "confidence": 0.4
+ },
+ "C-BO-MCS lock": {
+  "score": 1.18,
+  "confidence": 0.43
+ },
+ "HCLH lock": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "K42 lock": {
+  "score": 0.83,
+  "confidence": 0.58
+ },
+ "Kessels' algorithm": {
+  "score": 1.06,
+  "confidence": 0.48
+ },
+ "MCS-TP lock": {
+  "score": 1.0,
+  "confidence": 0.52
+ },
+ "Mutexee": {
+  "score": 2.86,
+  "confidence": 0.0
+ },
+ "RH lock": {
+  "score": 2.09,
+  "confidence": 0.27
+ },
+ "SRCU": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "Batch oplock": {
+  "score": 0.95,
+  "confidence": 0.54
+ },
+ "Black-white bakery algorithm": {
+  "score": 1.44,
+  "confidence": 0.51
+ },
+ "Bulk update lock": {
+  "score": 1.59,
+  "confidence": 0.53
+ },
+ "Filter oplock": {
+  "score": 0.93,
+  "confidence": 0.54
+ },
+ "Kernel mutex": {
+  "score": 3.05,
+  "confidence": 0.54
+ },
+ "mtx_pool": {
+  "score": 1.21,
+  "confidence": 0.4
+ },
+ "Burns-Lamport algorithm": {
+  "score": 1.11,
+  "confidence": 0.46
+ },
+ "Chubby lock": {
+  "score": 1.96,
+  "confidence": 0.36
+ },
+ "DistributedMutex": {
+  "score": 2.17,
+  "confidence": 0.45
+ },
+ "MicroLock": {
+  "score": 1.12,
+  "confidence": 0.45
+ },
+ "RLock": {
+  "score": 2.24,
+  "confidence": 0.52
+ },
+ "ReentrantReadWriteLock": {
+  "score": 2.0,
+  "confidence": 0.44
+ },
+ "Kernel semaphore": {
+  "score": 2.56,
+  "confidence": 0.46
+ },
+ "reader-writer spinlock": {
+  "score": 1.88,
+  "confidence": 0.45
+ },
+ "timed mutex": {
+  "score": 1.76,
+  "confidence": 0.45
+ },
+ "Sleeping lock": {
+  "score": 2.22,
+  "confidence": 0.45
+ },
+ "Funnel": {
+  "score": 1.8,
+  "confidence": 0.06
+ },
+ "Index locking": {
+  "score": 1.9,
+  "confidence": 0.46
+ },
+ "Ricart–Agrawala algorithm": {
+  "score": 0.77,
+  "confidence": 0.62
+ },
+ "Code locking": {
+  "score": 1.83,
+  "confidence": 0.36
+ },
+ "Wound-Wait": {
+  "score": 0.75,
+  "confidence": 0.63
+ },
+ "BRAVO lock": {
+  "score": 1.27,
+  "confidence": 0.34
+ },
+ "Lamport's fast mutex": {
+  "score": 1.04,
+  "confidence": 0.48
+ },
+ "OSSpinLock": {
+  "score": 1.45,
+  "confidence": 0.62
+ },
+ "RTNL lock": {
+  "score": 1.14,
+  "confidence": 0.44
+ },
+ "ShedLock": {
+  "score": 1.1,
+  "confidence": 0.64
+ },
+ "Yang-Anderson lock": {
+  "score": 1.01,
+  "confidence": 0.51
+ },
+ "ZooKeeper lock": {
+  "score": 2.19,
+  "confidence": 0.5
+ },
+ "etcd lock": {
+  "score": 1.62,
+  "confidence": 0.55
  }
 }

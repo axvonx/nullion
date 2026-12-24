@@ -722,5 +722,1123 @@
    "transterpreter",
    null
   ]
+ ],
+ "Wasmer": [
+  [
+   "wasmer",
+   null
+  ]
+ ],
+ "Nova": [
+  [
+   "nova",
+   "javascript"
+  ],
+  [
+   "nova",
+   "rust"
+  ]
+ ],
+ "Uxn": [
+  [
+   "uxn",
+   "bytecode"
+  ]
+ ],
+ ".NET nanoFramework": [
+  [
+   "nanoframework",
+   null
+  ]
+ ],
+ "UCSD Pascal P-machine": [
+  [
+   "ucsd p-system",
+   null
+  ],
+  [
+   "ucsd pascal",
+   null
+  ],
+  [
+   "p-machine",
+   "pascal"
+  ]
+ ],
+ "QuakeC VM": [
+  [
+   "quakec",
+   null
+  ]
+ ],
+ "EFI Byte Code": [
+  [
+   "efi byte code",
+   null
+  ],
+  [
+   "efi bytecode",
+   null
+  ],
+  [
+   "ebc",
+   "uefi"
+  ]
+ ],
+ "TIMI": [
+  [
+   "technology independent machine interface",
+   null
+  ],
+  [
+   "timi",
+   "ibm"
+  ]
+ ],
+ "Umka": [
+  [
+   "umka",
+   "scripting"
+  ]
+ ],
+ "Carakan": [
+  [
+   "carakan",
+   null
+  ]
+ ],
+ "EraVM": [
+  [
+   "eravm",
+   null
+  ],
+  [
+   "era vm",
+   null
+  ]
+ ],
+ "FDVM": [
+  [
+   "fdvm",
+   null
+  ]
+ ],
+ "Squeak Cog": [
+  [
+   "squeak cog",
+   null
+  ],
+  [
+   "cog",
+   "squeak"
+  ]
+ ],
+ "Algorand AVM": [
+  [
+   "algorand virtual machine",
+   null
+  ],
+  [
+   "avm",
+   "algorand"
+  ],
+  [
+   "algorand",
+   "teal"
+  ]
+ ],
+ "O-code machine": [
+  [
+   "o-code",
+   "bcpl"
+  ],
+  [
+   "ocode",
+   "bcpl"
+  ]
+ ],
+ "Intcode": [
+  [
+   "intcode",
+   null
+  ]
+ ],
+ "Solana sBPF": [
+  [
+   "sbpf",
+   null
+  ],
+  [
+   "solana",
+   "bpf"
+  ]
+ ],
+ "WAMR": [
+  [
+   "wamr",
+   null
+  ],
+  [
+   "webassembly micro runtime",
+   null
+  ]
+ ],
+ "VMKit": [
+  [
+   "vmkit",
+   null
+  ]
+ ],
+ "Java Card VM": [
+  [
+   "java card vm",
+   null
+  ],
+  [
+   "jcvm",
+   null
+  ],
+  [
+   "java card virtual machine",
+   null
+  ]
+ ],
+ "WasmEdge": [
+  [
+   "wasmedge",
+   null
+  ]
+ ],
+ "Cintcode": [
+  [
+   "cintcode",
+   null
+  ]
+ ],
+ "uBPF": [
+  [
+   "ubpf",
+   null
+  ],
+  [
+   "userspace bpf",
+   null
+  ]
+ ],
+ "Bitcoin Script interpreter": [
+  [
+   "bitcoin script",
+   null
+  ],
+  [
+   "script interpreter",
+   "bitcoin"
+  ]
+ ],
+ ".NET Micro Framework": [
+  [
+   "netmf",
+   null
+  ],
+  [
+   ".net micro framework",
+   null
+  ]
+ ],
+ "Racket BC": [
+  [
+   "racket bc",
+   null
+  ],
+  [
+   "racket",
+   "bytecode"
+  ]
+ ],
+ "nftables VM": [
+  [
+   "nftables",
+   "bytecode"
+  ],
+  [
+   "nftables",
+   "virtual"
+  ]
+ ],
+ "Strongtalk": [
+  [
+   "strongtalk",
+   null
+  ]
+ ],
+ "Squeak": [
+  [
+   "squeak",
+   "smalltalk"
+  ],
+  [
+   "squeak vm",
+   null
+  ]
+ ],
+ "Mozart": [
+  [
+   "mozart",
+   "oz"
+  ]
+ ],
+ "G-machine": [
+  [
+   "g-machine",
+   null
+  ],
+  [
+   "g machine",
+   "reduction"
+  ]
+ ],
+ "Harbour": [
+  [
+   "harbour",
+   "clipper"
+  ],
+  [
+   "harbour",
+   "xbase"
+  ]
+ ],
+ "Inferno": [
+  [
+   "inferno",
+   "dis"
+  ],
+  [
+   "inferno",
+   "limbo"
+  ]
+ ],
+ "Kiesel": [
+  [
+   "kiesel",
+   "javascript"
+  ],
+  [
+   "kiesel",
+   "zig"
+  ]
+ ],
+ "MSJVM": [
+  [
+   "msjvm",
+   null
+  ],
+  [
+   "microsoft jvm",
+   "java"
+  ]
+ ],
+ "Spacemesh Virtual Machine": [
+  [
+   "spacemesh",
+   "vm"
+  ],
+  [
+   "spacemesh virtual machine",
+   null
+  ]
+ ],
+ "WAVM": [
+  [
+   "wavm",
+   null
+  ]
+ ],
+ "IJVM": [
+  [
+   "ijvm",
+   null
+  ]
+ ],
+ "Categorical Abstract Machine": [
+  [
+   "categorical abstract machine",
+   null
+  ],
+  [
+   "cam",
+   "categorical"
+  ]
+ ],
+ "MagLev": [
+  [
+   "maglev",
+   "gemstone"
+  ],
+  [
+   "maglev",
+   "ruby"
+  ]
+ ],
+ "py-wasm": [
+  [
+   "py-wasm",
+   null
+  ]
+ ],
+ "HashLink": [
+  [
+   "hashlink",
+   null
+  ]
+ ],
+ "FuelVM": [
+  [
+   "fuelvm",
+   null
+  ],
+  [
+   "fuel vm",
+   null
+  ]
+ ],
+ "phoneME": [
+  [
+   "phoneme",
+   "bytecode"
+  ]
+ ],
+ "Cairo VM": [
+  [
+   "cairo vm",
+   null
+  ],
+  [
+   "cairo-vm",
+   null
+  ]
+ ],
+ "TrueType bytecode interpreter": [
+  [
+   "truetype",
+   "bytecode"
+  ],
+  [
+   "truetype",
+   "hinting"
+  ]
+ ],
+ "QtScript": [
+  [
+   "qtscript",
+   null
+  ]
+ ],
+ "QuickJS-NG": [
+  [
+   "quickjs-ng",
+   null
+  ],
+  [
+   "quickjs ng",
+   null
+  ]
+ ],
+ "Scheme 48": [
+  [
+   "scheme 48",
+   null
+  ],
+  [
+   "scheme48",
+   null
+  ]
+ ],
+ "Portable.NET": [
+  [
+   "portable.net",
+   null
+  ],
+  [
+   "dotgnu",
+   null
+  ]
+ ],
+ "Emacs Lisp bytecode": [
+  [
+   "elisp bytecode",
+   null
+  ],
+  [
+   "emacs lisp bytecode",
+   null
+  ],
+  [
+   "byte-code",
+   "emacs"
+  ]
+ ],
+ "Apple SWEET16": [
+  [
+   "sweet16",
+   null
+  ],
+  [
+   "sweet 16",
+   "apple"
+  ]
+ ],
+ "Cog": [
+  [
+   "cog",
+   "squeak"
+  ],
+  [
+   "cog",
+   "vm"
+  ],
+  [
+   "cog",
+   "jit"
+  ]
+ ],
+ "Luau": [
+  [
+   "luau",
+   null
+  ]
+ ],
+ "P-Code": [
+  [
+   "p-code",
+   "pascal"
+  ],
+  [
+   "pcode",
+   "pascal"
+  ]
+ ],
+ "Boa": [
+  [
+   "boa",
+   "javascript"
+  ],
+  [
+   "boa",
+   "rust"
+  ]
+ ],
+ "Berry": [
+  [
+   "berry",
+   "scripting"
+  ],
+  [
+   "berry",
+   "esp32"
+  ]
+ ],
+ "Spin interpreter": [
+  [
+   "spin",
+   "propeller"
+  ],
+  [
+   "spin interpreter",
+   null
+  ]
+ ],
+ "Pawn AMX": [
+  [
+   "pawn amx",
+   null
+  ],
+  [
+   "amx",
+   "pawn"
+  ]
+ ],
+ "Duktape": [
+  [
+   "duktape",
+   null
+  ]
+ ],
+ "wasmi": [
+  [
+   "wasmi",
+   null
+  ]
+ ],
+ "AngelScript": [
+  [
+   "angelscript",
+   null
+  ]
+ ],
+ "Swam": [
+  [
+   "swam",
+   "wasm"
+  ],
+  [
+   "swam",
+   "scala"
+  ]
+ ],
+ "Papyrus VM": [
+  [
+   "papyrus",
+   "skyrim"
+  ],
+  [
+   "papyrus",
+   "bethesda"
+  ]
+ ],
+ "HotRuby": [
+  [
+   "hotruby",
+   null
+  ]
+ ],
+ "Open Firmware FCode": [
+  [
+   "fcode",
+   "forth"
+  ],
+  [
+   "open firmware",
+   "fcode"
+  ],
+  [
+   "fcode",
+   "firmware"
+  ]
+ ],
+ "SUPER-CHIP": [
+  [
+   "super-chip",
+   null
+  ],
+  [
+   "schip",
+   "chip-8"
+  ]
+ ],
+ "SWI-Prolog": [
+  [
+   "swi-prolog",
+   null
+  ],
+  [
+   "swi prolog",
+   null
+  ]
+ ],
+ "Wagon": [
+  [
+   "wagon",
+   "wasm"
+  ],
+  [
+   "wagon",
+   "webassembly"
+  ]
+ ],
+ "Another World VM": [
+  [
+   "another world",
+   "bytecode"
+  ],
+  [
+   "another world",
+   "vm"
+  ]
+ ],
+ "LibJS": [
+  [
+   "libjs",
+   null
+  ]
+ ],
+ "DTrace DIF virtual machine": [
+  [
+   "dtrace",
+   "dif"
+  ],
+  [
+   "dif",
+   "dtrace"
+  ]
+ ],
+ "Nashorn": [
+  [
+   "nashorn",
+   null
+  ]
+ ],
+ "EOSVM": [
+  [
+   "eosvm",
+   null
+  ],
+  [
+   "eos vm",
+   null
+  ]
+ ],
+ "GameMonkey Script": [
+  [
+   "gamemonkey",
+   null
+  ]
+ ],
+ "UnrealScript VM": [
+  [
+   "unrealscript",
+   null
+  ]
+ ],
+ "py-evm": [
+  [
+   "py-evm",
+   null
+  ]
+ ],
+ "mruby": [
+  [
+   "mruby",
+   null
+  ]
+ ],
+ "mruby/c": [
+  [
+   "mruby/c",
+   null
+  ],
+  [
+   "mrubyc",
+   null
+  ]
+ ],
+ "eBPF for Windows": [
+  [
+   "ebpf for windows",
+   null
+  ],
+  [
+   "ebpf-for-windows",
+   null
+  ]
+ ],
+ "Self": [
+  [
+   "self",
+   "prototype"
+  ]
+ ],
+ "Blackdown Java": [
+  [
+   "blackdown",
+   "java"
+  ],
+  [
+   "blackdown jvm",
+   null
+  ]
+ ],
+ "Azul Platform Prime": [
+  [
+   "azul platform prime",
+   null
+  ],
+  [
+   "platform prime",
+   "azul"
+  ]
+ ],
+ "Adventure Game Interpreter": [
+  [
+   "adventure game interpreter",
+   null
+  ],
+  [
+   "agi",
+   "sierra"
+  ]
+ ],
+ "evmone": [
+  [
+   "evmone",
+   null
+  ]
+ ],
+ "YAP": [
+  [
+   "yap",
+   "prolog"
+  ],
+  [
+   "yap prolog",
+   null
+  ]
+ ],
+ "V8's Ignition": [
+  [
+   "v8 ignition",
+   null
+  ],
+  [
+   "ignition",
+   "v8"
+  ]
+ ],
+ "TWVM": [
+  [
+   "twvm",
+   null
+  ]
+ ],
+ "Gravity": [
+  [
+   "gravity",
+   "interpreter"
+  ],
+  [
+   "gravity",
+   "bytecode"
+  ]
+ ],
+ "Smalltalk-80": [
+  [
+   "smalltalk-80",
+   null
+  ],
+  [
+   "smalltalk 80",
+   null
+  ],
+  [
+   "smalltalk vm",
+   null
+  ]
+ ],
+ "Hermes": [
+  [
+   "hermes",
+   "javascript"
+  ],
+  [
+   "hermes engine",
+   null
+  ],
+  [
+   "hermes",
+   "react"
+  ]
+ ],
+ "GraalWasm": [
+  [
+   "graalwasm",
+   null
+  ],
+  [
+   "graal",
+   "wasm"
+  ]
+ ],
+ "AtomVM": [
+  [
+   "atomvm",
+   null
+  ]
+ ],
+ "TADS VM": [
+  [
+   "tads vm",
+   null
+  ],
+  [
+   "tads",
+   "fiction"
+  ]
+ ],
+ "Janet": [
+  [
+   "janet",
+   "lisp"
+  ],
+  [
+   "janet",
+   "language"
+  ]
+ ],
+ "Zing": [
+  [
+   "azul zing",
+   null
+  ],
+  [
+   "zing",
+   "azul"
+  ],
+  [
+   "zing",
+   "jvm"
+  ]
+ ],
+ "Escargot": [
+  [
+   "escargot",
+   "javascript"
+  ],
+  [
+   "escargot",
+   "samsung"
+  ]
+ ],
+ "XS": [
+  [
+   "moddable xs",
+   null
+  ]
+ ],
+ "rbpf": [
+  [
+   "rbpf",
+   null
+  ]
+ ],
+ "wasm3": [
+  [
+   "wasm3",
+   null
+  ]
+ ],
+ "Microsoft P-code": [
+  [
+   "microsoft p-code",
+   null
+  ],
+  [
+   "p-code",
+   "microsoft"
+  ]
+ ],
+ "revm": [
+  [
+   "revm",
+   null
+  ]
+ ],
+ "Guile VM": [
+  [
+   "guile",
+   "vm"
+  ],
+  [
+   "guile",
+   "bytecode"
+  ]
+ ],
+ "RarVM": [
+  [
+   "rarvm",
+   null
+  ],
+  [
+   "rar vm",
+   null
+  ]
+ ],
+ "QuickJS": [
+  [
+   "quickjs",
+   null
+  ]
+ ],
+ "Chicory": [
+  [
+   "chicory",
+   "wasm"
+  ],
+  [
+   "chicory",
+   "webassembly"
+  ],
+  [
+   "chicory",
+   "jvm"
+  ]
+ ],
+ "CACAO": [
+  [
+   "cacao",
+   "jvm"
+  ],
+  [
+   "cacao",
+   "java"
+  ]
+ ],
+ "wazero": [
+  [
+   "wazero",
+   null
+  ]
+ ],
+ "Adobe Flash Player": [
+  [
+   "flash player",
+   null
+  ],
+  [
+   "adobe flash player",
+   null
+  ],
+  [
+   "adobe flash",
+   null
+  ]
+ ],
+ "Quake III VM": [
+  [
+   "q3vm",
+   null
+  ],
+  [
+   "qvm",
+   "quake"
+  ],
+  [
+   "quake 3",
+   "qvm"
+  ]
+ ],
+ "Pharo": [
+  [
+   "pharo",
+   null
+  ]
+ ],
+ "TON Virtual Machine": [
+  [
+   "ton virtual machine",
+   null
+  ],
+  [
+   "tvm",
+   "ton"
+  ]
+ ],
+ "Waba": [
+  [
+   "waba",
+   "java"
+  ],
+  [
+   "waba",
+   "palm"
+  ],
+  [
+   "waba",
+   "vm"
+  ]
+ ],
+ "SQLite VDBE": [
+  [
+   "vdbe",
+   null
+  ],
+  [
+   "sqlite",
+   "bytecode"
+  ]
+ ],
+ "NeoVM": [
+  [
+   "neovm",
+   null
+  ],
+  [
+   "neo vm",
+   null
+  ]
+ ],
+ "SCI": [
+  [
+   "sierra creative interpreter",
+   null
+  ],
+  [
+   "sci",
+   "sierra"
+  ]
+ ],
+ "LLInt": [
+  [
+   "llint",
+   null
+  ],
+  [
+   "low level interpreter",
+   "javascriptcore"
+  ]
+ ],
+ "VMIR": [
+  [
+   "vmir",
+   "llvm"
+  ]
+ ],
+ "Jython": [
+  [
+   "jython",
+   null
+  ],
+  [
+   "jpython",
+   "java"
+  ]
+ ],
+ "Sun CVM": [
+  [
+   "cvm",
+   "jvm"
+  ],
+  [
+   "sun cvm",
+   null
+  ]
+ ],
+ "Warpy": [
+  [
+   "warpy",
+   "webassembly"
+  ],
+  [
+   "warpy",
+   "interpreter"
+  ]
+ ],
+ "WAKit": [
+  [
+   "wakit",
+   "webassembly"
+  ],
+  [
+   "wakit",
+   "kotlin"
+  ]
+ ],
+ "Wizard Research Engine": [
+  [
+   "wizard research engine",
+   null
+  ],
+  [
+   "wre",
+   "bytecode"
+  ]
  ]
 }

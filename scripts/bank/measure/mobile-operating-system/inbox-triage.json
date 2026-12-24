@@ -1,4 +1,22 @@
 {
+ "ARX": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Acorn desktop OS, not mobile."
+  }
+ ],
+ "AspireOS": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Not a mobile OS."
+  }
+ ],
  "BREW": [
   {
    "first_why": "BREW is Qualcomm's app platform/runtime for feature phones; the scope excludes app platforms, so owner should rule.",
@@ -21,6 +39,221 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:43 UTC",
    "why": "HP Chai was an embedded Java VM; the Debian listing may mean something else"
+  },
+  {
+   "first_why": "Chai is a Java/embedded runtime (HP ChaiVM), not clearly a mobile OS.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "HP Chai was an embedded Java VM; the Debian listing may mean something else"
+  }
+ ],
+ "China Operating System": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Real Linux-based Chinese mobile OS (COS), aimed at phones."
+  }
+ ],
+ "ChromeOS": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Desktop/laptop OS."
+  }
+ ],
+ "DSOS": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Not a mobile OS."
+  }
+ ],
+ "Darbat": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Research kernel port, not a phone OS."
+  }
+ ],
+ "DioneOS": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Embedded RTOS."
+  }
+ ],
+ "EPOC16": [
+  {
+   "of": "EPOC",
+   "outcome": "aliased to EPOC",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "16-bit EPOC variant for Psion PDAs."
+  }
+ ],
+ "Enea OSE": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Embedded RTOS, not a phone OS"
+  }
+ ],
+ "Exec ExecSG": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Kernel component fragment."
+  }
+ ],
+ "ExecSG": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Kernel component."
+  }
+ ],
+ "Fedora Mobility": [
+  {
+   "first_why": "Fedora mobile effort; unclear whether an OS.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Fedora special interest group, not a distinct named OS"
+  }
+ ],
+ "FunkOS": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Embedded RTOS."
+  }
+ ],
+ "GerdaOS": [
+  {
+   "first_why": "KaiOS-related Gerda OS; relation to KaiOS unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.)",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "KaiOS-based custom firmware for Nokia 8110 4G, its own OS name"
+  }
+ ],
+ "H5OS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Acadine's Firefox OS fork for phones."
+  }
+ ],
+ "HongMeng Kernel": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Kernel component, out of scope."
+  }
+ ],
+ "Hydra": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Ambiguous non-mobile-OS name."
+  }
+ ],
+ "HyperOS": [
+  {
+   "first_why": "Xiaomi's Android-based successor to MIUI; skin or OS unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "MIUI successor, Android custom skin; skins are out"
+  }
+ ],
+ "Indus OS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Indian Android-based mobile OS, listed as mobile OS."
+  }
+ ],
+ "JX": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Research Java OS, not mobile."
+  }
+ ],
+ "JavaOS": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Embedded Java OS, not phone OS."
+  }
+ ],
+ "Kupfer": [
+  {
+   "first_why": "Mobile-targeted Linux distro; distribution vs mobile OS unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.)",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Arch-based Linux distribution made for phones"
+  }
+ ],
+ "Kylin Mobile": [
+  {
+   "first_why": "Obscure Ubuntu Kylin mobile; existence and scope unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "No source confirms a distinct Ubuntu Kylin mobile OS"
   }
  ],
  "LiMo": [
@@ -35,6 +268,464 @@
    "why": "LiMo Platform: Linux-based mobile phone OS from the LiMo Foundation, later merged into Tizen"
   }
  ],
+ "MOAP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Real Japanese mobile platform on Symbian, with Wikipedia article."
+  }
+ ],
+ "MagicOS": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Honor Android skin, like EMUI."
+  }
+ ],
+ "MeikOS": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Not a mobile OS."
+  }
+ ],
+ "Micro T-Kernel": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Embedded RTOS kernel."
+  }
+ ],
+ "MicroEmpix": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Not a mobile OS."
+  }
+ ],
+ "MoCor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Spreadtrum's real feature-phone OS."
+  }
+ ],
+ "Mobile NixOS": [
+  {
+   "first_why": "NixOS mobile distro; Linux distribution versus phone OS unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "NixOS-based OS project built specifically for phones"
+  }
+ ],
+ "MontaVista": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Embedded Linux vendor."
+  }
+ ],
+ "NLTSS": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Livermore mainframe OS, not mobile"
+  }
+ ],
+ "NuKernel": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Symbian kernel component, out as kernel"
+  }
+ ],
+ "Nucleus": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Generic RTOS name"
+  }
+ ],
+ "Nucleus RTOS": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Generic embedded RTOS, not a phone OS"
+  }
+ ],
+ "OPIE": [
+  {
+   "first_why": "PDA GUI environment for Zaurus, not clearly an OS.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "GUI environment on Linux for Zaurus, not an OS"
+  }
+ ],
+ "OS2000": [
+  {
+   "first_why": "Unclear what OS2000 is; cannot confirm mobile",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Embedded RTOS; mobile phone use unconfirmed"
+  }
+ ],
+ "Oniro OS": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "OpenHarmony distribution for embedded and IoT, not phones"
+  }
+ ],
+ "Osaris": [
+  {
+   "first_why": "Obscure; unsure whether a mobile OS",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "A PDA device, not an operating system"
+  }
+ ],
+ "PX5 RTOS": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Generic embedded RTOS"
+  }
+ ],
+ "PackageForge": [
+  {
+   "first_why": "Listed in mobile OS category but seems a packaging tool",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Symbian packaging tool, not an OS"
+  }
+ ],
+ "PalmDOS": [
+  {
+   "first_why": "DOS variant for palmtop PCs; borderline PDA OS",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.)",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "DR-DOS variant made for palmtop handheld PCs"
+  }
+ ],
+ "Pen Windows": [
+  {
+   "first_why": "Windows 3.1 pen tablet edition; handheld status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Pen extension to desktop Windows 3.1, not its own OS"
+  }
+ ],
+ "Phantom OS": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Experimental general OS, not mobile"
+  }
+ ],
+ "PowerUP": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Amiga PowerPC accelerator, not an OS"
+  }
+ ],
+ "PureOS": [
+  {
+   "first_why": "Linux distro that also runs on the Librem 5 phone.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Librem 5 phone OS, in Mobile operating systems category"
+  }
+ ],
+ "QNX": [
+  {
+   "first_why": "General RTOS; basis of BlackBerry 10, listed in mobile category",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "General-purpose embedded RTOS; BlackBerry 10 is the mobile OS"
+  }
+ ],
+ "Quark": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Not a mobile OS"
+  }
+ ],
+ "REAL/32": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "DOS-family desktop OS"
+  }
+ ],
+ "S60 5th Edition": [
+  {
+   "of": "Symbian",
+   "outcome": "aliased to Symbian",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Symbian platform release edition"
+  }
+ ],
+ "SH-Mobile": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Renesas chip family, not an OS"
+  }
+ ],
+ "SIBO": [
+  {
+   "of": "EPOC",
+   "outcome": "aliased to EPOC",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Psion's 16-bit platform name, SIBO, is EPOC16."
+  }
+ ],
+ "Sirin OS": [
+  {
+   "first_why": "Android-based Sirin Labs OS; custom Android vs OS unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Sirin Labs' own-named Android fork for its phones"
+  }
+ ],
+ "Smartphone 2002": [
+  {
+   "of": "Windows Mobile",
+   "outcome": "aliased to Windows Mobile",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Early Windows Mobile for smartphones."
+  }
+ ],
+ "Symaptic": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Not a mobile OS; Symbian-related vendor name"
+  }
+ ],
+ "Symbian Anna": [
+  {
+   "of": "Symbian",
+   "outcome": "aliased to Symbian",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Version of Symbian."
+  }
+ ],
+ "Symbian Belle": [
+  {
+   "of": "Symbian",
+   "outcome": "aliased to Symbian",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Version of Symbian."
+  }
+ ],
+ "Symbian^1": [
+  {
+   "of": "Symbian",
+   "outcome": "aliased to Symbian",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Symbian platform release"
+  }
+ ],
+ "Symbian^2": [
+  {
+   "of": "Symbian",
+   "outcome": "aliased to Symbian",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Symbian platform release"
+  }
+ ],
+ "T-Kernel": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Embedded RTOS kernel"
+  }
+ ],
+ "TRON": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Embedded OS architecture family, not a phone OS"
+  }
+ ],
+ "ThreadX": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Embedded RTOS"
+  }
+ ],
+ "Tinix": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Not a mobile OS"
+  }
+ ],
+ "UBports": [
+  {
+   "of": "Ubuntu Touch",
+   "outcome": "aliased to Ubuntu Touch",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "UBports is the community project behind Ubuntu Touch"
+  }
+ ],
+ "UIQ": [
+  {
+   "first_why": "UI layer on Symbian, not an OS strictly.",
+   "found_n": 5,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "UI platform layered on Symbian, not an OS"
+  }
+ ],
+ "UIQ Technology": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Company; UIQ is a UI layer, not an OS"
+  }
+ ],
+ "Verve": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Not a mobile OS"
+  }
+ ],
+ "Volla OS": [
+  {
+   "first_why": "Android-based Volla OS; fork or skin unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Own-named Google-free Android fork for Volla Phone"
+  }
+ ],
+ "Wombat": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "L4 microkernel system, not a phone OS"
+  }
+ ],
  "Zaurus OS": [
   {
    "first_why": "Zaurus is a PDA hardware line; its OS was Linux-based (Embedix, OpenZaurus), not named Zaurus OS.",
@@ -47,6 +738,15 @@
    "why": "Zaurus is Sharp's PDA hardware line; its OSes were Embedix, Qtopia, OpenZaurus"
   }
  ],
+ "pSOS": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Embedded RTOS"
+  }
+ ],
  "penguinphone": [
   {
    "first_why": "penguinphone is unclear; it may be a device or project rather than an OS.",
@@ -57,6 +757,25 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:43 UTC",
    "why": "Unknown Debian-wiki project; cannot tell if it is an OS or a device"
+  },
+  {
+   "first_why": "penguinphone is unclear; it may be a device or project rather than an OS.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Unknown Debian-wiki project; cannot tell if it is an OS or a device"
+  }
+ ],
+ "Ångström": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Embedded Linux distribution, out as a Linux distro"
   }
  ]
 }

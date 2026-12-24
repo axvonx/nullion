@@ -13,5 +13,15 @@
   "title": "MariaDB",
   "verdict": "parent",
   "about": "MariaDB database system, which ColumnStore is a storage engine of"
+ },
+ "DuckDB": {
+  "title": "DuckDB",
+  "verdict": "own",
+  "about": "DuckDB, the embedded analytical database engine"
+ },
+ "Plasma": {
+  "title": "Cyan_Worlds",
+  "verdict": "parent",
+  "about": "Cyan Worlds, the game studio that made Plasma engine"
  }
 }

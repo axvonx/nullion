@@ -19,6 +19,44 @@
    "when": "2026-12-06"
   }
  ],
+ "3D NAND": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called V-NAND, vertical NAND",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "3D-RAM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 3DRAM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "72-pin SO-DIMM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DIMM",
+   "text": "The original 72-pin SO-DIMM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "A-RAM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called advanced random-access memory",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Dynamic_random-access_memory",
+   "text": "A-RAM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "AGP Inline Memory Module": [
   {
    "source": "unknown",
@@ -31,6 +69,20 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "BEDO DRAM": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Dynamic_random-access_memory",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called BEDO, BEDO RAM, burst EDO, burst EDO DRAM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "BTDi": [
@@ -55,6 +107,14 @@
    "text": "Replaceable RAM form factor",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "CAMM2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DIMM",
+   "text": "CAMM2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "CBRAM": [
@@ -83,6 +143,20 @@
    "text": "CRAM",
    "via": "authority-finds.py (memory-technology.md; discover-authorities pages)",
    "when": "2026-12-06"
+  }
+ ],
+ "Cached DRAM": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CDRAM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Charge trap flash": [
@@ -132,11 +206,113 @@
    "when": "2026-12-06"
   }
  ],
+ "DDR": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DIMM",
+   "text": "DDR-200",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/DIMM",
+   "text": "DDR-266",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/DIMM",
+   "text": "DDR-333",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/DIMM",
+   "text": "DDR-400",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DDR2 DIMM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DIMM",
+   "text": "DDR2 DIMM Memory",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "DDR2 SDRAM": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Dynamic_random-access_memory",
+   "text": "DDR2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Memory_module",
+   "text": "DDR2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/DIMM",
+   "text": "DDR2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Dynamic_random-access_memory",
+   "text": "DDR2 SDRAM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Memory_module",
+   "text": "DDR2 SDRAM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/DIMM",
+   "text": "DDR2 SDRAM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DDR2 SO-DIMM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DIMM",
+   "text": "A 200-pin PC2-5300 DDR2 SO-DIMM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DDR2-1066": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DIMM",
+   "text": "DDR2-1066",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DDR2-400": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DIMM",
+   "text": "DDR2-400",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DDR2-533": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DIMM",
+   "text": "DDR2-533",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "DDR3 SDRAM": [
@@ -144,6 +320,50 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Dynamic_random-access_memory",
+   "text": "DDR3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Memory_module",
+   "text": "DDR3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/DIMM",
+   "text": "DDR3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Dynamic_random-access_memory",
+   "text": "DDR3 SDRAM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Memory_module",
+   "text": "DDR3 SDRAM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/DIMM",
+   "text": "DDR3 SDRAM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DDR3 SO-DIMM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DIMM",
+   "text": "A 204-pin PC3-10600 DDR3 SO-DIMM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "DDR3L-RS": [
@@ -152,6 +372,22 @@
    "text": "DDR3L-RS",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "DDR4 SO-DIMM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Memory_module",
+   "text": "260-pin used for SO-DIMM DDR4 SDRAM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DDR5 SO-DIMM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Memory_module",
+   "text": "262-pin used for SO-DIMM DDR5 SDRAM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "DDR6 SDRAM": [
@@ -167,6 +403,36 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Memory_module",
+   "text": "DIMM 184-pin",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Memory_module",
+   "text": "DIMM 240-pin",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Memory_module",
+   "text": "DIMM 288-pin",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Memory_module",
+   "text": "UDIMMs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/DIMM",
+   "text": "unbuffered DIMM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Dekatron": [
@@ -377,6 +643,52 @@
    "when": "2026-12-07"
   }
  ],
+ "FPM DRAM": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Dynamic_random-access_memory",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called FPM RAM, fast page mode DRAM, fast page mode RAM, page mode DRAM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Dynamic_random-access_memory",
+   "text": "FPM DRAM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Memory_module",
+   "text": "FPM DRAM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/DIMM",
+   "text": "FPM DRAM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Fast Page Mode DRAM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Memory_module",
+   "text": "fast page mode DRAM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "FeFET memory": [
   {
    "source": "https://en.wikipedia.org/wiki/Template:Memory_types",
@@ -405,6 +717,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Ferroelectric tunnel junction": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called FTJ, FTJ memory",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Floating-gate MOS memory": [
   {
    "source": "https://en.wikipedia.org/wiki/Computer_memory",
@@ -417,6 +737,12 @@
    "text": "MOS memory floating-gate",
    "via": "authority-finds.py (memory-technology.md; discover-authorities pages)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Dynamic_random-access_memory",
+   "text": "MOS memory floating-gate",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Floating-gate MOSFET": [
@@ -473,6 +799,32 @@
    "text": "Type of memory used on graphics cards",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Dynamic_random-access_memory",
+   "text": "GDDR5X",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GDDR2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Dynamic_random-access_memory",
+   "text": "GDDR2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Memory_module",
+   "text": "GDDR2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/DIMM",
+   "text": "GDDR2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "GDDR3 SDRAM": [
@@ -489,11 +841,117 @@
    "when": "2026-12-06"
   }
  ],
+ "GDDR6X": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called GDDR6X SDRAM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Dynamic_random-access_memory",
+   "text": "GDDR6X",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "GDDR7 SDRAM": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "HBM-PIM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Dynamic_random-access_memory",
+   "text": "HBM-PIM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Memory_module",
+   "text": "HBM-PIM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/DIMM",
+   "text": "HBM-PIM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "HBM2E": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Dynamic_random-access_memory",
+   "text": "HBM2E",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Memory_module",
+   "text": "HBM2E",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/DIMM",
+   "text": "HBM2E",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "HBM3E": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Dynamic_random-access_memory",
+   "text": "HBM3E",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Memory_module",
+   "text": "HBM3E",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/DIMM",
+   "text": "HBM3E",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "HBM4": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Template:DRAM",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called High Bandwidth Memory 4",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Dynamic_random-access_memory",
+   "text": "HBM4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Memory_module",
+   "text": "HBM4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/DIMM",
+   "text": "HBM4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Hybrid Memory Cube": [
@@ -520,6 +978,34 @@
    "when": "2026-12-06"
   }
  ],
+ "LPDDR5X": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called LPDDR5X SDRAM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LRDIMM": [
+  {
+   "source": "github:mirror/dmidecode dmidecode.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/DIMM",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called load-reduced DIMM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "MCDRAM": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Computer_memory",
@@ -528,12 +1014,72 @@
    "when": "2026-12-06"
   }
  ],
+ "MDRAM": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Dynamic_random-access_memory",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Multibank Dynamic RAM, multibank DRAM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Dynamic_random-access_memory",
+   "text": "MDRAM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Memory_module",
+   "text": "MDRAM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/DIMM",
+   "text": "MDRAM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "MNOS": [
   {
    "source": "https://en.wikipedia.org/wiki/Metal%E2%80%93nitride%E2%80%93oxide%E2%80%93semiconductor_transistor",
    "text": "Metal–nitride–oxide–semiconductor transistor",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "MRDIMM": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/DIMM",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MCRDIMM, multiplexed rank DIMM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Magnetostrictive delay line": [
+  {
+   "source": "url:https://www.computerhistory.org/timeline/memory-storage/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called torsion wire delay line, wire delay line",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Mask ROM": [
@@ -609,6 +1155,20 @@
    "when": "2026-12-06"
   }
  ],
+ "MicroDIMM": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/DIMM",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Micro-DIMM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Millipede memory": [
   {
    "source": "https://en.wikipedia.org/wiki/Template:Memory_types",
@@ -651,6 +1211,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Multi-port Cache DRAM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Dynamic_random-access_memory",
+   "text": "Multi-port Cache DRAM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "NOMFET": [
   {
    "source": "unknown",
@@ -676,6 +1244,12 @@
    "text": "NRAM",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Dynamic_random-access_memory",
+   "text": "Nano-RAM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "NVDIMM": [
@@ -684,6 +1258,44 @@
    "text": "NVDIMM",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "PC2-5300": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DIMM",
+   "text": "PC2-5300",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PROM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Dynamic_random-access_memory",
+   "text": "programmable fuse",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PSRAM": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Static_random-access_memory",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called pseudo SRAM, pseudo-static RAM, pseudostatic RAM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Penta-level cell (PLC)": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called PLC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Pipelined burst SRAM": [
@@ -775,6 +1387,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Quad-level cell (QLC)": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called QLC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "RDRAM": [
   {
    "source": "https://en.wikipedia.org/wiki/Template:Memory_types",
@@ -793,6 +1413,72 @@
    "text": "RDRAM",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Dynamic_random-access_memory",
+   "text": "Rambus",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Memory_module",
+   "text": "Rambus",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/DIMM",
+   "text": "Rambus",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "RIMM": [
+  {
+   "source": "github:mirror/dmidecode dmidecode.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/DIMM",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Memory_module",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Rambus in-line memory module",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Memory_module",
+   "text": "RIMM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "RIMM (184-pin)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Memory_module",
+   "text": "RIMM 184-pin",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "RIMM (Rambus Inline Memory Module)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DIMM",
+   "text": "Rambus in-line memory module",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "RLDRAM": [
@@ -901,6 +1587,12 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Memory_module",
+   "text": "SIMM 30-pin",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "SIPP": [
@@ -916,6 +1608,40 @@
    "text": "SIPP memory",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "SLDRAM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SyncLink DRAM, synchronous-link DRAM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SO-DIMM": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/DIMM",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Memory_module",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SODIMM, small outline DIMM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Memory_module",
+   "text": "SO-DIMM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "SONOS": [
@@ -938,10 +1664,24 @@
    "when": "2026-12-06"
   }
  ],
+ "SOT-MRAM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called spin-orbit torque MRAM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "STT-RAM": [
   {
    "source": "https://en.wikipedia.org/wiki/Computer_memory",
    "text": "STT-RAM",
+   "via": "authority-finds.py (memory-technology.md; discover-authorities pages)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Non-volatile_memory",
+   "text": "Spin-transfer torque",
    "via": "authority-finds.py (memory-technology.md; discover-authorities pages)",
    "when": "2026-12-06"
   }
@@ -1000,12 +1740,12 @@
    "when": "2026-12-06"
   }
  ],
- "Spin-transfer torque RAM": [
+ "Single-level cell (SLC)": [
   {
-   "source": "https://en.wikipedia.org/wiki/Non-volatile_memory",
-   "text": "Spin-transfer torque",
-   "via": "authority-finds.py (memory-technology.md; discover-authorities pages)",
-   "when": "2026-12-06"
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called SLC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Spin-transfer torque magnetic RAM": [
@@ -1041,6 +1781,14 @@
    "text": "T-RAM",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "TTRAM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called twin transistor RAM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Thin-film memory": [
@@ -1090,6 +1838,14 @@
    "text": "Type of read-only memory",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Triple-level cell (TLC)": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called TLC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Twistor memory": [
@@ -1144,6 +1900,66 @@
    "text": "Specification for DIMMs",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "V-NAND": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Flash_memory",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 3D NAND, vertical NAND",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "WRAM": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Dynamic_random-access_memory",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Window DRAM, Window RAM, window RAM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Dynamic_random-access_memory",
+   "text": "WRAM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Memory_module",
+   "text": "WRAM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/DIMM",
+   "text": "WRAM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Wide I/O": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Wide I/O DRAM, Wide IO",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Williams tube": [
@@ -1205,6 +2021,14 @@
    "text": "Z-RAM",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ZBT SRAM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called NoBL SRAM, zero bus turnaround SRAM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "cache memory": [

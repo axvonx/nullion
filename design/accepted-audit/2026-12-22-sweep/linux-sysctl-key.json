@@ -1,0 +1,12 @@
+{
+ "since": "dfcdb507",
+ "new": 90,
+ "flags": [
+  {
+   "name": "net.netfilter.nf_conntrack_helper",
+   "v": "out",
+   "why": "Removed in Linux 6.0 with automatic helper assignment; no current kernel defines it"
+  }
+ ],
+ "applied": true
+}

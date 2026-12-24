@@ -43,6 +43,12 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Embedded Trace Macrocell",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "CoreSight Embedded Cross Trigger": [
@@ -99,6 +105,52 @@
    "when": "2026-12-06"
   }
  ],
+ "EZTrace": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FunctionTrace": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called functiontrace",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "GFXReconstruct": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called gfxrecon, gfxreconstruct",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "GPUVis": [
+  {
+   "source": "github:mikesart/gpuvis README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called gpuvis",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "HUATUO": [
+  {
+   "source": "https://ebpf.io/applications/",
+   "text": "HUATUO",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Hardware Trace Macro": [
   {
    "source": "unknown",
@@ -121,12 +173,44 @@
    "when": "2026-12-21"
   }
  ],
+ "Intel Trace Analyzer and Collector": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ITAC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Java Flight Recorder": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called JFR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Jumpshot": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Jumpshot-4",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Kernel markers": [
   {
    "source": "model memory",
    "under": "calibration probe (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Kindling": [
+  {
+   "source": "https://ebpf.io/applications/",
+   "text": "Kindling",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "LLVM XRay": [
@@ -137,12 +221,28 @@
    "when": "2026-12-21"
   }
  ],
+ "LTTV": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called LTTng Viewer, Linux Trace Toolkit Viewer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "LTTng Analyses": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "LTTng Scope": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Last Branch Record": [
@@ -168,6 +268,38 @@
    "when": "2026-12-06"
   }
  ],
+ "NVIDIA Nsight Systems": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Nsight Systems, nsys",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "OTF2": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Open Trace Format 2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Omnitrace": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ROCm Systems Profiler, rocprof-sys",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "OpenCSD": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Open CoreSight Decoder",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Perfetto": [
   {
    "source": "model memory",
@@ -191,6 +323,28 @@
    "when": "2026-12-21"
   }
  ],
+ "Podtrace": [
+  {
+   "source": "https://ebpf.io/applications/",
+   "text": "Podtrace",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ROCTracer": [
+  {
+   "source": "github:ROCm/rocm-systems projects",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called roctracer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "RV wip monitor": [
   {
    "source": "https://docs.kernel.org/6.15/trace/index.html",
@@ -205,6 +359,14 @@
    "text": "Monitor wwnr",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Retis": [
+  {
+   "source": "https://ebpf.io/applications/",
+   "text": "Retis",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Runtime Verification": [
@@ -260,6 +422,26 @@
    "when": "2026-12-06"
   }
  ],
+ "TAU": [
+  {
+   "source": "url:https://www.vi-hps.org/tools/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://www.vi-hps.org/tools/tools.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called TAU Performance System, Tuning and Analysis Utilities",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Trace Buffer Extension (TRBE)": [
   {
    "source": "unknown",
@@ -280,6 +462,22 @@
    "text": "Trace performance monitoring and diagnostics monitor",
    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Traceshark": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Tracy": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Tracy Profiler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "USDT": [
@@ -304,12 +502,58 @@
    "when": "2026-12-21"
   }
  ],
+ "VOGL": [
+  {
+   "source": "wiki:VOGL",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Valve VOGL, vogl",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "VampirTrace": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ViTE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Visual Trace Explorer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "dotnet-trace": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "fatrace": [
   {
    "source": "model memory",
    "under": "calibration probe (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "fentry": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called BPF trampoline, fexit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "fprobe": [
@@ -358,6 +602,14 @@
    "when": "2026-12-07"
   }
  ],
+ "go tool trace": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Go execution tracer, runtime/trace",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "hist triggers": [
   {
    "source": "model memory",
@@ -372,6 +624,14 @@
    "text": "Hardware Latency Detector",
    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "ipftrace2": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ipft, ipftrace",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "jprobes": [
@@ -398,12 +658,36 @@
    "when": "2026-12-21"
   }
  ],
+ "latency-collector": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "latrace": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "libipt": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Intel PT decoder library, Intel Processor Trace Decoder Library",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "lurk": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "mtrace": [
@@ -426,9 +710,7 @@
    "text": "perf ftrace",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "perf script": [
+  },
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
@@ -459,6 +741,14 @@
    "when": "2026-12-07"
   }
  ],
+ "rocprofiler-systems": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Omnitrace, omnitrace",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "rtla hwnoise": [
   {
    "source": "unknown",
@@ -471,6 +761,38 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "schedkit": [
+  {
+   "source": "https://ebpf.io/applications/",
+   "text": "schedkit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "shirudo": [
+  {
+   "source": "https://ebpf.io/applications/",
+   "text": "shirudo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "simple-pt": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "sotruss": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "stm_ftrace": [
@@ -538,6 +860,14 @@
    "when": "2026-12-21"
   }
  ],
+ "tracexec": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "uprobes": [
   {
    "source": "model memory",
@@ -551,6 +881,14 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "wachy": [
+  {
+   "source": "https://ebpf.io/applications/",
+   "text": "wachy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ]
 }

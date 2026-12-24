@@ -1,0 +1,192 @@
+{
+ "cid": "linux-errno",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Architecture-specific errno values (MIPS, SPARC, PA-RISC)",
+   "why": "The sources read only the asm-generic and include/linux headers, while these ports define extra codes in their own arch/*/include/uapi/asm/errno.h; the kind has only about six members.",
+   "answers": [
+    {
+     "name": "EPROCLIM",
+     "aliases": []
+    },
+    {
+     "name": "ERREMOTE",
+     "aliases": []
+    },
+    {
+     "name": "EINIT",
+     "aliases": []
+    },
+    {
+     "name": "EREMDEV",
+     "aliases": []
+    },
+    {
+     "name": "ENOSYM",
+     "aliases": []
+    },
+    {
+     "name": "EREMOTERELEASE",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/mips/include/uapi/asm/errno.h",
+     "why": "defines EINIT and EREMDEV"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/sparc/include/uapi/asm/errno.h",
+     "why": "defines EPROCLIM and ERREMOTE"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/parisc/include/uapi/asm/errno.h",
+     "why": "defines ENOSYM and EREMOTERELEASE"
+    }
+   ]
+  },
+  {
+   "kind": "Filesystem-private errno aliases",
+   "why": "Filesystem code has defined these aliases in its own headers rather than in the three harvested errno headers; only a few exist.",
+   "answers": [
+    {
+     "name": "EFSCORRUPTED",
+     "aliases": [
+      "EUCLEAN"
+     ]
+    },
+    {
+     "name": "EFSBADCRC",
+     "aliases": [
+      "EBADMSG"
+     ]
+    },
+    {
+     "name": "EWRONGFS",
+     "aliases": [
+      "EINVAL"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "fs/xfs/xfs_linux.h",
+     "why": "XFS errno alias defines"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "fs/ext4/ext4.h",
+     "why": "ext4 corruption and CRC aliases"
+    }
+   ]
+  },
+  {
+   "kind": "Ceph client errno aliases",
+   "why": "They are defined in the Ceph protocol header, which the errno-header-only plan never opens; only a few exist.",
+   "answers": [
+    {
+     "name": "EOLDSNAPC",
+     "aliases": [
+      "ERESTART"
+     ]
+    },
+    {
+     "name": "EBLOCKLISTED",
+     "aliases": [
+      "EBLACKLISTED",
+      "ESHUTDOWN"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "include/linux/ceph/rados.h",
+     "why": "defines the Ceph errno aliases"
+    }
+   ]
+  },
+  {
+   "kind": "PA-RISC compatibility alias spellings",
+   "why": "These alternate spellings of generic codes exist only in the PA-RISC header, so the generic headers list just their targets; only two are known.",
+   "answers": [
+    {
+     "name": "ECANCELLED",
+     "aliases": [
+      "ECANCELED"
+     ]
+    },
+    {
+     "name": "EREFUSED",
+     "aliases": [
+      "ECONNREFUSED"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/parisc/include/uapi/asm/errno.h",
+     "why": "defines both alias spellings"
+    }
+   ]
+  },
+  {
+   "kind": "C-library-only errno macros",
+   "why": "The kernel headers do not define ENOTSUP, which glibc adds for Linux in its own bits/errno.h; it is the only clear member.",
+   "answers": [
+    {
+     "name": "ENOTSUP",
+     "aliases": [
+      "EOPNOTSUPP"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "bminor/glibc",
+     "path": "sysdeps/unix/sysv/linux/bits/errno.h",
+     "why": "glibc's Linux errno additions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://man7.org/linux/man-pages/man3/errno.3.html",
+     "path": "",
+     "why": "lists errno names including ENOTSUP"
+    }
+   ]
+  },
+  {
+   "kind": "Errno values removed from the kernel",
+   "why": "The sources read only the current tree, so codes deleted in earlier releases are absent; only one is confidently known.",
+   "answers": [
+    {
+     "name": "EIOCBRETRY",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://raw.githubusercontent.com/torvalds/linux/v3.0/include/linux/errno.h",
+     "path": "",
+     "why": "older header that still defines it"
+    }
+   ]
+  }
+ ]
+}

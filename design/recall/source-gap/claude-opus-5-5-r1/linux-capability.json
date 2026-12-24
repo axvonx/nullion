@@ -1,0 +1,253 @@
+{
+ "cid": "linux-capability",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "unprefixed uppercase names (Docker, OCI, Kubernetes)",
+   "why": "The header regex captures only the CAP_-prefixed kernel identifiers, but container tooling and Kubernetes securityContext write the same capabilities without the prefix, so those spellings are missing as aliases.",
+   "answers": [
+    {
+     "name": "CAP_NET_ADMIN",
+     "aliases": [
+      "NET_ADMIN"
+     ]
+    },
+    {
+     "name": "CAP_SYS_ADMIN",
+     "aliases": [
+      "SYS_ADMIN"
+     ]
+    },
+    {
+     "name": "CAP_NET_RAW",
+     "aliases": [
+      "NET_RAW"
+     ]
+    },
+    {
+     "name": "CAP_SYS_PTRACE",
+     "aliases": [
+      "SYS_PTRACE"
+     ]
+    },
+    {
+     "name": "CAP_SYS_TIME",
+     "aliases": [
+      "SYS_TIME"
+     ]
+    },
+    {
+     "name": "CAP_MKNOD",
+     "aliases": [
+      "MKNOD"
+     ]
+    },
+    {
+     "name": "CAP_AUDIT_WRITE",
+     "aliases": [
+      "AUDIT_WRITE"
+     ]
+    },
+    {
+     "name": "CAP_FSETID",
+     "aliases": [
+      "FSETID"
+     ]
+    },
+    {
+     "name": "CAP_SETFCAP",
+     "aliases": [
+      "SETFCAP"
+     ]
+    },
+    {
+     "name": "CAP_SYS_MODULE",
+     "aliases": [
+      "SYS_MODULE"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://docs.docker.com/engine/containers/run/",
+     "path": "",
+     "why": "runtime privilege table lists every capability without the CAP_ prefix"
+    },
+    {
+     "kind": "github",
+     "ref": "moby/moby",
+     "path": "oci/caps/defaults.go",
+     "why": "Docker's default capability list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://kubernetes.io/docs/tasks/configure-pod-container/security-context/",
+     "path": "",
+     "why": "securityContext capabilities add and drop examples use unprefixed names"
+    }
+   ]
+  },
+  {
+   "kind": "lowercase cap_ text form (libcap, getcap, setcap, capsh)",
+   "why": "libcap's text representation, which is what getcap and capsh print and setcap accepts, uses lowercase cap_ names that never appear in the uppercase header.",
+   "answers": [
+    {
+     "name": "CAP_NET_BIND_SERVICE",
+     "aliases": [
+      "cap_net_bind_service"
+     ]
+    },
+    {
+     "name": "CAP_SETUID",
+     "aliases": [
+      "cap_setuid"
+     ]
+    },
+    {
+     "name": "CAP_SETGID",
+     "aliases": [
+      "cap_setgid"
+     ]
+    },
+    {
+     "name": "CAP_DAC_READ_SEARCH",
+     "aliases": [
+      "cap_dac_read_search"
+     ]
+    },
+    {
+     "name": "CAP_DAC_OVERRIDE",
+     "aliases": [
+      "cap_dac_override"
+     ]
+    },
+    {
+     "name": "CAP_IPC_LOCK",
+     "aliases": [
+      "cap_ipc_lock"
+     ]
+    },
+    {
+     "name": "CAP_SYS_NICE",
+     "aliases": [
+      "cap_sys_nice"
+     ]
+    },
+    {
+     "name": "CAP_SYS_RESOURCE",
+     "aliases": [
+      "cap_sys_resource"
+     ]
+    },
+    {
+     "name": "CAP_BPF",
+     "aliases": [
+      "cap_bpf"
+     ]
+    },
+    {
+     "name": "CAP_PERFMON",
+     "aliases": [
+      "cap_perfmon"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/git/tldr",
+     "path": "pages/linux",
+     "why": "setcap, getcap and capsh pages use the lowercase cap_ form"
+    },
+    {
+     "kind": "url",
+     "ref": "https://git.kernel.org/pub/scm/libs/libcap/libcap.git/tree/doc/cap_from_text.3",
+     "path": "",
+     "why": "defines libcap's lowercase textual capability names"
+    }
+   ]
+  },
+  {
+   "kind": "lowercase unprefixed short forms (Go and container libraries)",
+   "why": "Libraries such as gocapability, and Podman's flag parsing, render capabilities as bare lowercase words like net_bind_service, a naming level the header does not contain.",
+   "answers": [
+    {
+     "name": "CAP_CHOWN",
+     "aliases": [
+      "chown"
+     ]
+    },
+    {
+     "name": "CAP_KILL",
+     "aliases": [
+      "kill"
+     ]
+    },
+    {
+     "name": "CAP_FOWNER",
+     "aliases": [
+      "fowner"
+     ]
+    },
+    {
+     "name": "CAP_SETPCAP",
+     "aliases": [
+      "setpcap"
+     ]
+    },
+    {
+     "name": "CAP_SYS_CHROOT",
+     "aliases": [
+      "sys_chroot"
+     ]
+    },
+    {
+     "name": "CAP_SYS_RAWIO",
+     "aliases": [
+      "sys_rawio"
+     ]
+    },
+    {
+     "name": "CAP_WAKE_ALARM",
+     "aliases": [
+      "wake_alarm"
+     ]
+    },
+    {
+     "name": "CAP_BLOCK_SUSPEND",
+     "aliases": [
+      "block_suspend"
+     ]
+    },
+    {
+     "name": "CAP_CHECKPOINT_RESTORE",
+     "aliases": [
+      "checkpoint_restore"
+     ]
+    },
+    {
+     "name": "CAP_LEASE",
+     "aliases": [
+      "lease"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "syndtr/gocapability",
+     "path": "capability/enum.go",
+     "why": "String() returns lowercase unprefixed names for every capability"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.podman.io/en/latest/markdown/podman-run.1.html",
+     "path": "",
+     "why": "documents case-insensitive capability names, with or without the prefix"
+    }
+   ]
+  }
+ ]
+}

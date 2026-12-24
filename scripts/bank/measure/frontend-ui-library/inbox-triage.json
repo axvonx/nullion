@@ -1,4 +1,137 @@
 {
+ "AT UIKIT": [
+  {
+   "first_why": "AT UIKIT is obscure; unclear whether it ships as a library.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Auto Trader UI kit; cannot confirm it ships as an installable library."
+  }
+ ],
+ "AWS Cloudscape Design System": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Cloudscape is AWS's open-source React component library."
+  }
+ ],
+ "Adjust Atlas": [
+  {
+   "first_why": "Adjust Atlas is a design system; unclear if it ships a library.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Adjust design system; no known public component package."
+  }
+ ],
+ "Adobe Spectrum": [
+  {
+   "of": "React Spectrum",
+   "outcome": "left: alias of 'React Spectrum', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Adobe Spectrum is the design system behind React Spectrum."
+  }
+ ],
+ "Alpine AJAX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Alpine AJAX is a real Alpine.js plugin for HTML-over-the-wire."
+  }
+ ],
+ "Amplify UI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Amplify UI is AWS's real component library."
+  }
+ ],
+ "Ant Design Vue": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Ant Design Vue is a real Vue component library."
+  }
+ ],
+ "Appear Here Styleguide": [
+  {
+   "first_why": "Appear Here Styleguide is obscure; library status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Styleguide; unclear whether it ships code as a library."
+  }
+ ],
+ "Arco Design": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Arco Design is a real ByteDance React/Vue component library."
+  }
+ ],
+ "Arena by Dravensoft": [
+  {
+   "first_why": "Arena by Dravensoft is obscure; library status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Unknown design system; no evidence about a shipped library."
+  }
+ ],
+ "Artsy Palette": [
+  {
+   "first_why": "Artsy Palette is a design system; unclear if shipped as an installable library.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Artsy's Palette ships as the @artsy/palette React component library."
+  }
+ ],
+ "Astro UXDS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Astro UXDS is a real design system shipping web components library."
+  }
+ ],
+ "Atlassian Design System": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Atlassian Design System ships as installable component library (Atlaskit)."
+  }
+ ],
  "Aurelia": [
   {
    "outcome": "accepted",
@@ -6,6 +139,78 @@
    "verdict": "accept",
    "when": "2026-12-22 05:27 UTC",
    "why": "Aurelia is a real JavaScript front-end framework."
+  }
+ ],
+ "Aurora (Government of Canada)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 03:42 UTC",
+   "why": ""
+  }
+ ],
+ "AutoGuru Overdrive": [
+  {
+   "first_why": "AutoGuru Overdrive is a React component library, but obscure; verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "AutoGuru Overdrive ships as the @autoguru/overdrive React component library."
+  }
+ ],
+ "BBC GEL (Global Experience Language)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 03:42 UTC",
+   "why": ""
+  }
+ ],
+ "Backpack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Skyscanner Backpack is a real React component library."
+  }
+ ],
+ "Base Web": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Base Web is Uber's React component library."
+  }
+ ],
+ "Basis Design System": [
+  {
+   "first_why": "Basis Design System obscure; unclear if library.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Basis is an open-source React component library and design system."
+  }
+ ],
+ "Bento DS": [
+  {
+   "first_why": "Bento DS obscure; unclear which one.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Buildo's Bento ships as a React component library."
   }
  ],
  "Blockly": [
@@ -28,6 +233,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:27 UTC",
    "why": "Google's JavaScript library for building block-editor interfaces in the browser."
+  },
+  {
+   "first_why": "Blockly is a visual block-programming editor library, not exactly a UI component library.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Google's JavaScript library for building block-editor interfaces in the browser."
   }
  ],
  "Blueprint.js": [
@@ -39,6 +254,96 @@
    "why": "Blueprint.js is a React-based UI toolkit by Palantir."
   }
  ],
+ "Bold": [
+  {
+   "first_why": "Bold from Bridge Design System; obscure, unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Bold by Laboratório Bridge ships as the bold-ui React library."
+  }
+ ],
+ "Bolt Design System": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Bolt Design System by Mark Boulton/Salesforce is a real component library."
+  }
+ ],
+ "Bootstrap Italia": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Bootstrap Italia is a real Bootstrap-based component kit for Italian public sites."
+  }
+ ],
+ "BootstrapVue": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "BootstrapVue is a real Vue component library."
+  }
+ ],
+ "Braid Design System": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Braid Design System by SEEK is a real React library."
+  }
+ ],
+ "Buefy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Buefy is a Vue component library based on Bulma."
+  }
+ ],
+ "Buildit Gravity": [
+  {
+   "first_why": "Buildit Gravity from Wipro; obscure, unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Buildit Gravity ships as a Sass/CSS UI library on npm."
+  }
+ ],
+ "BuzzFeed Solid": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "BuzzFeed Solid is a real open-source component library."
+  }
+ ],
+ "Buzzvil Design System": [
+  {
+   "first_why": "Buzzvil Design System obscure; unclear if library.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Buzzvil design system; no known shipped component library."
+  }
+ ],
  "Cappuccino": [
   {
    "outcome": "accepted",
@@ -48,6 +353,84 @@
    "why": "Cappuccino is an Objective-J web application framework for browser UIs."
   }
  ],
+ "Cedar": [
+  {
+   "first_why": "Cedar (REI) is a real design system, but name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "REI Cedar ships as a Vue component library (@rei/cedar)."
+  }
+ ],
+ "Clarity": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "VMware Clarity is a real UI component library and design system."
+  }
+ ],
+ "Co-op Experience Library": [
+  {
+   "first_why": "Co-op Experience Library is a design system; library status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Co-op Experience Library ships front-end component packages."
+  }
+ ],
+ "Coinbase Design System": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Coinbase Design System (CDS) ships as React component library."
+  }
+ ],
+ "DHIS2 UI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "DHIS2 UI is a real React component library."
+  }
+ ],
+ "Datastar": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Datastar is a hypermedia front-end framework, listed as htmx alternative."
+  }
+ ],
+ "Decentraland UI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Decentraland UI is a real React component library."
+  }
+ ],
+ "Duet Design System": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Duet Design System is a real web components library."
+  }
+ ],
  "Eclipse Scout": [
   {
    "outcome": "accepted",
@@ -55,6 +438,33 @@
    "verdict": "accept",
    "when": "2026-12-18 02:12 UTC",
    "why": "Eclipse Scout is a Java/JavaScript framework for building business web UIs."
+  }
+ ],
+ "Elastic UI Framework": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Elastic UI Framework (EUI) is a real React component library."
+  }
+ ],
+ "Element UI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Element UI is a real Vue 2 component library."
+  }
+ ],
+ "Evergreen": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Evergreen is Segment's React UI framework."
   }
  ],
  "Expanz": [
@@ -69,6 +479,51 @@
    "why": "Expanz: listed rich web application framework with browser client; disk-compression lookup is a namesake."
   }
  ],
+ "Finland Toolbox": [
+  {
+   "first_why": "Finland Toolbox is a government design system; library status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Finnish government toolbox; unclear which artifact or whether it ships a library."
+  }
+ ],
+ "Firefox Acorn Design System": [
+  {
+   "first_why": "Firefox Acorn is a real design system; shipped as library unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Firefox Acorn components live in Firefox; not clearly an installable library."
+  }
+ ],
+ "Fleet": [
+  {
+   "first_why": "City of Boston Fleet is a design system; library status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Boston's Fleet pattern library ships CSS components for web use."
+  }
+ ],
+ "Flowbite": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Flowbite is a real Tailwind-based component library."
+  }
+ ],
  "Fluent UI": [
   {
    "outcome": "accepted",
@@ -76,6 +531,214 @@
    "verdict": "accept",
    "when": "2026-12-22 05:27 UTC",
    "why": "Fluent UI is Microsoft's React component library and design system."
+  }
+ ],
+ "Fluid Design System": [
+  {
+   "first_why": "ENGIE Fluid Design System; obscure, unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "ENGIE Fluid ships as @engie-group/fluid-design-system on npm."
+  }
+ ],
+ "Forma 36": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Forma 36 is Contentful's real React component library."
+  }
+ ],
+ "Foyer Design System": [
+  {
+   "first_why": "Foyer Design System obscure; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Unknown design system; no evidence of a shipped library."
+  }
+ ],
+ "Fresh": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Fresh is Deno's web framework with island-based UI rendering."
+  }
+ ],
+ "FutureLearn Pattern Library": [
+  {
+   "first_why": "FutureLearn Pattern Library obscure; unclear if installable.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "FutureLearn pattern library; unclear whether it is installable code."
+  }
+ ],
+ "GOV.UK Design System": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "GOV.UK Design System ships govuk-frontend npm library."
+  }
+ ],
+ "GOV.UK Frontend": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "GOV.UK Frontend is an installable design system library."
+  }
+ ],
+ "GoodBarber Design System": [
+  {
+   "first_why": "GoodBarber Design System obscure; unclear if library.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "GoodBarber design system; no known public library."
+  }
+ ],
+ "Grafana UI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Grafana UI is a real React component library."
+  }
+ ],
+ "Grommet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Grommet is a real React component library."
+  }
+ ],
+ "Gympass Yoga": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Gympass Yoga is a real React component library."
+  }
+ ],
+ "HashiCorp Helios": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "HashiCorp Helios is a real Ember component library."
+  }
+ ],
+ "Haus": [
+  {
+   "first_why": "Haus is a design system; the name is ambiguous and the details are unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Ambiguous name; cannot confirm which design system or whether it ships a library."
+  }
+ ],
+ "Headless UI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Headless UI is Tailwind Labs' unstyled component library."
+  }
+ ],
+ "Heroku Purple3": [
+  {
+   "first_why": "Heroku Purple3 is a design system; library status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Heroku Purple3 is a CSS framework distributed for web UIs."
+  }
+ ],
+ "Hotwire": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Hotwire is a real front-end framework (Turbo + Stimulus), htmx alternative."
+  }
+ ],
+ "Hotwire Turbo": [
+  {
+   "of": "Hotwire",
+   "outcome": "left: alias of 'Hotwire', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Turbo is the Hotwire component; counted with Hotwire."
+  }
+ ],
+ "IBM Northstar": [
+  {
+   "first_why": "IBM Northstar is an internal design system; unclear if it ships as a library.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "IBM Northstar web standards; unclear whether it shipped as a library."
+  }
+ ],
+ "Intuit Harmony": [
+  {
+   "first_why": "Intuit Harmony is a design system; library status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Intuit Harmony seems internal; library status unknown."
+  }
+ ],
+ "JB Design System": [
+  {
+   "first_why": "JB Design System obscure; unclear if it's an installable library.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Unknown owner; no evidence of an installable library."
   }
  ],
  "JackBe enterprise Ajax framework": [
@@ -90,6 +753,75 @@
    "why": "Descriptive phrase, not a typed library name; product was JackBe Presto."
   }
  ],
+ "Just Eat Takeaway.com PIE Design System": [
+  {
+   "first_why": "PIE is a real design system with web components; name is long.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Just Eat Takeaway's PIE ships web components and npm packages."
+  }
+ ],
+ "Kaizen": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Kaizen is Culture Amp's React component library and design system."
+  }
+ ],
+ "KoliBri": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "KoliBri is a real accessible web component library from German government."
+  }
+ ],
+ "Kontur": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Kontur UI (react-ui) is a real React component library by SKB Kontur."
+  }
+ ],
+ "Korea Design System": [
+  {
+   "first_why": "Korea Design System is government guidelines; library status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "KRDS publishes HTML/CSS/JS component code for Korean government sites."
+  }
+ ],
+ "Kumo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Cloudflare Kumo is a component library; real."
+  }
+ ],
+ "LeafyGreen UI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "LeafyGreen UI is MongoDB's real React component library."
+  }
+ ],
  "Lightbox": [
   {
    "outcome": "accepted",
@@ -99,6 +831,211 @@
    "why": "Lightbox is a JavaScript UI library for image overlays in the browser."
   }
  ],
+ "MUI Base UI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "MUI Base UI is a real unstyled React component library."
+  }
+ ],
+ "Marvel Styleguide": [
+  {
+   "first_why": "Marvel Styleguide is a style guide; unclear if it ships a library.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Marvel Styleguide shipped as an open-source CSS component framework."
+  }
+ ],
+ "Material Design": [
+  {
+   "of": "Material UI",
+   "outcome": "aliased to Material UI",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Material Design as library is Material UI per scope."
+  }
+ ],
+ "Mesh Design System": [
+  {
+   "first_why": "Mesh Design System is obscure; unclear if it's a library.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Cannot identify which Mesh design system this is, or whether it ships code."
+  }
+ ],
+ "Meta Astryx": [
+  {
+   "first_why": "Meta Astryx not recognizable; can't confirm it exists.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Unknown name, with no source beyond the list entry."
+  }
+ ],
+ "Mineral UI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Mineral UI is a real React component library from CA Technologies."
+  }
+ ],
+ "Mixpanel Design System": [
+  {
+   "first_why": "Mixpanel Design System is likely internal; library status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Cannot confirm Mixpanel publishes an installable component library."
+  }
+ ],
+ "Morningstar Design System": [
+  {
+   "first_why": "Morningstar Design System is real but library status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Morningstar Design System ships front-end component code."
+  }
+ ],
+ "NASA Web Design System": [
+  {
+   "first_why": "NASA Web Design System is a USWDS-based kit; library status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "NASA's USWDS-based kit ships CSS/JS components."
+  }
+ ],
+ "NG-ZORRO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "NG-ZORRO is an Angular Ant Design component library."
+  }
+ ],
+ "NVIDIA Elements Design System": [
+  {
+   "first_why": "NVIDIA Elements is a web component design system; unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "NVIDIA Elements is a published web component library."
+  }
+ ],
+ "Naive UI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Naive UI is a real Vue 3 component library."
+  }
+ ],
+ "NationBuilder Radius": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "NationBuilder Radius is a real CSS/component library."
+  }
+ ],
+ "Nomini": [
+  {
+   "first_why": "Nomini is obscure; found on htmx alternatives but unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Small hypermedia JS library listed among htmx alternatives."
+  }
+ ],
+ "Nordhealth": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Nordhealth is a real web components design system by Nordhealth."
+  }
+ ],
+ "Nucleus": [
+  {
+   "first_why": "British Gas Nucleus is a design system; obscure, unverified as library.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "British Gas Nucleus; unclear whether it ships as an installable library."
+  }
+ ],
+ "Okta Odyssey Design System": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Okta Odyssey is a real React component library."
+  }
+ ],
+ "Ontario Design System": [
+  {
+   "first_why": "Ontario Design System ships web components, but name is generic.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Ships an npm web component library for Ontario government sites."
+  }
+ ],
+ "Oracle Redwood": [
+  {
+   "first_why": "Oracle Redwood is a design system; installable library status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Redwood ships through Oracle JET components and themes."
+  }
+ ],
  "Ozone Widget Framework": [
   {
    "outcome": "accepted",
@@ -106,6 +1043,163 @@
    "verdict": "accept",
    "when": "2026-12-18 02:12 UTC",
    "why": "Ozone Widget Framework is a web-based widget/dashboard UI framework."
+  }
+ ],
+ "Pajamas (GitLab UI)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 03:42 UTC",
+   "why": ""
+  }
+ ],
+ "Paradigm": [
+  {
+   "first_why": "Mail.ru Paradigm is a design system; library status unclear, name ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Mail.ru Paradigm may be only a Figma design system; library status unknown."
+  }
+ ],
+ "PatternFly": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "PatternFly is Red Hat's real UI component library."
+  }
+ ],
+ "Persona Design System": [
+  {
+   "first_why": "Persona Design System obscure; library status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Cannot identify this design system or confirm a code library."
+  }
+ ],
+ "Pharos": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Pharos is JSTOR's real web component library."
+  }
+ ],
+ "Pinterest Gestalt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Gestalt is Pinterest's real React component library."
+  }
+ ],
+ "Pluralsight Design System": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Pluralsight Design System is a real component library (Pluralsight Design System)."
+  }
+ ],
+ "Polaris": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Shopify Polaris is a real React design system library."
+  }
+ ],
+ "Porsche Design System": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Porsche Design System is a real web component library."
+  }
+ ],
+ "Priceline Design System": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Priceline Design System is a real React component library."
+  }
+ ],
+ "PrimeNG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "PrimeNG is a real Angular component library."
+  }
+ ],
+ "PrimeVue": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "PrimeVue is a real Vue component library."
+  }
+ ],
+ "Primer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "GitHub Primer CSS is a real design system library."
+  }
+ ],
+ "Primer React": [
+  {
+   "of": "Primer",
+   "outcome": "left: alias of 'Primer', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Primer React is GitHub's Primer React implementation, same design system."
+  }
+ ],
+ "Pusher Chameleon": [
+  {
+   "first_why": "Pusher Chameleon is a design system; library status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Pusher's Chameleon design system shipped React components."
+  }
+ ],
+ "Rambler": [
+  {
+   "first_why": "Rambler design system is obscure; name ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Rambler&Co's rambler-ui is a published React component library."
   }
  ],
  "Raphaël": [
@@ -125,6 +1219,388 @@
    "verdict": "accept",
    "when": "2026-12-22 05:27 UTC",
    "why": "Historical browser-side JavaScript rendering library for SVG/VML interface graphics; fits rendering scope."
+  },
+  {
+   "first_why": "Raphaël is a JS vector graphics library, not a UI component library; borderline for scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Historical browser-side JavaScript rendering library for SVG/VML interface graphics; fits rendering scope."
+  }
+ ],
+ "Ray by WeWork": [
+  {
+   "first_why": "Ray by WeWork is a design system; library status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "WeWork's Ray shipped CSS and React packages."
+  }
+ ],
+ "React Spectrum": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "React Spectrum is Adobe's real React component library."
+  }
+ ],
+ "Reshaped": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Reshaped is a real React component library and design system."
+  }
+ ],
+ "Rico": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Rico is a historical Ajax JavaScript library."
+  }
+ ],
+ "Ring UI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "JetBrains Ring UI is a real React component library."
+  }
+ ],
+ "SAP Fundamental": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "SAP Fundamental Library is a real component library."
+  }
+ ],
+ "Sage": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Sage is Kajabi's design system, shipped as a component library."
+  }
+ ],
+ "Salesforce Lightning Design System": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "SLDS ships CSS and component libraries for front-end developers."
+  }
+ ],
+ "Scania Digital Design System": [
+  {
+   "first_why": "Real design system, but unclear whether it ships as an installable library.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Scania's design system ships web components (Tegel)."
+  }
+ ],
+ "Seeds": [
+  {
+   "first_why": "Seeds is Sprout Social's design system; the name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Sprout Social's Seeds ships npm packages and React components."
+  }
+ ],
+ "Semi Design": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Semi Design is ByteDance's React component library."
+  }
+ ],
+ "Semrush Intergalactic Design System": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Intergalactic is Semrush's React component library and design system."
+  }
+ ],
+ "Shopify Polaris": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Polaris is Shopify's React component library."
+  }
+ ],
+ "Siemens iX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Siemens iX is a component library with Angular, React and Vue packages."
+  }
+ ],
+ "Singapore Government Design System": [
+  {
+   "first_why": "Government design system with a component library; less certain it counts.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "SGDS ships CSS and web component packages."
+  }
+ ],
+ "Skeleton": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Skeleton is a real lightweight CSS framework."
+  }
+ ],
+ "SolidStart": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "SolidStart is the Solid meta-framework, like Next.js."
+  }
+ ],
+ "Stacks": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Stacks is Stack Overflow's CSS and component library."
+  }
+ ],
+ "Stitches": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Stitches is a real CSS-in-JS styling library."
+  }
+ ],
+ "Strapi Design System": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Strapi Design System is a React component library."
+  }
+ ],
+ "Système de design de l'État (DSFR)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "DSFR ships as installable library of components."
+  }
+ ],
+ "TDesign": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "TDesign is Tencent's component library for Vue and React."
+  }
+ ],
+ "Teambition Clarity Design": [
+  {
+   "first_why": "Clarity Design is a Teambition design system; unclear whether it ships as a library.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Cannot confirm a Teambition Clarity library; may be confused with VMware Clarity."
+  }
+ ],
+ "Telefónica Mística": [
+  {
+   "first_why": "Mística is Telefónica's design system; library status is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Mística ships as the @telefonica/mistica React library."
+  }
+ ],
+ "Triptych": [
+  {
+   "first_why": "Triptych is a proposal for HTML hypermedia features, not clearly a library.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Triptych is a set of HTML standards proposals, not a UI library."
+  }
+ ],
+ "Turbo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Turbo (Hotwire) is a real front-end library, like htmx."
+  }
+ ],
+ "Twilio Paste": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Twilio Paste is a React component library."
+  }
+ ],
+ "TwinSpark": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "TwinSpark is a JavaScript library for HTML-driven interactivity, like htmx."
+  }
+ ],
+ "U.S. CMS.gov Design System": [
+  {
+   "first_why": "CMS.gov Design System is a real design system; library status is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Ships @cmsgov/design-system with CSS and React components."
+  }
+ ],
+ "UI5 Web Components": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "UI5 Web Components is a real SAP web component library."
+  }
+ ],
+ "USWDS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "USWDS is a real installable design system library."
+  }
+ ],
+ "Unpoly": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Unpoly is a real front-end JavaScript framework."
+  }
+ ],
+ "Untitled UI": [
+  {
+   "first_why": "Untitled UI is mainly a Figma kit, with a React component version.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Untitled UI ships an open-source React component library."
+  }
+ ],
+ "VTEX Styleguide": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "VTEX Styleguide is a React component library."
+  }
+ ],
+ "VanJS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "VanJS is a real lightweight UI library."
+  }
+ ],
+ "Vanilla Framework": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Vanilla Framework is Canonical's Sass-based CSS framework."
+  }
+ ],
+ "Vant": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Vant is a real Vue mobile component library."
+  }
+ ],
+ "Vue Design System": [
+  {
+   "first_why": "Vue Design System is a tool for building design systems, not a UI library itself.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Named Vue.js component and design-system framework that front-end developers build on."
   }
  ],
  "Wakanda": [
@@ -134,6 +1610,129 @@
    "verdict": "accept",
    "when": "2026-12-18 02:12 UTC",
    "why": "Wakanda is a JavaScript full-stack framework with a front-end UI/widget layer; listed as rich web app framework."
+  }
+ ],
+ "Welcome UI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Welcome UI is Welcome to the Jungle's React component library."
+  }
+ ],
+ "West Midlands Network Design System": [
+  {
+   "first_why": "Regional design system; unclear whether it ships as a library.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Public design system shipping CSS/JS components for web interfaces."
+  }
+ ],
+ "Wix Style React": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Wix Style React is a React component library."
+  }
+ ],
+ "Workday Canvas Kit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Workday Canvas Kit is a React component library."
+  }
+ ],
+ "Yelp Styleguide": [
+  {
+   "first_why": "Yelp Styleguide is a real design system; library status is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Public style guide documentation site, not an installable front-end library."
+  }
+ ],
+ "Zendesk Garden": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Zendesk Garden is a React component library."
+  }
+ ],
+ "eBay Skin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "eBay Skin is a CSS and component library for eBay's design system."
+  }
+ ],
+ "fixi.js": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "fixi.js is a tiny htmx-like hypermedia library."
+  }
+ ],
+ "htmz": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "htmz is a tiny HTML-over-the-wire library."
+  }
+ ],
+ "hyperscript": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "_hyperscript is a real front-end scripting library by htmx's author."
+  }
+ ],
+ "intercooler.js": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "intercooler.js is the predecessor of htmx, a front-end library."
+  }
+ ],
+ "petite-vue": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "petite-vue is a real lightweight Vue distribution."
+  }
+ ],
+ "µJS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "µJS is a small AJAX navigation library listed as an htmx alternative."
   }
  ]
 }

@@ -1,0 +1,48 @@
+{
+ "since": "dfcdb507",
+ "new": 26,
+ "flags": [
+  {
+   "name": "Apple Network Server",
+   "v": "out",
+   "why": "Bare series name covering Network Server 500 and 700"
+  },
+  {
+   "name": "Apple Workgroup Server 9150",
+   "v": "same",
+   "why": "Same machine with Apple prefix",
+   "of": "Workgroup Server 9150"
+  },
+  {
+   "name": "Macintosh 20th Anniversary",
+   "v": "same",
+   "why": "Alternate form of the same machine's name",
+   "of": "Twentieth Anniversary Macintosh"
+  },
+  {
+   "name": "Macintosh Performa 5200",
+   "v": "same",
+   "why": "Same machine, longer prefix and no CD suffix",
+   "of": "Performa 5200CD"
+  },
+  {
+   "name": "Macintosh Performa 5400",
+   "v": "same",
+   "why": "Same machine, longer prefix and no CD suffix",
+   "of": "Performa 5400CD"
+  },
+  {
+   "name": "Macintosh Performa 6200",
+   "v": "same",
+   "why": "Same machine, longer prefix and no CD suffix",
+   "of": "Performa 6200CD"
+  },
+  {
+   "name": "PowerBook FireWire",
+   "v": "same",
+   "why": "PowerBook (FireWire) is the Pismo's official name",
+   "of": "PowerBook G3 Pismo"
+  }
+ ],
+ "applied": true
+}

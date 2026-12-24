@@ -986,5 +986,2873 @@
  "Ocient": {
   "score": 1.14,
   "confidence": 0.43
+ },
+ "InterSystems IRIS": {
+  "score": 0.97,
+  "confidence": 0.78
+ },
+ "KairosDB": {
+  "score": 0.73,
+  "confidence": 0.74
+ },
+ "KeyDB": {
+  "score": 0.91,
+  "confidence": 0.76
+ },
+ "Azure Synapse Analytics": {
+  "score": 1.77,
+  "confidence": 0.57
+ },
+ "Azure Table Storage": {
+  "score": 1.57,
+  "confidence": 0.66
+ },
+ "Mnesia": {
+  "score": 1.1,
+  "confidence": 0.77
+ },
+ "OpenTSDB": {
+  "score": 1.09,
+  "confidence": 0.7
+ },
+ "Pinecone": {
+  "score": 1.81,
+  "confidence": 0.52
+ },
+ "Qdrant": {
+  "score": 1.12,
+  "confidence": 0.76
+ },
+ "Riak KV": {
+  "score": 1.29,
+  "confidence": 0.73
+ },
+ "Rockset": {
+  "score": 0.94,
+  "confidence": 0.77
+ },
+ "SAP SQL Anywhere": {
+  "score": 0.84,
+  "confidence": 0.78
+ },
+ "SurrealDB": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "TigerGraph": {
+  "score": 0.91,
+  "confidence": 0.8
+ },
+ "VictoriaMetrics": {
+  "score": 1.2,
+  "confidence": 0.68
+ },
+ "Virtuoso": {
+  "score": 0.62,
+  "confidence": 0.74
+ },
+ "Vitess": {
+  "score": 1.39,
+  "confidence": 0.66
+ },
+ "Weaviate": {
+  "score": 1.03,
+  "confidence": 0.78
+ },
+ "eXist-db": {
+  "score": 0.6,
+  "confidence": 0.75
+ },
+ "openGauss": {
+  "score": 1.21,
+  "confidence": 0.75
+ },
+ "ChromaDB": {
+  "score": 1.46,
+  "confidence": 0.68
+ },
+ "ClickHouse Cloud": {
+  "score": 1.53,
+  "confidence": 0.64
+ },
+ "Cloud Bigtable": {
+  "score": 1.44,
+  "confidence": 0.72
+ },
+ "Cloud SQL": {
+  "score": 2.34,
+  "confidence": 0.65
+ },
+ "FastDB": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "GraphDB": {
+  "score": 0.95,
+  "confidence": 0.8
+ },
+ "Memcached": {
+  "score": 2.68,
+  "confidence": 0.47
+ },
+ "PocketBase": {
+  "score": 1.32,
+  "confidence": 0.75
+ },
+ "TokuDB": {
+  "score": 0.84,
+  "confidence": 0.77
+ },
+ "Bank Street Filer": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "Cardbox": {
+  "score": 1.37,
+  "confidence": 0.62
+ },
+ "Dameng": {
+  "score": 0.83,
+  "confidence": 0.7
+ },
+ "PFS:File": {
+  "score": 0.42,
+  "confidence": 0.81
+ },
+ "Postgres Pro": {
+  "score": 1.27,
+  "confidence": 0.66
+ },
+ "Zilliz Cloud": {
+  "score": 0.67,
+  "confidence": 0.74
+ },
+ "RRDtool": {
+  "score": 1.37,
+  "confidence": 0.63
+ },
+ "Isar": {
+  "score": 0.7,
+  "confidence": 0.68
+ },
+ "Percona XtraDB Cluster": {
+  "score": 1.01,
+  "confidence": 0.75
+ },
+ "4D": {
+  "score": 0.82,
+  "confidence": 0.59
+ },
+ "AceBase": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "AceDB": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "Actian PSQL": {
+  "score": 0.73,
+  "confidence": 0.76
+ },
+ "AlaSQL": {
+  "score": 0.59,
+  "confidence": 0.74
+ },
+ "Alibaba AnalyticDB for MySQL": {
+  "score": 0.73,
+  "confidence": 0.76
+ },
+ "Alibaba AnalyticDB for PostgreSQL": {
+  "score": 0.75,
+  "confidence": 0.75
+ },
+ "Alibaba Cloud PolarDB": {
+  "score": 1.21,
+  "confidence": 0.76
+ },
+ "Amazon Timestream": {
+  "score": 0.91,
+  "confidence": 0.76
+ },
+ "Apache Drill": {
+  "score": 0.84,
+  "confidence": 0.74
+ },
+ "Lotus Approach": {
+  "score": 1.03,
+  "confidence": 0.72
+ },
+ "ArcadeDB": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "FaunaDB": {
+  "score": 0.85,
+  "confidence": 0.82
+ },
+ "GDBM": {
+  "score": 1.14,
+  "confidence": 0.7
+ },
+ "Apache Kudu": {
+  "score": 1.06,
+  "confidence": 0.75
+ },
+ "Kyoto Cabinet": {
+  "score": 0.75,
+  "confidence": 0.74
+ },
+ "lowdb": {
+  "score": 1.2,
+  "confidence": 0.77
+ },
+ "Materialize": {
+  "score": 1.69,
+  "confidence": 0.55
+ },
+ "Neon": {
+  "score": 1.18,
+  "confidence": 0.74
+ },
+ "OpenBase SQL": {
+  "score": 0.68,
+  "confidence": 0.74
+ },
+ "OrbitDB": {
+  "score": 0.68,
+  "confidence": 0.77
+ },
+ "PolarDB": {
+  "score": 1.51,
+  "confidence": 0.68
+ },
+ "RxDB": {
+  "score": 1.0,
+  "confidence": 0.8
+ },
+ "SimpleDB": {
+  "score": 1.59,
+  "confidence": 0.61
+ },
+ "System R": {
+  "score": 0.86,
+  "confidence": 0.69
+ },
+ "TiKV": {
+  "score": 1.68,
+  "confidence": 0.61
+ },
+ "Tile38": {
+  "score": 0.7,
+  "confidence": 0.78
+ },
+ "TileDB": {
+  "score": 0.71,
+  "confidence": 0.76
+ },
+ "Turso": {
+  "score": 0.95,
+  "confidence": 0.76
+ },
+ "WarehousePG": {
+  "score": 0.49,
+  "confidence": 0.74
+ },
+ "Xata": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "ksqlDB": {
+  "score": 0.92,
+  "confidence": 0.78
+ },
+ "libSQL": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "mvBase": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "turbopuffer": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "MongoDB Atlas": {
+  "score": 2.69,
+  "confidence": 0.52
+ },
+ "DBM": {
+  "score": 1.67,
+  "confidence": 0.48
+ },
+ "Supabase": {
+  "score": 2.37,
+  "confidence": 0.66
+ },
+ "Amazon RDS": {
+  "score": 3.22,
+  "confidence": 0.49
+ },
+ "PlanetScale": {
+  "score": 1.74,
+  "confidence": 0.58
+ },
+ "Firebase": {
+  "score": 3.77,
+  "confidence": 0.36
+ },
+ "Couchbase Lite": {
+  "score": 1.19,
+  "confidence": 0.78
+ },
+ "AlloyDB": {
+  "score": 1.17,
+  "confidence": 0.78
+ },
+ "Amazon Keyspaces": {
+  "score": 1.01,
+  "confidence": 0.77
+ },
+ "Astra DB": {
+  "score": 1.01,
+  "confidence": 0.78
+ },
+ "Aurora DSQL": {
+  "score": 0.76,
+  "confidence": 0.64
+ },
+ "BigchainDB": {
+  "score": 0.6,
+  "confidence": 0.75
+ },
+ "Blazegraph": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "BoltDB": {
+  "score": 1.59,
+  "confidence": 0.66
+ },
+ "Caché": {
+  "score": 1.61,
+  "confidence": 0.59
+ },
+ "Chroma": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "DataStax Enterprise": {
+  "score": 1.1,
+  "confidence": 0.8
+ },
+ "Dgraph": {
+  "score": 1.24,
+  "confidence": 0.76
+ },
+ "Dolt": {
+  "score": 0.89,
+  "confidence": 0.78
+ },
+ "DragonflyDB": {
+  "score": 1.16,
+  "confidence": 0.73
+ },
+ "FileMaker": {
+  "score": 1.38,
+  "confidence": 0.77
+ },
+ "Firebase Realtime Database": {
+  "score": 2.63,
+  "confidence": 0.52
+ },
+ "Google Cloud Bigtable": {
+  "score": 1.62,
+  "confidence": 0.65
+ },
+ "Google Cloud Firestore": {
+  "score": 2.51,
+  "confidence": 0.62
+ },
+ "Hazelcast": {
+  "score": 1.35,
+  "confidence": 0.69
+ },
+ "IBM Cloudant": {
+  "score": 1.12,
+  "confidence": 0.76
+ },
+ "Infinispan": {
+  "score": 1.05,
+  "confidence": 0.72
+ },
+ "FeatureBase": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "Fluree": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Fujitsu Enterprise Postgres": {
+  "score": 0.66,
+  "confidence": 0.66
+ },
+ "GBase": {
+  "score": 0.86,
+  "confidence": 0.74
+ },
+ "GemFire": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "Apache Geode": {
+  "score": 0.87,
+  "confidence": 0.76
+ },
+ "GridGain": {
+  "score": 0.61,
+  "confidence": 0.69
+ },
+ "HFSQL": {
+  "score": 0.72,
+  "confidence": 0.7
+ },
+ "HyperGraphDB": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "IBM Db2 Warehouse": {
+  "score": 1.58,
+  "confidence": 0.62
+ },
+ "ITTIA DB": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "immudb": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "JanusGraph": {
+  "score": 0.84,
+  "confidence": 0.78
+ },
+ "kdb+": {
+  "score": 1.06,
+  "confidence": 0.75
+ },
+ "Kinetica": {
+  "score": 0.81,
+  "confidence": 0.78
+ },
+ "Kingbase": {
+  "score": 0.95,
+  "confidence": 0.74
+ },
+ "LiteDB": {
+  "score": 0.94,
+  "confidence": 0.8
+ },
+ "Memgraph": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "ModeShape": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "MyScale": {
+  "score": 0.85,
+  "confidence": 0.74
+ },
+ "NebulaGraph": {
+  "score": 0.71,
+  "confidence": 0.78
+ },
+ "Northgate Reality": {
+  "score": 0.66,
+  "confidence": 0.63
+ },
+ "OpenQM": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "Oracle Essbase": {
+  "score": 0.86,
+  "confidence": 0.76
+ },
+ "PipelineDB": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "QuasarDB": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "RDFox": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "Riak TS": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "Scalaris": {
+  "score": 0.41,
+  "confidence": 0.78
+ },
+ "SiriDB": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "SmallSQL": {
+  "score": 0.7,
+  "confidence": 0.71
+ },
+ "SpacetimeDB": {
+  "score": 0.76,
+  "confidence": 0.76
+ },
+ "Splice Machine": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "Stardog": {
+  "score": 0.53,
+  "confidence": 0.73
+ },
+ "Apache Tajo": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Tibero": {
+  "score": 1.42,
+  "confidence": 0.5
+ },
+ "TypeDB": {
+  "score": 0.62,
+  "confidence": 0.75
+ },
+ "Vald": {
+  "score": 0.6,
+  "confidence": 0.73
+ },
+ "Valentina Server": {
+  "score": 1.1,
+  "confidence": 0.7
+ },
+ "VistaDB": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "WakandaDB": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "Warp 10": {
+  "score": 0.77,
+  "confidence": 0.62
+ },
+ "XTDB": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "XtremeData": {
+  "score": 0.45,
+  "confidence": 0.76
+ },
+ "Yellowbrick": {
+  "score": 0.96,
+  "confidence": 0.77
+ },
+ "chDB": {
+  "score": 0.81,
+  "confidence": 0.57
+ },
+ "jBASE": {
+  "score": 0.6,
+  "confidence": 0.71
+ },
+ "AnzoGraph DB": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "CedarDB": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "Cloud Memorystore": {
+  "score": 1.23,
+  "confidence": 0.74
+ },
+ "Cloudant": {
+  "score": 1.31,
+  "confidence": 0.76
+ },
+ "CloverDB": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "CodernityDB": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "Cubrick": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "DATAllegro": {
+  "score": 0.57,
+  "confidence": 0.74
+ },
+ "DMSII": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Dqlite": {
+  "score": 0.97,
+  "confidence": 0.74
+ },
+ "Dragonfly": {
+  "score": 0.96,
+  "confidence": 0.52
+ },
+ "EinsteinDB": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "ElephantDB": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "EliasDB": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Espresso": {
+  "score": 2.08,
+  "confidence": 0.32
+ },
+ "FastObjects": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "FerretDB": {
+  "score": 0.75,
+  "confidence": 0.77
+ },
+ "Gaffer": {
+  "score": 1.05,
+  "confidence": 0.46
+ },
+ "Garnet": {
+  "score": 0.59,
+  "confidence": 0.73
+ },
+ "Gel": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "Google F1": {
+  "score": 1.65,
+  "confidence": 0.49
+ },
+ "GrapheneDB": {
+  "score": 0.89,
+  "confidence": 0.76
+ },
+ "GreatSQL": {
+  "score": 0.99,
+  "confidence": 0.52
+ },
+ "HAWQ": {
+  "score": 0.69,
+  "confidence": 0.73
+ },
+ "HPE NonStop SQL": {
+  "score": 0.42,
+  "confidence": 0.81
+ },
+ "HarperDB": {
+  "score": 0.76,
+  "confidence": 0.78
+ },
+ "HeavyDB": {
+  "score": 0.64,
+  "confidence": 0.74
+ },
+ "Hyrise": {
+  "score": 1.38,
+  "confidence": 0.64
+ },
+ "AsterixDB": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "BadgerDB": {
+  "score": 1.15,
+  "confidence": 0.75
+ },
+ "Barrel": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "BayesDB": {
+  "score": 0.3,
+  "confidence": 0.84
+ },
+ "Beringei": {
+  "score": 0.84,
+  "confidence": 0.56
+ },
+ "BlinkDB": {
+  "score": 0.88,
+  "confidence": 0.71
+ },
+ "BlobCity": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "Blueflood": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "BusTub": {
+  "score": 1.37,
+  "confidence": 0.6
+ },
+ "ByConity": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "CA IDMS": {
+  "score": 0.91,
+  "confidence": 0.72
+ },
+ "Cachegrand": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "Cayley": {
+  "score": 0.57,
+  "confidence": 0.7
+ },
+ "Citus": {
+  "score": 1.03,
+  "confidence": 0.75
+ },
+ "Cloudflare Workers KV": {
+  "score": 1.37,
+  "confidence": 0.74
+ },
+ "DBISAM": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "Datacom/DB": {
+  "score": 0.91,
+  "confidence": 0.7
+ },
+ "Deep Lake": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "DolphinDB": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "Dydra": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "EDB Postgres": {
+  "score": 1.44,
+  "confidence": 0.63
+ },
+ "EJDB": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "FairCom DB": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "FalkorDB": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "Fauna": {
+  "score": 0.95,
+  "confidence": 0.74
+ },
+ "InstantDB": {
+  "score": 0.84,
+  "confidence": 0.78
+ },
+ "KektorDB": {
+  "score": 0.54,
+  "confidence": 0.72
+ },
+ "KirbyBase": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "Kognitio": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Krati": {
+  "score": 0.41,
+  "confidence": 0.78
+ },
+ "Kronotop": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "Kvrocks": {
+  "score": 1.05,
+  "confidence": 0.76
+ },
+ "LanceDB": {
+  "score": 0.78,
+  "confidence": 0.77
+ },
+ "LocustDB": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "LogicBlox": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "Manhattan": {
+  "score": 1.25,
+  "confidence": 0.4
+ },
+ "MapR-DB": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "Mariposa": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "MillenniumDB": {
+  "score": 0.54,
+  "confidence": 0.75
+ },
+ "MotherDuck": {
+  "score": 0.99,
+  "confidence": 0.52
+ },
+ "NeDB": {
+  "score": 1.06,
+  "confidence": 0.78
+ },
+ "Nile": {
+  "score": 1.24,
+  "confidence": 0.38
+ },
+ "NucliaDB": {
+  "score": 0.38,
+  "confidence": 0.83
+ },
+ "P*TIME": {
+  "score": 0.42,
+  "confidence": 0.78
+ },
+ "PNUTS": {
+  "score": 1.05,
+  "confidence": 0.68
+ },
+ "ParAccel": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "Picodata": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "QLDB": {
+  "score": 1.0,
+  "confidence": 0.8
+ },
+ "Quickbase": {
+  "score": 1.2,
+  "confidence": 0.77
+ },
+ "RadonDB": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "RaimaDB": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "Redict": {
+  "score": 4.46,
+  "confidence": 0.46
+ },
+ "RelationalAI": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "RonDB": {
+  "score": 0.8,
+  "confidence": 0.75
+ },
+ "RushDB": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "Apache Rya": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "SAP Adaptive Server Enterprise": {
+  "score": 1.1,
+  "confidence": 0.75
+ },
+ "SQL/DS": {
+  "score": 0.88,
+  "confidence": 0.67
+ },
+ "SQLite Cloud": {
+  "score": 1.01,
+  "confidence": 0.61
+ },
+ "SQream": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "SSDB": {
+  "score": 0.81,
+  "confidence": 0.74
+ },
+ "ScalarDB": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "Scuba": {
+  "score": 0.77,
+  "confidence": 0.64
+ },
+ "Seafowl": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "SedonaDB": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "Shore": {
+  "score": 1.07,
+  "confidence": 0.45
+ },
+ "Silo": {
+  "score": 1.28,
+  "confidence": 0.38
+ },
+ "sled": {
+  "score": 1.59,
+  "confidence": 0.19
+ },
+ "Sophia": {
+  "score": 0.82,
+  "confidence": 0.6
+ },
+ "Sparkey": {
+  "score": 0.85,
+  "confidence": 0.59
+ },
+ "SpiceDB": {
+  "score": 0.93,
+  "confidence": 0.76
+ },
+ "StoneDB": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "SUPRA Server": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "TDSQL": {
+  "score": 0.9,
+  "confidence": 0.79
+ },
+ "TOTAL": {
+  "score": 0.77,
+  "confidence": 0.62
+ },
+ "Tanzu GemFire": {
+  "score": 0.71,
+  "confidence": 0.75
+ },
+ "Tendis": {
+  "score": 0.74,
+  "confidence": 0.75
+ },
+ "TigerBeetle": {
+  "score": 0.66,
+  "confidence": 0.72
+ },
+ "Tigris": {
+  "score": 0.89,
+  "confidence": 0.54
+ },
+ "TinyDB": {
+  "score": 1.28,
+  "confidence": 0.78
+ },
+ "Tinybird": {
+  "score": 1.29,
+  "confidence": 0.74
+ },
+ "Titan": {
+  "score": 0.9,
+  "confidence": 0.78
+ },
+ "Tokyo Cabinet": {
+  "score": 0.71,
+  "confidence": 0.75
+ },
+ "TuGraph": {
+  "score": 0.68,
+  "confidence": 0.76
+ },
+ "TurboIMAGE": {
+  "score": 0.61,
+  "confidence": 0.68
+ },
+ "UltraLite": {
+  "score": 0.66,
+  "confidence": 0.76
+ },
+ "UnQLite": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "Unify": {
+  "score": 0.67,
+  "confidence": 0.7
+ },
+ "VAST Database": {
+  "score": 0.74,
+  "confidence": 0.66
+ },
+ "Valentina DB": {
+  "score": 0.65,
+  "confidence": 0.76
+ },
+ "Vearch": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "VeloDB": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "WhiteDB": {
+  "score": 0.34,
+  "confidence": 0.86
+ },
+ "ZippyDB": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "libmdbx": {
+  "score": 0.7,
+  "confidence": 0.75
+ },
+ "MadIS": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "pickleDB": {
+  "score": 0.84,
+  "confidence": 0.77
+ },
+ "redb": {
+  "score": 1.16,
+  "confidence": 0.6
+ },
+ "rqlite": {
+  "score": 1.08,
+  "confidence": 0.76
+ },
+ "tsink": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "Apache Impala": {
+  "score": 1.41,
+  "confidence": 0.7
+ },
+ "Azure HorizonDB": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "BlazingSQL": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "QuestDB": {
+  "score": 0.88,
+  "confidence": 0.76
+ },
+ "SenseiDB": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "TinkerGraph": {
+  "score": 1.03,
+  "confidence": 0.74
+ },
+ "bbolt": {
+  "score": 1.27,
+  "confidence": 0.7
+ },
+ "Chronicle Map": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "ClearDB": {
+  "score": 1.26,
+  "confidence": 0.74
+ },
+ "Oracle Coherence": {
+  "score": 1.0,
+  "confidence": 0.74
+ },
+ "FASTER": {
+  "score": 1.28,
+  "confidence": 0.36
+ },
+ "ForestDB": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "Pika": {
+  "score": 1.34,
+  "confidence": 0.33
+ },
+ "RedisGraph": {
+  "score": 0.99,
+  "confidence": 0.78
+ },
+ "Xodus": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "EvaDB": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "HEAVY.AI": {
+  "score": 0.7,
+  "confidence": 0.76
+ },
+ "BigObject": {
+  "score": 0.66,
+  "confidence": 0.66
+ },
+ "FairCom EDGE": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "OpenEdge": {
+  "score": 0.96,
+  "confidence": 0.74
+ },
+ "PouchDB": {
+  "score": 1.27,
+  "confidence": 0.76
+ },
+ "Groonga": {
+  "score": 0.79,
+  "confidence": 0.71
+ },
+ "AskSam": {
+  "score": 0.59,
+  "confidence": 0.73
+ },
+ "CDS/ISIS": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "VA FileMan": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "IBM STAIRS": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "KnowledgeMan": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "MSDE": {
+  "score": 1.02,
+  "confidence": 0.74
+ },
+ "MemcacheDB": {
+  "score": 1.53,
+  "confidence": 0.64
+ },
+ "Metakit": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "NOMAD": {
+  "score": 0.86,
+  "confidence": 0.59
+ },
+ "Q&A": {
+  "score": 1.55,
+  "confidence": 0.21
+ },
+ "U1DB": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "Harper": {
+  "score": 0.96,
+  "confidence": 0.51
+ },
+ "Pick": {
+  "score": 1.06,
+  "confidence": 0.46
+ },
+ "Earthstar": {
+  "score": 0.48,
+  "confidence": 0.74
+ },
+ "Endeca": {
+  "score": 0.67,
+  "confidence": 0.74
+ },
+ "Kinto": {
+  "score": 0.66,
+  "confidence": 0.73
+ },
+ "Netlify Database": {
+  "score": 1.08,
+  "confidence": 0.76
+ },
+ "ScaleDB": {
+  "score": 0.79,
+  "confidence": 0.76
+ },
+ "ShardingSphere": {
+  "score": 1.04,
+  "confidence": 0.74
+ },
+ "Zvec": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "IBM Planning Analytics": {
+  "score": 0.74,
+  "confidence": 0.75
+ },
+ "Kexi": {
+  "score": 0.75,
+  "confidence": 0.76
+ },
+ "DB Master": {
+  "score": 0.93,
+  "confidence": 0.55
+ },
+ "DMS-1100": {
+  "score": 0.54,
+  "confidence": 0.72
+ },
+ "HighGo": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "RapidFile": {
+  "score": 0.6,
+  "confidence": 0.69
+ },
+ "ShenTong": {
+  "score": 0.51,
+  "confidence": 0.72
+ },
+ "VAX DBMS": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "Marqo": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "EDB Postgres Distributed (PGD)": {
+  "score": 0.77,
+  "confidence": 0.76
+ },
+ "WatermelonDB": {
+  "score": 1.09,
+  "confidence": 0.75
+ },
+ "Alpha Four": {
+  "score": 1.48,
+  "confidence": 0.57
+ },
+ "Masterfile": {
+  "score": 1.38,
+  "confidence": 0.54
+ },
+ "PC-File": {
+  "score": 1.24,
+  "confidence": 0.68
+ },
+ "PGlite": {
+  "score": 0.83,
+  "confidence": 0.75
+ },
+ "DM/BASIS Plus": {
+  "score": 0.74,
+  "confidence": 0.66
+ },
+ "4store": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Actian FastObjects": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "ActorDB": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "AgensGraph": {
+  "score": 0.88,
+  "confidence": 0.76
+ },
+ "Akiban": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Akumuli": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "Akutan": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "Alenka": {
+  "score": 0.43,
+  "confidence": 0.81
+ },
+ "Alibaba Cloud MaxCompute": {
+  "score": 0.94,
+  "confidence": 0.76
+ },
+ "Alibaba Cloud TSDB": {
+  "score": 0.76,
+  "confidence": 0.76
+ },
+ "Alibaba Cloud Table Store": {
+  "score": 0.74,
+  "confidence": 0.76
+ },
+ "Allbase/SQL": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "AllegroGraph": {
+  "score": 0.57,
+  "confidence": 0.75
+ },
+ "AntDB": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "AntidoteDB": {
+  "score": 0.85,
+  "confidence": 0.74
+ },
+ "AnzoGraph": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "Apache HAWQ": {
+  "score": 0.7,
+  "confidence": 0.72
+ },
+ "Apache HugeGraph": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "Arakoon": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "ArcticDB": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "Ardb": {
+  "score": 1.3,
+  "confidence": 0.34
+ },
+ "AresDB": {
+  "score": 0.66,
+  "confidence": 0.66
+ },
+ "Asami": {
+  "score": 0.75,
+  "confidence": 0.6
+ },
+ "Aster Data": {
+  "score": 0.72,
+  "confidence": 0.74
+ },
+ "AwaDB": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "Axion": {
+  "score": 0.96,
+  "confidence": 0.52
+ },
+ "BASIS": {
+  "score": 1.28,
+  "confidence": 0.57
+ },
+ "BBoxDB": {
+  "score": 0.23,
+  "confidence": 0.88
+ },
+ "BTrDB": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "BabuDB": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "BaikalDB": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "BangDB": {
+  "score": 0.29,
+  "confidence": 0.87
+ },
+ "BemiDB": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "BonsaiDb": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "BrightstarDB": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "Brytlyt": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "BuntDB": {
+  "score": 0.61,
+  "confidence": 0.74
+ },
+ "Business System 12": {
+  "score": 0.8,
+  "confidence": 0.6
+ },
+ "Calvin": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "CastleDB": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "CnosDB": {
+  "score": 0.94,
+  "confidence": 0.74
+ },
+ "CovenantSQL": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "EdgelessDB": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "ElevateDB": {
+  "score": 0.68,
+  "confidence": 0.72
+ },
+ "Empress": {
+  "score": 0.82,
+  "confidence": 0.6
+ },
+ "EsgynDB": {
+  "score": 0.63,
+  "confidence": 0.71
+ },
+ "FlockDB": {
+  "score": 0.86,
+  "confidence": 0.76
+ },
+ "GT.M": {
+  "score": 0.73,
+  "confidence": 0.72
+ },
+ "Galaxybase": {
+  "score": 0.46,
+  "confidence": 0.79
+ },
+ "Graph Engine": {
+  "score": 0.67,
+  "confidence": 0.72
+ },
+ "GreptimeDB": {
+  "score": 0.75,
+  "confidence": 0.77
+ },
+ "GridDB": {
+  "score": 0.66,
+  "confidence": 0.75
+ },
+ "HPE Ezmeral Data Fabric": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "Hibari": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "IBM Db2 Event Store": {
+  "score": 0.6,
+  "confidence": 0.69
+ },
+ "JaguarDB": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "JethroData": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "KurrentDB": {
+  "score": 0.64,
+  "confidence": 0.73
+ },
+ "Kuzu": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "Kyoto Tycoon": {
+  "score": 1.07,
+  "confidence": 0.46
+ },
+ "LeanXcale": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "LedisDB": {
+  "score": 0.8,
+  "confidence": 0.77
+ },
+ "LokiJS": {
+  "score": 1.05,
+  "confidence": 0.78
+ },
+ "Lovefield": {
+  "score": 1.24,
+  "confidence": 0.36
+ },
+ "M3DB": {
+  "score": 1.08,
+  "confidence": 0.72
+ },
+ "MapDB": {
+  "score": 0.81,
+  "confidence": 0.76
+ },
+ "MatrixOne": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "Model 204": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "Mulgara": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "NSDb": {
+  "score": 0.65,
+  "confidence": 0.7
+ },
+ "NosDB": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "ObjectBox": {
+  "score": 0.89,
+  "confidence": 0.78
+ },
+ "OpenMLDB": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "OpenTenBase": {
+  "score": 1.36,
+  "confidence": 0.68
+ },
+ "OrigoDB": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "OushuDB": {
+  "score": 1.15,
+  "confidence": 0.39
+ },
+ "PieCloudDB": {
+  "score": 0.27,
+  "confidence": 0.86
+ },
+ "Project Voldemort": {
+  "score": 0.88,
+  "confidence": 0.56
+ },
+ "Raima Database Manager": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "RaptorDB": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "ReductStore": {
+  "score": 0.48,
+  "confidence": 0.74
+ },
+ "SAP Advantage Database Server": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "STSdb": {
+  "score": 0.3,
+  "confidence": 0.88
+ },
+ "SWC-DB": {
+  "score": 0.21,
+  "confidence": 0.92
+ },
+ "SADAS Engine": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "Siaqodb": {
+  "score": 0.52,
+  "confidence": 0.72
+ },
+ "Skytable": {
+  "score": 0.34,
+  "confidence": 0.85
+ },
+ "Sparksee": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Strabon": {
+  "score": 0.62,
+  "confidence": 0.69
+ },
+ "SwayDB": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "TDSQL for MySQL": {
+  "score": 0.58,
+  "confidence": 0.71
+ },
+ "TIBCO ComputeDB": {
+  "score": 0.38,
+  "confidence": 0.81
+ },
+ "Datahike": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "Datalevin": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "Dataupia": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "DefraDB": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "DeveelDB": {
+  "score": 0.42,
+  "confidence": 0.82
+ },
+ "DiceDB": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "djonDB": {
+  "score": 1.7,
+  "confidence": 0.34
+ },
+ "EmbedDB": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "Endatabas": {
+  "score": 0.93,
+  "confidence": 0.51
+ },
+ "Engula": {
+  "score": 0.57,
+  "confidence": 0.71
+ },
+ "Epsilla": {
+  "score": 0.42,
+  "confidence": 0.82
+ },
+ "EventQL": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "EventSourcingDB": {
+  "score": 0.39,
+  "confidence": 0.79
+ },
+ "EyeDB": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "FiloDB": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "Fireproof": {
+  "score": 1.07,
+  "confidence": 0.45
+ },
+ "FirstSQL/J": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "FlashFiler": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "FleetDB": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "FramerD": {
+  "score": 0.72,
+  "confidence": 0.66
+ },
+ "FrostDB": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "Gadfly": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "Gamma": {
+  "score": 1.15,
+  "confidence": 0.42
+ },
+ "GenomicsDB": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "GenosDB": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "Ultipa": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "YottaDB": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "gStore": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "iBoxDB": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "openGemini": {
+  "score": 0.72,
+  "confidence": 0.72
+ },
+ "ChaiSQL": {
+  "score": 1.73,
+  "confidence": 0.14
+ },
+ "Chronix": {
+  "score": 0.53,
+  "confidence": 0.73
+ },
+ "Cloudberry": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "CoGaDB": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ "CogDB": {
+  "score": 0.46,
+  "confidence": 0.77
+ },
+ "ComposeDB": {
+  "score": 0.69,
+  "confidence": 0.72
+ },
+ "ConceptBase": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "Concourse": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "CozoDB": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "Crescando": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "CrowdDB": {
+  "score": 0.42,
+  "confidence": 0.82
+ },
+ "CurioDB": {
+  "score": 0.27,
+  "confidence": 0.86
+ },
+ "CursusDB": {
+  "score": 0.23,
+  "confidence": 0.88
+ },
+ "DBMS-20": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "DBMaker": {
+  "score": 0.8,
+  "confidence": 0.72
+ },
+ "DBreeze": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "DBx1000": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "Daffodil DB": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "DalmatinerDB": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "DataBlitz": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "GeoSpock DB": {
+  "score": 0.46,
+  "confidence": 0.77
+ },
+ "GigaBASE": {
+  "score": 1.22,
+  "confidence": 0.4
+ },
+ "GlareDB": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "GlobalsDB": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "Gnocchi": {
+  "score": 0.84,
+  "confidence": 0.59
+ },
+ "GoldenDB": {
+  "score": 0.69,
+  "confidence": 0.72
+ },
+ "Goldilocks": {
+  "score": 1.01,
+  "confidence": 0.51
+ },
+ "GoshawkDB": {
+  "score": 0.17,
+  "confidence": 0.94
+ },
+ "H-Store": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ "HStreamDB": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "Hadapt": {
+  "score": 0.76,
+  "confidence": 0.72
+ },
+ "HelixDB": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "HerdDB": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "HiRDB": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "HoraeDB": {
+  "score": 0.3,
+  "confidence": 0.84
+ },
+ "HugeGraph": {
+  "score": 0.65,
+  "confidence": 0.74
+ },
+ "HyPer": {
+  "score": 1.11,
+  "confidence": 0.68
+ },
+ "HyperDex": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "Illustra": {
+  "score": 0.81,
+  "confidence": 0.68
+ },
+ "IndraDB": {
+  "score": 0.4,
+  "confidence": 0.83
+ },
+ "InfiniSQL": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "Infino": {
+  "score": 1.47,
+  "confidence": 0.27
+ },
+ "InfoGrid": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "IonDB": {
+  "score": 0.61,
+  "confidence": 0.71
+ },
+ "Irmin": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "ResilientDB": {
+  "score": 0.62,
+  "confidence": 0.72
+ },
+ "RisingLight": {
+  "score": 0.91,
+  "confidence": 0.56
+ },
+ "RubatoDB": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "SDD-1": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Sanakirja": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "ScalienDB": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "Siodb": {
+  "score": 0.34,
+  "confidence": 0.85
+ },
+ "SirixDB": {
+  "score": 0.29,
+  "confidence": 0.87
+ },
+ "SlateDB": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "SleekDB": {
+  "score": 0.65,
+  "confidence": 0.75
+ },
+ "SlicingDice": {
+  "score": 1.0,
+  "confidence": 0.52
+ },
+ "Sneller": {
+  "score": 0.99,
+  "confidence": 0.5
+ },
+ "SplinterDB": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "Sqrrl": {
+  "score": 2.08,
+  "confidence": 0.38
+ },
+ "TaffyDB": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "Tamino": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "TensorBase": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "Terrastore": {
+  "score": 0.46,
+  "confidence": 0.79
+ },
+ "ThinkSQL": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "TidesDB": {
+  "score": 0.26,
+  "confidence": 0.9
+ },
+ "TingoDB": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "TinyBase": {
+  "score": 0.72,
+  "confidence": 0.77
+ },
+ "TokuMX": {
+  "score": 0.73,
+  "confidence": 0.76
+ },
+ "TomP2P": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "Tonbo": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "Ovrimos": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "Oxigraph": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "Oxla": {
+  "score": 1.13,
+  "confidence": 0.46
+ },
+ "PRISMA/DB": {
+  "score": 1.19,
+  "confidence": 0.4
+ },
+ "PalDB": {
+  "score": 0.62,
+  "confidence": 0.69
+ },
+ "ParStream": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "ParadeDB": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "Peterlee Relational Test Vehicle": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "Pilosa": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "PoloDB": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "Polypheny": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "PranaDB": {
+  "score": 0.22,
+  "confidence": 0.87
+ },
+ "ProvenDB": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "PumpkinDB": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "PupDB": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "PysonDB": {
+  "score": 0.8,
+  "confidence": 0.6
+ },
+ "Qizx": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "Qserv": {
+  "score": 0.34,
+  "confidence": 0.85
+ },
+ "Quickstep": {
+  "score": 0.91,
+  "confidence": 0.54
+ },
+ "RainStor": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "RamSQL": {
+  "score": 2.05,
+  "confidence": 0.31
+ },
+ "ReadySet": {
+  "score": 0.97,
+  "confidence": 0.51
+ },
+ "Red Brick": {
+  "score": 1.13,
+  "confidence": 0.6
+ },
+ "RelationalCloud": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "Relatude.DB": {
+  "score": 0.95,
+  "confidence": 0.52
+ },
+ "JuliaDB": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "KVdb": {
+  "score": 1.7,
+  "confidence": 0.4
+ },
+ "LadybugDB": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "Lealone": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "LeanStore": {
+  "score": 0.38,
+  "confidence": 0.83
+ },
+ "LightCloud": {
+  "score": 0.35,
+  "confidence": 0.83
+ },
+ "LinDB": {
+  "score": 0.96,
+  "confidence": 0.66
+ },
+ "LineairDB": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "LingoDB": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ "Lungo": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "MDBM": {
+  "score": 0.78,
+  "confidence": 0.6
+ },
+ "MLDB": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "Machbase": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "Matisse": {
+  "score": 0.99,
+  "confidence": 0.54
+ },
+ "McKoi SQL Database": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "Mentat": {
+  "score": 0.84,
+  "confidence": 0.6
+ },
+ "MyScaleDB": {
+  "score": 0.8,
+  "confidence": 0.73
+ },
+ "NEO": {
+  "score": 1.11,
+  "confidence": 0.43
+ },
+ "Napa": {
+  "score": 0.79,
+  "confidence": 0.6
+ },
+ "NeoDatis ODB": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "Neoview": {
+  "score": 0.88,
+  "confidence": 0.57
+ },
+ "Nitrite": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "NoisePage": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "Noms": {
+  "score": 1.04,
+  "confidence": 0.48
+ },
+ "NutsDB": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "TopK": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "ToroDB": {
+  "score": 0.56,
+  "confidence": 0.71
+ },
+ "TrailDB": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "Transwarp ArgoDB": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "Transwarp Hippo": {
+  "score": 0.34,
+  "confidence": 0.83
+ },
+ "Transwarp KunDB": {
+  "score": 0.65,
+  "confidence": 0.7
+ },
+ "Transwarp StellarDB": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "TreodeDB": {
+  "score": 0.19,
+  "confidence": 0.91
+ },
+ "UDS/SQL": {
+  "score": 1.79,
+  "confidence": 0.05
+ },
+ "UniSQL": {
+  "score": 0.74,
+  "confidence": 0.61
+ },
+ "UnisonDB": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "upscaledb": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "VanillaDB": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "Vedis": {
+  "score": 0.88,
+  "confidence": 0.54
+ },
+ "VelocityDB": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "VeloxDB": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "XPRS": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "YouTrackDB": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "cubeSQL": {
+  "score": 0.46,
+  "confidence": 0.79
+ },
+ "discodb": {
+  "score": 0.84,
+  "confidence": 0.59
+ },
+ "ekoDB": {
+  "score": 0.4,
+  "confidence": 0.84
+ },
+ "evitaDB": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "MCDB": {
+  "score": 0.55,
+  "confidence": 0.71
+ },
+ "nessDB": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "QikkDB": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "QLever": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "sones GraphDB": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "tiedot": {
+  "score": 1.68,
+  "confidence": 0.15
+ },
+ "TinySQL": {
+  "score": 0.82,
+  "confidence": 0.68
+ },
+ "toyDB": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "vFabric SQLFire": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "1010data": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "DeviceSQL": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "IceFireDB": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "JustOneDB": {
+  "score": 0.74,
+  "confidence": 0.63
+ },
+ "LightDB": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "LotusDB": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "MammothDB": {
+  "score": 0.34,
+  "confidence": 0.83
+ },
+ "MarcelloDB": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "OlegDB": {
+  "score": 0.25,
+  "confidence": 0.89
+ },
+ "OneDB": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ "OpenViking": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "Pixeltable": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "PosDB": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "PrimeBase": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "ProtonBase": {
+  "score": 0.6,
+  "confidence": 0.71
+ },
+ "Quadcap Embeddable Database": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "RudraDB": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "SDB": {
+  "score": 1.05,
+  "confidence": 0.45
+ },
+ "SKDB": {
+  "score": 0.63,
+  "confidence": 0.69
+ },
+ "searchxml": {
+  "score": 0.35,
+  "confidence": 0.81
+ },
+ "BerylDB": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "Kyligence": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "DriftDB": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ "Grafeo": {
+  "score": 0.78,
+  "confidence": 0.6
+ },
+ "GraphLite": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "chromem-go": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "eyros": {
+  "score": 0.85,
+  "confidence": 0.59
+ },
+ "jasonisnthappy": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "BRS/Search": {
+  "score": 0.62,
+  "confidence": 0.71
+ },
+ "BigCouch": {
+  "score": 0.88,
+  "confidence": 0.59
+ },
+ "Common Source Data Base": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "Cornerstone": {
+  "score": 1.11,
+  "confidence": 0.43
+ },
+ "Datacomputer": {
+  "score": 0.5,
+  "confidence": 0.74
+ },
+ "DbDOS": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "FAME": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "HP Neoview": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "PolyQ": {
+  "score": 0.09,
+  "confidence": 0.97
+ },
+ "RETAIN": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "Simple Sloppy Semantic Database": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "SPIRES": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "TreapDB": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "XDB Enterprise Server": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Zoomracks": {
+  "score": 0.44,
+  "confidence": 0.77
+ },
+ "BTDB": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "SableDb": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "UnumDB": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "VectorSQL": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "VertexDB": {
+  "score": 0.79,
+  "confidence": 0.63
+ },
+ "VillageSQL": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "Vitesse DB": {
+  "score": 0.98,
+  "confidence": 0.66
+ },
+ "voidDB": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "vyhodb": {
+  "score": 1.2,
+  "confidence": 0.36
+ },
+ "Machbase Neo": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "CruzDB": {
+  "score": 0.23,
+  "confidence": 0.88
+ },
+ "DataScript": {
+  "score": 1.07,
+  "confidence": 0.73
+ },
+ "FlashDB": {
+  "score": 0.66,
+  "confidence": 0.67
+ },
+ "HaloDB": {
+  "score": 0.34,
+  "confidence": 0.85
+ },
+ "HanoiDB": {
+  "score": 0.43,
+  "confidence": 0.81
+ },
+ "ImmortalDB": {
+  "score": 0.34,
+  "confidence": 0.85
+ },
+ "Pogreb": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "HydraDB": {
+  "score": 0.37,
+  "confidence": 0.81
+ },
+ "Jazz": {
+  "score": 1.77,
+  "confidence": 0.43
+ },
+ "MemCP": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "MenteDB": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "MetalBase": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "MobyDB": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "VelarixDB": {
+  "score": 0.1,
+  "confidence": 0.97
+ },
+ "VennDB": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "YARD-SQL": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "CaskDB": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "Elassandra": {
+  "score": 1.74,
+  "confidence": 0.38
+ },
+ "ComputeDB": {
+  "score": 0.53,
+  "confidence": 0.72
+ },
+ "Endee": {
+  "score": 1.03,
+  "confidence": 0.5
+ },
+ "Eva": {
+  "score": 1.26,
+  "confidence": 0.36
+ },
+ "FBase": {
+  "score": 2.19,
+  "confidence": 0.26
+ },
+ "HailDB": {
+  "score": 0.38,
+  "confidence": 0.8
+ },
+ "Infinity": {
+  "score": 1.52,
+  "confidence": 0.53
+ },
+ "MMKV": {
+  "score": 0.99,
+  "confidence": 0.73
+ },
+ "Memstate": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "Multigres": {
+  "score": 1.54,
+  "confidence": 0.25
+ },
+ "NoKV": {
+  "score": 1.09,
+  "confidence": 0.47
+ },
+ "NuDB": {
+  "score": 0.72,
+  "confidence": 0.67
+ },
+ "OrioleDB": {
+  "score": 1.11,
+  "confidence": 0.45
+ },
+ "Oxia": {
+  "score": 0.42,
+  "confidence": 0.82
+ },
+ "RediSQL": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "ScaleBase": {
+  "score": 1.04,
+  "confidence": 0.5
+ },
+ "SchoonerSQL": {
+  "score": 0.44,
+  "confidence": 0.76
+ },
+ "SparrowDB": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "SpiralDB": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "Tesora": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "Thrudb": {
+  "score": 0.89,
+  "confidence": 0.54
+ },
+ "Venice": {
+  "score": 1.57,
+  "confidence": 0.23
+ },
+ "ZeptoDB": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "HaystackDB": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "HexaDB": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "HollowDB": {
+  "score": 0.41,
+  "confidence": 0.79
+ },
+ "HorizonDB": {
+  "score": 0.31,
+  "confidence": 0.88
+ },
+ "HydrAIDE": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "Omnigraph": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "Valthree": {
+  "score": 0.87,
+  "confidence": 0.53
+ },
+ "Heurist": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "VMDS": {
+  "score": 0.54,
+  "confidence": 0.75
+ },
+ "Aito": {
+  "score": 0.82,
+  "confidence": 0.62
+ },
+ "Fjall": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "IDS/II": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "ScarletDME": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "System 1022": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "VP-Info": {
+  "score": 0.72,
+  "confidence": 0.65
+ },
+ "D3": {
+  "score": 1.67,
+  "confidence": 0.34
+ },
+ "Symfoware": {
+  "score": 0.76,
+  "confidence": 0.62
+ },
+ "YashanDB": {
+  "score": 0.82,
+  "confidence": 0.71
  }
 }

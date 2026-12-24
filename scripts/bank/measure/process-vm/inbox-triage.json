@@ -1,4 +1,23 @@
 {
+ ".NET Micro Framework": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": ".NET Micro Framework runs CLR IL bytecode on embedded devices; real named runtime"
+  }
+ ],
+ "AGI": [
+  {
+   "of": "Adventure Game Interpreter",
+   "outcome": "left: alias of 'Adventure Game Interpreter', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "AGI is the abbreviation of Sierra's Adventure Game Interpreter"
+  }
+ ],
  "Adobe Flash Player": [
   {
    "outcome": "accepted",
@@ -6,6 +25,135 @@
    "verdict": "accept",
    "when": "2026-12-18 02:48 UTC",
    "why": "Flash Player ran ActionScript bytecode in AVM; scope names Flash's AVM2/Tamarin, so it fits."
+  }
+ ],
+ "Adventure Game Interpreter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Sierra's AGI runs bytecode logic scripts; named historical game VM"
+  }
+ ],
+ "AngelScript": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "AngelScript compiles to bytecode executed by its VM; embedded scripting engine"
+  }
+ ],
+ "Another World VM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Another World's bytecode VM, reimplemented in engines; named game VM"
+  }
+ ],
+ "AtomVM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "AtomVM is a BEAM-compatible VM for microcontrollers"
+  }
+ ],
+ "Berry": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Berry is an embedded scripting language with a bytecode VM"
+  }
+ ],
+ "Bitcoin Script interpreter": [
+  {
+   "first_why": "Bitcoin Script is a stack-based script interpreter; bytecode status debatable",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Stack-based interpreter executing Bitcoin's byte-coded opcode scripts"
+  }
+ ],
+ "Boa": [
+  {
+   "first_why": "Boa is a Rust JS engine with bytecode VM; ambiguous bare name",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Boa, a Rust JavaScript engine with a bytecode VM"
+  }
+ ],
+ "Bosque": [
+  {
+   "first_why": "Bosque is a language; its VM status is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Unclear whether this list entry is Microsoft's Bosque language or an engine"
+  }
+ ],
+ "CMM of Wasm": [
+  {
+   "first_why": "Obscure Wasm runtime entry; unclear what it is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Unknown Wasm runtime entry; cannot verify what it is"
+  }
+ ],
+ "Carakan": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Carakan was Opera's JavaScript engine, which compiled to register-based bytecode."
+  }
+ ],
+ "Categorical Abstract Machine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "CAM is an abstract machine underlying Caml; a specified bytecode machine"
+  }
+ ],
+ "Chicory": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Chicory is a pure-Java WebAssembly runtime"
+  }
+ ],
+ "Cintcode": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Cintcode is the bytecode run by the BCPL Cintcode interpreter"
   }
  ],
  "Common Intermediate Language": [
@@ -29,6 +177,24 @@
    "why": "CLI is a specification of runtime environments, not a VM itself; CLR is the VM."
   }
  ],
+ "CosmWasm": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "CosmWasm is a smart-contract framework, not a VM itself."
+  }
+ ],
+ "DTrace DIF virtual machine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "DTrace's DIF is executed by an in-kernel VM, like eBPF"
+  }
+ ],
  "DoJa": [
   {
    "first_why": "Java platform for i-mode phones with a JVM; it is a profile, not clearly a VM.",
@@ -41,6 +207,122 @@
    "why": "Java profile/API platform for i-mode phones, not a named VM."
   }
  ],
+ "EFI Byte Code": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "EBC is UEFI's bytecode executed by an interpreter VM"
+  }
+ ],
+ "EFI Byte Code virtual machine": [
+  {
+   "of": "EFI Byte Code",
+   "outcome": "left: alias of 'EFI Byte Code', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Same thing as EFI Byte Code; variant naming"
+  }
+ ],
+ "EOSVM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "EOS VM is a Wasm runtime for EOSIO contracts."
+  }
+ ],
+ "Echo": [
+  {
+   "first_why": "Echo is an obscure ECMAScript engine; bytecode unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Obscure ECMAScript engine; cannot verify a bytecode stage"
+  }
+ ],
+ "EraVM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "EraVM is zkSync's smart-contract VM"
+  }
+ ],
+ "Escargot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Escargot is Samsung's lightweight JavaScript engine with a bytecode interpreter"
+  }
+ ],
+ "Extism": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Extism is a plugin framework built on Wasm runtimes."
+  }
+ ],
+ "FDVM": [
+  {
+   "first_why": "FDVM is an obscure Wasm runtime; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Wasm VM listed among Wasm runtimes"
+  }
+ ],
+ "FuelVM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "FuelVM is the Fuel blockchain's smart-contract bytecode VM"
+  }
+ ],
+ "G-machine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "G-machine is a named abstract machine for lazy graph reduction with instruction set"
+  }
+ ],
+ "GDScript VM": [
+  {
+   "of": "GDScript",
+   "outcome": "left: alias of 'GDScript', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Godot's GDScript VM is the VM of GDScript; no separate name"
+  }
+ ],
+ "GameMonkey Script": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "GameMonkey Script compiles to bytecode run by its VM"
+  }
+ ],
  "Genetix": [
   {
    "first_why": "In Wikipedia's Virtual machines category; unclear whether it executes bytecode.",
@@ -51,6 +333,71 @@
    "verdict": "accept",
    "when": "2026-12-18 02:48 UTC",
    "why": "Hodson's minimal VM running programs in its own compact instruction set."
+  },
+  {
+   "first_why": "In Wikipedia's Virtual machines category; unclear whether it executes bytecode.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "accept",
+   "when": "2026-12-22 19:17 UTC",
+   "why": "Hodson's minimal VM running programs in its own compact instruction set."
+  },
+  {
+   "first_why": "In Wikipedia's Virtual machines category; unclear whether it executes bytecode.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Hodson's minimal VM running programs in its own compact instruction set."
+  }
+ ],
+ "GraalWasm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "GraalWasm is a named WebAssembly runtime in GraalVM"
+  }
+ ],
+ "Gravity": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Gravity is an embeddable language with a bytecode VM"
+  }
+ ],
+ "Harbour": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Harbour compiles to pcode executed by Harbour VM"
+  }
+ ],
+ "HashLink": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "HashLink is the Haxe bytecode virtual machine"
+  }
+ ],
+ "Intcode": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Intcode is a bytecode of BCPL's INTCODE machine"
   }
  ],
  "IronPython": [
@@ -77,6 +424,24 @@
    "why": "Ruby implementation on the CLR/DLR; it has no bytecode VM of its own."
   }
  ],
+ "JSSS": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "JSSS is JavaScript Style Sheets, a language."
+  }
+ ],
+ "Janet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Janet is a language with a bytecode VM"
+  }
+ ],
  "Java Optimized Processor": [
   {
    "outcome": "rejected",
@@ -84,6 +449,90 @@
    "verdict": "reject",
    "when": "2026-12-18 02:48 UTC",
    "why": "A hardware Java processor, not a software VM; hardware is out of scope."
+  }
+ ],
+ "Kiesel": [
+  {
+   "first_why": "Kiesel is a JS engine in Zig? Unclear; no confirmation",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Kiesel, a JavaScript engine in Zig that executes bytecode"
+  }
+ ],
+ "Kinoma": [
+  {
+   "first_why": "Kinoma is a platform; its XS engine runs bytecode, so name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Company and platform; its VM is named XS"
+  }
+ ],
+ "Luau": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Luau is Roblox's Lua-derived language with bytecode VM"
+  }
+ ],
+ "Mozart": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Mozart runs Oz on a bytecode VM"
+  }
+ ],
+ "NEAR Protocol": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "NEAR Protocol is a blockchain platform, not a VM."
+  }
+ ],
+ "NeoVM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "NeoVM is the Neo blockchain smart-contract VM"
+  }
+ ],
+ "Node.js": [
+  {
+   "first_why": "Node.js is a runtime that embeds V8, not itself a VM.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Runtime that embeds V8, not a VM itself"
+  }
+ ],
+ "Nova": [
+  {
+   "first_why": "Nova JS engine in Rust exists with bytecode; bare name ambiguous",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Nova, a Rust JavaScript engine with a bytecode interpreter"
   }
  ],
  "O-code": [
@@ -95,6 +544,84 @@
    "why": "O-code is an intermediate code, not a named VM; the BCPL VM is the Intcode/Cintcode interpreter."
   }
  ],
+ "Oasis ETH ParaTime": [
+  {
+   "first_why": "Oasis ETH ParaTime is EVM-compatible runtime, not a distinct VM.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Blockchain ParaTime using the EVM, not a distinct VM"
+  }
+ ],
+ "Open Firmware FCode": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "FCode is Open Firmware's bytecode interpreted by Forth-based VM"
+  }
+ ],
+ "Papyrus VM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Papyrus scripts run on Bethesda's bytecode VM"
+  }
+ ],
+ "QtScript": [
+  {
+   "first_why": "QtScript engine used JavaScriptCore bytecode in later versions; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Named JavaScript engine that executes bytecode (later via JavaScriptCore)"
+  }
+ ],
+ "Quake III VM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Quake III's QVM executes bytecode; named VM"
+  }
+ ],
+ "QuakeC VM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "QuakeC progs.dat bytecode runs on the QuakeC VM"
+  }
+ ],
+ "QuickJS-NG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "QuickJS-NG is a fork of QuickJS with its own project name"
+  }
+ ],
+ "RarVM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "RarVM is the bytecode VM in RAR for filters"
+  }
+ ],
  "RiscLua": [
   {
    "outcome": "rejected",
@@ -102,6 +629,15 @@
    "verdict": "reject",
    "when": "2026-12-18 02:48 UTC",
    "why": "A Lua port to RISC OS; it is the Lua VM and not a separate VM."
+  }
+ ],
+ "SCI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Sierra's SCI runs PMachine bytecode; named game interpreter"
   }
  ],
  "SQLite": [
@@ -114,6 +650,47 @@
    "verdict": "accept",
    "when": "2026-12-18 02:48 UTC",
    "why": "SQLite runs compiled SQL as bytecode in its VDBE virtual machine, per its docs."
+  },
+  {
+   "first_why": "Database with an internal bytecode VM, but not usually called a VM.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "accept",
+   "when": "2026-12-22 19:17 UTC",
+   "why": "SQLite runs compiled SQL as bytecode in its VDBE virtual machine, per its docs."
+  },
+  {
+   "first_why": "Database with an internal bytecode VM, but not usually called a VM.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "SQLite runs compiled SQL as bytecode in its VDBE virtual machine, per its docs."
+  }
+ ],
+ "SQLite VDBE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "SQLite's VDBE executes bytecode programs; its docs call it the virtual machine."
+  }
+ ],
+ "SUPER-CHIP": [
+  {
+   "first_why": "CHIP-8 extension; variant or separate VM, ruling unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Separately named CHIP-8 extension interpreter by Erik Bryntse"
   }
  ],
  "SWI-Prolog": [
@@ -125,6 +702,46 @@
    "why": "SWI-Prolog executes compiled code on its own WAM-derived virtual machine."
   }
  ],
+ "Shareup": [
+  {
+   "first_why": "Shareup is obscure; unclear what it is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Unknown entry; may be a platform rather than a VM"
+  }
+ ],
+ "Sierra Creative Interpreter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "SCI runs PMachine bytecode for Sierra adventure games; like SCUMM."
+  }
+ ],
+ "Smalltalk VM": [
+  {
+   "of": "Smalltalk-80",
+   "outcome": "aliased to Smalltalk-80",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-22 19:17 UTC",
+   "why": "Generic 'Smalltalk VM' names the Smalltalk-80 virtual machine; scope lists Smalltalk-80 as in-scope."
+  }
+ ],
+ "Spacemesh Virtual Machine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Spacemesh VM is a named VM executing Wasm-based programs."
+  }
+ ],
  "StoffelVM [ 3 ]": [
   {
    "first_why": "Name with footnote marker; StoffelVM is an MPC VM, obscure, and the line is malformed.",
@@ -134,6 +751,26 @@
    "run": "precision check 2/5; flagged (stayed in the Inbox): SQLite (SQLite is a database engine. It does have an internal bytecode VM (VDBE), but the answer names the database rather than the VM, so it is out of scope as listed.); Genetix (Genetix is a Wikipedia article in Category:Virtual machines, but the evidence shows only a generic 'Virtual machine' line and no sign it runs bytecode. It is not shown to be a bytecode VM.); StoffelVM [ 3 ] (The name carries a footnote marker '[ 3 ]', a spelling variant of 'StoffelVM'. The listed form is not a clean answer name. I cannot confirm the project's details beyond the source line.)",
    "verdict": "accept",
    "when": "2026-12-18 02:48 UTC",
+   "why": "StoffelVM, an MPC bytecode VM; the footnote marker is not part of the name."
+  },
+  {
+   "first_why": "Name with footnote marker; StoffelVM is an MPC VM, obscure, and the line is malformed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "accept",
+   "when": "2026-12-22 19:17 UTC",
+   "why": "StoffelVM, an MPC bytecode VM; the footnote marker is not part of the name."
+  },
+  {
+   "first_why": "Name with footnote marker; StoffelVM is an MPC VM, obscure, and the line is malformed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
    "why": "StoffelVM, an MPC bytecode VM; the footnote marker is not part of the name."
   }
  ],
@@ -148,6 +785,329 @@
    "verdict": "alias",
    "when": "2026-12-18 02:48 UTC",
    "why": "Same StoffelVM with a different footnote marker."
+  },
+  {
+   "first_why": "Same as 5, with a footnote marker; the name is StoffelVM.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "StoffelVM",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-22 19:17 UTC",
+   "why": "Same StoffelVM with a different footnote marker."
+  },
+  {
+   "first_why": "Same as 5, with a footnote marker; the name is StoffelVM.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "StoffelVM",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Same StoffelVM with a different footnote marker."
+  }
+ ],
+ "SuperEdge": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "SuperEdge is an edge Kubernetes project, not a VM."
+  }
+ ],
+ "Swam": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Swam is a named Scala WebAssembly runtime."
+  }
+ ],
+ "TWVM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "TWVM is a named Wasm virtual machine."
+  }
+ ],
+ "TrueType bytecode interpreter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "TrueType hinting runs bytecode instructions in a dedicated interpreter."
+  }
+ ],
+ "Umka": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Umka is a statically typed scripting language with a bytecode VM."
+  }
+ ],
+ "UnrealScript VM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "UnrealScript compiled to bytecode run by Unreal's VM."
+  }
+ ],
+ "Uxn": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Uxn is a small stack-based bytecode virtual machine."
+  }
+ ],
+ "VMIR": [
+  {
+   "first_why": "VMIR runs LLVM IR, not bytecode strictly; but listed among Wasm runtimes.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Named VM interpreting Wasm and LLVM bitcode"
+  }
+ ],
+ "WAKit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "WAKit is a Swift WebAssembly runtime."
+  }
+ ],
+ "WAVM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "WAVM is a named WebAssembly virtual machine."
+  }
+ ],
+ "Wagon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Wagon is a Go WebAssembly interpreter."
+  }
+ ],
+ "Warpy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Warpy is a Wasm interpreter in RPython."
+  }
+ ],
+ "WasmRT": [
+  {
+   "first_why": "WasmRT obscure; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Unknown Wasm runtime; cannot verify"
+  }
+ ],
+ "Wasmo": [
+  {
+   "first_why": "Wasmo is obscure; may be a Wasm platform rather than a VM.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Unknown; may be a platform rather than a VM"
+  }
+ ],
+ "WebAssembly C API": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "It is an API for embedding Wasm engines, not a VM."
+  }
+ ],
+ "Wizard Research Engine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Wizard is a named research Wasm engine."
+  }
+ ],
+ "WowCube": [
+  {
+   "first_why": "WowCube is a device/platform; unclear if its runtime is a named bytecode VM.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Gaming device or platform, not a named VM"
+  }
+ ],
+ "YAP": [
+  {
+   "first_why": "YAP Prolog uses a WAM-based engine; name ambiguous, borderline.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "YAP Prolog runs YAAM, a WAM-derived bytecode abstract machine"
+  }
+ ],
+ "ZINC Abstract Machine": [
+  {
+   "of": "ocamlrun",
+   "outcome": "aliased to ocamlrun",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "ZAM is the abstract machine behind OCaml bytecode; ocamlrun (ZINC) listed."
+  }
+ ],
+ "aWsm": [
+  {
+   "first_why": "aWsm compiles Wasm ahead-of-time to native; compiler or runtime is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "AOT compiler from Wasm to native; never executes bytecode"
+  }
+ ],
+ "evmone": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "evmone is a named C++ EVM implementation."
+  }
+ ],
+ "inNative": [
+  {
+   "first_why": "inNative is an AOT Wasm compiler/runtime producing native code; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "AOT compiler from Wasm to native code"
+  }
+ ],
+ "mruby/c": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "mruby/c is a separate small-footprint mruby bytecode VM."
+  }
+ ],
+ "nftables VM": [
+  {
+   "first_why": "nftables has an in-kernel bytecode-like VM, but it is mainly a framework.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "nf_tables runs an in-kernel bytecode VM for packet rules"
+  }
+ ],
+ "py-evm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "py-evm is a named Python implementation of the EVM"
+  }
+ ],
+ "py-wasm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "py-wasm is a named Wasm interpreter written in Python that executes Wasm bytecode."
+  }
+ ],
+ "revm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "revm is a named Rust EVM implementation."
+  }
+ ],
+ "txiki.js": [
+  {
+   "first_why": "txiki.js is a JS runtime on QuickJS; a runtime rather than a VM itself.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Runtime built on QuickJS, not a VM itself"
+  }
+ ],
+ "wapc-go": [
+  {
+   "first_why": "wapc-go is a Go host library for waPC over a Wasm runtime, not a VM.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Go host library for waPC, not a VM"
+  }
+ ],
+ "wasmCloud": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "wasmCloud is an orchestration platform, not a bytecode VM."
   }
  ]
 }

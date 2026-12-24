@@ -1,0 +1,12 @@
+{
+ "since": "dfcdb507",
+ "new": 520,
+ "flags": [
+  {
+   "name": "fort77",
+   "v": "out",
+   "why": "POSIX Fortran compiler; scope excludes compilers (only cc ruled in)"
+  }
+ ],
+ "applied": true
+}

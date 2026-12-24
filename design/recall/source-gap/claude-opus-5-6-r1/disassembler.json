@@ -1,0 +1,623 @@
+{
+ "cid": "disassembler",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "DOS and Windows era commercial or shareware tools",
+   "why": "The sources are modern open-source trees plus one thin wiki category, so closed 1980s-2000s PC tools have no listing.",
+   "answers": [
+    {
+     "name": "W32Dasm",
+     "aliases": [
+      "Win32Dasm",
+      "WDASM",
+      "W32DASM"
+     ]
+    },
+    {
+     "name": "Sourcer",
+     "aliases": [
+      "V Communications Sourcer"
+     ]
+    },
+    {
+     "name": "PEBrowse Professional",
+     "aliases": [
+      "PEBrowse",
+      "PE Browse"
+     ]
+    },
+    {
+     "name": "REC Studio",
+     "aliases": [
+      "REC",
+      "Reverse Engineering Compiler"
+     ]
+    },
+    {
+     "name": "DeDe",
+     "aliases": [
+      "Delphi Decompiler"
+     ]
+    },
+    {
+     "name": "Interactive Delphi Reconstructor",
+     "aliases": [
+      "IDR"
+     ]
+    },
+    {
+     "name": "VB Decompiler",
+     "aliases": [
+      "VB Decompiler Pro"
+     ]
+    },
+    {
+     "name": "dcc",
+     "aliases": [
+      "dcc decompiler"
+     ]
+    },
+    {
+     "name": "Borg Disassembler",
+     "aliases": [
+      "Borg"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikibooks.org/wiki/X86_Disassembly/Disassemblers_and_Decompilers",
+     "path": "",
+     "why": "Lists x86 disassemblers and decompilers, including old and commercial ones"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Decompilers",
+     "path": "",
+     "why": "Decompiler counterpart to the category already used"
+    }
+   ]
+  },
+  {
+   "kind": "Java and Android decompilers",
+   "why": "The OpenJDK tree holds only the JDK's own javap, not third-party, commercial or forked decompilers.",
+   "answers": [
+    {
+     "name": "JAD",
+     "aliases": [
+      "Jad",
+      "Java Decompiler JAD"
+     ]
+    },
+    {
+     "name": "JD-GUI",
+     "aliases": [
+      "JD",
+      "Java Decompiler",
+      "jd-core"
+     ]
+    },
+    {
+     "name": "Vineflower",
+     "aliases": [
+      "Quiltflower"
+     ]
+    },
+    {
+     "name": "Bytecode Viewer",
+     "aliases": [
+      "BCV",
+      "bytecode-viewer"
+     ]
+    },
+    {
+     "name": "JEB",
+     "aliases": [
+      "JEB Decompiler",
+      "PNF JEB"
+     ]
+    },
+    {
+     "name": "Mocha",
+     "aliases": [
+      "Mocha decompiler"
+     ]
+    },
+    {
+     "name": "DJ Java Decompiler",
+     "aliases": [
+      "DJ Decompiler"
+     ]
+    },
+    {
+     "name": "Luyten",
+     "aliases": []
+    },
+    {
+     "name": "Androguard",
+     "aliases": [
+      "DAD",
+      "androguard DAD"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Konloch/bytecode-viewer",
+     "path": "README.md",
+     "why": "Names the decompilers it bundles"
+    },
+    {
+     "kind": "github",
+     "ref": "ashishb/android-security-awesome",
+     "path": "README.md",
+     "why": "Lists Android reverse-engineering tools and decompilers"
+    }
+   ]
+  },
+  {
+   "kind": ".NET decompilers and CIL disassemblers",
+   "why": "None of the harvested trees is a .NET codebase, and most of these are vendor products or forks.",
+   "answers": [
+    {
+     "name": ".NET Reflector",
+     "aliases": [
+      "Reflector",
+      "Red Gate Reflector",
+      "Lutz Roeder's Reflector"
+     ]
+    },
+    {
+     "name": "dotPeek",
+     "aliases": [
+      "JetBrains dotPeek"
+     ]
+    },
+    {
+     "name": "JustDecompile",
+     "aliases": [
+      "Telerik JustDecompile"
+     ]
+    },
+    {
+     "name": "dnSpyEx",
+     "aliases": []
+    },
+    {
+     "name": "monodis",
+     "aliases": [
+      "Mono disassembler"
+     ]
+    },
+    {
+     "name": "ILSpy",
+     "aliases": [
+      "ILSpyCmd",
+      "ICSharpCode.Decompiler"
+     ]
+    },
+    {
+     "name": "ildasm",
+     "aliases": [
+      "IL Disassembler",
+      "ildasm.exe"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "wtsxDev/reverse-engineering",
+     "path": "README.md",
+     "why": "Reverse-engineering tool list covering decompilers"
+    },
+    {
+     "kind": "github",
+     "ref": "rshipp/awesome-malware-analysis",
+     "path": "README.md",
+     "why": "Has a debugging and reverse-engineering section with .NET tools"
+    }
+   ]
+  },
+  {
+   "kind": "Retro computer and console disassemblers",
+   "why": "Hobbyist 6502, Z80, 68000 and Game Boy tools live in retro communities, not in the current OS and compiler trees.",
+   "answers": [
+    {
+     "name": "da65",
+     "aliases": [
+      "cc65 disassembler"
+     ]
+    },
+    {
+     "name": "unidasm",
+     "aliases": [
+      "MAME unidasm"
+     ]
+    },
+    {
+     "name": "SourceGen",
+     "aliases": [
+      "6502bench",
+      "6502bench SourceGen"
+     ]
+    },
+    {
+     "name": "Regenerator",
+     "aliases": [
+      "C64 Regenerator"
+     ]
+    },
+    {
+     "name": "z80dasm",
+     "aliases": []
+    },
+    {
+     "name": "dZ80",
+     "aliases": [
+      "dz80"
+     ]
+    },
+    {
+     "name": "mgbdis",
+     "aliases": []
+    },
+    {
+     "name": "BeebDis",
+     "aliases": []
+    },
+    {
+     "name": "IRA",
+     "aliases": [
+      "Interactive ReAssembler"
+     ]
+    },
+    {
+     "name": "ReSource",
+     "aliases": [
+      "Amiga ReSource"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/cc65/src/da65",
+     "path": "",
+     "why": "Source of the da65 disassembler"
+    },
+    {
+     "kind": "github",
+     "ref": "gbdev/awesome-gbdev",
+     "path": "README.md",
+     "why": "Lists Game Boy disassemblers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.nesdev.org/wiki/Tools",
+     "path": "",
+     "why": "Lists NES and 6502 tools, including disassemblers"
+    }
+   ]
+  },
+  {
+   "kind": "Script, Flash and game-engine bytecode decompilers",
+   "why": "CPython is the only scripting runtime harvested, and third-party decompilers are not part of any runtime's tree.",
+   "answers": [
+    {
+     "name": "unluac",
+     "aliases": []
+    },
+    {
+     "name": "luadec",
+     "aliases": [
+      "LuaDec"
+     ]
+    },
+    {
+     "name": "ChunkSpy",
+     "aliases": []
+    },
+    {
+     "name": "LJD",
+     "aliases": [
+      "LuaJIT decompiler",
+      "LuaJIT Raw-Bytecode Decompiler"
+     ]
+    },
+    {
+     "name": "JPEXS Free Flash Decompiler",
+     "aliases": [
+      "JPEXS",
+      "FFDec"
+     ]
+    },
+    {
+     "name": "Sothink SWF Decompiler",
+     "aliases": [
+      "Sothink"
+     ]
+    },
+    {
+     "name": "Flasm",
+     "aliases": []
+    },
+    {
+     "name": "unrpyc",
+     "aliases": [
+      "Ren'Py decompiler"
+     ]
+    },
+    {
+     "name": "Champollion",
+     "aliases": [
+      "Papyrus decompiler"
+     ]
+    },
+    {
+     "name": "uncompyle2",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/decompiler",
+     "path": "",
+     "why": "Lists repositories tagged as decompilers across formats"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Decompilers",
+     "path": "",
+     "why": "Covers decompilers beyond native code"
+    }
+   ]
+  },
+  {
+   "kind": "x86 decoder and disassembler libraries",
+   "why": "Listing Capstone's arch directory yields its architectures, not the rival engines from other projects and vendors.",
+   "answers": [
+    {
+     "name": "Intel XED",
+     "aliases": [
+      "XED",
+      "X86 Encoder Decoder"
+     ]
+    },
+    {
+     "name": "diStorm3",
+     "aliases": [
+      "diStorm",
+      "distorm"
+     ]
+    },
+    {
+     "name": "udis86",
+     "aliases": [
+      "udis"
+     ]
+    },
+    {
+     "name": "BeaEngine",
+     "aliases": [
+      "Bea Engine"
+     ]
+    },
+    {
+     "name": "iced",
+     "aliases": [
+      "iced-x86"
+     ]
+    },
+    {
+     "name": "bddisasm",
+     "aliases": [
+      "Bitdefender disassembler"
+     ]
+    },
+    {
+     "name": "libopcodes",
+     "aliases": [
+      "GNU opcodes library",
+      "opcodes"
+     ]
+    },
+    {
+     "name": "yaxpeax",
+     "aliases": [
+      "yaxpeax-x86"
+     ]
+    },
+    {
+     "name": "libdisasm",
+     "aliases": [
+      "bastard libdisasm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "zyantific/disas-bench",
+     "path": "README.md",
+     "why": "Benchmarks competing x86 disassembler libraries"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikibooks.org/wiki/X86_Disassembly/Disassemblers_and_Decompilers",
+     "path": "",
+     "why": "Also covers disassembler libraries"
+    }
+   ]
+  },
+  {
+   "kind": "WebAssembly, GPU and smart-contract tools",
+   "why": "These newer virtual and accelerator targets ship their disassemblers in their own toolkits, outside the CPU-focused trees.",
+   "answers": [
+    {
+     "name": "wasm2wat",
+     "aliases": [
+      "wasm2wast"
+     ]
+    },
+    {
+     "name": "wasm-decompile",
+     "aliases": []
+    },
+    {
+     "name": "wasm-objdump",
+     "aliases": []
+    },
+    {
+     "name": "spirv-dis",
+     "aliases": [
+      "SPIR-V disassembler"
+     ]
+    },
+    {
+     "name": "nvdisasm",
+     "aliases": [
+      "NVIDIA disassembler"
+     ]
+    },
+    {
+     "name": "cuobjdump",
+     "aliases": []
+    },
+    {
+     "name": "envydis",
+     "aliases": [
+      "envytools"
+     ]
+    },
+    {
+     "name": "Panoramix",
+     "aliases": [
+      "Panoramix decompiler"
+     ]
+    },
+    {
+     "name": "Heimdall",
+     "aliases": [
+      "heimdall-rs"
+     ]
+    },
+    {
+     "name": "Gigahorse",
+     "aliases": [
+      "Gigahorse decompiler"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "WebAssembly/wabt",
+     "path": "src/tools",
+     "why": "One source file per wabt tool"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.nvidia.com/cuda/cuda-binary-utilities/index.html",
+     "path": "",
+     "why": "Documents cuobjdump and nvdisasm"
+    },
+    {
+     "kind": "github",
+     "ref": "crytic/awesome-ethereum-security",
+     "path": "README.md",
+     "why": "Lists Ethereum security and reversing tools"
+    }
+   ]
+  },
+  {
+   "kind": "Research, neural and matching decompilers",
+   "why": "They come from papers, recent model releases and game-decompilation projects, which neither the source trees nor the wiki category track.",
+   "answers": [
+    {
+     "name": "angr",
+     "aliases": [
+      "angr decompiler",
+      "angr management"
+     ]
+    },
+    {
+     "name": "Reko",
+     "aliases": [
+      "Reko decompiler"
+     ]
+    },
+    {
+     "name": "LLM4Decompile",
+     "aliases": [
+      "LLM 4 Decompile"
+     ]
+    },
+    {
+     "name": "dewolf",
+     "aliases": [
+      "dewolf decompiler"
+     ]
+    },
+    {
+     "name": "rev.ng",
+     "aliases": [
+      "revng",
+      "rev.ng decompiler"
+     ]
+    },
+    {
+     "name": "m2c",
+     "aliases": [
+      "mips_to_c",
+      "mips2c"
+     ]
+    },
+    {
+     "name": "Ddisasm",
+     "aliases": [
+      "Datalog Disassembly"
+     ]
+    },
+    {
+     "name": "Phoenix",
+     "aliases": [
+      "Phoenix decompiler"
+     ]
+    },
+    {
+     "name": "DREAM",
+     "aliases": [
+      "DREAM decompiler",
+      "DREAM++"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "decompiler-explorer/decompiler-explorer",
+     "path": "README.md",
+     "why": "Dogbolt project, which runs many decompilers side by side"
+    },
+    {
+     "kind": "url",
+     "ref": "https://dogbolt.org/",
+     "path": "",
+     "why": "Shows the decompilers it supports"
+    },
+    {
+     "kind": "github",
+     "ref": "albertan017/LLM4Decompile",
+     "path": "README.md",
+     "why": "Neural decompiler project with comparisons"
+    }
+   ]
+  }
+ ]
+}

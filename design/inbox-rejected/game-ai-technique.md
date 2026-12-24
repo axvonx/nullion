@@ -142,3 +142,101 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Tit for tat (suggested: leak) — A game-theory strategy, not a game AI technique.
 - Wave function collapse (suggested: leak) — Procedural content generation, not agent decision-making.
 - Working memory (suggested: race) — Working memory is a cognitive-science concept, not a named game AI technique.
+
+## 2026-12-22
+
+- A* Pathfinding Project (suggested: leak) — A middleware product, not a technique; A* is the technique.
+- Asynchronous advantage actor-critic (A3C) | Asynchronous advantage actor-critic (suggested: leak) — General deep RL algorithm; not named as a game-AI technique.
+- Conflict-based search (suggested: heisenbug) — General multi-agent pathfinding algorithm; not named by game-AI sources.
+- Kythera AI (suggested: heisenbug) — A middleware product, not a technique.
+- NodeCanvas (suggested: leak) — A Unity behaviour tool product, not a technique.
+- Random Network Distillation (suggested: race) — General RL exploration method; not named as a game technique.
+- ReAct (suggested: leak) — General LLM prompting method, not game AI.
+- Reflexion (suggested: race) — General LLM agent method, not game AI.
+- Squad AI (suggested: race) — Generic term for coordinated NPCs, not a named technique.
+- Novelty search (suggested: race) — General evolutionary search method; not named as a game technique.
+- ALOPEX (suggested: heisenbug) — General optimisation method, not a game-AI technique.
+- AdaBoost (suggested: race) — General machine-learning algorithm.
+- Almeida–Pineda recurrent backpropagation (suggested: heisenbug) — General neural network training algorithm.
+- AlphaGo Zero (suggested: npe) — A program, not a technique; AlphaZero-style training already covers it.
+- Alternating decision tree (suggested: heisenbug) — General machine-learning model.
+- Ant colony optimization | Ant colony optimization algorithms (suggested: leak) — General optimisation method, not named as game-AI technique.
+- Backpropagation (suggested: npe) — General ML algorithm, not a game-AI technique.
+- Backward chaining (suggested: leak) — General inference method; not named as a game technique.
+- Baum–Welch algorithm (suggested: leak) — General HMM training algorithm; excluded by scope.
+- Bayesian optimization (suggested: race) — General optimisation method.
+- Beam search (suggested: leak) — General search algorithm; heuristic search family is out.
+- Beam stack search (suggested: heisenbug) — General search variant, not game-AI specific.
+- Belief propagation (suggested: race) — General probabilistic inference algorithm.
+- Bellman–Ford (suggested: leak) — General shortest-path algorithm, not game-AI named.
+- Best-first search (suggested: leak) — Heuristic search family, ruled out.
+- Bug algorithm (suggested: race) — Robot navigation algorithm, not game-AI named.
+- Building Utility Decisions into Your Existing Behavior Tree (suggested: heisenbug) — Article title, not a technique name.
+- C4.5 algorithm (suggested: leak) — General decision tree learning algorithm.
+- CN2 algorithm (suggested: heisenbug) — General rule induction algorithm.
+- Choosing Effective Utility-Based Considerations (suggested: heisenbug) — Article title, not a technique name.
+- Combat Dialogue in FEAR (suggested: heisenbug) — Article about one game's dialogue system.
+- Combat Outcome Prediction for Real-Time Strategy Games (suggested: heisenbug) — Article title, not a technique name.
+- Constructing skill trees (suggested: heisenbug) — Generic MCTS-article link; not a named game AI technique
+- D* (suggested: race) — Robotics replanning algorithm; not named as a game technique.
+- Decision tree learning (suggested: npe) — General ML method, not named by game-AI literature as its own
+- Iterative deepening depth-first search | Depth-first search Iterative deepening (suggested: race) — General search algorithm, not listed in scope
+- Differential evolution (suggested: heisenbug) — General optimisation algorithm, not game-AI technique
+- Dynamic Obstacle Navigation in Fuse (suggested: race) — Article title about a specific game, not a technique name
+- Dynamic window approach (suggested: race) — Robotics local-planning method; not named as a game technique.
+- Efficient Crowd Simulation for Mobile Games (suggested: race) — Article title, not a technique name
+- Escaping the Grid (suggested: race) — Article title, not a technique name
+- Faster Dijkstra Search on Uniform Cost Grids (suggested: race) — Article title, not a technique name
+- Forward chaining (suggested: leak) — General inference method; not named as a game technique.
+- General Problem Solver (suggested: leak) — Historic general AI program, not game AI.
+- Graphplan (suggested: race) — General planning algorithm; not named as a game technique.
+- Hierarchical clustering (suggested: leak) — General clustering method, not game-AI technique
+- Hill climbing (suggested: npe) — General optimisation method, not named as game technique
+- ID3 algorithm (suggested: race) — General ML algorithm, not game-AI technique
+- IDistance (suggested: heisenbug) — Database indexing technique, not game AI
+- Johnson's (suggested: race) — Fragment; all-pairs shortest path algorithm, not game AI
+- Kernel principal component analysis (suggested: leak) — General ML method, not game AI
+- LPA* (suggested: heisenbug) — Robotics incremental search; not named as a game technique.
+- LPBoost (suggested: heisenbug) — General ML boosting method, not game AI
+- Leabra (suggested: heisenbug) — Neuroscience learning algorithm, not game AI
+- Learning vector quantization (suggested: race) — General ML method, not game AI
+- Markov decision process | Markov Decision Processes (suggested: leak) — A general formalism, not a game-AI technique.
+- Monte Carlo method (suggested: npe) — General method, not named game-AI technique
+- Motion planning (suggested: leak) — Generic field name, not a specific technique
+- Naive Bayes classifier (suggested: leak) — General ML classifier, not game AI
+- Open-world Enemy AI in Mafia III (suggested: heisenbug) — Article about a specific game's AI
+- Optimization for Smooth Paths (suggested: race) — Article title, not a technique name
+- Optimizing Practical Planning for Game AI (suggested: race) — Article title, not a technique name
+- Overcoming Pitfalls in Behavior Tree Design (suggested: race) — Article title, not a technique name
+- Particle swarm optimization (suggested: leak) — General optimisation algorithm, not game-AI technique
+- Perceptron (suggested: leak) — General ML model, not game AI technique
+- Phenomenal AI Level-of-Detail Control with the LOD Trader (suggested: heisenbug) — Article title, not a typeable name; LOD Trader belongs as its own entry.
+- Planning Movement on Player-Modifiable Maps (suggested: heisenbug) — Article title, not a technique name
+- Policy gradient method (suggested: leak) — Scope explicitly excludes policy gradient
+- RVO and ORCA (suggested: leak) — Two techniques joined in one line; RVO and ORCA belong as separate entries
+- Random forest (suggested: race) — General ML method, not game AI
+- Randomized weighted majority algorithm (suggested: heisenbug) — General online learning algorithm, not game AI
+- Satplan (suggested: heisenbug) — General automated-planning method that game-AI sources do not name as theirs
+- Simulated annealing (suggested: leak) — General optimisation method, not named as a game-AI technique.
+- Skill chaining (suggested: race) — General hierarchical RL method, not named as a game-AI technique
+- Stochastic gradient descent (suggested: npe) — General machine-learning optimiser, excluded by scope.
+- Structural Architecture—Common Tricks of the Trade (suggested: heisenbug) — Book chapter title, not a technique name.
+- Structured kNN (suggested: heisenbug) — General ML method, not a named game-AI technique.
+- Support vector machine (suggested: npe) — General machine-learning method, excluded by scope.
+- TD-Gammon (suggested: leak) — A specific program, not a technique name.
+- Taming Spatial Queries (suggested: heisenbug) — Article title, not a technique name.
+- Techniques for Formation Movement using Steering Circles (suggested: race) — Article title, not a technique name.
+- Template Tricks for Data-Driven Behavior Trees (suggested: heisenbug) — Article title, not a technique name.
+- UCB1 | UCB (suggested: leak) — General bandit algorithm; UCT is the game-AI technique name
+- Using Neural Networks to Control Agent Threat Response (suggested: race) — Article title, not a technique name.
+- Using Queues to Model a Merchant’s Inventory (suggested: heisenbug) — Article title, not a technique name.
+- Using Your Combat AI Accuracy to Balance Difficulty (suggested: heisenbug) — Article title, not a technique name.
+- Vector Field Histogram (suggested: race) — Robotics obstacle-avoidance method, not a named game-AI technique
+- Vision Zones and Object Identification Certainty (suggested: heisenbug) — Article title, not a technique name.
+- Viterbi algorithm (suggested: leak) — General algorithm (HMM decoding), excluded by scope.
+- Weighted majority algorithm (suggested: race) — General machine-learning algorithm, not named as game-AI technique.
+- Winnow algorithm (suggested: heisenbug) — General machine-learning algorithm, not named as game-AI technique.
+- Yen's algorithm | Yen's (suggested: race) — General k-shortest-paths algorithm, not named as game-AI technique.
+- Game tree search | game tree (suggested: npe) — A data structure and a family of search methods, not one technique
+- Heuristic (suggested: off-by-one) — Generic word, not a specific technique; heuristic search is out.
+- k-nearest neighbors algorithm (suggested: leak) — General machine-learning algorithm, excluded by scope.

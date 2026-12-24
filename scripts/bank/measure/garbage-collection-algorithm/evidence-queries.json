@@ -570,5 +570,739 @@
    "incremental collector",
    "garbage"
   ]
+ ],
+ "ParNew": [
+  [
+   "parnew",
+   null
+  ],
+  [
+   "parallel new",
+   "gc"
+  ]
+ ],
+ "Go's concurrent tri-color collector": [
+  [
+   "tri-color",
+   "go"
+  ],
+  [
+   "tricolor",
+   "go"
+  ],
+  [
+   "concurrent tri-color",
+   null
+  ]
+ ],
+ "Lua incremental collector": [
+  [
+   "lua incremental collector",
+   null
+  ],
+  [
+   "incremental garbage collector",
+   "lua"
+  ]
+ ],
+ "Mark-compact algorithm": [
+  [
+   "mark-compact",
+   null
+  ],
+  [
+   "mark compact",
+   "gc"
+  ]
+ ],
+ "Lazy sweeping": [
+  [
+   "lazy sweeping",
+   null
+  ],
+  [
+   "lazy sweep",
+   "gc"
+  ]
+ ],
+ "Mostly-copying collection": [
+  [
+   "mostly-copying collection",
+   null
+  ],
+  [
+   "mostly copying collection",
+   null
+  ],
+  [
+   "mostly-copying",
+   "gc"
+  ]
+ ],
+ "Boehm–Demers–Weiser garbage collector": [
+  [
+   "boehm-demers-weiser",
+   null
+  ],
+  [
+   "boehm gc",
+   null
+  ],
+  [
+   "boehm garbage collector",
+   null
+  ]
+ ],
+ "Biased reference counting": [
+  [
+   "biased reference counting",
+   null
+  ]
+ ],
+ "mark-copy": [
+  [
+   "mark-copy",
+   null
+  ],
+  [
+   "mark copy",
+   "gc"
+  ]
+ ],
+ "Sticky mark bits": [
+  [
+   "sticky mark bits",
+   null
+  ],
+  [
+   "sticky mark bit",
+   null
+  ]
+ ],
+ "Generation scavenging": [
+  [
+   "generation scavenging",
+   null
+  ],
+  [
+   "ungar generation scavenging",
+   null
+  ]
+ ],
+ "Lease-based garbage collection": [
+  [
+   "lease-based garbage collection",
+   null
+  ],
+  [
+   "lease-based",
+   "garbage"
+  ]
+ ],
+ "ART Concurrent Copying": [
+  [
+   "art concurrent copying",
+   null
+  ],
+  [
+   "concurrent copying",
+   "art"
+  ],
+  [
+   "cc collector",
+   "art"
+  ]
+ ],
+ "Steele's collector": [
+  [
+   "steele",
+   "garbage"
+  ],
+  [
+   "steele's collector",
+   null
+  ],
+  [
+   "steele on-the-fly",
+   null
+  ]
+ ],
+ "Two-finger compaction": [
+  [
+   "two-finger compaction",
+   null
+  ],
+  [
+   "two-finger",
+   "compaction"
+  ]
+ ],
+ "Haddon-Waite": [
+  [
+   "haddon-waite",
+   null
+  ],
+  [
+   "haddon and waite",
+   null
+  ]
+ ],
+ "Riptide": [
+  [
+   "riptide",
+   "webkit"
+  ],
+  [
+   "riptide",
+   "garbage"
+  ],
+  [
+   "riptide",
+   "javascriptcore"
+  ]
+ ],
+ "Stopless": [
+  [
+   "stopless",
+   "garbage"
+  ],
+  [
+   "stopless",
+   "collector"
+  ],
+  [
+   "stopless",
+   "real-time"
+  ]
+ ],
+ "Baker's real-time copying collection": [
+  [
+   "baker's algorithm",
+   "garbage"
+  ],
+  [
+   "baker real-time copying",
+   null
+  ],
+  [
+   "baker's treadmill",
+   null
+  ]
+ ],
+ "Dijkstra on-the-fly collector": [
+  [
+   "dijkstra on-the-fly",
+   null
+  ],
+  [
+   "on-the-fly garbage collection",
+   null
+  ]
+ ],
+ "One-bit reference counting": [
+  [
+   "one-bit reference counting",
+   null
+  ],
+  [
+   "1-bit reference counting",
+   null
+  ]
+ ],
+ "CPython reference counting with cycle collector": [
+  [
+   "cpython reference counting",
+   "cycle"
+  ],
+  [
+   "refcount",
+   "cpython"
+  ]
+ ],
+ "Lermen-Maurer": [
+  [
+   "lermen-maurer",
+   null
+  ],
+  [
+   "lermen and maurer",
+   null
+  ]
+ ],
+ "Concurrent Mark Sweep (CMS) collector": [
+  [
+   "concurrent mark sweep",
+   null
+  ],
+  [
+   "cms collector",
+   null
+  ],
+  [
+   "cms",
+   "gc"
+  ]
+ ],
+ "Age-oriented collection": [
+  [
+   "age-oriented collection",
+   null
+  ],
+  [
+   "age-oriented",
+   "garbage"
+  ]
+ ],
+ "RincGC": [
+  [
+   "rincgc",
+   null
+  ],
+  [
+   "rinc gc",
+   null
+  ]
+ ],
+ "Generational Immix": [
+  [
+   "generational immix",
+   null
+  ],
+  [
+   "genimmix",
+   null
+  ]
+ ],
+ "generational reference counting": [
+  [
+   "generational reference counting",
+   null
+  ]
+ ],
+ "CPython cycle collector": [
+  [
+   "cycle collector",
+   "python"
+  ],
+  [
+   "python cyclic garbage collector",
+   null
+  ]
+ ],
+ "Tracing garbage collection": [
+  [
+   "tracing garbage collection",
+   null
+  ],
+  [
+   "tracing gc",
+   null
+  ]
+ ],
+ "Fenichel-Yochelson": [
+  [
+   "fenichel-yochelson",
+   null
+  ],
+  [
+   "fenichel and yochelson",
+   null
+  ]
+ ],
+ "Sticky Immix": [
+  [
+   "sticky immix",
+   null
+  ]
+ ],
+ "Minsky's copying collector": [
+  [
+   "minsky",
+   "copying"
+  ],
+  [
+   "minsky's copying collector",
+   null
+  ],
+  [
+   "minsky",
+   "garbage"
+  ]
+ ],
+ "Staccato": [
+  [
+   "staccato",
+   "garbage"
+  ],
+  [
+   "staccato",
+   "real-time"
+  ],
+  [
+   "staccato",
+   "collector"
+  ]
+ ],
+ "Older-first": [
+  [
+   "older-first",
+   null
+  ],
+  [
+   "older-first",
+   "garbage"
+  ]
+ ],
+ "Appel-Ellis-Li real-time concurrent collection": [
+  [
+   "appel-ellis-li",
+   null
+  ],
+  [
+   "appel ellis li",
+   null
+  ]
+ ],
+ "optavgpause": [
+  [
+   "optavgpause",
+   null
+  ],
+  [
+   "-xgcpolicy:optavgpause",
+   null
+  ]
+ ],
+ "RGenGC": [
+  [
+   "rgengc",
+   null
+  ],
+  [
+   "restricted generational gc",
+   null
+  ]
+ ],
+ "Goldberg's tagless garbage collection": [
+  [
+   "goldberg tagless",
+   null
+  ],
+  [
+   "tagless garbage collection",
+   null
+  ]
+ ],
+ "coalesced reference counting": [
+  [
+   "coalesced reference counting",
+   null
+  ],
+  [
+   "coalescing reference counting",
+   null
+  ]
+ ],
+ "Automatic Reference Counting": [
+  [
+   "automatic reference counting",
+   null
+  ],
+  [
+   "arc",
+   "swift"
+  ]
+ ],
+ "Ladin-Liskov collector": [
+  [
+   "ladin-liskov",
+   null
+  ],
+  [
+   "ladin and liskov",
+   "garbage"
+  ]
+ ],
+ "Brooks's collector": [
+  [
+   "brooks",
+   "forwarding"
+  ],
+  [
+   "brooks's collector",
+   null
+  ],
+  [
+   "brooks pointer",
+   "gc"
+  ]
+ ],
+ "Garbage-First (G1) collector": [
+  [
+   "garbage-first",
+   null
+  ],
+  [
+   "g1 collector",
+   null
+  ],
+  [
+   "g1gc",
+   null
+  ]
+ ],
+ "Balanced GC": [
+  [
+   "balanced gc",
+   "openj9"
+  ],
+  [
+   "balanced",
+   "openj9"
+  ]
+ ],
+ "Hughes's algorithm": [
+  [
+   "hughes",
+   "garbage"
+  ],
+  [
+   "hughes's algorithm",
+   "garbage"
+  ],
+  [
+   "hughes",
+   "termination"
+  ]
+ ],
+ "optthruput": [
+  [
+   "optthruput",
+   null
+  ],
+  [
+   "-xgcpolicy:optthruput",
+   null
+  ]
+ ],
+ "Reference listing": [
+  [
+   "reference listing",
+   null
+  ],
+  [
+   "reference listing",
+   "garbage"
+  ]
+ ],
+ "MC²": [
+  [
+   "mc2",
+   "garbage"
+  ],
+  [
+   "mc²",
+   "garbage"
+  ],
+  [
+   "mc2",
+   "collector"
+  ]
+ ],
+ "Mostly parallel collection": [
+  [
+   "mostly parallel garbage collection",
+   null
+  ],
+  [
+   "mostly parallel collection",
+   null
+  ],
+  [
+   "mostly concurrent",
+   "garbage"
+  ]
+ ],
+ "GHC nonmoving collector": [
+  [
+   "ghc nonmoving",
+   null
+  ],
+  [
+   "nonmoving collector",
+   "ghc"
+  ],
+  [
+   "non-moving gc",
+   "ghc"
+  ]
+ ],
+ "Gencon": [
+  [
+   "gencon",
+   "gc"
+  ],
+  [
+   "gencon",
+   "openj9"
+  ],
+  [
+   "gencon",
+   null
+  ]
+ ],
+ "Bartlett's mostly-copying collection": [
+  [
+   "bartlett mostly-copying",
+   null
+  ],
+  [
+   "mostly-copying",
+   "bartlett"
+  ],
+  [
+   "mostly copying gc",
+   null
+  ]
+ ],
+ "Recycler": [
+  [
+   "recycler",
+   "garbage"
+  ],
+  [
+   "recycler",
+   "bacon"
+  ],
+  [
+   "recycler",
+   "reference"
+  ]
+ ],
+ "Pauseless": [
+  [
+   "pauseless",
+   "gc"
+  ],
+  [
+   "pauseless",
+   "azul"
+  ],
+  [
+   "pauseless garbage collector",
+   null
+  ]
+ ],
+ "Doligez-Leroy-Gonthier": [
+  [
+   "doligez-leroy-gonthier",
+   null
+  ],
+  [
+   "doligez-leroy",
+   null
+  ],
+  [
+   "dlg",
+   "garbage"
+  ]
+ ],
+ "SGen": [
+  [
+   "sgen",
+   "mono"
+  ],
+  [
+   "sgen",
+   "gc"
+  ],
+  [
+   "sgen",
+   null
+  ]
+ ],
+ "Indirect reference counting": [
+  [
+   "indirect reference counting",
+   null
+  ]
+ ],
+ "Schism": [
+  [
+   "schism",
+   "garbage"
+  ],
+  [
+   "schism",
+   "real-time"
+  ],
+  [
+   "schism",
+   "fiji"
+  ]
+ ],
+ "Jonkers compaction": [
+  [
+   "jonkers compaction",
+   null
+  ],
+  [
+   "jonkers",
+   "compaction"
+  ]
+ ],
+ "lazy mark-scan cycle collection": [
+  [
+   "lazy mark-scan",
+   null
+  ],
+  [
+   "lazy mark scan",
+   "cycle"
+  ]
+ ],
+ "Perceus": [
+  [
+   "perceus",
+   null
+  ],
+  [
+   "perceus",
+   "koka"
+  ],
+  [
+   "perceus",
+   "reference"
+  ]
+ ],
+ "Collins's reference counting": [
+  [
+   "collins reference counting",
+   null
+  ],
+  [
+   "collins",
+   "reference"
+  ]
+ ],
+ "Scavenger": [
+  [
+   "scavenger",
+   "gc"
+  ],
+  [
+   "scavenger",
+   "garbage"
+  ]
+ ],
+ "Lazy reference counting": [
+  [
+   "lazy reference counting",
+   null
+  ],
+  [
+   "deferred reference counting",
+   null
+  ]
  ]
 }

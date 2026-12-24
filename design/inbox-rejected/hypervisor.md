@@ -16,3 +16,11 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - SubVirt (suggested: heisenbug) — SubVirt is a proof-of-concept VM-based rootkit, not a hypervisor product.
 - vx32 (suggested: heisenbug) — User-level x86 code sandbox, not a virtual machine monitor
+
+## 2026-12-23
+
+- Heckler (suggested: heisenbug) — An attack on confidential VMs, not a hypervisor.
+- HyperDbg (suggested: heisenbug) — A debugger product; its hypervisor is an internal component.
+- ViDeZZo (suggested: heisenbug) — ViDeZZo is a virtual device fuzzer, not a hypervisor.
+- WeSee (suggested: heisenbug) — WeSee is an attack on SEV-SNP confidential VMs, not a hypervisor.
+- awesome-sandbox (suggested: heisenbug) — awesome-sandbox is a curated list, not a hypervisor.

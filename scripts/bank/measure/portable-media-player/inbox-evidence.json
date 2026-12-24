@@ -1,4 +1,18 @@
 {
+ "AGPTEK": [
+  {
+   "source": "github:Rockbox/rockbox tools/builds.pm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called AGPTEK MP3 player, AGPtek",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Aiwa CassetteBoy": [
   {
    "source": "model memory",
@@ -13,6 +27,20 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Archos Jukebox": [
+  {
+   "source": "https://www.rockbox.org/wiki/TargetStatus",
+   "text": "Archos FM Recorder",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://www.rockbox.org/wiki/TargetStatus",
+   "text": "Archos Recorder v1",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Cayin": [
@@ -48,6 +76,42 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://www.rockbox.org/wiki/TargetStatus",
+   "text": "Creative ZEN Mozaic",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://www.rockbox.org/wiki/TargetStatus",
+   "text": "CreativeZenV",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://www.rockbox.org/wiki/TargetStatus",
+   "text": "Creative ZVM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://www.rockbox.org/wiki/TargetStatus",
+   "text": "Creative ZEN X-Fi 2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://www.rockbox.org/wiki/TargetStatus",
+   "text": "Creative ZEN X-Fi 3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://www.rockbox.org/wiki/TargetStatus",
+   "text": "CreativeZENXFiStyle",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Creative Zen X-Fi": [
@@ -56,6 +120,30 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Daisy MP3 Player": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Daisy, Daisy open source MP3 player",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dell Digital Jukebox": [
+  {
+   "source": "https://www.rockbox.org/wiki/TargetStatus",
+   "text": "DellDJPort",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Disney Mix Stick": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Disney Mix Sticks, Mix Stick",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "HiBy": [
@@ -73,6 +161,34 @@
    "when": "2026-12-06"
   }
  ],
+ "HiFi Walker": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Hifiwalker",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "HiFiMAN": [
+  {
+   "source": "github:Rockbox/rockbox tools/builds.pm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://www.rockbox.org/wiki/TargetStatus",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Head-Direct HifiMAN, HiFiMAN DAP, Hifiman",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Hidizs": [
   {
    "source": "model memory",
@@ -87,6 +203,40 @@
    "text": "HipZip",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "HitClips": [
+  {
+   "source": "wiki:Category:2000s toys",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Electronic toys",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:HitClips",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Hit Clips, Tiger HitClips",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "I-Jam": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called I-Jam MP3 player, IJam",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "IXI": [
@@ -112,6 +262,46 @@
    "when": "2026-12-06"
   }
  ],
+ "Innioasis": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Insignia Pilot": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Best Buy Insignia Pilot",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Insignia Sport": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Best Buy Insignia Sport",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Intel Pocket Concert": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Pocket Concert",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "JVC Alneo": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Alneo, Victor Alneo",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Jewel Pod": [
   {
    "source": "batch-00.txt line 222",
@@ -135,19 +325,40 @@
    "when": "2026-12-06"
   }
  ],
- "Lasonic": [
+ "Juice Box": [
   {
-   "source": "https://en.wikipedia.org/wiki/Category:Portable_audio_players",
-   "text": "Lasonic",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "source": "wiki:Category:2000s toys",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   },
   {
-   "source": "batch-00.txt line 569",
-   "text": "Lasonic",
-   "under": "Wikipedia Category:Portable audio players (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "source": "wiki:Juice Box",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called JuiceBox, Mattel Juice Box",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "KLH Solo": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Solo by KLH",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kenwood Media Keg": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Media Keg",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Linux4Nano": [
@@ -166,12 +377,82 @@
    "when": "2026-12-06"
   }
  ],
+ "Luxury & Precision": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called L&P, Luxury and Precision",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Meizu MiniPlayer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Meizu M6, Meizu Mini Player",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Mighty Vibe": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Mighty, Mighty Audio",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MintyMP3": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Adafruit MintyMP3, Minty MP3",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Mura Hi-Stepper": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Hi Stepper, Hi-Stepper",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MusicGremlin": [
+  {
+   "source": "wiki:Category:Online music stores of the United States",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Music Gremlin, MusicGremlin Gremlin",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Network Walkman": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Sony Network Walkman",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Neuros": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Nike PSA Play": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Nike psa[play, PSA Play",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Notel": [
@@ -188,6 +469,14 @@
    "text": "OpenNeo",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Panasonic D-snap": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called D-Snap, D-Snap Audio, D-snap",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Panasonic Shockwave": [
@@ -229,12 +518,36 @@
    "when": "2026-12-07"
   }
  ],
+ "Questyle": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Questyle QP1R",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "RaveMP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Rave MP, Sensory Science RaveMP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Rio Volt": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Ruizu": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called RUIZU MP3 player",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "S1 MP3 player": [
@@ -316,6 +629,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Slacker Portable": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Slacker G2, Slacker Portable Radio Player",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Snowsky": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Snowsky Echo Mini",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Sony Rolly": [
   {
    "source": "https://en.wikipedia.org/wiki/Sony_Rolly",
@@ -324,12 +653,34 @@
    "when": "2026-12-07"
   }
  ],
+ "Sports Walkman": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Walkman",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Sony Sports Walkman",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Stereobelt": [
   {
    "source": "https://en.wikipedia.org/wiki/Stereobelt",
    "text": "Personal stereo audio cassette player",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Surfans": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Sûrtab": [
@@ -348,12 +699,36 @@
    "when": "2026-12-07"
   }
  ],
+ "Tangara": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Cool Tech Zone Tangara",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Tempotec": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called TempoTec Variations",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Toshiba Walky": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "TrekStor i.Beat": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called i.Beat, iBeat",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "VAIO Pocket": [
@@ -377,6 +752,76 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Walkman",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Sony Video Walkman",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Walkman One": [
+  {
+   "source": "github:unknown321/wampy README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MrWalkman firmware, WalkmanOne",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Wampy": [
+  {
+   "source": "github:unknown321/wampy README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Wampy Walkman",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "We Are Rewind": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called We Are Rewind cassette player",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "YAMPP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Yet Another MP3 Player",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "emCORE": [
+  {
+   "source": "url:https://freemyipod.org",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called freemyipod emCORE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "iBasso": [
@@ -385,38 +830,6 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "iHiFi 760/960": [
-  {
-   "source": "https://www.rockbox.org/wiki/TargetStatus",
-   "text": "IHIFI 760/960",
-   "via": "authority-finds.py (portable-media-player.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "iHiFi 770": [
-  {
-   "source": "https://www.rockbox.org/wiki/TargetStatus",
-   "text": "IHIFI 770",
-   "via": "authority-finds.py (portable-media-player.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "iHiFi 770C": [
-  {
-   "source": "https://www.rockbox.org/wiki/TargetStatus",
-   "text": "IHIFI 770C",
-   "via": "authority-finds.py (portable-media-player.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "iHiFi 800": [
-  {
-   "source": "https://www.rockbox.org/wiki/TargetStatus",
-   "text": "IHIFI 800",
-   "via": "authority-finds.py (portable-media-player.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "iPod": [
@@ -440,12 +853,54 @@
    "when": "2026-12-07"
   }
  ],
+ "ibiza Rhapsody": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Haier ibiza, Haier ibiza Rhapsody",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "mobiBLU": [
+  {
+   "source": "url:https://www.rockbox.org/wiki/TargetStatus",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MobiBlu, mobiBLU Cube, mobiBLU DAH-1500i",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "theBit Opus": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "xDuoo": [
+  {
+   "source": "github:Rockbox/rockbox tools/builds.pm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://www.rockbox.org/wiki/TargetStatus",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called xDuoo X3",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

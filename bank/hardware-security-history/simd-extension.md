@@ -21,6 +21,7 @@ id: simd-extension · domain: hardware-security-history · status: approved
 - SSSE3 | Supplemental SSE3 | Supplemental Streaming SIMD Extensions 3 (auto)
 - SSE4.2 | Streaming SIMD Extensions 4.2 | SSE4 (auto)
 - AVX512F | AVX512 Foundation (auto)
+- MAX (auto)
 
 ## Memory leak
 - AltiVec | VMX | Velocity Engine | Vector Multimedia Extension | VMX128 (auto)
@@ -30,9 +31,9 @@ id: simd-extension · domain: hardware-security-history · status: approved
 ## Race condition
 - SVE | scalable vector extension | arm sve (auto)
 - AVX10 | AVX10.1 (auto)
-- SVE2 | Scalable Vector Extension 2 | SVE2.1 (auto)
+- SVE2 | Scalable Vector Extension 2 | SVE2.1 | SVE2.2 (auto)
 - MVI (auto)
-- Alpha MVI (auto)
+- Alpha MVI | Motion Video Instructions (auto)
 - Paired singles (auto)
 
 ## Heisenbug
@@ -72,7 +73,7 @@ id: simd-extension · domain: hardware-security-history · status: approved
 - XOP | XOP instruction set (auto)
 - MDMX (auto)
 - RVV | RISC-V vector extension | V extension | RISC-V V (auto)
-- Helium | MVE | M-Profile Vector Extension (auto)
+- Helium | MVE | M-Profile Vector Extension | MVE-F (auto)
 - AVX-VNNI (auto)
 - AVX512BW | AVX-512 Byte and Word Instructions (auto)
 - AVX512DQ | AVX-512 Doubleword and Quadword (auto)
@@ -98,6 +99,29 @@ id: simd-extension · domain: hardware-security-history · status: approved
 - MIPS MDMX (auto)
 - MXU | Media Extension Unit (auto)
 - PA-RISC MAX (auto)
+- System/370 Vector Facility (auto)
+- VDSPv2 (auto)
+- Vector-Enhancements Facility 3 | VXE3 (auto)
+- XCVsimd (auto)
+- XpulpNN (auto)
+- Zve32f (auto)
+- Zve64f (auto)
+- Zve64x (auto)
+- iWMMXt2 (auto)
+- ARMv6 SIMD (auto)
+- ESP32-S3 PIE (auto)
+- Vector Facility for z/Architecture (auto)
+- Double Hummer (auto)
+- FEAT_SVE_BitPerm (auto)
+- HPC-ACE | High Performance Computing Arithmetic Computational Extensions (auto)
+- HPC-ACE2 (auto)
+- LRBni | Larrabee New Instructions (auto)
+- MAX-2 (auto)
+- MXU2 (auto)
+- QPX (auto)
+- SPE2 (auto)
+- Vector-Enhancements Facility 2 | VXE2 (auto)
+- XpulpV2 (auto)
 
 ## Bit Flip
 - XTheadVector
@@ -105,4 +129,12 @@ id: simd-extension · domain: hardware-security-history · status: approved
 
 ## Inbox
 - DL Boost (suggested: race)
-- HiFi (suggested: race)
+- 3DNow! Professional (suggested: leak)
+- FEAT_DotProd (suggested: race)
+- FEAT_FCMA (suggested: race)
+- FEAT_FHM (suggested: race)
+- FEAT_RDM (suggested: race)
+- FEAT_SVE_AES (suggested: race)
+- IBM 3090 Vector Facility (suggested: race)
+- Zvfbfwma (suggested: heisenbug)
+- Zvfhmin (suggested: heisenbug)

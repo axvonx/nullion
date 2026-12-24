@@ -1,15 +1,23 @@
 {
  "measured": "2026-12-01",
  "since": "2024-12-01",
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "tide": {
-  "wiki": 0.587,
-  "hn": 0.84
+  "wiki": 0.582,
+  "hn": 0.831
  },
  "rises": {
   "Cursor": {
    "how": "solo",
    "signals": "hn \"cursor ai\": 47 in the two years to 2024-12, 183 since (57 of them in the last 12 months), by 40 people before and 157 since in 170 threads"
+  },
+  "Google Antigravity": {
+   "how": "solo",
+   "signals": "hn \"google antigravity\": 0 in the two years to 2024-12, 340 since (280 of them in the last 12 months), by 0 people before and 282 since in 264 threads"
+  },
+  "Firebase Studio": {
+   "how": "solo",
+   "signals": "hn \"firebase studio\": 0 in the two years to 2024-12, 62 since (11 of them in the last 12 months), by 0 people before and 56 since in 42 threads"
   }
  }
 }

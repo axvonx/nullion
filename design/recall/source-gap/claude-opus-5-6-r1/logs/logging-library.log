@@ -1,0 +1,23 @@
+--- opus call, 37s, exit 0, prompt 9496 chars, stdout 8346 chars
+asyLogger", "aliases": ["armink/EasyLogger"]},
+{"name": "plog", "aliases": ["SergiusTheBest/plog"]},
+{"name": "reckless", "aliases": ["mattiasflodin/reckless"]}],
+"sources": [
+{"kind": "github", "ref": "fffaraz/awesome-cpp", "path": "README.md", "why": "Logging section"},
+{"kind": "url", "ref": "https://github.com/topics/logging?l=c%2B%2B", "path": "", "why": "C++ repos tagged logging"}]},
+{"kind": "Scala, Kotlin, Clojure and newer JVM loggers and wrappers", "why": "They are published to Maven Central or Clojars, while the openSUSE Java category holds mainly older libraries needed to build distro packages.", "answers": [
+{"name": "Flogger", "aliases": ["Google Flogger", "Fluent Logger"]},
+{"name": "kotlin-logging", "aliases": ["KotlinLogging", "oshai kotlin-logging"]},
+{"name": "Scala Logging", "aliases": ["scala-logging"]},
+{"name": "Scribe", "aliases": ["outr/scribe"]},
+{"name": "Log4s", "aliases": ["log4s scala"]},
+{"name": "log4cats", "aliases": ["log 4 cats"]},
+{"name": "Timbre", "aliases": ["taoensso timbre"]},
+{"name": "tinylog", "aliases": ["tiny log"]},
+{"name": "MinLog", "aliases": ["EsotericSoftware minlog"]}],
+"sources": [
+{"kind": "github", "ref": "akullpp/awesome-java", "path": "README.md", "why": "Logging section"},
+{"kind": "github", "ref": "lauris/awesome-scala", "path": "README.md", "why": "Scala logging libraries"},
+{"kind": "url", "ref": "https://mvnrepository.com/open-source/logging-frameworks", "path": "", "why": "Maven logging frameworks category"}]}
+]}
+stderr: usage: 6695 in, 4988 out

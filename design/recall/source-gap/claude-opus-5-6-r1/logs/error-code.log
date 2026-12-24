@@ -1,0 +1,18 @@
+--- opus call, 44s, exit 0, prompt 9813 chars, stdout 9499 chars
+"refs/foldoc-Dictionary.txt", "path": "", "why": "older computing terms, including redundancy checks"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Constant-weight_code", "path": "", "why": "covers m-of-n codes and their historical uses"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/CCIR_476", "path": "", "why": "the radioteletype code and its relatives"}]},
+{"kind": "insertion/deletion and DNA-storage codes", "why": "The sources assume bit flips and erasures, while codes for lost or inserted symbols appear mainly in papers, many of them recent.", "answers": [
+{"name": "Varshamov-Tenengolts code", "aliases": ["VT code", "Varshamov–Tenengolts code"]},
+{"name": "Tenengolts code", "aliases": ["non-binary VT code", "q-ary VT code"]},
+{"name": "Helberg code", "aliases": ["Helberg codes"]},
+{"name": "Marker code", "aliases": ["marker codes"]},
+{"name": "Watermark code", "aliases": ["Davey-MacKay code", "Davey-MacKay watermark code"]},
+{"name": "HEDGES", "aliases": ["HEDGES code"]},
+{"name": "DNA Fountain", "aliases": ["DNA Fountain code"]}],
+"sources": [
+{"kind": "url", "ref": "https://errorcorrectionzoo.org/all", "path": "", "why": "indexes insertion-deletion and DNA storage codes"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Deletion_channel", "path": "", "why": "entry point for deletion-correcting codes"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/DNA_digital_data_storage", "path": "", "why": "describes DNA storage coding schemes"}]}
+]}
+stderr: usage: 7054 in, 5994 out

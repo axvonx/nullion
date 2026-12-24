@@ -56,3 +56,23 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-22
 
 - Hash filter (suggested: heisenbug) — Spam-filtering technique comparing hash sums, categorized security software, not a data structure.
+
+## 2026-12-22
+
+- Flexible array member | Flexible array (suggested: leak) — A C language feature, not a data structure design.
+- BCD (suggested: race) — BCD is an encoding, not a data structure.
+- clz_tab (suggested: heisenbug) — clz_tab is a lookup table instance, not a named design.
+- codetag (suggested: heisenbug) — Code-location tagging framework, not a data structure.
+- debugobjects (suggested: heisenbug) — debugobjects is a debugging infrastructure, not a structure.
+- fw_table (suggested: heisenbug) — fw_table is a firmware table parsing helper, not a design.
+- genalloc (suggested: heisenbug) — genalloc is an allocator, not a data structure.
+- iov_iter (suggested: race) — Iterator API over I/O vectors, not a storage structure.
+- kobject (suggested: leak) — Kernel object base type for sysfs/refcounting, not a storage design.
+- linear_range | linear_ranges (suggested: heisenbug) — linear_range is a helper for mapping ranges, not a recognized structure.
+- lockref (suggested: heisenbug) — Lock-plus-refcount synchronization primitive, not a data structure.
+- nlattr (suggested: race) — nlattr is a netlink attribute format, a protocol element.
+- objagg (suggested: heisenbug) — objagg is an object aggregation library, not a recognized design.
+- oid_registry (suggested: heisenbug) — oid_registry is a registry of OIDs, not a design.
+- sg_pool (suggested: race) — sg_pool is a memory pool for scatterlists, not a structure itself.
+- trace_readwrite (suggested: heisenbug) — Tracing helper for MMIO read/write; not a data structure.
+- win_minmax (suggested: heisenbug) — Windowed min/max filter (Kathleen Nichols algorithm); an algorithm, not a structure.

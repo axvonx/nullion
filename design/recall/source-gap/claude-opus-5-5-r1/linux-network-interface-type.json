@@ -1,0 +1,518 @@
+{
+ "cid": "linux-network-interface-type",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "WAN, synchronous serial and ATM link types",
+   "why": "These interfaces come from drivers/net/wan, net/atm and net/x25 and are configured with sethdlc, br2684ctl or atmarpd rather than ip link add, so iproute2 never names them and the tunnel/bridge/pair heads filter drops them.",
+   "answers": [
+    {
+     "name": "hdlc",
+     "aliases": [
+      "HDLC",
+      "Cisco HDLC",
+      "hdlc0"
+     ]
+    },
+    {
+     "name": "x25",
+     "aliases": [
+      "X.25",
+      "x.25"
+     ]
+    },
+    {
+     "name": "lapb",
+     "aliases": [
+      "LAPB"
+     ]
+    },
+    {
+     "name": "lapbether",
+     "aliases": [
+      "LAPB over Ethernet"
+     ]
+    },
+    {
+     "name": "frame relay",
+     "aliases": [
+      "frad",
+      "dlci",
+      "pvc",
+      "fr"
+     ]
+    },
+    {
+     "name": "atm",
+     "aliases": [
+      "ATM",
+      "clip",
+      "Classical IP over ATM"
+     ]
+    },
+    {
+     "name": "lec",
+     "aliases": [
+      "LANE",
+      "LAN emulation"
+     ]
+    },
+    {
+     "name": "br2684",
+     "aliases": [
+      "RFC 2684",
+      "nas0",
+      "RFC 1483"
+     ]
+    },
+    {
+     "name": "isdn",
+     "aliases": [
+      "ippp",
+      "isdn0"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux/include/uapi/linux/if_arp.h",
+     "path": "",
+     "why": "ARPHRD_ list names every link-layer device type, including X25, HWX25, LAPB, DLCI, FRAD, HDLC and ATM"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux/drivers/net/wan",
+     "path": "",
+     "why": "hdlc_*, lapbether and the WAN card drivers"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "net/atm",
+     "why": "clip, lec and br2684 device code"
+    }
+   ]
+  },
+  {
+   "kind": "Legacy LAN media, many since removed",
+   "why": "The sources are snapshots of current trees, so types removed from mainline (token ring, Econet, IrDA) and orphaned media never appear, and the wiki categories cover software, not media.",
+   "answers": [
+    {
+     "name": "token ring",
+     "aliases": [
+      "tokenring",
+      "tr0",
+      "IEEE 802.5"
+     ]
+    },
+    {
+     "name": "fddi",
+     "aliases": [
+      "FDDI"
+     ]
+    },
+    {
+     "name": "arcnet",
+     "aliases": [
+      "ARCnet",
+      "arc0"
+     ]
+    },
+    {
+     "name": "hippi",
+     "aliases": [
+      "HIPPI"
+     ]
+    },
+    {
+     "name": "econet",
+     "aliases": [
+      "Econet"
+     ]
+    },
+    {
+     "name": "irda",
+     "aliases": [
+      "IrDA",
+      "irlan"
+     ]
+    },
+    {
+     "name": "plip",
+     "aliases": [
+      "PLIP",
+      "parallel line IP"
+     ]
+    },
+    {
+     "name": "ieee1394",
+     "aliases": [
+      "firewire",
+      "IP over FireWire",
+      "firewire-net"
+     ]
+    },
+    {
+     "name": "ipddp",
+     "aliases": [
+      "LocalTalk",
+      "AppleTalk IP"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux/include/uapi/linux/if_arp.h",
+     "path": "",
+     "why": "ARPHRD_ constants keep FDDI, HIPPI, ARCNET, IEEE802_TR, ECONET, IRDA and IEEE1394 after the drivers were removed"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Lists_of_network_protocols.links.txt",
+     "path": "",
+     "why": "enumerates the link-layer media by name"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/net/arcnet",
+     "why": "arcnet driver tree"
+    }
+   ]
+  },
+  {
+   "kind": "Amateur radio packet link types",
+   "why": "These hamradio interfaces live in drivers/net/hamradio and net/ax25 and are attached with kissattach rather than ip link add, so the plan's heads and wiki categories never reach them.",
+   "answers": [
+    {
+     "name": "ax25",
+     "aliases": [
+      "AX.25",
+      "ax0"
+     ]
+    },
+    {
+     "name": "netrom",
+     "aliases": [
+      "NET/ROM",
+      "nr0"
+     ]
+    },
+    {
+     "name": "rose",
+     "aliases": [
+      "ROSE",
+      "rose0"
+     ]
+    },
+    {
+     "name": "bpqether",
+     "aliases": [
+      "bpq",
+      "bpq0",
+      "BPQ ethernet"
+     ]
+    },
+    {
+     "name": "mkiss",
+     "aliases": [
+      "KISS"
+     ]
+    },
+    {
+     "name": "6pack",
+     "aliases": [
+      "sixpack"
+     ]
+    },
+    {
+     "name": "scc",
+     "aliases": [
+      "Z8530 SCC"
+     ]
+    },
+    {
+     "name": "yam",
+     "aliases": [
+      "YAM modem"
+     ]
+    },
+    {
+     "name": "baycom",
+     "aliases": [
+      "bcsf0",
+      "baycom_ser_fdx"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux/drivers/net/hamradio",
+     "path": "",
+     "why": "one driver per hamradio device type"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "Documentation/networking/ax25.rst",
+     "why": "describes the AX.25, NET/ROM and ROSE devices"
+    }
+   ]
+  },
+  {
+   "kind": "Personal-area, low-power and cellular link types",
+   "why": "These are created by subsystems outside drivers/net (net/ieee802154, net/bluetooth, net/phonet, drivers/net/wwan) or by modem tools, so the drivers/net listing and the tunnel/bridge heads miss them.",
+   "answers": [
+    {
+     "name": "wpan",
+     "aliases": [
+      "IEEE 802.15.4",
+      "wpan0",
+      "ieee802154"
+     ]
+    },
+    {
+     "name": "lowpan",
+     "aliases": [
+      "6lowpan",
+      "6LoWPAN",
+      "lowpan0"
+     ]
+    },
+    {
+     "name": "bnep",
+     "aliases": [
+      "BNEP",
+      "Bluetooth PAN",
+      "bnep0"
+     ]
+    },
+    {
+     "name": "phonet",
+     "aliases": [
+      "Phonet"
+     ]
+    },
+    {
+     "name": "caif",
+     "aliases": [
+      "CAIF"
+     ]
+    },
+    {
+     "name": "gtp",
+     "aliases": [
+      "GTP-U",
+      "gtp0"
+     ]
+    },
+    {
+     "name": "rmnet",
+     "aliases": [
+      "rmnet_data",
+      "Qualcomm rmnet"
+     ]
+    },
+    {
+     "name": "wwan",
+     "aliases": [
+      "WWAN link",
+      "wwan0"
+     ]
+    },
+    {
+     "name": "mctp",
+     "aliases": [
+      "MCTP",
+      "mctpi2c",
+      "mctpserial"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux/include/uapi/linux/if_arp.h",
+     "path": "",
+     "why": "ARPHRD_IEEE802154, 6LOWPAN, PHONET, CAIF and MCTP"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux/net/ieee802154",
+     "path": "",
+     "why": "wpan and 6lowpan device code"
+    },
+    {
+     "kind": "github",
+     "ref": "iproute2/iproute2",
+     "path": "man/man8/ip-link.8.in",
+     "why": "TYPE list includes lowpan, gtp, rmnet and wwan"
+    }
+   ]
+  },
+  {
+   "kind": "Recently added virtual types",
+   "why": "Types added in the last few kernel releases postdate a harvested snapshot or lack a doc file and wiki page, so a one-time listing misses them.",
+   "answers": [
+    {
+     "name": "netkit",
+     "aliases": [
+      "netkit0"
+     ]
+    },
+    {
+     "name": "ovpn",
+     "aliases": [
+      "OpenVPN DCO",
+      "ovpn-dco"
+     ]
+    },
+    {
+     "name": "pfcp",
+     "aliases": [
+      "PFCP"
+     ]
+    },
+    {
+     "name": "amt",
+     "aliases": [
+      "Automatic Multicast Tunneling",
+      "AMT"
+     ]
+    },
+    {
+     "name": "prp",
+     "aliases": [
+      "PRP",
+      "Parallel Redundancy Protocol"
+     ]
+    },
+    {
+     "name": "virt_wifi",
+     "aliases": [
+      "virt-wifi"
+     ]
+    },
+    {
+     "name": "vsockmon",
+     "aliases": [
+      "vsock monitor"
+     ]
+    },
+    {
+     "name": "batadv",
+     "aliases": [
+      "batman-adv",
+      "bat0",
+      "B.A.T.M.A.N."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "iproute2/iproute2",
+     "path": "man/man8/ip-link.8.in",
+     "why": "current TYPE list for ip link add"
+    },
+    {
+     "kind": "github",
+     "ref": "iproute2/iproute2",
+     "path": "ip",
+     "why": "iplink_netkit.c, iplink_amt.c and the other new type files"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux/drivers/net/Kconfig",
+     "path": "",
+     "why": "entries for NETKIT, OVPN, PFCP, AMT and VSOCKMON"
+    }
+   ]
+  },
+  {
+   "kind": "IPv6, IPsec and tap-variant subtypes",
+   "why": "These types share a source file or option with a parent type (link_gre6.c, link_ip6tnl.c, the macvlan tap mode), so harvesting at file or doc level merges them into one answer.",
+   "answers": [
+    {
+     "name": "ip6tnl",
+     "aliases": [
+      "ip6ip6",
+      "ipip6"
+     ]
+    },
+    {
+     "name": "ip6gre",
+     "aliases": [
+      "GRE over IPv6"
+     ]
+    },
+    {
+     "name": "ip6gretap",
+     "aliases": []
+    },
+    {
+     "name": "erspan",
+     "aliases": [
+      "ERSPAN"
+     ]
+    },
+    {
+     "name": "ip6erspan",
+     "aliases": []
+    },
+    {
+     "name": "vti",
+     "aliases": [
+      "VTI",
+      "virtual tunnel interface"
+     ]
+    },
+    {
+     "name": "vti6",
+     "aliases": []
+    },
+    {
+     "name": "xfrm",
+     "aliases": [
+      "xfrm interface",
+      "ipsec0"
+     ]
+    },
+    {
+     "name": "macvtap",
+     "aliases": [
+      "MacVTap"
+     ]
+    },
+    {
+     "name": "ipvtap",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "iproute2/iproute2",
+     "path": "man/man8/ip-link.8.in",
+     "why": "lists each subtype as its own TYPE"
+    },
+    {
+     "kind": "github",
+     "ref": "iproute2/iproute2",
+     "path": "ip/link_ip6tnl.c",
+     "why": "ip6tnl and its modes"
+    },
+    {
+     "kind": "local",
+     "ref": "src/systemd/src/network/netdev/netdev-gperf.gperf",
+     "path": "",
+     "why": "systemd Kind= names: vti6, ip6gre, erspan, xfrm, macvtap and others"
+    }
+   ]
+  }
+ ]
+}

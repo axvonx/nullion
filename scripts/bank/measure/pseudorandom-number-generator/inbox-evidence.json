@@ -1,10 +1,110 @@
 {
+ "A5/1": [
+  {
+   "source": "local:refs/wikipedia-lists/Stream_cipher.links.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:A5/1",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "text": "A5/1",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ABC": [
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "text": "ABC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ANSI X9.17 PRNG": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called X9.17",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "ANSI X9.31": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "ANSI X9.31 PRNG": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called X9.31",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ARS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_random_number_generators",
+   "text": "Advanced Randomization System",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ARS-5": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called AES Random Stream, ARS5",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Add-with-carry": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_random_number_generators",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called AWC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Alea": [
+  {
+   "source": "github:davidbau/seedrandom lib",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Baagøe Alea, Baagøe's Alea",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Alternating step generator": [
@@ -15,12 +115,90 @@
    "when": "2026-12-07"
   }
  ],
+ "CG128": [
+  {
+   "source": "https://github.com/lemire/testingRNG/source",
+   "text": "CG128",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CG128-64": [
+  {
+   "source": "https://github.com/lemire/testingRNG/source",
+   "text": "CG128-64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CG64": [
+  {
+   "source": "https://github.com/lemire/testingRNG/source",
+   "text": "CG64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CHIP-32": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "chip32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CJCSG": [
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "text": "CJCSG",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CMWC4096": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "cmwc4096",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CWG64": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "cwg64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ChaCha8": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ChaCha8Rng",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ChaCha8Rand": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ChaCha8",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Complementary multiply-with-carry": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_random_number_generators",
    "text": "Complementary-multiply-with-carry",
    "via": "authority-finds.py (pseudorandom-number-generator.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "cmwc4827",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Coveyou": [
@@ -29,6 +207,166 @@
    "text": "gsl_rng_coveyou",
    "via": "authority-finds.py (pseudorandom-number-generator.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Coveyou128": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "coveyou128",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Coveyou64": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "coveyou64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CryptMT": [
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "text": "CryptMT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Crypto-1": [
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "text": "Crypto 1",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DECIM": [
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "text": "DECIM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DICING": [
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "text": "DICING",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dandelion128": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "dandelion128",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dandelion32": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "dandelion32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dandelion64": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "dandelion64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Deng-Lin MRG 2": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mrg_denglin_2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Deng-Lin MRG 4": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mrg_denglin_4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dragon": [
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "text": "Dragon",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DualRand": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "E0": [
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "text": "E0",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "EFIIX64": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called EFIIX, efiix64x48",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Explicit inversive congruential generator": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called EICG",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "F-FCSR": [
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "text": "F FCSR",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FIPS 186 PRNG": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DSA PRNG, FIPS 186-2 PRNG",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FIPS 186-2 PRNG": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called FIPS 186 generator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FISH": [
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "text": "FISH",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Fishman18": [
@@ -63,12 +401,364 @@
    "when": "2026-12-07"
   }
  ],
+ "GJrand16": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "gjrand16",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GJrand32": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "gjrand32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GJrand64": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "gjrand64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GJrand8": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "gjrand8",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Geffe generator": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Geffe",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Generalized inversive congruential generator": [
   {
    "source": "https://en.wikipedia.org/wiki/Generalized_inversive_congruential_pseudorandom_numbers",
    "text": "Generalized inversive congruential pseudorandom numbers",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Goldreich's generator": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Goldreich's PRG",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gollmann cascade": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Cascade generator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Grain": [
+  {
+   "source": "local:refs/wikipedia-lists/Stream_cipher.links.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Grain (company)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Grain v1, Grain-128",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "text": "Grain",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Grain-128a": [
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "text": "Grain 128a",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "HC-128": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called HC-256, Hc128Rng",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_random_number_generators",
+   "text": "HC-128",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "HC-256": [
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "text": "HC 256",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "HILL generator": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called HILL PRG, Håstad-Impagliazzo-Levin-Luby",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hermes8": [
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "text": "Hermes8",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hurd160": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Hurd160Engine",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hurd288": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Hurd288Engine",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Impagliazzo-Nisan-Wigderson generator": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called INW generator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "JKISS": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "jkiss",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "JKISS32": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "jkiss32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "JLKISS64": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "jlkiss64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Jenkins small fast generator": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "ranval",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "ranval64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/lemire/testingRNG/source",
+   "text": "jenkinssmall",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "KCipher-2": [
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "text": "KCipher 2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "KISS": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "kiss03",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "kiss03_64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "kiss11_32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "kiss11_64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "kiss32rot",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "kiss4691",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "kiss64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "kiss64rot",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "kiss93",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "kiss96",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mwcsc_kiss96",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mwc_kiss96",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "skiss32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "skiss64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xkiss16_awc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xkiss16sh_awc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xkiss32_awc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xkiss32_awc_rot",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xkiss32sh_awc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xkiss64_awc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xkiss8_awc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "KISS99": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called KISS 99",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "kiss99",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Knuth ran": [
@@ -95,6 +785,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Kybos": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "L'Ecuyer21": [
   {
    "source": "https://www.gnu.org/software/gsl/doc/html/rng.html",
@@ -103,12 +801,154 @@
    "when": "2026-12-07"
   }
  ],
+ "L64X128": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "lxm_64x128",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LEX": [
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "text": "LEX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LFIB4": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "lfib4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LFIB4 u64": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "lfib4_u64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "LFSR113": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "LFSR258": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "lfsr258",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LILI-128": [
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "text": "LILI 128",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Leviathan": [
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "text": "LEVIATHAN",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MCG31m1": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called VSL_BRNG_MCG31",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MCG59": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called VSL_BRNG_MCG59",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MELG19937": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "melg19937",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MELG44497": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "melg44497",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MELG607": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "melg607",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MICKEY": [
+  {
+   "source": "local:refs/wikipedia-lists/Stream_cipher.links.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:MICKEY",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MICKEY 2.0",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "text": "MICKEY",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MQ_DRBG": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Multivariate quadratic DRBG",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "MRG31k3p": [
@@ -125,6 +965,12 @@
    "text": "gsl_rng_mrg",
    "via": "authority-finds.py (pseudorandom-number-generator.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mrg_1597_2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "MTGP": [
@@ -133,6 +979,150 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "MUGI": [
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "text": "MUGI",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MULTI S01": [
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "text": "MULTI S01",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MWC1616": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mwc1616",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MWC256": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mwc256",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MWC256XXA64": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mwc256xxa64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MWC3232X": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mwc3232x",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MWC32X": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mwc32x",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MWC32XXA8": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mwc32xxa8",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MWC40XXA8": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mwc40xxa8",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MWC4159_U64": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mwc4159_u64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MWC4691": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mwc4691",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MWC64X": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mwc64x",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MWC64X_U31": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mwc64x_u31",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MWC8222": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mwc8222",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MWC8222_V2": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mwc8222_v2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MWCFP": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mwcfp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MZRAN13": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mzran13",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Marsaglia LCG (69069)": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "lcg69069",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Maximally periodic reciprocals": [
@@ -149,6 +1139,26 @@
    "text": "Random number generator algorithms gsl_rng_mt19937",
    "via": "authority-finds.py (pseudorandom-number-generator.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called mt11213b",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called VSL_BRNG_MT2203",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Micali-Schnorr generator": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Micali-Schnorr DRBG",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Middle Square Weyl Sequence RNG": [
@@ -159,12 +1169,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Mir 1": [
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "text": "Mir 1",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Mitchell-Moore": [
+  {
+   "source": "https://github.com/lemire/testingRNG/source",
+   "text": "mitchellmoore",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Mother of All": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "NLS": [
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "text": "NLS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Naor–Reingold pseudorandom function": [
@@ -196,6 +1230,82 @@
    "when": "2026-12-06"
   }
  ],
+ "Nisan's generator": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Nisan PRG, Nisan's pseudorandom generator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Nisan-Wigderson generator": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called NW generator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "OFB_DRBG": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called OFB-DRBG",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ORYX": [
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "text": "ORYX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PCG": [
+  {
+   "source": "https://github.com/lemire/testingRNG/source",
+   "text": "pcg32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "pcg32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "pcg64_xsl_rr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "pcg128",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "pcg32_dxsm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "pcg32_xsl_rr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "pcg64_64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "PCG64 DXSM": [
   {
    "source": "model memory",
@@ -204,12 +1314,98 @@
    "when": "2026-12-21"
   }
  ],
+ "Panama": [
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "text": "Panama",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Park–Miller generator": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_random_number_generators",
    "text": "Park-Miller generator",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Phelix": [
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "text": "Phelix",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Philox": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "philox2x32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "philox32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:ROCm/rocRAND library/include/rocrand",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called PHILOX4X32X10, Philox4_32_10",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pike": [
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "text": "Pike",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "QUAD": [
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "text": "QUAD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Quadratic congruential generator": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_random_number_generators",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called QCG",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "RANECU": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called RanecuEngine",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "ranecu",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "RANLUX": [
@@ -248,6 +1444,124 @@
    "text": "gsl_rng_ranlux389",
    "via": "authority-finds.py (pseudorandom-number-generator.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "swblux",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "swblux64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "RANLUX++": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ranluxpp",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "RANLUX48": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "ranlux48",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "RSA generator": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called RSA PRG, RSA pseudorandom bit generator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Rabbit": [
+  {
+   "source": "local:refs/wikipedia-lists/Stream_cipher.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "local:refs/wikipedia-lists/Stream_cipher.links.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "text": "Rabbit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ranshi": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called RanshiEngine",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "ranshi",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "RomuDuoJr": [
+  {
+   "source": "github:alvoskov/SmokeRand generators",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Romu Duo Jr, RomuDuo",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "romuduojr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "RomuMono": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "romumono",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "RomuTrio": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "romutrio",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Rule 30": [
@@ -258,6 +1572,86 @@
    "when": "2026-12-07"
   }
  ],
+ "SCREAM": [
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "text": "Scream",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SEAL": [
+  {
+   "source": "local:refs/wikipedia-lists/Stream_cipher.links.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Software-Optimized Encryption Algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "text": "SEAL",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SFC16": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "sfc16",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SFC8": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "sfc8",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SFINKS": [
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "text": "SFINKS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SHISHUA": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SHR3": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "shr3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "SLATEC": [
   {
    "source": "https://www.gnu.org/software/gsl/doc/html/rng.html",
@@ -266,12 +1660,156 @@
    "when": "2026-12-07"
   }
  ],
+ "SNOW": [
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "text": "SNOW",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SOBER": [
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "text": "SOBER",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SOBER-128": [
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "text": "SOBER 128",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SOSEMANUK": [
+  {
+   "source": "local:refs/wikipedia-lists/Stream_cipher.links.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:SOSEMANUK",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "text": "SOSEMANUK",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SSS": [
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "text": "SSS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Solitaire": [
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "text": "Solitaire",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SplitMix": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "splitmix32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "splitmix32cbc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/lemire/testingRNG/source",
+   "text": "splitmix63",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "splitmix_g1",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Stop-and-go generator": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Beth-Piper generator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Summation generator": [
   {
    "source": "https://en.wikipedia.org/wiki/Summation_generator",
    "text": "Summation generator",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Super-Duper": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called SUPER-DUPER",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "superduper73",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SuperDuper96": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "superduper96",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TRBDK3 YAEA": [
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "text": "TRBDK3 YAEA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TSC 3": [
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "text": "TSC 3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "TT800": [
@@ -290,12 +1828,122 @@
    "when": "2026-12-07"
   }
  ],
+ "Threefry": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "threefry2x64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TinyMT32": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "tinymt32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TinyMT64": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "tinymt64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TripleRand": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Trivium": [
+  {
+   "source": "local:refs/wikipedia-lists/Stream_cipher.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "local:refs/wikipedia-lists/Stream_cipher.links.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "text": "Trivium",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Twisted GFSR (TGFSR)": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called TGFSR, Twisted GFSR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Tyche": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Tyche-i, tychei",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Tyche-i": [
+  {
+   "source": "github:davidbau/seedrandom lib",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Tyche, tychei",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "VAX": [
   {
    "source": "https://www.gnu.org/software/gsl/doc/html/rng.html",
    "text": "gsl_rng_vax",
    "via": "authority-finds.py (pseudorandom-number-generator.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "VEST": [
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "text": "VEST",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "VMPC": [
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "text": "Variably Modified Permutation Composition",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Vector inversion generator": [
@@ -306,12 +1954,44 @@
    "when": "2026-12-07"
   }
  ],
+ "WELL1024a": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "well1024a",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "WG": [
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "text": "WG",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Waterman14": [
   {
    "source": "https://www.gnu.org/software/gsl/doc/html/rng.html",
    "text": "gsl_rng_waterman14",
    "via": "authority-finds.py (pseudorandom-number-generator.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Weyl": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "weyl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Wichmann-Hill": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "wich2006",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Wichmann–Hill generator": [
@@ -322,6 +2002,76 @@
    "when": "2026-12-06"
   }
  ],
+ "XDRBG": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called XOF-based DRBG",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "XSadd": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xsadd",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Xorgens": [
+  {
+   "source": "github:davidbau/seedrandom lib",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xorgens1024",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xorgens256",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xorgens512",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Yasmarang": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "yasmarang",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ZUC": [
+  {
+   "source": "wiki:Category:Stream ciphers",
+   "text": "ZUC stream cipher",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "ZUF": [
   {
    "source": "https://www.gnu.org/software/gsl/doc/html/rng.html",
@@ -330,12 +2080,1198 @@
    "when": "2026-12-07"
   }
  ],
+ "Ziff98": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "ziff98",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "a5rand": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "a5rand",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "a5rand32": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "a5rand32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "a5rand32w": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "a5rand32w",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "a5randw": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "a5randw",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "aesctr": [
+  {
+   "source": "https://github.com/lemire/testingRNG/source",
+   "text": "aesctr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "aesdec2": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "aesdec2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ara32": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "ara32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ara64": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "ara64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "arata": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "arata",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "arx32": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "arx32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "arx64": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "arx64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "arxfw16": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "arxfw16",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "arxfw16ex2": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "arxfw16ex2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "arxfw32": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "arxfw32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "arxfw64": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "arxfw64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "arxfw8": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "arxfw8",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "arxfw8ex": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "arxfw8ex",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "arxfw8ex2": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "arxfw8ex2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "arxfw8ex3": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "arxfw8ex3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "biski16": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "biski16",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "biski16_alt": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "biski16_alt",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "biski16_mul": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "biski16_mul",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "biski32": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "biski32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "biski32_alt": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "biski32_alt",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "biski64": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "biski64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "biski64_alt": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "biski64_alt",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "biski64_mul": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "biski64_mul",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "biski64sh": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "biski64sh",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "biski8": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "biski8",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "biski8_alt": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "biski8_alt",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "biski8_mul": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "biski8_mul",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "chip64": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "chip64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "combMRG96": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "combmrg96",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "efiix64x48": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "efiix64x48",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "flea32x1": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "flea32x1",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "fwfarx128ctr": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "fwfarx128ctr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "fwfarx256ctr": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "fwfarx256ctr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ghsc128": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "ghsc128",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ghsc256": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "ghsc256",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ghsc64": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "ghsc64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ghsc64_mod": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "ghsc64_mod",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ghsc64_old": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "ghsc64_old",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "gjrand": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "gmwc128": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "gmwc128",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ia": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "ia",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ibaa": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "ibaa",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "inversive congruential generator": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "hicg64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "icg64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "icg128_p2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "icg31x2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "icg64_p2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "jctr32": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "jctr32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "jctr64": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "jctr64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "komirand": [
+  {
+   "source": "github:alvoskov/SmokeRand generators",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "komirand",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "komirand16": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "komirand16",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "komirand16w": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "komirand16w",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "komirand32": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "komirand32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "komirand32w": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "komirand32w",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "komirandw": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "komirandw",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "konadare192": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "konadare192",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "kuzn": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "kuzn",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "lagged Fibonacci generator": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "alfib",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "alfib64x5",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "alfib8x5",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "alfib_lux",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "alfib_mod",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "lfib_par",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mlfib17_5",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "lehmer64": [
+  {
+   "source": "github:lemire/testingRNG source",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Lehmer 128-bit MCG",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/lemire/testingRNG/source",
+   "text": "lehmer64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "leptonflurry32x1": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "leptonflurry32x1",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "leptonflurry32x2": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "leptonflurry32x2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "leptonflurry32x4": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "leptonflurry32x4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "linear congruential generator": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "lcg_hp48",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "lcg127prime",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "lcg32sc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "lcg61prime",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "lcg64bd",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "lcg64sc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "lcg64sc2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "sezgin63",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "lrnd64_1023": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "lrnd64_1023",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "lrnd64_255": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "lrnd64_255",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mad0": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mad0",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mall16ex": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mall16ex",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mall32": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mall32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mall64": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mall64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "middle-square Weyl sequence": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "msws64x",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "msws_ctr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mrc16": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mrc16",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mrc32": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mrc32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mrc64": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mrc64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mrsf32": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mrsf32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mrsf64": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mrsf64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mtc16": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mtc16",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mtc32": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mtc32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mtc64": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mtc64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mtc64hi": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mtc64hi",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mtc8": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mtc8",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mularx128": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mularx128",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mularx128_str": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mularx128_str",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mularx128_u32": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mularx128_u32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mularx256": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mularx256",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mularx64_r2": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mularx64_r2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mularx64_u32": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mularx64_u32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mulberry32": [
+  {
+   "source": "github:alvoskov/SmokeRand generators",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Mulberry",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mulberry32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "multiply-with-carry": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mwc48xxa16",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mwc59",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mwc63x2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mwc64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mwc64k2a2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mwc64k3a3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mwc64k3a3eq",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mwc64_2p58",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "rwc16446",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "rwc32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "rwc32sm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "rwc32u48",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "rwc4157",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "rwc64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "rwc64large",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "smwc16x8",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "smwc192",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "smwc192lux",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "smwc24",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "smwc48",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "smwc48lux",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "smwc8x16",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "smwc96",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mwc128": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mwc128",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mwc128x": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mwc128x",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mwc128x_32": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mwc128x_32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mwc128xxa32": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mwc128xxa32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mwc1616p": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mwc1616p",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mwc1616x": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mwc1616x",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mwc16_32": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mwc16_32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mwc16x6": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mwc16x6",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mwc192": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mwc192",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mwc2110_u64": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "mwc2110_u64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ncombo": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "ncombo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pelican": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "pelican",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "poly96": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "poly96",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pqrng128": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "pqrng128",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pqrng32": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "pqrng32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pqrng64": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "pqrng64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "prvhash12c": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "prvhash12c",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "prvhash12cw": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "prvhash12cw",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "prvhash16c": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "prvhash16c",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "prvhash16cw": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "prvhash16cw",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "prvhash64c": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "prvhash64c",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "prvhash64cw": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "prvhash64cw",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "r1279": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "r1279",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ran": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "ran",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ran2": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "ran2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "rand48": [
@@ -354,12 +3290,494 @@
    "when": "2026-12-07"
   }
  ],
+ "ranlim32": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "ranlim32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ranq1": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "ranq1",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ranq2": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "ranq2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ranrot16tiny": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "ranrot16tiny",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ranrot32": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "ranrot32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ranrot32tiny": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "ranrot32tiny",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ranrot64tiny": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "ranrot64tiny",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ranrot8tiny": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "ranrot8tiny",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ranrot_bi": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "ranrot_bi",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rapidrand128": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "rapidrand128",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rc4ok": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "rc4ok",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rge256ex": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "rge256ex",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rge256exctr": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "rge256exctr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rge256lite": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "rge256lite",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rge512ex": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "rge512ex",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rge512exctr": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "rge512exctr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "romuduojrw": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "romuduojrw",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sapparot": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "sapparot",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sapparot2": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "sapparot2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sapparot2_64": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "sapparot2_64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "seiran128": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "seiran128",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sfc32": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Small Fast Chaotic 32",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "sfc32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "shioi128": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "shioi128",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sirius128": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "sirius128",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sirius64": [
+  {
+   "source": "https://github.com/lemire/testingRNG/source",
+   "text": "sirius64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "sirius64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sqxor": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "sqxor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sqxor32": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "sqxor32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "stormdrop": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "stormdrop",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "subtract with carry": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "cswb4288",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "cswb4288_64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "superduper64": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "superduper64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "swb": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "swb",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "swb53dec": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "swb53dec",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "swb64sc": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "swb64sc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "swblarge": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "swblarge",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "swbmwc32": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "swbmwc32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "swbmwc64": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "swbmwc64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "swbw": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "swbw",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tf0_128": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "tf0_128",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tf0_32": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "tf0_32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tf0_32sc2": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "tf0_32sc2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tf0_32sc3": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "tf0_32sc3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tf0_64": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "tf0_64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tf0_64sc": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "tf0_64sc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tf0_64sc2": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "tf0_64sc2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tf0_ctr128": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "tf0_ctr128",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tf0_ctr64": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "tf0_ctr64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tf0_ctr64_v2": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "tf0_ctr64_v2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tf0duper32": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "tf0duper32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tf0duper64": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "tf0duper64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tf0mwc64": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "tf0mwc64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "thurst": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "thurst",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "transputer": [
   {
    "source": "https://www.gnu.org/software/gsl/doc/html/rng.html",
    "text": "gsl_rng_transputer",
    "via": "authority-finds.py (pseudorandom-number-generator.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "trivium32": [
+  {
+   "source": "https://github.com/lemire/testingRNG/source",
+   "text": "trivium32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "trivium64": [
+  {
+   "source": "https://github.com/lemire/testingRNG/source",
+   "text": "trivium64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tt1600mrt": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "tt1600mrt",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tychei64w": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "tychei64w",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tylo64": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "tylo64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ultra": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "ultra",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ultra64": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "ultra64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "uni": [
@@ -378,12 +3796,600 @@
    "when": "2026-12-07"
   }
  ],
+ "v3b": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "v3b",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "w1rand": [
+  {
+   "source": "https://github.com/lemire/testingRNG/source",
+   "text": "w1rand",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "w1rand",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "wob2m": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "wob2m",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "wyrand": [
+  {
+   "source": "github:alvoskov/SmokeRand generators",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:lemire/testingRNG source",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called wyhash RNG, wyhash rng, wyhash64 RNG",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/lemire/testingRNG/source",
+   "text": "wyrand",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "wyrand",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xabc16": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xabc16",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xabc32": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xabc32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xabc64": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xabc64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xabc8": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xabc8",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xormix32": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xormix32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xormix64": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xormix64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xormix64ctr": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xormix64ctr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xoroshiro": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xoroshiro128aox",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xoroshiro128pp_vec",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xoroshiro48w16ppp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xoroshiro48w8ppp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xoroshiro64aox",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xoroshiro64w16pp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xoroshiro1024st": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xoroshiro1024st",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xoroshiro1024stst": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xoroshiro1024stst",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xoroshiro32": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xoroshiro32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xoroshiro32++": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xoroshiro32pp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xoroshiro64*": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xoroshiro64st",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xoroshiro64**": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xoroshiro64stst",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xoroshiro64++": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xoroshiro64pp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xorrot128": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xorrot128",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xorrot128mn": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xorrot128mn",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xorrot128w32": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xorrot128w32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xorrot128w32mrt": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xorrot128w32mrt",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xorrot160": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xorrot160",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xorrot24": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xorrot24",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xorrot256": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xorrot256",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xorrot256mrt": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xorrot256mrt",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xorrot32": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xorrot32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xorrot320": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xorrot320",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xorrot512": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xorrot512",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xorrot512mrt": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xorrot512mrt",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xorrot64": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xorrot64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xorrot64mn": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xorrot64mn",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xorrot64mrt": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xorrot64mrt",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xorrot64w16": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xorrot64w16",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xorrot64w16nn": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xorrot64w16nn",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xorrot64w32": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xorrot64w32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xorrot64w32mn": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xorrot64w32mn",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xorrot64w8arx": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xorrot64w8arx",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xorrot64w8sc": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xorrot64w8sc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xorshift": [
+  {
+   "source": "https://github.com/lemire/testingRNG/source",
+   "text": "xorshift-k4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/lemire/testingRNG/source",
+   "text": "xorshift-k5",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xorshift128rp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xorshift192",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xorshift256",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xorshift320",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xorshift1024+": [
+  {
+   "source": "https://github.com/lemire/testingRNG/source",
+   "text": "xorshift1024plus",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xorshift128pp": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xorshift128pp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xorshift160": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xorshift160",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xorshift64": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xorshift64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xorshift64st": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xorshift64st",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xorshift7": [
+  {
+   "source": "github:davidbau/seedrandom lib",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xorshift7",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xorshift96": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xorshift96",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "xorshiftr+": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_random_number_generators",
    "text": "xorshiftr+",
    "via": "authority-finds.py (pseudorandom-number-generator.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "xorwow": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xorwow_mod",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xorwow_w64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xoshiro128+": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xoshiro128p",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xoshiro128++": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xoshiro128pp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xoshiro256**": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xoshiro128aox",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xoshiro256++": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xoshiro256pp_mod",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xoshiro512++": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xoshiro512pp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xtea2_64": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "xtea2_64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "zibri128": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "zibri128",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "zibri128ex": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "zibri128ex",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "zibri192": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "zibri192",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "zibri192ex": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "zibri192ex",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "zibri64ex": [
+  {
+   "source": "https://github.com/alvoskov/SmokeRand/generators",
+   "text": "zibri64ex",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ]
 }

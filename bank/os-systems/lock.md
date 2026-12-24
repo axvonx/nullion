@@ -25,6 +25,14 @@ id: lock · domain: os-systems · status: approved
 - global interpreter lock | GIL
 - counting semaphore
 - binary semaphore
+- Kernel mutex (auto)
+- DistributedMutex (auto)
+- RLock (auto)
+- ReentrantReadWriteLock (auto)
+- Kernel semaphore (auto)
+- ZooKeeper lock (auto)
+- Inode lock (auto)
+- Page table lock (auto)
 
 ## Memory leak
 - recursive mutex | reentrant lock | reentrant mutex | recursive lock | ReentrantLock | std::recursive_mutex
@@ -46,6 +54,7 @@ id: lock · domain: os-systems · status: approved
 - latch
 - intrinsic lock | monitor lock | Monitor | Monitor (synchronization)
 - named mutex
+- ShedLock (auto)
 
 ## Race condition
 - MCS lock | mellor-crummey scott lock | Mellor-Crummey and Scott lock | mcs_spinlock
@@ -139,6 +148,46 @@ id: lock · domain: os-systems · status: approved
   note: Dice & Kogan, 2020: a TAS fast path that fissions into an MCS-like slow path.
 - Robust Mutex | Setting the Mutex's Robust Attribute (auto)
 - Suzuki–Kasami algorithm (auto)
+- AHMCS lock (auto)
+- C-BO-MCS lock (auto)
+- HCLH lock | hierarchical CLH lock (auto)
+- K42 lock (auto)
+- Kessels' algorithm (auto)
+- MCS-TP lock (auto)
+- Mutexee (auto)
+- RH lock (auto)
+- SRCU | sleepable RCU | sleepable read-copy update (auto)
+- Batch oplock (auto)
+- Black-white bakery algorithm (auto)
+- Bulk update lock (auto)
+- Filter oplock (auto)
+- Folio lock (auto)
+- lck_rw (auto)
+- Lockref (auto)
+- Open file description lock | OFD lock (auto)
+- Remote Core Locking | RCL (auto)
+- schema stability lock (auto)
+- tournament lock (auto)
+- mtx_pool (auto)
+- Burns-Lamport algorithm (auto)
+- Chubby lock (auto)
+- MicroLock (auto)
+- reader-writer spinlock (auto)
+- timed mutex (auto)
+- BRAVO lock (auto)
+- Lamport's fast mutex (auto)
+- OSSpinLock (auto)
+- RTNL lock (auto)
+- Yang-Anderson lock (auto)
+- etcd lock (auto)
+- Fenced lock (auto)
+- File lease (auto)
+- Metadata lock (auto)
+- mmap_lock | mmap_sem (auto)
+- Opportunistic lock (auto)
+- os_unfair_lock (auto)
+- per-VMA lock (auto)
+- tasklist_lock (auto)
 
 ## Bit Flip
 - Malthusian lock
@@ -146,4 +195,14 @@ id: lock · domain: os-systems · status: approved
 
 ## Inbox
 - Data Locking (suggested: race)
-- mtx_pool (suggested: leak)
+- Chubby (suggested: race)
+- Consul lock (suggested: race)
+- Lamport's fast mutual exclusion (suggested: race)
+- RWMutex (suggested: leak)
+- Redisson lock (suggested: race)
+- lck_mtx (suggested: heisenbug)
+- rename_lock (suggested: heisenbug)
+- runqueue lock (suggested: race)
+- std::timed_mutex (suggested: leak)
+- zone lock (suggested: race)
+- Byte-range lock (suggested: race)

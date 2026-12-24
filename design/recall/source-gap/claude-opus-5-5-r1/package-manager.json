@@ -1,0 +1,447 @@
+{
+ "cid": "package-manager",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Language ecosystems outside the corpus trees",
+   "why": "The trees cover only C, Python, Rust, Java and kernel code, and Nix's package-management directory holds system tools, so managers for Haskell, Swift, .NET, Lua, Dart, Julia, Lisp and similar languages are never listed.",
+   "answers": [
+    {
+     "name": "cabal-install",
+     "aliases": [
+      "Cabal",
+      "cabal"
+     ]
+    },
+    {
+     "name": "CocoaPods",
+     "aliases": [
+      "pod"
+     ]
+    },
+    {
+     "name": "Carthage",
+     "aliases": []
+    },
+    {
+     "name": "Swift Package Manager",
+     "aliases": [
+      "SwiftPM",
+      "SPM"
+     ]
+    },
+    {
+     "name": "NuGet",
+     "aliases": []
+    },
+    {
+     "name": "Paket",
+     "aliases": []
+    },
+    {
+     "name": "LuaRocks",
+     "aliases": []
+    },
+    {
+     "name": "pub",
+     "aliases": [
+      "Dart pub"
+     ]
+    },
+    {
+     "name": "Quicklisp",
+     "aliases": []
+    },
+    {
+     "name": "Nimble",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Package management systems",
+     "path": "",
+     "why": "enumerates managers across languages"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_software_package_management_systems",
+     "path": "",
+     "why": "application-level section lists per-language managers"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "per-language package manager fields"
+    }
+   ]
+  },
+  {
+   "kind": "Managers of small or independent Linux distros",
+   "why": "Repology is sampled only from ALT and openSUSE, both RPM-based, so native tools of Solus, Clear Linux, CRUX, Pardus and similar distros are missed.",
+   "answers": [
+    {
+     "name": "eopkg",
+     "aliases": []
+    },
+    {
+     "name": "swupd",
+     "aliases": []
+    },
+    {
+     "name": "urpmi",
+     "aliases": []
+    },
+    {
+     "name": "PiSi",
+     "aliases": []
+    },
+    {
+     "name": "Conary",
+     "aliases": []
+    },
+    {
+     "name": "pkgutils",
+     "aliases": []
+    },
+    {
+     "name": "tazpkg",
+     "aliases": []
+    },
+    {
+     "name": "Sorcery",
+     "aliases": []
+    },
+    {
+     "name": "Entropy",
+     "aliases": [
+      "equo"
+     ]
+    },
+    {
+     "name": "Paludis",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Free package management systems",
+     "path": "",
+     "why": "lists distro-native managers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_software_package_management_systems",
+     "path": "",
+     "why": "binary and source distro sections"
+    }
+   ]
+  },
+  {
+   "kind": "Front ends and AUR helpers",
+   "why": "The sources list core packaging tools, not the community front ends layered on top of them, so wrappers and helpers named by their own project names are absent.",
+   "answers": [
+    {
+     "name": "yay",
+     "aliases": []
+    },
+    {
+     "name": "paru",
+     "aliases": []
+    },
+    {
+     "name": "pikaur",
+     "aliases": []
+    },
+    {
+     "name": "yaourt",
+     "aliases": []
+    },
+    {
+     "name": "Pamac",
+     "aliases": []
+    },
+    {
+     "name": "Octopi",
+     "aliases": []
+    },
+    {
+     "name": "aptitude",
+     "aliases": []
+    },
+    {
+     "name": "Synaptic",
+     "aliases": [
+      "Synaptic Package Manager"
+     ]
+    },
+    {
+     "name": "nala",
+     "aliases": []
+    },
+    {
+     "name": "PackageKit",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://wiki.archlinux.org/title/AUR_helpers",
+     "path": "",
+     "why": "enumerates AUR helpers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://wiki.archlinux.org/title/Pacman/Tips_and_tricks",
+     "path": "",
+     "why": "lists graphical pacman front ends"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Linux package management-related software",
+     "path": "",
+     "why": "APT and RPM front ends"
+    }
+   ]
+  },
+  {
+   "kind": "Proprietary and historical Unix systems",
+   "why": "The sources are current open-source repos, so vendor Unix tools from HP-UX, IRIX, Tru64 and Solaris never appear in them.",
+   "answers": [
+    {
+     "name": "Software Distributor",
+     "aliases": [
+      "SD-UX",
+      "swinstall"
+     ]
+    },
+    {
+     "name": "inst",
+     "aliases": [
+      "IRIX inst",
+      "Software Manager",
+      "swmgr"
+     ]
+    },
+    {
+     "name": "setld",
+     "aliases": []
+    },
+    {
+     "name": "installp",
+     "aliases": []
+    },
+    {
+     "name": "Image Packaging System",
+     "aliases": [
+      "IPS",
+      "pkg(5)"
+     ]
+    },
+    {
+     "name": "SVR4 packaging",
+     "aliases": [
+      "pkgadd"
+     ]
+    },
+    {
+     "name": "pkgsrc",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_software_package_management_systems",
+     "path": "",
+     "why": "proprietary Unix section"
+    },
+    {
+     "kind": "local",
+     "ref": "src/illumos-gate",
+     "path": "usr/src/cmd/svr4pkg",
+     "why": "SVR4 pkg tools"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/os-family-tree",
+     "path": "",
+     "why": "vendor Unix lineage"
+    }
+   ]
+  },
+  {
+   "kind": "Niche platforms: jailbreak iOS, Haiku, Android terminals, routers, legacy macOS",
+   "why": "No source covers jailbroken iOS, Haiku, Termux, embedded router firmware or the Fink-era Mac, so their managers stay invisible.",
+   "answers": [
+    {
+     "name": "Cydia",
+     "aliases": []
+    },
+    {
+     "name": "Sileo",
+     "aliases": []
+    },
+    {
+     "name": "Zebra",
+     "aliases": []
+    },
+    {
+     "name": "opkg",
+     "aliases": []
+    },
+    {
+     "name": "ipkg",
+     "aliases": []
+    },
+    {
+     "name": "Entware",
+     "aliases": []
+    },
+    {
+     "name": "pkgman",
+     "aliases": [
+      "Haiku pkgman"
+     ]
+    },
+    {
+     "name": "HaikuDepot",
+     "aliases": []
+    },
+    {
+     "name": "Fink",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_software_package_management_systems",
+     "path": "",
+     "why": "covers embedded and mobile managers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:IOS jailbreaking",
+     "path": "",
+     "why": "Cydia, Sileo, Zebra"
+    }
+   ]
+  },
+  {
+   "kind": "Recent Python and JS tools (2020s)",
+   "why": "The snapshot trees and wiki categories lag new projects, so recently launched managers are underrepresented.",
+   "answers": [
+    {
+     "name": "uv",
+     "aliases": []
+    },
+    {
+     "name": "pixi",
+     "aliases": []
+    },
+    {
+     "name": "Bun",
+     "aliases": []
+    },
+    {
+     "name": "Rye",
+     "aliases": []
+    },
+    {
+     "name": "PDM",
+     "aliases": []
+    },
+    {
+     "name": "Pipenv",
+     "aliases": []
+    },
+    {
+     "name": "pipx",
+     "aliases": []
+    },
+    {
+     "name": "micromamba",
+     "aliases": []
+    },
+    {
+     "name": "Bower",
+     "aliases": []
+    },
+    {
+     "name": "jspm",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://packaging.python.org/en/latest/key_projects/",
+     "path": "",
+     "why": "lists Python installers and project managers"
+    },
+    {
+     "kind": "local",
+     "ref": "src/awesome-javascript",
+     "path": "README.md",
+     "why": "Package Managers section"
+    }
+   ]
+  },
+  {
+   "kind": "Third-party Windows managers",
+   "why": "The win32 tree documents only Microsoft APIs, and the Windows software category is too broad for a depth-limited harvest to reach community managers.",
+   "answers": [
+    {
+     "name": "winget",
+     "aliases": [
+      "Windows Package Manager"
+     ]
+    },
+    {
+     "name": "Chocolatey",
+     "aliases": [
+      "choco"
+     ]
+    },
+    {
+     "name": "Scoop",
+     "aliases": []
+    },
+    {
+     "name": "Npackd",
+     "aliases": []
+    },
+    {
+     "name": "AppGet",
+     "aliases": []
+    },
+    {
+     "name": "PackageManagement",
+     "aliases": [
+      "OneGet"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_software_package_management_systems",
+     "path": "",
+     "why": "Microsoft Windows section"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows package management systems",
+     "path": "",
+     "why": "dedicated category"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,456 @@
+{
+ "cid": "gpu-microarchitecture",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Arm Mali and Imagination PowerVR architecture generations",
+   "why": "The harvested kernel listings cover only radeon, nouveau and msm/adreno, so the panfrost, lima and imagination DRM drivers, which name the licensable mobile GPU architectures, were never read.",
+   "answers": [
+    {
+     "name": "Utgard",
+     "aliases": [
+      "Mali Utgard"
+     ]
+    },
+    {
+     "name": "Midgard",
+     "aliases": [
+      "Mali Midgard"
+     ]
+    },
+    {
+     "name": "Bifrost",
+     "aliases": [
+      "Mali Bifrost"
+     ]
+    },
+    {
+     "name": "Valhall",
+     "aliases": [
+      "Mali Valhall"
+     ]
+    },
+    {
+     "name": "PowerVR Rogue",
+     "aliases": [
+      "Rogue",
+      "Series6"
+     ]
+    },
+    {
+     "name": "PowerVR SGX",
+     "aliases": [
+      "SGX",
+      "Series5"
+     ]
+    },
+    {
+     "name": "PowerVR MBX",
+     "aliases": [
+      "MBX"
+     ]
+    },
+    {
+     "name": "Furian",
+     "aliases": [
+      "PowerVR Furian",
+      "Series8XT"
+     ]
+    },
+    {
+     "name": "Albiorix",
+     "aliases": [
+      "PowerVR Albiorix"
+     ]
+    },
+    {
+     "name": "Photon",
+     "aliases": [
+      "PowerVR Photon"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "drivers/gpu/drm/panfrost",
+     "why": "Midgard/Bifrost/Valhall feature tables"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "drivers/gpu/drm/imagination",
+     "why": "PowerVR Rogue driver"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Arm Holdings",
+     "path": "",
+     "why": "Mali architecture pages"
+    }
+   ]
+  },
+  {
+   "kind": "Pre-2000s PC 3D accelerator families",
+   "why": "The Linux DRM listings and the microarchitecture categories start at the unified-shader era, and 1990s accelerators survive mainly in fbdev drivers and retro wiki pages.",
+   "answers": [
+    {
+     "name": "Voodoo Graphics",
+     "aliases": [
+      "Voodoo",
+      "SST-1",
+      "3dfx Voodoo"
+     ]
+    },
+    {
+     "name": "Voodoo2",
+     "aliases": [
+      "SST-2"
+     ]
+    },
+    {
+     "name": "Rage",
+     "aliases": [
+      "ATI Rage",
+      "Mach64 Rage"
+     ]
+    },
+    {
+     "name": "Permedia",
+     "aliases": [
+      "3Dlabs Permedia"
+     ]
+    },
+    {
+     "name": "Vérité",
+     "aliases": [
+      "Verite",
+      "Rendition Verite"
+     ]
+    },
+    {
+     "name": "ViRGE",
+     "aliases": [
+      "S3 ViRGE"
+     ]
+    },
+    {
+     "name": "Savage",
+     "aliases": [
+      "S3 Savage"
+     ]
+    },
+    {
+     "name": "NV1",
+     "aliases": [
+      "Nvidia NV1"
+     ]
+    },
+    {
+     "name": "Riva",
+     "aliases": [
+      "RIVA 128",
+      "Riva TNT"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "drivers/video/fbdev",
+     "why": "tdfxfb, atyfb, pm2fb, s3fb, savage, rivafb"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Graphics cards",
+     "path": "",
+     "why": "retro accelerator families"
+    }
+   ]
+  },
+  {
+   "kind": "AI and dataflow accelerator architectures",
+   "why": "The harvested sources are graphics drivers and GPU or CPU microarchitecture categories, so accelerators under drivers/accel and vendor AI chip pages were never searched.",
+   "answers": [
+    {
+     "name": "Graphcore IPU",
+     "aliases": [
+      "IPU",
+      "Colossus"
+     ]
+    },
+    {
+     "name": "Wafer Scale Engine",
+     "aliases": [
+      "WSE",
+      "Cerebras WSE"
+     ]
+    },
+    {
+     "name": "Gaudi",
+     "aliases": [
+      "Habana Gaudi"
+     ]
+    },
+    {
+     "name": "Goya",
+     "aliases": [
+      "Habana Goya"
+     ]
+    },
+    {
+     "name": "Tensix",
+     "aliases": [
+      "Tenstorrent Tensix"
+     ]
+    },
+    {
+     "name": "Grayskull",
+     "aliases": []
+    },
+    {
+     "name": "Wormhole",
+     "aliases": []
+    },
+    {
+     "name": "Blackhole",
+     "aliases": []
+    },
+    {
+     "name": "XDNA",
+     "aliases": [
+      "AMD XDNA",
+      "AIE"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "drivers/accel",
+     "why": "habanalabs, amdxdna, ivpu drivers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:AI accelerators",
+     "path": "",
+     "why": "IPU, WSE, Gaudi pages"
+    }
+   ]
+  },
+  {
+   "kind": "Video game console GPU designs",
+   "why": "Console GPUs are custom designs that have no upstream Linux driver and rarely sit in the microarchitecture categories; emulator sources are where they are named.",
+   "answers": [
+    {
+     "name": "Xenos",
+     "aliases": []
+    },
+    {
+     "name": "RSX",
+     "aliases": [
+      "Reality Synthesizer"
+     ]
+    },
+    {
+     "name": "Latte",
+     "aliases": []
+    },
+    {
+     "name": "Flipper",
+     "aliases": []
+    },
+    {
+     "name": "Hollywood",
+     "aliases": []
+    },
+    {
+     "name": "Reality Coprocessor",
+     "aliases": [
+      "RCP",
+      "Reality Display Processor",
+      "RDP"
+     ]
+    },
+    {
+     "name": "Graphics Synthesizer",
+     "aliases": [
+      "GS"
+     ]
+    },
+    {
+     "name": "NV2A",
+     "aliases": []
+    },
+    {
+     "name": "PowerVR CLX2",
+     "aliases": [
+      "CLX2",
+      "Holly"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/mame",
+     "why": "console GPU emulation names"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Graphics chips",
+     "path": "",
+     "why": "console GPU articles"
+    }
+   ]
+  },
+  {
+   "kind": "Other embedded SoC GPU lines",
+   "why": "These vendors' drivers (etnaviv, vc4, v3d, lima) and Apple's out-of-tree GPU are outside the three DRM directories that were listed.",
+   "answers": [
+    {
+     "name": "VideoCore IV",
+     "aliases": [
+      "VideoCore",
+      "VC4"
+     ]
+    },
+    {
+     "name": "VideoCore VI",
+     "aliases": [
+      "V3D"
+     ]
+    },
+    {
+     "name": "Vivante GCxxxx",
+     "aliases": [
+      "Vivante",
+      "GC"
+     ]
+    },
+    {
+     "name": "G13",
+     "aliases": [
+      "Apple G13",
+      "AGX"
+     ]
+    },
+    {
+     "name": "G14",
+     "aliases": [
+      "Apple G14"
+     ]
+    },
+    {
+     "name": "G15",
+     "aliases": [
+      "Apple G15"
+     ]
+    },
+    {
+     "name": "G16",
+     "aliases": [
+      "Apple G16"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "drivers/gpu/drm/etnaviv",
+     "why": "Vivante GC cores"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "drivers/gpu/drm/v3d",
+     "why": "Broadcom VideoCore"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Apple_silicon",
+     "path": "",
+     "why": "Apple GPU generations"
+    }
+   ]
+  },
+  {
+   "kind": "Newly announced generations (2024–2026)",
+   "why": "The radeon and nouveau drivers are legacy, and the wiki categories lag behind recent vendor roadmap announcements.",
+   "answers": [
+    {
+     "name": "Rubin",
+     "aliases": [
+      "Nvidia Rubin"
+     ]
+    },
+    {
+     "name": "Feynman",
+     "aliases": []
+    },
+    {
+     "name": "RDNA 4",
+     "aliases": [
+      "RDNA4",
+      "GFX12"
+     ]
+    },
+    {
+     "name": "CDNA 4",
+     "aliases": [
+      "CDNA4"
+     ]
+    },
+    {
+     "name": "UDNA",
+     "aliases": []
+    },
+    {
+     "name": "Xe3",
+     "aliases": [
+      "Celestial"
+     ]
+    },
+    {
+     "name": "Xe3P",
+     "aliases": [
+      "Xe3-HPC"
+     ]
+    },
+    {
+     "name": "Xe2",
+     "aliases": [
+      "Battlemage",
+      "Xe2-HPG"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "drivers/gpu/drm/xe",
+     "why": "Xe2/Xe3 platforms"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "drivers/gpu/drm/amd/amdgpu",
+     "why": "gfx12 / RDNA 4"
+    },
+    {
+     "kind": "local",
+     "ref": "src/llvm",
+     "path": "llvm/lib/Target/AMDGPU",
+     "why": "GFX generation names"
+    }
+   ]
+  }
+ ]
+}

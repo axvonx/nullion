@@ -1,0 +1,707 @@
+{
+ "cid": "computational-model",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Neural network models",
+   "why": "The sources cover automata, logic and process calculi, while neural architectures sit under Wikipedia's separate machine learning category trees.",
+   "answers": [
+    {
+     "name": "Hopfield network",
+     "aliases": [
+      "Hopfield net",
+      "Hopfield model"
+     ]
+    },
+    {
+     "name": "Boltzmann machine",
+     "aliases": [
+      "Sherrington-Kirkpatrick model with external field",
+      "stochastic Hopfield network"
+     ]
+    },
+    {
+     "name": "Restricted Boltzmann machine",
+     "aliases": [
+      "RBM",
+      "harmonium"
+     ]
+    },
+    {
+     "name": "Spiking neural network",
+     "aliases": [
+      "SNN",
+      "spiking neural net"
+     ]
+    },
+    {
+     "name": "McCulloch-Pitts neuron",
+     "aliases": [
+      "MCP neuron",
+      "threshold logic unit",
+      "McCulloch-Pitts model"
+     ]
+    },
+    {
+     "name": "Neural Turing machine",
+     "aliases": [
+      "NTM"
+     ]
+    },
+    {
+     "name": "Differentiable neural computer",
+     "aliases": [
+      "DNC"
+     ]
+    },
+    {
+     "name": "Echo state network",
+     "aliases": [
+      "ESN"
+     ]
+    },
+    {
+     "name": "Liquid state machine",
+     "aliases": [
+      "LSM"
+     ]
+    },
+    {
+     "name": "Recurrent neural network",
+     "aliases": [
+      "RNN",
+      "recurrent neural net"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Neural network architectures",
+     "path": "",
+     "why": "lists named network models"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Types_of_artificial_neural_networks",
+     "path": "",
+     "why": "long enumeration of network types"
+    }
+   ]
+  },
+  {
+   "kind": "Quantum computation models",
+   "why": "Quantum models are filed under quantum computing and quantum information categories, not under the classical automata and calculi categories harvested.",
+   "answers": [
+    {
+     "name": "Quantum circuit",
+     "aliases": [
+      "quantum circuit model",
+      "gate model",
+      "quantum gate model"
+     ]
+    },
+    {
+     "name": "Quantum Turing machine",
+     "aliases": [
+      "QTM",
+      "universal quantum computer"
+     ]
+    },
+    {
+     "name": "Adiabatic quantum computation",
+     "aliases": [
+      "AQC",
+      "adiabatic quantum computing"
+     ]
+    },
+    {
+     "name": "One-way quantum computer",
+     "aliases": [
+      "measurement-based quantum computation",
+      "MBQC",
+      "cluster state model"
+     ]
+    },
+    {
+     "name": "Topological quantum computer",
+     "aliases": [
+      "topological quantum computation",
+      "anyonic quantum computation"
+     ]
+    },
+    {
+     "name": "Boson sampling",
+     "aliases": [
+      "BosonSampling"
+     ]
+    },
+    {
+     "name": "Quantum walk",
+     "aliases": [
+      "quantum random walk"
+     ]
+    },
+    {
+     "name": "Linear optical quantum computing",
+     "aliases": [
+      "LOQC",
+      "KLM protocol"
+     ]
+    },
+    {
+     "name": "Deterministic quantum computation with one qubit",
+     "aliases": [
+      "DQC1",
+      "one clean qubit model"
+     ]
+    },
+    {
+     "name": "ZX-calculus",
+     "aliases": [
+      "ZX calculus"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Quantum computing",
+     "path": "",
+     "why": "holds the quantum model articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Quantum_computing",
+     "path": "",
+     "why": "has a section on models of computation"
+    }
+   ]
+  },
+  {
+   "kind": "Parallel, external-memory and big-data cost models",
+   "why": "These come from algorithm engineering and parallel computing papers and are filed under parallel computing or analysis of algorithms.",
+   "answers": [
+    {
+     "name": "Bulk synchronous parallel",
+     "aliases": [
+      "BSP",
+      "BSP model"
+     ]
+    },
+    {
+     "name": "LogP machine",
+     "aliases": [
+      "LogP",
+      "LogP model"
+     ]
+    },
+    {
+     "name": "Parallel random-access machine",
+     "aliases": [
+      "PRAM",
+      "parallel RAM"
+     ]
+    },
+    {
+     "name": "External memory model",
+     "aliases": [
+      "I/O model",
+      "disk access model",
+      "DAM model"
+     ]
+    },
+    {
+     "name": "Cache-oblivious model",
+     "aliases": [
+      "ideal cache model",
+      "ideal-cache model"
+     ]
+    },
+    {
+     "name": "MapReduce",
+     "aliases": [
+      "map-reduce",
+      "MapReduce model"
+     ]
+    },
+    {
+     "name": "Massively parallel computation",
+     "aliases": [
+      "MPC model",
+      "massively parallel computation model"
+     ]
+    },
+    {
+     "name": "Streaming model",
+     "aliases": [
+      "data stream model",
+      "turnstile model"
+     ]
+    },
+    {
+     "name": "Cell-probe model",
+     "aliases": [
+      "cell probe model"
+     ]
+    },
+    {
+     "name": "Pregel model",
+     "aliases": [
+      "Pregel",
+      "vertex-centric model",
+      "think like a vertex"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Parallel computing",
+     "path": "",
+     "why": "covers BSP, LogP and PRAM"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Analysis of parallel algorithms",
+     "path": "",
+     "why": "parallel cost models"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Model_of_computation",
+     "path": "",
+     "why": "overview list of models"
+    }
+   ]
+  },
+  {
+   "kind": "Natural and unconventional computing models",
+   "why": "Models inspired by biology, chemistry and physics are filed under natural, DNA or unconventional computing rather than automata.",
+   "answers": [
+    {
+     "name": "Chemical reaction network",
+     "aliases": [
+      "CRN",
+      "chemical reaction network model"
+     ]
+    },
+    {
+     "name": "P system",
+     "aliases": [
+      "membrane system",
+      "membrane computing"
+     ]
+    },
+    {
+     "name": "Abstract Tile Assembly Model",
+     "aliases": [
+      "aTAM",
+      "tile assembly model"
+     ]
+    },
+    {
+     "name": "Splicing system",
+     "aliases": [
+      "H system",
+      "Head splicing system"
+     ]
+    },
+    {
+     "name": "Billiard-ball computer",
+     "aliases": [
+      "billiard ball model",
+      "conservative logic circuit"
+     ]
+    },
+    {
+     "name": "General purpose analog computer",
+     "aliases": [
+      "GPAC",
+      "Shannon's GPAC"
+     ]
+    },
+    {
+     "name": "Population protocol",
+     "aliases": [
+      "population protocols"
+     ]
+    },
+    {
+     "name": "Chemical abstract machine",
+     "aliases": [
+      "CHAM"
+     ]
+    },
+    {
+     "name": "Sticker system",
+     "aliases": [
+      "sticker model",
+      "sticker systems"
+     ]
+    },
+    {
+     "name": "Amorphous computing",
+     "aliases": [
+      "amorphous computer"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Unconventional_computing",
+     "path": "",
+     "why": "surveys the unconventional models"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Natural_computing",
+     "path": "",
+     "why": "surveys nature-inspired models"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Classes of computers",
+     "path": "",
+     "why": "includes physical and unconventional computers"
+    }
+   ]
+  },
+  {
+   "kind": "Circuit, decision and communication models",
+   "why": "Non-uniform and query models belong to circuit and communication complexity, which the harvested categories do not enumerate.",
+   "answers": [
+    {
+     "name": "Boolean circuit",
+     "aliases": [
+      "Boolean circuit model"
+     ]
+    },
+    {
+     "name": "Arithmetic circuit",
+     "aliases": [
+      "algebraic circuit",
+      "arithmetic circuit model"
+     ]
+    },
+    {
+     "name": "Decision tree model",
+     "aliases": [
+      "decision tree",
+      "query model"
+     ]
+    },
+    {
+     "name": "Algebraic decision tree",
+     "aliases": [
+      "algebraic decision tree model"
+     ]
+    },
+    {
+     "name": "Branching program",
+     "aliases": [
+      "binary decision diagram",
+      "BDD"
+     ]
+    },
+    {
+     "name": "Sorting network",
+     "aliases": [
+      "comparator network"
+     ]
+    },
+    {
+     "name": "Threshold circuit",
+     "aliases": [
+      "majority circuit"
+     ]
+    },
+    {
+     "name": "Straight-line program",
+     "aliases": [
+      "SLP",
+      "straight line program"
+     ]
+    },
+    {
+     "name": "Communication complexity model",
+     "aliases": [
+      "Yao's model",
+      "two-party communication model"
+     ]
+    },
+    {
+     "name": "Span program",
+     "aliases": [
+      "monotone span program"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Circuit complexity",
+     "path": "",
+     "why": "circuit models"
+    },
+    {
+     "kind": "local",
+     "ref": "src/complexity-zoology",
+     "path": "",
+     "why": "class descriptions name the underlying models"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/dads-terms.tsv",
+     "path": "",
+     "why": "NIST dictionary includes models of computation"
+    }
+   ]
+  },
+  {
+   "kind": "Dataflow and embedded-system design models",
+   "why": "These come from signal processing and embedded design literature, and many variants have no Wikipedia article of their own.",
+   "answers": [
+    {
+     "name": "Synchronous dataflow",
+     "aliases": [
+      "SDF",
+      "synchronous data flow",
+      "static dataflow"
+     ]
+    },
+    {
+     "name": "Cyclo-static dataflow",
+     "aliases": [
+      "CSDF"
+     ]
+    },
+    {
+     "name": "Boolean dataflow",
+     "aliases": [
+      "BDF",
+      "Boolean-controlled dataflow"
+     ]
+    },
+    {
+     "name": "Dynamic dataflow",
+     "aliases": [
+      "DDF"
+     ]
+    },
+    {
+     "name": "Scenario-aware dataflow",
+     "aliases": [
+      "SADF"
+     ]
+    },
+    {
+     "name": "Parameterized synchronous dataflow",
+     "aliases": [
+      "PSDF",
+      "parameterized dataflow"
+     ]
+    },
+    {
+     "name": "Synchronous reactive model",
+     "aliases": [
+      "synchronous-reactive",
+      "SR model"
+     ]
+    },
+    {
+     "name": "Discrete event model",
+     "aliases": [
+      "discrete-event",
+      "DE model",
+      "discrete event system"
+     ]
+    },
+    {
+     "name": "Heterochronous dataflow",
+     "aliases": [
+      "HDF"
+     ]
+    },
+    {
+     "name": "Kahn process network",
+     "aliases": [
+      "KPN",
+      "process network"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "icyphy/ptII",
+     "path": "ptolemy/domains",
+     "why": "one directory per model of computation"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Dataflow_programming",
+     "path": "",
+     "why": "links the dataflow models"
+    }
+   ]
+  },
+  {
+   "kind": "Abstract machines for language implementation",
+   "why": "These machines come from programming language implementation papers and sit under a separate abstract machines or implementation category.",
+   "answers": [
+    {
+     "name": "SECD machine",
+     "aliases": [
+      "SECD"
+     ]
+    },
+    {
+     "name": "CEK machine",
+     "aliases": [
+      "CEK"
+     ]
+    },
+    {
+     "name": "Krivine machine",
+     "aliases": [
+      "Krivine abstract machine",
+      "K-machine"
+     ]
+    },
+    {
+     "name": "Categorical abstract machine",
+     "aliases": [
+      "CAM"
+     ]
+    },
+    {
+     "name": "Warren Abstract Machine",
+     "aliases": [
+      "WAM"
+     ]
+    },
+    {
+     "name": "G-machine",
+     "aliases": [
+      "graph reduction machine"
+     ]
+    },
+    {
+     "name": "Spineless Tagless G-machine",
+     "aliases": [
+      "STG machine",
+      "STG"
+     ]
+    },
+    {
+     "name": "ZINC abstract machine",
+     "aliases": [
+      "ZAM",
+      "ZINC machine"
+     ]
+    },
+    {
+     "name": "CESK machine",
+     "aliases": [
+      "CESK"
+     ]
+    },
+    {
+     "name": "Three Instruction Machine",
+     "aliases": [
+      "TIM"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Abstract_machine",
+     "path": "",
+     "why": "lists abstract machines"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Implementation of functional programming languages",
+     "path": "",
+     "why": "functional abstract machines"
+    }
+   ]
+  },
+  {
+   "kind": "Distributed computing and shared-memory models",
+   "why": "These are named in distributed algorithms papers and textbooks, often as short capitalised labels without their own encyclopedia article.",
+   "answers": [
+    {
+     "name": "LOCAL model",
+     "aliases": [
+      "LOCAL"
+     ]
+    },
+    {
+     "name": "CONGEST model",
+     "aliases": [
+      "CONGEST"
+     ]
+    },
+    {
+     "name": "Congested clique",
+     "aliases": [
+      "congested clique model"
+     ]
+    },
+    {
+     "name": "Asynchronous shared memory model",
+     "aliases": [
+      "shared memory model",
+      "asynchronous shared-memory"
+     ]
+    },
+    {
+     "name": "Message passing model",
+     "aliases": [
+      "asynchronous message-passing model",
+      "message-passing"
+     ]
+    },
+    {
+     "name": "Beeping model",
+     "aliases": [
+      "beep model"
+     ]
+    },
+    {
+     "name": "Iterated immediate snapshot model",
+     "aliases": [
+      "IIS model",
+      "iterated immediate snapshot"
+     ]
+    },
+    {
+     "name": "Heard-Of model",
+     "aliases": [
+      "HO model",
+      "heard of model"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Distributed computing",
+     "path": "",
+     "why": "distributed models and problems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Distributed_computing",
+     "path": "",
+     "why": "theory section names the models"
+    }
+   ]
+  }
+ ]
+}

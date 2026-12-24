@@ -173,5 +173,15 @@
   "title": "Teradata",
   "verdict": "parent",
   "about": "Company that makes the Teradata database"
+ },
+ "Qdrant": {
+  "title": "Vector_database",
+  "verdict": "parent",
+  "about": "General topic of vector databases, which Qdrant is one"
+ },
+ "GraphDB": {
+  "title": "Graph_database",
+  "verdict": "parent",
+  "about": "General topic of graph databases, which GraphDB is one"
  }
 }

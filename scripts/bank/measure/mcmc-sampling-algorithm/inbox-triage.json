@@ -1,4 +1,13 @@
 {
+ "ABC-MCMC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "ABC-MCMC (Marjoram et al.) is a named likelihood-free MCMC sampler."
+  }
+ ],
  "Adaptive MALA": [
   {
    "first_why": "Adaptive MALA exists as a variant but is generic; unclear as a distinct name.",
@@ -20,6 +29,42 @@
    "why": "ARMS, Gilks et al. 1995, real MCMC sampler."
   }
  ],
+ "Albert-Chib sampler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "Albert-Chib is a Gibbs data-augmentation sampler for probit models."
+  }
+ ],
+ "Automated Factor Slice Sampler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "Automated Factor Slice Sampler is a real named slice sampling variant (Tibbits et al.)."
+  }
+ ],
+ "Boomerang sampler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "Boomerang sampler is a real PDMP-based MCMC method (Bierkens et al.)."
+  }
+ ],
+ "Cabibbo-Marinari algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "Cabibbo-Marinari is a real lattice gauge heat-bath update algorithm."
+  }
+ ],
  "Carlin-Chib method": [
   {
    "outcome": "accepted",
@@ -27,6 +72,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:40 UTC",
    "why": "Carlin-Chib 1995 trans-dimensional MCMC method for model selection."
+  }
+ ],
+ "Carlin-Chib product space method": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "Carlin-Chib is a real trans-dimensional MCMC method for model selection."
   }
  ],
  "ChEES-HMC": [
@@ -38,6 +92,45 @@
    "why": "ChEES-HMC is a real adaptive HMC variant (Hoffman et al. 2021)."
   }
  ],
+ "Chinese restaurant process Gibbs sampler": [
+  {
+   "first_why": "CRP Gibbs sampler is a real method but a generic descriptive name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "Real Gibbs variant for Dirichlet process mixtures, commonly called this"
+  }
+ ],
+ "Coordinate sampler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "Coordinate sampler is a real PDMP-based MCMC method (Wu and Robert)."
+  }
+ ],
+ "Correlated pseudo-marginal method": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "Correlated pseudo-marginal is a real named MCMC method (Deligiannidis et al.)."
+  }
+ ],
+ "Creutz heat bath": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "Creutz heat bath is a real lattice heat-bath algorithm; heat-bath is in scope."
+  }
+ ],
  "DREAM": [
   {
    "outcome": "accepted",
@@ -45,6 +138,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:40 UTC",
    "why": "DREAM (DiffeRential Evolution Adaptive Metropolis) by Vrugt is a real MCMC sampler."
+  }
+ ],
+ "Delayed-acceptance Metropolis-Hastings": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "Delayed-acceptance MH is a real named MCMC variant, akin to delayed-rejection."
   }
  ],
  "Differential Evolution Metropolis (DEMetropolis)": [
@@ -61,6 +163,22 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:40 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 23:08 UTC",
+   "why": ""
+  }
+ ],
+ "Differential evolution snooker update": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "DE snooker update is a real named move in DE-MCMC (ter Braak, Vrugt)."
   }
  ],
  "Directed loop algorithm": [
@@ -70,6 +188,42 @@
    "verdict": "accept",
    "when": "2026-12-22 05:40 UTC",
    "why": "Directed loop algorithm is a real quantum Monte Carlo update scheme (Syljuåsen-Sandvik)."
+  }
+ ],
+ "Discrete Langevin Monte Carlo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "Discrete Langevin Monte Carlo is a real named discrete-space sampler."
+  }
+ ],
+ "Discrete Metropolis-adjusted Langevin algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "DMALA is a real named discrete MCMC sampler (Zhang et al.)."
+  }
+ ],
+ "Discrete unadjusted Langevin algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "DULA is a real named discrete Langevin sampler (unadjusted)."
+  }
+ ],
+ "Energy redistribution path tracing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "ERPT is a real MCMC-based rendering algorithm (Cline et al.), a named method."
   }
  ],
  "Event-chain Monte Carlo": [
@@ -90,6 +244,57 @@
    "why": "Evolutionary Monte Carlo (Liang & Wong) is a population MCMC method."
   }
  ],
+ "Firefly Monte Carlo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "Firefly Monte Carlo is a real MCMC method for large datasets (Maclaurin & Adams)."
+  }
+ ],
+ "Forward filtering backward sampling": [
+  {
+   "first_why": "FFBS is a real exact sampler, used within Gibbs but not itself a Markov chain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "Exact block sampler, not itself a Markov chain; only a Gibbs step"
+  }
+ ],
+ "Generalized Gibbs sampler": [
+  {
+   "first_why": "Generalized Gibbs sampler (Liu and Sabatti) is real but name is somewhat generic.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "Liu and Sabatti's generalized Gibbs sampler is a named MCMC method"
+  }
+ ],
+ "Geometric cluster algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "Geometric cluster algorithm (Liu-Luijten) is a real cluster MCMC method."
+  }
+ ],
+ "Gibbs-With-Gradients": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "Gibbs-with-Gradients is a real named discrete sampler (Grathwohl et al.)."
+  }
+ ],
  "Glauber dynamics": [
   {
    "outcome": "accepted",
@@ -99,6 +304,15 @@
    "why": "Glauber dynamics is a Gibbs-type MCMC for Ising sampling."
   }
  ],
+ "Gradient-domain Metropolis light transport": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "Gradient-domain Metropolis light transport is a named MCMC rendering algorithm."
+  }
+ ],
  "Griddy Gibbs": [
   {
    "outcome": "accepted",
@@ -106,6 +320,51 @@
    "verdict": "accept",
    "when": "2026-12-22 05:40 UTC",
    "why": "Griddy Gibbs (Ritter & Tanner) is a real Gibbs variant."
+  }
+ ],
+ "Grouped independence Metropolis-Hastings": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "Grouped independence Metropolis-Hastings is a real pseudo-marginal variant (Beaumont)."
+  }
+ ],
+ "Guided walk Metropolis": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "Guided walk Metropolis (Gustafson) is a real named MCMC algorithm."
+  }
+ ],
+ "Hamming ball sampler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "Hamming ball sampler is a real named discrete MCMC method (Titsias & Yau)."
+  }
+ ],
+ "Hybrid R algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "Hybrid R algorithm is a real lattice QCD molecular-dynamics/MC method."
+  }
+ ],
+ "Interchain Adaptation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "Interchain Adaptation (INCA) is a real adaptive MCMC method (Craiu et al.)."
   }
  ],
  "Invaded cluster algorithm": [
@@ -124,6 +383,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:40 UTC",
    "why": "Kawasaki dynamics is a conserved-order-parameter Metropolis-type MCMC."
+  }
+ ],
+ "Kennedy-Pendleton heat bath": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "Kennedy-Pendleton is a real SU(2) heat-bath algorithm."
   }
  ],
  "Kernel adaptive Metropolis-Hastings": [
@@ -167,6 +435,17 @@
    "verdict": "alias",
    "when": "2026-12-22 05:40 UTC",
    "why": "Dynamic-trajectory-length variant of Laplace HMC"
+  },
+  {
+   "first_why": "Laplace-based dynamic HMC for latent Gaussian models, but it is a blackjax module name.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Laplace HMC",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "Dynamic-trajectory-length variant of Laplace HMC"
   }
  ],
  "Laplace HMC": [
@@ -190,6 +469,24 @@
    "why": "Latent slice sampling (Li & Walker) is a real slice variant."
   }
  ],
+ "Lifted Metropolis-Hastings": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "Lifted Metropolis-Hastings is a real named non-reversible MCMC variant."
+  }
+ ],
+ "Locally balanced sampler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "Locally balanced proposals (Zanella) are a real named MCMC family."
+  }
+ ],
  "Loop algorithm": [
   {
    "of": "Loop algorithm",
@@ -198,6 +495,13 @@
    "verdict": "alias",
    "when": "2026-12-22 05:40 UTC",
    "why": "Self-referential; loop algorithm is a real cluster MCMC (Evertz)."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "Loop algorithm (Evertz) is a real cluster MCMC for quantum lattice models."
   }
  ],
  "Marginal Latent Gaussian": [
@@ -239,6 +543,24 @@
    "why": "Microcanonical HMC (Robnik et al.) is a real sampler."
   }
  ],
+ "Monte Carlo within Metropolis": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "Monte Carlo within Metropolis is a real pseudo-marginal-type MCMC variant."
+  }
+ ],
+ "Multi-boson algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "Multi-boson algorithm (Lüscher) is a real lattice fermion simulation method."
+  }
+ ],
  "Multicanonical ensemble": [
   {
    "first_why": "Multicanonical ensemble is the ensemble; the sampling method is multicanonical sampling, which is listed.",
@@ -250,6 +572,15 @@
    "verdict": "alias",
    "when": "2026-12-18 01:31 UTC",
    "why": "Wikipedia article covers the multicanonical sampling method under this name"
+  }
+ ],
+ "Multiplexed Metropolis light transport": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "Multiplexed Metropolis light transport is a real named MCMC rendering algorithm."
   }
  ],
  "NUTS (BlackJAX)": [
@@ -265,6 +596,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-22 05:40 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 23:08 UTC",
    "why": ""
   }
  ],
@@ -282,6 +620,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:40 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 23:08 UTC",
+   "why": ""
   }
  ],
  "Neal's Algorithm 8": [
@@ -293,6 +638,24 @@
    "why": "Neal's Algorithm 8 is a named MCMC for Dirichlet process mixtures."
   }
  ],
+ "Niedermayer algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "Niedermayer algorithm is a real cluster update algorithm."
+  }
+ ],
+ "Oblique Hyperrectangle Slice Sampler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "Oblique Hyperrectangle Slice Sampler is a real slice sampler variant."
+  }
+ ],
  "Particle Gibbs with ancestor sampling": [
   {
    "outcome": "accepted",
@@ -300,6 +663,36 @@
    "verdict": "accept",
    "when": "2026-12-22 05:40 UTC",
    "why": "PGAS (Lindsten et al.) is a real particle Gibbs variant."
+  }
+ ],
+ "Particle independent Metropolis-Hastings": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "Particle independent Metropolis-Hastings is a real named PMCMC method."
+  }
+ ],
+ "Path Auxiliary Sampler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "Path Auxiliary Sampler is a real named MCMC proposal method."
+  }
+ ],
+ "Path integral Monte Carlo": [
+  {
+   "first_why": "PIMC is a quantum Monte Carlo method using MCMC sampling; borderline scope.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "Physics method sampling paths with Metropolis moves; in-scope MCMC"
   }
  ],
  "Polar slice sampler": [
@@ -311,6 +704,15 @@
    "why": "Polar slice sampler (Roberts & Rosenthal) is a real slice variant."
   }
  ],
+ "Polynomial Hybrid Monte Carlo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "Polynomial Hybrid Monte Carlo is a real lattice HMC variant."
+  }
+ ],
  "Population MCMC": [
   {
    "outcome": "accepted",
@@ -318,6 +720,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:40 UTC",
    "why": "Population MCMC is a recognised family of multi-chain samplers."
+  }
+ ],
+ "Preconditioned SGLD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "pSGLD (Li et al. 2016) is a named SGLD variant, a gradient-based MCMC."
+  }
+ ],
+ "Primary sample space MLT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "Kelemen's primary sample space Metropolis light transport is a named MCMC rendering sampler."
   }
  ],
  "Randomized HMC": [
@@ -329,6 +749,15 @@
    "why": "Randomized HMC is a real named HMC variant."
   }
  ],
+ "Rational Hybrid Monte Carlo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "RHMC is a named Hybrid Monte Carlo variant used in lattice QCD."
+  }
+ ],
  "Reflective slice sampling": [
   {
    "outcome": "accepted",
@@ -336,6 +765,48 @@
    "verdict": "accept",
    "when": "2026-12-22 05:40 UTC",
    "why": "Reflective slice sampling is described by Neal 2003."
+  }
+ ],
+ "Refractive Sampler": [
+  {
+   "first_why": "Source line was 'None'; Refractive Sampler is obscure and I can't verify it as MCMC.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "No source backs it; cannot confirm it as an MCMC method"
+  }
+ ],
+ "Replica exchange SGLD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "reSGLD (Deng et al. 2020) is a named replica exchange SGLD sampler."
+  }
+ ],
+ "Reversible jump MLT": [
+  {
+   "first_why": "Reversible jump MLT exists in rendering literature, but I can't confirm the name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "Bitterli et al. 2017 Metropolis light transport variant; MCMC in rendering"
+  }
+ ],
+ "SGLD with control variates": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "SGLD-CV (Baker et al.) is a named control-variate variant of SGLD."
   }
  ],
  "Schrödinger–Föllmer sampler": [
@@ -354,6 +825,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:40 UTC",
    "why": "Shrinking-rank slice sampling (Thompson & Neal) is real."
+  }
+ ],
+ "Single-component adaptive Metropolis": [
+  {
+   "of": "adaptive Metropolis",
+   "outcome": "aliased to adaptive Metropolis",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "SCAM (Haario et al. 2005) is a componentwise variant of adaptive Metropolis."
   }
  ],
  "Snaper HMC": [
@@ -375,6 +856,15 @@
    "why": "Split HMC (Shahbaba et al.) is a real variant."
   }
  ],
+ "Split-merge MCMC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "Jain-Neal split-merge is a named MCMC sampler for Dirichlet process mixtures."
+  }
+ ],
  "Split-merge sampler": [
   {
    "outcome": "accepted",
@@ -382,6 +872,51 @@
    "verdict": "accept",
    "when": "2026-12-22 05:40 UTC",
    "why": "Split-merge sampler (Jain & Neal) is a real MCMC for mixtures."
+  }
+ ],
+ "Sticky Zig-Zag sampler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "Sticky Zig-Zag sampler (Bierkens et al.) is a named PDMP-based MCMC for variable selection."
+  }
+ ],
+ "Stochastic gradient Fisher scoring": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "SGFS (Ahn et al. 2012) is a named stochastic gradient MCMC method."
+  }
+ ],
+ "Stochastic gradient Riemannian Langevin dynamics": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "SGRLD (Patterson & Teh 2013) is a named Riemannian Langevin MCMC."
+  }
+ ],
+ "Stochastic search variable selection": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "SSVS (George & McCulloch) is a named Gibbs-based MCMC for variable selection."
+  }
+ ],
+ "Stochastic series expansion": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "Stochastic series expansion is a named quantum Monte Carlo Markov chain method."
   }
  ],
  "Systematic-scan Gibbs sampler": [
@@ -392,6 +927,15 @@
    "verdict": "alias",
    "when": "2026-12-22 05:40 UTC",
    "why": "Systematic-scan is the standard Gibbs scan variant."
+  }
+ ],
+ "Tempered Gibbs sampler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "Tempered Gibbs sampler (Zanella & Roberts) is a named Gibbs variant."
   }
  ],
  "UncalibratedLangevin": [
@@ -427,6 +971,15 @@
    "why": "Walk move is an ensemble move (Goodman-Weare) in emcee."
   }
  ],
+ "Zig-Zag sampler with control variates": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "Zig-Zag with control variates is a named PDMP sampler variant."
+  }
+ ],
  "adjusted_mclmc_dynamic": [
   {
    "first_why": "Adjusted MCLMC is a real MCMC method, but this is a file name.",
@@ -437,6 +990,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:31 UTC",
    "why": "Blackjax file name, not a name a player would type"
+  }
+ ],
+ "t-walk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Generalized Gibbs sampler (A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:08 UTC",
+   "why": "t-walk (Christen & Fox) is a named general-purpose MCMC sampler."
   }
  ]
 }

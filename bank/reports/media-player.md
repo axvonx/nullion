@@ -281,6 +281,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/media-player.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-23 00:59 UTC (Sonnet; its 12 unsure to Opus, which answered 11; precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Pulsar Music Player (Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.); XMMS / XMMS2 (Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.); Colibri (Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.))
+
+- Accepted into their suggested tiers as (auto), no source names them (41): 1by1, 5KPlayer, Audirvana, Baofeng Storm, BlackPlayer, CD Player, DeliPlayer, DeliTracker, Dopamine, Doppler, EaglePlayer, GoneMAD Music Player, HippoPlayer, Infuse, JSIDPlay2, K-Jöfol, Leawo Blu-ray Player, Light Alloy, MPC-BE, Marvis Pro, Neutron Music Player, PlayerPro, Poweramp, QQPlayer, Rocket Player, Screenbox, Swinsian, Tizonia, UADE, VGMPlay, VOX, XingMPEG Player, cplay, gomu, nPlayer, termusic, AmigaAmp, BZR Player, JavaMod, Mod4Win, Modo Computer Music Player.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/media-player.md: 12.
+- Left for you in the Inbox: 6 (6 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Precision sample
 
 19/20 sampled answers are members (95%); 18/20 also have an acceptable tier. Not members: xmms2 (A client-server music daemon like MPD, which the scope excludes as a playback server rather than the player application.).

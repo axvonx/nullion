@@ -118,3 +118,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/complexity-class.md: 0.
 - Left for you in the Inbox: 26 (23 unsure, 0 proposed aliases, 1 titles to name, 2 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 23:00 UTC (Sonnet; its 23 unsure to Opus, which answered 23; precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.))
+
+- Accepted into their suggested tiers as (auto), no source names them (66): APX, NP/1, XL, 2-EXPSPACE, 3-EXPTIME, ACKERMANN, AM^cc, APEPP, A[1], BP(NP_R^0), BPLD, BPP^cc, CBPL, CLP, CLS, CNL, CSPACE, CUL, DMRC, DynAC0, DynCQ, DynProp, DynQF, EOPL, FO(DTC), FO(LFP), FO(PFP), FO(TC), LCP, LD, MIP^co, MRC, M[1], NLD, NP^cc, NP_R, PH^cc, PLC, PPA-k, PP^cc, PSPACE^cc, PWPP, PreciseQMA, QCPH, SO, SO(Krom), SOPL, UEOPL, UPP^cc, VBP, VF, VP, W[2], XALP, avgUnitaryBQP, coNP^cc, para-NP, stateBQP, stateQIP, stateQMA, unitaryBQP, unitaryPSPACE, unitaryQIP, Choiceless Logarithmic Space, HO, NONELEMENTARY.
+- Folded into an existing answer as an alias (2): AC^0/poly -> AC0, Polynomial hierarchy (PH) -> PH.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/complexity-class.md: 7.
+- Left for you in the Inbox: 27 (23 unsure, 0 proposed aliases, 2 titles to name, 2 clash with a tiered name, 0 the matcher can't key: none).

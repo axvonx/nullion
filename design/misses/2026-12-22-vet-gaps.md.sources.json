@@ -1,0 +1,542 @@
+{
+ "aapi-computing-pioneer": {
+  "Morris Chang": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: Wikipedia calls him a Taiwanese-American engineer and businessman, and as founder of TSMC he fits the hardware and company-founder scope. The bank already holds other chip founders."
+   }
+  ],
+  "Jawed Karim": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: YouTube co-founder of Bangladeshi descent. The bank includes co-founder Steve Chen, so his absence is a gap."
+   }
+  ]
+ },
+ "architectural-pattern": {
+  "pipeline": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: Unix pipeline is explicitly in scope as 'pipe and filter'; 'pipeline' is a common alias the matcher missed."
+   }
+  ]
+ },
+ "assistive-technology": {
+  "eye tracker": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: Same as eye tracking: an eye-gaze aid is in scope but the generic name is missing."
+   }
+  ],
+  "colorblind mode": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: Display accommodations are in scope, and the bank has Color Filters. This is the common name for the same kind of feature and should be an alias."
+   }
+  ]
+ },
+ "bug": {
+  "runtime error": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: A runtime failure class is in scope and sits beside the banked Syntax error and Logic error; the bank is missing it."
+   }
+  ]
+ },
+ "bus-standard": {
+  "Bluetooth": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: Bluetooth is a standard peripheral interface for keyboards, mice and audio, and the Accepts line says 'peripheral interface'. The bank already takes HDMI, Lightning and CEC, and Linux drivers/ has a Bluetooth tree, so its absence looks like a gap."
+   }
+  ]
+ },
+ "code-smell": {
+  "global variables": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: Global Data is a Fowler smell and is in the bank; 'global variables' is a plain synonym the matcher missed."
+   }
+  ],
+  "bad variable names": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: Maps to Uncommunicative Name, which is in the bank; this is a informal phrasing of an in-scope smell."
+   }
+  ]
+ },
+ "collision-detection-algorithm": {
+  "pixel perfect collision": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: A named, widely used game technique for testing overlap via pixel masks that the scope's 'any named method' covers, but the bank lacks it."
+   }
+  ]
+ },
+ "column-encoding-scheme": {
+  "Huffman": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: Entropy coding appears in the column-store compression literature, and the bank already accepts Rice coding. Huffman is a named scheme that is not a general-purpose byte compressor."
+   }
+  ]
+ },
+ "compiler": {
+  "arm-none-eabi-gcc": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: A named GCC cross-compiler build for ARM; scope includes cross and native compilers, but it is a GCC configuration/invocation-like variant and the matcher did not map it to GCC. Players would feel it should count as GCC."
+   }
+  ],
+  "iar": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: IAR C/C++ Compiler (IAR Embedded Workbench) is a real vendor embedded compiler within scope; the bank lacks it and the alias."
+   }
+  ]
+ },
+ "cryptographic-hardness-assumption": {
+  "prime factorization": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: Same problem as integer factorization; a plain synonym of the bank's head answer that the matcher missed."
+   }
+  ]
+ },
+ "debugger": {
+  "chrome devtools": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: Browser debuggers are in scope under their own name (Firebug and Opera Dragonfly are in the bank), and DevTools is a named suite, not an IDE. The bank is missing it."
+   }
+  ],
+  "firefox developer tools": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: This is the successor to Firebug and Venkman, a browser debugger under its own name. It is the same kind as the Dragonfly entry the bank already has."
+   }
+  ]
+ },
+ "dependency-injection-framework": {
+  "Fruit": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: Google Fruit is in scope and in the bank. The short form 'Fruit' is a missing alias."
+   }
+  ],
+  "CDI": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: Scope accepts standards-based containers named by their spec, so CDI is in scope. The bank has only Weld."
+   }
+  ]
+ },
+ "design-pattern": {
+  "state machine": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: State machines are a widely taught behavioral idiom, closely tied to the State pattern, and the bank already accepts broad non-GoF patterns like game loop and pipeline. A systems player would feel cheated by the rejection."
+   }
+  ]
+ },
+ "distributed-hash-table": {
+  "Cassandra": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: The scope accepts Cassandra's token ring, and the bank has 'Cassandra token ring' but does not alias the bare system name."
+   }
+  ]
+ },
+ "emulator": {
+  "Renode": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: It is an embedded and SoC hardware emulation framework, which fits 'reproduces hardware so unchanged software runs'. The bank's harvest categories missed it."
+   }
+  ]
+ },
+ "error-code": {
+  "ECC": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: Generic abbreviation for error-correcting code or ECC memory; the scope excludes generic words and carriers, so it is closer to fair, but players will expect it to count."
+   }
+  ]
+ },
+ "garbage-collection-algorithm": {
+  "tri-color": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: Tri-color marking is in the bank as 'tri-color marking' and the scope names Go's tri-color collector; the matcher missed the short form (alias gap)."
+   }
+  ],
+  "copying": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: Copying collection is explicitly in scope and the bank has 'copying garbage collection'; the bare 'copying' is an alias miss."
+   }
+  ]
+ },
+ "hispanic-latino-computing-pioneer": {
+  "Javier Soltero": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: A software executive and founder (Acompli, Outlook, Cortana), comparable to the bank's Rauch and Duarte. He is only valid if Wikipedia records him as Hispanic or Latino."
+   }
+  ]
+ },
+ "home-computer-1980s": {
+  "TRS-80": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: TRS-80 is the family name, and the scope accepts family names. The bank has Model I, Model III and Color Computer, so the bare family name should map to them."
+   }
+  ]
+ },
+ "hypervisor": {
+  "VMware": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: VMware is a vendor/brand name, but 'VMware' is how people commonly say the hypervisor product (Workstation/ESXi); a reasonable player naming it expects credit, and the bank has many VMware products. Accepting or prompting for the specific product would avoid feeling cheated."
+   }
+  ]
+ },
+ "ide": {
+  "keil": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: Keil µVision is in the bank and Keil is the common short name for it (Keil is the vendor, µVision the IDE); the matcher should alias 'keil' to Keil µVision."
+   }
+  ]
+ },
+ "it-outage": {
+  "GitHub outage": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: The bank holds GitHub outage (2018), and the bare name is a natural way to say it. The matcher did not alias it."
+   }
+  ],
+  "AWS S3 outage 2017": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: The bank has '2017 AWS S3 outage'. Only the word order differs, so this is a matcher miss."
+   }
+  ],
+  "Pakistan YouTube BGP hijack": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: The 2008 incident took YouTube down worldwide through a BGP mistake. It fits the 'operator mistakes / BGP typo' sub-kind but is not in the bank."
+   }
+  ],
+  "Xbox Live outage": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: The 2014 Xbox Live/PSN Christmas DDoS is in scope. The bank has only 'Lizard Squad Christmas DDoS (2014)', so the bare Xbox Live name misses."
+   }
+  ]
+ },
+ "language-feature": {
+  "promises": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: Promises are a specified feature in JavaScript (ECMAScript spec); a sensible answer the bank lacks, though less universal than async/await."
+   }
+  ],
+  "encapsulation": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: Standard OOP capability found in language docs (access modifiers, private); plausible answer missing."
+   }
+  ],
+  "if statements": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: Basic control-flow construct; bank has switch statement and ternary operator but not if."
+   }
+  ]
+ },
+ "linux-boot-parameter": {
+  "amdgpu.dc=1": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: amdgpu.dc is a module parameter listed in the kernel's own amdgpu docs, which the scope's 'module.param when kernel docs list them' rule covers. The bank has no amdgpu.* entries, and the Accepts line (admin-guide list only) is narrower than the scope."
+   }
+  ]
+ },
+ "linux-kernel-config-option": {
+  "CONFIG_KALLSYMS": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: Kernel symbol table (kallsyms) is a real named feature with a Kconfig prompt, and the bank lacks it."
+   }
+  ]
+ },
+ "multiplication-algorithm": {
+  "lattice": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: The bank has 'Lattice multiplication'. A bare 'lattice' is the common short form."
+   }
+  ],
+  "FFT": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: The bank has 'FFT-based multiplication' and 'Number-theoretic transform multiplication'. A bare 'FFT' is a reasonable alias for the player's intent."
+   }
+  ]
+ },
+ "payment-system": {
+  "Steam Wallet": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: A named stored-value wallet that moves money for purchases fits the wallets sub-kind; the bank just lacks it. A gamer would sensibly type it."
+   }
+  ]
+ },
+ "process-vm": {
+  "Smalltalk VM": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: The scope lists Smalltalk-80 and Squeak/Pharo (Cog) as in-scope, but the bank lacks them or an alias."
+   }
+  ]
+ },
+ "programming-paradigm": {
+  "concurrent": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: The bank has 'concurrent programming', and 'concurrent' alone is a standard short form of a paradigm the scope includes (concurrent and message-passing), so the matcher should accept it."
+   }
+  ]
+ },
+ "riscv-extension": {
+  "floating point": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: The matcher accepts the descriptive aliases vector, compressed and atomic, so a descriptive name for the F/D floating-point extensions is a sensible answer that is missing from the alias list."
+   }
+  ]
+ },
+ "rust-crate": {
+  "cortex-m": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: A real crates.io package (embedded Cortex-M support crate); scope includes any crate on crates.io, so the bank is just missing it."
+   }
+  ],
+  "embedded-hal": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: A real, very well-known crates.io crate; in scope, bank is missing it."
+   }
+  ],
+  "ggez": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: A real crates.io 2D game framework; in scope, bank is missing it."
+   }
+  ]
+ },
+ "scheduling-algorithm": {
+  "priority queue": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: The scope includes priority queueing as a packet discipline and the bank has 'Priority queueing'. The matcher missed this near-alias, so a player who means the scheduling idea is turned away."
+   }
+  ]
+ },
+ "search-engine": {
+  "Brave": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: People say 'Brave' for Brave Search, which is in scope and in the bank. The matcher misses the short form."
+   }
+  ]
+ },
+ "software-metric": {
+  "memory usage": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: A quantitative runtime measure of software; plausibly in scope under performance, though not a classic named metric, so borderline. Missing from the bank."
+   }
+  ],
+  "cpu utilization": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: A standard named performance measure in scope under performance; bank lacks it."
+   }
+  ],
+  "halstead complexity": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: Bank has 'Halstead complexity measures' and Halstead volume/difficulty/effort; this is a near-identical name the matcher failed to catch."
+   }
+  ],
+  "cpu usage": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: Same as CPU utilization: an in-scope runtime performance measure missing from the bank."
+   }
+  ]
+ },
+ "stream-processing-system": {
+  "Spark": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: Spark is the project name people use, and its streaming engine is in scope; bare 'Spark' is ambiguous (batch) but a near-miss alias to Spark Structured Streaming is plausible. Marginal."
+   }
+  ]
+ },
+ "system-on-chip": {
+  "A15 Bionic": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: Apple A15 is in scope and in the bank (Apple A15); the matcher missed the 'Bionic' suffix variant."
+   }
+  ],
+  "Raspberry Pi BCM2711": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: The spec explicitly names BCM2711, but the bank only holds BCM2835; a clear gap."
+   }
+  ],
+  "PS5 chip": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: Refers to the PS5's SoC (Oberon), which is in the bank; just an alias miss."
+   }
+  ]
+ },
+ "timekeeping-bug": {
+  "leap year bug": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: Mishandled leap years are in scope (Zune, Excel 1900), but the generic family name was not accepted as an alias."
+   }
+  ]
+ },
+ "window-manager": {
+  "FancyZones": [
+   {
+    "source": "model memory",
+    "via": "gap-finds.py vet",
+    "when": "2026-12-22",
+    "under": "a simulated player's guess, called a bank gap: Microsoft describes PowerToys FancyZones as a window manager utility, so it fits the scope's third-party Windows tools clause. The bank already holds Rectangle, Amethyst and VirtuaWin, so it is missing."
+   }
+  ]
+ }
+}

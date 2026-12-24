@@ -1,0 +1,24 @@
+--- opus call, 38s, exit 0, prompt 9006 chars, stdout 7052 chars
+ding_helper", "aliases": ["threading_helper"]},
+{"name": "test.support.bytecode_helper", "aliases": ["bytecode_helper"]}
+], "sources": [
+{"kind": "github", "ref": "python/cpython", "path": "Doc/library/test.rst", "why": "module directives for each support submodule"},
+{"kind": "github", "ref": "python/cpython", "path": "Lib/test/support", "why": "directory holding the helper modules"},
+{"kind": "url", "ref": "https://docs.python.org/3/library/test.html", "path": "", "why": "rendered docs for the test package"}
+]},
+{"kind": "new namespaced modules from Python 3.14", "why": "They arrived recently as submodules, several sharing one docs page, so an older snapshot or a top-level file listing misses them.", "answers": [
+{"name": "compression.zstd", "aliases": ["zstd"]},
+{"name": "compression.gzip", "aliases": []},
+{"name": "compression.bz2", "aliases": []},
+{"name": "compression.lzma", "aliases": []},
+{"name": "compression.zlib", "aliases": []},
+{"name": "concurrent.interpreters", "aliases": []},
+{"name": "string.templatelib", "aliases": ["templatelib"]},
+{"name": "pathlib.types", "aliases": []}
+], "sources": [
+{"kind": "url", "ref": "https://docs.python.org/3.14/py-modindex.html", "path": "", "why": "module index for 3.14"},
+{"kind": "url", "ref": "https://docs.python.org/3/whatsnew/3.14.html", "path": "", "why": "describes the modules new in 3.14"},
+{"kind": "github", "ref": "python/cpython", "path": "Doc/library/compression.rst", "why": "lists the compression submodules"}
+]}
+]}
+stderr: usage: 6632 in, 4625 out

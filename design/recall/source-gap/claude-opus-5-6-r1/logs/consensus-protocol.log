@@ -1,0 +1,24 @@
+--- opus call, 43s, exit 0, prompt 9400 chars, stdout 7769 chars
+ ["Cassandra Accord"]},
+{"name": "Rabia", "aliases": []},
+{"name": "KRaft", "aliases": ["Kafka Raft"]},
+{"name": "CRaft", "aliases": ["Coded Raft"]},
+{"name": "ParallelRaft", "aliases": ["Parallel Raft"]},
+{"name": "HovercRaft", "aliases": []}],
+"sources": [
+{"kind": "github", "ref": "vitorenesduarte/fantoch", "path": "README.md", "why": "framework implementing leaderless protocols such as Atlas and Tempo"},
+{"kind": "github", "ref": "heidihoward/distributed-consensus-reading-list", "path": "README.md", "why": "reading list of crash-fault consensus papers"}]},
+{"kind": "Asynchronous randomized Byzantine agreement", "why": "These are theory and cryptography results, often known by author names or labelled 'Byzantine agreement', and rarely written up as TLA+ examples.", "answers": [
+{"name": "Dumbo", "aliases": ["Dumbo BFT", "DumboBFT"]},
+{"name": "Speeding Dumbo", "aliases": ["sDumbo"]},
+{"name": "Dumbo-NG", "aliases": ["Dumbo NG"]},
+{"name": "BEAT", "aliases": []},
+{"name": "VABA", "aliases": ["Validated Asynchronous Byzantine Agreement"]},
+{"name": "Rabin's algorithm", "aliases": ["Rabin", "Rabin's randomized Byzantine generals"]},
+{"name": "Feldman-Micali", "aliases": ["Feldman-Micali algorithm"]},
+{"name": "SINTRA", "aliases": []}],
+"sources": [
+{"kind": "github", "ref": "yylluu/dumbo", "path": "README.md", "why": "asynchronous BFT implementations"},
+{"kind": "github", "ref": "fascy/Dumbo_NG", "path": "README.md", "why": "Dumbo-NG with related asynchronous protocols"}]}
+]}
+stderr: usage: 6933 in, 5469 out

@@ -426,5 +426,353 @@
  "local value numbering": {
   "score": 1.33,
   "confidence": 0.68
+ },
+ "Loop fission and fusion": {
+  "score": 1.99,
+  "confidence": 0.66
+ },
+ "Inline caching": {
+  "score": 1.73,
+  "confidence": 0.59
+ },
+ "Branch chaining": {
+  "score": 1.23,
+  "confidence": 0.68
+ },
+ "Delay slot filling": {
+  "score": 1.21,
+  "confidence": 0.73
+ },
+ "Global code motion": {
+  "score": 1.47,
+  "confidence": 0.66
+ },
+ "Lock elision": {
+  "score": 1.19,
+  "confidence": 0.72
+ },
+ "Store-to-load forwarding": {
+  "score": 1.09,
+  "confidence": 0.68
+ },
+ "Tail merging": {
+  "score": 1.21,
+  "confidence": 0.73
+ },
+ "Array contraction": {
+  "score": 0.85,
+  "confidence": 0.74
+ },
+ "Autobox elimination": {
+  "score": 1.35,
+  "confidence": 0.7
+ },
+ "Constructor specialization": {
+  "score": 0.74,
+  "confidence": 0.71
+ },
+ "Diamond tiling": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "Guarded devirtualization": {
+  "score": 1.04,
+  "confidence": 0.74
+ },
+ "Live range splitting": {
+  "score": 1.12,
+  "confidence": 0.71
+ },
+ "Modulo scheduling": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "Percolation scheduling": {
+  "score": 0.45,
+  "confidence": 0.77
+ },
+ "Pettis-Hansen code positioning": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "Static argument transformation": {
+  "score": 0.8,
+  "confidence": 0.74
+ },
+ "Supercompilation": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "Write barrier elimination": {
+  "score": 0.75,
+  "confidence": 0.71
+ },
+ "Allocation sinking": {
+  "score": 0.99,
+  "confidence": 0.74
+ },
+ "Case-of-case": {
+  "score": 0.76,
+  "confidence": 0.64
+ },
+ "Contification": {
+  "score": 0.78,
+  "confidence": 0.74
+ },
+ "Destination propagation": {
+  "score": 0.76,
+  "confidence": 0.64
+ },
+ "Implicit null check": {
+  "score": 1.47,
+  "confidence": 0.63
+ },
+ "Loop optimization": {
+  "score": 3.94,
+  "confidence": 0.39
+ },
+ "return value optimization": {
+  "score": 2.65,
+  "confidence": 0.6
+ },
+ "Identical code folding": {
+  "score": 1.05,
+  "confidence": 0.72
+ },
+ "Interprocedural constant propagation": {
+  "score": 1.3,
+  "confidence": 0.7
+ },
+ "Value range propagation": {
+  "score": 1.41,
+  "confidence": 0.68
+ },
+ "AoS to SoA conversion": {
+  "score": 1.8,
+  "confidence": 0.54
+ },
+ "Array padding": {
+  "score": 1.43,
+  "confidence": 0.63
+ },
+ "Batch normalization folding": {
+  "score": 0.8,
+  "confidence": 0.74
+ },
+ "Field reordering": {
+  "score": 1.07,
+  "confidence": 0.72
+ },
+ "List scheduling": {
+  "score": 0.97,
+  "confidence": 0.72
+ },
+ "Null check elimination": {
+  "score": 2.04,
+  "confidence": 0.62
+ },
+ "Operator fusion": {
+  "score": 1.37,
+  "confidence": 0.66
+ },
+ "Scalar expansion": {
+  "score": 1.23,
+  "confidence": 0.73
+ },
+ "Structure splitting": {
+  "score": 0.8,
+  "confidence": 0.72
+ },
+ "Dead stripping": {
+  "score": 2.3,
+  "confidence": 0.63
+ },
+ "Eta expansion": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "Function reordering": {
+  "score": 1.42,
+  "confidence": 0.66
+ },
+ "Lambda lifting": {
+  "score": 1.38,
+  "confidence": 0.7
+ },
+ "load elimination": {
+  "score": 1.68,
+  "confidence": 0.58
+ },
+ "loop reversal": {
+  "score": 1.6,
+  "confidence": 0.62
+ },
+ "named return value optimization": {
+  "score": 1.87,
+  "confidence": 0.52
+ },
+ "on-stack replacement": {
+  "score": 0.89,
+  "confidence": 0.74
+ },
+ "register coalescing": {
+  "score": 1.57,
+  "confidence": 0.6
+ },
+ "strip mining": {
+  "score": 1.0,
+  "confidence": 0.72
+ },
+ "type specialization": {
+  "score": 1.71,
+  "confidence": 0.58
+ },
+ "Multi-output fusion": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "Reverse if-conversion": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "Transpose folding": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "Treegion scheduling": {
+  "score": 0.95,
+  "confidence": 0.54
+ },
+ "If-combining": {
+  "score": 1.18,
+  "confidence": 0.65
+ },
+ "lock coarsening": {
+  "score": 1.51,
+  "confidence": 0.63
+ },
+ "phi optimization": {
+  "score": 0.95,
+  "confidence": 0.7
+ },
+ "predictive commoning": {
+  "score": 0.57,
+  "confidence": 0.71
+ },
+ "stack slot coloring": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "swing modulo scheduling": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "wavefront parallelization": {
+  "score": 0.82,
+  "confidence": 0.72
+ },
+ "worker/wrapper transformation": {
+  "score": 0.71,
+  "confidence": 0.74
+ },
+ "Indirect call promotion": {
+  "score": 1.37,
+  "confidence": 0.68
+ },
+ "Let floating": {
+  "score": 1.57,
+  "confidence": 0.5
+ },
+ "loop coalescing": {
+  "score": 1.06,
+  "confidence": 0.74
+ },
+ "loop normalization": {
+  "score": 1.57,
+  "confidence": 0.66
+ },
+ "loop skewing": {
+  "score": 0.93,
+  "confidence": 0.76
+ },
+ "machine code outlining": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "niche optimization": {
+  "score": 0.93,
+  "confidence": 0.53
+ },
+ "shortcut fusion": {
+  "score": 0.72,
+  "confidence": 0.76
+ },
+ "store merging": {
+  "score": 0.89,
+  "confidence": 0.58
+ },
+ "switch conversion": {
+  "score": 1.84,
+  "confidence": 0.53
+ },
+ "Induction variable recognition and elimination": {
+  "score": 1.34,
+  "confidence": 0.7
+ },
+ "Block Placement": {
+  "score": 1.3,
+  "confidence": 0.7
+ },
+ "Internalize Global Symbols": {
+  "score": 1.06,
+  "confidence": 0.7
+ },
+ "MemCpyOpt": {
+  "score": 0.9,
+  "confidence": 0.56
+ },
+ "Enabling transformation": {
+  "score": 0.98,
+  "confidence": 0.52
+ },
+ "Loop perforation": {
+  "score": 0.83,
+  "confidence": 0.76
+ },
+ "Defunctionalization": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "Dominator-based value numbering": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "Superblock formation": {
+  "score": 0.75,
+  "confidence": 0.72
+ },
+ "All-reduce combining": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "Array regrouping": {
+  "score": 0.77,
+  "confidence": 0.64
+ },
+ "Case of known constructor": {
+  "score": 0.95,
+  "confidence": 0.54
+ },
+ "Hyperblock formation": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "Macro-fusion scheduling": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "Modulo variable expansion": {
+  "score": 0.66,
+  "confidence": 0.68
  }
 }

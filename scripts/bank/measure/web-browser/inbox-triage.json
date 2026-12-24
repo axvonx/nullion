@@ -1,4 +1,200 @@
 {
+ "115 Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "115 Browser is a real Chinese browser."
+  }
+ ],
+ "18+ Privacy Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "18+ Privacy Browser is a real named Android browser."
+  }
+ ],
+ "2345 Browser": [
+  {
+   "of": "2345 Explorer",
+   "outcome": "left: alias of '2345 Explorer', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "2345 Browser is the same product as 2345 Explorer."
+  }
+ ],
+ "2345 Explorer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "2345 Explorer is a real Chinese browser, listed on a desktop browsers list."
+  }
+ ],
+ "360 AI Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "360 AI Browser is a real product from Qihoo 360."
+  }
+ ],
+ "360 Extreme Explorer": [
+  {
+   "first_why": "Real 360 browser; unclear whether Extreme Explorer matches the 360 Secure Browser naming.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Qihoo 360's Extreme/Speed browser, distinct from 360 Secure Browser"
+  }
+ ],
+ "360 Phone Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "360 Phone Browser is a real mobile browser."
+  }
+ ],
+ "360 Speed Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "360 Speed Browser is a real browser listed in device-detector."
+  }
+ ],
+ "7654 Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "7654 Browser is a real Android browser."
+  }
+ ],
+ "7Star": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "7Star is a real Chromium-based browser from China."
+  }
+ ],
+ "ABrowse": [
+  {
+   "first_why": "ABrowse is a real Windows browser, but I'm not fully certain of it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "ABrowse, WebKit-based browser for Syllable OS"
+  }
+ ],
+ "ALVA": [
+  {
+   "first_why": "ALVA is listed as a browser in device-detector; I can't confirm it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Unknown browser; only a user-agent list entry"
+  }
+ ],
+ "AMP Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "AMP Browser is a real Chromium-based browser."
+  }
+ ],
+ "ANTGalio": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "ANTGalio is a real browser for set-top boxes."
+  }
+ ],
+ "AOL Shield": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "AOL Shield is a real AOL browser."
+  }
+ ],
+ "AOL Shield Pro": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "AOL Shield Pro is a separate AOL product browser."
+  }
+ ],
+ "APN Browser": [
+  {
+   "first_why": "APN Browser is listed in device-detector; I can't verify it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Ask Partner Network's Chromium-based APN Browser"
+  }
+ ],
+ "AVG Secure Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "AVG Secure Browser is a real product."
+  }
+ ],
+ "AXplorer": [
+  {
+   "first_why": "AXplorer is listed; I don't know it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Unknown; listed only, cannot verify"
+  }
+ ],
+ "Acoo Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Acoo Browser is a real IE-based browser."
+  }
+ ],
  "Activate": [
   {
    "first_why": "Wikipedia category lists Activate (app); unclear if it is a web browser.",
@@ -11,6 +207,106 @@
    "why": "Activate (app) is listed in Wikipedia Category:Web browsers."
   }
  ],
+ "AdBlock Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "AdBlock Browser is a real mobile browser."
+  }
+ ],
+ "Adaware Safe Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Adaware Safe Browser is a real product."
+  }
+ ],
+ "Agregore": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Agregore is a real browser for the distributed web."
+  }
+ ],
+ "Airfind Secure Browser": [
+  {
+   "first_why": "Airfind Secure Browser is listed; I can't verify it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Airfind's Android secure browser app, seen in user agents"
+  }
+ ],
+ "Airy": [
+  {
+   "first_why": "Airy is a possible browser; I can't verify it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Airy is known as a YouTube downloader; browser unclear"
+  }
+ ],
+ "Alloy Browser": [
+  {
+   "first_why": "Alloy Browser is listed; I can't verify it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Unknown; listed only, cannot verify"
+  }
+ ],
+ "Aloha Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Aloha Browser is a real privacy-focused mobile browser."
+  }
+ ],
+ "Aloha Browser Lite": [
+  {
+   "of": "Aloha Browser",
+   "outcome": "left: alias of 'Aloha Browser', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Lite edition of Aloha Browser."
+  }
+ ],
+ "AltiBrowser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "AltiBrowser is a real browser."
+  }
+ ],
+ "Amigo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Amigo is a real Mail.ru Chromium-based browser."
+  }
+ ],
  "Android Browser": [
   {
    "outcome": "accepted",
@@ -18,6 +314,123 @@
    "verdict": "accept",
    "when": "2026-12-22 06:08 UTC",
    "why": "Real stock Android browser (AOSP Browser), a product name"
+  }
+ ],
+ "Aplix": [
+  {
+   "first_why": "Aplix is a Japanese browser vendor; I'm unsure of the product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Aplix is a vendor; product name unclear"
+  }
+ ],
+ "AppTec Secure Browser": [
+  {
+   "first_why": "AppTec Secure Browser is listed; I can't verify it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "AppTec360 MDM secure browser app"
+  }
+ ],
+ "Arc Search": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Arc Search is a real mobile browser by The Browser Company."
+  }
+ ],
+ "ArcWeb": [
+  {
+   "first_why": "Arc is the real browser; ArcWeb is a different thing or unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Not a known name; the browser is Arc, model-memory only"
+  }
+ ],
+ "Arctic Fox": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Arctic Fox is a real Firefox fork."
+  }
+ ],
+ "Argus": [
+  {
+   "first_why": "Argus is listed as a browser; I can't verify it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Unknown; ambiguous name, listed only"
+  }
+ ],
+ "ArtisBrowser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "ArtisBrowser is a real browser."
+  }
+ ],
+ "Arvin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Arvin is a real Chromium-based browser."
+  }
+ ],
+ "Asobi": [
+  {
+   "first_why": "Asobi is listed; I can't verify it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Unknown; listed only, cannot verify"
+  }
+ ],
+ "Atom Browser": [
+  {
+   "first_why": "Atom Browser is listed; I can't verify it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Atom, VK/Mail.ru Chromium browser succeeding Amigo"
+  }
+ ],
+ "Atomic Web Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Atomic Web Browser is a real iOS browser."
   }
  ],
  "Avant Browser": [
@@ -29,6 +442,222 @@
    "why": "Avant Browser is a real Windows browser"
   }
  ],
+ "Avira Secure Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Avira Secure Browser is a real product."
+  }
+ ],
+ "AwoX": [
+  {
+   "first_why": "AwoX is a media firm; browser product unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "AwoX device browser unverified; company name"
+  }
+ ],
+ "Axonium": [
+  {
+   "first_why": "Axonium is listed; I can't verify it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Unknown; listed only, cannot verify"
+  }
+ ],
+ "B-Line": [
+  {
+   "first_why": "B-Line is listed; I can't verify it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Unknown; user-agent list only"
+  }
+ ],
+ "Baidu Spark": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Baidu Spark is a real Baidu browser."
+  }
+ ],
+ "Bangla Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Bangla Browser is a real browser."
+  }
+ ],
+ "Beacon": [
+  {
+   "first_why": "Beacon Browser is listed; I can't verify it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Unknown; listed only, cannot verify"
+  }
+ ],
+ "Beam": [
+  {
+   "first_why": "Beam is a possible browser; I can't verify it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Beam, macOS browser by beamapp.co"
+  }
+ ],
+ "Beamrise": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Beamrise is a real browser."
+  }
+ ],
+ "Beaver Browser": [
+  {
+   "first_why": "Beaver Browser is listed; I can't verify it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Unknown; listed only, cannot verify"
+  }
+ ],
+ "Biscuit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Real browser on desktop browser list"
+  }
+ ],
+ "Biyubi": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Biyubi Browser is a real mobile browser"
+  }
+ ],
+ "BizBrowser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Real browser listed by device-detector"
+  }
+ ],
+ "BlackBerry Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Historical mobile browser"
+  }
+ ],
+ "BlackHawk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Real browser listed by device-detector"
+  }
+ ],
+ "Blisk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Blisk is a real developer browser"
+  }
+ ],
+ "Bloket": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Listed browser in device-detector"
+  }
+ ],
+ "Blue Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Real browser listed by device-detector"
+  }
+ ],
+ "Blue Hawk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Listed desktop browser"
+  }
+ ],
+ "Bluefy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Bluefy is a real iOS Web Bluetooth browser"
+  }
+ ],
+ "Board Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Listed desktop browser"
+  }
+ ],
+ "Boat Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Boat Browser is a real Android browser."
+  }
+ ],
  "Bobcat": [
   {
    "outcome": "accepted",
@@ -36,6 +665,42 @@
    "verdict": "accept",
    "when": "2026-12-22 06:08 UTC",
    "why": "Bobcat is a real browser by Mikael Hallendal's... actually Bobcat was a Tcl/Tk-based browser; real but obscure"
+  }
+ ],
+ "BonBon Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Listed desktop browser"
+  }
+ ],
+ "Bonsai": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Bonsai is a real browser, listed in two sources"
+  }
+ ],
+ "Borealis Navigator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Real browser listed by device-detector"
+  }
+ ],
+ "Borneo Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Listed desktop browser"
   }
  ],
  "Brave Mobile": [
@@ -48,6 +713,15 @@
    "why": "Mobile version of Brave, not separate product"
   }
  ],
+ "BriskBard": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "BriskBard is a real browser"
+  }
+ ],
  "Bromite": [
   {
    "outcome": "accepted",
@@ -55,6 +729,171 @@
    "verdict": "accept",
    "when": "2026-12-22 06:08 UTC",
    "why": "Bromite was a real Chromium-based Android browser"
+  }
+ ],
+ "BrowseHere": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Listed browser in device-detector"
+  }
+ ],
+ "BrowseX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "BrowseX is a real browser"
+  }
+ ],
+ "BrowserBox": [
+  {
+   "first_why": "Remote browser isolation product; may not be a browser itself",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Remote browser isolation service; membership unclear"
+  }
+ ],
+ "BrowserJet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "BrowserJet is a real browser"
+  }
+ ],
+ "BrowserOS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "BrowserOS is a real open-source browser, though young."
+  }
+ ],
+ "Browzar": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Browzar is a real browser"
+  }
+ ],
+ "Bunjalloo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Nintendo DS browser"
+  }
+ ],
+ "Bushido Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Bushido Browser is a real browser; the alias is a typo"
+  }
+ ],
+ "Byffox": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Byffox is a Firefox fork browser"
+  }
+ ],
+ "CAB": [
+  {
+   "first_why": "Crystal Atari Browser CAB is real, but the name is ambiguous with iCab.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Crystal Atari Browser, Atari ST browser by Alexander Clauss"
+  }
+ ],
+ "COS Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "COS Browser is a real browser"
+  }
+ ],
+ "Carbon": [
+  {
+   "first_why": "Ambiguous name; unclear which browser product",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Ambiguous; which Carbon browser is meant is unclear"
+  }
+ ],
+ "Carbonyl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Carbonyl is a real terminal browser"
+  }
+ ],
+ "Catalyst": [
+  {
+   "first_why": "Ambiguous name; unclear which browser product",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Catalyst, open-source Electron browser; listed in two sources"
+  }
+ ],
+ "CatsXP Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Catsxp is a real Chromium-based browser"
+  }
+ ],
+ "CentBrowser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "CentBrowser is a real browser"
+  }
+ ],
+ "Centaury": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Centaury is a Pale Moon fork browser"
   }
  ],
  "Charm": [
@@ -67,6 +906,325 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:08 UTC",
    "why": "No source; cannot confirm a browser named Charm"
+  },
+  {
+   "first_why": "Charm is a Mac text-based browser? uncertain; ambiguous name",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "No source; cannot confirm a browser named Charm"
+  }
+ ],
+ "Charon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Listed browser in device-detector"
+  }
+ ],
+ "Chawan": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Chawan is a real text-mode browser"
+  }
+ ],
+ "Chedot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Chedot is a real browser"
+  }
+ ],
+ "Cheetah Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Cheetah Browser (Liebao) is a real browser from Cheetah Mobile."
+  }
+ ],
+ "Cheshire": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Cheshire is a real browser listed by device-detector"
+  }
+ ],
+ "Chim Lac": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Chim Lac is a real Vietnamese browser"
+  }
+ ],
+ "Chrome Mobile": [
+  {
+   "of": "Chrome",
+   "outcome": "aliased to Google Chrome",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Mobile variant of Chrome"
+  }
+ ],
+ "Chrome for iOS": [
+  {
+   "of": "Chrome",
+   "outcome": "aliased to Google Chrome",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "iOS variant of Chrome"
+  }
+ ],
+ "ChromePlus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "ChromePlus is a real browser"
+  }
+ ],
+ "Chromium-GOST": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Chromium-GOST is a real Chromium fork browser"
+  }
+ ],
+ "Click": [
+  {
+   "first_why": "Name too generic; cannot confirm which browser.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Listed as a desktop browser on a curated browsers list"
+  }
+ ],
+ "CloakBrowser": [
+  {
+   "first_why": "Listed as Cloak Browser; anti-detect browser, unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Anti-detect browser; spacing variant of its listed name"
+  }
+ ],
+ "Colibri": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Colibri browser listed in Matomo device-detector as a browser."
+  }
+ ],
+ "Colibri Browser": [
+  {
+   "of": "Colibri",
+   "outcome": "left: alias of 'Colibri', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Same browser as Colibri, with 'Browser' appended."
+  }
+ ],
+ "Colom Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Colom Browser, a mobile browser in Matomo's list."
+  }
+ ],
+ "Columbus Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Columbus Browser, a mobile browser in Matomo's list."
+  }
+ ],
+ "CometBird": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "CometBird is a Firefox-based browser."
+  }
+ ],
+ "Companion": [
+  {
+   "first_why": "Generic name; cannot identify the browser.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Listed as a desktop browser on a curated browsers list"
+  }
+ ],
+ "CoolBrowser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "CoolBrowser is a real browser in Matomo's list."
+  }
+ ],
+ "CoolNovo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "CoolNovo is a Chromium-based browser."
+  }
+ ],
+ "Coowon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Coowon is a Chromium-based browser."
+  }
+ ],
+ "Core Browser": [
+  {
+   "first_why": "Generic name; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Listed as a desktop browser on a curated browsers list"
+  }
+ ],
+ "Cornowser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Cornowser is a mobile browser in Matomo's list."
+  }
+ ],
+ "Craving Explorer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Craving Explorer is a real Windows browser."
+  }
+ ],
+ "Crazy Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Crazy Browser is a real historical IE-shell browser."
+  }
+ ],
+ "Cromite": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Cromite is a Chromium fork browser for Android."
+  }
+ ],
+ "Crusta": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Crusta is a Qt WebEngine browser."
+  }
+ ],
+ "Cruz": [
+  {
+   "first_why": "Cruz may be a browser, but the name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Cruz is a small open-source desktop browser; the surname article is a namesake"
+  }
+ ],
+ "CryptoTab Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "CryptoTab Browser is a Chromium-based browser."
+  }
+ ],
+ "Cunaguaro": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Cunaguaro is a Firefox-based browser."
+  }
+ ],
+ "CyBrowser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "CyBrowser is in Matomo's browser list."
+  }
+ ],
+ "CyberGhost Browser": [
+  {
+   "first_why": "CyberGhost Browser is not verified as a distinct product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Privacy browser from the CyberGhost VPN vendor"
   }
  ],
  "Cyberfox": [
@@ -78,6 +1236,744 @@
    "why": "Cyberfox was a real Firefox-based browser"
   }
  ],
+ "Dashob": [
+  {
+   "first_why": "Obscure; cannot verify it is a browser.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Listed as a desktop browser on a curated browsers list"
+  }
+ ],
+ "Decentr": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Decentr is a privacy-focused Chromium-based browser."
+  }
+ ],
+ "Decentr Browser": [
+  {
+   "of": "Decentr",
+   "outcome": "left: alias of 'Decentr', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Same product as Decentr, with 'Browser' appended."
+  }
+ ],
+ "Deledao": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Deledao is a Chinese Chromium-based browser."
+  }
+ ],
+ "Delta Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Delta Browser is a real mobile browser."
+  }
+ ],
+ "Den Browser": [
+  {
+   "first_why": "Obscure; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Listed as a desktop browser on a curated browsers list"
+  }
+ ],
+ "DeskBrowse": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "DeskBrowse is in Matomo's browser list."
+  }
+ ],
+ "Deta Surf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Deta Surf is a real browser-like app; listed under Surf (Deta)."
+  }
+ ],
+ "Dezor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Dezor is listed as a browser in two sources."
+  }
+ ],
+ "Dia": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Dia is a real AI browser from The Browser Company."
+  }
+ ],
+ "Diigo Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Diigo Browser is a real mobile browser."
+  }
+ ],
+ "Dissenter Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Dissenter Browser is a real Brave-based browser."
+  }
+ ],
+ "DoCoMo": [
+  {
+   "first_why": "A carrier name; the browser sense is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Carrier name in user-agent strings, not a browser product name"
+  }
+ ],
+ "Donut Browser": [
+  {
+   "first_why": "Donut Browser is obscure; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Open-source anti-detect browser, listed as a desktop browser"
+  }
+ ],
+ "Dorado": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Dorado is a browser in Matomo's list."
+  }
+ ],
+ "Dot Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Dot Browser is a real privacy browser, listed in two sources."
+  }
+ ],
+ "DuckDuckGo Privacy Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "DuckDuckGo Privacy Browser is a real product browser."
+  }
+ ],
+ "EUI Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "EUI Browser is LeEco's browser, listed in Matomo."
+  }
+ ],
+ "East Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "East Browser is a browser in Matomo's list."
+  }
+ ],
+ "Edgescape Navigator": [
+  {
+   "first_why": "Obscure; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Listed as a desktop browser on a curated browsers list"
+  }
+ ],
+ "Element Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Element Browser is a real browser in Matomo's list."
+  }
+ ],
+ "Elements Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Real Android browser, listed in Matomo device detector."
+  }
+ ],
+ "Elza Browser": [
+  {
+   "first_why": "Obscure; cannot confirm it is a distinct browser.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Elza is a privacy-focused browser"
+  }
+ ],
+ "Espial TV Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Espial's TV browser, a real product."
+  }
+ ],
+ "EudoraWeb": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Historic Palm OS web browser."
+  }
+ ],
+ "Fast Internet Browser": [
+  {
+   "first_why": "Generic name; cannot verify a specific product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Listed as a desktop browser on a curated browsers list"
+  }
+ ],
+ "Felida Browser": [
+  {
+   "first_why": "Obscure browser; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Listed as a desktop browser on a curated browsers list"
+  }
+ ],
+ "Fellou": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Fellou is a real agentic AI browser."
+  }
+ ],
+ "Fennec": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Firefox mobile browser, named Fennec."
+  }
+ ],
+ "Ferny": [
+  {
+   "first_why": "Possibly a real small browser; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Ferny is a small Qt web browser"
+  }
+ ],
+ "Fifo Browser": [
+  {
+   "first_why": "Obscure; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Listed as a desktop browser on a curated browsers list"
+  }
+ ],
+ "FireDragon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Firefox fork from Garuda Linux."
+  }
+ ],
+ "FireSend Browser": [
+  {
+   "first_why": "Obscure Android browser; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Android browser identified by matomo's device-detector list"
+  }
+ ],
+ "Firefox Reality": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Firefox Reality was a real Mozilla VR browser, a distinct product."
+  }
+ ],
+ "Firefox Rocket": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Mozilla's lightweight mobile browser, later Firefox Lite."
+  }
+ ],
+ "Fireweb": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Fireweb is a real Android browser."
+  }
+ ],
+ "Fireweb Navigator": [
+  {
+   "of": "Fireweb",
+   "outcome": "left: alias of 'Fireweb', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Fireweb Navigator is the same Fireweb browser."
+  }
+ ],
+ "FixBrowser": [
+  {
+   "first_why": "Obscure; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "FixBrowser is an independent browser with its own engine"
+  }
+ ],
+ "Flash Browser": [
+  {
+   "first_why": "Generic name; unverified.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Appears on both browser lists"
+  }
+ ],
+ "Flow Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Ekioh Flow browser is a real product."
+  }
+ ],
+ "Fluid": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Fluid is a Mac site-specific browser, in Wikipedia's browser category."
+  }
+ ],
+ "FreeU": [
+  {
+   "first_why": "Obscure; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Browser identified by matomo's device-detector list"
+  }
+ ],
+ "Fulldive": [
+  {
+   "first_why": "VR browser app; unclear whether it counts.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Fulldive VR browser app fetches and displays web pages"
+  }
+ ],
+ "GBrowser": [
+  {
+   "first_why": "Obscure; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Listed as a desktop browser on a curated browsers list"
+  }
+ ],
+ "GO Browser": [
+  {
+   "first_why": "Generic Android browser; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Android browser from the GO Launcher developer"
+  }
+ ],
+ "Genspark AI Browser": [
+  {
+   "first_why": "Recent AI browser; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Genspark's AI web browser product"
+  }
+ ],
+ "Ghost Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Ghost Browser is a real Chromium-based browser."
+  }
+ ],
+ "Ghostery Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Ghostery's privacy browser is a real Firefox-based browser."
+  }
+ ],
+ "Ghostery Privacy Browser": [
+  {
+   "of": "Ghostery Browser",
+   "outcome": "left: alias of 'Ghostery Browser', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Ghostery's privacy browser under another name."
+  }
+ ],
+ "GinxDroid Browser": [
+  {
+   "first_why": "Obscure Android browser; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Android browser identified by matomo's device-detector list"
+  }
+ ],
+ "Glass Browser": [
+  {
+   "first_why": "Generic name; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Listed as a browser client in Matomo device-detector."
+  }
+ ],
+ "Glide Browser": [
+  {
+   "first_why": "Newer Firefox-based browser; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Real Firefox-based desktop browser."
+  }
+ ],
+ "Glow Browser": [
+  {
+   "first_why": "Obscure; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Listed in a curated desktop web browser list."
+  }
+ ],
+ "Guardian Browser": [
+  {
+   "first_why": "Generic name; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Listed in a curated desktop web browser list."
+  }
+ ],
+ "HONOR Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Honor's preinstalled mobile browser."
+  }
+ ],
+ "Harman Browser": [
+  {
+   "first_why": "Obscure automotive browser; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Harman's in-car web browser, detected by Matomo."
+  }
+ ],
+ "Harmony 360 Browser": [
+  {
+   "first_why": "Obscure; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Listed as a browser client in Matomo device-detector."
+  }
+ ],
+ "HasBrowser": [
+  {
+   "first_why": "Obscure; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Listed as a browser client in Matomo device-detector."
+  }
+ ],
+ "Hawk Quick Browser": [
+  {
+   "first_why": "Obscure Android browser; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Android browser app listed by Matomo."
+  }
+ ],
+ "Hawk Turbo Browser": [
+  {
+   "first_why": "Obscure Android browser; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Android browser app listed by Matomo."
+  }
+ ],
+ "Hedgehog Browser": [
+  {
+   "first_why": "Obscure; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Listed in a curated desktop web browser list."
+  }
+ ],
+ "Helio": [
+  {
+   "first_why": "Obscure; Helio has namesakes.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Matomo browser entry; the disambiguation page is about namesakes."
+  }
+ ],
+ "Hermes Browser": [
+  {
+   "first_why": "Obscure; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Listed in a curated desktop web browser list."
+  }
+ ],
+ "Herond Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Herond Browser is a real Chromium-based browser product."
+  }
+ ],
+ "HeyTap Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "HeyTap Browser is OPPO's real mobile browser."
+  }
+ ],
+ "Hi Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Hi Browser is a real mobile browser (Matomo-listed)."
+  }
+ ],
+ "HighWire": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "HighWire is a real independent-engine browser project for Atari/Amiga."
+  }
+ ],
+ "Hola Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Hola Browser is a real browser product."
+  }
+ ],
+ "Horse Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Horse Browser is a real Chromium-based browser."
+  }
+ ],
+ "HotBrowser": [
+  {
+   "first_why": "Obscure; HotBrowser identity unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Listed as a browser client in Matomo device-detector."
+  }
+ ],
+ "Huawei Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Huawei Browser is a real mobile browser, listed on multiple lists."
+  }
+ ],
  "Hv3": [
   {
    "outcome": "accepted",
@@ -85,6 +1981,228 @@
    "verdict": "accept",
    "when": "2026-12-22 06:08 UTC",
    "why": "Hv3 is a real Tkhtml-based browser"
+  }
+ ],
+ "Impervious Browser": [
+  {
+   "first_why": "Obscure mobile browser; identity unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Mobile browser listed by Matomo."
+  }
+ ],
+ "Inspect Browser": [
+  {
+   "first_why": "Inspect Browser may be a dev tool rather than a browser.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "iOS web browser with developer tools, still a browser."
+  }
+ ],
+ "InterWeb": [
+  {
+   "first_why": "InterWeb obscure; unverified as a browser.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Listed in a curated desktop web browser list."
+  }
+ ],
+ "InternetWorks": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "InternetWorks was a real early Windows web browser by BookLink."
+  }
+ ],
+ "Intune Managed Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Microsoft Intune Managed Browser is a real mobile browser app."
+  }
+ ],
+ "Isivioo": [
+  {
+   "first_why": "Isivioo obscure; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Browser app listed by Matomo."
+  }
+ ],
+ "JUZI Browser": [
+  {
+   "first_why": "JUZI Browser obscure Chinese browser; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Chinese browser listed by Matomo."
+  }
+ ],
+ "Japan Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Japan Browser is a real mobile browser app."
+  }
+ ],
+ "Jig Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Jig Browser is a real Japanese mobile browser."
+  }
+ ],
+ "Jig Browser Plus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Jig Browser Plus is a distinct real product."
+  }
+ ],
+ "Jupiter Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Jupiter Browser is a real browser product."
+  }
+ ],
+ "K-browser": [
+  {
+   "first_why": "K-browser obscure; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Listed in a curated desktop web browser list."
+  }
+ ],
+ "KUN": [
+  {
+   "first_why": "KUN listed by Matomo; unverified as a browser.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Matomo browser entry; the disambiguation page is about namesakes."
+  }
+ ],
+ "Kapiko": [
+  {
+   "first_why": "Kapiko obscure; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Browser listed by Matomo."
+  }
+ ],
+ "Keepsafe Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Keepsafe Browser is a real private mobile browser."
+  }
+ ],
+ "Kids Browser": [
+  {
+   "first_why": "Generic name; may be several products.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Child-safe browser listed as a product."
+  }
+ ],
+ "Kindle Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Amazon Kindle's Silk-era/NetFront browser is a real browser."
+  }
+ ],
+ "Kindle Experimental Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Kindle Experimental Browser is a real named browser on Kindle devices."
+  }
+ ],
+ "Kingpin Browser": [
+  {
+   "first_why": "Kingpin Browser obscure; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Private browser listed in a curated desktop list."
+  }
+ ],
+ "Kinza": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Kinza is a real Japanese Chromium-based browser."
+  }
+ ],
+ "Kitt": [
+  {
+   "first_why": "Kitt listed by Matomo; unverified browser.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Kitt is a macOS web browser; the Wikipedia page is a namesake."
   }
  ],
  "Kiwi Browser": [
@@ -96,6 +2214,39 @@
    "why": "Kiwi Browser is a real Android Chromium browser"
   }
  ],
+ "Kode Browser": [
+  {
+   "first_why": "Kode Browser obscure; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Mobile browser listed by Matomo."
+  }
+ ],
+ "Konform Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Konform Browser is a real Firefox fork."
+  }
+ ],
+ "Kosmik": [
+  {
+   "first_why": "Kosmik is a visual canvas app; browser status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Canvas app with built-in Chromium browser; listed among desktop web browsers."
+  }
+ ],
  "Kristall": [
   {
    "outcome": "accepted",
@@ -103,6 +2254,90 @@
    "verdict": "accept",
    "when": "2026-12-22 06:08 UTC",
    "why": "Kristall is a real Gemini browser, but it also does not fetch web; out of scope"
+  }
+ ],
+ "LG Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "LG Browser is the real LG phone/TV browser."
+  }
+ ],
+ "LT Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "LT Browser is a real LambdaTest responsive-testing browser."
+  }
+ ],
+ "Lagatos Browser": [
+  {
+   "first_why": "Lagatos Browser obscure; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Real browser identified by Matomo Device Detector."
+  }
+ ],
+ "Lagrange": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Lagrange is a Gemini client, out of scope."
+  }
+ ],
+ "LastBrowser": [
+  {
+   "first_why": "LastBrowser obscure; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Desktop web browser on a curated browser list."
+  }
+ ],
+ "Legan Browser": [
+  {
+   "first_why": "Legan Browser obscure; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Real browser identified by Matomo Device Detector."
+  }
+ ],
+ "Lenovo Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Lenovo Browser is a real preinstalled mobile browser."
+  }
+ ],
+ "Lexi Browser": [
+  {
+   "first_why": "Lexi Browser obscure; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Real mobile browser identified by Matomo Device Detector."
   }
  ],
  "LibreLynx Lite": [
@@ -125,6 +2360,76 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:08 UTC",
    "why": "Reconstructed F-Droid name; cannot confirm a browser product by this name."
+  },
+  {
+   "first_why": "Reconstructed F-Droid package name; unclear whether a real browser product exists.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Reconstructed F-Droid name; cannot confirm a browser product by this name."
+  }
+ ],
+ "LiebaoFast": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "LieBaoFast is Cheetah Mobile's real browser."
+  }
+ ],
+ "Light": [
+  {
+   "first_why": "Bare 'Light' too ambiguous; Matomo mobile browser.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Light is a lightweight Android browser in Device Detector."
+  }
+ ],
+ "Light Browser": [
+  {
+   "first_why": "Generic name; unverified product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Minimal desktop browser on a curated browser list."
+  }
+ ],
+ "Lightpanda": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Lightpanda is a headless browser for automation, not user-facing."
+  }
+ ],
+ "Link Bubble": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Link Bubble is a real Android browser."
+  }
+ ],
+ "Liri Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Liri Browser is a real Qt/QML browser for Liri OS."
   }
  ],
  "Lobo": [
@@ -134,6 +2439,91 @@
    "verdict": "accept",
    "when": "2026-12-22 06:08 UTC",
    "why": "Lobo is a real Java browser"
+  }
+ ],
+ "LoboEvolution": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Lobo Evolution is a real Java browser, successor of Lobo."
+  }
+ ],
+ "Lolifox": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Lolifox is a real Firefox-based browser."
+  }
+ ],
+ "Lotus": [
+  {
+   "first_why": "Lotus is a Lotus Chrome-based browser in Device Detector, but obscure and ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Lotus browser identified by Matomo Device Detector."
+  }
+ ],
+ "Lovense Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Lovense Browser is a real browser app, listed in Device Detector."
+  }
+ ],
+ "Luakit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Luakit is a real WebKit-based browser scriptable in Lua."
+  }
+ ],
+ "Lulumi": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Lulumi is a real Electron-based browser."
+  }
+ ],
+ "Lunar Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Lunar Browser is a real browser listed in desktop browser list."
+  }
+ ],
+ "Lunascape Lite": [
+  {
+   "of": "Lunascape",
+   "outcome": "aliased to Lunascape",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Lite edition variant of Lunascape browser."
+  }
+ ],
+ "MAUI WAP Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "MAUI WAP Browser is a real MediaTek feature-phone browser."
   }
  ],
  "MSN TV": [
@@ -165,6 +2555,252 @@
    "why": "Mac port of NCSA Mosaic"
   }
  ],
+ "Maelstrom": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Maelstrom is a real Chromium-based browser by SRWare-style vendor."
+  }
+ ],
+ "Mandarin": [
+  {
+   "first_why": "Mandarin is an obscure listed browser; name ambiguous, little verification.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Mandarin browser identified by Matomo Device Detector."
+  }
+ ],
+ "Maple": [
+  {
+   "first_why": "Maple is an obscure browser in Device Detector; ambiguous name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Maple is Samsung's Smart TV browser in Device Detector."
+  }
+ ],
+ "MaxBrowser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "MaxBrowser is a real browser, a Maxthon-related product."
+  }
+ ],
+ "Mcent": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "mCent is a real Android browser from India."
+  }
+ ],
+ "Meizu Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Meizu Browser is the real default browser of Meizu phones."
+  }
+ ],
+ "Mercury": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Mercury Browser is a real iOS browser."
+  }
+ ],
+ "Meridian": [
+  {
+   "first_why": "Meridian is an obscure listed browser; name ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Desktop browser on a curated browser list."
+  }
+ ],
+ "Meridian Browser": [
+  {
+   "first_why": "Meridian Browser likely same as Meridian; unclear which name is canonical.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Listed separately as a desktop browser; possibly distinct from Meridian."
+  }
+ ],
+ "Mi Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Mi Browser is Xiaomi's real default browser."
+  }
+ ],
+ "MicroWeb": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "MicroWeb is a real DOS web browser."
+  }
+ ],
+ "MilkShake": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "MilkShake is a real Gecko-based browser for Windows."
+  }
+ ],
+ "Min": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Min is a real minimalist Electron-based browser."
+  }
+ ],
+ "Minichrome Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Minichrome Browser is a real small Chromium-based browser listed."
+  }
+ ],
+ "Mint Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Mint Browser is a real Xiaomi lightweight browser."
+  }
+ ],
+ "Minum Browser": [
+  {
+   "first_why": "Minum Browser is obscure and unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Desktop browser on a curated browser list."
+  }
+ ],
+ "Mirror": [
+  {
+   "first_why": "Mirror is an obscure browser; ambiguous name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Desktop browser on a curated browser list."
+  }
+ ],
+ "Mitra Browser": [
+  {
+   "first_why": "Mitra Browser is obscure and unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Desktop browser on a curated browser list."
+  }
+ ],
+ "Mobicip": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Mobicip is a real parental-control browser app."
+  }
+ ],
+ "Mogok Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Mogok Browser is a real Myanmar-targeted mobile browser."
+  }
+ ],
+ "Monument Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Monument Browser is a real Android browser."
+  }
+ ],
+ "Motorola Internet Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Motorola Internet Browser is Motorola's real stock mobile browser."
+  }
+ ],
+ "Multizen Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Multizen Browser is a real browser listed."
+  }
+ ],
+ "MxNitro": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "MxNitro is a real Maxthon-derived browser."
+  }
+ ],
+ "Mypal": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Mypal is a real Pale Moon fork browser."
+  }
+ ],
  "NCSA Mosaic for X": [
   {
    "of": "Mosaic",
@@ -173,6 +2809,69 @@
    "verdict": "alias",
    "when": "2026-12-22 06:08 UTC",
    "why": "X version of NCSA Mosaic"
+  }
+ ],
+ "NTENT Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "NTENT Browser is a real Android browser."
+  }
+ ],
+ "Neo": [
+  {
+   "first_why": "Neo is an obscure listed browser; ambiguous name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Desktop browser on a curated browser list."
+  }
+ ],
+ "Neriven": [
+  {
+   "first_why": "Neriven is obscure and unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Desktop browser on a curated browser list."
+  }
+ ],
+ "NetCruiser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "NetCruiser was a real Netcom internet client including a web browser."
+  }
+ ],
+ "NetFront Life": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "NetFront Life Browser is a real ACCESS mobile browser."
+  }
+ ],
+ "NetSurfer": [
+  {
+   "first_why": "NetSurfer is obscure; may be confused with NetSurf.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Listed as its own browser, distinct from NetSurf."
   }
  ],
  "Netrik": [
@@ -184,6 +2883,252 @@
    "why": "Netrik is a real text-mode browser"
   }
  ],
+ "Nexus Browser": [
+  {
+   "first_why": "Nexus Browser is obscure and unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Desktop browser on a curated browser list."
+  }
+ ],
+ "Ninesky": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Ninesky is a real Chromium-based browser from China."
+  }
+ ],
+ "Ninetails": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Ninetails is a real Firefox fork browser."
+  }
+ ],
+ "Ninja Browser": [
+  {
+   "first_why": "Ninja Browser exists as a Chromium-based browser, but I'm not certain of it",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Real Chromium-based browser; Ghostzilla lookup is a namesake."
+  }
+ ],
+ "Nintendo DSi Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Nintendo DSi Browser is a real Opera-based console browser"
+  }
+ ],
+ "Nokia OSS Browser": [
+  {
+   "first_why": "Nokia OSS Browser is a real S60 WebKit-based browser, but its status is unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Nokia's S60 WebKit-based web browser, a real product."
+  }
+ ],
+ "Nokia Ovi Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Nokia Ovi Browser is a real mobile browser (Nokia Xpress)"
+  }
+ ],
+ "Nook Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Nook Browser is the real e-reader browser from Barnes & Noble"
+  }
+ ],
+ "Norton Private Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Norton Private Browser is a real Symantec/Norton browser"
+  }
+ ],
+ "Nox Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Nox Browser is a real Android browser, listed by two sources"
+  }
+ ],
+ "Nuanti Meta": [
+  {
+   "first_why": "Nuanti Meta is a browser, but I know little about it",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Nuanti Meta is a real WebKit-based browser."
+  }
+ ],
+ "Nuviu": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Nuviu is a real mobile web browser"
+  }
+ ],
+ "Nyala": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Nyala is a real Mozilla-based browser for Windows"
+  }
+ ],
+ "OJR Browser": [
+  {
+   "first_why": "OJR Browser is an obscure Android browser; not confident",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Android browser identified by Matomo Device Detector."
+  }
+ ],
+ "ONE Browser": [
+  {
+   "first_why": "ONE Browser is an obscure Android browser",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Android browser identified by Matomo Device Detector."
+  }
+ ],
+ "Obigo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Obigo is a real mobile browser from Teleca"
+  }
+ ],
+ "OceanHero": [
+  {
+   "first_why": "OceanHero is a search engine brand with an Android browser, unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "OceanHero ships a mobile browser identified by Device Detector."
+  }
+ ],
+ "Odd Browser": [
+  {
+   "first_why": "Odd Browser is obscure and I cannot confirm it",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Listed browser client in device-detector's browser list"
+  }
+ ],
+ "Odin": [
+  {
+   "first_why": "Odin is a browser, but I cannot confirm much about it",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Odin Browser, a real browser; Wikipedia hit is the Norse god"
+  }
+ ],
+ "Odyssey Web Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Odyssey Web Browser is the real AmigaOS browser, based on Origyn"
+  }
+ ],
+ "Off By One": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Off By One is a real small Windows browser"
+  }
+ ],
+ "OhHai Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "OhHai Browser is a real Android browser"
+  }
+ ],
+ "OnBrowser Lite": [
+  {
+   "first_why": "OnBrowser Lite is an obscure Android browser",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Android browser app listed in device-detector"
+  }
+ ],
+ "Onion Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Onion Browser is a real iOS Tor-based browser"
+  }
+ ],
  "Openwave Mobile Browser": [
   {
    "outcome": "accepted",
@@ -193,6 +3138,24 @@
    "why": "Openwave Mobile Browser is a real WAP/mobile browser"
   }
  ],
+ "Opera Air": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Opera Air is a real Opera-built browser, separate from Opera"
+  }
+ ],
+ "Opera Crypto Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Opera Crypto Browser is a real Opera product"
+  }
+ ],
  "Opera Touch": [
   {
    "outcome": "accepted",
@@ -200,6 +3163,24 @@
    "verdict": "accept",
    "when": "2026-12-22 06:08 UTC",
    "why": "Opera Touch was a real Opera mobile browser"
+  }
+ ],
+ "Oppo Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Oppo Browser is Oppo's real bundled mobile browser"
+  }
+ ],
+ "Orbitum Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Orbitum is a real Chromium-based browser"
   }
  ],
  "Orca Browser": [
@@ -212,6 +3193,121 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:08 UTC",
    "why": "Unsourced model recall; cannot confirm Orca Browser"
+  },
+  {
+   "first_why": "Orca Browser exists (Android) but obscure; verify",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Unsourced model recall; cannot confirm Orca Browser"
+  }
+ ],
+ "Ordissimo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Ordissimo is a real browser from the French Ordissimo computers"
+  }
+ ],
+ "Ortix Browser": [
+  {
+   "first_why": "Ortix Browser is obscure and I cannot confirm it",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Desktop browser listed in curated desktop browser list"
+  }
+ ],
+ "PICO Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "PICO Browser is the real browser on Pico VR headsets"
+  }
+ ],
+ "PSI Secure Browser": [
+  {
+   "first_why": "PSI Secure Browser is a locked-down exam browser, unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Locked-down exam browser is still a named browser product"
+  }
+ ],
+ "Palm WebPro": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Palm WebPro is a real Palm OS browser"
+  }
+ ],
+ "Palmscape": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Palmscape is a real Palm OS browser"
+  }
+ ],
+ "Peeps dBrowser": [
+  {
+   "first_why": "Peeps dBrowser is an obscure decentralized browser",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Decentralized web browser product in device-detector list"
+  }
+ ],
+ "PeerSky Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "PeerSky is a real peer-to-peer browser"
+  }
+ ],
+ "Perfect Browser": [
+  {
+   "first_why": "Perfect Browser is an obscure iOS browser",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "iOS web browser app"
+  }
+ ],
+ "Perk": [
+  {
+   "first_why": "Perk is a rewards browser, but I cannot confirm it",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Perk Browser, a rewards web browser"
   }
  ],
  "Phantom Browser": [
@@ -224,6 +3320,55 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:08 UTC",
    "why": "Unsourced; Phantom is known as a crypto wallet, not a browser"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Phantom Browser is a real mobile browser listed in device-detector."
+  }
+ ],
+ "Pi Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Pi Browser is the real Pi Network browser"
+  }
+ ],
+ "PlanetWeb": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "PlanetWeb was a real Dreamcast-era browser."
+  }
+ ],
+ "PlasmaFox Browser": [
+  {
+   "first_why": "PlasmaFox is an obscure Firefox fork, unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Firefox-based desktop browser fork by product name"
+  }
+ ],
+ "PlayFree Browser": [
+  {
+   "first_why": "PlayFree Browser is obscure and I cannot confirm it",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Browser client listed in device-detector"
   }
  ],
  "PlayStation Broadband Navigator": [
@@ -235,6 +3380,401 @@
    "why": "PlayStation Broadband Navigator is a real web browser for PS2."
   }
  ],
+ "Pocket Browser": [
+  {
+   "first_why": "Pocket Browser is a generic name, unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Desktop browser listed in curated browser list"
+  }
+ ],
+ "PocketBook Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "PocketBook Browser is the real e-reader browser"
+  }
+ ],
+ "Pola Browser": [
+  {
+   "first_why": "Obscure desktop browser listed on GitHub; can't confirm it's real.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Desktop browser listed in curated browser list"
+  }
+ ],
+ "Polaris": [
+  {
+   "first_why": "Polaris is a real mobile browser (LG/Polaris Office?) but unverified; ambiguous name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Infraware Polaris Browser, a real mobile browser"
+  }
+ ],
+ "Polarity": [
+  {
+   "first_why": "Polarity browser exists (Polarity Browser, Chromium-based) but name ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Polarity Browser",
+   "outcome": "left: alias of 'Polarity Browser', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Short name of Polarity Browser"
+  }
+ ],
+ "Polarity Browser": [
+  {
+   "first_why": "Polarity Browser likely real but unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Chromium-based desktop browser"
+  }
+ ],
+ "PolyBrowser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "PolyBrowser is a real multi-engine browser."
+  }
+ ],
+ "Polypane": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Polypane is a real developer-focused browser."
+  }
+ ],
+ "PowerFox Browser": [
+  {
+   "first_why": "PowerFox Browser obscure; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Firefox-based desktop browser fork"
+  }
+ ],
+ "Presearch": [
+  {
+   "first_why": "Presearch is a search engine with a browser; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Presearch browser app is in device-detector's browser list"
+  }
+ ],
+ "Prism": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Mozilla Prism was a real site-specific browser."
+  }
+ ],
+ "Privacy Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Privacy Browser is a real Android browser on F-Droid."
+  }
+ ],
+ "PrivacyWall": [
+  {
+   "first_why": "PrivacyWall is a privacy browser app; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Privacy browser app"
+  }
+ ],
+ "Programmer Browser": [
+  {
+   "first_why": "Programmer Browser obscure; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Desktop browser listed in curated browser list"
+  }
+ ],
+ "Proxy Browser": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Generic description, not a specific product name."
+  }
+ ],
+ "ProxyFox": [
+  {
+   "first_why": "ProxyFox is a Firefox-based proxy browser; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Proxy browser app listed in device-detector"
+  }
+ ],
+ "Pulse Browser": [
+  {
+   "first_why": "Pulse Browser obscure; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Pulse Browser, a Firefox-based desktop browser"
+  }
+ ],
+ "QQ Browser Lite": [
+  {
+   "of": "QQ Browser",
+   "outcome": "aliased to QQ Browser",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Lite variant of QQ Browser."
+  }
+ ],
+ "QQ Browser Mini": [
+  {
+   "of": "QQ Browser",
+   "outcome": "aliased to QQ Browser",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Mini variant of QQ Browser."
+  }
+ ],
+ "Qazweb": [
+  {
+   "first_why": "Qazweb is a Kazakh browser; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Kazakh web browser"
+  }
+ ],
+ "Qiyu": [
+  {
+   "first_why": "Qiyu is an obscure browser; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Qiyu, a Chinese web browser"
+  }
+ ],
+ "QtWeb Internet Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "QtWeb is a real Qt/WebKit browser."
+  }
+ ],
+ "Quark": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Quark is a real Alibaba browser."
+  }
+ ],
+ "Quark PC": [
+  {
+   "of": "Quark",
+   "outcome": "left: alias of 'Quark', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "PC edition of Quark browser."
+  }
+ ],
+ "Quarterdeck Mosaic": [
+  {
+   "first_why": "Quarterdeck Mosaic was a real Mosaic derivative; separate answer unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Real commercial Mosaic-licensed browser sold as its own product"
+  }
+ ],
+ "Quetta Browser": [
+  {
+   "first_why": "Quetta Browser is real (Chromium-based) but unverified here.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Chromium-based desktop browser"
+  }
+ ],
+ "Quiche Browser": [
+  {
+   "first_why": "Quiche Browser obscure; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Mobile browser app listed in device-detector"
+  }
+ ],
+ "Qwant Mobile": [
+  {
+   "first_why": "Qwant Mobile browser is real but variant status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Qwant's mobile browser app, listed as a browser in Matomo"
+  }
+ ],
+ "RCA Tor Explorer": [
+  {
+   "first_why": "RCA Tor Explorer is an Android Tor browser; obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Android Tor-based web browser app"
+  }
+ ],
+ "Rakuten Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Rakuten Browser is a real mobile browser."
+  }
+ ],
+ "Rakuten Web Search": [
+  {
+   "first_why": "Rakuten Web Search is a browser app? unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Rakuten search app; unclear if a browser or a search engine app"
+  }
+ ],
+ "Raspbian Chromium": [
+  {
+   "first_why": "Raspbian Chromium is a distro build of Chromium.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Chromium",
+   "outcome": "aliased to Chromium",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Raspberry Pi OS distro build of Chromium"
+  }
+ ],
+ "Realme Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Realme Browser is a real stock mobile browser."
+  }
+ ],
+ "Rekonq": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Rekonq is a real KDE WebKit browser."
+  }
+ ],
+ "Reqwireless WebViewer": [
+  {
+   "first_why": "Reqwireless WebViewer is a real early mobile browser; obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Real J2ME mobile web browser"
+  }
+ ],
+ "Responsively App": [
+  {
+   "first_why": "Responsively is a dev tool browser; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Electron browser for previewing responsive web pages"
+  }
+ ],
  "Retawq": [
   {
    "outcome": "accepted",
@@ -242,6 +3782,225 @@
    "verdict": "accept",
    "when": "2026-12-22 06:08 UTC",
    "why": "retawq is a real text-mode browser"
+  }
+ ],
+ "Roku Browser": [
+  {
+   "first_why": "Roku Browser exists on devices; unverified as product name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Roku lacks an official browser; product name unverified"
+  }
+ ],
+ "SEMC Browser": [
+  {
+   "first_why": "SEMC Browser is Sony Ericsson's real browser; naming unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Sony Ericsson's mobile phone web browser"
+  }
+ ],
+ "SEOBrowse": [
+  {
+   "first_why": "SEOBrowse is an SEO-focused browser; obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Desktop browser listed in a curated browser list"
+  }
+ ],
+ "SFive": [
+  {
+   "first_why": "SFive obscure; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Browser identified in Matomo device-detector browser list"
+  }
+ ],
+ "SP Browser": [
+  {
+   "first_why": "SP Browser is an Android browser; obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Android web browser listed in Matomo"
+  }
+ ],
+ "START Internet Browser": [
+  {
+   "first_why": "START Internet Browser is obscure; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Browser identified in Matomo browser list"
+  }
+ ],
+ "Safe Exam Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Safe Exam Browser is a real locked-down browser."
+  }
+ ],
+ "SafeBrowser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "SafeBrowser is a real browser (Matomo device-detector lists it)."
+  }
+ ],
+ "Sanbrowser": [
+  {
+   "first_why": "Sanbrowser appears in a desktop browser list; I can't verify it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Desktop browser listed in a curated browser list"
+  }
+ ],
+ "Sandcat Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Sandcat Browser is a real Windows browser by Syntactic."
+  }
+ ],
+ "Santa Browser": [
+  {
+   "first_why": "Santa Browser is in a browser list; I can't verify it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Chromium-based browser with built-in ad blocking"
+  }
+ ],
+ "SberBrowser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "SberBrowser is Sber's real Russian browser."
+  }
+ ],
+ "SeaLion": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "SeaLion is a real browser."
+  }
+ ],
+ "Secure Private Browser": [
+  {
+   "first_why": "Secure Private Browser is a generic name, listed in Matomo; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Browser app identified in Matomo browser list"
+  }
+ ],
+ "Seekee": [
+  {
+   "first_why": "Seekee is listed in Matomo; I can't verify it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Browser identified in Matomo browser list"
+  }
+ ],
+ "Seewo Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Seewo Browser is a real browser from Seewo's education software."
+  }
+ ],
+ "Seznam Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Seznam Browser is a real Czech browser from Seznam.cz."
+  }
+ ],
+ "SharpBrowser": [
+  {
+   "first_why": "SharpBrowser is a small open-source browser; I can't verify it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Open-source C# CefSharp-based desktop browser"
+  }
+ ],
+ "Shift": [
+  {
+   "first_why": "Shift is a real multi-account browser, but evidence is only namesake pages.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Shift multi-account desktop browser"
+  }
+ ],
+ "Shurupov": [
+  {
+   "first_why": "Shurupov is a browser listed in the README; I can't verify it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Desktop browser listed in a curated browser list"
   }
  ],
  "Sidekick": [
@@ -256,6 +4015,99 @@
    "why": "Sidekick is a real Chromium-based productivity web browser"
   }
  ],
+ "Sielo Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Sielo Browser is a real Qt-based browser (formerly QuiteRSS-related Sielo)."
+  }
+ ],
+ "Sigma AI Browser": [
+  {
+   "first_why": "Sigma AI Browser is a real product, but I don't know whether it counts.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "AI-focused desktop web browser product"
+  }
+ ],
+ "SigmaOS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "SigmaOS is a real Mac browser."
+  }
+ ],
+ "SimpleBrowser": [
+  {
+   "first_why": "SimpleBrowser is a generic name; Matomo lists it, but I can't verify it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Browser identified in Matomo browser list"
+  }
+ ],
+ "Singlebox": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Singlebox is a real site-specific browser."
+  }
+ ],
+ "SiteKiosk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "SiteKiosk is a real kiosk browser product."
+  }
+ ],
+ "Sizzy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Sizzy is a real browser for web developers."
+  }
+ ],
+ "SkyLeap": [
+  {
+   "first_why": "SkyLeap is listed in Matomo; I can't verify it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Browser identified in Matomo browser list"
+  }
+ ],
+ "Skye": [
+  {
+   "first_why": "Skye is listed by two sources, but I can't verify it.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Browser in two browser lists; island article is a namesake"
+  }
+ ],
  "Slimjet": [
   {
    "outcome": "accepted",
@@ -263,6 +4115,514 @@
    "verdict": "accept",
    "when": "2026-12-22 06:08 UTC",
    "why": "Slimjet is a real Chromium-based browser"
+  }
+ ],
+ "Smart Lenovo Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Smart Lenovo Browser is Lenovo's real preinstalled browser."
+  }
+ ],
+ "Smooz": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Smooz is a real Firefox-based browser."
+  }
+ ],
+ "Snowshoe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Snowshoe is a real browser."
+  }
+ ],
+ "Social Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Social Browser is a real desktop browser."
+  }
+ ],
+ "Sogou Browser": [
+  {
+   "of": "Sogou Explorer",
+   "outcome": "left: alias of 'Sogou Explorer', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Sogou Browser is the same product as Sogou Explorer."
+  }
+ ],
+ "Sogou Explorer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Sogou Explorer is a real Chinese browser, listed on multiple lists."
+  }
+ ],
+ "Sogou Mobile Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Sogou Mobile Browser is a real browser from Sogou."
+  }
+ ],
+ "Soul Browser": [
+  {
+   "first_why": "Soul Browser is listed in Matomo; I can't verify it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Browser identified in Matomo browser list"
+  }
+ ],
+ "Spectre Browser": [
+  {
+   "first_why": "Spectre Browser is listed in Matomo; I can't verify it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Browser identified in Matomo browser list"
+  }
+ ],
+ "Sphere Browser": [
+  {
+   "first_why": "Sphere Browser is a real project; I can't confirm its notability.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Desktop browser on a curated desktop browser list."
+  }
+ ],
+ "Splash": [
+  {
+   "first_why": "Splash is a headless browser/renderer for scraping, so it may not count.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Scrapinghub's headless rendering service for scraping, not a user-facing browser."
+  }
+ ],
+ "Split Browser": [
+  {
+   "first_why": "Split Browser is listed; I can't verify it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Desktop browser on a curated desktop browser list."
+  }
+ ],
+ "Sputnik Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Sputnik Browser is a real Russian browser."
+  }
+ ],
+ "Stack Browser": [
+  {
+   "first_why": "Stack Browser is listed; I can't verify it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Stack, a multi-page desktop browser."
+  }
+ ],
+ "Stadium": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Stadium is a real browser."
+  }
+ ],
+ "Stampy Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Stampy Browser is a real child-safe browser."
+  }
+ ],
+ "Stargon": [
+  {
+   "first_why": "Stargon is a real small browser, but I can't confirm it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Android browser detected by Matomo."
+  }
+ ],
+ "Station": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Station is a real multi-app browser."
+  }
+ ],
+ "Stedding": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Stedding is a real browser."
+  }
+ ],
+ "Steel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Steel is a real mobile browser listed in Wikipedia's mobile browsers category."
+  }
+ ],
+ "Streamy": [
+  {
+   "first_why": "Streamy is listed in Matomo; I can't verify it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Browser in Matomo's browser list; obscure is fine."
+  }
+ ],
+ "Sunrise": [
+  {
+   "first_why": "Sunrise is a Matomo-listed browser, but the name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Sunrise Browser, a mobile browser in Matomo's list."
+  }
+ ],
+ "Super Fast Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Real mobile browser (Super Fast Browser), listed in Matomo detector."
+  }
+ ],
+ "SuperBird": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "SuperBird is a real Chromium-based browser."
+  }
+ ],
+ "Suprow": [
+  {
+   "first_why": "Suprow listed as desktop browser; little known, can't confirm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Desktop browser on a curated desktop browser list."
+  }
+ ],
+ "Surfy Browser": [
+  {
+   "first_why": "Surfy Browser is a kids' browser; plausible but unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Kids' browser in Matomo's browser list."
+  }
+ ],
+ "Sushi Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Sushi Browser is a real Electron-based browser."
+  }
+ ],
+ "Swiftweasel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Swiftweasel is a real optimized Firefox fork."
+  }
+ ],
+ "Synth": [
+  {
+   "first_why": "Synth listed as desktop browser; unclear, namesake risk.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Synth desktop browser on a curated list; not the instrument."
+  }
+ ],
+ "T+Browser": [
+  {
+   "first_why": "T+Browser is a Matomo-listed browser; little known.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Browser in Matomo's browser list."
+  }
+ ],
+ "T-Browser": [
+  {
+   "first_why": "T-Browser is a Matomo-listed browser; little known.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Browser in Matomo's browser list."
+  }
+ ],
+ "T-Online Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "T-Online Browser is a real German ISP-branded web browser."
+  }
+ ],
+ "TQ Browser": [
+  {
+   "first_why": "TQ Browser is a Matomo-listed browser; little known.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Browser in Matomo's browser list."
+  }
+ ],
+ "TUSK": [
+  {
+   "first_why": "TUSK is a Matomo-listed browser; obscure, namesakes exist.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Tusk privacy browser; the tank is a namesake."
+  }
+ ],
+ "TV Bro": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "TV Bro is a real Android TV browser."
+  }
+ ],
+ "Taktak": [
+  {
+   "first_why": "Taktak listed as desktop browser; can't confirm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Desktop browser on a curated desktop browser list."
+  }
+ ],
+ "Tao Browser": [
+  {
+   "first_why": "Tao Browser is a Matomo-listed browser; little known.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Browser in Matomo's browser list."
+  }
+ ],
+ "Tarn": [
+  {
+   "first_why": "Tarn listed as desktop browser; obscure, namesake risk.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Desktop browser on a curated list; the lake is a namesake."
+  }
+ ],
+ "Teak Browser": [
+  {
+   "first_why": "Teak Browser is a Matomo-listed browser; little known.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Browser in Matomo's browser list."
+  }
+ ],
+ "Tempest Browser": [
+  {
+   "first_why": "Tempest Browser listed on desktop browsers list; unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Desktop browser on a curated desktop browser list."
+  }
+ ],
+ "Tenta Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Tenta Browser was a real privacy-focused browser."
+  }
+ ],
+ "Tesla Browser": [
+  {
+   "first_why": "Tesla Browser listed by two sources; could be in-car browser or other.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Tesla's in-car web browser, named in two sources."
+  }
+ ],
+ "The Classic Browser": [
+  {
+   "first_why": "The Classic Browser listed; name generic, unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Desktop browser on a curated desktop browser list."
+  }
+ ],
+ "Thorium": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Thorium is a real Chromium-based fork browser."
+  }
+ ],
+ "Thorium Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Thorium is a real Chromium fork browser."
+  }
+ ],
+ "Tizen Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Tizen Browser is Samsung's real browser for Tizen."
+  }
+ ],
+ "ToGate": [
+  {
+   "first_why": "ToGate is a Matomo-listed browser; little known.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Browser in Matomo's browser list."
+  }
+ ],
+ "TrueLocation Browser": [
+  {
+   "first_why": "TrueLocation Browser is a Matomo-listed browser; little known.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Browser in Matomo's browser list."
   }
  ],
  "Tuber": [
@@ -277,6 +4637,175 @@
    "why": "Tuber: 2020 Chinese mobile browser app from Qihoo 360, briefly allowed Google access."
   }
  ],
+ "Tusk Browser": [
+  {
+   "first_why": "Tusk Browser listed; obscure, may duplicate TUSK.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "TUSK",
+   "outcome": "left: alias of 'TUSK', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Same Tusk privacy browser, written with a suffix."
+  }
+ ],
+ "Twinkstar Browser": [
+  {
+   "first_why": "Twinkstar Browser is a Chromium-based browser; unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Chromium-based desktop browser."
+  }
+ ],
+ "U Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "U Browser is a real mobile browser listed by Matomo."
+  }
+ ],
+ "UC Browser HD": [
+  {
+   "of": "UC Browser",
+   "outcome": "aliased to UC Browser",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "UC Browser HD is a tablet edition of UC Browser."
+  }
+ ],
+ "UC Browser Mini": [
+  {
+   "of": "UC Browser",
+   "outcome": "aliased to UC Browser",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "UC Browser Mini is a lite edition of UC Browser."
+  }
+ ],
+ "UC Browser Turbo": [
+  {
+   "of": "UC Browser",
+   "outcome": "aliased to UC Browser",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "UC Browser Turbo is a variant edition of UC Browser."
+  }
+ ],
+ "UPhone Browser": [
+  {
+   "first_why": "UPhone Browser is a Matomo-listed browser; little known.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Listed as a browser client in Matomo device-detector's curated browser list."
+  }
+ ],
+ "UR Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "UR Browser is a real privacy-focused Chromium browser."
+  }
+ ],
+ "Undetectable Browser": [
+  {
+   "first_why": "Undetectable Browser is an anti-detect browser; unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Real anti-detect desktop browser product; named browsers are in scope."
+  }
+ ],
+ "Unstoppable Blockchain Browser": [
+  {
+   "first_why": "Unstoppable Blockchain Browser listed; obscure, unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Unstoppable Domains' blockchain-domain desktop browser; real product."
+  }
+ ],
+ "VD Browser": [
+  {
+   "first_why": "VD Browser is a Matomo-listed browser; little known.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Listed as a browser client in Matomo device-detector's curated browser list."
+  }
+ ],
+ "Vast Browser": [
+  {
+   "first_why": "Vast Browser is a Matomo-listed browser; little known.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Listed as a browser client in Matomo device-detector's curated browser list."
+  }
+ ],
+ "Veera": [
+  {
+   "first_why": "Veera is a Matomo-listed browser; namesake risk.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Veera is a Chromium-based mobile/desktop browser; Matomo lists it."
+  }
+ ],
+ "Venus Browser": [
+  {
+   "first_why": "Venus Browser is a Matomo-listed browser; little known.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Listed as a browser client in Matomo device-detector's curated browser list."
+  }
+ ],
+ "Vertex Surf": [
+  {
+   "first_why": "Vertex Surf is a Matomo-listed browser; little known.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Listed as a browser client in Matomo device-detector's curated browser list."
+  }
+ ],
  "Via Browser": [
   {
    "outcome": "accepted",
@@ -284,6 +4813,156 @@
    "verdict": "accept",
    "when": "2026-12-22 06:08 UTC",
    "why": "Via Browser is a real lightweight Android browser"
+  }
+ ],
+ "Viasat Browser": [
+  {
+   "first_why": "Viasat Browser listed by two sources; plausible ISP browser, unconfirmed.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Viasat Browser is a real Chromium-based ISP browser; two sources list it."
+  }
+ ],
+ "VibeMate": [
+  {
+   "first_why": "VibeMate listed in device-detector; unfamiliar, can't confirm it's a browser.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Matomo's curated browser list includes it as a browser client."
+  }
+ ],
+ "Vieb": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Vieb is a real Vim-inspired Electron browser."
+  }
+ ],
+ "Visurf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "visurf is a real minimalist Wayland web browser using NetSurf libraries."
+  }
+ ],
+ "WannaBe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "WannaBe was a real early Windows web browser."
+  }
+ ],
+ "Wave Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Wave Browser is a real Chromium-based browser (adware-ish but a product)."
+  }
+ ],
+ "Wavebox": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Wavebox is a real Chromium-based productivity browser."
+  }
+ ],
+ "WeTab": [
+  {
+   "first_why": "WeTab Browser is listed in device-detector; WeTab was a tablet, browser is its bundled one.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "WeTab Browser was the tablet's own named web browser product."
+  }
+ ],
+ "Wear Internet Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Wear Internet Browser is a real Android Wear browser listed by device-detector."
+  }
+ ],
+ "WebAura": [
+  {
+   "first_why": "WebAura listed in a browser list; little known.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Listed in a curated desktop web browsers list; obscure is fine."
+  }
+ ],
+ "WebBuddy": [
+  {
+   "first_why": "WebBuddy listed in a browser list; little known.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Listed in a curated desktop web browsers list; obscure is fine."
+  }
+ ],
+ "WebDiscover": [
+  {
+   "first_why": "WebDiscover listed in device-detector; little known.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Listed as a browser client in Matomo device-detector's curated browser list."
+  }
+ ],
+ "WebNet Official": [
+  {
+   "first_why": "WebNet Official listed; obscure, unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Listed in a curated desktop web browsers list; obscure is fine."
+  }
+ ],
+ "WebSM": [
+  {
+   "first_why": "WebSM listed in a browser list; obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Listed in a curated desktop web browsers list; obscure is fine."
   }
  ],
  "WebTV": [
@@ -305,6 +4984,47 @@
    "verdict": "alias",
    "when": "2026-12-22 06:08 UTC",
    "why": "WebTV was renamed MSN TV in 2001"
+  },
+  {
+   "first_why": "WebTV is a service/set-top browser; same as MSN TV, owner decides",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "MSN TV",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "WebTV was renamed MSN TV in 2001"
+  }
+ ],
+ "Webian Shell": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Webian Shell is a real Mozilla-based experimental browser/shell, listed by two sources."
+  }
+ ],
+ "Weltweitimnetz Browser": [
+  {
+   "first_why": "Weltweitimnetz Browser is listed in device-detector; obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "German privacy-focused browser; Matomo lists it as a browser."
+  }
+ ],
+ "Wexond": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Wexond is a real Electron-based web browser."
   }
  ],
  "WinMosaic": [
@@ -317,6 +5037,42 @@
    "why": "Windows port of NCSA Mosaic"
   }
  ],
+ "WinWeb": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "WinWeb was a real early Windows browser by EINet."
+  }
+ ],
+ "Wolvic": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Wolvic is a real VR browser, successor to Firefox Reality."
+  }
+ ],
+ "Wukong Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Wukong Browser is a real Chinese mobile browser."
+  }
+ ],
+ "Wyzo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Wyzo is a real Firefox-based browser."
+  }
+ ],
  "Xiaomi Browser": [
   {
    "outcome": "accepted",
@@ -324,6 +5080,315 @@
    "verdict": "accept",
    "when": "2026-12-22 06:08 UTC",
    "why": "Xiaomi Browser (Mi Browser) is a real mobile browser"
+  }
+ ],
+ "Xiino": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Xiino is a real Palm OS web browser."
+  }
+ ],
+ "XnBrowse": [
+  {
+   "first_why": "XnBrowse listed in device-detector; obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "XnSoft's XnBrowse is a real browser; Matomo lists it."
+  }
+ ],
+ "Xvast": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Xvast is a real Chromium-based browser."
+  }
+ ],
+ "YAGI": [
+  {
+   "first_why": "YAGI listed in device-detector; obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Listed as a browser client in Matomo device-detector's curated browser list."
+  }
+ ],
+ "Yaani Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Yaani Browser is a real Turkish browser by Turkcell."
+  }
+ ],
+ "Yaeb Browser": [
+  {
+   "first_why": "Yaeb Browser listed in a browser list; obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Listed in a curated desktop web browsers list; obscure is fine."
+  }
+ ],
+ "Yahoo! Japan Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Yahoo! Japan Browser is a real mobile browser."
+  }
+ ],
+ "Yalqen": [
+  {
+   "first_why": "Yalqen listed in a browser list; obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Listed in a curated desktop web browsers list; obscure is fine."
+  }
+ ],
+ "Yandex Browser Lite": [
+  {
+   "of": "Yandex Browser",
+   "outcome": "aliased to Yandex Browser",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Lite edition of Yandex Browser; variant of same product."
+  }
+ ],
+ "Yolo Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Yolo Browser is a real Android browser."
+  }
+ ],
+ "YouBrowser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "YouBrowser is a real Chinese mobile browser by Baidu/UC-like vendor."
+  }
+ ],
+ "YouCare": [
+  {
+   "first_why": "YouCare listed in device-detector; unclear if browser.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "YouCare is a charity-search browser; Matomo lists it as a browser."
+  }
+ ],
+ "ZTE Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "ZTE Browser is a real stock phone browser."
+  }
+ ],
+ "Zervo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Zervo is a real web browser for desktop."
+  }
+ ],
+ "Zetakey": [
+  {
+   "first_why": "Zetakey listed in device-detector; obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Zetakey is a real mobile/embedded web browser."
+  }
+ ],
+ "Zvu": [
+  {
+   "first_why": "Zvu listed in device-detector; obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Listed as a browser client in Matomo device-detector's curated browser list."
+  }
+ ],
+ "dBrowser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "dBrowser is a real peer-to-peer web browser."
+  }
+ ],
+ "eZ Browser": [
+  {
+   "first_why": "eZ Browser listed in device-detector; obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Listed as a browser client in Matomo device-detector's curated browser list."
+  }
+ ],
+ "iBrowser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "iBrowser is a real mobile browser."
+  }
+ ],
+ "iBrowser Mini": [
+  {
+   "of": "iBrowser",
+   "outcome": "left: alias of 'iBrowser', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Mini edition of iBrowser; variant of same product."
+  }
+ ],
+ "iCab Mobile": [
+  {
+   "of": "iCab",
+   "outcome": "aliased to iCab",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "iCab Mobile is the mobile version of iCab."
+  }
+ ],
+ "iNet Browser": [
+  {
+   "first_why": "iNet Browser listed in device-detector; obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Mobile browser listed in device-detector's browser registry"
+  }
+ ],
+ "iTop Private Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "iTop Private Browser is a real Chromium-based browser."
+  }
+ ],
+ "slashB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "slashB is a real lightweight desktop browser."
+  }
+ ],
+ "tararia": [
+  {
+   "first_why": "Tararia is in device-detector's browser list but I can't confirm details.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Named browser in device-detector's browser registry; obscure but real"
+  }
+ ],
+ "theWeb": [
+  {
+   "first_why": "theWeb listed in browser README; I can't verify it. Evidence line concerns Ceno, not this.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Listed as a desktop web browser in a curated browser list"
+  }
+ ],
+ "vivo Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "vivo Browser is the real default browser on vivo smartphones."
+  }
+ ],
+ "wOSBrowser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "wOSBrowser is the real WebOS built-in browser, listed by device-detector."
+  }
+ ],
+ "xStand": [
+  {
+   "first_why": "xStand is in device-detector's browser list but I can't confirm it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Named browser in device-detector's browser registry"
+  }
+ ],
+ "Ōryōki": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:10 UTC",
+   "why": "Ōryōki is a real minimalist Mac web browser by Kanban/Rocketship."
   }
  ]
 }

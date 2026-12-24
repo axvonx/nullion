@@ -1,0 +1,44 @@
+{
+ "since": "b9e33704c5b71d27fffd1f6cc496c1e5934eebd1",
+ "new": 294,
+ "flags": [],
+ "held for the owner (in play before the sweep)": [
+  {
+   "name": "Lazy Load",
+   "v": "same",
+   "why": "Fowler's name for the same lazy loading pattern",
+   "of": "lazy loading"
+  },
+  {
+   "name": "Marker interface pattern",
+   "v": "same",
+   "why": "Same pattern with the 'pattern' qualifier added",
+   "of": "marker interface"
+  },
+  {
+   "name": "Multiton pattern",
+   "v": "same",
+   "why": "Same pattern with the 'pattern' qualifier added",
+   "of": "multiton"
+  },
+  {
+   "name": "Strangler Fig pattern",
+   "v": "same",
+   "why": "Same pattern; 'pattern' suffix is only a qualifier",
+   "of": "strangler fig"
+  },
+  {
+   "name": "Twin pattern",
+   "v": "same",
+   "why": "Same pattern; 'pattern' suffix is only a qualifier",
+   "of": "twin"
+  },
+  {
+   "name": "Server Session State",
+   "v": "same",
+   "why": "Fowler's Server Session State, the same pattern under its fuller name",
+   "of": "server session"
+  }
+ ],
+ "applied": true
+}

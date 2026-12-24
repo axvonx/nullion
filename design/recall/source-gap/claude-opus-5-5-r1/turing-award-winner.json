@@ -1,0 +1,358 @@
+{
+ "cid": "turing-award-winner",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Recent laureates (2018 onward)",
+   "why": "A Wikipedia category snapshot lags new ACM announcements, and new laureate pages are often recategorized late, so the newest award years are thin or missing.",
+   "answers": [
+    {
+     "name": "Geoffrey Hinton",
+     "aliases": [
+      "Hinton",
+      "Geoff Hinton"
+     ]
+    },
+    {
+     "name": "Yoshua Bengio",
+     "aliases": [
+      "Bengio"
+     ]
+    },
+    {
+     "name": "Yann LeCun",
+     "aliases": [
+      "LeCun",
+      "Yann Le Cun"
+     ]
+    },
+    {
+     "name": "Ed Catmull",
+     "aliases": [
+      "Edwin Catmull",
+      "Catmull"
+     ]
+    },
+    {
+     "name": "Pat Hanrahan",
+     "aliases": [
+      "Patrick Hanrahan",
+      "Hanrahan"
+     ]
+    },
+    {
+     "name": "Jeffrey Ullman",
+     "aliases": [
+      "Jeff Ullman",
+      "Ullman"
+     ]
+    },
+    {
+     "name": "Jack Dongarra",
+     "aliases": [
+      "Dongarra"
+     ]
+    },
+    {
+     "name": "Bob Metcalfe",
+     "aliases": [
+      "Robert Metcalfe",
+      "Metcalfe"
+     ]
+    },
+    {
+     "name": "Avi Wigderson",
+     "aliases": [
+      "Wigderson"
+     ]
+    },
+    {
+     "name": "Richard Sutton",
+     "aliases": [
+      "Rich Sutton",
+      "Sutton"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://amturing.acm.org/byyear.cfm",
+     "path": "",
+     "why": "ACM's own chronological list of every laureate"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Turing_Award",
+     "path": "",
+     "why": "recipients table by year, kept current"
+    }
+   ]
+  },
+  {
+   "kind": "Nickname and short-form names",
+   "why": "Category members are page titles in formal form, so the familiar short names players type (Tony, Ted, Dick, Fred) never appear as answers or aliases.",
+   "answers": [
+    {
+     "name": "Tony Hoare",
+     "aliases": [
+      "C. A. R. Hoare",
+      "Charles Antony Richard Hoare",
+      "Hoare"
+     ]
+    },
+    {
+     "name": "Ted Codd",
+     "aliases": [
+      "Edgar F. Codd",
+      "E. F. Codd",
+      "Codd"
+     ]
+    },
+    {
+     "name": "Dick Karp",
+     "aliases": [
+      "Richard Karp",
+      "Richard M. Karp",
+      "Karp"
+     ]
+    },
+    {
+     "name": "Ed Feigenbaum",
+     "aliases": [
+      "Edward Feigenbaum",
+      "Feigenbaum"
+     ]
+    },
+    {
+     "name": "Ken Iverson",
+     "aliases": [
+      "Kenneth Iverson",
+      "Kenneth E. Iverson",
+      "Iverson"
+     ]
+    },
+    {
+     "name": "Fred Brooks",
+     "aliases": [
+      "Frederick P. Brooks",
+      "Frederick Brooks",
+      "Brooks"
+     ]
+    },
+    {
+     "name": "Al Aho",
+     "aliases": [
+      "Alfred Aho",
+      "Alfred V. Aho",
+      "Aho"
+     ]
+    },
+    {
+     "name": "Bob Tarjan",
+     "aliases": [
+      "Robert Tarjan",
+      "Robert E. Tarjan",
+      "Tarjan"
+     ]
+    },
+    {
+     "name": "Chuck Thacker",
+     "aliases": [
+      "Charles P. Thacker",
+      "Charles Thacker",
+      "Thacker"
+     ]
+    },
+    {
+     "name": "Jim Wilkinson",
+     "aliases": [
+      "James H. Wilkinson",
+      "J. H. Wilkinson",
+      "Wilkinson"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://amturing.acm.org/byyear.cfm",
+     "path": "",
+     "why": "ACM laureate names with linked bios giving the common forms"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Turing_Award",
+     "path": "",
+     "why": "table links resolve the redirects from short names"
+    }
+   ]
+  },
+  {
+   "kind": "Initial-styled and middle-name forms",
+   "why": "Page titles drop the initials-first or middle-name forms these laureates publish under (E. Allen Emerson, M. O. Rabin), so those spellings are not matched.",
+   "answers": [
+    {
+     "name": "E. Allen Emerson",
+     "aliases": [
+      "Allen Emerson",
+      "Emerson"
+     ]
+    },
+    {
+     "name": "Alan Perlis",
+     "aliases": [
+      "A. J. Perlis",
+      "Alan J. Perlis",
+      "Perlis"
+     ]
+    },
+    {
+     "name": "Robert Floyd",
+     "aliases": [
+      "Robert W. Floyd",
+      "R. W. Floyd",
+      "Floyd"
+     ]
+    },
+    {
+     "name": "Michael Rabin",
+     "aliases": [
+      "Michael O. Rabin",
+      "M. O. Rabin",
+      "Rabin"
+     ]
+    },
+    {
+     "name": "Richard Stearns",
+     "aliases": [
+      "Richard E. Stearns",
+      "Stearns"
+     ]
+    },
+    {
+     "name": "Dana Scott",
+     "aliases": [
+      "Dana S. Scott",
+      "Scott"
+     ]
+    },
+    {
+     "name": "John Hopcroft",
+     "aliases": [
+      "John E. Hopcroft",
+      "Hopcroft"
+     ]
+    },
+    {
+     "name": "Edmund Clarke",
+     "aliases": [
+      "Edmund M. Clarke",
+      "Ed Clarke",
+      "Clarke"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://amturing.acm.org/byyear.cfm",
+     "path": "",
+     "why": "ACM lists names in the laureates' published form"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/dblp-venues.tsv",
+     "path": "",
+     "why": "not a laureate list; only a cross-check for publication-name forms"
+    }
+   ]
+  },
+  {
+   "kind": "Diacritic and non-English names",
+   "why": "Titles keep accents and native spellings, and romanized or native-script variants (Corbato, Yao Qizhi) are not harvested as aliases.",
+   "answers": [
+    {
+     "name": "Fernando Corbató",
+     "aliases": [
+      "Fernando Corbato",
+      "Corby",
+      "Corbató"
+     ]
+    },
+    {
+     "name": "Joseph Sifakis",
+     "aliases": [
+      "Sifakis"
+     ]
+    },
+    {
+     "name": "Ole-Johan Dahl",
+     "aliases": [
+      "Ole Johan Dahl",
+      "Dahl"
+     ]
+    },
+    {
+     "name": "Kristen Nygaard",
+     "aliases": [
+      "Nygaard"
+     ]
+    },
+    {
+     "name": "Peter Naur",
+     "aliases": [
+      "Naur"
+     ]
+    },
+    {
+     "name": "Juris Hartmanis",
+     "aliases": [
+      "Hartmanis"
+     ]
+    },
+    {
+     "name": "Silvio Micali",
+     "aliases": [
+      "Micali"
+     ]
+    },
+    {
+     "name": "Shafi Goldwasser",
+     "aliases": [
+      "Goldwasser"
+     ]
+    },
+    {
+     "name": "Andrew Yao",
+     "aliases": [
+      "Andrew Chi-Chih Yao",
+      "Yao Qizhi",
+      "Yao"
+     ]
+    },
+    {
+     "name": "Amir Pnueli",
+     "aliases": [
+      "Pnueli"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://amturing.acm.org/byyear.cfm",
+     "path": "",
+     "why": "canonical spellings of every laureate"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Turing Award laureates",
+     "path": "",
+     "why": "member pages carry native and romanized name variants in their leads"
+    }
+   ]
+  }
+ ]
+}

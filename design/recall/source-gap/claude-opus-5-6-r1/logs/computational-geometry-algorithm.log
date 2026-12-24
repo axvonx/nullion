@@ -1,0 +1,21 @@
+--- opus call, 44s, exit 0, prompt 10980 chars, stdout 9441 chars
+der's algorithm", "Philip J. Schneider curve fitting"]}
+], "sources": [
+{"kind": "wiki", "ref": "Category:Splines (mathematics)", "path": "", "why": "spline evaluation and refinement articles"},
+{"kind": "url", "ref": "https://pages.mtu.edu/~shene/COURSES/cs3621/NOTES/", "path": "", "why": "course notes covering curve algorithms by name"},
+{"kind": "url", "ref": "https://pomax.github.io/bezierinfo/", "path": "", "why": "long reference on Bézier methods"}
+]},
+{"kind": "Cartographic line simplification and generalization", "why": "Wikipedia covers only the one or two famous simplifiers, while the rest are named in GIS literature and small polyline libraries.", "answers": [
+{"name": "Reumann–Witkam", "aliases": ["Reumann–Witkam simplification"]},
+{"name": "Lang simplification", "aliases": ["Lang algorithm"]},
+{"name": "Opheim simplification", "aliases": ["Opheim algorithm"]},
+{"name": "Zhao–Saalfeld", "aliases": ["sleeve-fitting algorithm", "Zhao–Saalfeld simplification"]},
+{"name": "Imai–Iri", "aliases": ["Imai–Iri algorithm"]},
+{"name": "Li–Openshaw", "aliases": ["Li–Openshaw algorithm"]},
+{"name": "Wang–Müller", "aliases": ["Wang–Müller algorithm", "bend simplify"]}
+], "sources": [
+{"kind": "url", "ref": "https://psimpl.sourceforge.net/", "path": "", "why": "documents each polyline simplifier by name"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Ramer%E2%80%93Douglas%E2%80%93Peucker_algorithm", "path": "", "why": "lists alternative simplification algorithms"}
+]}
+]}
+stderr: usage: 7518 in, 6083 out

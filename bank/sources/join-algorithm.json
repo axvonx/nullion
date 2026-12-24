@@ -1,12 +1,12 @@
 {
  "sources": [
   {
-   "name": "Apache Spark",
-   "url": "https://spark.apache.org"
-  },
-  {
    "name": "PostgreSQL source",
    "url": "https://www.postgresql.org"
+  },
+  {
+   "name": "Apache Spark",
+   "url": "https://spark.apache.org"
   },
   {
    "name": "DuckDB source",

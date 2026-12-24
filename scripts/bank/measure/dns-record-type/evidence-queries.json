@@ -838,5 +838,39 @@
    "x25 rr",
    null
   ]
+ ],
+ "DELEG": [
+  [
+   "deleg record",
+   "dns"
+  ],
+  [
+   "deleg",
+   "dns"
+  ],
+  [
+   "deleg rr",
+   "dns"
+  ]
+ ],
+ "CLA": [
+  [
+   "cla record",
+   "dns"
+  ],
+  [
+   "cla",
+   "dns"
+  ]
+ ],
+ "IPN": [
+  [
+   "ipn record",
+   "dns"
+  ],
+  [
+   "ipn",
+   "dns"
+  ]
  ]
 }

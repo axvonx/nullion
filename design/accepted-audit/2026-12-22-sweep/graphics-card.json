@@ -1,0 +1,25 @@
+{
+ "since": "dfcdb507",
+ "new": 67,
+ "flags": [
+  {
+   "name": "AMD Radeon HD 4000 series",
+   "v": "same",
+   "why": "Same series with vendor prefix and 'series' suffix",
+   "of": "Radeon HD 4000"
+  },
+  {
+   "name": "AMD Radeon HD 5000 series",
+   "v": "same",
+   "why": "Same series with vendor prefix and 'series' suffix",
+   "of": "Radeon HD 5000"
+  },
+  {
+   "name": "Radeon Sky series",
+   "v": "same",
+   "why": "Same product line with 'series' suffix",
+   "of": "Radeon Sky"
+  }
+ ],
+ "applied": true
+}

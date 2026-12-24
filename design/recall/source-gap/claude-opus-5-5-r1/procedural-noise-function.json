@@ -1,0 +1,405 @@
+{
+ "cid": "procedural-noise-function",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Classic academic noise families from the graphics literature",
+   "why": "The sources are library enums, Blender basis names and one wiki category, so they miss noise functions that mostly appear in SIGGRAPH and Eurographics papers and in survey tables.",
+   "answers": [
+    {
+     "name": "Sparse convolution noise",
+     "aliases": [
+      "Lewis noise",
+      "sparse-convolution noise"
+     ]
+    },
+    {
+     "name": "Spot noise",
+     "aliases": [
+      "van Wijk spot noise"
+     ]
+    },
+    {
+     "name": "Anisotropic noise",
+     "aliases": [
+      "Goldberg anisotropic noise"
+     ]
+    },
+    {
+     "name": "Better gradient noise",
+     "aliases": [
+      "Kensler noise"
+     ]
+    },
+    {
+     "name": "Random phase noise",
+     "aliases": [
+      "RPN",
+      "random-phase noise"
+     ]
+    },
+    {
+     "name": "Lattice convolution noise",
+     "aliases": [
+      "convolution noise"
+     ]
+    },
+    {
+     "name": "Wavelet noise",
+     "aliases": [
+      "Cook-DeRose wavelet noise"
+     ]
+    },
+    {
+     "name": "Gabor noise",
+     "aliases": [
+      "sparse Gabor convolution noise"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.cs.umd.edu/~zwicker/publications/SurveyProceduralNoise-CGF10.pdf",
+     "path": "",
+     "why": "Lagae et al. 2010 survey: its tables enumerate the named noise families"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Procedural generation",
+     "path": "",
+     "why": "sibling category to Noise (graphics) with paper-era techniques"
+    }
+   ]
+  },
+  {
+   "kind": "VFX and DCC tool noise types",
+   "why": "None of the sources covers Houdini, RenderMan or other film and VFX tools, which ship their own named noise kinds and vector-field noises.",
+   "answers": [
+    {
+     "name": "Alligator noise",
+     "aliases": [
+      "alligator"
+     ]
+    },
+    {
+     "name": "Curl noise",
+     "aliases": [
+      "Bridson curl noise"
+     ]
+    },
+    {
+     "name": "Flow noise",
+     "aliases": [
+      "Perlin-Neyret flow noise"
+     ]
+    },
+    {
+     "name": "Manhattan cellular noise",
+     "aliases": [
+      "Manhattan Worley",
+      "Manhattan noise"
+     ]
+    },
+    {
+     "name": "Chebyshev cellular noise",
+     "aliases": [
+      "Chebyshev Worley",
+      "Chebyshev noise"
+     ]
+    },
+    {
+     "name": "Divergence-free noise",
+     "aliases": [
+      "divergence free noise"
+     ]
+    },
+    {
+     "name": "Bitangent noise",
+     "aliases": [
+      "bitangent_noise"
+     ]
+    },
+    {
+     "name": "Sparse convolution noise",
+     "aliases": [
+      "sparse noise"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.sidefx.com/docs/houdini/nodes/vop/unifiednoise.html",
+     "path": "",
+     "why": "Houdini Unified Noise lists its noise types"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.sidefx.com/docs/houdini/nodes/vop/curlnoise.html",
+     "path": "",
+     "why": "Houdini curl noise variants"
+    },
+    {
+     "kind": "github",
+     "ref": "atyuwen/bitangent_noise",
+     "path": "README.md",
+     "why": "bitangent divergence-free noise"
+    }
+   ]
+  },
+  {
+   "kind": "Musgrave multifractal terrain variants",
+   "why": "The extracts take only noise basis names and a few FastNoiseLite fractal enums, so the named multifractal and terrain sums from Texturing & Modeling and its successors are mostly absent.",
+   "answers": [
+    {
+     "name": "Hybrid multifractal",
+     "aliases": [
+      "hybrid multi-fractal"
+     ]
+    },
+    {
+     "name": "Heterogeneous terrain",
+     "aliases": [
+      "hetero terrain",
+      "hetero-terrain"
+     ]
+    },
+    {
+     "name": "Multifractal noise",
+     "aliases": [
+      "multifractal"
+     ]
+    },
+    {
+     "name": "Swiss turbulence",
+     "aliases": [
+      "swiss noise"
+     ]
+    },
+    {
+     "name": "Jordan turbulence",
+     "aliases": [
+      "jordan noise"
+     ]
+    },
+    {
+     "name": "Distorted noise",
+     "aliases": [
+      "distorted noise texture"
+     ]
+    },
+    {
+     "name": "Billow noise",
+     "aliases": [
+      "billowy turbulence"
+     ]
+    },
+    {
+     "name": "Musgrave noise",
+     "aliases": [
+      "Musgrave texture"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/blender-rna_texture.cc",
+     "path": "",
+     "why": "Blender RNA enums for musgrave types and distorted noise"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.decarpentier.nl/scape-procedural-extensions",
+     "path": "",
+     "why": "Swiss and Jordan turbulence"
+    }
+   ]
+  },
+  {
+   "kind": "Shader-community noise variants",
+   "why": "The only shader source is the 2011-era ashima library, which misses later Shadertoy and GLSL-library variants by Quilez, Gustavson and others.",
+   "answers": [
+    {
+     "name": "Voronoise",
+     "aliases": [
+      "voronoise"
+     ]
+    },
+    {
+     "name": "psrdnoise",
+     "aliases": [
+      "periodic simplex rotational derivative noise",
+      "tiling simplex flow noise"
+     ]
+    },
+    {
+     "name": "Smooth Voronoi",
+     "aliases": [
+      "smooth voronoi noise",
+      "smoothed Voronoi"
+     ]
+    },
+    {
+     "name": "Gradient noise with analytic derivatives",
+     "aliases": [
+      "derivative noise",
+      "noised"
+     ]
+    },
+    {
+     "name": "Tileable Perlin noise",
+     "aliases": [
+      "periodic Perlin noise"
+     ]
+    },
+    {
+     "name": "Cellular noise",
+     "aliases": [
+      "Gustavson cellular noise",
+      "cellular2x2"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "patriciogonzalezvivo/lygia",
+     "path": "generative",
+     "why": "GLSL library with one file per noise function"
+    },
+    {
+     "kind": "github",
+     "ref": "stegu/psrdnoise",
+     "path": "",
+     "why": "psrdnoise reference implementation"
+    },
+    {
+     "kind": "url",
+     "ref": "https://iquilezles.org/articles/",
+     "path": "",
+     "why": "Quilez's index of voronoise, smooth voronoi and derivative-noise articles"
+    }
+   ]
+  },
+  {
+   "kind": "Recent texture-synthesis noises (2011 on)",
+   "why": "Recent research noises are absent from long-standing libraries and the wiki category, which lag new papers.",
+   "answers": [
+    {
+     "name": "Phasor noise",
+     "aliases": [
+      "procedural phasor noise"
+     ]
+    },
+    {
+     "name": "Local random-phase noise",
+     "aliases": [
+      "LRP noise"
+     ]
+    },
+    {
+     "name": "Gabor noise by example",
+     "aliases": [
+      "example-based Gabor noise"
+     ]
+    },
+    {
+     "name": "Random phase noise",
+     "aliases": [
+      "RPN"
+     ]
+    },
+    {
+     "name": "Cyclostationary Gabor noise",
+     "aliases": [
+      "cyclostationary noise"
+     ]
+    },
+    {
+     "name": "Sine-wave noise",
+     "aliases": [
+      "sum-of-sines noise"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://dl.acm.org/doi/10.1145/3306346.3322990",
+     "path": "",
+     "why": "Phasor noise paper and related-work list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.cs.umd.edu/~zwicker/publications/SurveyProceduralNoise-CGF10.pdf",
+     "path": "",
+     "why": "survey baseline for comparison"
+    }
+   ]
+  },
+  {
+   "kind": "Fractal heightmap and plasma algorithms",
+   "why": "The sources list lattice noise primitives, not the subdivision and spectral heightmap generators that games and terrain tools call noise.",
+   "answers": [
+    {
+     "name": "Diamond-square algorithm",
+     "aliases": [
+      "diamond square",
+      "plasma fractal",
+      "plasma noise",
+      "cloud fractal"
+     ]
+    },
+    {
+     "name": "Midpoint displacement",
+     "aliases": [
+      "midpoint displacement noise",
+      "random midpoint displacement"
+     ]
+    },
+    {
+     "name": "Fault formation",
+     "aliases": [
+      "fault-line algorithm"
+     ]
+    },
+    {
+     "name": "Fourier synthesis noise",
+     "aliases": [
+      "spectral synthesis",
+      "FFT terrain"
+     ]
+    },
+    {
+     "name": "Pink noise terrain",
+     "aliases": [
+      "1/f noise"
+     ]
+    },
+    {
+     "name": "Gaussian random field",
+     "aliases": [
+      "GRF"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Diamond-square_algorithm",
+     "path": "",
+     "why": "diamond-square and midpoint displacement article and links"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Fractals",
+     "path": "",
+     "why": "category holding the plasma and heightmap fractals"
+    }
+   ]
+  }
+ ]
+}

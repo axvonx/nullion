@@ -1,0 +1,537 @@
+{
+ "cid": "programming-paradigm",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "process calculi and concurrency models",
+   "why": "The paradigm categories list language-level styles, so formal concurrency calculi and parallel execution models fall under 'Models of computation' or 'Process calculi' instead, and the C/Java/Rust source trees name primitives, not models.",
+   "answers": [
+    {
+     "name": "pi-calculus",
+     "aliases": [
+      "π-calculus",
+      "pi calculus"
+     ]
+    },
+    {
+     "name": "Calculus of Communicating Systems",
+     "aliases": [
+      "CCS"
+     ]
+    },
+    {
+     "name": "Communicating sequential processes",
+     "aliases": [
+      "CSP"
+     ]
+    },
+    {
+     "name": "join-calculus",
+     "aliases": [
+      "join calculus",
+      "join patterns"
+     ]
+    },
+    {
+     "name": "ambient calculus",
+     "aliases": [
+      "mobile ambients"
+     ]
+    },
+    {
+     "name": "Linda tuple spaces",
+     "aliases": [
+      "tuple space",
+      "Linda",
+      "tuple-space programming"
+     ]
+    },
+    {
+     "name": "bulk synchronous parallel",
+     "aliases": [
+      "BSP"
+     ]
+    },
+    {
+     "name": "partitioned global address space",
+     "aliases": [
+      "PGAS"
+     ]
+    },
+    {
+     "name": "fork-join model",
+     "aliases": [
+      "fork–join",
+      "fork join"
+     ]
+    },
+    {
+     "name": "choreographic programming",
+     "aliases": [
+      "choreographies"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Process calculi",
+     "path": "",
+     "why": "enumerates named calculi"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Models of computation",
+     "path": "",
+     "why": "concurrency and parallel models"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "defines CSP, CCS, pi-calculus, Linda"
+    }
+   ]
+  },
+  {
+   "kind": "rewriting and formal computation models",
+   "why": "Rewriting systems and abstract machines are filed as theory rather than as programming paradigms, so neither the paradigm categories nor the code trees list them.",
+   "answers": [
+    {
+     "name": "term rewriting",
+     "aliases": [
+      "term rewriting systems",
+      "TRS",
+      "rewriting"
+     ]
+    },
+    {
+     "name": "graph rewriting",
+     "aliases": [
+      "graph reduction",
+      "graph transformation"
+     ]
+    },
+    {
+     "name": "string rewriting",
+     "aliases": [
+      "semi-Thue system"
+     ]
+    },
+    {
+     "name": "lambda calculus",
+     "aliases": [
+      "λ-calculus"
+     ]
+    },
+    {
+     "name": "combinatory logic",
+     "aliases": [
+      "SKI combinators",
+      "combinator calculus"
+     ]
+    },
+    {
+     "name": "Markov algorithm",
+     "aliases": [
+      "normal algorithm"
+     ]
+    },
+    {
+     "name": "cellular automata",
+     "aliases": [
+      "cellular automaton"
+     ]
+    },
+    {
+     "name": "Petri nets",
+     "aliases": [
+      "Petri net",
+      "place/transition net"
+     ]
+    },
+    {
+     "name": "Post canonical system",
+     "aliases": [
+      "Post system"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Rewriting systems",
+     "path": "",
+     "why": "enumerates rewriting formalisms"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Models of computation",
+     "path": "",
+     "why": "formal computation models"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/dads-terms.tsv",
+     "path": "",
+     "why": "NIST DADS theory terms"
+    }
+   ]
+  },
+  {
+   "kind": "logic and constraint sub-paradigms",
+   "why": "These variants live in subcategories such as 'Logic programming' and 'Constraint programming', which the plan's top-level paradigm category does not recurse into.",
+   "answers": [
+    {
+     "name": "answer set programming",
+     "aliases": [
+      "ASP"
+     ]
+    },
+    {
+     "name": "constraint logic programming",
+     "aliases": [
+      "CLP"
+     ]
+    },
+    {
+     "name": "inductive logic programming",
+     "aliases": [
+      "ILP"
+     ]
+    },
+    {
+     "name": "abductive logic programming",
+     "aliases": [
+      "ALP"
+     ]
+    },
+    {
+     "name": "functional logic programming",
+     "aliases": [
+      "functional-logic"
+     ]
+    },
+    {
+     "name": "concurrent constraint programming",
+     "aliases": [
+      "CCP"
+     ]
+    },
+    {
+     "name": "constraint handling rules",
+     "aliases": [
+      "CHR"
+     ]
+    },
+    {
+     "name": "relational programming",
+     "aliases": []
+    },
+    {
+     "name": "rule-based programming",
+     "aliases": [
+      "production systems",
+      "rule-based"
+     ]
+    },
+    {
+     "name": "Datalog",
+     "aliases": [
+      "deductive database programming"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Logic programming",
+     "path": "",
+     "why": "logic programming variants"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Constraint programming",
+     "path": "",
+     "why": "constraint styles"
+    }
+   ]
+  },
+  {
+   "kind": "dataflow, synchronous and reactive styles",
+   "why": "These are usually documented under language categories such as 'Dataflow programming languages' and 'Synchronous programming languages', which the plan does not include.",
+   "answers": [
+    {
+     "name": "dataflow programming",
+     "aliases": [
+      "dataflow"
+     ]
+    },
+    {
+     "name": "flow-based programming",
+     "aliases": [
+      "FBP"
+     ]
+    },
+    {
+     "name": "synchronous programming",
+     "aliases": [
+      "synchronous reactive programming"
+     ]
+    },
+    {
+     "name": "functional reactive programming",
+     "aliases": [
+      "FRP"
+     ]
+    },
+    {
+     "name": "reactive programming",
+     "aliases": [
+      "reactive"
+     ]
+    },
+    {
+     "name": "stream processing",
+     "aliases": [
+      "stream programming",
+      "stream-oriented"
+     ]
+    },
+    {
+     "name": "signal processing dataflow",
+     "aliases": [
+      "synchronous dataflow",
+      "SDF"
+     ]
+    },
+    {
+     "name": "spreadsheet programming",
+     "aliases": [
+      "cell-oriented programming"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Dataflow programming languages",
+     "path": "",
+     "why": "dataflow family"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Synchronous programming languages",
+     "path": "",
+     "why": "Esterel/Lustre family"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "paradigm tags per language"
+    }
+   ]
+  },
+  {
+   "kind": "array, stack and tacit styles",
+   "why": "These styles appear in categories of array-programming and stack-oriented languages, not in the paradigm or OOP categories, and no harvested source tree is written in them.",
+   "answers": [
+    {
+     "name": "array programming",
+     "aliases": [
+      "array-oriented",
+      "vector programming"
+     ]
+    },
+    {
+     "name": "concatenative programming",
+     "aliases": [
+      "concatenative"
+     ]
+    },
+    {
+     "name": "stack-oriented programming",
+     "aliases": [
+      "stack-based programming"
+     ]
+    },
+    {
+     "name": "tacit programming",
+     "aliases": [
+      "point-free style",
+      "point-free"
+     ]
+    },
+    {
+     "name": "function-level programming",
+     "aliases": [
+      "FP (Backus)"
+     ]
+    },
+    {
+     "name": "SPMD",
+     "aliases": [
+      "single program multiple data"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Array programming languages",
+     "path": "",
+     "why": "APL family"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Stack-oriented programming languages",
+     "path": "",
+     "why": "Forth family"
+    }
+   ]
+  },
+  {
+   "kind": "recent and research paradigms",
+   "why": "Newer paradigms appear mainly in papers and project sites rather than in long-lived Wikipedia categories or systems codebases.",
+   "answers": [
+    {
+     "name": "probabilistic programming",
+     "aliases": [
+      "PPL"
+     ]
+    },
+    {
+     "name": "differentiable programming",
+     "aliases": []
+    },
+    {
+     "name": "quantum programming",
+     "aliases": [
+      "quantum computing programming"
+     ]
+    },
+    {
+     "name": "reversible programming",
+     "aliases": [
+      "reversible computing"
+     ]
+    },
+    {
+     "name": "multi-stage programming",
+     "aliases": [
+      "staged programming",
+      "MSP"
+     ]
+    },
+    {
+     "name": "language-oriented programming",
+     "aliases": [
+      "LOP"
+     ]
+    },
+    {
+     "name": "intentional programming",
+     "aliases": []
+    },
+    {
+     "name": "aspect-oriented programming",
+     "aliases": [
+      "AOP"
+     ]
+    },
+    {
+     "name": "agent-oriented programming",
+     "aliases": [
+      "AOP (agents)",
+      "BDI programming"
+     ]
+    },
+    {
+     "name": "subject-oriented programming",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Probabilistic programming languages",
+     "path": "",
+     "why": "PPL family"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Programming_paradigm",
+     "path": "",
+     "why": "overview list of paradigms"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/dblp-venues.tsv",
+     "path": "",
+     "why": "paradigm-named venues"
+    }
+   ]
+  },
+  {
+   "kind": "visual and end-user styles",
+   "why": "These styles live in the categories for visual and educational languages, and no harvested source tree uses them.",
+   "answers": [
+    {
+     "name": "visual programming",
+     "aliases": [
+      "VPL"
+     ]
+    },
+    {
+     "name": "block-based programming",
+     "aliases": [
+      "block programming"
+     ]
+    },
+    {
+     "name": "literate programming",
+     "aliases": []
+    },
+    {
+     "name": "event-driven programming",
+     "aliases": [
+      "event-based"
+     ]
+    },
+    {
+     "name": "programming by example",
+     "aliases": [
+      "PBE",
+      "programming by demonstration"
+     ]
+    },
+    {
+     "name": "end-user programming",
+     "aliases": []
+    },
+    {
+     "name": "automata-based programming",
+     "aliases": [
+      "state-machine programming"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Visual programming languages",
+     "path": "",
+     "why": "visual family"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "defines these styles"
+    }
+   ]
+  }
+ ]
+}

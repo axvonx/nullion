@@ -1,14 +1,62 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "3DMark": [
    "3dmark",
    17
   ],
+  "AI-Benchmark": [
+   "ai-benchmark",
+   152
+  ],
+  "AIDA64": [
+   "aida64",
+   2
+  ],
+  "AIME 2024": [
+   "aime 2024",
+   18
+  ],
+  "AIR-Bench": [
+   "air-bench",
+   1
+  ],
+  "ARC": [
+   "arc-challenge",
+   23
+  ],
   "ARC-AGI": [
    "arc-agi",
    633
+  ],
+  "AS SSD Benchmark": [
+   "as ssd",
+   13
+  ],
+  "ATTO Disk Benchmark": [
+   "atto disk benchmark",
+   1
+  ],
+  "AbstentionBench": [
+   "abstentionbench",
+   2
+  ],
+  "AgentBench": [
+   "agentbench",
+   2
+  ],
+  "AgentDojo": [
+   "agentdojo",
+   7
+  ],
+  "AgentHarm": [
+   "agentharm",
+   1
+  ],
+  "Akamai CloudTest": [
+   "akamai cloudtest",
+   2
   ],
   "AnTuTu": [
    "antutu",
@@ -18,9 +66,29 @@
    "apache bench",
    4
   ],
+  "AssistantBench": [
+   "assistantbench",
+   2
+  ],
   "BABILong": [
    "babilong",
    5
+  ],
+  "BBEH": [
+   "big-bench extra hard",
+   1
+  ],
+  "BBQ": [
+   "bias benchmark for qa",
+   2
+  ],
+  "BEIR": [
+   "beir benchmark",
+   1
+  ],
+  "BFCL": [
+   "bfcl",
+   11
   ],
   "BIG-Bench Hard": [
    "big-bench hard",
@@ -38,29 +106,69 @@
    "benchmarkdotnet",
    13
   ],
+  "BigCodeBench": [
+   "bigcodebench",
+   3
+  ],
+  "BlazeMeter": [
+   "blazemeter",
+   2
+  ],
   "Bonnie++": [
    "bonnie++",
    2
+  ],
+  "BrowseComp": [
+   "browsecomp",
+   35
   ],
   "C-Eval": [
    "c-eval",
    5
   ],
+  "CH-benCHmark": [
+   "ch-benchmarks",
+   3
+  ],
   "CMMLU": [
    "cmmlu",
    3
+  ],
+  "CORE-Bench": [
+   "core-bench",
+   2
   ],
   "CRUXEval": [
    "cruxeval",
    1
   ],
+  "CVE-Bench": [
+   "cve-bench",
+   5
+  ],
   "Cinebench": [
    "cinebench",
    39
   ],
+  "ClickBench": [
+   "clickbench",
+   76
+  ],
+  "CloudSuite": [
+   "cloudsuite",
+   1
+  ],
+  "CoCoNot": [
+   "coconot",
+   1
+  ],
   "CodeXGLUE": [
    "codexglue",
    2
+  ],
+  "CommonsenseQA": [
+   "commonsenseqa",
+   1
   ],
   "CoreMark": [
    "coremark",
@@ -70,13 +178,37 @@
    "crystaldiskmark",
    5
   ],
+  "Cybench": [
+   "cybench",
+   4
+  ],
+  "CyberGym": [
+   "cybergym",
+   50
+  ],
   "DAWNBench": [
    "dawnbench",
+   1
+  ],
+  "DROP": [
+   "discrete reasoning over paragraphs",
+   1
+  ],
+  "DS-1000": [
+   "ds-1000",
    1
   ],
   "DaCapo": [
    "dacapo",
    1
+  ],
+  "DeathStarBench": [
+   "deathstarbench",
+   1
+  ],
+  "DxOMark": [
+   "dxomark",
+   27
   ],
   "EEMBC": [
    "eembc",
@@ -86,13 +218,65 @@
    "eqbench",
    33
   ],
+  "Embench": [
+   "embench",
+   3
+  ],
+  "Epoch Capabilities Index": [
+   "epoch capabilities index",
+   3
+  ],
   "FFSB": [
    "ffsb",
+   1
+  ],
+  "Face Recognition Vendor Test": [
+   "frvt",
    1
   ],
   "Fhourstones": [
    "fhourstones",
    1
+  ],
+  "FinanceBench": [
+   "financebench",
+   6
+  ],
+  "Flent": [
+   "flent",
+   1
+  ],
+  "Fortio": [
+   "fortio",
+   1
+  ],
+  "Fraps": [
+   "fraps",
+   2
+  ],
+  "Frontier-CS": [
+   "frontier-cs",
+   5
+  ],
+  "FrontierMath": [
+   "frontiermath",
+   94
+  ],
+  "FrontierScience": [
+   "frontierscience",
+   7
+  ],
+  "FurMark": [
+   "furmark",
+   5
+  ],
+  "GAIA": [
+   "general ai assistants",
+   3
+  ],
+  "GDPval": [
+   "gdpval",
+   45
   ],
   "GFXBench": [
    "gfxbench",
@@ -101,6 +285,10 @@
   "GPQA": [
    "gpqa",
    104
+  ],
+  "GSM8K": [
+   "gsm8k",
+   68
   ],
   "Geekbench": [
    "geekbench",
@@ -118,6 +306,10 @@
    "graph500",
    5
   ],
+  "HELM": [
+   "holistic evaluation of language models",
+   1
+  ],
   "HPCG": [
    "hpcg",
    3
@@ -129,6 +321,10 @@
   "HammerDB": [
    "hammerdb",
    5
+  ],
+  "HealthBench": [
+   "healthbench",
+   15
   ],
   "HellaSwag": [
    "hellaswag",
@@ -146,6 +342,14 @@
    "ifeval",
    17
   ],
+  "ILSVRC": [
+   "ilsvrc",
+   3
+  ],
+  "IO500": [
+   "io500",
+   1
+  ],
   "IOzone": [
    "iozone",
    1
@@ -153,6 +357,10 @@
   "ImageNet Large Scale Visual Recognition Challenge": [
    "imagenet large scale visual recognition challenge",
    3
+  ],
+  "Intel Memory Latency Checker": [
+   "intel mlc",
+   1
   ],
   "Iometer": [
    "iometer",
@@ -174,16 +382,60 @@
    "jetstream 2",
    1
   ],
+  "Join Order Benchmark": [
+   "join order benchmark",
+   1
+  ],
+  "KITTI": [
+   "kitti",
+   4
+  ],
+  "KernelBench": [
+   "kernelbench",
+   13
+  ],
+  "LDBC Social Network Benchmark": [
+   "ldbc social network benchmark",
+   1
+  ],
   "LINPACK": [
    "linpack",
    30
+  ],
+  "LLMPerf": [
+   "llmperf",
+   1
+  ],
+  "Large Text Compression Benchmark": [
+   "large text compression benchmark",
+   19
   ],
   "LegalBench": [
    "legalbench",
    1
   ],
+  "Lighthouse": [
+   "google lighthouse",
+   19
+  ],
+  "LiveBench": [
+   "livebench",
+   68
+  ],
+  "LiveCodeBench": [
+   "livecodebench",
+   61
+  ],
+  "LiveCodeBench Pro": [
+   "livecodebench pro",
+   8
+  ],
   "Livermore loops": [
    "livermore loops",
+   1
+  ],
+  "LoadRunner": [
+   "loadrunner",
    1
   ],
   "Locust": [
@@ -198,9 +450,17 @@
    "mbpp",
    8
   ],
+  "MLE-bench": [
+   "mle-bench",
+   12
+  ],
   "MLPerf": [
    "mlperf",
    25
+  ],
+  "MMBench": [
+   "mmbench",
+   1
   ],
   "MMLU": [
    "mmlu",
@@ -218,9 +478,33 @@
    "mmmu",
    19
   ],
+  "MT-Bench": [
+   "mt-bench",
+   9
+  ],
+  "MTEB": [
+   "mteb",
+   47
+  ],
+  "Man or boy test": [
+   "man or boy test",
+   1
+  ],
+  "MathVista": [
+   "mathvista",
+   3
+  ],
   "MemTest86": [
    "memtest86",
    36
+  ],
+  "Meta-World": [
+   "meta-world",
+   5
+  ],
+  "MotionMark": [
+   "motionmark",
+   3
   ],
   "NAS Parallel Benchmarks": [
    "nas parallel benchmarks",
@@ -230,9 +514,41 @@
    "nbench",
    1
   ],
+  "NBomber": [
+   "nbomber",
+   1
+  ],
+  "Netling": [
+   "netling",
+   1
+  ],
+  "OCCT": [
+   "occt",
+   34
+  ],
+  "OSWorld": [
+   "osworld",
+   46
+  ],
+  "OpenMessaging Benchmark Framework": [
+   "openmessaging benchmark",
+   1
+  ],
   "PCMark": [
    "pcmark",
    1
+  ],
+  "PIQA": [
+   "piqa",
+   6
+  ],
+  "PageSpeed Insights": [
+   "pagespeed",
+   90
+  ],
+  "PaperBench": [
+   "paperbench",
+   4
   ],
   "PassMark": [
    "passmark",
@@ -246,9 +562,25 @@
    "phoronix",
    768
   ],
+  "PolyBench": [
+   "polybench",
+   3
+  ],
   "Prime95": [
    "prime95",
    14
+  ],
+  "Procgen": [
+   "procgen",
+   54
+  ],
+  "Ptrdist": [
+   "ptrdist",
+   1
+  ],
+  "PubMedQA": [
+   "pubmedqa",
+   5
   ],
   "Putnam-AXIOM": [
    "putnam-axiom",
@@ -258,9 +590,17 @@
    "qasmbench",
    1
   ],
+  "RepoBench": [
+   "repobench",
+   1
+  ],
   "Rodinia": [
    "rodinia",
    3
+  ],
+  "SCBench": [
+   "scbench",
+   10
   ],
   "SIPp": [
    "sipp",
@@ -282,9 +622,41 @@
    "specviewperf",
    1
   ],
+  "SPECworkstation": [
+   "specworkstation",
+   1
+  ],
+  "SPLASH-2": [
+   "splash-2",
+   1
+  ],
   "STREAM": [
    "stream benchmark",
    1
+  ],
+  "SWE-Lancer": [
+   "swe-lancer",
+   16
+  ],
+  "SWE-bench": [
+   "swe-bench",
+   530
+  ],
+  "SYSmark": [
+   "sysmark",
+   2
+  ],
+  "SciCode": [
+   "scicode",
+   12
+  ],
+  "SiSoftware Sandra": [
+   "sisoft sandra",
+   1
+  ],
+  "SimpleQA": [
+   "simpleqa",
+   40
   ],
   "Speedometer": [
    "speedometer 3",
@@ -310,6 +682,10 @@
    "tpc-c",
    16
   ],
+  "TPC-DI": [
+   "tpc-di",
+   1
+  ],
   "TPC-DS": [
    "tpc-ds",
    17
@@ -322,9 +698,25 @@
    "tpc-h",
    47
   ],
+  "TSBS": [
+   "tsbs",
+   12
+  ],
+  "Terminal-Bench": [
+   "terminal-bench",
+   274
+  ],
   "The Computer Language Benchmarks Game": [
    "benchmarks game",
    26
+  ],
+  "TheAgentCompany": [
+   "theagentcompany",
+   3
+  ],
+  "TorchBench": [
+   "pytorch benchmarks",
+   3
   ],
   "TruthfulQA": [
    "truthfulqa",
@@ -332,6 +724,14 @@
   ],
   "Tsung": [
    "tsung",
+   7
+  ],
+  "ULPMark": [
+   "ulpmark",
+   1
+  ],
+  "USACO": [
+   "usaco",
    7
   ],
   "Unigine Heaven": [
@@ -350,17 +750,53 @@
    "userbenchmark",
    10
   ],
+  "VBench": [
+   "vbench",
+   1
+  ],
+  "VQA-RAD": [
+   "vqa-rad",
+   1
+  ],
+  "Video-MME": [
+   "video-mme",
+   1
+  ],
+  "WebArena": [
+   "webarena",
+   19
+  ],
   "Webbench": [
    "webbench",
+   4
+  ],
+  "WinoGrande": [
+   "winogrande",
    4
   ],
   "YCSB": [
    "ycsb",
    4
   ],
+  "YSlow": [
+   "yslow",
+   2
+  ],
+  "ZeroBench": [
+   "zerobench",
+   6
+  ],
+  "ann-benchmarks": [
+   "ann-benchmarks",
+   17
+  ],
   "asv": [
    "airspeed velocity",
    9
+  ],
+  "b3": [
+   "backbone breaker benchmark",
+   1
   ],
   "benchmark-ips": [
    "benchmark/ips",
@@ -370,8 +806,24 @@
    "benchmark-memory",
    3
   ],
+  "big-ann-benchmarks": [
+   "big-ann-benchmarks",
+   2
+  ],
+  "cpuburn": [
+   "cpuburn",
+   2
+  ],
   "criterion": [
    "criterion.rs",
+   1
+  ],
+  "db-benchmark": [
+   "db-benchmark",
+   13
+  ],
+  "db_bench": [
+   "db_bench",
    1
   ],
   "dbench": [
@@ -394,8 +846,28 @@
    "glmark2",
    2
   ],
+  "gobench": [
+   "gobench",
+   1
+  ],
+  "gpu-burn": [
+   "gpu-burn",
+   3
+  ],
+  "h2load": [
+   "h2load",
+   2
+  ],
   "hackbench": [
    "hackbench",
+   1
+  ],
+  "hdparm": [
+   "hdparm",
+   11
+  ],
+  "httping": [
+   "httping",
    1
   ],
   "ioping": [
@@ -426,6 +898,14 @@
    "netperf",
    3
   ],
+  "nvbandwidth": [
+   "nvbandwidth",
+   1
+  ],
+  "openssl speed": [
+   "openssl speed",
+   7
+  ],
   "pgbench": [
    "pgbench",
    12
@@ -433,6 +913,10 @@
   "pmbw": [
    "pmbw",
    1
+  ],
+  "pyperformance": [
+   "pyperformance",
+   9
   ],
   "pytest-benchmark": [
    "pytest-benchmark",
@@ -445,6 +929,14 @@
   "redis-benchmark": [
    "redis-benchmark",
    9
+  ],
+  "rewrk": [
+   "rewrk",
+   1
+  ],
+  "s3-benchmark": [
+   "s3-benchmark",
+   1
   ],
   "shellbench": [
    "shellbench",
@@ -462,9 +954,17 @@
    "stressapptest",
    2
   ],
+  "tau-bench": [
+   "tau-bench",
+   14
+  ],
   "typometer": [
    "typometer",
    5
+  ],
+  "vLLM Performance Benchmark": [
+   "vllm benchmark",
+   1
   ],
   "wrk": [
    "wrk2",
@@ -473,6 +973,10 @@
   "y-cruncher": [
    "y-cruncher",
    10
+  ],
+  "τ²-bench": [
+   "tau2-bench",
+   15
   ]
  },
  "since": "2024-12-01"

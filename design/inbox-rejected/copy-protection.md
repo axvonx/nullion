@@ -27,3 +27,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Copy Control Information (suggested: race) — Generic field/concept of copy control metadata, not a named scheme.
 - Information Rights Management (suggested: leak) — Generic term for a class of document DRM, not one named scheme.
 - Pirate Pay (suggested: heisenbug) — Disrupts torrent swarms; it does not restrict copying or use to licence holders.
+
+## 2026-12-23
+
+- CDCheck (suggested: heisenbug) — Scanner label for a generic CD-presence check, not a named scheme.
+- OpenLM (suggested: heisenbug) — Licence usage monitoring, not copy or usage protection.
+- PCjr cartridge | games using PCjr cartridge DRM (suggested: heisenbug) — Cartridge medium, not a named copy-protection scheme.

@@ -51,6 +51,42 @@
    "when": "2026-12-06"
   }
  ],
+ "BPFS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Byte-addressable Persistent File System",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BetrFS": [
+  {
+   "source": "url:https://www.betrfs.org/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BlobFS": [
+  {
+   "source": "url:https://fuchsia.dev/fuchsia-src/concepts/filesystems/filesystems",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Fuchsia BlobFS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Blue Whale Clustered file system": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
@@ -70,6 +106,28 @@
    "under": "refs/wikipedia-lists/List_of_file_systems.links.txt (registry lines)",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Coffee": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CFS Coffee, Coffee File System, Contiki Coffee",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Commodore DOS": [
+  {
+   "source": "wiki:Commodore DOS",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called CBM DOS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "CrossDOS": [
@@ -153,6 +211,14 @@
    "when": "2026-12-06"
   }
  ],
+ "FileX": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Azure RTOS FileX, Eclipse ThreadX FileX",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Files-11": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_file_systems",
@@ -171,6 +237,20 @@
    "text": "Files-11 ODS-5",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Fxfs": [
+  {
+   "source": "url:https://fuchsia.dev/fuchsia-src/concepts/filesystems/filesystems",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Fuchsia filesystem",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "GEMDOS": [
@@ -193,6 +273,36 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "HFS0": [
+  {
+   "source": "url:https://switchbrew.org/wiki/NCA",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Hashed FS0",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "HP LIF": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called LIF, Logical Interchange Format",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "HRFS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Highly Reliable File System",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "IBM SFS": [
@@ -313,6 +423,20 @@
    "when": "2026-12-06"
   }
  ],
+ "MinFS": [
+  {
+   "source": "url:https://fuchsia.dev/fuchsia-src/concepts/filesystems/filesystems",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Fuchsia MinFS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Minix FS": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_file_systems",
@@ -382,12 +506,74 @@
    "when": "2026-12-06"
   }
  ],
+ "NXFFS": [
+  {
+   "source": "github:apache/nuttx fs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called NuttX Flash File System",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/apache/nuttx/fs",
+   "text": "nxffs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "NitroFS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called NDS filesystem, NitroROM filesystem",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Novell Storage Services": [
   {
    "source": "https://en.wikipedia.org/wiki/Novell_Storage_Services",
    "text": "Journaling file system",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "PFS0": [
+  {
+   "source": "url:https://switchbrew.org/wiki/NCA",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Partition FS, PartitionFS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PMFS": [
+  {
+   "source": "github:utsaslab/SplitFS README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:utsaslab/WineFS README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Persistent Memory File System",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "PolyServe File System": [
@@ -469,6 +655,14 @@
    "when": "2026-12-06"
   }
  ],
+ "RS-DOS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called CoCo Disk BASIC, Disk Extended Color BASIC, RSDOS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "RT-11": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_file_systems",
@@ -482,6 +676,14 @@
    "under": "refs/wikipedia-lists/Comparison_of_file_systems.links.txt (registry lines)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "RedoxFS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Redox filesystem",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Reliance Assure": [
@@ -561,6 +763,36 @@
    "when": "2026-12-06"
   }
  ],
+ "SSDFS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "STFS": [
+  {
+   "source": "url:https://free60.org/System-Software/Formats/STFS/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Secure Transacted File System",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ScaleFS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "ScoutFS": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
@@ -569,12 +801,52 @@
    "when": "2026-12-06"
   }
  ],
+ "SmartFS": [
+  {
+   "source": "github:apache/nuttx fs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called NuttX SmartFS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/apache/nuttx/fs",
+   "text": "smartfs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "SpadFS": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_file_systems",
    "text": "SpadFS",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "SplitFS": [
+  {
+   "source": "github:utsaslab/SplitFS README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:utsaslab/WineFS README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "StorNext File System": [
@@ -598,6 +870,20 @@
    "when": "2026-12-06"
   }
  ],
+ "Strata": [
+  {
+   "source": "github:utsaslab/WineFS README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Strata filesystem",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Swiss Vault": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_file_systems",
@@ -612,6 +898,56 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "TR-DOS": [
+  {
+   "source": "wiki:Category:Disk operating systems",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:TR-DOS",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Beta Disk, TRDOS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "TRSDOS": [
+  {
+   "source": "wiki:TRSDOS",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "UCSD p-System filesystem": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Apple Pascal filesystem, UCSD Pascal filesystem",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "UFFS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "UniFS": [
@@ -654,12 +990,48 @@
    "when": "2026-12-06"
   }
  ],
+ "WineFS": [
+  {
+   "source": "github:utsaslab/WineFS README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "XDVDFS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GDFX, XISO, Xbox DVD filesystem",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Xenix fs": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "binderfs": [
+  {
+   "source": "github:torvalds/linux include/uapi/linux/magic.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called binder",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "binfmt_misc": [
@@ -670,12 +1042,56 @@
    "when": "2026-12-21"
   }
  ],
+ "binfs": [
+  {
+   "source": "https://github.com/apache/nuttx/fs",
+   "text": "binfs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "bpffs": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "cgroup2": [
+  {
+   "source": "github:torvalds/linux include/uapi/linux/magic.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "local:refs/git/man-pages/man/man2/statfs.2",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called cgroup, cgroup2fs, cgroupfs",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "cromfs": [
+  {
+   "source": "https://github.com/apache/nuttx/fs",
+   "text": "cromfs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "cwfs": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called cached WORM filesystem, cwfs64x",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "devtmpfs": [
@@ -686,6 +1102,54 @@
    "when": "2026-12-21"
   }
  ],
+ "dosFs": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called VxWorks dosFs",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "echfs": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called echidnaFS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "emFile": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SEGGER emFile",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ext4": [
+  {
+   "source": "https://github.com/apache/nuttx/fs",
+   "text": "lwext4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "gefs": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Good Enough File System",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "hjfs": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "initramfs": [
   {
    "source": "model memory",
@@ -694,12 +1158,44 @@
    "when": "2026-12-21"
   }
  ],
+ "linprocfs": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "linsysfs": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "mnemofs": [
+  {
+   "source": "https://github.com/apache/nuttx/fs",
+   "text": "mnemofs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "mqueue": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "mqueuefs": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "securityfs": [
@@ -723,6 +1219,22 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "xipfs": [
+  {
+   "source": "https://github.com/apache/nuttx/fs",
+   "text": "xipfs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "zipfs": [
+  {
+   "source": "https://github.com/apache/nuttx/fs",
+   "text": "zipfs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ]
 }

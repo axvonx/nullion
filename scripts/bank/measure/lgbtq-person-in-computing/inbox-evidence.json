@@ -1,4 +1,18 @@
 {
+ "Alex Hanna": [
+  {
+   "source": "wiki:Category:LGBTQ scientists",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Anna Anthropy": [
   {
    "source": "model memory",
@@ -7,12 +21,86 @@
    "when": "2026-12-21"
   }
  ],
+ "Arlan Hamilton": [
+  {
+   "source": "wiki:Category:American LGBTQ businesspeople",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Chris Hughes": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "wiki:Category:American LGBTQ businesspeople",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Christine Lemmer-Webber": [
+  {
+   "source": "wiki:Category:Free software programmers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Christine Lemmer-Webber",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Christine Webber",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Christine Love": [
+  {
+   "source": "wiki:Category:LGBTQ video game developers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:LGBTQ video game developers",
+   "text": "Christine Love",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Christopher Strachey": [
+  {
+   "source": "wiki:Category:LGBTQ video game developers",
+   "text": "Christopher Strachey",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Christopher Wylie": [
@@ -21,6 +109,14 @@
    "text": "Christopher Wylie",
    "via": "authority-finds.py (lgbtq-person-in-computing.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Danielle Foré": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Danielle Fore",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "David Bohnett": [
@@ -39,6 +135,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Emilia Schatz": [
+  {
+   "source": "wiki:Category:LGBTQ video game developers",
+   "text": "Emilia Schatz",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Emily Gorcenski": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Transgender_scientists",
@@ -47,12 +151,204 @@
    "when": "2026-12-06"
   }
  ],
+ "Emma Kinema": [
+  {
+   "source": "wiki:Category:LGBTQ video game developers",
+   "text": "Emma Kinema",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Eric Allman": [
+  {
+   "source": "wiki:Category:Unix people",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Eric Allman",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Eric Paul Allman",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gabby DaRienzo": [
+  {
+   "source": "wiki:Category:LGBTQ video game developers",
+   "text": "Gabby DaRienzo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gareth Damian Martin": [
+  {
+   "source": "wiki:Category:LGBTQ video game developers",
+   "text": "Gareth Damian Martin",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gordon Bellamy": [
+  {
+   "source": "wiki:Category:LGBTQ video game developers",
+   "text": "Gordon Bellamy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Jacques Servin": [
+  {
+   "source": "wiki:Category:LGBTQ video game developers",
+   "text": "Jacques Servin",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Jamie Faye Fenton": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Jamie Fenton, Jay Fenton",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Jeb Havens": [
+  {
+   "source": "wiki:Category:LGBTQ video game developers",
+   "text": "Jeb Havens",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Jennell Jaquays": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Jaquays",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Jessica Mak": [
+  {
+   "source": "wiki:Category:LGBTQ video game developers",
+   "text": "Jessica Mak",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Joel Simkhai": [
+  {
+   "source": "wiki:Category:American LGBTQ businesspeople",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:LGBTQ businesspeople",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Jon Hall": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Jon 'maddog' Hall, Jon maddog Hall, maddog",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Juno Morrow": [
+  {
+   "source": "wiki:Category:LGBTQ video game developers",
+   "text": "Juno Morrow",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Justine Tunney": [
+  {
+   "source": "wiki:Justine Tunney",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kate Craig-Wood": [
+  {
+   "source": "wiki:Kate Craig-Wood",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Kate Starbird": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Lesbian_scientists",
    "text": "Kate Starbird",
    "via": "authority-finds.py (lgbtq-person-in-computing.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Keith Rabois": [
+  {
+   "source": "wiki:Category:American LGBTQ businesspeople",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:LGBTQ businesspeople",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kristin Paget": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Chris Paget",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Leah Rowe": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Maddy Thorson": [
@@ -79,12 +375,52 @@
    "when": "2026-12-21"
   }
  ],
+ "Matt Conn": [
+  {
+   "source": "wiki:Category:LGBTQ video game developers",
+   "text": "Matt Conn",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Mattie Brice": [
+  {
+   "source": "wiki:Category:LGBTQ video game developers",
+   "text": "Mattie Brice",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Merritt Kopas": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Naomi Ceder": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Nicky Case": [
+  {
+   "source": "wiki:Category:LGBTQ video game developers",
+   "text": "Nicky Case",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Os Keyes": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Pamela Zave": [
@@ -95,12 +431,80 @@
    "when": "2026-12-07"
   }
  ],
+ "Peter Landin": [
+  {
+   "source": "wiki:Category:LGBTQ academics",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:LGBTQ scientists",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Peter Landin",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called P. J. Landin, Peter J. Landin",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Peter Scott-Morgan": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Gay_scientists",
    "text": "Peter Scott-Morgan",
    "via": "authority-finds.py (lgbtq-person-in-computing.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Ric Weiland": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Richard Weiland",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Robert Yang": [
+  {
+   "source": "wiki:Category:LGBTQ video game developers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:LGBTQ video game developers",
+   "text": "Robert Yang",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sandy Stone": [
+  {
+   "source": "wiki:Category:LGBTQ academics",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Allucquere Rosanne Stone, Allucquère Rosanne Stone",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Sarah Jamie Lewis": [
@@ -111,12 +515,42 @@
    "when": "2026-12-07"
   }
  ],
+ "Veda Hlubinka Cook": [
+  {
+   "source": "wiki:Category:LGBTQ video game developers",
+   "text": "Veda Hlubinka Cook",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Vivienne Ming": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Zoe Quinn": [
   {
    "source": "model memory",
    "under": "calibration probe (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "danah boyd": [
+  {
+   "source": "wiki:Danah boyd",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Danah Michele Boyd",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

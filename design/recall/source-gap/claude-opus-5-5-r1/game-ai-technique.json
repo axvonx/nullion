@@ -1,0 +1,421 @@
+{
+ "cid": "game-ai-technique",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Chess-engine search enhancements",
+   "why": "The game-AI and path-planning categories hold the headline algorithms, but the many named alpha-beta refinements from computer-chess practice sit in chess-programming literature and Category:Computer chess instead.",
+   "answers": [
+    {
+     "name": "transposition table",
+     "aliases": [
+      "TT"
+     ]
+    },
+    {
+     "name": "iterative deepening",
+     "aliases": [
+      "iterative deepening depth-first search",
+      "IDDFS"
+     ]
+    },
+    {
+     "name": "quiescence search",
+     "aliases": [
+      "qsearch"
+     ]
+    },
+    {
+     "name": "null-move pruning",
+     "aliases": [
+      "null move heuristic"
+     ]
+    },
+    {
+     "name": "principal variation search",
+     "aliases": [
+      "PVS",
+      "NegaScout"
+     ]
+    },
+    {
+     "name": "MTD(f)",
+     "aliases": [
+      "MTD-f"
+     ]
+    },
+    {
+     "name": "killer heuristic",
+     "aliases": [
+      "killer moves"
+     ]
+    },
+    {
+     "name": "history heuristic",
+     "aliases": []
+    },
+    {
+     "name": "late move reductions",
+     "aliases": [
+      "LMR"
+     ]
+    },
+    {
+     "name": "NNUE",
+     "aliases": [
+      "efficiently updatable neural network"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer chess",
+     "path": "",
+     "why": "Wikipedia articles on chess search techniques"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.chessprogramming.org/Search",
+     "path": "",
+     "why": "enumerates named search enhancements"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.chessprogramming.org/Pruning",
+     "path": "",
+     "why": "enumerates named pruning and reduction techniques"
+    }
+   ]
+  },
+  {
+   "kind": "Game-industry techniques from GDC and Game AI Pro",
+   "why": "Techniques that game studios name in GDC talks and books rarely get their own Wikipedia article, so the categories never list them.",
+   "answers": [
+    {
+     "name": "Infinite Axis Utility System",
+     "aliases": [
+      "IAUS"
+     ]
+    },
+    {
+     "name": "smart objects",
+     "aliases": [
+      "smart object"
+     ]
+    },
+    {
+     "name": "context steering",
+     "aliases": [
+      "context behaviours"
+     ]
+    },
+    {
+     "name": "Tactical Point System",
+     "aliases": [
+      "TPS"
+     ]
+    },
+    {
+     "name": "dual utility reasoner",
+     "aliases": [
+      "dual utility"
+     ]
+    },
+    {
+     "name": "HPA*",
+     "aliases": [
+      "hierarchical pathfinding A*"
+     ]
+    },
+    {
+     "name": "jump point search",
+     "aliases": [
+      "JPS"
+     ]
+    },
+    {
+     "name": "reciprocal velocity obstacles",
+     "aliases": [
+      "RVO"
+     ]
+    },
+    {
+     "name": "ORCA",
+     "aliases": [
+      "optimal reciprocal collision avoidance"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "http://www.gameaipro.com/",
+     "path": "",
+     "why": "index of Game AI Pro chapter titles naming techniques"
+    }
+   ]
+  },
+  {
+   "kind": "Game-trained learning agents and neuroevolution",
+   "why": "Recent deep-RL and evolutionary methods for game agents are filed under machine-learning categories, not Category:Game artificial intelligence.",
+   "answers": [
+    {
+     "name": "Deep Q-network",
+     "aliases": [
+      "DQN",
+      "deep Q-learning"
+     ]
+    },
+    {
+     "name": "NEAT",
+     "aliases": [
+      "NeuroEvolution of Augmenting Topologies"
+     ]
+    },
+    {
+     "name": "rtNEAT",
+     "aliases": [
+      "real-time NEAT"
+     ]
+    },
+    {
+     "name": "HyperNEAT",
+     "aliases": []
+    },
+    {
+     "name": "novelty search",
+     "aliases": []
+    },
+    {
+     "name": "Go-Explore",
+     "aliases": []
+    },
+    {
+     "name": "population-based training",
+     "aliases": [
+      "PBT"
+     ]
+    },
+    {
+     "name": "league training",
+     "aliases": [
+      "AlphaStar league"
+     ]
+    },
+    {
+     "name": "expert iteration",
+     "aliases": [
+      "ExIt"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Evolutionary algorithms",
+     "path": "",
+     "why": "NEAT family and novelty search"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Reinforcement learning",
+     "path": "",
+     "why": "named RL agent methods"
+    }
+   ]
+  },
+  {
+   "kind": "Imperfect-information and game-theory solvers",
+   "why": "Poker and multi-agent solvers appear in game-theory and research repositories, not in the game-AI or path-planning categories.",
+   "answers": [
+    {
+     "name": "CFR+",
+     "aliases": [
+      "counterfactual regret minimization plus"
+     ]
+    },
+    {
+     "name": "Monte Carlo CFR",
+     "aliases": [
+      "MCCFR"
+     ]
+    },
+    {
+     "name": "Deep CFR",
+     "aliases": []
+    },
+    {
+     "name": "fictitious play",
+     "aliases": []
+    },
+    {
+     "name": "Neural Fictitious Self-Play",
+     "aliases": [
+      "NFSP"
+     ]
+    },
+    {
+     "name": "PSRO",
+     "aliases": [
+      "policy-space response oracles"
+     ]
+    },
+    {
+     "name": "double oracle",
+     "aliases": []
+    },
+    {
+     "name": "ReBeL",
+     "aliases": []
+    },
+    {
+     "name": "regret matching",
+     "aliases": []
+    },
+    {
+     "name": "Information Set Monte Carlo tree search",
+     "aliases": [
+      "ISMCTS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "deepmind/open_spiel",
+     "path": "docs/algorithms.md",
+     "why": "table of named game-solving algorithms"
+    }
+   ]
+  },
+  {
+   "kind": "Engine and middleware AI features",
+   "why": "Apart from the Recast/Detour headers, the sources include no engine or middleware documentation, so named features in Unreal, Unity and AI plugins are missing.",
+   "answers": [
+    {
+     "name": "Environment Query System",
+     "aliases": [
+      "EQS"
+     ]
+    },
+    {
+     "name": "StateTree",
+     "aliases": [
+      "State Tree"
+     ]
+    },
+    {
+     "name": "Mass AI",
+     "aliases": [
+      "MassEntity",
+      "Mass Entity"
+     ]
+    },
+    {
+     "name": "Unity ML-Agents",
+     "aliases": [
+      "ML-Agents"
+     ]
+    },
+    {
+     "name": "Behavior Designer",
+     "aliases": []
+    },
+    {
+     "name": "NodeCanvas",
+     "aliases": []
+    },
+    {
+     "name": "Havok AI",
+     "aliases": []
+    },
+    {
+     "name": "Kythera AI",
+     "aliases": [
+      "Kythera"
+     ]
+    },
+    {
+     "name": "A* Pathfinding Project",
+     "aliases": [
+      "Aron Granberg A*"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://dev.epicgames.com/documentation/en-us/unreal-engine/artificial-intelligence-in-unreal-engine",
+     "path": "",
+     "why": "Unreal AI features index"
+    },
+    {
+     "kind": "github",
+     "ref": "Unity-Technologies/ml-agents",
+     "path": "docs",
+     "why": "ML-Agents documentation"
+    }
+   ]
+  },
+  {
+   "kind": "Monte Carlo tree search variants",
+   "why": "Wikipedia covers MCTS in one article, while its named variants live in survey papers and chess-programming pages.",
+   "answers": [
+    {
+     "name": "UCT",
+     "aliases": [
+      "upper confidence bounds applied to trees"
+     ]
+    },
+    {
+     "name": "PUCT",
+     "aliases": [
+      "predictor UCT"
+     ]
+    },
+    {
+     "name": "RAVE",
+     "aliases": [
+      "rapid action value estimation"
+     ]
+    },
+    {
+     "name": "all-moves-as-first",
+     "aliases": [
+      "AMAF"
+     ]
+    },
+    {
+     "name": "nested Monte Carlo search",
+     "aliases": [
+      "NMCS"
+     ]
+    },
+    {
+     "name": "nested rollout policy adaptation",
+     "aliases": [
+      "NRPA"
+     ]
+    },
+    {
+     "name": "progressive widening",
+     "aliases": []
+    },
+    {
+     "name": "progressive bias",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.chessprogramming.org/Monte-Carlo_Tree_Search",
+     "path": "",
+     "why": "lists named MCTS enhancements"
+    }
+   ]
+  }
+ ]
+}

@@ -99,6 +99,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Adobe RGB (1998) linear": [
+  {
+   "source": "https://github.com/facelessuser/coloraide/coloraide/spaces",
+   "text": "a98_rgb_linear",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Apple Log": [
   {
    "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
@@ -161,6 +169,14 @@
    "when": "2026-12-06"
   }
  ],
+ "CAM16-JMh": [
+  {
+   "source": "https://github.com/facelessuser/coloraide/coloraide/spaces",
+   "text": "cam16_jmh",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "CAM16-LCD": [
   {
    "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
@@ -205,12 +221,44 @@
    "when": "2026-12-06"
   }
  ],
+ "CIE LCh(uv)": [
+  {
+   "source": "https://github.com/color-js/color.js/src/spaces",
+   "text": "lchuv",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/facelessuser/coloraide/coloraide/spaces",
+   "text": "lchuv",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "CIE XYZ": [
   {
    "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
    "text": "colour.models.RGB_COLOURSPACE_LIN_CIEXYZD65_SCENE",
    "via": "authority-finds.py (color-space.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://github.com/color-js/color.js/src/spaces",
+   "text": "xyz-d65",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/color-js/color.js/src/spaces",
+   "text": "xyz-d50",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/color-js/color.js/src/spaces",
+   "text": "xyz-abs-d65",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "CIECAM02": [
@@ -234,11 +282,85 @@
    "when": "2026-12-06"
   }
  ],
+ "CIECAM97s": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Color_appearance_model",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CIECAM97",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Color_appearance_model",
+   "text": "CIECAM97s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CIELAB": [
+  {
+   "source": "https://github.com/color-js/color.js/src/spaces",
+   "text": "lab-d65",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CIELCh": [
+  {
+   "source": "https://github.com/facelessuser/coloraide/coloraide/spaces",
+   "text": "lch_d65",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/color-js/color.js/src/spaces",
+   "text": "lch-p3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/color-js/color.js/src/spaces",
+   "text": "lch-rec2020",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/color-js/color.js/src/spaces",
+   "text": "lch-srgb",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "CMY": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "CRPC6": [
+  {
+   "source": "url:https://www.color.org/chardata/drsection1.xalter",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://www.color.org/registry/index.xalter",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CGATS21 CRPC6",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Canon Log": [
@@ -295,6 +417,14 @@
    "when": "2026-12-06"
   }
  ],
+ "D-Log": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called DJI D-Log, DLog",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "DCI-P3": [
   {
    "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
@@ -324,6 +454,30 @@
    "when": "2026-12-06"
   }
  ],
+ "DIN 6164": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called DIN color system",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DIN99o": [
+  {
+   "source": "https://github.com/facelessuser/coloraide/coloraide/spaces",
+   "text": "din99o",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DKL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DKL color space, Derrington-Krauskopf-Lennie",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "DaVinci Intermediate OETF": [
   {
    "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
@@ -338,6 +492,20 @@
    "text": "colour.models.RGB_COLOURSPACE_SRGB_P3D65_SCENE",
    "via": "authority-finds.py (color-space.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Display P3 linear",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Display P3 Linear": [
+  {
+   "source": "https://github.com/facelessuser/coloraide/coloraide/spaces",
+   "text": "display_p3_linear",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Dragon Color": [
@@ -385,6 +553,34 @@
    "when": "2026-12-07"
   }
  ],
+ "Extended Linear sRGB": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called extended linear sRGB",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Extended sRGB": [
+  {
+   "source": "github:KhronosGroup/Vulkan-Docs appendices/VK_EXT_swapchain_colorspace.adoc",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://developer.android.com/reference/android/graphics/ColorSpace.Named",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called esRGB, extended-range sRGB",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "F-Gamut": [
   {
    "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
@@ -417,6 +613,74 @@
    "when": "2026-12-07"
   }
  ],
+ "FOGRA27": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FOGRA39": [
+  {
+   "source": "url:https://www.color.org/chardata/drsection1.xalter",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://www.color.org/registry/index.xalter",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Coated FOGRA39, ISO Coated v2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FOGRA51": [
+  {
+   "source": "url:https://www.color.org/chardata/drsection1.xalter",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://www.color.org/registry/index.xalter",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PSO Coated v3",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FOGRA52": [
+  {
+   "source": "url:https://www.color.org/chardata/drsection1.xalter",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://www.color.org/registry/index.xalter",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PSO Uncoated v3",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Federal Standard 595": [
   {
    "source": "unknown",
@@ -430,6 +694,42 @@
    "text": "colour.models.RGB_COLOURSPACE_FILMLIGHT_E_GAMUT",
    "via": "authority-finds.py (color-space.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "GRACoL": [
+  {
+   "source": "url:https://www.color.org/chardata/drsection1.xalter",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://www.color.org/registry/index.xalter",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GRACoL 2006, GRACoL2006 Coated1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "GRACoL 2006": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called CGATS21 CRPC6, GRACoL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Generic RGB": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Apple Generic RGB, Generic RGB Profile",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "GoPro Protune Native": [
@@ -455,6 +755,38 @@
    "when": "2026-12-06"
   }
  ],
+ "HCT": [
+  {
+   "source": "github:color-js/color.js src/spaces",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:facelessuser/coloraide coloraide/spaces",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called CAM16-HCT, Hue Chroma Tone, Material HCT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/color-js/color.js/src/spaces",
+   "text": "hct",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/facelessuser/coloraide/coloraide/spaces",
+   "text": "hct",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "HKS color system": [
   {
    "source": "unknown",
@@ -462,11 +794,55 @@
    "when": "2026-12-06"
   }
  ],
+ "HPLuv": [
+  {
+   "source": "github:color-js/color.js src/spaces",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:facelessuser/coloraide coloraide/spaces",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called HUSLp",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/color-js/color.js/src/spaces",
+   "text": "hpluv",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/facelessuser/coloraide/coloraide/spaces",
+   "text": "hpluv",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "HSL": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/color-js/color.js/src/spaces",
+   "text": "hsl-p3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/color-js/color.js/src/spaces",
+   "text": "hsl-rec2020",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "HSLuv": [
@@ -476,12 +852,42 @@
    "when": "2026-12-06"
   }
  ],
+ "HSP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called HSP color model",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Hellwig 2022": [
   {
    "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
    "text": "colour.XYZ_to_Hellwig2022",
    "via": "authority-finds.py (color-space.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://github.com/facelessuser/coloraide/coloraide/spaces",
+   "text": "hellwig",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Helmlab": [
+  {
+   "source": "https://github.com/color-js/color.js/src/spaces",
+   "text": "helmlab",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Helmlab Metric": [
+  {
+   "source": "https://github.com/facelessuser/coloraide/coloraide/spaces",
+   "text": "helmlab_metric",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Hexachrome": [
@@ -497,6 +903,20 @@
    "text": "colour.XYZ_to_Hunt",
    "via": "authority-finds.py (color-space.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Hunt model": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Color_appearance_model",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Hunt, Hunt color appearance model",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Hunter Lab 1966 (K_ab)": [
@@ -527,6 +947,14 @@
    "when": "2026-12-07"
   }
  ],
+ "I1I2I3": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Ohta I1I2I3, Ohta color space",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "IPT Ragoo 2021": [
   {
    "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
@@ -535,12 +963,12 @@
    "when": "2026-12-07"
   }
  ],
- "Iab": [
+ "ISCC–NBS": [
   {
-   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
-   "text": "colour.models.XYZ_to_Iab",
-   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
-   "when": "2026-12-07"
+   "source": "https://en.wikipedia.org/wiki/Color_appearance_model",
+   "text": "ISCC–NBS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Izazbz": [
@@ -549,6 +977,36 @@
    "text": "colour.models.XYZ_to_Izazbz",
    "via": "authority-finds.py (color-space.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Japan Color 2001": [
+  {
+   "source": "url:https://www.color.org/chardata/drsection1.xalter",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Japan Color 2001 Coated",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Japan Color 2001 Coated": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Japan Color",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "JzCzhz": [
+  {
+   "source": "https://github.com/color-js/color.js/src/spaces",
+   "text": "jzczhz",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Kim 2009": [
@@ -590,6 +1048,36 @@
    "when": "2026-12-07"
   }
  ],
+ "Linear ProPhoto RGB": [
+  {
+   "source": "https://github.com/color-js/color.js/src/spaces",
+   "text": "prophoto-linear",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Linear Rec. 2020": [
+  {
+   "source": "https://github.com/color-js/color.js/src/spaces",
+   "text": "rec2020-linear",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Linear sRGB": [
+  {
+   "source": "url:https://developer.android.com/reference/android/graphics/ColorSpace.Named",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called sRGB linear, sRGB-linear",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Log3G10": [
   {
    "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
@@ -612,6 +1100,30 @@
    "text": "colour.models.log_decoding_Log3G12",
    "via": "authority-finds.py (color-space.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "LogC4": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ARRI LogC4",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MSH": [
+  {
+   "source": "https://github.com/facelessuser/coloraide/coloraide/spaces",
+   "text": "msh",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MacLeod-Boynton": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MacLeod Boynton, MacLeod-Boynton chromaticity diagram",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Mi Log": [
@@ -674,12 +1186,128 @@
    "when": "2026-12-07"
   }
  ],
+ "OKLCH (Display P3)": [
+  {
+   "source": "https://github.com/color-js/color.js/src/spaces",
+   "text": "oklch-p3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "OKLCH (sRGB)": [
+  {
+   "source": "https://github.com/color-js/color.js/src/spaces",
+   "text": "oklch-srgb",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "OKLrCh": [
+  {
+   "source": "https://github.com/color-js/color.js/src/spaces",
+   "text": "oklrch",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/facelessuser/coloraide/coloraide/spaces",
+   "text": "oklrch",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "OKLrab": [
+  {
+   "source": "https://github.com/color-js/color.js/src/spaces",
+   "text": "oklrab",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/facelessuser/coloraide/coloraide/spaces",
+   "text": "oklrab",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "OPPO OLog": [
   {
    "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
    "text": "colour.models.log_decoding_OPPOOLog",
    "via": "authority-finds.py (color-space.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Okhsl": [
+  {
+   "source": "github:color-js/color.js src/spaces",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:facelessuser/coloraide coloraide/spaces",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called OkHSL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/color-js/color.js/src/spaces",
+   "text": "okhsl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/facelessuser/coloraide/coloraide/spaces",
+   "text": "okhsl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Okhsv": [
+  {
+   "source": "github:color-js/color.js src/spaces",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:facelessuser/coloraide coloraide/spaces",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called OkHSV",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/color-js/color.js/src/spaces",
+   "text": "okhsv",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/facelessuser/coloraide/coloraide/spaces",
+   "text": "okhsv",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Oklab": [
+  {
+   "source": "https://github.com/color-js/color.js/src/spaces",
+   "text": "oklch-rec2020",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Ostwald color system": [
@@ -855,6 +1483,12 @@
    "text": "colour.models.RGB_COLOURSPACE_LIN_REC2020_SCENE",
    "via": "authority-finds.py (color-space.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://github.com/color-js/color.js/src/spaces",
+   "text": "rec2020-oetf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Rec. 2020 (BT.2020)": [
@@ -877,6 +1511,34 @@
    "text": "colour.models.eotf_inverse_BT2100_PQ",
    "via": "authority-finds.py (color-space.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BT.2020 PQ, BT2020 PQ, HDR10",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/color-js/color.js/src/spaces",
+   "text": "rec2100-linear",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Rec. 2100 HLG": [
+  {
+   "source": "https://github.com/color-js/color.js/src/spaces",
+   "text": "rec2100-hlg",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Rec. 2100 PQ": [
+  {
+   "source": "https://github.com/color-js/color.js/src/spaces",
+   "text": "rec2100-pq",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Rec. 709": [
@@ -897,6 +1559,12 @@
    "text": "colour.models.RGB_COLOURSPACE_LIN_REC709_SCENE",
    "via": "authority-finds.py (color-space.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://github.com/facelessuser/coloraide/coloraide/spaces",
+   "text": "rec709_oetf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Rec. 709 (BT.709)": [
@@ -957,6 +1625,26 @@
    "text": "colour.models.oetf_BT2100_PQ",
    "via": "authority-finds.py (color-space.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "SWOP": [
+  {
+   "source": "url:https://www.color.org/chardata/drsection1.xalter",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://www.color.org/registry/index.xalter",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SWOP v2, U.S. Web Coated (SWOP) v2, US Web Coated SWOP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Sharp RGB": [
@@ -1060,6 +1748,28 @@
    "when": "2026-12-06"
   }
  ],
+ "XYB": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called JPEG XL XYB",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/facelessuser/coloraide/coloraide/spaces",
+   "text": "xyb",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "YCCK": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "YCbCr (Rec. 601)": [
   {
    "source": "unknown",
@@ -1072,6 +1782,12 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "YDbDr": [
@@ -1081,11 +1797,27 @@
    "when": "2026-12-06"
   }
  ],
+ "YIQ": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Color_appearance_model",
+   "text": "YIQ NTSC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "YJK": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "YPbPr": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Color_appearance_model",
+   "text": "YPbPr MAC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "YUV": [
@@ -1102,6 +1834,40 @@
    "text": "colour.XYZ_to_ZCAM",
    "via": "authority-finds.py (color-space.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://github.com/facelessuser/coloraide/coloraide/spaces",
+   "text": "zcam_jmh",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "helmgen": [
+  {
+   "source": "https://github.com/color-js/color.js/src/spaces",
+   "text": "helmgen",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/facelessuser/coloraide/coloraide/spaces",
+   "text": "helmgen",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "helmgenlch": [
+  {
+   "source": "https://github.com/color-js/color.js/src/spaces",
+   "text": "helmgenlch",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/facelessuser/coloraide/coloraide/spaces",
+   "text": "helmgenlch",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "iCAM": [
@@ -1109,6 +1875,38 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "iCAM06": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Color_appearance_model",
+   "text": "iCAM06",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "lαβ": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Ruderman lab, l alpha beta",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "oRGB": [
+  {
+   "source": "https://github.com/facelessuser/coloraide/coloraide/spaces",
+   "text": "orgb",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "opYCC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Adobe YCC 601, AdobeYCC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "rg chromaticity": [
@@ -1131,6 +1929,14 @@
    "text": "colour.models.RGB_COLOURSPACE_SRGB_REC709_SCENE",
    "via": "authority-finds.py (color-space.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "sRGB linear": [
+  {
+   "source": "https://github.com/color-js/color.js/src/spaces",
+   "text": "srgb-linear",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "sYCC": [

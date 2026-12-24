@@ -1,6 +1,6 @@
 # Scoring: linux-errno (Name a Linux errno value)
 
-150 answers (Bit Flip and Works on my machine left out); 8 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families); Hacker News people {'strong': 99, 'some': 18}.
+151 answers (Bit Flip and Works on my machine left out); 8 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families); Hacker News people {'strong': 99, 'some': 18}.
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
@@ -8,9 +8,9 @@
 | npe | 45 (30%) | 45 | 0 |
 | leak | 0 (0%) | 0 | 0 |
 | race | 0 (0%) | 0 | 0 |
-| heisenbug | 103 (69%) | 103 | 0 |
+| heisenbug | 104 (69%) | 104 | 0 |
 
-Same tier as today: 150/150 (100%).
+Same tier as today: 151/151 (100%).
 
 ## Off-by-one (2)
 
@@ -28,7 +28,7 @@ ENOMEM 4.2 [0c 19q 0f 0s 15p], EINVAL 4.1 [0c 0q 0f 0s 25p], ECONNRESET 4.0 [0c 
 
 
 
-## Heisenbug (103)
+## Heisenbug (104)
 
 ENOTSUPP 2.0 [0c 0q 0f 0s 0p], ELOOP 2.0 [0c 0q 0f 0s 0p], EISCONN 1.9 [0c 0q 0f 0s 0p], ENOTSOCK 1.9 [0c 0q 0f 0s 0p], EOVERFLOW 1.9 [0c 0q 0f 0s 1p], ENXIO 1.9 [0c 0q 0f 0s 0p], EDEADLK 1.9 [0c 0q 0f 0s 0p], EPROTONOSUPPORT 1.8 [0c 0q 0f 0s 0p], EPFNOSUPPORT 1.7 [0c 0q 0f 0s 0p], ESTALE 1.7 [0c 0q 0f 0s 0p], ENOPROTOOPT 1.6 [0c 0q 0f 0s 0p], ESHUTDOWN 1.6 [0c 0q 0f 0s 0p], EBADMSG 1.6 [0c 0q 0f 0s 0p], ENOEXEC 1.6 [0c 0q 0f 0s 7p], ENETRESET 1.6 [0c 0q 0f 0s 0p], EREMOTE 1.6 [0c 0q 0f 0s 0p], EAFNOSUPPORT 1.6 [0c 0q 0f 0s 0p], ETIME 1.6 [0c 0q 1f 0s 0p], EPROTO 1.5 [0c 0q 0f 0s 0p], EBADFD 1.5 [0c 0q 0f 0s 1p], EILSEQ 1.5 [0c 0q 0f 0s 1p], EDOTDOT 1.4 [0c 0q 0f 0s 0p], ENONET 1.4 [0c 0q 0f 0s 0p], EPROTOTYPE 1.4 [0c 0q 0f 0s 0p], ETOOMANYREFS 1.3 [0c 0q 0f 0s 0p], EFSCORRUPTED 1.3 [0c 0q 0f 0s 0p], EDQUOT 1.3 [0c 0q 0f 0s 1p], ENFILE 1.3 [0c 0q 0f 0s 0p], ETXTBSY 1.2 [0c 0q 0f 0s 4p], EREMCHG 1.2 [0c 0q 0f 0s 0p], EKEYEXPIRED 1.2 [0c 0q 0f 0s 0p], ERESTARTSYS 1.2 [0c 0q 0f 0s 0p], EBADSLT 1.2 [0c 0q 0f 0s 0p], EREMOTEIO 1.1 [0c 0q 0f 0s 0p], EDESTADDRREQ 1.1 [0c 0q 0f 0s 0p], ECOMM 1.1 [0c 0q 0f 0s 0p], ENOTNAM 1.1 [0c 0q 0f 0s 0p], ESRMNT 1.1 [0c 0q 0f 0s 0p], ENAVAIL 1.1 [0c 0q 0f 0s 0p], EMLINK 1.1 [0c 0q 0f 0s 0p], EISNAM 1.1 [0c 0q 0f 0s 0p], EIDRM 1.1 [0c 0q 0f 0s 0p], ENOMSG 1.1 [0c 0q 0f 0s 0p], ENODATA 1.1 [0c 0q 0f 0s 0p], EPROBE_DEFER 1.1 [0c 0q 0f 0s 0p], EBADTYPE 1.0 [0c 0q 0f 0s 0p], ESPIPE 1.0 [0c 0q 0f 0s 0p], EUNATCH 1.0* [0c 0q 0f 0s 0p], ERFKILL 1.0* [0c 0q 0f 0s 0p], EUSERS 1.0* [0c 0q 0f 0s 0p], ERECALLCONFLICT 1.0 [0c 0q 0f 0s 0p], EKEYREJECTED 1.0 [0c 0q 0f 0s 0p], ENOSTR 1.0 [0c 0q 0f 0s 0p], ELNRNG 0.9 [0c 0q 0f 0s 0p], ENOLCK 0.9 [0c 0q 0f 0s 0p], EKEYREVOKED 0.9 [0c 0q 0f 0s 0p], ENOKEY 0.9 [0c 0q 0f 0s 0p], ERESTART 0.9 [0c 0q 0f 0s 0p], EL3RST 0.8 [0c 0q 0f 0s 0p], EMULTIHOP 0.8 [0c 0q 0f 0s 0p] ...
 

@@ -1,4 +1,108 @@
 {
+ "AIDA64": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "AIDA64 is a well-known system diagnostics and benchmarking tool."
+  }
+ ],
+ "AIME 2024": [
+  {
+   "first_why": "AIME 2024 is a competition problem set used as eval, a dataset.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Widely reported as a named math benchmark for LLMs."
+  }
+ ],
+ "AIME 2025": [
+  {
+   "of": "AIME 2024",
+   "outcome": "left: alias of 'AIME 2024', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Another year of the same AIME eval."
+  }
+ ],
+ "AIME 2026": [
+  {
+   "of": "AIME 2024",
+   "outcome": "left: alias of 'AIME 2024', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Another year of the same AIME eval."
+  }
+ ],
+ "AIR-Bench": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "AIR-Bench is a real AI risk benchmark."
+  }
+ ],
+ "APPS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "APPS is a real code generation benchmark."
+  }
+ ],
+ "ARC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "ARC is the AI2 Reasoning Challenge, a real benchmark."
+  }
+ ],
+ "ARES-6": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "ARES-6 is a real WebKit JavaScript benchmark suite."
+  }
+ ],
+ "AS SSD Benchmark": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "AS SSD Benchmark is a real SSD benchmarking tool."
+  }
+ ],
+ "ASC Sequoia Benchmarks": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "ASC Sequoia benchmarks are a real named LLNL suite."
+  }
+ ],
+ "ASCI Purple": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "ASCI Purple benchmarks are a real named suite of codes."
+  }
+ ],
  "ATTO Disk Benchmark": [
   {
    "outcome": "accepted",
@@ -6,6 +110,42 @@
    "verdict": "accept",
    "when": "2026-12-22 05:16 UTC",
    "why": "ATTO Disk Benchmark is a well-known storage benchmark tool."
+  }
+ ],
+ "AbstentionBench": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "AbstentionBench is a named LLM benchmark from Meta."
+  }
+ ],
+ "AgentBench": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "AgentBench is a real LLM agent benchmark."
+  }
+ ],
+ "AgentDojo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "AgentDojo is a real agent prompt-injection benchmark."
+  }
+ ],
+ "AgentHarm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "AgentHarm is a real named LLM agent harm benchmark."
   }
  ],
  "AndEBench": [
@@ -17,6 +157,72 @@
    "why": "AndEBench is EEMBC's Android benchmark."
   }
  ],
+ "AssistantBench": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "AssistantBench is a real web agent benchmark."
+  }
+ ],
+ "AuctionMark": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "AuctionMark is a real OLTP benchmark in OLTP-Bench/BenchBase."
+  }
+ ],
+ "BBEH": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "BBEH is BIG-Bench Extra Hard, a real benchmark."
+  }
+ ],
+ "BBQ": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "BBQ is a real bias benchmark for question answering."
+  }
+ ],
+ "BEIR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "BEIR is a real information retrieval benchmark."
+  }
+ ],
+ "BFCL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "BFCL is the Berkeley Function Calling Leaderboard, a real benchmark."
+  }
+ ],
+ "BOLD": [
+  {
+   "first_why": "BOLD is a bias dataset; unclear whether it counts as a benchmark.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "BOLD is a bias dataset by its own name."
+  }
+ ],
  "Basemark GPU": [
   {
    "outcome": "accepted",
@@ -24,6 +230,54 @@
    "verdict": "accept",
    "when": "2026-12-22 05:16 UTC",
    "why": "Basemark GPU is a real graphics benchmark."
+  }
+ ],
+ "Basemark Web": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Basemark Web is a real browser performance benchmark."
+  }
+ ],
+ "BigCodeBench": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "BigCodeBench is a real code generation benchmark."
+  }
+ ],
+ "BitBench": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "BitBench is a real named benchmark suite for bit-level computation."
+  }
+ ],
+ "BoolQ": [
+  {
+   "first_why": "BoolQ is a dataset, though also used in SuperGLUE.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Dataset, and a single task inside SuperGLUE."
+  }
+ ],
+ "BrowseComp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "OpenAI's BrowseComp web-browsing benchmark."
   }
  ],
  "BurnInTest": [
@@ -35,6 +289,51 @@
    "why": "BurnInTest by PassMark is a stress/burn-in tool; scope includes burn-in."
   }
  ],
+ "CH-benCHmark": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "CH-benCHmark is a real hybrid OLTP/OLAP database benchmark."
+  }
+ ],
+ "CORE-Bench": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "CORE-Bench is a computational reproducibility benchmark."
+  }
+ ],
+ "CVE-Bench": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "CVE-Bench is a named cybersecurity agent benchmark."
+  }
+ ],
+ "ChemBench": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "ChemBench is a named chemistry LLM benchmark."
+  }
+ ],
+ "ClassEval": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "ClassEval is a class-level code generation benchmark."
+  }
+ ],
  "ClickBench": [
   {
    "outcome": "accepted",
@@ -42,6 +341,199 @@
    "verdict": "accept",
    "when": "2026-12-22 05:16 UTC",
    "why": "ClickBench is ClickHouse's analytical database benchmark."
+  }
+ ],
+ "CloudSuite": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "CloudSuite is a real cloud workload benchmark suite."
+  }
+ ],
+ "CoCoNot": [
+  {
+   "first_why": "CoCoNot is a noncompliance dataset; benchmark status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Its paper presents it as a noncompliance evaluation benchmark."
+  }
+ ],
+ "CommonsenseQA": [
+  {
+   "first_why": "CommonsenseQA is mainly a dataset; benchmark status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Its paper presents it as a QA challenge, i.e. a benchmark."
+  }
+ ],
+ "ComputeEval": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "NVIDIA ComputeEval is a CUDA code generation benchmark."
+  }
+ ],
+ "Cybench": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Cybench is a named cybersecurity benchmark."
+  }
+ ],
+ "CyberGym": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "CyberGym is a named cybersecurity benchmark."
+  }
+ ],
+ "CyberMetric": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "CyberMetric is a named cybersecurity knowledge benchmark."
+  }
+ ],
+ "CyberSecEval 2": [
+  {
+   "first_why": "Version of CyberSecEval; not clear whether versions count separately.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "CyberSecEval",
+   "outcome": "left: alias of 'CyberSecEval', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Version of CyberSecEval."
+  }
+ ],
+ "CyberSecEval 3": [
+  {
+   "first_why": "Version of CyberSecEval; not clear whether versions count separately.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "CyberSecEval",
+   "outcome": "left: alias of 'CyberSecEval', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Version of CyberSecEval."
+  }
+ ],
+ "CyberSecEval 4": [
+  {
+   "first_why": "Version of CyberSecEval; not clear whether versions count separately.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "CyberSecEval",
+   "outcome": "left: alias of 'CyberSecEval', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Version of CyberSecEval."
+  }
+ ],
+ "DOE ProxyApps C": [
+  {
+   "first_why": "DOE ProxyApps is a collection; the C variant is a directory label.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Directory label for the C subset of DOE proxy apps."
+  }
+ ],
+ "DOE ProxyApps C++": [
+  {
+   "of": "DOE ProxyApps C",
+   "outcome": "left: alias of 'DOE ProxyApps C', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "C++ variant of the same DOE ProxyApps directory entry."
+  }
+ ],
+ "DROP": [
+  {
+   "first_why": "DROP is a reading comprehension dataset; borderline benchmark.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Its paper titles it a reading comprehension benchmark."
+  }
+ ],
+ "DS-1000": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "DS-1000 is a named data science code benchmark."
+  }
+ ],
+ "DeathStarBench": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "DeathStarBench is a real microservices benchmark suite."
+  }
+ ],
+ "DocVQA": [
+  {
+   "first_why": "DocVQA is a dataset and challenge; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "DocVQA is a named challenge and benchmark for document VQA."
+  }
+ ],
+ "Embench": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Embench is a real embedded benchmark suite."
+  }
+ ],
+ "Epinions": [
+  {
+   "first_why": "BenchBase workload built on Epinions data; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "A single workload inside BenchBase."
   }
  ],
  "Epoch Capabilities Index": [
@@ -53,6 +545,15 @@
    "why": "Epoch AI's named composite benchmark of AI model capabilities."
   }
  ],
+ "FORTRESS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "FORTRESS is a named AI safety benchmark."
+  }
+ ],
  "Flent": [
   {
    "outcome": "accepted",
@@ -60,6 +561,123 @@
    "verdict": "accept",
    "when": "2026-12-22 05:16 UTC",
    "why": "Flent is a network benchmarking tool wrapper for netperf etc."
+  }
+ ],
+ "FreeBench": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "FreeBench is a real benchmark suite."
+  }
+ ],
+ "Frontier-CS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Frontier-CS is a named computer science benchmark."
+  }
+ ],
+ "FrontierScience": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "FrontierScience is a named AI science benchmark."
+  }
+ ],
+ "GAIA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "GAIA is a real general AI assistant benchmark."
+  }
+ ],
+ "GDM Capabilities": [
+  {
+   "first_why": "Grouping of DeepMind evals rather than a single benchmark.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "A grouping of DeepMind evals, not one benchmark."
+  }
+ ],
+ "GDM In-House CTF": [
+  {
+   "first_why": "DeepMind internal CTF evaluation; benchmark status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Named GDM dangerous-capability CTF evaluation suite, packaged in inspect_evals."
+  }
+ ],
+ "GDM InterCode CTF": [
+  {
+   "first_why": "InterCode CTF variant in the GDM set; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "GDM's named InterCode CTF evaluation suite, packaged in inspect_evals."
+  }
+ ],
+ "GDM Self-Proliferation": [
+  {
+   "first_why": "DeepMind evaluation set; benchmark status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Named GDM dangerous-capability evaluation suite of self-proliferation tasks."
+  }
+ ],
+ "GDM Self-Reasoning": [
+  {
+   "first_why": "DeepMind evaluation set; benchmark status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Named GDM dangerous-capability evaluation suite of self-reasoning tasks."
+  }
+ ],
+ "GDM Stealth": [
+  {
+   "first_why": "DeepMind evaluation set; benchmark status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Named GDM dangerous-capability evaluation suite of stealth tasks."
+  }
+ ],
+ "GDPval": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "GDPval is OpenAI's named economic-task benchmark."
   }
  ],
  "GSM8K": [
@@ -71,6 +689,24 @@
    "why": "GSM8K is a named AI math reasoning benchmark."
   }
  ],
+ "Gabriel benchmarks": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Gabriel benchmarks are real Lisp performance benchmarks."
+  }
+ ],
+ "HD Tune": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "HD Tune is a real disk benchmarking tool."
+  }
+ ],
  "HELM": [
   {
    "outcome": "accepted",
@@ -80,6 +716,33 @@
    "why": "HELM is Stanford's Holistic Evaluation of Language Models benchmark."
   }
  ],
+ "HealthBench": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "HealthBench is OpenAI's named health benchmark."
+  }
+ ],
+ "HyAdapt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "HyAdapt is a named OLTP-Bench/BenchBase workload."
+  }
+ ],
+ "IFEvalCode": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "IFEvalCode is a named code instruction-following benchmark."
+  }
+ ],
  "IO500": [
   {
    "outcome": "accepted",
@@ -87,6 +750,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:16 UTC",
    "why": "IO500 is an HPC storage benchmark suite."
+  }
+ ],
+ "InstrumentalEval": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "InstrumentalEval is a named AI safety benchmark."
   }
  ],
  "Intel Memory Latency Checker": [
@@ -116,6 +788,27 @@
    "why": "Join Order Benchmark is a named database query optimizer benchmark."
   }
  ],
+ "KITTI": [
+  {
+   "first_why": "KITTI is a vision benchmark suite but also a dataset; scope ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "KITTI Vision Benchmark Suite: the project calls itself a benchmark."
+  }
+ ],
+ "KernelBench": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "KernelBench is a named GPU kernel benchmark."
+  }
+ ],
  "LAMMPS Benchmarks": [
   {
    "first_why": "LAMMPS benchmark set exists, but may be workloads within LAMMPS, not a named suite.",
@@ -136,6 +829,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:16 UTC",
    "why": "Standard LAMMPS benchmark problem set, widely used in HPC performance comparisons."
+  },
+  {
+   "first_why": "LAMMPS benchmark set exists, but may be workloads within LAMMPS, not a named suite.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Standard LAMMPS benchmark problem set, widely used in HPC performance comparisons."
   }
  ],
  "LDBC Social Network Benchmark": [
@@ -154,6 +857,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:16 UTC",
    "why": "LULESH is a well-known HPC proxy application benchmark."
+  }
+ ],
+ "Landmark Speed Test": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Landmark Speed Test is a real historic PC benchmark."
   }
  ],
  "Lighthouse": [
@@ -186,6 +898,24 @@
    "why": "LiveCodeBench is a named LLM code benchmark."
   }
  ],
+ "LiveCodeBench Pro": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "LiveCodeBench Pro is a named coding benchmark."
+  }
+ ],
+ "MLE-bench": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "MLE-bench is a real OpenAI ML engineering benchmark."
+  }
+ ],
  "MLMark": [
   {
    "outcome": "accepted",
@@ -193,6 +923,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:16 UTC",
    "why": "MLMark is EEMBC's machine learning benchmark."
+  }
+ ],
+ "MLRC-Bench": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "MLRC-Bench is a named ML research competition benchmark for AI agents."
+  }
+ ],
+ "MMBench": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "MMBench is a real multimodal model benchmark."
   }
  ],
  "MQT Bench": [
@@ -213,6 +961,63 @@
    "why": "MT-Bench is a named LLM multi-turn benchmark."
   }
  ],
+ "MallocBench": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "MallocBench is a real memory allocator benchmark suite."
+  }
+ ],
+ "MathVista": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "MathVista is a real visual math reasoning benchmark."
+  }
+ ],
+ "McCat": [
+  {
+   "first_why": "McCat is a compiler project whose programs serve as benchmarks.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "McCAT is a compiler testbed; its programs are not a named suite."
+  }
+ ],
+ "MediaBench": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "MediaBench is a real multimedia benchmark suite."
+  }
+ ],
+ "Meta-World": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Meta-World is a real multi-task robot RL benchmark."
+  }
+ ],
+ "MiBench": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "MiBench is a real embedded benchmark suite."
+  }
+ ],
  "MobileMark": [
   {
    "outcome": "accepted",
@@ -231,6 +1036,15 @@
    "why": "MotionMark is WebKit's browser graphics benchmark."
   }
  ],
+ "Norton SI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Norton SI is a real historic system information benchmark index."
+  }
+ ],
  "OCCT": [
   {
    "outcome": "accepted",
@@ -238,6 +1052,63 @@
    "verdict": "accept",
    "when": "2026-12-22 05:16 UTC",
    "why": "OCCT is a stress-test and benchmarking tool for PCs."
+  }
+ ],
+ "OSWorld": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "OSWorld is a real computer-use agent benchmark."
+  }
+ ],
+ "Olden": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Olden is a real pointer-intensive benchmark suite."
+  }
+ ],
+ "Open Graph Benchmark": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Open Graph Benchmark is a real graph ML benchmark."
+  }
+ ],
+ "OptimizerEval": [
+  {
+   "first_why": "OptimizerEval is obscure LLVM test-suite item; unclear as named benchmark.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Obscure LLVM test-suite collection; unclear whether it is a named benchmark."
+  }
+ ],
+ "PAWS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "PAWS is a named paraphrase adversaries benchmark dataset with PAWS-X."
+  }
+ ],
+ "PIQA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "PIQA is a named physical commonsense reasoning benchmark."
   }
  ],
  "PageSpeed Insights": [
@@ -252,6 +1123,146 @@
    "why": "Google tool that measures and scores web page performance."
   }
  ],
+ "PaperBench": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "PaperBench is OpenAI's named benchmark for replicating AI research papers."
+  }
+ ],
+ "Parboil": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Parboil is a real GPU/throughput benchmark suite."
+  }
+ ],
+ "PolyBench": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "PolyBench is a real polyhedral compiler benchmark suite."
+  }
+ ],
+ "Procgen": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Procgen is a real RL generalization benchmark."
+  }
+ ],
+ "Prolangs-C": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Prolangs-C is a real named benchmark suite from Rutgers Prolangs."
+  }
+ ],
+ "Prolangs-C++": [
+  {
+   "of": "Prolangs-C",
+   "outcome": "left: alias of 'Prolangs-C', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "C++ variant of the Prolangs suite."
+  }
+ ],
+ "Ptrdist": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Ptrdist is a real pointer-intensive benchmark suite."
+  }
+ ],
+ "PubMedQA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "PubMedQA is a named biomedical question answering benchmark."
+  }
+ ],
+ "Quadrant": [
+  {
+   "first_why": "Quadrant is a real Android benchmark app, but name is generic.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Quadrant Standard, a real Android benchmark app by Aurora Softworks."
+  }
+ ],
+ "RACE-H": [
+  {
+   "of": "RACE",
+   "outcome": "left: alias of 'RACE', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "RACE-H is the high-school subset of the RACE reading benchmark."
+  }
+ ],
+ "Rhealstone": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Rhealstone is a real real-time system benchmark."
+  }
+ ],
+ "SAD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "SAD (Situational Awareness Dataset) is a named LLM benchmark."
+  }
+ ],
+ "SCBench": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "SCBench is a named long-context KV cache benchmark."
+  }
+ ],
+ "SEATS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "SEATS is a real airline ticketing OLTP benchmark."
+  }
+ ],
+ "SEVENLLM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "SEVENLLM is a named cybersecurity incident analysis LLM benchmark."
+  }
+ ],
  "SPEChpc 2021": [
   {
    "of": "SPEC HPC",
@@ -260,6 +1271,13 @@
    "verdict": "alias",
    "when": "2026-12-22 05:16 UTC",
    "why": "SPEChpc 2021 is a version of SPEC's HPC suite."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "SPEChpc 2021 is a real SPEC HPC benchmark suite."
   }
  ],
  "SPECjvm2008": [
@@ -289,6 +1307,24 @@
    "why": "SPLASH-2 is a well-known parallel benchmark suite."
   }
  ],
+ "SQuAD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "SQuAD is a named reading comprehension benchmark."
+  }
+ ],
+ "SWE-Lancer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "SWE-Lancer is OpenAI's named freelance software engineering benchmark."
+  }
+ ],
  "SYSmark": [
   {
    "outcome": "accepted",
@@ -296,6 +1332,60 @@
    "verdict": "accept",
    "when": "2026-12-22 05:16 UTC",
    "why": "SYSmark is BAPCo's application performance benchmark."
+  }
+ ],
+ "SciCode": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "SciCode is a named scientific coding benchmark for LLMs."
+  }
+ ],
+ "SciKnowEval": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "SciKnowEval is a named scientific knowledge evaluation benchmark."
+  }
+ ],
+ "SecQA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "SecQA is a named cybersecurity question-answering benchmark."
+  }
+ ],
+ "SiSoftware Sandra": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "SiSoftware Sandra is a real benchmarking and diagnostics suite."
+  }
+ ],
+ "SimpleQA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "SimpleQA is OpenAI's named factuality benchmark."
+  }
+ ],
+ "SmallBank": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "SmallBank is a real OLTP benchmark."
   }
  ],
  "Speedof.me": [
@@ -318,6 +1408,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:16 UTC",
    "why": "Named internet speed test measuring network bandwidth performance."
+  },
+  {
+   "first_why": "Internet speed test service; measures bandwidth, borderline benchmark tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Named internet speed test measuring network bandwidth performance."
   }
  ],
  "Star Schema Benchmark": [
@@ -327,6 +1427,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:16 UTC",
    "why": "Star Schema Benchmark is a named data warehouse benchmark."
+  }
+ ],
+ "StereoSet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "StereoSet is a named bias measurement benchmark."
+  }
+ ],
+ "StrongREJECT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "StrongREJECT is a named jailbreak evaluation benchmark."
   }
  ],
  "SupermarQ": [
@@ -361,6 +1479,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:16 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 02:02 UTC",
+   "why": ""
   }
  ],
  "TRex": [
@@ -372,6 +1497,63 @@
    "why": "TRex is Cisco's traffic generator for load testing."
   }
  ],
+ "TSBS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "TSBS is a real time-series database benchmark suite."
+  }
+ ],
+ "TSVC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "TSVC is the Test Suite for Vectorizing Compilers, a named benchmark."
+  }
+ ],
+ "TailBench": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "TailBench is a real latency-critical application benchmark suite."
+  }
+ ],
+ "Terminal-Bench": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Terminal-Bench is a real terminal agent benchmark."
+  }
+ ],
+ "TheAgentCompany": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "TheAgentCompany is a named benchmark for LLM agents on workplace tasks."
+  }
+ ],
+ "Trimaran": [
+  {
+   "first_why": "Trimaran is a compiler infrastructure; its benchmarks are not clearly a named suite.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Compiler infrastructure, not a benchmark; directory label only."
+  }
+ ],
  "ULPMark": [
   {
    "outcome": "accepted",
@@ -379,6 +1561,78 @@
    "verdict": "accept",
    "when": "2026-12-22 05:16 UTC",
    "why": "ULPMark is EEMBC's ultra-low-power benchmark."
+  }
+ ],
+ "USACO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "USACO is a named coding benchmark for LLMs built from olympiad problems."
+  }
+ ],
+ "V* Bench": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "V* Bench is a named visual search benchmark for multimodal models."
+  }
+ ],
+ "VQA-RAD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "VQA-RAD is a named radiology visual question answering benchmark."
+  }
+ ],
+ "VersaBench": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "VersaBench is a real named benchmark suite."
+  }
+ ],
+ "Video-MME": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Video-MME is a real video understanding benchmark."
+  }
+ ],
+ "WMDP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "WMDP is a named hazardous-knowledge unlearning benchmark."
+  }
+ ],
+ "WebArena": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "WebArena is a real web agent benchmark."
+  }
+ ],
+ "WebXPRT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "WebXPRT is a real BAPCo-like web browser benchmark by Principled Technologies."
   }
  ],
  "WinoGrande": [
@@ -399,6 +1653,33 @@
    "why": "Wisconsin Benchmark is a classic database benchmark."
   }
  ],
+ "WorldSense": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "WorldSense is a named world-model reasoning benchmark for LLMs."
+  }
+ ],
+ "WritingBench": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "WritingBench is a named LLM writing generation benchmark."
+  }
+ ],
+ "XSTest": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "XSTest is a named exaggerated safety test suite for LLMs."
+  }
+ ],
  "YSlow": [
   {
    "first_why": "Web page performance analyzer; not clearly a benchmark under scope.",
@@ -411,6 +1692,75 @@
    "why": "Yahoo web page performance grading tool, a named performance tester."
   }
  ],
+ "ZeroBench": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "ZeroBench is a named visual reasoning benchmark for multimodal models."
+  }
+ ],
+ "agent_threat_bench": [
+  {
+   "first_why": "agent_threat_bench is an obscure eval; unclear its own benchmark name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Named AI agent security benchmark in inspect_evals."
+  }
+ ],
+ "agentic_misalignment": [
+  {
+   "first_why": "Agentic Misalignment is an Anthropic study/eval; benchmark status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Research study scenarios, not a named benchmark."
+  }
+ ],
+ "anima": [
+  {
+   "first_why": "anima is an obscure eval name; unclear what it is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Unknown eval; no source shows what it is."
+  }
+ ],
+ "ape": [
+  {
+   "first_why": "ape is an obscure eval name; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "APE (Attempt to Persuade Eval), a named LLM persuasion benchmark."
+  }
+ ],
+ "b3": [
+  {
+   "first_why": "b3 is a terse name; the backbone breaker benchmark is uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "b3, the Backbone Breaker Benchmark for agent security."
+  }
+ ],
  "cpuburn": [
   {
    "outcome": "accepted",
@@ -418,6 +1768,18 @@
    "verdict": "accept",
    "when": "2026-12-22 05:16 UTC",
    "why": "cpuburn is a CPU stress-testing program."
+  }
+ ],
+ "cti_realm": [
+  {
+   "first_why": "CTI-REALM is obscure and listed in lowercase.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Obscure cyber threat-intel eval; no evidence of what it is."
   }
  ],
  "db_bench": [
@@ -441,6 +1803,111 @@
    "why": "Named tool measuring HTTP request latency, an HTTP benchmarking utility."
   }
  ],
+ "ipi_coding_agent": [
+  {
+   "first_why": "Identifier-style name; unclear whether it is a named benchmark.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Identifier only; benchmark's proper name unknown."
+  }
+ ],
+ "llubenchmark": [
+  {
+   "first_why": "Single LLVM test-suite program; may be a workload, not a suite.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Single program inside the LLVM test suite, a workload."
+  }
+ ],
+ "macbench": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "MaCBench is a named multimodal chemistry/materials benchmark."
+  }
+ ],
+ "moru": [
+  {
+   "first_why": "Moru eval in inspect_evals; unfamiliar, unclear whether it is a named benchmark.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Unfamiliar eval; Wikipedia page likely a namesake."
+  }
+ ],
+ "otmetrics": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "OTMetrics is a BenchBase benchmark (OpenTable metrics workload)."
+  }
+ ],
+ "persistbench": [
+  {
+   "first_why": "PersistBench is obscure; unclear whether it is a real named benchmark.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "PersistBench, a named LLM benchmark packaged in inspect_evals."
+  }
+ ],
+ "pre_flight": [
+  {
+   "first_why": "pre_flight is an obscure eval name; may not be a named benchmark.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Unfamiliar eval name; cannot confirm it is a named benchmark."
+  }
+ ],
+ "pyperformance": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "pyperformance is the official Python benchmark suite."
+  }
+ ],
+ "resourcestresser": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "ResourceStresser is a BenchBase workload, a micro-workload rather than a standalone named suite."
+  }
+ ],
+ "sibench": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "SIBench is a snapshot isolation benchmark in BenchBase."
+  }
+ ],
  "slowhttptest": [
   {
    "first_why": "Slow HTTP DoS testing tool; load-testing-adjacent, borderline.",
@@ -451,6 +1918,96 @@
    "verdict": "reject",
    "when": "2026-12-18 01:52 UTC",
    "why": "Slow-HTTP denial-of-service vulnerability tester, not a performance benchmark."
+  }
+ ],
+ "sosbench": [
+  {
+   "first_why": "SOSBench is a safety benchmark; obscure, owner should confirm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "SOSBench, a named LLM scientific-safety benchmark."
+  }
+ ],
+ "tau-bench": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "tau-bench is a real agent tool-use benchmark from Sierra."
+  }
+ ],
+ "threecb": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "3CB (Catastrophic Cyber Capabilities Benchmark) is a named benchmark."
+  }
+ ],
+ "tramp3d-v4": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "tramp3d-v4 is a named C++ benchmark program in LLVM test-suite."
+  }
+ ],
+ "uccb": [
+  {
+   "first_why": "UCCB is obscure; unclear whether it is a real named benchmark.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Possibly a cultural-context LLM benchmark; cannot confirm."
+  }
+ ],
+ "wPrime": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "wPrime is a real multithreaded CPU benchmark."
+  }
+ ],
+ "x264 benchmark": [
+  {
+   "first_why": "x264 benchmark is a workload/test in suites, not clearly its own named benchmark.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Tech ARP x264 HD Benchmark is a standalone named benchmark program."
+  }
+ ],
+ "yjit-bench": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "yjit-bench is Ruby's YJIT benchmark suite."
+  }
+ ],
+ "τ²-bench": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "τ²-bench is a named agent benchmark, successor to τ-bench."
   }
  ]
 }

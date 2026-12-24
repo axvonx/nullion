@@ -1,5 +1,5 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "#P": [
@@ -46,12 +46,32 @@
    "cc^0",
    15
   ],
+  "CFL": [
+   "context-free languages",
+   21
+  ],
+  "CSL": [
+   "context-sensitive languages",
+   7
+  ],
+  "CSPACE": [
+   "cspace",
+   11
+  ],
+  "DCFL": [
+   "deterministic context-free languages",
+   1
+  ],
   "DLIN": [
    "dlin",
    1
   ],
   "DLOGTIME": [
    "dlogtime",
+   1
+  ],
+  "DMRC": [
+   "dmrc",
    1
   ],
   "DSPACE": [
@@ -66,6 +86,10 @@
    "exponential time",
    132
   ],
+  "EXPH": [
+   "exponential hierarchy",
+   1
+  ],
   "EXPSPACE": [
    "expspace",
    2
@@ -73,6 +97,18 @@
   "EXP^NP": [
    "exp^np",
    3
+  ],
+  "FO(LFP)": [
+   "fo[lfp]",
+   1
+  ],
+  "FPT": [
+   "fixed-parameter tractable",
+   3
+  ],
+  "FewL": [
+   "fewl",
+   1
   ],
   "IP": [
    "interactive proofs",
@@ -90,6 +126,22 @@
    "class nc",
    2
   ],
+  "NC^0": [
+   "nc^0",
+   3
+  ],
+  "NC^1": [
+   "nc^1",
+   6
+  ],
+  "NC^2": [
+   "nc^2",
+   2
+  ],
+  "NEEE": [
+   "neee",
+   4
+  ],
   "NEXP": [
    "nexp",
    5
@@ -98,9 +150,25 @@
    "nondeterministic logspace",
    1
   ],
+  "NONELEMENTARY": [
+   "non-elementary",
+   8
+  ],
   "NP": [
    "in np",
    83
+  ],
+  "NP ∩ coNP": [
+   "np ∩ co-np",
+   4
+  ],
+  "NP-intermediate": [
+   "np-intermediate",
+   5
+  ],
+  "NP/1": [
+   "np/1",
+   19
   ],
   "NP/poly": [
    "np/poly",
@@ -118,9 +186,17 @@
    "class p",
    13
   ],
+  "P parallel NP": [
+   "p^np||",
+   623
+  ],
   "P/poly": [
    "p/poly",
    5
+  ],
+  "PCP": [
+   "pcp theorem",
+   2
   ],
   "PEXP": [
    "pexp",
@@ -138,6 +214,10 @@
    "ppad",
    1
   ],
+  "PP^cc": [
+   "pp^cc",
+   1
+  ],
   "PR": [
    "primitive recursive",
    13
@@ -146,8 +226,16 @@
    "pspace",
    35
   ],
+  "P^NP": [
+   "p^{np}",
+   623
+  ],
   "P^PP": [
    "p^pp",
+   2
+  ],
+  "P_CTC": [
+   "pctc",
    2
   ],
   "QP": [
@@ -161,6 +249,10 @@
   "RE": [
    "recursively enumerable",
    14
+  ],
+  "REG": [
+   "regular language",
+   68
   ],
   "RG": [
    "refereed games",
@@ -182,6 +274,18 @@
    "randomized polynomial time",
    1
   ],
+  "SO(Krom)": [
+   "so-krom",
+   1
+  ],
+  "TC^1": [
+   "tc^1",
+   1
+  ],
+  "TOWER": [
+   "tower-complete",
+   1
+  ],
   "coAM": [
    "coam",
    1
@@ -189,6 +293,10 @@
   "coNL": [
    "conl",
    8
+  ],
+  "coNLIN": [
+   "conlin",
+   1
   ],
   "coNP": [
    "conp",

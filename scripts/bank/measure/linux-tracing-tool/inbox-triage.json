@@ -11,6 +11,27 @@
    "why": "Kernel-documented facility tracing AML method execution."
   }
  ],
+ "Alaz": [
+  {
+   "first_why": "eBPF observability agent; not clearly a tracing tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Kubernetes network service-map agent, not execution tracing"
+  }
+ ],
+ "Apache SkyWalking": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "APM platform, not a Linux execution tracing tool per se"
+  }
+ ],
  "Arm ETE": [
   {
    "first_why": "Arm ETE is hardware trace extension; CoreSight-adjacent, not clearly separate.",
@@ -37,6 +58,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:38 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 04:39 UTC",
+   "why": ""
   }
  ],
  "Babeltrace": [
@@ -60,6 +88,15 @@
    "why": "Intel BTS records branch traces; exposed on Linux as perf intel_bts"
   }
  ],
+ "Bumblebee": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Tool for packaging/distributing eBPF programs, not tracing"
+  }
+ ],
  "CoreSight Embedded Cross Trigger": [
   {
    "first_why": "CoreSight cross trigger is hardware component; borderline.",
@@ -79,6 +116,16 @@
    "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Last Branch Record (LBR is a CPU hardware register feature that holds recent branches, not a named tracing tool; perf uses it for sampling. A hardware feature, not a Linux tracing tool.); perf script (A subcommand of perf, so an alias of perf rather than its own entry.); SystemTap lwtools (systemtap-lwtools is a package of lightweight SystemTap helper scripts, a variant of SystemTap rather than its own tool; too obscure and an alias of SystemTap.); Pernosco (Pernosco is a cloud debugger built on rr recordings; a debugging service, not itself a Linux tracing tool by the scope's debugger exclusion.); perf trace (A subcommand of perf (strace-like), not a separate entry; alias of perf, which is already an answer.)",
    "verdict": "accept",
    "when": "2026-12-22 05:38 UTC",
+   "why": "CoreSight cross-trigger part of the kernel trace documentation."
+  },
+  {
+   "first_why": "CoreSight cross trigger is hardware component; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
    "why": "CoreSight cross-trigger part of the kernel trace documentation."
   }
  ],
@@ -114,6 +161,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:38 UTC",
    "why": "Named CoreSight trace aggregator hardware with a Linux driver."
+  },
+  {
+   "first_why": "CoreSight trace component (TPDA aggregator); component rather than tool, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Named CoreSight trace aggregator hardware with a Linux driver."
   }
  ],
  "Coresight CPU Debug Module": [
@@ -126,6 +183,15 @@
    "verdict": "reject",
    "when": "2026-12-18 03:00 UTC",
    "why": "Debug module that dumps the PC on lockup, not a tracer."
+  }
+ ],
+ "Coroot": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Observability platform, not an execution tracing tool"
   }
  ],
  "DTraceToolkit": [
@@ -147,6 +213,18 @@
    "why": "DTrace script collection; DTrace for Linux is in, Gregg lists it for Linux"
   }
  ],
+ "DeepFlow": [
+  {
+   "first_why": "eBPF observability with distributed tracing; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "APM and distributed request tracing platform"
+  }
+ ],
  "Dispatch Trace Log": [
   {
    "first_why": "PowerPC hypervisor dispatch trace log; real trace facility but obscure, borderline.",
@@ -157,6 +235,16 @@
    "verdict": "accept",
    "when": "2026-12-18 03:00 UTC",
    "why": "PowerPC facility that records hypervisor dispatch events as a trace."
+  }
+ ],
+ "ETM": [
+  {
+   "of": "CoreSight",
+   "outcome": "aliased to CoreSight",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "ETM is the Embedded Trace Macrocell, a CoreSight hardware trace component."
   }
  ],
  "ETMv4": [
@@ -178,6 +266,24 @@
    "why": "Arm Embedded Trace Macrocell v4; Linux coresight-etm4x driver records instruction traces"
   }
  ],
+ "EZTrace": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "EZTrace is an HPC execution tracing framework that runs on Linux."
+  }
+ ],
+ "Falco": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Runtime security detection, not execution trace recorder"
+  }
+ ],
  "Flame Graphs": [
   {
    "outcome": "rejected",
@@ -196,6 +302,33 @@
    "why": "FlameScope visualizes sampled profiles; out per scope."
   }
  ],
+ "FunctionTrace": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "FunctionTrace records Python execution traces, comparable to VizTracer."
+  }
+ ],
+ "GFXReconstruct": [
+  {
+   "outcome": "left: the precision guard flagged it (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Vulkan API call capture tool, comparable to apitrace, which is in scope."
+  }
+ ],
+ "GPUVis": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "GPUVis visualizes GPU and ftrace/perf traces on Linux."
+  }
+ ],
  "Generic Ring Buffer": [
   {
    "outcome": "rejected",
@@ -203,6 +336,39 @@
    "verdict": "reject",
    "when": "2026-12-18 03:00 UTC",
    "why": "Ring buffer documentation page title, not a named tool."
+  }
+ ],
+ "Grafana Beyla": [
+  {
+   "first_why": "eBPF auto-instrumentation recording distributed traces; borderline observability tool",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Distributed request telemetry, not execution traces"
+  }
+ ],
+ "Gthulhu": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "eBPF scheduler, not a tracing tool"
+  }
+ ],
+ "HUATUO": [
+  {
+   "first_why": "eBPF kernel observability framework; unclear tracing purpose",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "eBPF kernel event tracing and anomaly context capture"
   }
  ],
  "Hardware Trace Macro": [
@@ -225,6 +391,28 @@
    "verdict": "accept",
    "when": "2026-12-22 05:38 UTC",
    "why": "POWER hardware tracing exposed on Linux."
+  },
+  {
+   "first_why": "POWER hardware trace macro exposed on Linux; borderline hardware tracing.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "POWER hardware tracing exposed on Linux."
+  }
+ ],
+ "HiSilicon PCIe Tune and Trace": [
+  {
+   "first_why": "Hardware PCIe trace driver; not clearly an execution trace.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Traces PCIe bus transactions, not program execution"
   }
  ],
  "HiSilicon PCIe Tune and Trace device": [
@@ -257,6 +445,72 @@
    "why": "Inspektor Gadget is an eBPF-based tracing gadget collection for Kubernetes/Linux."
   }
  ],
+ "Intel Trace Analyzer and Collector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "ITAC records and analyses MPI execution traces on Linux."
+  }
+ ],
+ "Java Flight Recorder": [
+  {
+   "first_why": "JVM event recorder, not Linux-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Records JVM execution event traces; runs on Linux"
+  }
+ ],
+ "Jumpshot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Jumpshot is a trace viewer for MPI logs, like Vampir."
+  }
+ ],
+ "Kindling": [
+  {
+   "first_why": "eBPF observability with trace profiling; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Trace profiling records per-thread kernel event timelines"
+  }
+ ],
+ "KubeSkoop": [
+  {
+   "first_why": "Kubernetes network diagnosis with eBPF tracing; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Kubernetes network diagnosis tool"
+  }
+ ],
+ "Kyanos": [
+  {
+   "first_why": "eBPF network request tracing and analysis; borderline packet analyser",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Network request analyser, packet-analysis kind"
+  }
+ ],
  "LLVM XRay": [
   {
    "first_why": "LLVM XRay is a function-call tracing system, Linux supported; not Linux-specific.",
@@ -269,6 +523,15 @@
    "why": "LLVM function-call tracing system that records traces on Linux"
   }
  ],
+ "LTTV": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "LTTV is the Linux Trace Toolkit viewer."
+  }
+ ],
  "LTTng Analyses": [
   {
    "outcome": "accepted",
@@ -276,6 +539,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:38 UTC",
    "why": "LTTng Analyses are named tools analysing LTTng kernel traces."
+  }
+ ],
+ "LTTng Scope": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "LTTng Scope is a trace viewer for LTTng traces."
   }
  ],
  "Last Branch Record": [
@@ -288,6 +560,70 @@
    "verdict": "accept",
    "when": "2026-12-22 05:38 UTC",
    "why": "Intel LBR hardware branch recording, exposed through perf on Linux"
+  },
+  {
+   "first_why": "Last Branch Record is a hardware branch tracing feature, used with perf.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Intel LBR hardware branch recording, exposed through perf on Linux"
+  }
+ ],
+ "NVIDIA Nsight Systems": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Nsight Systems records timeline traces on Linux, like ROCProfiler."
+  }
+ ],
+ "OTF2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "OTF2 is a trace format for HPC execution traces, like CTF."
+  }
+ ],
+ "Omnitrace": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Omnitrace is a tracing and profiling tool for ROCm on Linux."
+  }
+ ],
+ "OpenCSD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "OpenCSD decodes CoreSight hardware traces, used by perf on Linux."
+  }
+ ],
+ "OpenTelemetry eBPF Profiler": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Sampling profiler, excluded by scope"
+  }
+ ],
+ "Parca": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Continuous sampling profiler, excluded"
   }
  ],
  "Perfetto UI": [
@@ -307,6 +643,58 @@
    "verdict": "accept",
    "when": "2026-12-22 05:38 UTC",
    "why": "Pernosco records and analyses execution traces on Linux, rr-based."
+  },
+  {
+   "first_why": "Replay debugger built on rr; debugger or tracer is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Analyses rr-recorded execution traces; trace analyser built on rr"
+  }
+ ],
+ "Pixie": [
+  {
+   "first_why": "eBPF observability platform; not clearly a tracing tool.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Observability platform for request telemetry, not an execution tracer"
+  }
+ ],
+ "Podtrace": [
+  {
+   "first_why": "eBPF Kubernetes pod tracer; plausibly tracing, obscure",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Unknown eBPF pod tool; scope of tracing unverifiable"
+  }
+ ],
+ "Pyroscope": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Continuous sampling profiler, excluded"
+  }
+ ],
+ "ROCTracer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "ROCTracer traces HIP/HSA API calls and GPU activity on Linux."
   }
  ],
  "RV wip monitor": [
@@ -329,6 +717,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:38 UTC",
    "why": "Named kernel RV monitor that analyses traces of kernel events."
+  },
+  {
+   "first_why": "RV monitor for kernel runtime verification; verifies, doesn't record traces; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Named kernel RV monitor that analyses traces of kernel events."
   }
  ],
  "RV wwnr monitor": [
@@ -341,6 +739,27 @@
    "verdict": "accept",
    "when": "2026-12-18 03:00 UTC",
    "why": "Named kernel RV monitor that analyses traces of kernel events."
+  }
+ ],
+ "RenderDoc": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Graphics frame debugger, not an execution tracer."
+  }
+ ],
+ "Retis": [
+  {
+   "first_why": "Packet tracing in kernel stack via eBPF; borderline execution tracing",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Traces kernel function paths packets take via probes"
   }
  ],
  "Runtime Verification": [
@@ -375,6 +794,28 @@
    "verdict": "accept",
    "when": "2026-12-22 05:38 UTC",
    "why": "s390dbf: kernel facility recording debug traces into ring buffers."
+  },
+  {
+   "first_why": "s390 debug feature is kernel tracing/logging facility; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "s390dbf: kernel facility recording debug traces into ring buffers."
+  }
+ ],
+ "Sysinternals Sysmon for Linux": [
+  {
+   "first_why": "Sysmon for Linux logs events via eBPF; borderline auditing",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Security event logging; auditing is out"
   }
  ],
  "System Trace Module (STM)": [
@@ -403,6 +844,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:38 UTC",
    "why": "Brendan Gregg's named SystemTap tracing script collection for Linux"
+  },
+  {
+   "first_why": "systemtap-lwtools is a real SystemTap-related project, but obscure; membership unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Brendan Gregg's named SystemTap tracing script collection for Linux"
   }
  ],
  "Systrace": [
@@ -419,6 +870,27 @@
    "verdict": "accept",
    "when": "2026-12-22 05:38 UTC",
    "why": "Systrace is a real Android/Linux kernel trace tool, superseded by Perfetto."
+  }
+ ],
+ "TAU": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "TAU is a performance system with execution tracing on Linux."
+  }
+ ],
+ "Tetragon": [
+  {
+   "first_why": "eBPF security observability tool; borderline as tracing.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Security observability and enforcement; auditing kind is out"
   }
  ],
  "Trace Buffer Extension (TRBE)": [
@@ -467,6 +939,47 @@
    "verdict": "alias",
    "when": "2026-12-22 05:38 UTC",
    "why": "Same component as line 4, different capitalisation."
+  },
+  {
+   "first_why": "Duplicate of TPDM line 9 phrase; hardware trace component, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Trace Performance Monitoring and Diagnostics Monitor (TPDM)",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Same component as line 4, different capitalisation."
+  }
+ ],
+ "Traceshark": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Traceshark is a viewer for ftrace and perf traces."
+  }
+ ],
+ "Tracy": [
+  {
+   "first_why": "Instrumenting frame profiler; trace versus profiler is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Instrumented timeline trace recorder, like Palanteer"
+  }
+ ],
+ "Trayce": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Container network traffic sniffer, packet capture"
   }
  ],
  "Undo LiveRecorder": [
@@ -476,6 +989,105 @@
    "verdict": "accept",
    "when": "2026-12-22 05:38 UTC",
    "why": "Undo LiveRecorder records execution for replay on Linux, like rr."
+  }
+ ],
+ "VOGL": [
+  {
+   "first_why": "OpenGL debugger with call tracing, similar to apitrace; borderline.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.)",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "OpenGL call trace capture and replay, like apitrace"
+  }
+ ],
+ "VampirTrace": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "VampirTrace generates execution traces on Linux HPC systems."
+  }
+ ],
+ "ViTE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "ViTE is a trace viewer for execution traces."
+  }
+ ],
+ "bpfconf": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "eBPF config tool, not tracing"
+  }
+ ],
+ "bpftop": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Top-like viewer of BPF program stats, not traces"
+  }
+ ],
+ "dotnet-trace": [
+  {
+   "first_why": ".NET cross-platform tracer, not Linux-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": ".NET EventPipe trace recorder, works on Linux"
+  }
+ ],
+ "eCHO": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "eBPF learning tool, not tracing"
+  }
+ ],
+ "eCapture": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Captures TLS plaintext, packet-capture style tool"
+  }
+ ],
+ "eunomia-bpf": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "eBPF toolchain/runtime, not tracing tool"
+  }
+ ],
+ "fentry": [
+  {
+   "first_why": "BPF trampoline attach type; borderline probe mechanism.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.)",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "BPF trampoline probe mechanism, like fprobe"
   }
  ],
  "ftrace histogram triggers": [
@@ -490,6 +1102,18 @@
    "why": "Named ftrace facility that analyses trace events."
   }
  ],
+ "go tool trace": [
+  {
+   "first_why": "Go runtime trace viewer, not Linux-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Go execution tracer and viewer"
+  }
+ ],
  "hist triggers": [
   {
    "outcome": "accepted",
@@ -497,6 +1121,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:38 UTC",
    "why": "Hist triggers are a named ftrace trace-event facility."
+  }
+ ],
+ "ipftrace2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "ipftrace2 traces kernel packet flow using eBPF on Linux."
   }
  ],
  "jprobes": [
@@ -508,6 +1141,18 @@
    "why": "jprobes were a real kernel probe mechanism, now removed; historical counts."
   }
  ],
+ "kflow": [
+  {
+   "first_why": "Network flow tool; unclear tracing purpose",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Network flow tool, not execution tracing"
+  }
+ ],
  "kubectl-trace": [
   {
    "outcome": "accepted",
@@ -515,6 +1160,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:38 UTC",
    "why": "kubectl-trace runs bpftrace programs on Kubernetes nodes; a named tracing tool."
+  }
+ ],
+ "latency-collector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "latency-collector is a kernel tracing tool for latency traces."
   }
  ],
  "latrace": [
@@ -526,6 +1180,27 @@
    "why": "latrace is a user-space library call tracer, like ltrace."
   }
  ],
+ "libipt": [
+  {
+   "first_why": "Intel PT decoder library; a library rather than a tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Intel PT trace decoder used for trace analysis"
+  }
+ ],
+ "lurk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "lurk is an strace-like syscall tracer written in Rust."
+  }
+ ],
  "perf script": [
   {
    "outcome": "left: the precision guard flagged it (A subcommand of perf, so an alias of perf rather than its own entry.)",
@@ -533,6 +1208,17 @@
    "verdict": "accept",
    "when": "2026-12-22 05:38 UTC",
    "why": "perf script reads and analyses recorded perf traces; a named perf subcommand."
+  },
+  {
+   "first_why": "perf subcommand that reads trace data; might just be an alias of perf.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "perf",
+   "outcome": "aliased to perf",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "perf subcommand, not a separate tool"
   }
  ],
  "perf trace": [
@@ -542,6 +1228,13 @@
    "verdict": "accept",
    "when": "2026-12-22 05:38 UTC",
    "why": "perf trace is a strace-like tracer in perf."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "perf trace is a documented strace-like syscall and event tracer."
   }
  ],
  "perf_event_open": [
@@ -551,6 +1244,15 @@
    "verdict": "reject",
    "when": "2026-12-18 03:00 UTC",
    "why": "A syscall underlying perf, not a tracing tool itself; alias text is a sentence."
+  }
+ ],
+ "qtap": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Traffic/API visibility agent, not execution tracing"
   }
  ],
  "raw tracepoints": [
@@ -578,6 +1280,16 @@
    "why": "Kernel relay facility built for moving trace data, used by blktrace."
   }
  ],
+ "rocprofiler-systems": [
+  {
+   "of": "Omnitrace",
+   "outcome": "left: alias of 'Omnitrace', which is no tiered answer",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "rocprofiler-systems is the renamed Omnitrace."
+  }
+ ],
  "rv-mon": [
   {
    "first_why": "rv tool's monitor command; runtime verification, not clearly trace recording.",
@@ -600,6 +1312,59 @@
    "verdict": "alias",
    "when": "2026-12-22 05:38 UTC",
    "why": "Monitor subcommand of the rv tool for kernel runtime verification."
+  },
+  {
+   "first_why": "rv tool's monitor command; runtime verification, not clearly trace recording.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Runtime Verification",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Monitor subcommand of the rv tool for kernel runtime verification."
+  }
+ ],
+ "schedkit": [
+  {
+   "first_why": "Scheduler toolkit; may trace scheduling, unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Unknown scheduler tool; purpose unverifiable"
+  }
+ ],
+ "shirudo": [
+  {
+   "first_why": "Obscure eBPF tool, purpose unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "Unknown eBPF tool; purpose unverifiable"
+  }
+ ],
+ "simple-pt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "simple-pt is an Intel PT tracing tool for Linux."
+  }
+ ],
+ "sotruss": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "sotruss is the glibc shared-library call tracer."
   }
  ],
  "stm_console": [
@@ -655,6 +1420,15 @@
    "why": "trace_printk is a named kernel tracing facility in kernel/trace."
   }
  ],
+ "tracexec": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "tracexec traces process exec events on Linux."
+  }
+ ],
  "uretprobes": [
   {
    "of": "uprobes",
@@ -663,6 +1437,30 @@
    "verdict": "alias",
    "when": "2026-12-22 05:38 UTC",
    "why": "uretprobes are the return-probe variant of uprobes."
+  }
+ ],
+ "vc5": [
+  {
+   "first_why": "Obscure eBPF project, purpose unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "vc5 is an XDP-based layer 4 load balancer, not a tracing tool"
+  }
+ ],
+ "wachy": [
+  {
+   "first_why": "Dynamic tracing profiler for function latency via uprobes; plausible",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:39 UTC",
+   "why": "eBPF uprobes-based dynamic tracing profiler for Linux, like funclatency"
   }
  ]
 }

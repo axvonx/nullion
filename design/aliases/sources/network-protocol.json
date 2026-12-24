@@ -14819,6 +14819,13 @@
    "redirect": false,
    "to": null
   },
+  "AOS": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "AOS"
+  },
   "APOP": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -14859,6 +14866,13 @@
    ],
    "redirect": true,
    "to": "Border Gateway Protocol"
+  },
+  "AS-Interface": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "AS-Interface"
   },
   "AS23456": {
    "disambiguation": false,
@@ -15087,6 +15101,13 @@
    "redirect": false,
    "to": null
   },
+  "Apple Network MIDI": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Apple Remote Access": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -15211,12 +15232,33 @@
    "redirect": true,
    "to": "Asynchronous Transfer Mode"
   },
+  "Attribute Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Audinate": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Dante (networking)"
+  },
+  "Audio/Video Control Transport Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Audio/Video Distribution Transport Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Authenticated Transfer Protocol": {
    "disambiguation": false,
@@ -15488,6 +15530,13 @@
    "redirect": true,
    "to": "BLAST (protocol)"
   },
+  "Bluetooth Network Encapsulation Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Boot Information Negotiation Layer": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -15542,6 +15591,13 @@
    ],
    "redirect": true,
    "to": "BitTorrent"
+  },
+  "C12.18": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "CAN with Flexible Data-Rate": {
    "disambiguation": false,
@@ -15598,6 +15654,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Fiber Distributed Data Interface"
+  },
+  "CDL": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "CDL"
   },
   "CHDLC": {
    "disambiguation": false,
@@ -15831,6 +15894,16 @@
    "redirect": false,
    "to": null
   },
+  "Controller-Pilot Data Link Communications": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from ASCII-only titles",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Controller–pilot data link communications"
+  },
   "Copper Distributed Data Interface": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -15998,6 +16071,16 @@
    "redirect": true,
    "to": "Internet Message Access Protocol"
   },
+  "DLMS": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from alternative names",
+    "Redirects from initialisms"
+   ],
+   "redirect": true,
+   "to": "IEC 62056"
+  },
   "DNS Security Extensions": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -16113,6 +16196,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Generic Stream Encapsulation"
+  },
+  "Dallas 1-Wire": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Data Access Protocol": {
    "disambiguation": false,
@@ -16335,6 +16425,13 @@
    "redirect": false,
    "to": null
   },
+  "DoQ": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Domain Name System over Hypertext Transfer Protocol Secure": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -16387,6 +16484,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Domain Name System"
+  },
+  "Domestic Digital Bus": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Domestic Digital Bus"
   },
   "Dot1Q": {
    "disambiguation": false,
@@ -17126,6 +17230,13 @@
    "redirect": false,
    "to": null
   },
+  "Fieldbus Message Specification": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "File Access Listener": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -17455,6 +17566,20 @@
    "rcats": [],
    "redirect": true,
    "to": "Generalized Multi-Protocol Label Switching"
+  },
+  "Generic Attribute Profile": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Generic Conference Control": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Generic Stream": {
    "disambiguation": false,
@@ -18291,6 +18416,13 @@
    "redirect": false,
    "to": null
   },
+  "IEC 870-5": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "IEEE 1278": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -19062,6 +19194,13 @@
    "redirect": true,
    "to": "Border Gateway Protocol"
   },
+  "Interledger Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Intermediate System to Intermediate System Intra-domain Routing Protocol": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -19490,6 +19629,13 @@
   "LTE Cat-M": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "LTE Radio Resource Control": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -20046,6 +20192,13 @@
    "redirect": true,
    "to": "MQTT"
   },
+  "Message Transfer Part 3": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Message-Oriented Text Interchange Standard": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -20223,6 +20376,13 @@
    "redirect": false,
    "to": null
   },
+  "Multipoint Communication Service": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Multiport open shortest path first": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -20318,6 +20478,13 @@
    "redirect": true,
    "to": "Remote job entry"
   },
+  "NG Application Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "NMEA": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -20394,6 +20561,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Network Time Protocol"
+  },
+  "NTS": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "NTS"
   },
   "NVMe/TCP": {
    "disambiguation": false,
@@ -20486,6 +20660,13 @@
   "NetBEUI network": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NetBIOS"
+  },
+  "NetBIOS Extended User Interface": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": true,
    "to": "NetBIOS"
@@ -20583,6 +20764,13 @@
    "redirect": true,
    "to": "NetBIOS"
   },
+  "Network Block Transfer": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Network Configuration Protocol": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -20664,6 +20852,20 @@
    "redirect": true,
    "to": "Network File System"
   },
+  "NodeB Application Part": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Noise": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Noise"
+  },
   "Nortel Simple Loop Prevention Protocol": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -20677,6 +20879,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Open Shortest Path First"
+  },
+  "Notes and Other Stuff Transmitted by Relays": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Ntba": {
    "disambiguation": false,
@@ -20712,6 +20921,16 @@
    "rcats": [],
    "redirect": true,
    "to": "DICOM"
+  },
+  "OIDC": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from initialisms",
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "OpenID"
   },
   "ONC": {
    "disambiguation": true,
@@ -20914,6 +21133,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Server Message Block"
+  },
+  "Open Building Information Exchange": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Open Network Computing": {
    "disambiguation": false,
@@ -22098,6 +22324,13 @@
    "redirect": false,
    "to": null
   },
+  "Radio Resource LCS Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Radio resource location services protocol"
+  },
   "RadiusServer": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -22416,6 +22649,13 @@
    "redirect": true,
    "to": "ICMPv6"
   },
+  "S1 Application Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "SACK": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -22470,6 +22710,13 @@
    "rcats": [],
    "redirect": false,
    "to": "SCP"
+  },
+  "SCPS Transport Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "SCRAM-SHA-1": {
    "disambiguation": false,
@@ -22617,6 +22864,13 @@
    "redirect": true,
    "to": "Simple Network Management Protocol"
   },
+  "SMP": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "SMP"
+  },
   "SMS-CB": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -22714,6 +22968,13 @@
    "redirect": true,
    "to": "SPNEGO"
   },
+  "SPP": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "SPP"
+  },
   "SPX/IPX": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -22727,6 +22988,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Spatial Reuse Protocol"
+  },
+  "SSB": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "SSB"
   },
   "SSDL": {
    "disambiguation": false,
@@ -22868,6 +23136,13 @@
    "redirect": true,
    "to": "Transport Layer Security"
   },
+  "ST-II": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "ST2": {
    "disambiguation": true,
    "fetched": "2026-12-21",
@@ -22888,6 +23163,13 @@
    "rcats": [],
    "redirect": true,
    "to": "JREAP"
+  },
+  "STANAG 5522": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "STLS": {
    "disambiguation": false,
@@ -22953,6 +23235,13 @@
    "rcats": [],
    "redirect": false,
    "to": "SYN"
+  },
+  "Scalable service-Oriented MiddlewarE over IP": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Secure Direct Client-to-Client": {
    "disambiguation": false,
@@ -23112,6 +23401,20 @@
    "rcats": [],
    "redirect": true,
    "to": "Xerox Network Systems"
+  },
+  "Serial Line IP": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Serial Line Internet Protocol"
+  },
+  "Service Area Broadcast Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Service Data Object protocol": {
    "disambiguation": false,
@@ -23312,6 +23615,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Session Initiation Protocol"
+  },
+  "Smart Distributed System": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Soap service": {
    "disambiguation": false,
@@ -23938,6 +24248,13 @@
    "redirect": true,
    "to": "Internet Control Message Protocol"
   },
+  "Time-Triggered Ethernet": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Timep": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -24530,6 +24847,16 @@
    "redirect": true,
    "to": "RADIUS"
   },
+  "Versatile Message Transaction Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects to sections",
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "V (operating system)"
+  },
   "Very High Bitrate Digital Subscriber Line": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -24688,6 +25015,13 @@
    "redirect": false,
    "to": null
   },
+  "WCAP": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "WCAP"
+  },
   "WEP Key": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -24822,6 +25156,13 @@
    "rcats": [],
    "redirect": true,
    "to": "WebDAV"
+  },
+  "WebRTC-HTTP ingestion protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "WebSocket API": {
    "disambiguation": false,
@@ -25098,6 +25439,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Aurora (protocol)"
+  },
+  "Xn Application Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "YAM": {
    "disambiguation": true,

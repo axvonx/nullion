@@ -8,5 +8,15 @@
   "title": "slow tests",
   "verdict": "own",
   "about": "test suites that take too long to run"
+ },
+ "Div Soup": {
+  "title": "div soup",
+  "verdict": "own",
+  "about": "excessive nested meaningless div elements in HTML markup"
+ },
+ "Retry Storm": {
+  "title": "retry storm",
+  "verdict": "own",
+  "about": "retries amplifying load and overwhelming a failing service"
  }
 }

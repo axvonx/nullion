@@ -1,0 +1,417 @@
+{
+ "cid": "cache-replacement-policy",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "CPU last-level-cache replacement policies",
+   "why": "Caffeine's simulator and the OS, database and Redis trees model software caches, so hardware policies from ISCA, MICRO and HPCA papers and the Cache Replacement Championships never show up in them.",
+   "answers": [
+    {
+     "name": "Hawkeye",
+     "aliases": [
+      "Hawkeye cache replacement"
+     ]
+    },
+    {
+     "name": "Mockingjay",
+     "aliases": []
+    },
+    {
+     "name": "SHiP",
+     "aliases": [
+      "Signature-based Hit Predictor"
+     ]
+    },
+    {
+     "name": "SHiP++",
+     "aliases": [
+      "SHiP plus plus"
+     ]
+    },
+    {
+     "name": "DIP",
+     "aliases": [
+      "Dynamic Insertion Policy"
+     ]
+    },
+    {
+     "name": "LIP",
+     "aliases": [
+      "LRU Insertion Policy"
+     ]
+    },
+    {
+     "name": "BIP",
+     "aliases": [
+      "Bimodal Insertion Policy"
+     ]
+    },
+    {
+     "name": "EAF",
+     "aliases": [
+      "Evicted-Address Filter"
+     ]
+    },
+    {
+     "name": "SDBP",
+     "aliases": [
+      "Sampling Dead Block Prediction"
+     ]
+    },
+    {
+     "name": "Glider",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ChampSim/ChampSim",
+     "path": "replacement",
+     "why": "ships lru, srrip, drrip and ship modules"
+    },
+    {
+     "kind": "url",
+     "ref": "https://crc2.ece.tamu.edu/",
+     "path": "",
+     "why": "lists the Cache Replacement Championship 2 entries"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Cache_replacement_policies",
+     "path": "",
+     "why": "covers the RRIP family, Hawkeye and Mockingjay"
+    }
+   ]
+  },
+  {
+   "kind": "Recent learned and FIFO-family policies (2020 onward)",
+   "why": "Caffeine's simulator lags new NSDI, FAST and OSDI work, and Wikipedia categories are slow to add recent papers.",
+   "answers": [
+    {
+     "name": "LRB",
+     "aliases": [
+      "Learning Relaxed Belady"
+     ]
+    },
+    {
+     "name": "CACHEUS",
+     "aliases": [
+      "Cacheus"
+     ]
+    },
+    {
+     "name": "GL-Cache",
+     "aliases": [
+      "Group-level learned cache",
+      "GLCache"
+     ]
+    },
+    {
+     "name": "HALP",
+     "aliases": [
+      "Heuristic Aided Learned Preference"
+     ]
+    },
+    {
+     "name": "Parrot",
+     "aliases": []
+    },
+    {
+     "name": "Raven",
+     "aliases": []
+    },
+    {
+     "name": "QD-LP-FIFO",
+     "aliases": [
+      "QDLP",
+      "Quick Demotion Lazy Promotion"
+     ]
+    },
+    {
+     "name": "S3-FIFO",
+     "aliases": [
+      "S3FIFO"
+     ]
+    },
+    {
+     "name": "LFUDA",
+     "aliases": [
+      "LFU with Dynamic Aging"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "1a1a11a/libCacheSim",
+     "path": "libCacheSim/cache/eviction",
+     "why": "one directory per eviction algorithm, many of them recent"
+    },
+    {
+     "kind": "github",
+     "ref": "sunnyszy/lrb",
+     "path": "",
+     "why": "reference implementation of LRB and its baselines"
+    }
+   ]
+  },
+  {
+   "kind": "Classic OS textbook page-replacement algorithms",
+   "why": "Live kernel trees ship only today's reclaim code, so 1960s–80s designs that survive in textbooks and survey articles are missed.",
+   "answers": [
+    {
+     "name": "WSClock",
+     "aliases": [
+      "WS-Clock",
+      "Working set clock"
+     ]
+    },
+    {
+     "name": "Aging",
+     "aliases": [
+      "Aging algorithm"
+     ]
+    },
+    {
+     "name": "NFU",
+     "aliases": [
+      "Not Frequently Used"
+     ]
+    },
+    {
+     "name": "GCLOCK",
+     "aliases": [
+      "Generalized CLOCK"
+     ]
+    },
+    {
+     "name": "Working set",
+     "aliases": [
+      "Working set algorithm",
+      "Denning working set"
+     ]
+    },
+    {
+     "name": "VMIN",
+     "aliases": [
+      "Variable MIN"
+     ]
+    },
+    {
+     "name": "Enhanced second chance",
+     "aliases": [
+      "Enhanced clock"
+     ]
+    },
+    {
+     "name": "Page Fault Frequency",
+     "aliases": [
+      "PFF"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Page_replacement_algorithm",
+     "path": "",
+     "why": "lists the classic page-replacement algorithms"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_algorithms.json",
+     "path": "",
+     "why": "has a page replacement section"
+    }
+   ]
+  },
+  {
+   "kind": "1990s web-proxy and size-aware policies",
+   "why": "Squid-era web-caching papers are not in Caffeine, the kernels or Redis, and Wikipedia covers only GDSF.",
+   "answers": [
+    {
+     "name": "LRU-MIN",
+     "aliases": [
+      "LRUMIN"
+     ]
+    },
+    {
+     "name": "LRU-Threshold",
+     "aliases": []
+    },
+    {
+     "name": "SIZE",
+     "aliases": [
+      "SIZE policy"
+     ]
+    },
+    {
+     "name": "LRV",
+     "aliases": [
+      "Lowest Relative Value"
+     ]
+    },
+    {
+     "name": "LNC-R-W3",
+     "aliases": []
+    },
+    {
+     "name": "AdaptSize",
+     "aliases": []
+    },
+    {
+     "name": "S4LRU",
+     "aliases": [
+      "Quadruply-segmented LRU"
+     ]
+    },
+    {
+     "name": "Log2-SIZE",
+     "aliases": []
+    },
+    {
+     "name": "Pitkow/Recker",
+     "aliases": [
+      "Pitkow-Recker"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "dasebe/webcachesim",
+     "path": "caches",
+     "why": "implements GDS, GDSF, LFUDA, AdaptSize and S4LRU"
+    },
+    {
+     "kind": "github",
+     "ref": "squid-cache/squid",
+     "path": "src/repl",
+     "why": "Squid's heap and LRU replacement modules"
+    }
+   ]
+  },
+  {
+   "kind": "Academic buffer-management algorithms from the 1980s–2000s",
+   "why": "Database and storage papers named many policies that no shipped codebase or Wikipedia category enumerates.",
+   "answers": [
+    {
+     "name": "FBR",
+     "aliases": [
+      "Frequency-Based Replacement"
+     ]
+    },
+    {
+     "name": "EELRU",
+     "aliases": [
+      "Early Eviction LRU"
+     ]
+    },
+    {
+     "name": "DBMIN",
+     "aliases": []
+    },
+    {
+     "name": "ULC",
+     "aliases": [
+      "Unified Level-aware Caching"
+     ]
+    },
+    {
+     "name": "SEQ",
+     "aliases": []
+    },
+    {
+     "name": "UBM",
+     "aliases": [
+      "Unified Buffer Management"
+     ]
+    },
+    {
+     "name": "CART",
+     "aliases": [
+      "CAR with Temporal filtering"
+     ]
+    },
+    {
+     "name": "FRD",
+     "aliases": [
+      "Filtering-based buffer cache"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "1a1a11a/libCacheSim",
+     "path": "libCacheSim/cache/eviction",
+     "why": "includes several academic baselines"
+    },
+    {
+     "kind": "github",
+     "ref": "ben-manes/caffeine",
+     "path": "simulator/src/main/java/com/github/benmanes/caffeine/cache/simulator/policy/irr",
+     "why": "holds FRD, ClockPro and their variants"
+    }
+   ]
+  },
+  {
+   "kind": "Flash-aware buffer replacement",
+   "why": "Policies tuned for SSD write costs appear only in storage papers, not in the listed source trees or wiki categories.",
+   "answers": [
+    {
+     "name": "CFLRU",
+     "aliases": [
+      "Clean-First LRU"
+     ]
+    },
+    {
+     "name": "BPLRU",
+     "aliases": [
+      "Block Padding LRU"
+     ]
+    },
+    {
+     "name": "FAB",
+     "aliases": [
+      "Flash-Aware Buffer"
+     ]
+    },
+    {
+     "name": "LRU-WSR",
+     "aliases": [
+      "LRU Write Sequence Reordering"
+     ]
+    },
+    {
+     "name": "CCF-LRU",
+     "aliases": [
+      "Cold-Clean-First LRU"
+     ]
+    },
+    {
+     "name": "AD-LRU",
+     "aliases": [
+      "Adaptive Double LRU"
+     ]
+    },
+    {
+     "name": "CFDC",
+     "aliases": [
+      "Clean-First Dirty-Clustered"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://dblp.org/search?q=flash%20buffer%20replacement",
+     "path": "",
+     "why": "lists flash-aware buffer replacement papers"
+    }
+   ]
+  }
+ ]
+}

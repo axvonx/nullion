@@ -287,3 +287,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/cryptographic-attack.md: 0.
 - Left for you in the Inbox: 5 (5 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 02:02 UTC (Sonnet; its 6 unsure to Opus, which answered 6; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (37): Smart's attack, Multicollision attack, ALPACA, BHT algorithm, BIAS, BLUFFS, Beullens' attack, Castryck-Decru attack, Evict+Reload, Friedman test, Grover's algorithm, Herivel tip, KNOB attack, KyberSlash, LadderLeak, Minerva, PortSmash, Shor's algorithm, TPM-Fail, clock method, dual attack, fast correlation attack, fault sensitivity analysis, General number field sieve, glitch attack, Grill method, Guess-and-determine attack, Ineffective fault attack, Information set decoding, Invisible salamanders, Long message second preimage attack, Partitioning oracle attack, Persistent fault analysis, Primal attack, Rodding, Safe-error attack, Statistical ineffective fault attack.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/cryptographic-attack.md: 1.
+- Left for you in the Inbox: 3 (3 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

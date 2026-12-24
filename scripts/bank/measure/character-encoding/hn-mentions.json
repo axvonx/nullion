@@ -1,7 +1,11 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "340": [
+   "cp340",
+   1
+  ],
   "ASCII": [
    "us-ascii",
    20
@@ -34,6 +38,10 @@
    "baudot",
    25
   ],
+  "Baudot-Murray code": [
+   "baudot-murray",
+   1
+  ],
   "Big5": [
    "code page 950",
    1
@@ -54,6 +62,10 @@
    "cdc display code",
    2
   ],
+  "CEA-608 character set": [
+   "eia-608",
+   1
+  ],
   "CESU-8": [
    "cesu-8",
    5
@@ -61,6 +73,10 @@
   "CP1006": [
    "cp1006",
    1
+  ],
+  "CP1025": [
+   "cp1025",
+   2
   ],
   "CP437": [
    "cp437",
@@ -98,6 +114,10 @@
    "ibm866",
    1
   ],
+  "CP932": [
+   "windows-31j",
+   1
+  ],
   "Chinese Character Code for Information Interchange": [
    "cccii",
    1
@@ -109,6 +129,10 @@
   "DEC RADIX 50": [
    "radix-50",
    1
+  ],
+  "DEC SIXBIT": [
+   "dec sixbit",
+   2
   ],
   "EBCDIC": [
    "ebcdic",
@@ -142,6 +166,14 @@
    "hz-gb-2312",
    1
   ],
+  "IBM 026 card code": [
+   "ibm 026",
+   2
+  ],
+  "IBM 029 card code": [
+   "ibm 029",
+   1
+  ],
   "IBM 1130": [
    "ibm-1130",
    13
@@ -157,6 +189,10 @@
   "IBM 1399": [
    "ibm-1399",
    1
+  ],
+  "IBM EBCDIC Cyrillic Serbian-Bulgarian (CP1025)": [
+   "cp1025",
+   2
   ],
   "IBM-933": [
    "ibm-933",
@@ -242,6 +278,10 @@
    "iso-2022-kr",
    1
   ],
+  "ISO-8859-8-I": [
+   "iso-8859-8-i",
+   1
+  ],
   "Indian Script Code for Information Interchange": [
    "iscii",
    1
@@ -278,6 +318,10 @@
    "koi8-u",
    2
   ],
+  "Kamenický encoding": [
+   "keybcs2",
+   1
+  ],
   "Latin-Greek": [
    "latin-greek",
    45
@@ -288,6 +332,10 @@
   ],
   "MARC-8": [
    "marc-8",
+   1
+  ],
+  "Mac Central European": [
+   "mac central european",
    1
   ],
   "Mac OS Roman": [
@@ -330,6 +378,10 @@
    "tron code",
    3
   ],
+  "Teletext": [
+   "teletext",
+   115
+  ],
   "UCS-2": [
    "ucs-2",
    68
@@ -366,6 +418,10 @@
    "utf-8",
    1113
   ],
+  "UTF-9": [
+   "utf-9",
+   4
+  ],
   "UTF-EBCDIC": [
    "utf-ebcdic",
    6
@@ -381,6 +437,14 @@
   "Universal Coded Character Set": [
    "iso 10646",
    3
+  ],
+  "Videotex": [
+   "videotex",
+   8
+  ],
+  "WTF-8": [
+   "wtf-8",
+   35
   ],
   "Windows-1250": [
    "windows-1250",
@@ -433,6 +497,10 @@
   "YUSCII": [
    "yuscii",
    2
+  ],
+  "Zawgyi": [
+   "zawgyi",
+   1
   ],
   "extended ASCII": [
    "extended ascii",

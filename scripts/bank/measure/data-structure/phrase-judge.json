@@ -23,5 +23,40 @@
   "title": "perfect hashing",
   "verdict": "own",
   "about": "perfect hashing technique for collision-free hash tables"
+ },
+ "Succinct data structure": {
+  "title": "succinct data structures",
+  "verdict": "own",
+  "about": "compact data structures in space-efficient representations"
+ },
+ "persistent data structure": {
+  "title": "persistent data structures",
+  "verdict": "own",
+  "about": "immutable structures preserving previous versions on update"
+ },
+ "perfect hashing": {
+  "title": "perfect hashing",
+  "verdict": "own",
+  "about": "hashing with no collisions for a static key set"
+ },
+ "Virtual method table": {
+  "title": "vtable",
+  "verdict": "own",
+  "about": "C++ virtual dispatch table for virtual methods"
+ },
+ "HNSW": {
+  "title": "hnsw",
+  "verdict": "own",
+  "about": "HNSW graph index for vector nearest-neighbor search"
+ },
+ "LMAX Disruptor": {
+  "title": "lmax disruptor",
+  "verdict": "own",
+  "about": "LMAX's high-performance lock-free ring buffer library"
+ },
+ "Sea of nodes": {
+  "title": "sea of nodes",
+  "verdict": "own",
+  "about": "compiler IR graph used in V8 TurboFan and HotSpot"
  }
 }

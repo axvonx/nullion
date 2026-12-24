@@ -1858,12 +1858,28 @@
    "redirect": true,
    "to": "Downgrade attack"
   },
+  "Bluetooth Forward and Future Secrecy attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Boomerang cryptanalysis": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Boomerang attack"
+  },
+  "Brassard-Høyer-Tapp algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from alternative hyphenations"
+   ],
+   "redirect": true,
+   "to": "BHT algorithm"
   },
   "Browser Reconnaissance and Exfiltration via Adaptive Compression of Hypertext": {
    "disambiguation": false,
@@ -2168,6 +2184,13 @@
    "redirect": true,
    "to": "Frequency analysis"
   },
+  "FCA": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "FCA"
+  },
   "FIA": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2221,6 +2244,15 @@
    "rcats": [],
    "redirect": false,
    "to": "Freshness"
+  },
+  "GNFS": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from initialisms"
+   ],
+   "redirect": true,
+   "to": "General number field sieve"
   },
   "GPZ V1": {
    "disambiguation": false,
@@ -2345,6 +2377,20 @@
    "redirect": true,
    "to": "Collision attack"
   },
+  "IFA": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "IFA"
+  },
+  "ISD": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "ISD"
+  },
   "Iceman attack": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2431,6 +2477,13 @@
   "Kasiski analysis": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Key Negotiation of Bluetooth attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -2594,6 +2647,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Known-key distinguishing attack"
+  },
+  "PFA": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "PFA"
   },
   "POODLE vulnerability": {
    "disambiguation": false,
@@ -2824,6 +2884,20 @@
    "redirect": true,
    "to": "Row hammer"
   },
+  "SIFA": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "SIFA"
+  },
+  "SSSA attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Scritchmus": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -3004,6 +3078,13 @@
    "redirect": true,
    "to": "Turingery"
   },
+  "Wagner's algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "ZenHammer": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -3056,6 +3137,13 @@
   "frequence analysis": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "generalised birthday attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null

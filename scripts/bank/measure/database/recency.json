@@ -1,10 +1,27 @@
 {
  "measured": "2026-12-01",
  "since": "2024-12-01",
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "tide": {
-  "wiki": 0.587,
-  "hn": 0.84
+  "wiki": 0.582,
+  "hn": 0.831
  },
- "rises": {}
+ "rises": {
+  "Aurora DSQL": {
+   "how": "solo",
+   "signals": "hn \"aurora dsql\": 0 in the two years to 2024-12, 93 since (16 of them in the last 12 months), by 0 people before and 71 since in 56 threads"
+  },
+  "ChromaDB": {
+   "how": "both",
+   "signals": "hn \"chromadb\": 81 in the two years to 2024-12, 176 since (127 of them in the last 12 months), by 65 people before and 133 since in 129 threads; wiki ChromaDB: 198 readers a month in 2024-11, 910 now"
+  },
+  "turbopuffer": {
+   "how": "solo",
+   "signals": "hn \"turbopuffer\": 33 in the two years to 2024-12, 129 since (102 of them in the last 12 months), by 27 people before and 106 since in 93 threads"
+  },
+  "SpacetimeDB": {
+   "how": "solo",
+   "signals": "hn \"spacetimedb\": 27 in the two years to 2024-12, 158 since (97 of them in the last 12 months), by 17 people before and 100 since in 72 threads"
+  }
+ }
 }

@@ -1,0 +1,566 @@
+{
+ "cid": "mcmc-sampling-algorithm",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Statistical-physics and lattice MCMC algorithms",
+   "why": "The sources are probabilistic-programming libraries and statistics categories, so they skip the physics literature's samplers for spin systems, lattice field theory and quantum Monte Carlo.",
+   "answers": [
+    {
+     "name": "Swendsen-Wang algorithm",
+     "aliases": [
+      "Swendsen-Wang",
+      "Swendsen–Wang cluster algorithm"
+     ]
+    },
+    {
+     "name": "Wolff algorithm",
+     "aliases": [
+      "Wolff cluster algorithm",
+      "single-cluster algorithm"
+     ]
+    },
+    {
+     "name": "Wang-Landau algorithm",
+     "aliases": [
+      "Wang and Landau algorithm",
+      "Wang–Landau sampling"
+     ]
+    },
+    {
+     "name": "Multicanonical ensemble",
+     "aliases": [
+      "multicanonical sampling",
+      "multicanonical Monte Carlo"
+     ]
+    },
+    {
+     "name": "Worm algorithm",
+     "aliases": [
+      "Prokof'ev-Svistunov worm algorithm"
+     ]
+    },
+    {
+     "name": "Heat-bath algorithm",
+     "aliases": [
+      "heat bath",
+      "heat-bath Monte Carlo"
+     ]
+    },
+    {
+     "name": "Glauber dynamics",
+     "aliases": [
+      "Glauber algorithm"
+     ]
+    },
+    {
+     "name": "Kawasaki dynamics",
+     "aliases": [
+      "Kawasaki exchange"
+     ]
+    },
+    {
+     "name": "Path integral Monte Carlo",
+     "aliases": [
+      "PIMC"
+     ]
+    },
+    {
+     "name": "Hybrid Monte Carlo",
+     "aliases": [
+      "Duane HMC",
+      "HMC (lattice QCD)"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Monte Carlo methods",
+     "path": "",
+     "why": "lists physics-side MCMC algorithm articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computational physics",
+     "path": "",
+     "why": "physics sampling methods outside the statistics categories"
+    }
+   ]
+  },
+  {
+   "kind": "Stochastic-gradient MCMC",
+   "why": "The listed TFP and BlackJAX paths are the full-batch mcmc directories, so the separate SG-MCMC modules and that literature's variants are not harvested.",
+   "answers": [
+    {
+     "name": "Stochastic gradient Langevin dynamics",
+     "aliases": [
+      "SGLD"
+     ]
+    },
+    {
+     "name": "Stochastic gradient Hamiltonian Monte Carlo",
+     "aliases": [
+      "SGHMC"
+     ]
+    },
+    {
+     "name": "Stochastic gradient Nosé-Hoover thermostat",
+     "aliases": [
+      "SGNHT",
+      "SGNHT sampler"
+     ]
+    },
+    {
+     "name": "Preconditioned SGLD",
+     "aliases": [
+      "pSGLD"
+     ]
+    },
+    {
+     "name": "Stochastic gradient Riemannian Langevin dynamics",
+     "aliases": [
+      "SGRLD"
+     ]
+    },
+    {
+     "name": "Cyclical SG-MCMC",
+     "aliases": [
+      "cSG-MCMC",
+      "cyclical SGLD",
+      "cSGLD"
+     ]
+    },
+    {
+     "name": "Contour stochastic gradient Langevin dynamics",
+     "aliases": [
+      "CSGLD",
+      "contour SGLD"
+     ]
+    },
+    {
+     "name": "Stochastic gradient Fisher scoring",
+     "aliases": [
+      "SGFS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "blackjax-devs/blackjax",
+     "path": "blackjax/sgmcmc",
+     "why": "sgld, sghmc, sgnht, csgld modules"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Stochastic_gradient_Langevin_dynamics",
+     "path": "",
+     "why": "names SGLD and its variants"
+    }
+   ]
+  },
+  {
+   "kind": "Pseudo-marginal and particle MCMC",
+   "why": "Particle MCMC lives in SMC and state-space libraries and papers, not in the generic MCMC directories or wiki categories harvested.",
+   "answers": [
+    {
+     "name": "Particle marginal Metropolis-Hastings",
+     "aliases": [
+      "PMMH",
+      "particle MMH"
+     ]
+    },
+    {
+     "name": "Particle Gibbs",
+     "aliases": [
+      "PG sampler",
+      "conditional SMC"
+     ]
+    },
+    {
+     "name": "Particle Gibbs with ancestor sampling",
+     "aliases": [
+      "PGAS"
+     ]
+    },
+    {
+     "name": "Pseudo-marginal Metropolis-Hastings",
+     "aliases": [
+      "pseudo-marginal MCMC",
+      "PMMH"
+     ]
+    },
+    {
+     "name": "Grouped independence Metropolis-Hastings",
+     "aliases": [
+      "GIMH"
+     ]
+    },
+    {
+     "name": "Exchange algorithm",
+     "aliases": [
+      "Murray exchange algorithm",
+      "Møller exchange algorithm"
+     ]
+    },
+    {
+     "name": "Correlated pseudo-marginal method",
+     "aliases": [
+      "correlated pseudo-marginal MCMC",
+      "CPM"
+     ]
+    },
+    {
+     "name": "Particle MCMC",
+     "aliases": [
+      "PMCMC"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "nchopin/particles",
+     "path": "particles/mcmc.py",
+     "why": "implements PMMH, Particle Gibbs, GIMH"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Particle_filter",
+     "path": "",
+     "why": "lists particle MCMC methods"
+    }
+   ]
+  },
+  {
+   "kind": "Piecewise-deterministic and non-reversible samplers",
+   "why": "These samplers appeared recently (2010s onward), sit in Julia and research code, and are absent from the TFP and BlackJAX mcmc listings.",
+   "answers": [
+    {
+     "name": "Zig-zag sampler",
+     "aliases": [
+      "Zig-Zag process",
+      "zigzag sampler"
+     ]
+    },
+    {
+     "name": "Bouncy particle sampler",
+     "aliases": [
+      "BPS"
+     ]
+    },
+    {
+     "name": "Boomerang sampler",
+     "aliases": [
+      "Boomerang"
+     ]
+    },
+    {
+     "name": "Event-chain Monte Carlo",
+     "aliases": [
+      "ECMC",
+      "event-chain algorithm"
+     ]
+    },
+    {
+     "name": "Lifted Metropolis-Hastings",
+     "aliases": [
+      "lifted Markov chain",
+      "lifting"
+     ]
+    },
+    {
+     "name": "Guided walk Metropolis",
+     "aliases": [
+      "Gustafson guided walk"
+     ]
+    },
+    {
+     "name": "Coordinate sampler",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mschauer/ZigZagBoomerang.jl",
+     "path": "src",
+     "why": "implements zig-zag, BPS, boomerang"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Piecewise-deterministic_Markov_process",
+     "path": "",
+     "why": "PDMP sampler family"
+    }
+   ]
+  },
+  {
+   "kind": "Ensemble and population MCMC moves",
+   "why": "Ensemble moves are documented as emcee and DREAM kernels, and the harvest excludes software sources, so the named moves themselves go unlisted.",
+   "answers": [
+    {
+     "name": "Affine-invariant ensemble sampler",
+     "aliases": [
+      "Goodman-Weare sampler",
+      "affine invariant MCMC"
+     ]
+    },
+    {
+     "name": "Stretch move",
+     "aliases": [
+      "Goodman-Weare stretch move"
+     ]
+    },
+    {
+     "name": "Walk move",
+     "aliases": [
+      "Goodman-Weare walk move"
+     ]
+    },
+    {
+     "name": "Differential evolution MCMC",
+     "aliases": [
+      "DE-MC",
+      "DEMC"
+     ]
+    },
+    {
+     "name": "DE snooker update",
+     "aliases": [
+      "DE-MCz",
+      "snooker update"
+     ]
+    },
+    {
+     "name": "DREAM",
+     "aliases": [
+      "DiffeRential Evolution Adaptive Metropolis",
+      "DREAM(ZS)"
+     ]
+    },
+    {
+     "name": "Equi-energy sampler",
+     "aliases": [
+      "EE sampler"
+     ]
+    },
+    {
+     "name": "Population MCMC",
+     "aliases": [
+      "population Monte Carlo MCMC"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "dfm/emcee",
+     "path": "src/emcee/moves",
+     "why": "stretch, walk, de, de_snooker, kde moves"
+    },
+    {
+     "kind": "github",
+     "ref": "LoLab-MSM/PyDREAM",
+     "path": "pydream",
+     "why": "DREAM implementation"
+    }
+   ]
+  },
+  {
+   "kind": "MCMC light transport in rendering",
+   "why": "Graphics renderers use Metropolis sampling, but no statistics library or statistics wiki category lists those algorithms.",
+   "answers": [
+    {
+     "name": "Metropolis light transport",
+     "aliases": [
+      "MLT"
+     ]
+    },
+    {
+     "name": "Primary sample space MLT",
+     "aliases": [
+      "PSSMLT",
+      "Kelemen MLT"
+     ]
+    },
+    {
+     "name": "Energy redistribution path tracing",
+     "aliases": [
+      "ERPT"
+     ]
+    },
+    {
+     "name": "Multiplexed Metropolis light transport",
+     "aliases": [
+      "MMLT"
+     ]
+    },
+    {
+     "name": "Gradient-domain Metropolis light transport",
+     "aliases": [
+      "GDMLT"
+     ]
+    },
+    {
+     "name": "Manifold exploration",
+     "aliases": [
+      "manifold exploration MLT",
+      "MEMLT"
+     ]
+    },
+    {
+     "name": "Reversible jump MLT",
+     "aliases": [
+      "RJMLT"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mitsuba-renderer/mitsuba",
+     "path": "src/integrators",
+     "why": "mlt, pssmlt, erpt integrators"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Metropolis_light_transport",
+     "path": "",
+     "why": "MLT and variants"
+    }
+   ]
+  },
+  {
+   "kind": "Adaptive and delayed-rejection Metropolis variants",
+   "why": "The harvested libraries ship few adaptive MH kernels, and the wiki categories rarely give these variants their own articles.",
+   "answers": [
+    {
+     "name": "Adaptive Metropolis",
+     "aliases": [
+      "AM",
+      "Haario adaptive Metropolis"
+     ]
+    },
+    {
+     "name": "Delayed rejection",
+     "aliases": [
+      "delayed-rejection Metropolis-Hastings",
+      "DR"
+     ]
+    },
+    {
+     "name": "DRAM",
+     "aliases": [
+      "delayed rejection adaptive Metropolis"
+     ]
+    },
+    {
+     "name": "Robust adaptive Metropolis",
+     "aliases": [
+      "RAM",
+      "Vihola RAM"
+     ]
+    },
+    {
+     "name": "Single-component adaptive Metropolis",
+     "aliases": [
+      "SCAM",
+      "componentwise adaptive Metropolis"
+     ]
+    },
+    {
+     "name": "Multiple-try Metropolis",
+     "aliases": [
+      "MTM"
+     ]
+    },
+    {
+     "name": "Hit-and-run sampler",
+     "aliases": [
+      "hit-and-run"
+     ]
+    },
+    {
+     "name": "Generalized Gibbs sampler",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "pymc-devs/pymc",
+     "path": "pymc/step_methods",
+     "why": "Metropolis, DEMetropolis, slice and other step classes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Multiple-try_Metropolis",
+     "path": "",
+     "why": "MTM variant article"
+    }
+   ]
+  },
+  {
+   "kind": "Trans-dimensional and model-space samplers",
+   "why": "Model-selection samplers are scattered across Bayesian model-choice papers and are rarely categorised under the harvested wiki categories.",
+   "answers": [
+    {
+     "name": "Reversible-jump MCMC",
+     "aliases": [
+      "RJMCMC",
+      "reversible jump"
+     ]
+    },
+    {
+     "name": "Birth-death MCMC",
+     "aliases": [
+      "BDMCMC",
+      "Stephens birth-death"
+     ]
+    },
+    {
+     "name": "Carlin-Chib product space method",
+     "aliases": [
+      "product space method"
+     ]
+    },
+    {
+     "name": "Split-merge MCMC",
+     "aliases": [
+      "Jain-Neal split-merge"
+     ]
+    },
+    {
+     "name": "MC3",
+     "aliases": [
+      "Markov chain Monte Carlo model composition",
+      "MC^3"
+     ]
+    },
+    {
+     "name": "Stochastic search variable selection",
+     "aliases": [
+      "SSVS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Reversible-jump_Markov_chain_Monte_Carlo",
+     "path": "",
+     "why": "trans-dimensional MCMC overview"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Model selection",
+     "path": "",
+     "why": "model-space sampling methods"
+    }
+   ]
+  }
+ ]
+}
